@@ -13,6 +13,12 @@
   const q = new URLSearchParams(location.search);
   let r = ''; try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
   envoyer({p: location.pathname, r, u: q.get('utm_source') || '', c: q.get('utm_campaign') || '', g: q.has('gclid') || q.has('gbraid') || q.has('wbraid') ? 1 : 0});
+  // Défilement : signalé une fois, quand la moitié de la page a été parcourue.
+  let defile = false;
+  addEventListener('scroll', () => { if (defile || scrollY < 200) return; if ((scrollY + innerHeight) / document.documentElement.scrollHeight >= 0.5) { defile = true; envoyer({e: 'defile'}); } }, {passive: true});
+  // Adresse : signalée une fois, quand le visiteur commence à la taper (le texte n'est pas envoyé).
+  let adr = false;
+  document.addEventListener('input', e => { if (!adr && e.target.matches && e.target.matches('.adr input, #an-adr, #co-adr')) { adr = true; envoyer({e: 'adr'}); } });
   // Présence : un battement par minute tant que la page est visible, 30 min au plus (pour « en ce moment » dans l'espace équipe).
   let battements = 0;
   const battre = () => { if (document.visibilityState === 'visible' && battements < 30) { battements++; envoyer({h: 1}); } };

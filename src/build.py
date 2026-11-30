@@ -272,6 +272,8 @@ def page(k):
     COCHE = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     promesse = ("On vérifie d'abord si c'est régularisable. Si ça ne passe pas, on vous le dit avant de dessiner." if simu == 'regul'
                 else "On lit le règlement de votre mairie avant de dessiner. Si une règle bloque, on vous le dit tout de suite.")
+    bouton_adresse = (f'<button class="btn blue-btn" type="button" data-p="{simu}">Commencer par mon adresse</button>' if c.get('heroq') and simu != 'regul'
+                      else '<a class="btn blue-btn" href="#top" data-adresse>Commencer par mon adresse</a>')
     risque_html = '' if (k in P and P[k].get('svc')) else f'''
 <section id="risque" class="page-sec alt regles">
   <div class="wrap regles-g">
@@ -281,7 +283,7 @@ def page(k):
       <p class="lead">Chaque mairie a son règlement. Il est différent partout.</p>
       <ul class="regles-non">{"".join(f"<li>{CROIX}{e(x)}</li>" for x in refus)}</ul>
       <p class="regles-oui">{COCHE}<span>{promesse}</span></p>
-      <a class="btn blue-btn" href="#top" data-adresse>Commencer par mon adresse</a>
+      {bouton_adresse}
     </div>
   </div>
 </section>'''
@@ -343,15 +345,23 @@ def page(k):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in c['faq']]})
     titre = c['titre']
+    # Haut de page. Par défaut : le champ adresse. Avec « heroq » (pages.json) : la première question du simulateur,
+    # posée directement ; un clic ouvre la suite avec la réponse déjà donnée (app.js, data-hq). Essai lancé sur le carport le 30/11/2026.
+    if c.get('heroq') and simu != 'regul':
+        haut = (f'<div class="outil-carte hero-adr hero-q" data-hq="{simu}" data-titre="{e(c["heroq"])}"></div>'
+                f'<p class="pm-note hq-n">Votre prix juste après. <button class="lien" type="button" data-p="{simu}">Commencer par mon adresse</button></p>')
+    else:
+        haut = (f'<div class="outil-carte hero-adr"><div class="adr" data-id="pp" data-reprend data-label="Votre prix exact : commencez par votre adresse" data-bouton="Voir mon prix"></div>\n'
+                f'        <p class="pm-note">Deux ou trois questions, puis votre prix. <button class="lien" type="button" data-p="{simu}">Je n\'ai pas encore l\'adresse</button></p></div>')
     corps = f'''<main id="top">
 <section class="page-hero">
   <div class="wrap page-grid">
     <div>
       <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <a href="../projets/">Projets</a> › <span>{e(n)}</span></nav>
       <h1>{e(c['h1'])}</h1>
+      {haut if c.get('heroq') else ''}
       <p class="answer">{e(c['chapo'])}</p>
-      <div class="outil-carte hero-adr"><div class="adr" data-id="pp" data-reprend data-label="Votre prix exact : commencez par votre adresse" data-bouton="Voir mon prix"></div>
-        <p class="pm-note">Deux ou trois questions, puis votre prix. <button class="lien" type="button" data-p="{simu}">Je n'ai pas encore l'adresse</button></p></div>
+      {'' if c.get('heroq') else haut}
       <div class="facts">{faits_prix}<span><b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[0])}</b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[1])}</span></div>
     </div>
     <div class="page-art"><img src="../img/{img(k)}.webp" alt="{e(n)} : illustration du projet" width="480" height="480" fetchpriority="high"></div>
@@ -400,7 +410,7 @@ def page(k):
 MESURE = ("<p id=\"mesure\">Pour savoir combien de personnes visitent le site et d'où elles viennent, nous comptons les pages vues nous-mêmes, "
           "sans cookie et sans service extérieur. Nous ne gardons que des totaux par jour : pages vues, site d'origine, campagne publicitaire. "
           "Votre adresse IP sert seulement à ne pas vous compter deux fois dans la même journée : elle est transformée en une empreinte "
-          "effacée le lendemain, et n'est jamais enregistrée. Pendant la journée, cette empreinte garde aussi la dernière page ouverte et l'heure du dernier passage, pour savoir combien de personnes sont sur le site en ce moment ; c'est effacé avec elle. Si votre navigateur envoie le signal « ne pas me suivre », vos visites ne sont "
+          "effacée le lendemain, et n'est jamais enregistrée. Nous comptons aussi, de la même façon, les étapes franchies : la moitié de la page parcourue, une adresse saisie, le simulateur ouvert, le prix affiché. Pendant la journée, cette empreinte garde aussi la dernière page ouverte et l'heure du dernier passage, pour savoir combien de personnes sont sur le site en ce moment ; c'est effacé avec elle. Si votre navigateur envoie le signal « ne pas me suivre », vos visites ne sont "
           "pas comptées. Vous pouvez aussi vous y opposer ici : <button class=\"lien\" type=\"button\" data-mesure>Ne pas compter mes visites</button></p>")
 COOKIES_SANS = ("<p>Le site n'utilise pas de cookie publicitaire. Seuls des cookies techniques servent à garder "
                 "votre session ouverte quand vous vous connectez à votre espace : ils sont indispensables et ne demandent pas d'accord. "

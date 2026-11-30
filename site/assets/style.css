@@ -795,3 +795,14 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 .pieces.vig .piece img{aspect-ratio:720/509;object-fit:cover;display:block}
 @media (max-width:980px){.pieces.vig{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:560px){.pieces.vig{grid-template-columns:repeat(2,1fr)}}
+
+/* Haut de page projet avec question directe (data-hq) et bouton en tête du prix dans le simulateur */
+.hero-q{min-height:250px}
+.hero-q .hq-t{font-weight:600;font-size:18px;line-height:1.3;margin:0}
+.hero-q .hq-h{color:var(--muted);font-size:14px;margin:4px 0 0}
+.hero-q .choices{margin-top:14px;gap:8px}
+.hero-q .choice{padding:13px 16px;background:#fff}
+.hq-n{margin:10px 2px 0}
+.vgo{margin-top:12px;width:100%;box-sizing:border-box;justify-content:center}
+.vgo-n{margin:8px 0 0}
+@media (max-width:640px){.page-hero .hero-q{margin-top:16px;padding:16px}.page-hero .hero-q + .hq-n + .answer{margin-top:18px}}

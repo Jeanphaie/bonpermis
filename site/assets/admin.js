@@ -581,7 +581,7 @@
     const barres = v.serie.map(x => `<div class="vis-b" title="${jc(x.jour)} : ${x.visiteurs} visiteur${x.visiteurs > 1 ? 's' : ''}, ${x.vues} page${x.vues > 1 ? 's' : ''} vue${x.vues > 1 ? 's' : ''}${x.crees ? ', ' + x.crees + ' dossier' + (x.crees > 1 ? 's' : '') + ' créé' + (x.crees > 1 ? 's' : '') : ''}${x.payes ? ', ' + x.payes + ' payé' + (x.payes > 1 ? 's' : '') : ''}"><i style="height:${Math.round(x.visiteurs / max * 100)}%"></i>${x.payes ? '<u></u>' : ''}</div>`).join('');
     const tab = (titre, L, vide, total) => `<div class="carte"><h2 class="vis-h">${titre}</h2>${L.length ? `<table class="vis-t"><tbody>${L.map(x => `<tr><td>${esc(x.nom)}</td><td>${nb(x.n)}</td><td>${pct(x.n, total)}</td></tr>`).join('')}</tbody></table>` : `<p class="note" style="margin:0">${vide}</p>`}</div>`;
     const E = v.etapes || {};
-    const tunnel = [['Visiteurs', T.visiteurs], ['Simulateur ouvert', E.simu || 0], ['Prix affiché', E.prix || 0], ['Clic sur « Continuer »', E.continuer || 0], ['Dossier créé', T.crees], ['Acompte payé', T.payes]];
+    const tunnel = [['Visiteurs', T.visiteurs], ['Moitié de la page parcourue', E.defile || 0], ['Adresse commencée', E.adr || 0], ['Simulateur ouvert', E.simu || 0], ['Prix affiché', E.prix || 0], ['Clic sur « Créer mon dossier » ou « Continuer »', E.continuer || 0], ['Dossier créé', T.crees], ['Acompte payé', T.payes]];
     el.innerHTML = cadre(`<div class="rang ecart"><h1>Visites</h1><div class="rang">${[7, 30, 90].map(n => `<button class="btn petit ${n === visJours ? 'blue-btn' : 'ghost'}" type="button" data-vj="${n}">${n} jours</button>`).join('')}</div></div>
       <p class="note" style="margin:8px 0 16px">${v.premier ? `Comptage en place depuis le ${jc(v.premier).replace(/\.$/, '')}.` : 'Aucune visite comptée pour l\'instant : le comptage vient de démarrer.'} Sans cookie, totaux par jour. Un visiteur est compté une fois par jour. Ne sont pas comptés : l'équipe connectée à cet espace, les robots, les navigateurs qui demandent à ne pas être suivis.</p>
       <h2 class="vis-h" style="margin:4px 0 8px">En direct</h2>
@@ -598,7 +598,7 @@
         <div class="rang ecart note" style="margin-top:6px"><span>${jc(v.serie[0].jour)}</span><span>Le point bleu marque un jour avec un acompte payé. Passez la souris sur une barre pour le détail.</span><span>${jc(v.serie[v.serie.length - 1].jour)}</span></div></div>
       <div class="vis-2">
         <div class="carte"><h2 class="vis-h">Du visiteur au paiement</h2><table class="vis-t"><tbody>${tunnel.map(([t, n]) => `<tr><td>${t}</td><td>${nb(n)}</td><td>${pct(n, T.visiteurs)}</td></tr>`).join('')}</tbody></table>
-          <p class="note" style="margin:10px 0 0">Les trois lignes du simulateur comptent chaque visiteur une fois par jour. Les dossiers et les paiements viennent des dossiers eux-mêmes, codes gratuits exclus.</p></div>
+          <p class="note" style="margin:10px 0 0">Les lignes du parcours comptent chaque visiteur une fois par jour ; « moitié de la page » et « adresse commencée » sont comptées depuis le 30 novembre 2026. Les dossiers et les paiements viennent des dossiers eux-mêmes, codes gratuits exclus.</p></div>
         ${tab('D\'où viennent les visiteurs', v.sources, 'Rien pour l\'instant.', T.visiteurs)}
         ${tab('Pages d\'arrivée', v.entrees, 'Rien pour l\'instant.', T.visiteurs)}
         ${tab('Pages les plus vues', v.pages, 'Rien pour l\'instant.', T.vues)}

@@ -22,13 +22,15 @@
     body.querySelectorAll('[data-k]').forEach(b => b.addEventListener('click', () => open(b.dataset.k, null, true)));
     body.querySelector('.qtitle').focus();
   }
-  function open(p, opener, regul){
+  function open(p, opener, regul, pre){
     if (window.bpMesure) window.bpMesure('simu');
     if (p==='regul') return openRegul(opener);
     if (opener) lastFocus = opener;
     S = {p, a:{}, i:0, q:X.flow(P, p, {}), opt:{depot:false, express:false, visio:false, concept:false, d3:false, amenag:false, plus1:false, plus2:false}, regul:!!regul, stage:'a'};
     // L'adresse déjà donnée sur le site (accueil, page projet, plan de situation) est reprise : on ne la redemande pas.
     const l = window.BPLieu && window.BPLieu.lire(); if (l) { S.adresse = l.label; S.lieu = {lon: l.lon, lat: l.lat}; }
+    // Réponse déjà donnée dans le haut de la page (data-hq) : on saute l'adresse, demandée à la création du dossier.
+    if (pre) { Object.assign(S.a, pre); S.q = questions(); let i = 0; while (i < S.q.length && S.a[S.q[i].id] != null) i++; S.i = i; S.stage = i >= S.q.length ? 'v' : 'q'; }
     showPanel((regul?'Travaux déjà faits · ':'') + P[p].n, P[p].img);
     render();
   }
@@ -160,7 +162,9 @@
         : 'On vérifie que votre projet respecte les règles de votre commune, à l\'emplacement que vous avez choisi, et on trace tous les plans.';
       const KIND = {dp:['Déclaration de travaux','Une déclaration de travaux suffit.'], pc:['Permis de construire','Il vous faut un permis de construire.'], pd:['Permis de démolir','Il vous faudra peut-être un permis de démolir.'], svc:[v.title, v.h3]}[v.kind];
       body.innerHTML = `<div class="verdict"><span class="kind">${S.regul?'Travaux déjà faits · ':''}${KIND[0]}</span><h3>${KIND[1]}</h3><p class="qhelp">${S.opt.concept ? 'Vous recevez une première proposition sous 5 jours. Une fois validée, votre dossier est prêt en ' + delay + '.' : (v.kind==='svc'?'Prêt':'Votre dossier est prêt') + ' en ' + delay + ' après réception de vos photos.'}</p>
-        <p class="vprix"><b>${euro(total(v))} TTC</b><span>dont ${euro(acompte(v))} aujourd'hui</span></p>
+        <p class="vprix"><b>${euro(total(v))} TTC</b><span>dont ${euro(acompte(v))} d'acompte</span></p>
+        <button class="btn blue-btn vgo" type="button" data-next>Créer mon dossier</button>
+        <p class="small-note vgo-n">Gratuit et sans engagement : rien à payer maintenant. Le détail et les options sont juste en dessous.</p>
         <div class="need"><b>Ce qu'on vous demandera</b><small>Votre projet tel que vous l'avez, même en croquis à main levée. Après le paiement, depuis votre téléphone, avec un guide pas à pas.</small>
           <ul><li><i>Le projet</i>${ndP}</li><li><i>Les mesures</i>${nd[1]}</li><li><i>Les photos</i>${nd[2]}</li></ul>
           ${['agrandir','garage','toit','usage'].includes(c)?'<p>Vous n\'avez encore qu\'une idée, sans croquis ni devis ? La conception du projet se fait sur devis : appelez-nous.</p>':''}
@@ -194,7 +198,7 @@
         else S.opt[o] = cb.checked;
         renderVerdict();
       }));
-      body.querySelector('[data-next]').addEventListener('click', () => { if (window.bpMesure) window.bpMesure('continuer'); S.stage='c'; S.call=false; render(); });
+      body.querySelectorAll('[data-next]').forEach(b => b.addEventListener('click', () => { if (window.bpMesure) window.bpMesure('continuer'); S.stage='c'; S.call=false; render(); }));
       body.querySelector('[data-save]').addEventListener('click', async e => {
         const b = e.currentTarget, out = body.querySelector('[data-saved]'), proj = {p:S.p, a:S.a, regul:S.regul, opt:S.opt, adresse:S.adresse || '', lieu:S.lieu || null};
         b.disabled = true;
@@ -385,6 +389,12 @@
     const t = e.target.closest('[data-p]'); if (t && !e.metaKey && !e.ctrlKey && !e.shiftKey) { e.preventDefault(); open(t.dataset.p, t); return; }
     const s = e.target.closest('.js-start');
     if (s) { const a = document.getElementById('projets'); if (!a) return; e.preventDefault(); a.scrollIntoView({behavior:'smooth', block:'start'}); setTimeout(() => { const f = a.querySelector('.tile'); if (f) f.focus({preventScroll:true}); }, 400); }
+  });
+  // Haut d'une page projet (data-hq) : la première question du simulateur est posée sur la page ; un clic ouvre la suite avec la réponse déjà donnée.
+  document.querySelectorAll('[data-hq]').forEach(el => {
+    const p = el.dataset.hq, q = P[p] && X.flow(P, p, {})[0]; if (!q) return;
+    el.innerHTML = `<p class="hq-t">${el.dataset.titre || q.t}</p><p class="hq-h">${q.h}</p><div class="choices">${q.c.map(([v, l]) => `<button class="choice" type="button" data-hv="${v}">${l}<span aria-hidden="true">→</span></button>`).join('')}</div>`;
+    el.querySelectorAll('[data-hv]').forEach(b => b.addEventListener('click', () => open(p, b, false, {[q.id]: b.dataset.hv})));
   });
   // Adresse choisie dans le haut d'une page projet : le parcours s'ouvre sur ce terrain.
   document.addEventListener('bp-lieu', () => { const p = document.body.dataset.page; if (P[p] || p === 'regul') open(p, document.querySelector('.adr input')); });
