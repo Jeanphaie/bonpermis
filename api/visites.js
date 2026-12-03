@@ -88,13 +88,15 @@ async function signal(req, res) {
   if (d.e) { // étape du simulateur : comptée une fois par visiteur et par jour
     if (!ETAPES.includes(d.e) || !v) return fin();
     v.e = v.e || [];
-    if (!v.e.includes(d.e)) { v.e.push(d.e); plus(j.etapes, d.e); sale = true; }
+    if (!v.e.includes(d.e)) { v.e.push(d.e); plus(j.etapes, d.e); sale = true;
+      // Même étape, rangée par page d'arrivée du visiteur (depuis le 3 décembre 2026) : sert à comparer les pages entre elles.
+      if (v.en) { j.parEntree = j.parEntree || {}; plus(j.parEntree[v.en] = j.parEntree[v.en] || {}, d.e); } }
     return fin();
   }
   const p = page(d.p); if (!p) return fin();
   if (!v) {
     if (Object.keys(j.vus).length >= 50000) return fin();
-    v = j.vus[e] = {n: 0};
+    v = j.vus[e] = {n: 0, en: p};
     j.visiteurs++; if (/Mobi|Android|iPhone/i.test(ua)) j.mobile++;
     v.s = source(d, hote);
     plus(j.entrees, p); plus(j.sources, v.s);
@@ -151,7 +153,16 @@ function lecture(req, res, url) {
     return l;
   });
   const tri = (o, max) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, max).map(([nom, n]) => ({nom, n}));
-  repondre(res, 200, {jours: n, premier, serie, total: T, pages: tri(cumul.pages, 25), entrees: tri(cumul.entrees, 15), sources: tri(cumul.sources, 15), campagnes: tri(cumul.campagnes, 15), etapes: cumul.etapes});
+  // Étapes par page d'arrivée : seuls les jours où ce détail existe comptent, visiteurs compris, pour que les taux soient justes.
+  const pe = {}; let peDepuis = null;
+  for (const jour of jours) {
+    const d = B.lire(DOSSIER, jour + '.json') || {}; if (!d.parEntree) continue;
+    if (!peDepuis) peDepuis = jour;
+    for (const [pg, nb] of Object.entries(d.entrees || {})) (pe[pg] = pe[pg] || {n: 0}).n += nb;
+    for (const [pg, et] of Object.entries(d.parEntree)) { const l = pe[pg] = pe[pg] || {n: 0}; for (const [k, nb] of Object.entries(et)) l[k] = (l[k] || 0) + nb; }
+  }
+  const parEntree = Object.entries(pe).sort((a, b) => b[1].n - a[1].n).slice(0, 15).map(([nom, l]) => ({nom, ...l}));
+  repondre(res, 200, {jours: n, premier, serie, total: T, parEntree, parEntreeDepuis: peDepuis, pages: tri(cumul.pages, 25), entrees: tri(cumul.entrees, 15), sources: tri(cumul.sources, 15), campagnes: tri(cumul.campagnes, 15), etapes: cumul.etapes});
 }
 
 // ---------- en direct ----------

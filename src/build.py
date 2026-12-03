@@ -624,15 +624,15 @@ PS_FAQ = [
 ]
 
 
-def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=None, scripts_sup=''):
+def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=None, scripts_sup='', fil=None, serre=False):
     base = '../'
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Le Bon Permis", "item": DOMAINE + "/"},
-        {"@type": "ListItem", "position": 2, "name": h1, "item": DOMAINE + "/" + chemin}]}] + (ld_sup or [])
+        {"@type": "ListItem", "position": 2, "name": fil or h1, "item": DOMAINE + "/" + chemin}]}] + (ld_sup or [])
     corps = f"""<main id="top">
-<section class="page-hero">
+<section class="page-hero{' serre' if serre else ''}">
   <div class="wrap narrow">
-    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>{e(h1)}</span></nav>
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>{e(fil or h1)}</span></nav>
     <h1>{e(h1)}</h1>
     <p class="answer">{e(chapo)}</p>
   </div>
@@ -646,8 +646,8 @@ def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=Non
 
 def page_projets():
     sections = f'''<section class="page-sec chooser" style="padding-top:0">
-  <div class="wrap"><div class="facts" style="margin:0 0 28px"><span><b>Dès 149 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 249 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div>
-  <div id="groups">{tuiles_accueil('../')}</div></div>
+  <div class="wrap"><div id="groups">{tuiles_accueil('../')}</div>
+  <div class="facts" style="margin:28px 0 0"><span><b>Dès 149 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 249 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
 </section>
 <section class="page-sec alt">
   <div class="wrap narrow">
@@ -656,7 +656,9 @@ def page_projets():
 </section>'''
     return _page_simple('projets/', 'Tous les projets : déclaration ou permis ? | Le Bon Permis',
                         "Abri, piscine, extension, véranda, clôture, toiture, maison neuve, travaux déjà faits : choisissez votre projet et voyez la démarche, le prix et le délai.",
-                        'Quel est votre projet ?', "Choisissez votre projet. Vous voyez la démarche, le prix et ce qu'il faut nous envoyer.", sections)
+                        'Votre dossier de travaux, fait pour vous',
+                        "Déclaration préalable dès 149 €, permis de construire dès 249 €. Un croquis suffit : on trace les plans et on remplit le formulaire. Choisissez votre projet pour voir votre prix.",
+                        sections, fil='Projets', serre=True)
 
 
 def page_comment():

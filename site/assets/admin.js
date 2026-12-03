@@ -599,6 +599,8 @@
       <div class="vis-2">
         <div class="carte"><h2 class="vis-h">Du visiteur au paiement</h2><table class="vis-t"><tbody>${tunnel.map(([t, n]) => `<tr><td>${t}</td><td>${nb(n)}</td><td>${pct(n, T.visiteurs)}</td></tr>`).join('')}</tbody></table>
           <p class="note" style="margin:10px 0 0">Les lignes du parcours comptent chaque visiteur une fois par jour ; « moitié de la page » et « adresse commencée » sont comptées depuis le 30 novembre 2026. Les dossiers et les paiements viennent des dossiers eux-mêmes, codes gratuits exclus.</p></div>
+        <div class="carte"><h2 class="vis-h">Parcours par page d'arrivée</h2>${(v.parEntree || []).length ? `<div style="overflow-x:auto"><table class="vis-t vis-pe"><thead><tr><th>Page</th><th>Visiteurs</th><th>Simulateur</th><th>Prix vu</th><th>Créer mon dossier</th></tr></thead><tbody>${v.parEntree.map(x => `<tr><td>${esc(x.nom)}</td><td>${nb(x.n)}</td><td>${nb(x.simu || 0)} · ${pct(x.simu || 0, x.n)}</td><td>${nb(x.prix || 0)}</td><td>${nb(x.continuer || 0)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note" style="margin:0">Pas encore de données.</p>'}
+          <p class="note" style="margin:10px 0 0">Compté depuis le ${v.parEntreeDepuis ? jc(v.parEntreeDepuis).replace(/\.$/, '') : '3 déc.'} seulement. Chaque visiteur est rangé sous la première page qu'il a ouverte ce jour-là.</p></div>
         ${tab('D\'où viennent les visiteurs', v.sources, 'Rien pour l\'instant.', T.visiteurs)}
         ${tab('Pages d\'arrivée', v.entrees, 'Rien pour l\'instant.', T.visiteurs)}
         ${tab('Pages les plus vues', v.pages, 'Rien pour l\'instant.', T.vues)}
