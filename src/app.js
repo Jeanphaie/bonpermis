@@ -3,6 +3,8 @@
   const X = window.PRIX;
   const API = '/api';
   const BASE = document.documentElement.dataset.base || '';
+  // Offre de lancement : rien à payer avant l'aperçu des plans (réglage OFFRE_LANCEMENT de build.py).
+  const OFFRE = document.documentElement.dataset.offre === '1';
   const PH = '<span class="ph"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 54V30L30 14l20 16v24z" fill="none" stroke="#9A968F" stroke-width="1.6"/><path d="M36 54V38h14v16" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 2.5"/><path d="M4 54h56" stroke="#9A968F" stroke-width="1.6"/></svg></span>';
 
   const ov = document.getElementById('overlay'), body = document.getElementById('panelBody'), bar = document.getElementById('barFill');
@@ -162,10 +164,11 @@
         : 'On vérifie que votre projet respecte les règles de votre commune, à l\'emplacement que vous avez choisi, et on trace tous les plans.';
       const KIND = {dp:['Déclaration de travaux','Une déclaration de travaux suffit.'], pc:['Permis de construire','Il vous faut un permis de construire.'], pd:['Permis de démolir','Il vous faudra peut-être un permis de démolir.'], svc:[v.title, v.h3]}[v.kind];
       body.innerHTML = `<div class="verdict"><span class="kind">${S.regul?'Travaux déjà faits · ':''}${KIND[0]}</span><h3>${KIND[1]}</h3><p class="qhelp">${S.opt.concept ? 'Vous recevez une première proposition sous 5 jours. Une fois validée, votre dossier est prêt en ' + delay + '.' : (v.kind==='svc'?'Prêt':'Votre dossier est prêt') + ' en ' + delay + ' après réception de vos photos.'}</p>
-        <p class="vprix"><b>${euro(total(v))} TTC</b><span>dont ${euro(acompte(v))} d'acompte</span></p>
+        <p class="vprix"><b>${euro(total(v))} TTC</b><span>${OFFRE ? 'à régler après avoir vu vos plans' : 'dont ' + euro(acompte(v)) + ' d\'acompte'}</span></p>
+        ${OFFRE ? '<p class="voffre"><b>Offre de lancement</b> Vous ne payez qu\'après avoir vu l\'aperçu de vos plans.</p>' : ''}
         <button class="btn blue-btn vgo" type="button" data-next>Créer mon dossier</button>
         <p class="small-note vgo-n">Gratuit et sans engagement : rien à payer maintenant. Le détail et les options sont juste en dessous.</p>
-        <div class="need"><b>Ce qu'on vous demandera</b><small>Votre projet tel que vous l'avez, même en croquis à main levée. Après le paiement, depuis votre téléphone, avec un guide pas à pas.</small>
+        <div class="need"><b>Ce qu'on vous demandera</b><small>Votre projet tel que vous l'avez, même en croquis à main levée. ${OFFRE ? 'Une fois le dossier créé' : 'Après le paiement'}, depuis votre téléphone, avec un guide pas à pas.</small>
           <ul><li><i>Le projet</i>${ndP}</li><li><i>Les mesures</i>${nd[1]}</li><li><i>Les photos</i>${nd[2]}</li></ul>
           ${['agrandir','garage','toit','usage'].includes(c)?'<p>Vous n\'avez encore qu\'une idée, sans croquis ni devis ? La conception du projet se fait sur devis : appelez-nous.</p>':''}
         </div>
@@ -185,8 +188,9 @@
         </div>
         ${S.opt.plus1||S.opt.plus2?`<p class="small-note">Plusieurs projets dans un même dossier : si la mairie bloque l'un d'eux, tout le dossier attend. Si on voit ce risque en lisant le règlement de votre mairie, on vous propose de les séparer avant de commencer.</p>`:''}
         <div class="total"><span>Total TTC</span><b>${euro(total(v))}</b></div>
-        <div class="lines acompte-l"><div><span>Aujourd'hui, acompte de 30 %</span><span>${euro(acompte(v))}</span></div><div><span>Quand le dossier est prêt, le solde</span><span>${euro(Math.round((total(v) - acompte(v)) * 100) / 100)}</span></div></div>
-        <p class="small-note">Avant le solde, vous voyez un aperçu de vos plans en basse qualité, avec un filigrane. Vous les relisez nets après le paiement, et les corrections sont comprises.</p>
+        ${OFFRE ? `<div class="lines acompte-l"><div><span>Aujourd'hui</span><span>0 €</span></div><div><span>Quand le dossier est prêt, après l'aperçu</span><span>${euro(total(v))}</span></div></div>
+        <p class="small-note">Offre de lancement : nous préparons vos plans dès que vos pièces sont toutes là. Vous en voyez un aperçu en basse qualité, avec un filigrane. Vous payez seulement à ce moment-là pour recevoir le dossier complet, que vous relisez ensuite : les corrections sont comprises.</p>` : `<div class="lines acompte-l"><div><span>Aujourd'hui, acompte de 30 %</span><span>${euro(acompte(v))}</span></div><div><span>Quand le dossier est prêt, le solde</span><span>${euro(Math.round((total(v) - acompte(v)) * 100) / 100)}</span></div></div>
+        <p class="small-note">Avant le solde, vous voyez un aperçu de vos plans en basse qualité, avec un filigrane. Vous les relisez nets après le paiement, et les corrections sont comprises.</p>`}
         <p class="small-note">Compris : la vérification des règles de votre mairie, tous les plans et pièces du dossier, le formulaire rempli, la relecture. Si la mairie refuse à cause de nous, on corrige sans frais.</p>
         </div><button class="btn blue-btn" type="button" data-next>Continuer</button>
         <button class="btn ghost" type="button" data-save style="margin-top:10px">Enregistrer dans mon espace</button><p class="small-note" data-saved aria-live="polite"></p>${back}`;
@@ -288,7 +292,7 @@
 
   function renderCheckout(){
     const v = S.v, call = S.call;
-    body.innerHTML = `<div class="qtitle" tabindex="-1">${call?'Comment vous joindre ?':'Créez votre dossier'}</div><p class="qhelp">${call?'On vous rappelle dans la journée, ou le lendemain matin au plus tard.':'Gratuit et sans engagement. Vous voyez tout de suite les pièces à fournir et vous pouvez commencer à les envoyer. L\'acompte de '+euro(acompte(v))+' (30 %) se règle quand vous validez le dossier.'}</p>
+    body.innerHTML = `<div class="qtitle" tabindex="-1">${call?'Comment vous joindre ?':'Créez votre dossier'}</div><p class="qhelp">${call?'On vous rappelle dans la journée, ou le lendemain matin au plus tard.':(OFFRE ? 'Offre de lancement : rien à payer maintenant. Vous voyez tout de suite les pièces à fournir. Vous réglez '+euro(total(v))+' seulement quand vos plans sont prêts, après en avoir vu l\'aperçu.' : 'Gratuit et sans engagement. Vous voyez tout de suite les pièces à fournir et vous pouvez commencer à les envoyer. L\'acompte de '+euro(acompte(v))+' (30 %) se règle quand vous validez le dossier.')}</p>
       <form id="co" novalidate>
         <div class="field adr-wrap"><label for="co-adr"><span>L'adresse des travaux${call?' (facultatif)':''}</span></label>
           <input id="co-adr" name="adr" autocomplete="off" placeholder="Tapez le début : 12 rue des Lilas, Saint-Herblain" ${call?'':'required'} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="co-sug">
@@ -299,7 +303,7 @@
         ${call?'':`<div class="co-code" data-code hidden><label class="field"><span data-code-lab>Code reçu par e-mail</span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000000"></label><button type="button" class="more-btn" data-code-renvoi>Renvoyer le code</button></div>`}
         <p class="form-err" role="alert" hidden></p>
         <button class="btn blue-btn" type="submit">${call?'Me faire rappeler':'Créer mon dossier'}</button>
-        ${call?'':'<div class="reassure"><svg width="14" height="14" viewBox="0 0 14 14"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor"/><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" fill="none" stroke="currentColor"/></svg>Rien à payer maintenant · acompte réglé plus tard, par Stripe</div><p class="small-note">En créant votre dossier, vous acceptez nos <a href="'+BASE+'cgv/" target="_blank" rel="noopener">conditions de vente</a> et notre <a href="'+BASE+'confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>.</p>'}
+        ${call?'':'<div class="reassure"><svg width="14" height="14" viewBox="0 0 14 14"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor"/><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" fill="none" stroke="currentColor"/></svg>'+(OFFRE ? 'Rien à payer maintenant · paiement après l\'aperçu de vos plans, par Stripe' : 'Rien à payer maintenant · acompte réglé plus tard, par Stripe')+'</div><p class="small-note">En créant votre dossier, vous acceptez nos <a href="'+BASE+'cgv/" target="_blank" rel="noopener">conditions de vente</a> et notre <a href="'+BASE+'confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>.</p>'}
       </form><button class="back" type="button" data-back>← Retour</button>`;
     // Adresse : suggestions de la Base Adresse Nationale, puis lecture du terrain (parcelle, PLU, secteur protégé).
     const fo = body.querySelector('#co'), adr = fo.adr, sug = body.querySelector('[data-sug]'), info = body.querySelector('[data-terrain]');

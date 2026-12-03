@@ -271,8 +271,9 @@
         <p class="note">${s.adresse ? esc(s.adresse) + ' · ' : ''}enregistré le ${date(s.date)}</p>
         <div class="prix">${s.lignes.map(l => `<span class="gris">${esc(l.label)}</span><span class="gris">${euro(l.prix)}</span>`).join('')}
           <span class="tot">Prix du dossier</span><span class="tot">${euro(s.total)}</span>
-          <span>Acompte à la commande (30 %)</span><span>${euro(s.acompte)}</span>
-          <span class="gris">Solde, après l'aperçu des plans</span><span class="gris">${euro(Math.round((s.total - s.acompte) * 100) / 100)}</span></div>
+          ${document.documentElement.dataset.offre === '1' ? `<span>Aujourd'hui (offre de lancement)</span><span>0 €</span>
+          <span class="gris">À régler après l'aperçu de vos plans</span><span class="gris">${euro(s.total)}</span></div>` : `<span>Acompte à la commande (30 %)</span><span>${euro(s.acompte)}</span>
+          <span class="gris">Solde, après l'aperçu des plans</span><span class="gris">${euro(Math.round((s.total - s.acompte) * 100) / 100)}</span></div>`}
         ${s.adresse ? '' : '<label class="field"><span>Adresse des travaux</span><input name="adr" autocomplete="street-address" placeholder="12 rue des Lilas, 44800 Saint-Herblain"></label>'}
         <p class="form-err" role="alert" hidden></p>
         <div class="rang" style="margin-top:12px"><button class="btn blue-btn" type="button" data-cmd>Créer mon dossier (sans payer)</button><button class="lien" type="button" data-del>Supprimer</button></div>

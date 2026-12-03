@@ -51,18 +51,20 @@ function bord(req, res, url) {
   for (const c of cmds) {
     const a = c.paiements && c.paiements.acompte, pc = dans(c.date);
     if (pc >= 0) K[1 - pc].crees++;
-    if (a && !a.gratuit) {
-      const p = dans(a.date);
+    // Une vente compte quand le client paie : à l'acompte, ou au paiement après aperçu pour l'offre de lancement.
+    const vente = a && !a.gratuit ? (a.offre ? (c.paiements.solde || null) : a) : null;
+    if (vente) {
+      const p = dans(vente.date);
       if (p >= 0) { K[1 - p].commandes++; K[1 - p].valeur += c.total || 0; }
       if (p === 1) {
-        parJour[jourParis(a.date)].commandes++;
+        parJour[jourParis(vente.date)].commandes++;
         const o = parProjet[c.nom] = parProjet[c.nom] || {nom: c.nom, n: 0, total: 0}; o.n++; o.total += c.total || 0;
         const s = parSource[c.origine || 'Inconnue'] = parSource[c.origine || 'Inconnue'] || {nom: c.origine || 'Inconnue', n: 0, total: 0}; s.n++; s.total += c.total || 0;
       }
     }
     if (c.promo && a && dans(a.date) === 1) { const o = parCode[c.promo] = parCode[c.promo] || {nom: c.promo, n: 0, total: 0}; o.n++; o.total += c.total || 0; }
     if (c.archive) continue;
-    if (a && !(c.paiements && c.paiements.solde) && c.solde > 0) { aEncaisser += c.solde; nbAEncaisser++; }
+    if (a && !(c.paiements && c.paiements.solde) && c.solde > 0 && !(a.offre && c.statut === 'elements')) { aEncaisser += c.solde; nbAEncaisser++; }
     if (c.statut === 'brouillon') abandons.push({ref: c.ref, client: nomDe(c) || c.email, nom: c.nom, total: c.total, date: c.date, relances: (c.relances && c.relances.n) || 0});
     if (['verification'].includes(c.statut)) F.verifier++;
     if (c.statut === 'corrections') F.corrections++;

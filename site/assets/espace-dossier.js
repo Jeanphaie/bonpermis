@@ -13,6 +13,9 @@
     return {ok: r.ok, s: r.status, j: await r.json().catch(() => ({}))};
   };
   let d, livrSel = null, envois = 0;
+  // Offre de lancement : OFFRE = réglage du site ; off() = ce dossier a été validé sans acompte, le prix entier se règle à l'aperçu.
+  const OFFRE = document.documentElement.dataset.offre === '1';
+  const off = () => !!(d && d.paiements.acompte && d.paiements.acompte.offre);
 
   async function charger() {
     const r = await api('GET', '/espace/dossier?ref=' + R).catch(() => null);
@@ -20,6 +23,8 @@
     if (r.s === 401) { location.replace('/espace/?suite=' + encodeURIComponent(location.pathname + location.search)); return; }
     if (!r.ok) { el.innerHTML = `<h1>Mon dossier</h1><p class="answer">${esc(r.j.erreur || 'Dossier introuvable.')}</p><p><a href="/espace/">Retour à mon espace</a></p>`; return; }
     d = r.j; afficher();
+    // Offre de lancement : la vente est signalée à Google Ads au paiement après aperçu (une seule fois, si le visiteur a accepté la mesure).
+    if (q.get('paye') && q.get('paye') !== 'acompte' && off() && d.paiements.solde && d.total > 0 && window.lbpAchat) { try { if (!sessionStorage.getItem('lbp-achat-' + d.ref)) { sessionStorage.setItem('lbp-achat-' + d.ref, '1'); window.lbpAchat(d.total, d.ref); } } catch (e) {} }
     // Retour du paiement : la confirmation de Stripe peut arriver quelques secondes après.
     if (q.get('paye') === 'acompte' && d.statut === 'brouillon' && attente++ < 15) setTimeout(charger, 2000);
   }
@@ -29,11 +34,11 @@
     const pos = d.telechargeable ? 5 : ({brouillon: 0, elements: 1, verification: 2, preparation: 3, apercu: 3, corrections: 3, livre: 5}[d.statut] ?? 1);
     const delai = d.delai === 1 ? '24 h ouvrées' : d.delai === 2 ? '48 h ouvrées' : `${d.delai} jours ouvrés`;
     const L = [
-      d.paiements.acompte ? [d.total > 0 ? 'Acompte payé' : 'Dossier validé', new Date(d.paiements.acompte.date).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'})] : ['Validation', `Acompte de ${euro(acompteAff())} à régler`],
+      d.paiements.acompte ? [off() ? 'Dossier créé' : d.total > 0 ? 'Acompte payé' : 'Dossier validé', new Date(d.paiements.acompte.date).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'})] : ['Validation', OFFRE ? 'Rien à payer maintenant' : `Acompte de ${euro(acompteAff())} à régler`],
       ['Vos pièces', pos <= 1 ? `${pos === 1 ? 'En cours · ' : ''}${d.recues.n} sur ${d.recues.sur}` : `${d.recues.n} sur ${d.recues.sur} reçues`],
       ['Vérification', pos === 2 ? 'En cours, sous 24 h ouvrées' : 'sous 24 h ouvrées'],
       ['Aperçu des plans', d.statut === 'preparation' && d.echeance ? 'Au plus tard le ' + jour(d.echeance) : d.statut === 'apercu' ? 'Prêt, à recevoir' : d.statut === 'corrections' ? 'Corrections en cours' : delai],
-      ['Dossier prêt', d.paiements.solde ? 'Téléchargeable' : d.paiements.acompte && !(d.total > 0) ? 'après validation des plans' : 'après le solde']
+      ['Dossier prêt', d.paiements.solde ? 'Téléchargeable' : d.paiements.acompte && !(d.total > 0) ? 'après validation des plans' : off() ? 'après le paiement' : 'après le solde']
     ];
     return `<ol class="dz-etapes" aria-label="Avancement du dossier">${L.map((x, k) => {
       const c = k < pos ? 'fait' : k === pos ? 'encours' : '';
@@ -213,7 +218,7 @@
     const S = lesEtapes();
     if (ouv == null || ouv >= S.length) ouvrirDefaut(S);
     return `${frise(S)}${carteEtape(S)}
-      <p class="dz-ensuite"><b>Ensuite, de notre côté</b> : vérification sous 24 h ouvrées · aperçu des plans en basse qualité · ${d.paiements.acompte && !(d.total > 0) ? 'plans nets dès que vous validez' : 'plans nets après le solde, que vous relisez ensuite'}. Tout est enregistré au fur et à mesure : vous pouvez arrêter et revenir plus tard.</p>`;
+      <p class="dz-ensuite"><b>Ensuite, de notre côté</b> : vérification sous 24 h ouvrées · aperçu des plans en basse qualité · ${d.paiements.acompte && !(d.total > 0) ? 'plans nets dès que vous validez' : off() ? 'vous payez seulement après avoir vu cet aperçu, puis vous recevez vos plans nets et vous les relisez' : 'plans nets après le solde, que vous relisez ensuite'}. Tout est enregistré au fur et à mesure : vous pouvez arrêter et revenir plus tard.</p>`;
   }
   function brancherGuide() {
     const S = lesEtapes(), aller = () => { afficher(); const f = el.querySelector('.dz-frise'); if (f && f.getBoundingClientRect().top < 0) f.scrollIntoView({block: 'start'}); };
@@ -250,12 +255,12 @@
       : l.pages ? Array.from({length: l.pages}, (_, k) => `<img class="page-ap" src="/api/espace/voir?ref=${R}&l=${l.id}&n=${k + 1}" alt="${esc(l.code)}, aperçu de la page ${k + 1}" loading="lazy">`).join('')
       : '<div class="sans-ap">Aperçu indisponible pour cette pièce. Elle vous est remise avec le dossier complet.</div>';
     return `<section class="dz-carte" id="plans"><h2 class="dz-h2">Votre dossier est prêt</h2>
-        <p style="margin:0 0 12px">${d.livrables.length} pièce${d.livrables.length > 1 ? 's' : ''} préparée${d.livrables.length > 1 ? 's' : ''}. ${d.solde > 0 ? 'Réglez le solde' : 'Validez'} pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.</p>
-        <p class="ap-avis"><b>Cet aperçu est volontairement en basse qualité, avec un filigrane.</b> Il montre que votre dossier est fait : les cotes et les petits textes ne s'y lisent pas, c'est normal. Vos plans nets arrivent dès ${d.solde > 0 ? 'le solde réglé' : 'votre validation'}, et vous les relisez à ce moment-là.</p>
+        <p style="margin:0 0 12px">${d.livrables.length} pièce${d.livrables.length > 1 ? 's' : ''} préparée${d.livrables.length > 1 ? 's' : ''}. ${d.solde > 0 ? (off() ? 'Réglez ' + euro(d.solde) : 'Réglez le solde') : 'Validez'} pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.</p>
+        <p class="ap-avis"><b>Cet aperçu est volontairement en basse qualité, avec un filigrane.</b> Il montre que votre dossier est fait : les cotes et les petits textes ne s'y lisent pas, c'est normal. Vos plans nets arrivent dès ${d.solde > 0 ? (off() ? 'le paiement reçu' : 'le solde réglé') : 'votre validation'}, et vous les relisez à ce moment-là.</p>
         <div class="livr-tabs" role="group" aria-label="Pièces du dossier">${d.livrables.map(x => `<button type="button" data-l="${x.id}" aria-pressed="${x.id === l.id}">${esc(x.code)}</button>`).join('')}</div>
           <p style="margin:12px 0 0"><b>${esc(l.code)}</b> ${esc(l.nom)}${l.pages ? ` <span class="note">· ${l.pages} page${l.pages > 1 ? 's' : ''}</span>` : ''}</p>${pages}
           ${d.statut === 'corrections' ? '<p class="ok-msg" style="margin-top:14px">Corrections demandées : nous revenons vers vous avec une nouvelle version.</p>' : `
-          <div class="rang" style="margin-top:16px"><button class="btn blue-btn" type="button" data-valider>${d.solde > 0 ? 'Recevoir mon dossier : payer le solde de ' + euro(d.solde) : 'Recevoir mon dossier'}</button></div>
+          <div class="rang" style="margin-top:16px"><button class="btn blue-btn" type="button" data-valider>${d.solde > 0 ? 'Recevoir mon dossier : payer ' + (off() ? '' : 'le solde de ') + euro(d.solde) : 'Recevoir mon dossier'}</button></div>
           <p class="note">Vous relisez ensuite vos plans en pleine qualité. Si quelque chose ne va pas, on corrige : c'est compris dans le prix, jusqu'au dépôt en mairie. <button class="lien" type="button" data-corr>Signaler un problème dès maintenant</button></p>`}
       </section>`;
   }
@@ -281,9 +286,9 @@
       <p class="dz-choix"><b>${esc(d.nom)}</b>${kind ? `<span>${kind}</span>` : ''}</p>
       <div class="prix">${L.map(([lab, px]) => `<span class="gris">${esc(lab)}</span><span class="gris">${euro(px)}</span>`).join('')}
         ${promoOk ? `<span class="gris">Code promo</span><span class="gris">- ${euro(d.total - promoOk.total)}</span>` : ''}<span class="tot">Total</span><span class="tot">${euro(promoOk ? promoOk.total : d.total)}</span>
-        ${!d.paiements.acompte ? `<span>Acompte, à la validation</span><span>${euro(acompteAff())}</span>` : ''}
-        ${d.paiements.acompte ? `<span class="vert">Acompte payé le ${new Date(d.paiements.acompte.date).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'})}</span><span class="vert">${euro(d.paiements.acompte.montant)}</span>` : ''}
-        ${d.paiements.solde ? (d.paiements.solde.montant ? `<span class="vert">Solde payé le ${new Date(d.paiements.solde.date).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'})}</span><span class="vert">${euro(d.paiements.solde.montant)}</span>` : '') : `<span class="gris">Solde, après l'aperçu</span><span class="gris">${euro(promoOk ? promoOk.solde : d.solde)}</span>`}
+        ${!d.paiements.acompte ? (OFFRE ? `<span>Aujourd'hui (offre de lancement)</span><span>0 €</span>` : `<span>Acompte, à la validation</span><span>${euro(acompteAff())}</span>`) : ''}
+        ${d.paiements.acompte ? (off() ? `<span class="vert">Aujourd'hui (offre de lancement)</span><span class="vert">0 €</span>` : `<span class="vert">Acompte payé le ${new Date(d.paiements.acompte.date).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'})}</span><span class="vert">${euro(d.paiements.acompte.montant)}</span>`) : ''}
+        ${d.paiements.solde ? (d.paiements.solde.montant ? `<span class="vert">${off() ? 'Payé le' : 'Solde payé le'} ${new Date(d.paiements.solde.date).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'})}</span><span class="vert">${euro(d.paiements.solde.montant)}</span>` : '') : `<span class="gris">${off() || (OFFRE && !d.paiements.acompte) ? 'À régler après l\'aperçu de vos plans' : 'Solde, après l\'aperçu'}</span><span class="gris">${euro(promoOk ? promoOk.solde : d.solde)}</span>`}
       </div><p class="note">Options : ${esc(d.options || 'aucune').replace('plus1', 'un projet en plus').replace('plus2', 'deux projets en plus').replace(/,/g, ', ')}. Les reçus de paiement vous sont envoyés par e-mail.</p></section>`;
   }
 
@@ -296,7 +301,7 @@
     return `<section class="dz-valider" id="valider">
       <div class="dz-valider-t">
         <h2>Validez votre dossier pour qu'on commence</h2>
-        ${promoOk && total === 0 ? `<p>Avec votre code <b>${esc(promoOk.code)}</b>, ce dossier est <b>gratuit</b> : rien à payer, ni maintenant ni plus tard.${d.recues.n < d.recues.sur ? ' Vous pouvez envoyer vos pièces avant ou après.' : ''}</p>` : `<p>Acompte de <b>${euro(acompteAff())}</b>${Math.abs(acompteAff() - total * 0.3) < 0.01 ? ', soit 30 % du prix de ' + euro(total) : ' sur un prix de ' + euro(total)}. Le solde de ${euro(solde)} se règle quand votre dossier est prêt. Vous le relisez ensuite, et on corrige si besoin.${d.recues.n < d.recues.sur ? ' Vous pouvez envoyer vos pièces avant ou après : rien n\'est perdu.' : ''}</p>`}
+        ${promoOk && total === 0 ? `<p>Avec votre code <b>${esc(promoOk.code)}</b>, ce dossier est <b>gratuit</b> : rien à payer, ni maintenant ni plus tard.${d.recues.n < d.recues.sur ? ' Vous pouvez envoyer vos pièces avant ou après.' : ''}</p>` : OFFRE ? `<p><b>Offre de lancement</b> : rien à payer maintenant. Vous réglez ${euro(total)} seulement après avoir vu l'aperçu de vos plans. Vous relisez ensuite le dossier complet, et on corrige si besoin.${d.recues.n < d.recues.sur ? ' Nous commençons dès que toutes vos pièces sont là.' : ''}</p>` : `<p>Acompte de <b>${euro(acompteAff())}</b>${Math.abs(acompteAff() - total * 0.3) < 0.01 ? ', soit 30 % du prix de ' + euro(total) : ' sur un prix de ' + euro(total)}. Le solde de ${euro(solde)} se règle quand votre dossier est prêt. Vous le relisez ensuite, et on corrige si besoin.${d.recues.n < d.recues.sur ? ' Vous pouvez envoyer vos pièces avant ou après : rien n\'est perdu.' : ''}</p>`}
         <ul class="dz-garanties">
           ${promoOk && total === 0 ? '' : '<li>Paiement sécurisé par Stripe : carte, Apple Pay, Google Pay, PayPal</li>'}
           <li>Corrections des plans comprises jusqu'au dépôt</li>
@@ -304,8 +309,8 @@
         </ul>
       </div>
       <div class="dz-valider-a">
-        <button class="btn blue-btn dz-payer" type="button" data-payer>${promoOk && total === 0 ? 'Valider mon dossier, gratuit' : 'Valider et payer ' + euro(acompteAff()).replace(' ', '\u00a0')}</button>
-        ${promoOk && total === 0 ? '<p class="note">En validant, vous acceptez nos <a href="/cgv/" target="_blank" rel="noopener">conditions générales de vente</a> et vous demandez que votre dossier soit commencé tout de suite.</p>' : ''}
+        <button class="btn blue-btn dz-payer" type="button" data-payer>${promoOk && total === 0 ? 'Valider mon dossier, gratuit' : OFFRE ? 'Valider mon dossier, rien à payer maintenant' : 'Valider et payer ' + euro(acompteAff()).replace(' ', '\u00a0')}</button>
+        ${(promoOk && total === 0) || OFFRE ? '<p class="note">En validant, vous acceptez nos <a href="/cgv/" target="_blank" rel="noopener">conditions générales de vente</a> et vous demandez que votre dossier soit commencé tout de suite.</p>' : ''}
         <div class="promo dz-promo">${promoOk ? `<p class="promo-msg ok">Code ${esc(promoOk.code)} appliqué : -${euro(promoOk.remise)}. <button type="button" class="lien" data-promo-retirer>Retirer</button></p>` : `<button type="button" class="more-btn" data-promo-ouvrir>J'ai un code promo</button>
           <div class="promo-l" data-promo hidden><input name="promo" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code promo" aria-label="Code promo"><button type="button" class="btn ghost" data-promo-ok>Appliquer</button></div>
           <p class="promo-msg err" data-promo-msg aria-live="polite"></p>`}</div>
@@ -315,12 +320,12 @@
   }
   function barrePayer() {
     if (d.statut !== 'brouillon') return '';
-    return `<div class="dz-barre-payer" role="region" aria-label="Valider le dossier"><span><b>Dossier non validé</b><small>${promoOk && promoOk.total === 0 ? 'Gratuit avec votre code promo' : 'Acompte de ' + euro(acompteAff()) + ', solde quand le dossier est prêt'}</small></span><button class="btn blue-btn" type="button" data-payer>${promoOk && promoOk.total === 0 ? 'Valider mon dossier' : 'Valider et payer'}</button></div>`;
+    return `<div class="dz-barre-payer" role="region" aria-label="Valider le dossier"><span><b>Dossier non validé</b><small>${promoOk && promoOk.total === 0 ? 'Gratuit avec votre code promo' : OFFRE ? 'Rien à payer avant l\'aperçu de vos plans' : 'Acompte de ' + euro(acompteAff()) + ', solde quand le dossier est prêt'}</small></span><button class="btn blue-btn" type="button" data-payer>${(promoOk && promoOk.total === 0) || OFFRE ? 'Valider mon dossier' : 'Valider et payer'}</button></div>`;
   }
   function brancherPaiement() {
     el.querySelectorAll('[data-payer]').forEach(b => b.addEventListener('click', async () => {
       const err = el.querySelector('[data-payer-err]');
-      el.querySelectorAll('[data-payer]').forEach(x => { x.disabled = true; }); const lab = b.textContent; b.textContent = promoOk && promoOk.total === 0 ? 'Validation…' : 'Ouverture du paiement sécurisé…';
+      el.querySelectorAll('[data-payer]').forEach(x => { x.disabled = true; }); const lab = b.textContent; b.textContent = (promoOk && promoOk.total === 0) || OFFRE ? 'Validation…' : 'Ouverture du paiement sécurisé…';
       const r = await api('POST', '/espace/dossier/payer?ref=' + R, {promo: promoOk ? promoOk.code : undefined}).catch(() => ({j: {}}));
       if (r.ok && r.j.url) { location.href = r.j.url; return; }
       el.querySelectorAll('[data-payer]').forEach(x => { x.disabled = false; }); b.textContent = lab;
@@ -347,7 +352,7 @@
   function afficher() {
     const w = el.closest('.wrap'); if (w) w.classList.add('dz-large');
     const manque = d.pieces.filter(p => !p.facultatif && p.etat === 'manquant').length;
-    const statut = d.statut === 'brouillon' ? ['Non validé : acompte à régler', 'attente'] : d.statut === 'elements' && manque ? [`À vous : ${manque} pièce${manque > 1 ? 's' : ''} à envoyer`, 'attente'] : d.statut === 'apercu' ? ['Dossier prêt : solde à régler', 'attente'] : [d.statutTexte, d.statut === 'livre' ? 'ok' : 'info'];
+    const statut = d.statut === 'brouillon' ? [OFFRE ? 'À valider : rien à payer maintenant' : 'Non validé : acompte à régler', 'attente'] : d.statut === 'elements' && manque ? [`À vous : ${manque} pièce${manque > 1 ? 's' : ''} à envoyer`, 'attente'] : d.statut === 'apercu' ? [off() ? 'Dossier prêt : à régler pour le recevoir' : 'Dossier prêt : solde à régler', 'attente'] : [d.statutTexte, d.statut === 'livre' ? 'ok' : 'info'];
     const kind = {dp: 'Déclaration préalable', pc: 'Permis de construire', pd: 'Permis de démolir'}[d.kind] || '';
     const pct = Math.round(d.recues.n / Math.max(1, d.recues.sur) * 100);
     const prochaine = d.statut === 'livre' ? null : d.pieces.find(p => !p.facultatif && p.type !== 'plan' && (p.etat === 'a_refaire' || p.etat === 'manquant'));
@@ -381,9 +386,10 @@
     if (q.get('paye') === 'acompte') return d.statut === 'brouillon'
       ? '<div class="dz-bandeau attente" role="status"><b>Paiement reçu, validation en cours.</b> Cela prend quelques secondes.</div>'
       : `<div class="dz-bandeau ok" role="status"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Paiement accepté : votre dossier est validé.</b> ${d.statut === 'verification' ? 'Toutes vos pièces sont là : nous les vérifions sous 24 h ouvrées.' : `Il reste ${d.recues.sur - d.recues.n} pièce${d.recues.sur - d.recues.n > 1 ? 's' : ''} à envoyer, ci-dessous.`} Un e-mail de confirmation vous est envoyé.</span></div>`;
-    if (q.get('valide') && d.statut !== 'brouillon') return '<div class="dz-bandeau ok" role="status"><b>Votre dossier est validé.</b> Rien à payer avec votre code. ' + (d.recues.n < d.recues.sur ? 'Envoyez vos pièces : nous commençons dès qu\'elles sont là.' : 'Nous vérifions vos pièces.') + '</div>';
+    if (q.get('valide') && d.statut !== 'brouillon') return '<div class="dz-bandeau ok" role="status"><b>Votre dossier est validé.</b> ' + (off() ? 'Offre de lancement : vous ne payez qu\'après avoir vu l\'aperçu de vos plans. ' : 'Rien à payer avec votre code. ') + (d.recues.n < d.recues.sur ? 'Envoyez vos pièces : nous commençons dès qu\'elles sont là.' : 'Nous vérifions vos pièces.') + '</div>';
     if (q.get('paye') && !(d.total > 0)) return '<div class="dz-bandeau ok" role="status"><b>Merci, vos plans sont validés.</b> Votre dossier est prêt à télécharger.</div>';
-    if (q.get('paye')) return '<div class="dz-bandeau ok" role="status"><b>Merci, le solde est réglé.</b> Votre dossier est prêt à télécharger (la confirmation peut prendre quelques secondes).</div>';
+    if (q.get('paye')) return '<div class="dz-bandeau ok" role="status"><b>' + (off() ? 'Merci, votre paiement est reçu.' : 'Merci, le solde est réglé.') + '</b> Votre dossier est prêt à télécharger (la confirmation peut prendre quelques secondes).</div>';
+    if (q.get('nouveau') && off() && d.statut === 'elements') return '<div class="dz-bandeau info" role="status"><b>Votre dossier est créé.</b> Offre de lancement : rien à payer maintenant, vous réglerez seulement après avoir vu l\'aperçu de vos plans. Voici tout ce qu\'il nous faut : nous commençons dès que vos pièces sont toutes là.</div>';
     if (q.get('nouveau') && d.statut === 'brouillon') return '<div class="dz-bandeau info" role="status"><b>Votre dossier est créé.</b> Voici tout ce qu\'il nous faut. Envoyez vos pièces quand vous voulez, puis validez le dossier en réglant l\'acompte : nous commençons à ce moment-là.</div>';
     return '';
   }

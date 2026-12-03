@@ -808,3 +808,11 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 @media (max-width:640px){.page-hero .hero-q{margin-top:16px;padding:16px}.page-hero .hero-q + .hq-n + .answer{margin-top:18px}}
 .page-hero.serre{padding-bottom:28px}
 @media (max-width:640px){.page-hero.serre{padding-bottom:20px}.page-hero.serre .answer{font-size:17px;margin-top:14px}}
+
+/* Offre de lancement : bande au-dessus de l'en-tête, rappel sous le prix du simulateur */
+.offre-b{margin:0;background:var(--accent);color:#fff;text-align:center;font-size:14px;line-height:1.35;padding:8px 16px}
+.offre-b b{font-weight:600;margin-right:6px}
+.offre-b a{color:#fff;text-decoration:underline;white-space:nowrap;margin-left:4px}
+@media (max-width:640px){.offre-b{font-size:13px;padding:7px 12px}.offre-b a{display:none}}
+.voffre{margin:10px 0 0;background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.4}
+.voffre b{display:block;color:var(--accent);font:500 11px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase}

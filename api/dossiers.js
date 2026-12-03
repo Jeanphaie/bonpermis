@@ -129,7 +129,7 @@ function vueCmd(cmd, pourEquipe) {
   const o = {
     ref: cmd.ref, nom: cmd.nom, adresse: cmd.adresse, statut: cmd.statut, statutTexte: STATUTS[cmd.statut], date: cmd.date,
     echeance: cmd.echeance || null, delai: delaiJours(cmd), options: cmd.options, kind: cmd.kind, lieu: cmd.lieu || null, projet: cmd.projet,
-    total: cmd.total, acompte: cmd.acompte, solde: cmd.solde, paiements: {acompte: cmd.paiements.acompte ? {montant: cmd.paiements.acompte.montant, date: cmd.paiements.acompte.date} : null, solde: cmd.paiements.solde ? {montant: cmd.paiements.solde.montant, date: cmd.paiements.solde.date} : null},
+    total: cmd.total, acompte: cmd.acompte, solde: cmd.solde, paiements: {acompte: cmd.paiements.acompte ? {montant: cmd.paiements.acompte.montant, date: cmd.paiements.acompte.date, offre: !!cmd.paiements.acompte.offre} : null, solde: cmd.paiements.solde ? {montant: cmd.paiements.solde.montant, date: cmd.paiements.solde.date} : null},
     pieces: cmd.pieces.map(p => ({id: p.id, nom: p.nom, aide: p.aide, exemple: p.exemple || '', type: p.type, facultatif: facultative(p, cmd), couverte: couverte(p, cmd) && etatPiece(p, cmd) === 'manquant', texte: p.texte || '', etat: etatPiece(p, cmd), motif: p.motif || '', plusTard: !!p.plusTard && etatPiece(p, cmd) === 'manquant', ...(p.type === 'plan' ? {mode: p.mode, plan: p.plan || null} : {})})),
     fichiers: cmd.fichiers.map(fichierPublic), messages: cmd.messages, recues: r,
     livrables: cmd.livrables.map(l => (!pourEquipe && reservee(cmd, l) ? {id: l.id, code: l.code, nom: l.nom, pages: 0, reservee: true, date: l.date} : {id: l.id, code: l.code, nom: l.nom, pages: l.pages, taille: l.taille, date: l.date})),
@@ -157,7 +157,7 @@ function resume(cmd) {
   const r = recues(cmd), commune = (cmd.adresse || '').split(',').pop().trim();
   const retard = ['verification', 'preparation'].includes(cmd.statut) && cmd.echeance && new Date(cmd.echeance) < new Date();
   return {ref: cmd.ref, nom: cmd.nom, client: nomClient(cmd) || cmd.email, email: cmd.email, commune, statut: cmd.statut, recues: r,
-    echeance: cmd.echeance || null, retard: !!retard, total: cmd.total, solde: cmd.solde, paiement: cmd.paiements.solde ? 'solde' : cmd.paiements.acompte ? (cmd.paiements.acompte.gratuit ? 'offert' : 'acompte') : 'aucun',
+    echeance: cmd.echeance || null, retard: !!retard, total: cmd.total, solde: cmd.solde, paiement: cmd.paiements.solde ? 'solde' : cmd.paiements.acompte ? (cmd.paiements.acompte.gratuit ? 'offert' : cmd.paiements.acompte.offre ? 'apercu' : 'acompte') : 'aucun',
     aFaire: aFaire(cmd), aRelire: !!(cmd.analyse && !cmd.analyse.appliquee),
     archive: !!cmd.archive, relances: (cmd.relances && cmd.relances.n) || 0, relanceStop: !!(cmd.relances && cmd.relances.stop), date: cmd.date, dernierMessage: cmd.messages.length ? cmd.messages[cmd.messages.length - 1] : null,
     aVerifier: cmd.pieces.filter(p => etatPiece(p, cmd) === 'a_verifier').length, plusTard: cmd.pieces.filter(p => p.plusTard && etatPiece(p, cmd) === 'manquant').length};
@@ -355,16 +355,27 @@ function nouveauDossier(x, u, adresse, lieu) {
     paiements: {}, statut: 'brouillon', pieces: piecesInitiales((x.v && x.v.kind) || 'dp', x.p, {regul: x.regul, reponses, options: Object.keys(x.opt || {}).filter(k => x.opt[k]).join(',')}),
     fichiers: [], messages: [], livrables: [], historique: [{date, texte: 'Dossier créé par le client (acompte à régler)'}]
   };
+  // Offre de lancement : rien à payer avant l'aperçu. Le dossier est validé dès sa création ; le prix entier se règle à l'aperçu.
+  if (CONF.offre && x.total > 0) {
+    cmd.acompte = 0; cmd.solde = x.total; cmd.statut = 'elements';
+    cmd.paiements.acompte = {montant: 0, date, session: null, pi: null, offre: true};
+    cmd.historique[0].texte = 'Dossier créé par le client (offre de lancement : paiement après l\'aperçu)';
+  }
   for (let k = 0; k < 20; k++) {
     let r = 'BP-'; for (let i = 0; i < 6; i++) r += ALPHA[require('crypto').randomInt(ALPHA.length)];
     cmd.ref = r;
     if (!lire('commandes', r + '.json') && creer(cmd, 'commandes', r + '.json')) break;
   }
   if (!u.commandes.includes(cmd.ref)) { u.commandes.unshift(cmd.ref); C.ecrireUser(u); }
-  journal('dossier créé (non payé)', cmd.ref, x.p);
+  journal(cmd.statut === 'brouillon' ? 'dossier créé (non payé)' : 'dossier créé (offre de lancement)', cmd.ref, x.p);
   return cmd;
 }
 async function mailsDossierCree(cmd) {
+  if (cmd.paiements.acompte && cmd.paiements.acompte.offre) {
+    await envoyerMail(cmd.email, `Votre dossier ${cmd.ref} est créé`, `Bonjour,\n\nVotre dossier « ${cmd.nom} » (${cmd.adresse}) est créé dans votre espace.\n\nOffre de lancement : vous n'avez rien à payer maintenant. Envoyez vos photos et vos mesures : dès que tout est là, nous préparons vos plans. Vous en voyez un aperçu, et c'est seulement à ce moment-là que vous réglez les ${euro(cmd.total)} pour recevoir le dossier complet.\n\nVotre dossier : ${CONF.site}/espace/dossier/?ref=${cmd.ref}\n\nCe qu'il nous faut :\n${listePieces(cmd)}${signature}`, CONF.mailA);
+    await envoyerMail(CONF.mailA, `Dossier créé ${cmd.ref} (offre de lancement) : ${cmd.nom}`, `Nouveau dossier. Rien n'est payé : le client règle ${euro(cmd.total)} après l'aperçu. On commence quand toutes les pièces sont là.\n\nProjet : ${cmd.nom}\nAdresse : ${cmd.adresse}\nClient : ${cmd.email}\nPrix : ${euro(cmd.total)}\n\n${CONF.site}/admin/#${cmd.ref}\n`, cmd.email);
+    return;
+  }
   await envoyerMail(cmd.email, `Votre dossier ${cmd.ref} est créé`, `Bonjour,\n\nVotre dossier « ${cmd.nom} » (${cmd.adresse}) est créé dans votre espace.\nVous pouvez déjà envoyer vos photos et vos mesures. Quand vous êtes prêt, validez-le en réglant l'acompte de ${euro(cmd.acompte)} : c'est à ce moment que nous commençons.\n\nVotre dossier : ${CONF.site}/espace/dossier/?ref=${cmd.ref}\n\nCe qu'il nous faut :\n${listePieces(cmd)}${signature}`, CONF.mailA);
   await envoyerMail(CONF.mailA, `Dossier créé ${cmd.ref} (non payé) : ${cmd.nom}`, `Nouveau dossier, acompte pas encore réglé.\n\nProjet : ${cmd.nom}\nAdresse : ${cmd.adresse}\nClient : ${cmd.email}\nPrix : ${euro(cmd.total)}\n\n${CONF.site}/admin/#${cmd.ref}\n`, cmd.email);
 }
@@ -424,6 +435,14 @@ async function payerDossier(req, res, url) {
     if (mails) await mails.catch(e => journal('mails validation gratuite', cmd.ref, e.message));
     return;
   }
+  // Offre de lancement : un dossier resté en brouillon se valide sans rien payer, le prix entier se règle à l'aperçu.
+  if (CONF.offre) {
+    let mails = null;
+    try { mails = validerOffre(cmd, x); } catch (e) { journal('validation offre de lancement', cmd.ref, e.message); }
+    repondre(res, 200, {url: `/espace/dossier/?ref=${cmd.ref}&valide=1`, gratuit: true});
+    if (mails) await mails.catch(e => journal('mails validation offre', cmd.ref, e.message));
+    return;
+  }
   const lieu = cmd.lieu ? `${(+cmd.lieu.lon).toFixed(6)},${(+cmd.lieu.lat).toFixed(6)}` : '';
   try { const s = await ouvrirPaiementAcompte(x, cmd.email, cmd.adresse, cmd.uid, null, lieu, cmd.ref); repondre(res, 200, {url: s.url}); }
   catch (e) { journal('erreur Stripe :', e.message); repondre(res, 502, {erreur: 'Le paiement n\'a pas pu s\'ouvrir. Réessayez dans un instant.'}); }
@@ -435,6 +454,25 @@ function demarrerEcheance(cmd) {
   if (cmd.echeance) return;
   const e = B.a19hParis(B.plusJoursOuvres(new Date(), delaiJours(cmd))); cmd.echeance = e.toISOString();
   histo(cmd, 'Échéance démarrée : ' + e.toLocaleDateString('fr-FR', {weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Paris'}));
+}
+
+// Offre de lancement : dossier validé sans acompte. Le prix (après code promo éventuel) se règle en entier à l'aperçu.
+async function validerOffre(cmd, x) {
+  if (cmd.paiements.acompte) return;
+  cmd.lignes = x.lignes.map(l => [String(l.label).slice(0, 60), l.prix]);
+  cmd.total = x.total; cmd.acompte = 0; cmd.solde = x.total; if (x.promo) cmd.promo = x.promo;
+  cmd.paiements.acompte = {montant: 0, date: new Date().toISOString(), session: null, pi: null, offre: true};
+  const r = recues(cmd);
+  cmd.statut = r.n >= r.sur ? 'verification' : 'elements';
+  histo(cmd, `Dossier validé sans acompte (offre de lancement : paiement après l'aperçu)${x.promo ? ', code promo ' + x.promo : ''}${cmd.statut === 'verification' ? ', toutes les pièces sont déjà là' : ''}`);
+  if (cmd.statut === 'verification') demarrerEcheance(cmd);
+  sauver(cmd);
+  if (x.promo) PROMOS.compterUtilisation(x.promo);
+  journal('dossier validé (offre de lancement)', cmd.ref, cmd.projet);
+  await envoyerMail(CONF.mailA, `Dossier validé ${cmd.ref} : ${cmd.nom} (offre de lancement)`,
+    `Dossier validé sans acompte : le client règle ${euro(cmd.total)} après l'aperçu.\n\nProjet : ${cmd.nom}\nAdresse : ${cmd.adresse}\nClient : ${cmd.email}\nPièces reçues : ${r.n} sur ${r.sur}\n\n${CONF.site}/admin/#${cmd.ref}\n`, cmd.email);
+  await envoyerMail(cmd.email, `Dossier ${cmd.ref} validé`,
+    `Bonjour,\n\nVotre dossier « ${cmd.nom} » est validé. Offre de lancement : vous n'avez rien à payer maintenant. Vous réglez les ${euro(cmd.total)} seulement après avoir vu l'aperçu de vos plans.\n\n${r.n >= r.sur ? 'Toutes vos pièces sont là : nous les vérifions.' : 'Il nous manque encore des pièces : envoyez-les depuis votre espace, nous commençons dès que tout est là.'}\n${CONF.site}/espace/dossier/?ref=${cmd.ref}\n${B.signature}`);
 }
 
 // Dossier offert par un code promo à 100 % : validé sans paiement (acompte et solde à 0 €).
@@ -482,12 +520,13 @@ async function soldeRecu(s, m) {
   const cmd = lireCmd(m.ref); if (!cmd || cmd.paiements.solde) return;
   cmd.paiements.solde = {montant: s.amount_total / 100, date: new Date().toISOString(), session: s.id, pi: s.payment_intent || null};
   const offert = !(s.amount_total > 0);
-  cmd.statut = 'livre'; histo(cmd, offert ? 'Dossier livré (offert, rien à régler).' : `Solde reçu : ${euro(s.amount_total / 100)}. Dossier livré.`);
+  cmd.statut = 'livre'; const entier = !!(cmd.paiements.acompte && cmd.paiements.acompte.offre);
+  histo(cmd, offert ? 'Dossier livré (offert, rien à régler).' : `${entier ? 'Paiement reçu' : 'Solde reçu'} : ${euro(s.amount_total / 100)}. Dossier livré.`);
   sauver(cmd);
   journal('solde payé', cmd.ref, s.amount_total / 100 + ' €');
   const u = C.lireUser(cmd.uid);
-  await envoyerMail(CONF.mailA, `${offert ? 'Dossier livré' : 'Solde payé'} ${cmd.ref} : ${cmd.nom}`, `${offert ? 'Le client a validé ses plans (dossier offert, pas de solde)' : 'Le client a réglé le solde (' + euro(s.amount_total / 100) + ')'}. Il peut télécharger son dossier.\n\n${CONF.site}/admin/#${cmd.ref}\n`, cmd.email);
-  if (u) await envoyerMail(cmd.email, `Dossier ${cmd.ref} : prêt à télécharger`, `Bonjour,\n\n${offert ? 'Merci, vos plans sont validés' : 'Merci, le solde est bien reçu'}. Votre dossier complet est prêt à télécharger, en pleine qualité. Relisez-le : si quelque chose ne va pas, demandez une correction depuis la même page, c'est compris. Il est sans filigrane :\n${C.lienLong(u, '/espace/dossier/?ref=' + cmd.ref)}\n\n${String(cmd.options).includes('depot') ? 'Vous avez choisi le dépôt et le suivi : nous déposons le dossier pour vous, nous vous envoyons le numéro d\'enregistrement et nous répondons à la mairie si elle demande une pièce, jusqu\'à sa réponse.' : 'Il ne vous reste qu\'à signer le formulaire et à le déposer en mairie, ou en ligne si votre commune le permet.'}${signature}`, CONF.mailA);
+  await envoyerMail(CONF.mailA, `${offert ? 'Dossier livré' : entier ? 'Dossier payé' : 'Solde payé'} ${cmd.ref} : ${cmd.nom}`, `${offert ? 'Le client a validé ses plans (dossier offert, pas de solde)' : 'Le client a réglé ' + (entier ? 'son dossier' : 'le solde') + ' (' + euro(s.amount_total / 100) + ')'}. Il peut télécharger son dossier.\n\n${CONF.site}/admin/#${cmd.ref}\n`, cmd.email);
+  if (u) await envoyerMail(cmd.email, `Dossier ${cmd.ref} : prêt à télécharger`, `Bonjour,\n\n${offert ? 'Merci, vos plans sont validés' : entier ? 'Merci, votre paiement est bien reçu' : 'Merci, le solde est bien reçu'}. Votre dossier complet est prêt à télécharger, en pleine qualité. Relisez-le : si quelque chose ne va pas, demandez une correction depuis la même page, c'est compris. Il est sans filigrane :\n${C.lienLong(u, '/espace/dossier/?ref=' + cmd.ref)}\n\n${String(cmd.options).includes('depot') ? 'Vous avez choisi le dépôt et le suivi : nous déposons le dossier pour vous, nous vous envoyons le numéro d\'enregistrement et nous répondons à la mairie si elle demande une pièce, jusqu\'à sa réponse.' : 'Il ne vous reste qu\'à signer le formulaire et à le déposer en mairie, ou en ligne si votre commune le permet.'}${signature}`, CONF.mailA);
 }
 
 // GET /api/commande?ref=cs_... : page « Commande reçue »
@@ -634,7 +673,7 @@ async function clientValider(req, res, url) { // le client valide l'aperçu : pa
     const s = await stripe('POST', '/v1/checkout/sessions', {
       mode: 'payment', locale: 'fr', customer_email: cmd.email,
       success_url: `${CONF.site}/espace/dossier/?ref=${cmd.ref}&paye=1`, cancel_url: `${CONF.site}/espace/dossier/?ref=${cmd.ref}`,
-      line_items: [{quantity: 1, price_data: {currency: 'eur', unit_amount: centimes(cmd.solde), product_data: {name: `Solde : ${cmd.nom}`.slice(0, 250), description: `Dossier ${cmd.ref}. Prix total ${euro(cmd.total)}, acompte de ${euro(cmd.acompte)} déjà réglé.`}}}],
+      line_items: [{quantity: 1, price_data: {currency: 'eur', unit_amount: centimes(cmd.solde), product_data: {name: `${cmd.acompte > 0 ? 'Solde' : 'Dossier'} : ${cmd.nom}`.slice(0, 250), description: cmd.acompte > 0 ? `Dossier ${cmd.ref}. Prix total ${euro(cmd.total)}, acompte de ${euro(cmd.acompte)} déjà réglé.` : `Dossier ${cmd.ref}. Prix total ${euro(cmd.total)}, réglé après l'aperçu des plans.`}}}],
       metadata: {type: 'solde', ref: cmd.ref}, payment_intent_data: {description: `Solde ${cmd.ref} ${cmd.nom}`.slice(0, 1000), metadata: {type: 'solde', ref: cmd.ref}}
     });
     histo(cmd, 'Plans validés par le client, paiement du solde ouvert'); sauver(cmd);

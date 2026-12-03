@@ -132,7 +132,8 @@ function lecture(req, res, url) {
     if (!/^BP-\w{6}\.json$/.test(f)) continue;
     const c = B.lire('commandes', f); if (!c) continue;
     const jc = jourDe(c.date); if (jc && jc >= debut) crees[jc] = (crees[jc] || 0) + 1;
-    const a = c.paiements && c.paiements.acompte;
+    const a0 = c.paiements && c.paiements.acompte;
+    const a = a0 && a0.offre ? (c.paiements.solde || null) : a0; // offre de lancement : payé à l'aperçu
     if (a && !a.gratuit) { const ja = jourDe(a.date); if (ja && ja >= debut) { payes[ja] = (payes[ja] || 0) + 1; ca[ja] = (ca[ja] || 0) + (c.total || 0); } }
   }
   const plans = {};

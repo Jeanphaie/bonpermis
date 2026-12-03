@@ -31,7 +31,10 @@ const CONF = {
   mailDe: E.MAIL_FROM || 'contact@bonpermis.fr',
   mailA: E.MAIL_TO || 'contact@bonpermis.fr',
   admins: (E.ADMIN_EMAILS || 'contact@bonpermis.fr,jpk@lk-invest.fr').toLowerCase().split(',').map(s => s.trim()).filter(Boolean),
-  acompte: 0.3
+  acompte: 0.3,
+  // Offre de lancement (décision du 03/12/2026) : rien à payer avant l'aperçu des plans, le prix entier se règle pour recevoir le dossier.
+  // OFFRE_LANCEMENT=0 dans l'environnement revient à l'acompte de 30 %. Le site (build.py, OFFRE_LANCEMENT) doit suivre le même réglage.
+  offre: E.OFFRE_LANCEMENT !== '0'
 };
 // Clé de signature des liens et des cookies. Dérivée du secret du webhook (jamais dans le dépôt).
 const SECRET = crypto.createHash('sha256').update('bonpermis:' + (E.LIENS_SECRET || CONF.stripeWebhook || 'dev-local')).digest();

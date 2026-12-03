@@ -91,7 +91,7 @@
         <td><span class="barre"><i style="width:${x.recues.sur ? Math.round(x.recues.n / x.recues.sur * 100) : 0}%"></i></span>${x.recues.n} / ${x.recues.sur}${x.aVerifier ? `<br><small>${x.aVerifier} à vérifier</small>` : ''}${x.plusTard ? `<br><small>${x.plusTard} on en reparle</small>` : ''}</td>
         <td><span class="pill st-${STC[x.statut]}">${ST[x.statut]}</span>${x.aFaire ? `<br><small style="color:#0A2FB0;font-weight:500">Claude : ${esc(x.aFaire.toLowerCase())}</small>` : x.aRelire ? '<br><small style="color:#8A1C1C;font-weight:500">Analyse à relire</small>' : ''}${x.relances ? `<br><small>${x.relances} relance${x.relances > 1 ? 's' : ''}</small>` : ''}${x.relanceStop ? '<br><small>ne veut plus de rappel</small>' : ''}</td>
         <td>${x.retard ? `<b style="color:#8A1C1C;font-weight:500">Dépassée (${jour(x.echeance)})</b>` : x.echeance && ['verification', 'preparation'].includes(x.statut) ? jour(x.echeance) : '-'}</td>
-        <td>${euro(x.total)}<br><small>${{solde: 'soldé', acompte: 'acompte payé', offert: 'offert (code promo)', aucun: 'rien payé'}[x.paiement] || ''}</small></td></tr>`).join('') : '<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:30px">Aucun dossier.</td></tr>'}
+        <td>${euro(x.total)}<br><small>${{solde: 'soldé', acompte: 'acompte payé', apercu: 'paiement après aperçu', offert: 'offert (code promo)', aucun: 'rien payé'}[x.paiement] || ''}</small></td></tr>`).join('') : '<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:30px">Aucun dossier.</td></tr>'}
       </tbody></table></div>${liste.rappels ? `<p class="note" style="margin-top:12px">${liste.rappels} demande(s) de rappel reçues. <a class="lien" href="#rappels">Voir la liste</a></p>` : ''}`, 'liste');
     brancherCadre();
     el.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { filtre = b.dataset.f; dessinerListe(); }));
@@ -251,7 +251,7 @@
             <dt>Options</dt><dd>${esc((d.options || '').replace('plus1', '1 PROJET EN PLUS (demander lequel)').replace('plus2', '2 PROJETS EN PLUS (demander lesquels)').replace(/,/g, ', '))}</dd>
             ${d.depot ? (() => { const m = d.pieces.find(x => x.id === 'cerfa-mandat'), f = d.depot.fait; return `<dt>Dépôt</dt><dd><b style="color:${f ? '#3E5A38' : '#B3261E'}">${f ? 'Déposé le ' + jour(f.date) + ', numéro ' + esc(f.numero) : 'À faire par nous'}</b><br><small class="note">Accord du client : ${m && m.texte ? '« ' + esc(m.texte) + ' »' : f ? 'non enregistré' : 'pas encore donné, ne pas déposer'}</small>${f ? '' : '<br><button class="btn petit ghost" type="button" data-depot style="margin-top:6px">Dossier déposé, prévenir le client</button>'}</dd>`; })() : ''}
             <dt>Dossier</dt><dd>${esc(KIND[d.kind] || d.kind || '-')}</dd>
-            <dt>Prix</dt><dd>${euro(d.total)}${d.promo ? `<br><small class="note">code promo ${esc(d.promo)}</small>` : ''}</dd><dt>Acompte</dt><dd style="color:#3E5A38">${d.paiements.acompte ? euro(d.paiements.acompte.montant) + ' le ' + jour(d.paiements.acompte.date) : '-'}</dd>
+            <dt>Prix</dt><dd>${euro(d.total)}${d.promo ? `<br><small class="note">code promo ${esc(d.promo)}</small>` : ''}</dd><dt>Acompte</dt><dd style="color:#3E5A38">${d.paiements.acompte ? (d.paiements.acompte.offre ? 'Aucun : offre de lancement, paiement après l\'aperçu' : euro(d.paiements.acompte.montant) + ' le ' + jour(d.paiements.acompte.date)) : '-'}</dd>
             <dt>Solde</dt><dd>${d.paiements.solde ? `<span style="color:#3E5A38">payé le ${jour(d.paiements.solde.date)}</span>` : euro(d.solde) + ' à l\'aperçu'}</dd>
             <dt>Échéance</dt><dd>${d.echeance ? jour(d.echeance) : `${d.delai === 1 ? '24 h' : d.delai === 2 ? '48 h' : d.delai + ' jours'} ouvrés après validation`}</dd></dl>
             ${d.paiements.solde ? '' : `<details style="margin-top:8px"><summary class="lien" style="display:inline">Changer le type de dossier ou le prix</summary>
@@ -471,10 +471,10 @@
       <p class="note" style="margin:8px 0 16px">Les ${b.jours} derniers jours, comparés aux ${b.jours} jours d'avant. Montants TTC réellement encaissés (acomptes, soldes, plans à l'unité), dossiers offerts exclus.</p>
       <div class="vis-k">
         <div class="carte"><span>Encaissé</span><b>${euro(P.encaisse)}</b><small>${evo(P.encaisse, A.encaisse)} ${A.encaisse ? 'contre ' + euro(A.encaisse) : ''}</small></div>
-        <div class="carte"><span>Nouvelles commandes</span><b>${nbf(P.commandes)}</b><small>${evo(P.commandes, A.commandes)} acomptes payés</small></div>
+        <div class="carte"><span>Nouvelles commandes</span><b>${nbf(P.commandes)}</b><small>${evo(P.commandes, A.commandes)} dossiers payés (acompte, ou paiement après aperçu)</small></div>
         <div class="carte"><span>Panier moyen</span><b>${P.commandes ? euro(P.panier) : '-'}</b><small>${evo(P.panier, A.panier)} prix total du dossier</small></div>
         <div class="carte"><span>Taux de conversion</span><b>${P.conversion == null ? '-' : String(P.conversion).replace('.', ',') + ' %'}</b><small>${nbf(P.visiteurs)} visiteur${P.visiteurs > 1 ? 's' : ''} <a class="lien" href="#visites">détail</a></small></div>
-        <div class="carte"><span>Soldes à venir</span><b>${euro(b.aEncaisser.montant)}</b><small>${b.aEncaisser.n} dossier${b.aEncaisser.n > 1 ? 's' : ''} en cours, acompte payé</small></div>
+        <div class="carte"><span>Soldes à venir</span><b>${euro(b.aEncaisser.montant)}</b><small>${b.aEncaisser.n} dossier${b.aEncaisser.n > 1 ? 's' : ''} en cours (acompte payé, ou pièces complètes en offre de lancement)</small></div>
         <div class="carte"><span>Paniers abandonnés</span><b>${euro(b.abandons.montant)}</b><small>${b.abandons.n} dossier${b.abandons.n > 1 ? 's' : ''} créé${b.abandons.n > 1 ? 's' : ''}, pas payé${b.abandons.n > 1 ? 's' : ''}</small></div>
       </div>
       <div class="vis-2" style="grid-template-columns:2fr 1fr">
@@ -591,11 +591,11 @@
         <div class="carte"><span>Visiteurs</span><b>${nb(T.visiteurs)}</b><small>${pct(T.mobile, T.visiteurs)} sur téléphone</small></div>
         <div class="carte"><span>Pages vues</span><b>${nb(T.vues)}</b><small>${T.visiteurs ? (Math.round(T.vues / T.visiteurs * 10) / 10).toLocaleString('fr-FR') : '-'} par visiteur</small></div>
         <div class="carte"><span>Dossiers créés</span><b>${nb(T.crees)}</b><small>${pct(T.crees, T.visiteurs)} des visiteurs</small></div>
-        <div class="carte"><span>Acomptes payés</span><b>${nb(T.payes)}</b><small>${pct(T.payes, T.visiteurs)} des visiteurs · ${nb(Math.round(T.ca))} € de commandes</small></div>
+        <div class="carte"><span>Dossiers payés</span><b>${nb(T.payes)}</b><small>${pct(T.payes, T.visiteurs)} des visiteurs · ${nb(Math.round(T.ca))} € de commandes</small></div>
         <div class="carte"><span>Plans vendus à l'unité</span><b>${nb(T.plans)}</b><small>plan de masse, étude</small></div>
       </div>
       <div class="carte" style="margin-top:12px"><h2 class="vis-h">Visiteurs par jour</h2><div class="vis-g">${barres}</div>
-        <div class="rang ecart note" style="margin-top:6px"><span>${jc(v.serie[0].jour)}</span><span>Le point bleu marque un jour avec un acompte payé. Passez la souris sur une barre pour le détail.</span><span>${jc(v.serie[v.serie.length - 1].jour)}</span></div></div>
+        <div class="rang ecart note" style="margin-top:6px"><span>${jc(v.serie[0].jour)}</span><span>Le point bleu marque un jour avec un dossier payé. Passez la souris sur une barre pour le détail.</span><span>${jc(v.serie[v.serie.length - 1].jour)}</span></div></div>
       <div class="vis-2">
         <div class="carte"><h2 class="vis-h">Du visiteur au paiement</h2><table class="vis-t"><tbody>${tunnel.map(([t, n]) => `<tr><td>${t}</td><td>${nb(n)}</td><td>${pct(n, T.visiteurs)}</td></tr>`).join('')}</tbody></table>
           <p class="note" style="margin:10px 0 0">Les lignes du parcours comptent chaque visiteur une fois par jour ; « moitié de la page » et « adresse commencée » sont comptées depuis le 30 novembre 2026. Les dossiers et les paiements viennent des dossiers eux-mêmes, codes gratuits exclus.</p></div>

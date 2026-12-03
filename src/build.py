@@ -27,6 +27,8 @@ ADS_ACHAT = 'jHPMCNCv1cAdEPy35qRF'
 # Étapes intermédiaires (conversions secondaires, pour savoir ce qui avance avant le paiement). Vide = non envoyé.
 ADS_DOSSIER = 'GGCQCMTN3cAdEPy35qRF'
 ADS_APERCU = 'u-XoCMfN3cAdEPy35qRF'
+# Offre de lancement (03/12/2026) : rien à payer avant l'aperçu des plans. Doit suivre CONF.offre du serveur (api/base.js).
+OFFRE_LANCEMENT = True
 LEGAL = [('mentions-legales', 'Mentions légales'), ('cgv', 'Conditions générales de vente'), ('confidentialite', 'Politique de confidentialité')]
 
 D = json.loads((SRC / 'data.json').read_text(encoding='utf-8'))
@@ -72,7 +74,7 @@ def head(titre, desc, chemin, base, jsonld):
     url = DOMAINE + '/' + chemin
     ld = '\n'.join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     return f'''<!DOCTYPE html>
-<html lang="fr" data-base="{base}"{f' data-ads="{ADS_ID}" data-achat="{ADS_ACHAT}" data-ads-dossier="{ADS_DOSSIER}" data-ads-apercu="{ADS_APERCU}"' if ADS_ID else ''}>
+<html lang="fr" data-base="{base}"{' data-offre="1"' if OFFRE_LANCEMENT else ''}{f' data-ads="{ADS_ID}" data-achat="{ADS_ACHAT}" data-ads-dossier="{ADS_DOSSIER}" data-ads-apercu="{ADS_APERCU}"' if ADS_ID else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -112,7 +114,8 @@ def entete(base, accueil, simu=None):
     # Sur une page projet, « Commencer » ouvre directement le simulateur de ce projet.
     # Le bouton du haut ne reste que là où il sert : sur une page projet, il ouvre le prix de ce projet.
     cta = f'<button class="btn" type="button" data-p="{simu}">Mon prix</button>' if simu else ''
-    return f'''<header class="top">
+    bande = f'<p class="offre-b"><b>Offre de lancement</b> Vous ne payez qu\'après avoir vu l\'aperçu de vos plans. <a href="{base}comment-ca-marche/">Comment ça marche</a></p>\n' if OFFRE_LANCEMENT else ''
+    return bande + f'''<header class="top">
   <div class="wrap">
     <a class="logo" href="{logo}" aria-label="Le Bon Permis, accueil">
       <img src="/img/logo-le-bon-permis.png" alt="Le Bon Permis" width="198" height="22">
@@ -313,7 +316,7 @@ def page(k):
     # Démarches sans plan (certificat, modificatif, fin de travaux) : ni photos ni suppléments à annoncer.
     svc = k in P and P[k].get('svc')
     cta_txt = c.get('cta_txt', f"Prêt en {c['delai']} après réception de vos documents." if svc else f"Dossier prêt en {c['delai']} après réception de vos photos. Près d'un monument : + 149 €. En copropriété : + 99 €.")
-    etape1 = ("Vous envoyez vos documents", "Ce que vous avez déjà : l'arrêté de la mairie, vos plans, quelques lignes sur votre projet. Depuis votre téléphone, après le paiement.") if svc else ("Vous envoyez un croquis", "Avec vos mesures et quelques photos. Depuis votre téléphone, après le paiement.")
+    etape1 = ("Vous envoyez vos documents", "Ce que vous avez déjà : l'arrêté de la mairie, vos plans, quelques lignes sur votre projet. Depuis votre téléphone, une fois le dossier créé.") if svc else ("Vous envoyez un croquis", "Avec vos mesures et quelques photos. Depuis votre téléphone, une fois le dossier créé.")
     etape2 = ("On prépare la demande", "On remplit le formulaire officiel et on réunit les pièces à joindre.") if svc else ("On vérifie les règles de votre mairie", "Si une règle bloque votre projet, on vous le dit avant de dessiner.")
     etape3 = ("Vous recevez la demande prête à déposer", f"Le formulaire rempli et ses pièces, relus par une deuxième personne. En {e(c['delai'])}.") if svc else ("Vous recevez le dossier prêt à déposer", f"Tous les plans, le formulaire rempli, relus par une deuxième personne. En {e(c['delai'])}.")
     # Plusieurs cas de prix (déclaration ou permis...) : une case par cas, jamais deux prix dans la même phrase
@@ -462,7 +465,7 @@ def page_app(chemin, titre, desc, ident, script, large=False):
     h = head(f'{titre} | Le Bon Permis', desc, chemin, base, [])
     h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">\n<meta name="referrer" content="same-origin">')
     h = h.replace('</head>', f'<link rel="stylesheet" href="{base}assets/espace.css">\n</head>')
-    return h + f'<body data-page="{ident}">\n\n' + entete(base, False) + '\n' + corps + '\n' + (pied(base) if not large else '') + (f'<script src="{base}assets/plan.js"></script>\n' if script in ('espace-dossier.js', 'admin.js') else '') + (f'<script src="{base}assets/pdf-lib.min.js" defer></script>\n<script src="{base}assets/cerfa.js"></script>\n<script src="{base}assets/controles.js"></script>\n' if script == 'admin.js' else '') + (f'<script src="{base}assets/carte.js"></script>\n' if script == 'espace-dossier.js' else '') + (f'<script src="{base}assets/consentement.js"></script>\n' if ADS_ID and script == 'merci.js' else '') + f'<script src="{base}assets/{script}"></script>\n' + ('' if script == 'admin.js' else f'<script src="{base}assets/mesure.js" defer></script>\n') + '</body>\n</html>\n'
+    return h + f'<body data-page="{ident}">\n\n' + entete(base, False) + '\n' + corps + '\n' + (pied(base) if not large else '') + (f'<script src="{base}assets/plan.js"></script>\n' if script in ('espace-dossier.js', 'admin.js') else '') + (f'<script src="{base}assets/pdf-lib.min.js" defer></script>\n<script src="{base}assets/cerfa.js"></script>\n<script src="{base}assets/controles.js"></script>\n' if script == 'admin.js' else '') + (f'<script src="{base}assets/carte.js"></script>\n' if script == 'espace-dossier.js' else '') + (f'<script src="{base}assets/consentement.js"></script>\n' if ADS_ID and script in ('merci.js', 'espace-dossier.js') else '') + f'<script src="{base}assets/{script}"></script>\n' + ('' if script == 'admin.js' else f'<script src="{base}assets/mesure.js" defer></script>\n') + '</body>\n</html>\n'
 
 
 APPS = [
@@ -665,7 +668,7 @@ def page_comment():
     sections = f'''<section class="page-sec" style="padding-top:0">
   <div class="wrap">
     <div class="steps trois">
-      <article class="step"><img src="../img/41-etape-croquis.webp" alt="Un plan dessiné à la main, photographié avec un téléphone" width="640" height="640"><div class="body"><span class="n">1</span><h2 class="h3">Vous envoyez un croquis</h2><p>Avec vos mesures et quelques photos. Depuis votre téléphone, après le paiement.</p></div></article>
+      <article class="step"><img src="../img/41-etape-croquis.webp" alt="Un plan dessiné à la main, photographié avec un téléphone" width="640" height="640"><div class="body"><span class="n">1</span><h2 class="h3">Vous envoyez un croquis</h2><p>Avec vos mesures et quelques photos. Depuis votre téléphone, une fois le dossier créé.</p></div></article>
       <article class="step"><img src="../img/42-etape-plu.webp" alt="Un terrain vu du dessus, avec la maison, le projet en bleu et les limites" width="640" height="640"><div class="body"><span class="n">2</span><h2 class="h3">On vérifie les règles de votre mairie</h2><p>Si une règle bloque votre projet, on vous le dit avant de dessiner.</p></div></article>
       <article class="step"><img src="../img/43-etape-dossier.webp" alt="Un dossier de plans imprimés : plan de masse, façades, coupe" width="640" height="640"><div class="body"><span class="n">3</span><h2 class="h3">Vous recevez le dossier prêt à déposer</h2><p>Tous les plans, le formulaire rempli. En 48 h, 5 jours pour un permis.</p></div></article>
     </div>
@@ -698,7 +701,7 @@ def page_comment():
   <div class="wrap narrow">
     <h2>Et après ?</h2>
     <ul class="need-list">
-      <li><i>Vous payez en deux fois</i>30 % à la commande, le reste quand le dossier est prêt. Avant de régler le reste, vous voyez un aperçu de chaque plan, volontairement en basse qualité et avec un filigrane : il montre que le dossier est fait. Vous relisez les plans nets après le paiement, et on corrige sans supplément si quelque chose ne va pas.</li>
+      <li><i>Vous payez après avoir vu vos plans</i>Offre de lancement : rien à payer à la commande. Quand le dossier est prêt, vous voyez un aperçu de chaque plan, volontairement en basse qualité et avec un filigrane : il montre que le dossier est fait. Vous payez à ce moment-là pour recevoir le dossier complet. Vous relisez ensuite les plans nets, et on corrige sans supplément si quelque chose ne va pas.</li>
       <li><i>Vous déposez en mairie</i>En ligne, avec notre guide. Ou on dépose pour vous et on suit le dossier jusqu'à la réponse (option).</li>
       <li><i>La mairie répond</i>Un mois pour une déclaration préalable, deux mois pour un permis de maison, un mois de plus près d'un monument historique.</li>
       <li><i>Si la mairie refuse à cause de nous</i>On corrige et on redépose, gratuitement. <a href="../tarifs/#garantie">Voir les conditions</a></li>

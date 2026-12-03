@@ -51,10 +51,11 @@ function texteRelance(cmd, phase, n, lien) {
       `Bonjour,\n\nC'est notre dernier message au sujet de votre dossier « ${cmd.nom} ». Il reste dans votre espace, avec tout ce que vous avez déjà envoyé, et vous pouvez le valider quand vous voulez.\n\nReprendre mon dossier : ${lien}\n\nSi votre projet a changé ou si vous avez une question, répondez simplement à cet e-mail.${signature}${stop}`];
   }
   const m = manquantes(cmd), liste = m.length ? '\n\nCe qu\'il nous manque :\n' + m.map(x => '- ' + x).join('\n') : '';
+  const rien = cmd.paiements && cmd.paiements.acompte && cmd.paiements.acompte.offre ? '\n\nPour rappel, vous n\'avez rien à payer avant d\'avoir vu l\'aperçu de vos plans.' : '';
   if (n === 0) return [`Dossier ${cmd.ref} : il nous manque ${m.length > 1 ? m.length + ' éléments' : 'un élément'}`,
-    `Bonjour,\n\nVotre dossier « ${cmd.nom} » est validé, mais nous ne pouvons pas encore commencer vos plans.${liste}\n\nEnvoyer mes pièces : ${lien}\n\nDepuis votre téléphone, cela prend quelques minutes. Une pièce vous pose problème ? Répondez à cet e-mail ou appelez le ${tel}, on trouve une solution ensemble.${signature}${stop}`];
+    `Bonjour,\n\nVotre dossier « ${cmd.nom} » est validé, mais nous ne pouvons pas encore commencer vos plans.${liste}\n\nEnvoyer mes pièces : ${lien}\n\nDepuis votre téléphone, cela prend quelques minutes. Une pièce vous pose problème ? Répondez à cet e-mail ou appelez le ${tel}, on trouve une solution ensemble.${rien}${signature}${stop}`];
   return [`Dossier ${cmd.ref} : on attend vos pièces pour commencer`,
-    `Bonjour,\n\nNous n'avons toujours pas tout ce qu'il faut pour préparer votre dossier « ${cmd.nom} ». Le délai de préparation ne démarre qu'à la réception de vos pièces.${liste}\n\nEnvoyer mes pièces : ${lien}\n\nSi vous n'avez pas une pièce, dites-le nous : on peut souvent faire sans.${signature}${stop}`];
+    `Bonjour,\n\nNous n'avons toujours pas tout ce qu'il faut pour préparer votre dossier « ${cmd.nom} ». Le délai de préparation ne démarre qu'à la réception de vos pièces.${liste}\n\nEnvoyer mes pièces : ${lien}\n\nSi vous n'avez pas une pièce, dites-le nous : on peut souvent faire sans.${rien}${signature}${stop}`];
 }
 
 async function envoyer(cmd, auto) {
