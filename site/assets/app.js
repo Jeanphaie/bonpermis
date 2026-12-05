@@ -116,7 +116,7 @@
         if (t.secteurProtege === true || t.secteurProtege === false) {
           S.a.abf = t.secteurProtege ? 'oui' : 'nsp'; S.abfConnu = true; S.q = questions();
         }
-        if (t.secteurProtege) an.insertAdjacentHTML('beforeend', '<p class="an-n">Votre terrain est en secteur protégé : l\'architecte des Bâtiments de France donnera son avis. On prépare le dossier en conséquence (supplément de 149 €).</p>');
+        if (t.secteurProtege) an.insertAdjacentHTML('beforeend', '<p class="an-n">Votre terrain est en secteur protégé : l\'architecte des Bâtiments de France donnera son avis. On prépare le dossier en conséquence (supplément de 79 €).</p>');
       }
       if ((t.risques || []).length) an.insertAdjacentHTML('beforeend', '<p class="an-n">On tient compte de ces risques dans les plans (cotes, matériaux, pièces demandées par la mairie).</p>');
       suite.hidden = false; suite.focus();
@@ -332,7 +332,7 @@
         html += `<span class="tp-alerte"><b>Secteur protégé :</b> ${esc(pr.libelle.toLowerCase())}${pr.nom ? ' « ' + esc(pr.nom) + ' »' : ''}. L'architecte des Bâtiments de France donnera son avis sur votre projet.</span>`;
         if (S.a.abf !== 'oui') {
           S.a.abf = 'oui'; S.v = X.verdict(P, S.p, S.a, S.regul); majBouton();
-          html += `<span class="tp-prix">Le supplément secteur protégé de ${euro(S.v.abf || 149)} s'applique. Nouveau total : ${euro(total(S.v))}.</span>`;
+          html += `<span class="tp-prix">Le supplément secteur protégé de ${euro(S.v.abf || 79)} s'applique. Nouveau total : ${euro(total(S.v))}.</span>`;
         }
       } else if (t.secteurProtege === false && peutAbf && S.a.abf === 'nsp') {
         html += '<span>Aucune protection trouvée dans les données publiques. On le confirme en préparant votre dossier.</span>';

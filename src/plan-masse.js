@@ -86,10 +86,6 @@
             <div><b>Le plan</b><span>Plan de masse et plan de situation, sans filigrane, à télécharger tout de suite.</span><span class="pm-moins">Ne dit pas si votre projet est autorisé.</span></div>
             <button class="btn ghost" type="button" data-payer="plan">${PRIX} €</button>
           </div>
-          <div class="pm-offre">
-            <div><b>Le plan vérifié</b><span>Le plan, et on vérifie les règles de votre mairie${t.zone ? ` (zone ${esc(t.zone)})` : ''} : votre projet passe ou non. Réponse sous 48 h.</span></div>
-            <button class="btn ghost" type="button" data-payer="etude">${ETUDE} €</button>
-          </div>
           <div class="pm-offre reco">
             <div><i>Recommandé</i><b>Le dossier complet</b><span>On vérifie les règles de votre mairie, on trace tous les plans, on remplit le formulaire. Vous n'avez plus qu'à déposer. Prêt en 48 h.</span></div>
             <a class="btn blue-btn" href="${versDossier()}">Dès ${DOSSIER} €</a>

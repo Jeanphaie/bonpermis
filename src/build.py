@@ -315,7 +315,7 @@ def page(k):
                                       "Un refus ou une pièce manquante à cause d'une erreur dans le dossier ? On corrige et on redépose, sans rien vous facturer."])
     # Démarches sans plan (certificat, modificatif, fin de travaux) : ni photos ni suppléments à annoncer.
     svc = k in P and P[k].get('svc')
-    cta_txt = c.get('cta_txt', f"Prêt en {c['delai']} après réception de vos documents." if svc else f"Dossier prêt en {c['delai']} après réception de vos photos. Près d'un monument : + 149 €. En copropriété : + 99 €.")
+    cta_txt = c.get('cta_txt', f"Prêt en {c['delai']} après réception de vos documents." if svc else f"Dossier prêt en {c['delai']} après réception de vos photos. Près d'un monument : + 79 €. En copropriété : + 99 €.")
     etape1 = ("Vous envoyez vos documents", "Ce que vous avez déjà : l'arrêté de la mairie, vos plans, quelques lignes sur votre projet. Depuis votre téléphone, une fois le dossier créé.") if svc else ("Vous envoyez un croquis", "Avec vos mesures et quelques photos. Depuis votre téléphone, une fois le dossier créé.")
     etape2 = ("On prépare la demande", "On remplit le formulaire officiel et on réunit les pièces à joindre.") if svc else ("On vérifie les règles de votre mairie", "Si une règle bloque votre projet, on vous le dit avant de dessiner.")
     etape3 = ("Vous recevez la demande prête à déposer", f"Le formulaire rempli et ses pièces, relus par une deuxième personne. En {e(c['delai'])}.") if svc else ("Vous recevez le dossier prêt à déposer", f"Tous les plans, le formulaire rempli, relus par une deuxième personne. En {e(c['delai'])}.")
@@ -326,7 +326,7 @@ def page(k):
         cta_prix = 'Dès ' + offres[0][0]
         cta_lignes = '<ul class="cta-offres">' + ''.join(f'<li><b>{e(p)}</b> {e(t)}</li>' for p, t in offres) + '</ul>'
         if 'cta_txt' not in c:
-            cta_txt = "Délais comptés à partir de la réception de vos photos. Prix TTC, tout compris. Près d'un monument : + 149 €. En copropriété : + 99 €."
+            cta_txt = "Délais comptés à partir de la réception de vos photos. Prix TTC, tout compris. Près d'un monument : + 79 €. En copropriété : + 99 €."
     else:
         faits_prix = f"<span><b>{e(c['prix'])}</b>Prix TTC tout compris</span><span><b>{e(c['delai'])}</b>Dossier prêt</span>"
         cta_prix, cta_lignes = c['prix'], ''
@@ -513,8 +513,8 @@ PM_FAQ = [
      "Non. Vous avez deux pièces sur huit : le plan de masse et le plan de situation. Il faut aussi le formulaire officiel, le plan en coupe, les façades, l'insertion du projet et deux photos. Et il faut que le projet respecte le règlement de votre commune, ce que ce plan ne vérifie pas."),
     ("Le plan de situation est-il vraiment gratuit ?",
      "Oui. Il a sa propre page : vous tapez votre adresse, vous donnez votre e-mail, vous recevez le PDF. Il est aussi inclus en deuxième page du plan de masse."),
-    ("Que vérifiez-vous, dans le plan vérifié ?",
-     "Une personne de notre équipe lit le règlement de votre mairie en entier, puis vérifie votre projet règle par règle : distances, hauteur, part du terrain bâtie, aspect. Vous recevez la réponse par e-mail sous 48 h ouvrées. C'est la mairie qui décide en dernier."),
+    ("Que vérifiez-vous, dans le dossier complet ?",
+     "Une personne de notre équipe lit le règlement de votre mairie en entier, puis vérifie votre projet règle par règle : distances, hauteur, part du terrain bâtie, aspect. C'est la mairie qui décide en dernier."),
     ("D'où viennent les limites de mon terrain ?",
      "Du plan cadastral, et les bâtiments de la base de données de l'IGN. Ces données publiques peuvent s'écarter du terrain réel de 1 à 2 mètres. Le plan le précise : les cotes n'ont pas valeur de bornage. Si une distance est juste, à quelques centimètres près, seul un géomètre peut la garantir."),
     ("Pourquoi un plan juste peut-il être refusé ?",
@@ -563,7 +563,7 @@ def page_plan_masse():
         <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Un abri trop près du voisin</li>
         <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Une couleur de tuiles interdite</li>
       </ul>
-      <p class="regles-oui"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>L'outil dessine votre plan. Il ne lit pas le règlement de votre mairie. Nous, si : c'est le plan vérifié à {PRIX_ETUDE} € et le dossier complet.</span></p>
+      <p class="regles-oui"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>L'outil dessine votre plan. Il ne lit pas le règlement de votre mairie. Nous, si : c'est compris dans le dossier complet, dès 79 €.</span></p>
       <a class="btn blue-btn" href="../projets/">Faire vérifier mon projet</a>
     </div>
   </div>
@@ -571,10 +571,9 @@ def page_plan_masse():
 
 <section class="page-sec alt">
   <div class="wrap">
-    <h2>Trois formules</h2>
-    <div class="prices formules" style="margin-top:24px">
+    <h2>Deux formules</h2>
+    <div class="prices formules deux" style="margin-top:24px">
       <div class="price"><h3>Le plan de masse</h3><div class="amount">{PRIX_PLAN} €</div><p>Plan de masse coté et plan de situation, en PDF, tout de suite. Ne dit pas si votre projet est autorisé.</p></div>
-      <div class="price"><h3>Le plan vérifié</h3><div class="amount">{PRIX_ETUDE} €</div><p>Le plan, et on vérifie les règles de votre mairie : votre projet passe ou non. Réponse sous 48 h ouvrées.</p></div>
       <div class="price star"><span class="badge">RECOMMANDÉ</span><h3>Le dossier complet</h3><div class="amount"><small>dès</small> 79 €</div><p>Règles de votre mairie vérifiées, tous les plans d'après votre croquis, le formulaire. Prêt en 48 h.</p><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
     </div>
     <p class="formules-note">Ce que vous avez payé est déduit de la formule au-dessus pendant 30 jours. Le <a href="../plan-de-situation/">plan de situation</a> seul est gratuit.</p>
@@ -596,7 +595,7 @@ def page_plan_masse():
         <li>Le plan de situation, en page 2</li>
       </ul>
       <div class="pm-zone pm-alerte"><b>Ce plan ne vérifie pas le PLU</b>
-        <p>Il met votre projet au propre. Pour savoir s'il est autorisé avant de déposer : le plan vérifié ou le dossier complet.</p></div>
+        <p>Il met votre projet au propre. Pour savoir s'il est autorisé avant de déposer : le dossier complet, où on vérifie les règles de votre mairie.</p></div>
     </div>
   </div>
   <div class="wrap narrow"><p class="rules-src">Limites d'après le cadastre, sans valeur de bornage. Plan de masse exigé par le code de l'urbanisme : article R. 431-36 b pour une déclaration préalable, article R. 431-9 pour un permis de construire. Mis à jour le {date_txt('2026-11-11')}.</p></div>
@@ -659,8 +658,8 @@ def page_projets():
 </section>'''
     return _page_simple('projets/', 'Tous les projets : déclaration ou permis ? | Le Bon Permis',
                         "Abri, piscine, extension, véranda, clôture, toiture, maison neuve, travaux déjà faits : choisissez votre projet et voyez la démarche, le prix et le délai.",
-                        'Votre dossier de travaux, fait pour vous',
-                        "Déclaration préalable et permis de construire dès 79 €. Un croquis suffit : on trace les plans et on remplit le formulaire. Choisissez votre projet pour voir votre prix.",
+                        'Votre dossier de travaux, fait sur mesure',
+                        "Déclaration préalable et permis de construire dès 79 €. Un croquis suffit : on trace vos plans sur mesure, on remplit le formulaire, et chaque dossier est vérifié avec le règlement de votre commune. Choisissez votre projet pour voir votre prix.",
                         sections, fil='Projets', serre=True)
 
 
@@ -975,7 +974,7 @@ def page_tarifs():
     <div>
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>Tarifs</span></nav>
     <h1>Tarifs</h1>
-    <p class="answer">Un prix clair, que vous connaissez avant de payer. Le plan de masse seul à {PRIX_PLAN} €, le plan vérifié à {PRIX_ETUDE} €, le dossier complet dès 79 €.</p>
+    <p class="answer">Un prix clair, que vous connaissez avant de payer. Le plan de masse seul à {PRIX_PLAN} €, le dossier complet dès 79 €.</p>
     <div class="hero-cta"><a class="btn blue-btn" href="../projets/">Voir mon prix en une minute</a><a class="btn ghost" href="../plan-de-masse/">Plan de masse à {PRIX_PLAN} €</a></div>
     </div>
     <div class="page-art"><img src="../img/43-etape-dossier.webp" alt="Un dossier de plans prêt à déposer : plan de masse, façades, coupe" width="640" height="640" fetchpriority="high"></div>
@@ -986,7 +985,7 @@ def page_tarifs():
 </main>
 """
     h = head('Tarifs : déclaration préalable dès 79 € | Le Bon Permis',
-             f"Tous les prix du Bon Permis : plan de masse {PRIX_PLAN} €, plan vérifié {PRIX_ETUDE} €, déclaration préalable et permis de construire dès 79 €. Options et garantie.",
+             f"Tous les prix du Bon Permis : plan de masse {PRIX_PLAN} €, déclaration préalable et permis de construire dès 79 €. Options et garantie.",
              'tarifs/', base, ld)
     return h + '<body data-page="legal">\n\n' + entete(base, False) + '\n' + corps + '\n' + pied(base) + OVERLAY + scripts(base)
 
