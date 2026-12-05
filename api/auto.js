@@ -38,16 +38,19 @@ function construire(cmd, T) {
 
   // ---- hauteurs, toit, murs, porte
   const ancien = txt(cmd, 'dimensions-et-hauteur');
-  const hs = metres(txt(cmd, 'abri-hauteurs') || ancien).filter(v => v >= 1.5 && v <= 6);
+  // Ancien champ libre (« 3 m x 2 m, 2,20 m de haut ») : seule la mesure suivie de « haut » est une hauteur.
+  const hautsAnciens = (ancien.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?haut/gi) || []).join(' ; ');
+  const hs = metres(txt(cmd, 'abri-hauteurs') || hautsAnciens).filter(v => v >= 1.5 && v <= 6);
+  if (!txt(cmd, 'abri-hauteurs') && ancien) aVerifier.push(`Dossier créé avec l'ancien champ libre (« ${ancien.slice(0, 80)} ») : hauteurs et matériaux à contrôler de près.`);
   let egout, faitage;
   if (hs.length >= 2) { egout = Math.min(...hs); faitage = Math.max(...hs); }
   else if (hs.length === 1) { faitage = hs[0]; egout = Math.round((faitage - 0.5) * 100) / 100; aVerifier.push(`Une seule hauteur donnée (${faitage} m) : lue comme la hauteur au plus haut, murs supposés à ${egout} m.`); }
   else manques.push('Hauteurs non données (murs et point le plus haut).');
   if (egout && faitage && faitage - egout < 0.1) { manques.push('Les deux hauteurs sont égales : le toit serait plat, non couvert par la fabrication automatique.'); }
-  const toit = txt(cmd, 'abri-toit') || ancien, st = sansAccent(toit);
-  if (/plat|toit terrasse|une pente|1 pente|monopente|mono pente|un pan\b|1 pan\b/.test(st)) manques.push(`Toit « ${toit.slice(0, 60)} » : seul le toit à deux pentes est fabriqué automatiquement.`);
+  const toit = txt(cmd, 'abri-toit'), st = sansAccent(toit || ancien);
+  if (/plat|toit terrasse|une pente|1 pente|monopente|mono pente|un pan\b|1 pan\b/.test(st)) manques.push(`Toit « ${(toit || ancien).slice(0, 60)} » : seul le toit à deux pentes est fabriqué automatiquement.`);
   if (!toit) aVerifier.push('Toit non décrit : dessiné à deux pentes, bac acier gris.');
-  const murs = txt(cmd, 'abri-murs') || ancien;
+  const murs = txt(cmd, 'abri-murs');
   if (!murs) aVerifier.push('Murs non décrits : dessinés en bois.');
   const tp = txt(cmd, 'abri-porte'), dPorte = metres(tp).filter(v => v >= 0.6 && v <= 3.5);
   let porte = {largeur: 0.9, hauteur: 1.9};
