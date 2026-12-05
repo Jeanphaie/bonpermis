@@ -61,8 +61,14 @@ SOUS = {'PCMI1': 'Localisation du terrain dans la commune',
         'PCMI7-8': 'Environnement proche et paysage lointain, angles reportés sur le plan de masse'}
 
 
+# Déclaration préalable : les mêmes planches portent les codes DP (bordereau du Cerfa 13703).
+DP = d.get('dossier') == 'DP'
+PFX = 'DP' if DP else 'PCMI'
+CODES_DP = {'PCMI1': 'DP1', 'PCMI2': 'DP2', 'PCMI3': 'DP3', 'PCMI5': 'DP4', 'PCMI6': 'DP6', 'PCMI7-8': 'DP7-8'}
+
+
 def planche(code, titre, ech):
-    return Planche(code, titre, ech, d, sous_titre=SOUS[code])
+    return Planche(CODES_DP[code] if DP else code, titre, ech, d, sous_titre=SOUS[code])
 
 
 def fin(pl, code):
@@ -170,7 +176,7 @@ def masse():
             a = math.radians(22 * sgn); R = np.array([[math.cos(a), -math.sin(a)], [math.sin(a), math.cos(a)]])
             pl.ligne([S, S + R @ dv * 14], lw=LW_FIN, c=VERT, z=28)
         pl.cercle(S, 1.2, fc=VERT, ec='none', lw=0, z=28)
-        pl.texte(S[0] - dv[0] * 6, S[1] - dv[1] * 6, 'PCMI' + ph['code'], 1.9, gras=True, couleur=VERT, ha='center', va='center', z=28, bbox=dict(fc='white', ec='none', pad=0.6))
+        pl.texte(S[0] - dv[0] * 6, S[1] - dv[1] * 6, PFX + ph['code'], 1.9, gras=True, couleur=VERT, ha='center', va='center', z=28, bbox=dict(fc='white', ec='none', pad=0.6))
     pl.nord(ox + w - 10, oy + h - 14)
     pl.barre_echelle(ox, oy - 8, 20, k, pas=5)
     # colonne de droite
@@ -451,11 +457,14 @@ def photos():
     for i, ph in enumerate(d['photos']):
         x = x0 + 4 + i * (lw_ + 8)
         pl.image(os.path.join(D, ph['fichier']), x, y0 + 30, lw_, lw_ * 0.86, mode='contain')
-        pl.texte(x, y0 + 30 + lw_ * 0.86 + 5, f"PCMI{ph['code']} - {ph['titre']}", 2.1, gras=True)
+        pl.texte(x, y0 + 30 + lw_ * 0.86 + 5, f"{PFX}{ph['code']} - {ph['titre']}", 2.1, gras=True)
         pl.texte(x, y0 + 24, 'Position et angle de prise de vue : voir plan de masse.', 1.7, couleur=GRIS)
     fin(pl, 'PCMI7-8')
 
 
-situation(); masse(); coupes(); facades(); insertion(); photos()
+situation(); masse(); coupes(); facades()
+if d.get('insertion'):      # le photomontage est fourni par l'équipe : sans lui, la planche n'est pas fabriquée
+    insertion()
+photos()
 json.dump({'emprise': EMPRISE, 'sdp': SDP, 'bati': BATI, 'dist': [round(x[0], 2) for x in DIST[:2]], 'tn_ngf': round(TN_NGF, 2), 'pente_pct': PENTE * 100, 'hors_parcelle': not SPARC.contains(SAB)}, open(os.path.join(OUT, 'chiffres.json'), 'w'))
 print(json.dumps(json.load(open(os.path.join(OUT, 'chiffres.json')))))

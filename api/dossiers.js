@@ -138,6 +138,7 @@ function vueCmd(cmd, pourEquipe) {
     lignes: cmd.lignes || null, promo: cmd.promo || null
   };
   if (pourEquipe) { try { o.relances = require('./relances').resume(cmd); } catch (e) { o.relances = null; } }
+  if (pourEquipe) { o.auto = cmd.auto || null; o.autoPossible = require('./auto').COUVERTS.includes(cmd.projet); }
   if (pourEquipe) Object.assign(o, {archive: !!cmd.archive, email: cmd.email, client: nomClient(cmd), reponses: cmd.reponses, reponsesLisibles: lisibles(cmd), projet: cmd.projet, regul: cmd.regul, historique: cmd.historique, lignes: cmd.lignes || null, session: cmd.session, analyse: cmd.analyse || null, aFaire: aFaire(cmd), liensStripe: [cmd.paiements.acompte && cmd.paiements.acompte.pi, cmd.paiements.solde && cmd.paiements.solde.pi].filter(Boolean)});
   return o;
 }
@@ -960,6 +961,23 @@ async function equipeGenerer(req, res, url) {
   const cmd = cmdEquipe(req, res, url); if (!cmd) return;
   if (cmd.statut === 'livre') return repondre(res, 409, {erreur: 'Dossier déjà livré.'});
   const d = await lireJson(req, 200000); if (!d || !d.projet || !d.notice || !d.cerfa) return repondre(res, 400, {erreur: 'Il faut projet, notice et cerfa.'});
+  return fabriquer(res, cmd, d);
+}
+// Fabrication automatique (POST /api/admin/auto?ref=) : la fiche du générateur est construite à partir des réponses du client
+// (api/auto.js), puis les planches sont fabriquées comme ci-dessus. ?essai=1 : rend la fiche et les points à vérifier sans rien fabriquer.
+// Ce que le serveur a supposé est gardé dans cmd.auto.aVerifier, pour la relecture par l'équipe.
+async function equipeAuto(req, res, url) {
+  const cmd = cmdEquipe(req, res, url); if (!cmd) return;
+  if (cmd.statut === 'livre') return repondre(res, 409, {erreur: 'Dossier déjà livré.'});
+  if (!cmd.lieu) return repondre(res, 400, {erreur: 'Dossier sans point sur la carte : pas de fiche terrain.'});
+  const t = await require('./terrain').lireTerrain(+cmd.lieu.lon, +cmd.lieu.lat);
+  const a = require('./auto').construire(cmd, t);
+  if (a.manques && a.manques.length) return repondre(res, 422, {erreur: 'Fabrication automatique impossible pour ce dossier.', manques: a.manques, aVerifier: a.aVerifier});
+  if (url.searchParams.get('essai')) return repondre(res, 200, a);
+  cmd.auto = {date: new Date().toISOString(), aVerifier: a.aVerifier}; sauver(cmd);
+  return fabriquer(res, cmd, a);
+}
+async function fabriquer(res, cmd, d) {
   const t0 = await lancerPython(['-c', 'import matplotlib, shapely, reportlab, pypdf, PIL'], 30000);
   if (t0.e) return repondre(res, 503, {erreur: 'Le générateur de planches n\'est pas installé sur le serveur (image à reconstruire).', detail: t0.se.slice(-400)});
   const job = path.join(dDir(cmd.ref), 'gen'); fs.mkdirSync(path.join(job, 'images'), {recursive: true}); fs.rmSync(path.join(job, 'sortie'), {recursive: true, force: true});
@@ -1029,6 +1047,6 @@ module.exports = {
   verifierPromo, creerDossier, payerDossier,
   REF_RE, STATUTS, nomClient, lireCmd, sauver, vueCmd, commande, etatCommande, paiementRecu, enregistrerProjet, supprimerProjet, commanderProjet, espace,
   clientDossier, clientTexte, clientPlusTard, clientPlan, clientFichier, clientSupprimerFichier, clientMessage, clientConfirmer, clientTerminer, clientValider, clientVoir, clientTelecharger,
-  equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeGenerer, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
+  equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeAuto, equipeGenerer, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
   equipeSupprimerLivrable, equipeEnvoyerApercu, equipeZip, analyser, partAcompte, piecesInitiales, listePieces
 };

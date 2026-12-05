@@ -271,6 +271,8 @@
         <div class="z-liv pile">
           <section class="carte"><h3>Pièces à livrer <span class="cpt">${d.livrables.length}</span></h3>
             ${d.livrables.map(l => `<div class="pl"><button class="nm" type="button" data-s="l:${l.id}"><b>${esc(l.code)}</b> ${esc(l.nom)}</button><small class="note">${l.pages ? l.pages + ' p.' : 'sans aperçu'}</small></div>`).join('') || '<p class="note" style="margin:0">Aucun PDF déposé.</p>'}
+            ${d.statut !== 'livre' && d.autoPossible ? `<button class="btn petit blue-btn" type="button" id="bauto" style="margin-top:10px;width:100%">${d.auto ? 'Refabriquer les plans' : 'Fabriquer les plans automatiquement'}</button><p class="note" id="bauto-msg" style="margin:6px 0 0"></p>` : ''}
+            ${d.auto && d.auto.aVerifier && d.auto.aVerifier.length ? `<div class="note" style="margin:10px 0 0;padding:10px 12px;background:#FFF7E6;border-radius:8px"><b>À vérifier à la relecture</b><ul style="margin:6px 0 0;padding-left:18px">${d.auto.aVerifier.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
             ${d.statut !== 'livre' && window.BPCerfa ? '<button class="btn petit ghost" type="button" id="bcerfa" style="margin-top:10px;width:100%">Pré-remplir le formulaire Cerfa</button>' : ''}
             ${d.statut !== 'livre' ? `<form id="flivr" class="pile" style="margin-top:10px">
               <div class="rang"><label class="field" style="margin:0;flex:1;min-width:110px"><span>Pièce</span><select name="code">${CODES.map(c => `<option>${c}</option>`).join('')}</select></label>
@@ -295,6 +297,15 @@
     const $ = s => el.querySelector(s);
     const items = [...d.fichiers.map(f => ({k: 'f', id: f.id})), ...d.livrables.map(l => ({k: 'l', id: l.id}))];
     el.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => { const [k, id] = b.dataset.s.split(':'); sel = {k, id, n: 1}; zoom = 1; rot = 0; dessinerDossier(); }));
+    // Fabrication automatique des planches à partir des réponses du client (abri, annexe) : une à deux minutes sur le serveur.
+    const bauto = el.querySelector('#bauto');
+    if (bauto) bauto.addEventListener('click', async () => {
+      const msg = el.querySelector('#bauto-msg'); bauto.disabled = true; msg.textContent = 'Fabrication en cours, une à deux minutes…';
+      const r = await api('POST', '/auto?ref=' + encodeURIComponent(d.ref));
+      if (r.ok) { d = Object.assign(d, r.j); const l = d.livrables.find(x => x.pages); if (l) sel = {k: 'l', id: l.id, n: 1}; dessinerDossier(); return; }
+      bauto.disabled = false;
+      msg.innerHTML = '<b>' + esc(r.j.erreur || 'La fabrication a échoué.') + '</b>' + ((r.j.manques || []).length ? '<ul style="margin:6px 0 0;padding-left:18px">' + r.j.manques.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' : '') + (r.j.detail ? '<br><small>' + esc(String(r.j.detail).slice(-300)) + '</small>' : '');
+    });
     el.querySelectorAll('[data-nav]').forEach(b => b.addEventListener('click', () => {
       const i = items.findIndex(x => x.k === sel.k && x.id === sel.id); const n = items[(i + +b.dataset.nav + items.length) % items.length]; sel = {...n, n: 1}; zoom = 1; rot = 0; dessinerDossier();
     }));

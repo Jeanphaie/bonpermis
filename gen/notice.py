@@ -30,11 +30,11 @@ CB = ParagraphStyle('cb', parent=C, fontName='LS-B')
 
 def pied(c, doc):
     c.setFont('LS', 7.5); c.setFillColor(colors.HexColor(G))
-    c.drawString(18 * mm, 10 * mm, n['pied']); c.drawRightString(192 * mm, 10 * mm, f"PCMI4  -  page {doc.page}")
+    c.drawString(18 * mm, 10 * mm, n['pied']); c.drawRightString(192 * mm, 10 * mm, f"{n.get('code', 'PCMI4')}  -  page {doc.page}")
 
 
 doc = SimpleDocTemplate(os.path.join(D, 'sortie', 'PCMI4.pdf'), pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=18 * mm,
-                        title='PCMI4 - Notice descriptive', author=n['auteur'])
+                        title=n.get('code', 'PCMI4') + ' - Notice descriptive', author=n['auteur'])
 f = [Paragraph('NOTICE DESCRIPTIVE', T), Paragraph(n['sous_titre'], S), Spacer(1, 5 * mm)]
 for bloc in n['blocs']:
     if 'h' in bloc:

@@ -30,7 +30,9 @@ for s, (w_mm, den, px) in zip(d['situation'], [(190, 25000, 1100), (150, 5000, 9
     open(f, 'wb').write(lire('https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLES=&CRS=EPSG:4326'
                              f'&BBOX={bbox}&WIDTH={px}&HEIGHT={round(px * 207 / w_mm)}&FORMAT=image/jpeg'))
 out = {}
-for script in ('abri.py', 'notice.py', 'cerfa.py'):
+cj = json.load(open(os.path.join(D, 'cerfa.json')))
+# Cerfa rempli à part dans l'espace équipe quand cerfa.json porte « ignorer »
+for script in ('abri.py', 'notice.py') + (() if cj.get('ignorer') else ('cerfa.py',)):
     r = subprocess.run([sys.executable, os.path.join(ICI, script), D], capture_output=True, text=True, cwd=ICI)
     if r.returncode:
         sys.stderr.write(f'{script} : {r.stderr[-1500:]}'); sys.exit(1)
@@ -42,4 +44,8 @@ S = os.path.join(D, 'sortie')
 pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('PC1', 'Plan de situation', 'PCMI1.pdf'), ('PC2', 'Plan de masse', 'PCMI2.pdf'), ('PC3', 'Plan en coupe', 'PCMI3.pdf'),
           ('PC4', 'Notice descriptive', 'PCMI4.pdf'), ('PC5', 'Plan des façades et toitures', 'PCMI5.pdf'), ('PC6', "Insertion dans l'environnement", 'PCMI6.pdf'),
           ('PC7', 'Photos proche et lointaine (PCMI7 et PCMI8)', 'PCMI7-8.pdf')]
+if d.get('dossier') == 'DP':
+    pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('DP1', 'Plan de situation', 'PCMI1.pdf'), ('DP2', 'Plan de masse', 'PCMI2.pdf'), ('DP3', 'Plan en coupe', 'PCMI3.pdf'),
+              ('DP4', 'Plan des façades et toitures', 'PCMI5.pdf'), ('DP6', "Insertion dans l'environnement", 'PCMI6.pdf'),
+              ('DP7', 'Photos proche et lointaine (DP7 et DP8)', 'PCMI7-8.pdf'), ('NOTICE', 'Notice descriptive', 'PCMI4.pdf')]
 print(json.dumps({'pieces': [dict(code=c, nom=n, fichier=os.path.join(S, f)) for c, n, f in pieces if os.path.exists(os.path.join(S, f))], 'chiffres': out}))

@@ -51,8 +51,11 @@ D = {
  'sansCommun': ['cu', 'daact', 'modif', 'maison'],
  'projets': {
   'abri': [modele('les dimensions, la hauteur et la couleur'),
-           T('dimensions-et-hauteur', 'Dimensions, hauteur, matériau', 'Longueur, largeur, hauteur au plus haut, matériau, toit plat ou en pente. Inutile si vous envoyez la fiche du modèle.',
-             'Exemple : 3 m x 2 m, 2,20 m de haut, bois naturel, toit à 2 pentes', sauf='modele'),
+           # Réponses courtes, une par sujet : le serveur les lit pour fabriquer le dossier tout seul (api/auto.js).
+           T('abri-hauteurs', 'Les hauteurs', 'La hauteur des murs, du sol au bas du toit, et la hauteur au plus haut du toit.', 'Exemple : murs 2,00 m, plus haut 2,60 m'),
+           T('abri-toit', 'Le toit', 'Deux pentes, une pente ou plat ? Son matériau et sa couleur.', 'Exemple : deux pentes, bac acier gris anthracite'),
+           T('abri-murs', 'Les murs', 'Leur matériau et leur couleur.', 'Exemple : bois, lasure naturelle'),
+           T('abri-porte', 'La porte', 'Sa largeur et sa hauteur, et de quel côté elle est : le grand côté ou le petit côté. Y a-t-il des fenêtres ?', 'Exemple : 1,60 m x 1,90 m, sur le petit côté, pas de fenêtre'),
            ],
   'annexe': [T('dimensions-et-hauteur', 'Dimensions, hauteur, toit', 'Longueur, largeur, hauteur au plus haut, toit plat ou en pente. Un croquis à la main pris en photo fait aussi l\'affaire, dans « Autres documents ».', 'Exemple : 6 m x 4 m, 3 m de haut, toit à 2 pentes'),
              T('usage', 'À quoi servira-t-elle', "Et les raccordements prévus : eau, électricité.", 'Exemple : garage pour une voiture, avec l\'électricité'),
