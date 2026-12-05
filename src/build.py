@@ -316,7 +316,7 @@ def page(k):
     # Démarches sans plan (certificat, modificatif, fin de travaux) : ni photos ni suppléments à annoncer.
     svc = k in P and P[k].get('svc')
     # Secteur protégé : compris dans les petits projets à 79 €, supplément de 79 € sur les autres (même règle que src/prix.js).
-    mon = " Près d'un monument : + 79 €." if BASE.get(P[k]['cat'] if k in P else '', 79) > 79 else ''
+    mon = " Près d'un monument : + 79 €." if not svc and BASE.get(P[k]['cat'] if k in P else '', 79) > 79 else ''
     cta_txt = c.get('cta_txt', f"Prêt en {c['delai']} après réception de vos documents." if svc else f"Dossier prêt en {c['delai']} après réception de vos photos.{mon} En copropriété : + 99 €.")
     etape1 = ("Vous envoyez vos documents", "Ce que vous avez déjà : l'arrêté de la mairie, vos plans, quelques lignes sur votre projet. Depuis votre téléphone, une fois le dossier créé.") if svc else ("Vous envoyez un croquis", "Avec vos mesures et quelques photos. Depuis votre téléphone, une fois le dossier créé.")
     etape2 = ("On prépare la demande", "On remplit le formulaire officiel et on réunit les pièces à joindre.") if svc else ("On vérifie les règles de votre mairie", "Si une règle bloque votre projet, on vous le dit avant de dessiner.")
