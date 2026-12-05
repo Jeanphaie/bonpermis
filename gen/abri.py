@@ -153,6 +153,8 @@ def masse():
         if b['surParcelle']:
             libre = libre.difference(SP(pts).buffer(4))
     libre = libre.difference(SAB.buffer(9))
+    vue = libre.intersection(box(fen[0] + 6, fen[1] + 5, fen[2] - 6, fen[3] - 5))      # le libellé reste dans la fenêtre du plan
+    libre = vue if not vue.is_empty else libre
     if libre.geom_type != 'Polygon':
         libre = max(libre.geoms, key=lambda g: g.area)
     cp = polylabel(libre, 0.2)

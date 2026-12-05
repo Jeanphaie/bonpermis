@@ -72,7 +72,10 @@ function construire(cmd, T) {
   const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
   const W = Math.max(...xs) - Math.min(...xs) + 12, H = Math.max(...ys) - Math.min(...ys) + 12;
   // Fenêtre du plan de masse au 1/250 : la parcelle entière si elle tient (70 m x 58 m utiles), sinon centrée sur la construction.
-  const tient = W <= 70 && H <= 58, fw = tient ? Math.max(W, 30) : 70, fh = tient ? Math.max(H, 26) : 58, ox = tient ? cx : 0, oy = tient ? cy : 0;
+  // Grande parcelle : la fenêtre glisse vers le centre de la parcelle autant que possible, la construction restant à 8 m au moins du bord.
+  const tient = W <= 70 && H <= 58, fw = tient ? Math.max(W, 30) : 70, fh = tient ? Math.max(H, 26) : 58, r = Math.hypot(L, l) / 2 + 8;
+  const borne = (c, t) => Math.max(r - t / 2, Math.min(t / 2 - r, c));
+  const ox = tient ? cx : borne(cx, fw), oy = tient ? cy : borne(cy, fh);
   const fenetre = [ox - fw / 2, oy - fh / 2, ox + fw / 2, oy + fh / 2].map(v => Math.round(v * 10) / 10);
   if (!tient) aVerifier.push('Grande parcelle : le plan de masse est centré sur la construction, toute la parcelle n\'y figure pas.');
   // Voie : le côté de la parcelle le plus proche du point de l'adresse ; nom de rue tiré de l'adresse.
