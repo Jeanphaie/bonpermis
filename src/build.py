@@ -52,8 +52,8 @@ def maj(k):
     return PAGES.get(k, {}).get('maj', MAJ)
 
 # Prix de base par projet (pour les données structurées). Même grille que le simulateur.
-BASE = {'petits': 149, 'ext': 149, 'agrandir': 349, 'garage': 319, 'toit': 149, 'maison': 690,
-        'usage': 349, 'demol': 149, 'cu': 89, 'modif': 249, 'daact': 49}
+BASE = {'petits': 79, 'ext': 79, 'agrandir': 349, 'garage': 319, 'toit': 79, 'maison': 690,
+        'usage': 349, 'demol': 79, 'cu': 89, 'modif': 249, 'daact': 49}
 
 e = lambda s: html.escape(s, quote=True)
 
@@ -192,7 +192,7 @@ def tuiles_accueil(base=''):
     def t_regul(k, titre, sous, image):
         return (f'<a class="tile" href="{base}{URL[k]}/"><img src="{base}img/{image}.webp" alt="" loading="lazy" width="480" height="480">'
                 f'<span>{titre}<small>{sous}</small></span></a>')
-    out.append('<div class="group"><div class="group-h"><h3>Travaux déjà faits, à régulariser</h3><small>Dès 149 €</small></div><div class="tiles">'
+    out.append('<div class="group"><div class="group-h"><h3>Travaux déjà faits, à régulariser</h3><small>Dès 79 €</small></div><div class="tiles">'
                + t_regul('regul', 'Véranda déjà posée', 'Jamais déclarée', REGUL_IMG)
                + t_regul('regul', 'Abri déjà construit', 'Jamais déclaré', '46-regul-abri')
                + t_regul('regul', 'Garage déjà transformé', 'Jamais déclaré', '47-regul-garage')
@@ -225,7 +225,7 @@ def accueil():
           faq_ld(corps)]
     titre = 'Déclaration préalable et permis de construire | Le Bon Permis'
     desc = ("Abri, piscine, extension : envoyez un croquis, on vérifie les règles de votre mairie et on prépare tout le dossier. "
-            "Dès 149 €, prêt en 48 h.")
+            "Dès 79 €, prêt en 48 h.")
     return head(titre, desc, '', '', ld) + '<body>\n\n' + entete('', True) + '\n' + corps + '\n' + pied('') + OVERLAY + '<script src="assets/adresse.js"></script>\n' + scripts('')
 
 
@@ -335,7 +335,7 @@ def page(k):
         '<details class="besoin"><summary>Ce qu\'il faut nous envoyer</summary><ul class="need-list">'
         + ''.join(f'<li><i>{t}</i>{e(x)}</li>' for t, x in zip(['Le projet', 'Les mesures', 'Les photos'], need)) + '</ul></details>')
     cat = 'regul' if simu == 'regul' else P[simu]['cat']
-    prix_num = BASE.get(cat, 149)
+    prix_num = BASE.get(cat, 79)
     ld = [
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Le Bon Permis", "item": DOMAINE + "/"},
@@ -547,7 +547,7 @@ def page_plan_masse():
     <div class="page-art"><img src="../img/28-plan-masse.webp" alt="Un plan de masse : le terrain vu du dessus, la maison et le projet" width="480" height="480" fetchpriority="high"></div>
   </div>
   <div class="wrap">
-    <div id="pm-outil" class="outil-carte" data-prix="{PRIX_PLAN}" data-etude="{PRIX_ETUDE}" data-dossier="149" aria-live="polite"><p class="pm-note">Chargement…</p></div>
+    <div id="pm-outil" class="outil-carte" data-prix="{PRIX_PLAN}" data-etude="{PRIX_ETUDE}" data-dossier="79" aria-live="polite"><p class="pm-note">Chargement…</p></div>
     <p class="outil-sous">Aperçu gratuit · PDF prêt à déposer {PRIX_PLAN} € · <a href="../plan-de-situation/">Plan de situation gratuit</a></p>
   </div>
 </section>
@@ -575,7 +575,7 @@ def page_plan_masse():
     <div class="prices formules" style="margin-top:24px">
       <div class="price"><h3>Le plan de masse</h3><div class="amount">{PRIX_PLAN} €</div><p>Plan de masse coté et plan de situation, en PDF, tout de suite. Ne dit pas si votre projet est autorisé.</p></div>
       <div class="price"><h3>Le plan vérifié</h3><div class="amount">{PRIX_ETUDE} €</div><p>Le plan, et on vérifie les règles de votre mairie : votre projet passe ou non. Réponse sous 48 h ouvrées.</p></div>
-      <div class="price star"><span class="badge">RECOMMANDÉ</span><h3>Le dossier complet</h3><div class="amount"><small>dès</small> 149 €</div><p>Règles de votre mairie vérifiées, tous les plans d'après votre croquis, le formulaire. Prêt en 48 h.</p><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
+      <div class="price star"><span class="badge">RECOMMANDÉ</span><h3>Le dossier complet</h3><div class="amount"><small>dès</small> 79 €</div><p>Règles de votre mairie vérifiées, tous les plans d'après votre croquis, le formulaire. Prêt en 48 h.</p><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
     </div>
     <p class="formules-note">Ce que vous avez payé est déduit de la formule au-dessus pendant 30 jours. Le <a href="../plan-de-situation/">plan de situation</a> seul est gratuit.</p>
   </div>
@@ -650,7 +650,7 @@ def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=Non
 def page_projets():
     sections = f'''<section class="page-sec chooser" style="padding-top:0">
   <div class="wrap"><div id="groups">{tuiles_accueil('../')}</div>
-  <div class="facts" style="margin:28px 0 0"><span><b>Dès 149 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 249 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
+  <div class="facts" style="margin:28px 0 0"><span><b>Dès 79 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 79 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
 </section>
 <section class="page-sec alt">
   <div class="wrap narrow">
@@ -660,7 +660,7 @@ def page_projets():
     return _page_simple('projets/', 'Tous les projets : déclaration ou permis ? | Le Bon Permis',
                         "Abri, piscine, extension, véranda, clôture, toiture, maison neuve, travaux déjà faits : choisissez votre projet et voyez la démarche, le prix et le délai.",
                         'Votre dossier de travaux, fait pour vous',
-                        "Déclaration préalable dès 149 €, permis de construire dès 249 €. Un croquis suffit : on trace les plans et on remplit le formulaire. Choisissez votre projet pour voir votre prix.",
+                        "Déclaration préalable et permis de construire dès 79 €. Un croquis suffit : on trace les plans et on remplit le formulaire. Choisissez votre projet pour voir votre prix.",
                         sections, fil='Projets', serre=True)
 
 
@@ -706,7 +706,7 @@ def page_comment():
       <li><i>La mairie répond</i>Un mois pour une déclaration préalable, deux mois pour un permis de maison, un mois de plus près d'un monument historique.</li>
       <li><i>Si la mairie refuse à cause de nous</i>On corrige et on redépose, gratuitement. <a href="../tarifs/#garantie">Voir les conditions</a></li>
     </ul>
-    <div class="cta-box"><div><b>Votre dossier, dès 149 €</b><span>Choisissez votre projet : deux ou trois questions, puis votre prix.</span></div><a class="btn blue-btn" href="../projets/">Choisir mon projet</a></div>
+    <div class="cta-box"><div><b>Votre dossier, dès 79 €</b><span>Choisissez votre projet : deux ou trois questions, puis votre prix.</span></div><a class="btn blue-btn" href="../projets/">Choisir mon projet</a></div>
   </div>
 </section>'''
     return _page_simple('comment-ca-marche/', 'Comment ça marche : du croquis au dossier de mairie | Le Bon Permis',
@@ -794,7 +794,7 @@ def _faq_bloc(qr):
 
 
 GUIDE_CTA = f'''<div class="cta-box"><div><b>Votre plan de masse en 2 minutes, {PRIX_PLAN} €</b><span>Tapez votre adresse, posez votre projet : les distances se calculent toutes seules. Aperçu gratuit.</span></div><a class="btn blue-btn" href="../plan-de-masse/">Faire mon plan</a></div>
-    <div class="cta-box"><div><b>Ou on fait tout le dossier, dès 149 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div><a class="btn ghost" href="../projets/">Voir mon prix</a></div>'''
+    <div class="cta-box"><div><b>Ou on fait tout le dossier, dès 79 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div><a class="btn ghost" href="../projets/">Voir mon prix</a></div>'''
 
 
 def page_exemple_masse():
@@ -919,7 +919,7 @@ def page_coupe():
       <li><h3>Cotez les hauteurs</h3><p>Du sol au bas du toit, du sol au sommet. Ce sont elles que la mairie compare à son règlement.</p></li>
     </ol>
     <p class="rules-src">Pièce prévue par l'article R. 431-10 du code de l'urbanisme. Mis à jour le {date_txt('2026-11-25')}.</p>
-    <div class="cta-box"><div><b>On fait votre dossier, plan de coupe compris, dès 149 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
+    <div class="cta-box"><div><b>On fait votre dossier, plan de coupe compris, dès 79 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
     <p class="guide-liens">À lire aussi : <a href="../exemple-plan-de-masse/">Exemples de plan de masse</a> · <a href="../comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a> · <a href="../pieces-du-dossier/">Toutes les pièces du dossier</a></p>
   </div>
 </section>
@@ -954,7 +954,7 @@ def page_pieces():
   <div class="wrap">
     <div class="pieces">{cartes}</div>
     <p class="rules-src">Exemples tirés d'un dossier réel d'extension de maison, nom et adresse masqués, publié avec l'accord de la cliente. La liste exacte des pièces dépend du projet : la mairie peut en demander d'autres (secteur protégé, copropriété). À ces plans s'ajoute le formulaire officiel (Cerfa).</p>
-    <div class="cta-box"><div><b>On prépare toutes ces pièces pour vous, dès 149 €</b><span>À partir de votre croquis, de vos mesures et de vos photos. Prêt en 48 h.</span></div><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
+    <div class="cta-box"><div><b>On prépare toutes ces pièces pour vous, dès 79 €</b><span>À partir de votre croquis, de vos mesures et de vos photos. Prêt en 48 h.</span></div><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
   </div>
 </section>'''
     return _page_simple('pieces-du-dossier/', 'Pièces du dossier : DP1 à DP8, PCMI1 à 8 | Le Bon Permis',
@@ -975,7 +975,7 @@ def page_tarifs():
     <div>
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>Tarifs</span></nav>
     <h1>Tarifs</h1>
-    <p class="answer">Un prix clair, que vous connaissez avant de payer. Le plan de masse seul à {PRIX_PLAN} €, le plan vérifié à {PRIX_ETUDE} €, le dossier complet dès 149 €.</p>
+    <p class="answer">Un prix clair, que vous connaissez avant de payer. Le plan de masse seul à {PRIX_PLAN} €, le plan vérifié à {PRIX_ETUDE} €, le dossier complet dès 79 €.</p>
     <div class="hero-cta"><a class="btn blue-btn" href="../projets/">Voir mon prix en une minute</a><a class="btn ghost" href="../plan-de-masse/">Plan de masse à {PRIX_PLAN} €</a></div>
     </div>
     <div class="page-art"><img src="../img/43-etape-dossier.webp" alt="Un dossier de plans prêt à déposer : plan de masse, façades, coupe" width="640" height="640" fetchpriority="high"></div>
@@ -985,8 +985,8 @@ def page_tarifs():
 {corps_src}
 </main>
 """
-    h = head('Tarifs : déclaration préalable dès 149 € | Le Bon Permis',
-             f"Tous les prix du Bon Permis : plan de masse {PRIX_PLAN} €, plan vérifié {PRIX_ETUDE} €, déclaration préalable dès 149 €, permis de construire dès 249 €. Options et garantie.",
+    h = head('Tarifs : déclaration préalable dès 79 € | Le Bon Permis',
+             f"Tous les prix du Bon Permis : plan de masse {PRIX_PLAN} €, plan vérifié {PRIX_ETUDE} €, déclaration préalable et permis de construire dès 79 €. Options et garantie.",
              'tarifs/', base, ld)
     return h + '<body data-page="legal">\n\n' + entete(base, False) + '\n' + corps + '\n' + pied(base) + OVERLAY + scripts(base)
 
@@ -1013,7 +1013,7 @@ def page_plan_situation():
     </div>
     <div class="page-art"><img src="../img/45-plan-situation-carte.webp" alt="Un terrain entouré sur le plan d'un quartier" width="640" height="640" fetchpriority="high"></div>
   </div>
-  <div class="wrap"><div id="ps-res" class="outil-carte" data-plan="{PRIX_PLAN}" data-etude="{PRIX_ETUDE}" data-dossier="149" aria-live="polite" hidden></div></div>
+  <div class="wrap"><div id="ps-res" class="outil-carte" data-plan="{PRIX_PLAN}" data-etude="{PRIX_ETUDE}" data-dossier="79" aria-live="polite" hidden></div></div>
 </section>
 
 <section class="page-sec">
@@ -1030,7 +1030,7 @@ def page_plan_situation():
   </div>
   <div class="wrap narrow">
     <div class="cta-box">
-      <div><b>On fait tout le dossier, dès 149 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div>
+      <div><b>On fait tout le dossier, dès 79 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div>
       <a class="btn blue-btn" href="../projets/">Voir mon prix</a>
     </div>
   </div>
