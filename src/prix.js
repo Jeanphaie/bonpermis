@@ -89,8 +89,9 @@
     if (a.size==='dp40') v.note.push('Entre 20 et 40 m², une déclaration suffit si votre terrain est en zone urbaine. Sinon, il faut un permis à ' + (c==='petits' ? 79 : 490) + ' €. On le vérifie avec votre adresse et on vous prévient avant de commencer.');
     if (a.total==='oui' && c==='agrandir' && v.kind==='dp') v.note.push('Comme la maison dépassera 150 m², un architecte devra signer si un permis s\'avère nécessaire. On vous prévient avant de commencer.');
     if (a.total==='nsp') v.note.push('Si la maison dépasse 150 m² après les travaux, un architecte devient obligatoire. On le vérifie et on vous prévient.');
-    v.abf = a.abf==='oui' ? 79 : 0;
-    if (a.abf==='nsp') v.note.push('On vérifie avec votre adresse si vous êtes en quartier protégé. Les 79 € ne sont ajoutés que si c\'est le cas, et avec votre accord.');
+    // Secteur protégé : compris dans les petits projets à 79 €, supplément sur les autres.
+    v.abf = (a.abf==='oui' && v.base > 79) ? 79 : 0;
+    if (a.abf==='nsp' && v.base > 79) v.note.push('On vérifie avec votre adresse si vous êtes en quartier protégé. Les 79 € ne sont ajoutés que si c\'est le cas, et avec votre accord.');
     v.copro = a.copro==='oui' ? 99 : 0;
     if (AMENAG.includes(c)) v.amenag = prixAmenag(c, a);
     return v;

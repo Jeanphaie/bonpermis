@@ -315,7 +315,9 @@ def page(k):
                                       "Un refus ou une pièce manquante à cause d'une erreur dans le dossier ? On corrige et on redépose, sans rien vous facturer."])
     # Démarches sans plan (certificat, modificatif, fin de travaux) : ni photos ni suppléments à annoncer.
     svc = k in P and P[k].get('svc')
-    cta_txt = c.get('cta_txt', f"Prêt en {c['delai']} après réception de vos documents." if svc else f"Dossier prêt en {c['delai']} après réception de vos photos. Près d'un monument : + 79 €. En copropriété : + 99 €.")
+    # Secteur protégé : compris dans les petits projets à 79 €, supplément de 79 € sur les autres (même règle que src/prix.js).
+    mon = " Près d'un monument : + 79 €." if BASE.get(P[k]['cat'] if k in P else '', 79) > 79 else ''
+    cta_txt = c.get('cta_txt', f"Prêt en {c['delai']} après réception de vos documents." if svc else f"Dossier prêt en {c['delai']} après réception de vos photos.{mon} En copropriété : + 99 €.")
     etape1 = ("Vous envoyez vos documents", "Ce que vous avez déjà : l'arrêté de la mairie, vos plans, quelques lignes sur votre projet. Depuis votre téléphone, une fois le dossier créé.") if svc else ("Vous envoyez un croquis", "Avec vos mesures et quelques photos. Depuis votre téléphone, une fois le dossier créé.")
     etape2 = ("On prépare la demande", "On remplit le formulaire officiel et on réunit les pièces à joindre.") if svc else ("On vérifie les règles de votre mairie", "Si une règle bloque votre projet, on vous le dit avant de dessiner.")
     etape3 = ("Vous recevez la demande prête à déposer", f"Le formulaire rempli et ses pièces, relus par une deuxième personne. En {e(c['delai'])}.") if svc else ("Vous recevez le dossier prêt à déposer", f"Tous les plans, le formulaire rempli, relus par une deuxième personne. En {e(c['delai'])}.")
@@ -326,7 +328,7 @@ def page(k):
         cta_prix = 'Dès ' + offres[0][0]
         cta_lignes = '<ul class="cta-offres">' + ''.join(f'<li><b>{e(p)}</b> {e(t)}</li>' for p, t in offres) + '</ul>'
         if 'cta_txt' not in c:
-            cta_txt = "Délais comptés à partir de la réception de vos photos. Prix TTC, tout compris. Près d'un monument : + 79 €. En copropriété : + 99 €."
+            cta_txt = f"Délais comptés à partir de la réception de vos photos. Prix TTC, tout compris.{mon} En copropriété : + 99 €."
     else:
         faits_prix = f"<span><b>{e(c['prix'])}</b>Prix TTC tout compris</span><span><b>{e(c['delai'])}</b>Dossier prêt</span>"
         cta_prix, cta_lignes = c['prix'], ''
