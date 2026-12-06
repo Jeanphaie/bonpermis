@@ -81,8 +81,13 @@ const couverte = (piece, cmd) => !!piece.sauf && (piece.sauf === 'plan' ? cmd.pi
 const apres = piece => /^cerfa-/.test(piece.id);
 const AVANT_APERCU = ['brouillon', 'elements', 'verification', 'preparation'];
 // Le plan où le client place son projet est facultatif en général, mais indispensable pour les projets fabriqués automatiquement.
-const planExige = (piece, cmd) => piece.type === 'plan' && require('./auto').COUVERTS.includes(cmd.projet);
-const facultative = (piece, cmd) => (!!piece.facultatif && !planExige(piece, cmd)) || couverte(piece, cmd) || (piece.id === 'projet' && require('./auto').COUVERTS.includes(cmd.projet)) || piece.id === 'secte-references' || (apres(piece) && AVANT_APERCU.includes(cmd.statut));
+// Il l'est aussi pour une piscine ou un carport : sans lui, rien ne dit où l'ouvrage se trouve sur le terrain.
+const planExige = (piece, cmd) => piece.type === 'plan' && (require('./auto').COUVERTS.includes(cmd.projet) || ['piscine', 'carport'].includes(cmd.projet));
+// « Le projet en quelques mots » fait double emploi dès que le projet a ses propres questions (dimensions, matériaux, liste des fenêtres) :
+// il n'est exigé que là où il est la seule description (certificat d'urbanisme, fin de travaux, permis modificatif, projet sans liste).
+const decritAilleurs = cmd => cmd.kind !== 'svc' && !!(PIECES && PIECES.projets[cmd.projet]) && !['cu', 'daact', 'modif'].includes(cmd.projet);
+// Une seule photo exigée pour commencer quand le projet n'a pas la sienne : la maison vue de la rue. L'endroit des travaux devient « si vous l'avez ».
+const facultative = (piece, cmd) => (!!piece.facultatif && !planExige(piece, cmd)) || couverte(piece, cmd) || (piece.id === 'projet' && decritAilleurs(cmd)) || piece.id === 'endroit' || piece.id === 'secte-references' || (apres(piece) && AVANT_APERCU.includes(cmd.statut));
 function etatPiece(piece, cmd) {
   if (piece.statut === 'valide' || piece.statut === 'a_refaire') return piece.statut;
   const plein = piece.type === 'texte' ? !!(piece.texte || '').trim() : piece.type === 'plan' ? !!piece.plan : cmd.fichiers.some(f => f.piece === piece.id);

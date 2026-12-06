@@ -113,9 +113,9 @@ function abri(cmd, T) {
   else aVerifier.push('Dimensions de la porte non données : dessinée à 0,90 m x 1,90 m.');
   if (/grand cote|long cote|cote long|longueur|facade/.test(sansAccent(tp))) aVerifier.push('Le client place la porte sur le grand côté : le générateur la dessine sur le pignon. À corriger à la main.');
   if (/fenetre/.test(sansAccent(tp)) && !/pas de fenetre|sans fenetre|aucune fenetre/.test(sansAccent(tp))) aVerifier.push('Le client mentionne une fenêtre : le générateur n\'en dessine pas. À ajouter à la main.');
-  const proche = image(cmd, regul ? ['regul-photos', 'endroit'] : ['endroit', 'regul-photos']), loin = image(cmd, ['rue']);
-  if (!proche) manques.push('Photo de l\'endroit des travaux manquante.');
-  if (!loin) manques.push('Photo de la maison vue de la rue manquante.');
+  let proche = image(cmd, regul ? ['regul-photos', 'endroit'] : ['endroit', 'regul-photos']), loin = image(cmd, ['rue']) || image(cmd, ['rue', 'endroit', 'regul-photos'], 1);
+  if (!proche && !loin) manques.push('Aucune photo reçue (la maison vue de la rue, ou l\'endroit des travaux).');
+  else if (!proche || !loin || proche === loin) { proche = proche || loin; loin = loin || proche; aVerifier.push('Une seule photo reçue : elle sert de vue proche et de vue lointaine. Demander au client l\'autre vue (endroit des travaux, ou maison vue de la rue).'); }
   if (manques.length) return {manques, aVerifier};
 
   const c0 = [+f.c[0], +f.c[1]];
