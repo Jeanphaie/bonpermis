@@ -829,3 +829,9 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 .vdetail>summary::after{content:'+';font-size:20px;color:var(--accent);font-weight:400}
 .vdetail[open]>summary::after{content:'−'}
 .vprix b{white-space:nowrap}
+
+/* Offre de lancement mise en avant en haut des pages */
+.hero-pay{margin:14px 0 14px;background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15.5px;line-height:1.4;color:var(--ink)}
+.hero-pay b{color:var(--accent)}
+.facts .fact-pay{background:var(--accent-soft);border-color:var(--accent-soft)}
+.facts .fact-pay b{color:var(--accent)}

@@ -30,6 +30,9 @@ ADS_DOSSIER = 'GGCQCMTN3cAdEPy35qRF'
 ADS_APERCU = 'u-XoCMfN3cAdEPy35qRF'
 # Offre de lancement (03/12/2026) : rien à payer avant l'aperçu des plans. Doit suivre CONF.offre du serveur (api/base.js).
 OFFRE_LANCEMENT = True
+# Le même message, mis en avant en haut des pages : dans la rangée d'arguments, et en ligne sous le titre.
+FAIT_OFFRE = '<span class="fact-pay"><b>0 € aujourd\'hui</b>Payez après avoir vu vos plans</span>' if OFFRE_LANCEMENT else ''
+HERO_OFFRE = '<p class="hero-pay"><b>0 € aujourd\'hui.</b> Vous payez seulement après avoir vu vos plans.</p>' if OFFRE_LANCEMENT else ''
 LEGAL = [('mentions-legales', 'Mentions légales'), ('cgv', 'Conditions générales de vente'), ('confidentialite', 'Politique de confidentialité')]
 
 D = json.loads((SRC / 'data.json').read_text(encoding='utf-8'))
@@ -245,6 +248,8 @@ def faq_ld(src):
 
 def accueil():
     corps = (SRC / 'accueil.html').read_text(encoding='utf-8').replace('{{TUILES}}', tuiles_accueil())
+    if not OFFRE_LANCEMENT:
+        corps = re.sub(r'<!--offre-->.*?<!--/offre-->\n?', '', corps, flags=re.S)
     ld = [{"@context": "https://schema.org", **ORGA},
           {"@context": "https://schema.org", "@type": "WebSite", "name": "Le Bon Permis", "url": DOMAINE + "/", "inLanguage": "fr-FR"},
           faq_ld(corps)]
@@ -392,7 +397,7 @@ def page(k):
       {haut if c.get('heroq') else ''}
       <p class="answer">{e(c['chapo'])}</p>
       {'' if c.get('heroq') else haut}
-      <div class="facts">{faits_prix}<span><b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[0])}</b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[1])}</span></div>
+      <div class="facts">{FAIT_OFFRE}{faits_prix}<span><b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[0])}</b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[1])}</span></div>
     </div>
     <div class="page-art"><img src="../img/{img(k)}.webp" alt="{e(n)} : illustration du projet" width="480" height="480" fetchpriority="high"></div>
   </div>
@@ -717,8 +722,8 @@ def page_qui():
 
 def page_projets():
     sections = f'''<section class="page-sec chooser" style="padding-top:0">
-  <div class="wrap"><div id="groups">{tuiles_accueil('../')}</div>
-  <div class="facts" style="margin:28px 0 0"><span><b>Dès 79 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 79 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
+  <div class="wrap">{HERO_OFFRE}<div id="groups">{tuiles_accueil('../')}</div>
+  <div class="facts" style="margin:28px 0 0">{FAIT_OFFRE}<span><b>Dès 79 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 79 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
 </section>
 <section class="page-sec alt">
   <div class="wrap narrow">
