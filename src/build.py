@@ -156,7 +156,7 @@ def pied(base):
     blocs = ''.join(
         f'<div><b>{e(t)}</b><ul>' + ''.join(f'<li><a href="{base}{URL[k]}/">{e(nom(k))}</a></li>' for k in ks if k in URL) + '</ul></div>'
         for t, ks in cols)
-    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
+    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
     return f'''<footer>
   <div class="wrap">
     <nav class="plan" aria-label="Tous les projets">{blocs}</nav>
@@ -223,9 +223,16 @@ def tuiles_accueil(base=''):
     return ''.join(out)
 
 
-ORGA = {"@type": "Organization", "@id": DOMAINE + "/#org", "name": "Le Bon Permis", "url": DOMAINE + "/",
+ORGA = {"@type": "Organization", "@id": DOMAINE + "/#org", "name": "Le Bon Permis", "alternateName": ["bonpermis.fr", "Bon Permis"], "url": DOMAINE + "/",
+        "logo": DOMAINE + "/img/logo-le-bon-permis.png",
         "description": "Dossiers de déclaration préalable et de permis de construire pour les particuliers, partout en France. Un service de LK Invest.",
-        "parentOrganization": {"@type": "Organization", "name": "LK Invest"}, "areaServed": "FR", "telephone": "+33184166553", "email": EMAIL}
+        "knowsAbout": ["déclaration préalable de travaux", "permis de construire", "plan de masse", "plan de situation", "plan local d'urbanisme"],
+        "parentOrganization": {"@type": "Organization", "name": "LK Invest", "legalName": "LK Invest SAS",
+                               "identifier": {"@type": "PropertyValue", "propertyID": "SIREN", "value": "932443625"}, "vatID": "FR73932443625",
+                               "address": {"@type": "PostalAddress", "streetAddress": "51 rue Lepic", "postalCode": "75018", "addressLocality": "Paris", "addressCountry": "FR"}},
+        "areaServed": "FR", "telephone": "+33184166553", "email": EMAIL,
+        "contactPoint": {"@type": "ContactPoint", "telephone": "+33184166553", "email": EMAIL, "contactType": "customer service", "availableLanguage": "fr",
+                         "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}}}
 
 
 def faq_ld(src):
@@ -663,6 +670,48 @@ def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=Non
 """
     return (head(titre_page, desc, chemin, base, ld) + '<body data-page="legal">\n\n' + entete(base, False) + '\n' + corps + '\n' + pied(base) + OVERLAY
             + scripts_sup + scripts(base))
+
+
+def page_qui():
+    """Carte d'identité du service : dit clairement qui on est, ce qu'on fait et ce qu'on ne fait pas.
+    Sert aux visiteurs, et aux moteurs et assistants qui confondent le nom avec le permis de conduire."""
+    qr = [("Le Bon Permis, c'est quoi ?", "Un service en ligne qui prépare les dossiers de déclaration préalable de travaux et de permis de construire des particuliers. Vous envoyez un croquis avec vos mesures, on vérifie les règles de votre mairie et on prépare tous les plans et le formulaire."),
+          ("Est-ce que Le Bon Permis a un lien avec le permis de conduire ?", "Non, aucun. Le Bon Permis (bonpermis.fr) s'occupe uniquement d'urbanisme : déclaration préalable de travaux, permis de construire, plans pour la mairie."),
+          ("Le Bon Permis est-il un service de l'État ou de la mairie ?", "Non. C'est une entreprise privée, sans lien avec les mairies ni avec aucune administration. C'est vous qui déposez le dossier à votre nom, ou nous à votre place si vous prenez l'option dépôt."),
+          ("Qui est derrière Le Bon Permis ?", "LK Invest, société par actions simplifiée installée 51 rue Lepic à Paris 18e, immatriculée au RCS de Paris sous le numéro 932 443 625.")]
+    faq = ''.join(f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in qr)
+    sections = f'''<section class="page-sec legal-page" style="padding-top:0">
+  <div class="wrap narrow">
+    <h2>Ce qu'on fait</h2>
+    <ul>
+      <li>Le dossier complet de <a href="../projets/">déclaration préalable ou de permis de construire</a> : tous les plans, la notice, le formulaire rempli. Dès 79 €.</li>
+      <li>La vérification des règles de votre mairie (le PLU) avant de dessiner. Si une règle bloque votre projet, on vous le dit.</li>
+      <li>La <a href="../regularisation-travaux/">régularisation de travaux déjà faits</a>, y compris <a href="../regularisation-avant-vente/">avant une vente</a>.</li>
+      <li>Un <a href="../plan-de-masse/">plan de masse en ligne</a> à 29 € et un <a href="../plan-de-situation/">plan de situation gratuit</a>.</li>
+    </ul>
+    <h2>Pour qui</h2>
+    <p>Les particuliers, partout en France : abri de jardin, piscine, clôture, pergola, carport, extension, véranda, garage transformé, maison neuve.</p>
+    <h2>Comment on travaille</h2>
+    <p>Vous fournissez le projet, même en croquis. On le met en forme et on vérifie qu'il respecte le règlement de votre commune. Chaque dossier est fait sur mesure et relu par une deuxième personne. Délai : 48 h pour une déclaration préalable, 5 jours pour un permis de construire. Le détail est sur la page <a href="../comment-ca-marche/">Comment ça marche</a>, les prix sur la page <a href="../tarifs/">Tarifs</a>.</p>
+    <h2>Ce qu'on n'est pas</h2>
+    <ul>
+      <li>Rien à voir avec le permis de conduire : ici, on ne parle que de travaux et de mairie.</li>
+      <li>Pas une administration : une entreprise privée, sans lien avec les mairies.</li>
+      <li>Quand la loi impose un architecte (maison de plus de 150 m² après travaux, projet au nom d'une société), on vous met en relation avec un architecte partenaire.</li>
+    </ul>
+    <h2>La société</h2>
+    <p>Le Bon Permis est un service de LK Invest, société par actions simplifiée au capital de 1 000 €, 51 rue Lepic, 75018 Paris, RCS Paris 932 443 625. Voir les <a href="../mentions-legales/">mentions légales</a>.</p>
+    <h2>Nous joindre</h2>
+    <p><a href="{TEL_HREF}">{TEL}</a>, du lundi au vendredi, 9 h à 18 h. Ou <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+    <div class="faq">{faq}</div>
+  </div>
+</section>'''
+    ld = [dict({"@context": "https://schema.org"}, **ORGA),
+          {"@context": "https://schema.org", "@type": "AboutPage", "url": DOMAINE + "/qui-sommes-nous/", "about": {"@id": DOMAINE + "/#org"}, "inLanguage": "fr-FR"},
+          faq_ld(faq)]
+    return _page_simple('qui-sommes-nous/', 'Qui sommes-nous ? Le Bon Permis, dossiers de mairie en ligne',
+                        "Le Bon Permis (bonpermis.fr) prépare les dossiers de déclaration préalable et de permis de construire des particuliers, partout en France. Un service de LK Invest, Paris.",
+                        'Qui sommes-nous', "Le Bon Permis (bonpermis.fr) prépare en ligne les dossiers de déclaration préalable et de permis de construire des particuliers, partout en France.", sections, ld)
 
 
 def page_projets():
@@ -1133,7 +1182,7 @@ def main():
     (SITE / 'plan-de-situation' / 'index.html').write_text(typo(page_plan_situation()), encoding='utf-8')
     chemins.append('plan-de-situation/')
     copier_exemples()
-    for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions),
+    for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions), ('qui-sommes-nous', page_qui),
                              ('exemple-plan-de-masse', page_exemple_masse), ('comment-faire-un-plan-de-masse', page_tuto_masse),
                              ('plan-de-coupe', page_coupe), ('pieces-du-dossier', page_pieces)):
         (SITE / chemin).mkdir(exist_ok=True)
