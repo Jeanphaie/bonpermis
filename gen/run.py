@@ -32,7 +32,7 @@ for s, (w_mm, den, px) in zip(d['situation'], [(190, 25000, 1100), (150, 5000, 9
 out = {}
 cj = json.load(open(os.path.join(D, 'cerfa.json')))
 # Cerfa rempli à part dans l'espace équipe quand cerfa.json porte « ignorer »
-GEN = {'cloture': 'cloture.py'}.get(d.get('generateur'), 'abri.py')      # un générateur de planches par type d'ouvrage
+GEN = {'cloture': 'cloture.py', 'piscine': 'piscine.py'}.get(d.get('generateur'), 'abri.py')      # un générateur de planches par type d'ouvrage
 for script in (GEN, 'notice.py') + (() if cj.get('ignorer') else ('cerfa.py',)):
     r = subprocess.run([sys.executable, os.path.join(ICI, script), D], capture_output=True, text=True, cwd=ICI)
     if r.returncode:

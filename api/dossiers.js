@@ -82,7 +82,7 @@ const apres = piece => /^cerfa-/.test(piece.id);
 const AVANT_APERCU = ['brouillon', 'elements', 'verification', 'preparation'];
 // Le plan où le client place son projet est facultatif en général, mais indispensable pour les projets fabriqués automatiquement.
 // Il l'est aussi pour une piscine ou un carport : sans lui, rien ne dit où l'ouvrage se trouve sur le terrain.
-const planExige = (piece, cmd) => piece.type === 'plan' && (require('./auto').COUVERTS.includes(cmd.projet) || ['piscine', 'carport'].includes(cmd.projet));
+const planExige = (piece, cmd) => piece.type === 'plan' && (require('./auto').COUVERTS.includes(cmd.projet) || cmd.projet === 'carport');
 // « Le projet en quelques mots » fait double emploi dès que le projet a ses propres questions (dimensions, matériaux, liste des fenêtres) :
 // il n'est exigé que là où il est la seule description (certificat d'urbanisme, fin de travaux, permis modificatif, projet sans liste).
 const decritAilleurs = cmd => cmd.kind !== 'svc' && !!(PIECES && PIECES.projets[cmd.projet]) && !['cu', 'daact', 'modif'].includes(cmd.projet);

@@ -3,10 +3,11 @@
    construire(cmd, terrain) rend {projet, notice, cerfa, photos, aVerifier, manques}.
    - manques   : ce qui empêche de fabriquer (le dossier reste à faire à la main ou à compléter par le client) ;
    - aVerifier : ce que le serveur a supposé, à contrôler par l'équipe à la relecture.
-   Couvert aujourd'hui : abri de jardin ou annexe simple (rectangle, toit à deux pentes, gen/abri.py) ; clôture sur les limites du terrain et portail (gen/cloture.py).
+   Couvert aujourd'hui : abri de jardin ou annexe simple (rectangle, toit à deux pentes, gen/abri.py) ; clôture sur les limites du terrain et portail (gen/cloture.py) ;
+   piscine enterrée rectangulaire sans abri (gen/piscine.py).
    Le photomontage (insertion) et le Cerfa restent à l'équipe : ils ne sont pas fabriqués ici. */
 
-const COUVERTS = ['abri', 'annexe', 'cloture', 'portail'];
+const COUVERTS = ['abri', 'annexe', 'cloture', 'portail', 'piscine'];
 const txt = (cmd, id) => { const p = (cmd.pieces || []).find(x => x.id === id); return p && p.texte ? String(p.texte).trim() : ''; };
 const sansAccent = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const arr = (v, n = 10) => Math.round(v * n) / n;
@@ -297,10 +298,95 @@ function portail(cmd, T) {
   return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': p1.id, 'lointaine.jpg': (p2 || p1).id}, aVerifier, manques};
 }
 
+// ------------------------------------------------------------------ piscine enterrée, rectangulaire, sans abri
+function piscine(cmd, T) {
+  const manques = [], aVerifier = [];
+  const plan = (cmd.pieces || []).find(p => p.type === 'plan'), f = plan && plan.plan && (plan.plan.formes || []).find(x => x.t === 'rect');
+  if (!f) manques.push('Le client n\'a pas placé son bassin sur le plan.');
+  const regul = cmd.regul === true || cmd.regul === 'true';
+  const t = [txt(cmd, 'dimensions'), txt(cmd, 'enterree')].filter(Boolean).join(', '), s = sansAccent(t), tp = txt(cmd, 'plage'), sp = sansAccent(tp);
+  if (!t) manques.push('Dimensions et profondeur du bassin non données.');
+  if (/hors.?sol|semi.?enterre|autoport|tubulaire|gonflable/.test(s)) manques.push('Piscine hors-sol ou semi-enterrée : elle demande une élévation, non fabriquée automatiquement.');
+  const sansAbri = /sans (abri|couverture)|pas d.abri|aucun abri|ni abri|non couverte/.test(s);
+  if (!sansAbri && /abri|dome|veranda|couverte\b/.test(s)) manques.push('Un abri de piscine est mentionné : sa hauteur change le dossier (élévation, voire permis). À faire à la main.');
+  if (/rond|ovale|haricot|forme libre|octogon|en l\b|circulaire/.test(s)) manques.push('Bassin non rectangulaire : seul le rectangle est fabriqué automatiquement.');
+  const pm = t.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?(?:profond\w*|fond)/i) || t.match(/profond\w*[^\d]{0,12}\d+(?:[.,]\d+)?\s*(?:cm|m)?/i);
+  let prof = pm ? metres(pm[0]).filter(v => v >= 0.5 && v <= 3.5)[0] : 0;
+  if (t && !prof) { prof = 1.5; aVerifier.push('Profondeur non trouvée dans le texte du client : dessinée à 1,50 m. À lui demander.'); }
+  let proche = image(cmd, regul ? ['regul-photos', 'endroit'] : ['endroit', 'regul-photos']), loin = image(cmd, ['rue']) || image(cmd, ['rue', 'endroit', 'regul-photos'], 1);
+  if (!proche && !loin) manques.push('Aucune photo reçue (la maison vue de la rue, ou l\'endroit des travaux).');
+  if (manques.length) return {manques, aVerifier};
+  if (!proche || !loin || proche === loin) { proche = proche || loin; loin = loin || proche; aVerifier.push('Une seule photo reçue : elle sert de vue proche et de vue lointaine. Demander au client une photo de l\'endroit du bassin : elle sert aussi à l\'insertion.'); }
+
+  const c0 = [+f.c[0], +f.c[1]];
+  let L = +f.L, l = +f.P, ang = +f.a || 0;
+  if (l > L) { [L, l] = [l, L]; ang += 90; }
+  while (ang > 90) ang -= 180; while (ang <= -90) ang += 180;
+  const ecrits = metres(t.replace(pm ? pm[0] : '', '')).filter(v => v >= 2);
+  if (ecrits.length && !ecrits.some(v => Math.abs(v - L) < 0.3)) aVerifier.push(`Le client a tracé ${m2(L)} m x ${m2(l)} m sur le plan mais écrit « ${t.slice(0, 60)} » : le plan est retenu, à confirmer avec lui.`);
+  const surface = L * l;
+  if (surface > 100) aVerifier.push(`Bassin de ${m2(arr(surface))} m² : au-delà de 100 m², vérifier s'il faut un permis de construire plutôt qu'une déclaration.`);
+  if (surface <= 10) aVerifier.push(`Bassin de ${m2(arr(surface))} m² : à 10 m² ou moins, vérifier si une déclaration est bien nécessaire (elle l'est en secteur protégé).`);
+  // Plage : la mesure suivie de « autour », sinon aucune. Margelles toujours dessinées à 0,30 m.
+  const pl = tp.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+large\s*)?(?:tout\s+)?autour/i) || (/plage|terrasse/.test(sp) ? tp.match(/(?:plage|terrasse)[^\d]{0,25}\d+(?:[.,]\d+)?\s*(?:cm|m)\b(?!\s*x)/i) : null);
+  const plage = pl ? (metres(pl[0]).filter(v => v >= 0.3 && v <= 5)[0] || 0) : 0;
+  if (/plage|terrasse/.test(sp) && !plage) aVerifier.push(`Plage décrite (« ${tp.slice(0, 60)} ») mais largeur non comprise : elle n'est pas dessinée. À ajouter à la main.`);
+  if (/local|pool.?house|abri/.test(sp) && !/sans local|pas de local/.test(sp)) aVerifier.push('Le client mentionne un local technique : il n\'est pas dessiné. À ajouter à la main (et à compter dans l\'emprise).');
+  aVerifier.push('Margelles dessinées à 0,30 m de large, terrain dessiné à plat : à corriger si le client a dit autre chose.');
+  const K = cadre(cmd, T, c0, Math.hypot(L, l) / 2 + plage, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  // Le bassin tient-il dans la parcelle, et à quelle distance des limites ?
+  const r = ang * Math.PI / 180, coins = [[-L / 2, -l / 2], [L / 2, -l / 2], [L / 2, l / 2], [-L / 2, l / 2]].map(([u, v]) => [u * Math.cos(r) - v * Math.sin(r), u * Math.sin(r) + v * Math.cos(r)]);
+  const dans = (p, R) => { let in_ = false; for (let i = 0, j = R.length - 1; i < R.length; j = i++) { const a = R[i], b = R[j]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) in_ = !in_; } return in_; };
+  const dedans = p => dans(p, K.ring);
+  const dSeg = (p, a, b) => { const vx = b[0] - a[0], vy = b[1] - a[1], q = Math.max(0, Math.min(1, ((p[0] - a[0]) * vx + (p[1] - a[1]) * vy) / (vx * vx + vy * vy || 1))); return Math.hypot(p[0] - a[0] - q * vx, p[1] - a[1] - q * vy); };
+  if (!coins.every(dedans)) return {manques: ['Le bassin tracé par le client dépasse de sa parcelle : emplacement à reprendre avec lui.'], aVerifier};
+  for (const b of (T.batiments || []).filter(x => x.surParcelle)) { const R = b.contour.map(K.M); if (coins.some(p => dans(p, R)) || R.some(p => dans(p, coins))) return {manques: ['Le bassin tracé par le client chevauche une construction existante : emplacement à reprendre avec lui.'], aVerifier}; }
+  let dmin = Infinity; for (const p of coins) for (let i = 0; i < K.ring.length; i++) dmin = Math.min(dmin, dSeg(p, K.ring[i], K.ring[(i + 1) % K.ring.length]));
+  aVerifier.push(`Bassin à ${m2(arr(dmin))} m de la limite la plus proche${dmin < 3 ? ' (moins de 3 m)' : ''} : comparer au recul imposé par le règlement de la commune.`);
+  if (plage + 0.3 > dmin) aVerifier.push(`La plage (${m2(plage)} m) et les margelles dépassent la limite de propriété, à ${m2(arr(dmin))} m du bassin : à réduire de ce côté.`);
+  // Vue proche : à 7 m du bassin, d'abord vers le centre du terrain, sinon en tournant, jusqu'à tomber dans le jardin (dans la parcelle, hors des constructions).
+  const n = Math.hypot(K.cx, K.cy), a0 = n > 1 ? Math.atan2(K.cy, K.cx) : -Math.PI / 2, dist = L / 2 + plage + 7;
+  const batis = (T.batiments || []).filter(x => x.surParcelle).map(x => x.contour.map(K.M));
+  let posP = null;
+  for (const dd of [dist, dist - 3]) for (const da of [0, 45, -45, 90, -90, 135, -135, 180]) {
+    const q = [arr(Math.cos(a0 + da * Math.PI / 180) * dd), arr(Math.sin(a0 + da * Math.PI / 180) * dd)];
+    if (!posP && dedans(q) && !batis.some(R => dans(q, R))) posP = q;
+  }
+  posP = posP || [arr(Math.cos(a0) * dist), arr(Math.sin(a0) * dist)];
+  const posL = K.best ? [arr(K.best.mx + K.dehors[0] * 2 + K.best.u[0] * 6), arr(K.best.my + K.dehors[1] * 2 + K.best.u[1] * 6)] : [K.cx, K.cy];
+  aVerifier.push('Emplacements des prises de vue supposés (vue proche depuis le centre du terrain, vue lointaine depuis la rue) : à corriger s\'ils sont faux.');
+  // Revêtement : ce que le client a écrit, sans les mesures ni « enterrée, sans abri »
+  const description = phrase(t.replace(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:x|par|sur)\s*\d+(?:[.,]\d+)?\s*(?:cm|m)?/gi, '').replace(pm ? pm[0] : '\u0000', '').replace(/\b(enterr[ée]e?|sans abri|pas d.abri|rectang\w+|non couverte)\b/gi, '').replace(/(\s*[,;]\s*)+/g, ', ').replace(/^[\s,;:]+|[\s,;:]+$/g, '')) || 'revêtement à préciser';
+  if (description === 'revêtement à préciser') aVerifier.push('Revêtement du bassin non décrit (liner, coque, carrelage, couleur) : à demander au client.');
+  const projet = Object.assign({}, K.entete, {
+    generateur: 'piscine', titre: `Piscine enterrée${regul ? ' à régulariser' : ''}`, regularisation: regul,
+    piscine: {longueur: L, largeur: l, profondeur: prof, angle_deg: ang, margelle: 0.3, plage, description, plage_description: phrase(tp.replace(/[,;.]?\s*(et\s+)?(un\s+)?local.*$/i, '')) || ''},
+    hypotheses: ['Dimensions, profondeur et revêtement déclarés par le demandeur.'],
+    photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: posP, vise: [0, 0]},
+      {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain, depuis la voie', pos: posL, vise: [0, 0]}]
+  });
+  const notice = {
+    code: K.dp ? 'Notice' : 'PCMI4', auteur: 'Le Bon Permis', pied: `${K.dem} - ${cmd.adresse}`,
+    sous_titre: `${projet.titre} - ${cmd.adresse} - parcelle ${K.par} (${projet.surface_terrain} m²)`,
+    blocs: [
+      {h: '1. Le terrain', p: [`Terrain de ${projet.surface_terrain} m² situé ${cmd.adresse}, parcelle ${K.par}${K.com ? ', commune de ' + K.com : ''}. ${K.zone}.`]},
+      {h: '2. Le projet', p: [`${regul ? 'Régularisation d\'une' : 'Construction d\'une'} piscine enterrée de ${m2(L)} m x ${m2(l)} m, soit ${m2(arr(surface))} m² de bassin, profonde de ${m2(prof)} m, non couverte.`,
+        `Le bassin se trouve à ${m2(arr(dmin))} m de la limite de propriété la plus proche. Le terrain autour reste à son niveau actuel.`]},
+      {h: '3. Matériaux et teintes', p: [`Bassin : ${description}. Margelles de 0,30 m de large${plage ? `, plage de ${m2(plage)} m autour du bassin` : ''}.`]},
+      {h: '4. Accès et réseaux', p: ['Accès inchangé depuis la voie publique. Les eaux de vidange ne sont pas rejetées sur la voie publique.']}
+    ],
+    plu: [], sources: 'Dimensions, profondeur et revêtement déclarés par le demandeur. Limites et distances : cadastre.'
+  };
+  aVerifier.push('Dispositif de sécurité (barrière, alarme, couverture ou abri) : il est obligatoire pour une piscine enterrée privée, à rappeler au client. La notice n\'en parle pas.');
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': proche.id, 'lointaine.jpg': loin.id}, aVerifier, manques};
+}
+
 function construire(cmd, T) {
   if (!COUVERTS.includes(cmd.projet)) return {manques: [`Projet « ${cmd.nom} » : la fabrication automatique ne le couvre pas encore.`], aVerifier: []};
   if (!T || !T.parcelle || !T.parcelle.geometrie) return {manques: ['Parcelle introuvable au cadastre pour ce dossier.'], aVerifier: []};
-  const r = cmd.projet === 'cloture' ? cloture(cmd, T) : cmd.projet === 'portail' ? portail(cmd, T) : abri(cmd, T);
+  const r = cmd.projet === 'cloture' ? cloture(cmd, T) : cmd.projet === 'portail' ? portail(cmd, T) : cmd.projet === 'piscine' ? piscine(cmd, T) : abri(cmd, T);
   if (T.parcelle.approchee) r.aVerifier.unshift(`L'adresse tombe sur la rue : la parcelle la plus proche (${T.parcelle.section} ${String(T.parcelle.numero).replace(/^0+/, '')}) a été retenue. Vérifier que c'est bien celle du client.`);
   return r;
 }
