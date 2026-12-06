@@ -140,7 +140,7 @@ function vueCmd(cmd, pourEquipe) {
   const r = recues(cmd);
   const o = {
     ref: cmd.ref, nom: cmd.nom, adresse: cmd.adresse, statut: cmd.statut, statutTexte: STATUTS[cmd.statut], date: cmd.date,
-    echeance: cmd.echeance || null, delai: delaiJours(cmd), options: cmd.options, kind: cmd.kind, lieu: cmd.lieu || null, projet: cmd.projet,
+    echeance: cmd.echeance || null, delai: delaiJours(cmd), options: cmd.options, kind: cmd.kind, origine: pourEquipe ? {source: cmd.origine || null, campagne: cmd.campagne || null, entree: cmd.entree || null} : undefined, lieu: cmd.lieu || null, projet: cmd.projet,
     total: cmd.total, acompte: cmd.acompte, solde: cmd.solde, paiements: {acompte: cmd.paiements.acompte ? {montant: cmd.paiements.acompte.montant, date: cmd.paiements.acompte.date, offre: !!cmd.paiements.acompte.offre} : null, solde: cmd.paiements.solde ? {montant: cmd.paiements.solde.montant, date: cmd.paiements.solde.date} : null},
     pieces: cmd.pieces.map(p => ({id: p.id, nom: p.nom, aide: p.aide, exemple: p.exemple || '', type: p.type, facultatif: facultative(p, cmd), apres: apres(p), couverte: couverte(p, cmd) && etatPiece(p, cmd) === 'manquant', texte: p.texte || '', etat: etatPiece(p, cmd), motif: p.motif || '', plusTard: !!p.plusTard && etatPiece(p, cmd) === 'manquant', ...(p.type === 'plan' ? {mode: p.mode, plan: p.plan || null} : {})})),
     fichiers: cmd.fichiers.map(fichierPublic), messages: cmd.messages, recues: r,
@@ -357,7 +357,8 @@ async function paiementRecu(s) {
 // ---------- dossier créé avant paiement (statut « brouillon ») ----------
 const ALPHA = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
 // D'où venait le visiteur le jour où il a créé son dossier (Google Ads, recherche, accès direct…), pour savoir ce qui rapporte.
-function noterOrigine(cmd, req) { try { const o = require('./visites').origine(req); if (o) { cmd.origine = o; sauver(cmd); } } catch (e) {} }
+// D'où vient le client : la source (« Google Ads »), la campagne de l'annonce et la page d'arrivée, lues sur sa visite du jour.
+function noterOrigine(cmd, req) { try { const o = require('./visites').origineDetail(req); if (o && (o.source || o.campagne)) { cmd.origine = o.source || cmd.origine; if (o.campagne) cmd.campagne = o.campagne; if (o.entree) cmd.entree = o.entree; sauver(cmd); } } catch (e) {} }
 function nouveauDossier(x, u, adresse, lieu) {
   const date = new Date().toISOString(), lignes = x.lignes.map(l => Array.isArray(l) ? l : [l.label, l.prix]);
   const reponses = typeof x.a === 'string' ? x.a : JSON.stringify(x.a || {});

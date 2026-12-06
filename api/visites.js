@@ -101,7 +101,7 @@ async function signal(req, res) {
     v.s = source(d, hote);
     plus(j.entrees, p); plus(j.sources, v.s);
     const c = String(d.c || '').toLowerCase().replace(/[^a-z0-9_.\- ]/g, '').trim().slice(0, 40);
-    if (c) plus(j.campagnes, c);
+    if (c) { plus(j.campagnes, c); v.c = c; }      // la campagne est gardée sur la visite du jour, pour la noter sur le dossier s'il en crée un
   }
   if (++v.n > MAX_PAR_VISITEUR) return fin();
   v.t = Date.now(); v.p = p; if (!v.d) v.d = v.t; // dernier signal, page en cours, arrivée (pour « en ce moment »)
@@ -115,6 +115,13 @@ function origine(req) {
   const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
   const v = j.vus[crypto.createHash('sha256').update(j.sel + '|' + ip + '|' + ua).digest('base64url').slice(0, 12)];
   return (v && v.s) || null;
+}
+// Même chose, en détail : la source, la campagne (utm_campaign de l'annonce) et la page d'arrivée.
+function origineDetail(req) {
+  const j = charger(), ua = String(req.headers['user-agent'] || '');
+  const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+  const v = j.vus[crypto.createHash('sha256').update(j.sel + '|' + ip + '|' + ua).digest('base64url').slice(0, 12)];
+  return v ? {source: v.s || null, campagne: v.c || null, entree: v.en || null} : null;
 }
 
 // ---------- lecture par l'équipe ----------
@@ -191,4 +198,4 @@ function direct(req, res) {
     pages: tri(pages), sources: tri(sources), presents: liste.slice(0, 30)});
 }
 
-module.exports = {signal, lecture, direct, origine, enregistrer, _page: page, _source: source};
+module.exports = {signal, lecture, direct, origine, origineDetail, enregistrer, _page: page, _source: source};
