@@ -156,6 +156,7 @@ const ROUTES = {
   'GET /api/admin/dossier': D.equipeDossier,
   'GET /api/admin/voir': D.equipeVoir,
   'POST /api/admin/piece': D.equipePiece,
+  'POST /api/admin/plan': D.equipePlan,
   'POST /api/admin/commande': D.equipeCommande,
   'GET /api/admin/brief': D.equipeBrief,
   'POST /api/admin/analyse': D.equipeAnalyse,

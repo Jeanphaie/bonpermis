@@ -243,7 +243,7 @@
               <small class="note">Plusieurs demandes ? Décochez, puis écrivez un seul message au client.</small>
               <button class="btn petit" type="submit">Demander</button></form></details>
             <label class="ajout" style="width:100%;box-sizing:border-box">Ajouter un fichier reçu par e-mail<input type="file" multiple id="upeq" accept="image/*,application/pdf"></label><div id="progeq"></div></section>
-          ${d.pieces.filter(p => p.type === 'plan').map(p => `<section class="carte"><h3>${esc(p.nom)} <span class="pill st-${p.etat}" style="text-transform:none;letter-spacing:0">${EP[p.etat]}</span></h3>${p.plan ? `<div class="plan-mini" data-plan-ap="${p.id}"></div><p style="margin:8px 0 0;font-size:13px;white-space:pre-wrap">${esc(p.texte)}</p><div class="rang" style="margin-top:8px"><button class="lien" type="button" data-tv="${p.id}">Valider</button><button class="lien" type="button" data-tr="${p.id}" style="color:#8A1C1C">À refaire</button></div>` : '<p class="note" style="margin:0">Pas encore placé par le client.</p>'}</section>`).join('')}
+          ${d.pieces.filter(p => p.type === 'plan').map(p => `<section class="carte"><h3>${esc(p.nom)} <span class="pill st-${p.etat}" style="text-transform:none;letter-spacing:0">${EP[p.etat]}</span></h3>${p.plan ? `<div class="plan-mini" data-plan-ap="${p.id}"></div><p style="margin:8px 0 0;font-size:13px;white-space:pre-wrap">${esc(p.texte)}</p><div class="rang" style="margin-top:8px"><button class="lien" type="button" data-tv="${p.id}">Valider</button><button class="lien" type="button" data-tr="${p.id}" style="color:#8A1C1C">À refaire</button></div>` : `<p class="note" style="margin:0">${p.plusTard ? 'Le client demande qu\'on le place pour lui : l\'appeler, puis le placer ici.' : 'Pas encore placé par le client.'}</p>`}<div class="rang" style="margin-top:8px"><button class="btn ghost" type="button" data-plan-eq="${p.id}">${p.plan ? 'Modifier le plan' : 'Placer le projet pour le client'}</button></div></section>`).join('')}
         </div>
         <div class="z-cmd pile">
           <section class="carte"><h3>Commande</h3><dl class="dl">
@@ -290,6 +290,12 @@
           <section class="carte"><h3>Historique</h3><ol class="histo">${d.historique.map(h => `<li><b>${court(h.date)}</b> · ${esc(h.texte)}</li>`).join('')}</ol></section>
         </div></div>`, 'dossier');
     brancherCadre(); brancher(); chargerTerrain();
+    // L'équipe place le projet à la place du client, avec le même outil que lui.
+    el.querySelectorAll('[data-plan-eq]').forEach(b => b.addEventListener('click', () => {
+      const p = d.pieces.find(x => x.id === b.dataset.planEq); if (!p || !window.BPPlan || !window.BPPlan.ouvrir) return alert('Outil de plan indisponible sur cette page.');
+      window.BPPlan.ouvrir({mode: p.mode, projet: d.projet, lieu: d.lieu, adresse: d.adresse, plan: p.plan, titre: d.nom,
+        enregistrer: async (plan, resume) => { const r = await api('POST', '/plan?ref=' + R(), {plan, resume}); if (r.ok) maj(r.j); else alert((r.j && r.j.erreur) || 'Plan non enregistré.'); return r.ok; }});
+    }));
     if (window.BPPlan) el.querySelectorAll('[data-plan-ap]').forEach(c => { const p = d.pieces.find(x => x.id === c.dataset.planAp); if (p && p.plan) window.BPPlan.apercu(c, p.plan, d.projet); });
   }
 

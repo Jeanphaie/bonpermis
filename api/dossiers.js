@@ -604,11 +604,13 @@ async function clientPlusTard(req, res, url) {
 }
 // Plan du projet (src/plan.js) : formes en longitude / latitude, mesures et résumé lisible.
 const MODES_PLAN = ['rect', 'rects', 'accole', 'polygone', 'limites', 'point', 'facades', 'toit', 'batiment', 'parcelle'];
-async function clientPlan(req, res, url) {
-  const cmd = cmdClient(req, res, url); if (!cmd) return;
+// L'équipe place le projet à la place du client (POST /api/admin/plan?ref=) : même enregistrement, noté dans l'historique.
+async function equipePlan(req, res, url) { const cmd = cmdEquipe(req, res, url); if (cmd) return poserPlan(req, res, cmd, 'equipe'); }
+async function clientPlan(req, res, url) { const cmd = cmdClient(req, res, url); if (cmd) return poserPlan(req, res, cmd, 'client'); }
+async function poserPlan(req, res, cmd, par) {
   const d = await lireJson(req, 60000); if (!d || !d.plan || typeof d.plan !== 'object') return repondre(res, 400, {erreur: 'Plan illisible.'});
   const p = cmd.pieces.find(x => x.type === 'plan'); if (!p) return repondre(res, 400, {erreur: 'Pas de plan pour ce projet.'});
-  if (!modifiable(cmd) || p.statut === 'valide') return repondre(res, 409, {erreur: 'Plan déjà validé : écrivez-nous pour le changer.'});
+  if (par === 'client' && (!modifiable(cmd) || p.statut === 'valide')) return repondre(res, 409, {erreur: 'Plan déjà validé : écrivez-nous pour le changer.'});
   const pl = d.plan, num = v => (typeof v === 'number' && Number.isFinite(v) ? Math.round(v * 1e7) / 1e7 : null);
   const propre = v => Array.isArray(v) ? v.slice(0, 400).map(propre) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).slice(0, 40).filter(([k]) => /^[a-zA-Z]{1,20}$/.test(k)).map(([k, x]) => [k, propre(x)])) : typeof v === 'number' ? num(v) : typeof v === 'string' ? v.slice(0, 300) : typeof v === 'boolean' ? v : null;
   const plan = {v: 1, mode: MODES_PLAN.includes(pl.mode) ? pl.mode : p.mode, date: new Date().toISOString()};
@@ -620,8 +622,9 @@ async function clientPlan(req, res, url) {
   p.plan = plan; p.texte = texteLong(d.resume || '').slice(0, 2000);
   if (!cmd.lieu && plan.lieu) cmd.lieu = plan.lieu;
   if (p.statut === 'a_refaire') { p.statut = null; p.motif = ''; }
-  histo(cmd, 'Plan du projet enregistré par le client'); sauver(cmd);
-  repondre(res, 200, vueCmd(cmd));
+  if (par === 'equipe') p.plusTard = false;
+  histo(cmd, par === 'equipe' ? 'Plan du projet placé par l\'équipe, pour le client' : 'Plan du projet enregistré par le client'); sauver(cmd);
+  repondre(res, 200, vueCmd(cmd, par === 'equipe'));
 }
 async function televerser(req, res, cmd, piece, par) {
   if (!modifiable(cmd) && par === 'client') { req.resume(); return repondre(res, 409, {erreur: 'Dossier livré : pour ajouter un document, écrivez-nous.'}); }
@@ -1101,6 +1104,6 @@ module.exports = {
   verifierPromo, creerDossier, payerDossier,
   REF_RE, STATUTS, nomClient, lireCmd, sauver, vueCmd, commande, etatCommande, paiementRecu, enregistrerProjet, supprimerProjet, commanderProjet, espace,
   clientDossier, clientTexte, clientPlusTard, clientPlan, clientFichier, clientSupprimerFichier, clientMessage, clientConfirmer, clientTerminer, clientValider, clientVoir, clientTelecharger,
-  equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeAuto, equipeBanc, equipeBancImage, equipeGenerer, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
+  equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeAuto, equipeBanc, equipeBancImage, equipeGenerer, equipePlan, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
   equipeSupprimerLivrable, equipeEnvoyerApercu, equipeZip, analyser, partAcompte, piecesInitiales, listePieces
 };
