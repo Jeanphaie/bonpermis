@@ -3,12 +3,14 @@
    construire(cmd, terrain) rend {projet, notice, cerfa, photos, aVerifier, manques}.
    - manques   : ce qui empêche de fabriquer (le dossier reste à faire à la main ou à compléter par le client) ;
    - aVerifier : ce que le serveur a supposé, à contrôler par l'équipe à la relecture.
-   Couvert aujourd'hui : abri de jardin ou annexe simple, rectangle, toit à deux pentes (gen/abri.py).
-   Le photomontage (insertion) et le Cerfa restent à l'équipe : la planche d'insertion n'est pas fabriquée ici. */
+   Couvert aujourd'hui : abri de jardin ou annexe simple (rectangle, toit à deux pentes, gen/abri.py) ; clôture sur les limites du terrain (gen/cloture.py).
+   Le photomontage (insertion) et le Cerfa restent à l'équipe : ils ne sont pas fabriqués ici. */
 
-const COUVERTS = ['abri', 'annexe'];
+const COUVERTS = ['abri', 'annexe', 'cloture'];
 const txt = (cmd, id) => { const p = (cmd.pieces || []).find(x => x.id === id); return p && p.texte ? String(p.texte).trim() : ''; };
 const sansAccent = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const arr = (v, n = 10) => Math.round(v * n) / n;
+const m2 = v => String(Math.round(v * 100) / 100).replace('.', ',');
 
 // « 2,20 m », « 220 cm », « 2m20 », « 1.60 » -> mètres. Les nombres sans unité au-dessus de 15 sont lus comme des centimètres.
 function metres(s) {
@@ -27,16 +29,69 @@ const TEINTES = [[/noir|anthracite|ardoise/, '#2e2f32'], [/gris fonce/, '#4b4f55
   [/naturel|bois|pin|sapin|douglas|meleze|cedre/, '#b98f5e']];
 const teinte = (s, defaut) => { const t = sansAccent(s); for (const [re, c] of TEINTES) if (re.test(t)) return c; return defaut; };
 const phrase = s => { const t = String(s || '').trim().replace(/\s+/g, ' ').replace(/[.;,]+$/, ''); return t ? t[0].toLowerCase() + t.slice(1) : ''; };
+const image = (cmd, ids, rang = 0) => (cmd.fichiers || []).filter(x => ids.includes(x.piece) && /^(jpe?g|png|heic|heif|webp)$/i.test(x.type || ''))[rang];
 
-function construire(cmd, T) {
+/* Ce qui est commun à tous les projets : repère en mètres centré sur c0 (est vers la droite, nord vers le haut), fenêtre du plan de masse,
+   voie, en-tête des planches. `rayon` : demi-encombrement de l'ouvrage autour de c0, pour le garder dans la fenêtre. */
+function cadre(cmd, T, c0, rayon, aVerifier) {
+  const mLat = 111320, mLon = 111320 * Math.cos(c0[1] * Math.PI / 180);
+  const M = q => [(q[0] - c0[0]) * mLon, (q[1] - c0[1]) * mLat];
+  let ring = T.parcelle.geometrie.coordinates[0][0].map(M);
+  if (ring.length > 1 && Math.hypot(ring[0][0] - ring[ring.length - 1][0], ring[0][1] - ring[ring.length - 1][1]) < 0.01) ring = ring.slice(0, -1);
+  const xs = ring.map(p => p[0]), ys = ring.map(p => p[1]);
+  const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+  const W = Math.max(...xs) - Math.min(...xs) + 12, H = Math.max(...ys) - Math.min(...ys) + 12;
+  // Fenêtre du plan de masse au 1/250 : la parcelle entière si elle tient (70 m x 58 m utiles) ; sinon elle glisse vers le centre de la parcelle,
+  // l'ouvrage restant à 8 m au moins du bord.
+  const tient = W <= 70 && H <= 58, fw = tient ? Math.max(W, 30) : 70, fh = tient ? Math.max(H, 26) : 58, r = Math.min(rayon + 8, 28);
+  const borne = (c, t) => Math.max(r - t / 2, Math.min(t / 2 - r, c));
+  const ox = tient ? cx : borne(cx, fw), oy = tient ? cy : borne(cy, fh);
+  const fenetre = [ox - fw / 2, oy - fh / 2, ox + fw / 2, oy + fh / 2].map(v => arr(v));
+  if (!tient) aVerifier.push('Grande parcelle : toute la parcelle ne figure pas sur le plan de masse au 1/250.');
+  // Voie : le côté de la parcelle le plus proche du point de l'adresse ; nom de rue tiré de l'adresse.
+  const lieu = cmd.lieu && Number.isFinite(+cmd.lieu.lon) ? M([+cmd.lieu.lon, +cmd.lieu.lat]) : [cx, cy];
+  let best = null;
+  for (let i = 0; i < ring.length; i++) {
+    const a = ring[i], b = ring[(i + 1) % ring.length], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (len < 3) continue;
+    const d = Math.hypot(mx - lieu[0], my - lieu[1]);
+    if (!best || d < best.d) best = {d, a, b, mx, my, len, k: i};
+  }
+  const rue = String(cmd.adresse || '').replace(/\b\d{5}\b.*$/, '').replace(/^\s*\d+\s*(bis|ter|b|t)?\s*,?\s*/i, '').trim() || 'Voie publique';
+  let voie = {texte: rue, pos: [cx, cy], rot: 0}, dehors = [0, -1];
+  if (best) {
+    const ux = (best.b[0] - best.a[0]) / best.len, uy = (best.b[1] - best.a[1]) / best.len;
+    let nx = -uy, ny = ux; if ((best.mx + nx - cx) ** 2 + (best.my + ny - cy) ** 2 < (best.mx - nx - cx) ** 2 + (best.my - ny - cy) ** 2) { nx = -nx; ny = -ny; }   // vers l'extérieur
+    let rot = Math.atan2(uy, ux) * 180 / Math.PI; if (rot > 90) rot -= 180; if (rot < -90) rot += 180;
+    voie = {texte: rue, pos: [arr(best.mx + nx * 6), arr(best.my + ny * 6)], rot: Math.round(rot)}; dehors = [nx, ny];
+    best.u = [ux, uy];
+  }
+  aVerifier.push(`Voie supposée du côté de la parcelle le plus proche de l'adresse (« ${rue} ») : vérifier sa position sur le plan de masse.`);
+  const dem = (txt(cmd, 'cerfa-nom').split('\n')[0] || cmd.nom_client || '').slice(0, 60) || 'Demandeur';
+  const par = [T.parcelle.section, String(T.parcelle.numero || '').replace(/^0+/, '')].filter(Boolean).join(' ');
+  const com = (T.commune && T.commune.nom) || T.parcelle.commune || '';
+  const zone = T.zone ? `Zone ${T.zone.libelle}${T.zone.document ? ' du document d\'urbanisme' : ''}` : (T.commune && T.commune.rnu ? 'Règlement national d\'urbanisme' : 'Document d\'urbanisme : à préciser');
+  const date = new Date().toLocaleDateString('fr-FR', {timeZone: 'Europe/Paris'});
+  const dp = cmd.kind !== 'pc';
+  const entete = {dossier: dp ? 'DP' : 'PCMI', adresse: cmd.adresse, adresse_public: com, parcelle: par, surface_terrain: Math.round(+T.parcelle.contenance || 0), plu: zone, demandeur: dem, date,
+    origine_lonlat: c0, fenetre, voie, regles: {},
+    situation: [{fichier: 'images/situation-25000.jpg', titre: 'Situation dans la commune', echelle: '1/25 000', barre: [1000, 25000]},
+      {fichier: 'images/situation-5000.jpg', titre: 'Situation dans le quartier', echelle: '1/5 000', barre: [200, 5000]}],
+    situation_source: `Fond de plan : Plan IGN (Géoplateforme), consulté le ${date}. Limites : cadastre (apicarto.ign.fr).`};
+  return {M, ring, cx, cy, best, dehors, entete, dem, par, com, zone, dp};
+}
+const fin = aVerifier => {
+  aVerifier.push('Règles du PLU non lues : compléter la relecture avec le règlement de la commune.');
+  aVerifier.push('Insertion (photomontage) et Cerfa à faire par l\'équipe.');
+};
+const cerfaVide = dp => ({formulaire: dp ? '13703' : '13406', champs: {}, coches: [], ignorer: true});
+
+// ------------------------------------------------------------------ abri de jardin, annexe
+function abri(cmd, T) {
   const manques = [], aVerifier = [];
-  if (!COUVERTS.includes(cmd.projet)) return {manques: [`Projet « ${cmd.nom} » : la fabrication automatique ne le couvre pas encore.`], aVerifier};
-  if (!T || !T.parcelle || !T.parcelle.geometrie) return {manques: ['Parcelle introuvable au cadastre pour ce dossier.'], aVerifier};
   const plan = (cmd.pieces || []).find(p => p.type === 'plan'), f = plan && plan.plan && (plan.plan.formes || []).find(x => x.t === 'rect');
   if (!f) manques.push('Le client n\'a pas placé sa construction sur le plan.');
   const regul = cmd.regul === true || cmd.regul === 'true';
-
-  // ---- hauteurs, toit, murs, porte
   const ancien = txt(cmd, 'dimensions-et-hauteur');
   // Ancien champ libre (« 3 m x 2 m, 2,20 m de haut ») : seule la mesure suivie de « haut » est une hauteur.
   const hautsAnciens = (ancien.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?haut/gi) || []).join(' ; ');
@@ -58,60 +113,27 @@ function construire(cmd, T) {
   else aVerifier.push('Dimensions de la porte non données : dessinée à 0,90 m x 1,90 m.');
   if (/grand cote|long cote|cote long|longueur|facade/.test(sansAccent(tp))) aVerifier.push('Le client place la porte sur le grand côté : le générateur la dessine sur le pignon. À corriger à la main.');
   if (/fenetre/.test(sansAccent(tp)) && !/pas de fenetre|sans fenetre|aucune fenetre/.test(sansAccent(tp))) aVerifier.push('Le client mentionne une fenêtre : le générateur n\'en dessine pas. À ajouter à la main.');
-  if (manques.length) return {manques, aVerifier};
-
-  // ---- géométrie : repère en mètres centré sur la construction, est vers la droite, nord vers le haut
-  const c0 = [+f.c[0], +f.c[1]], mLat = 111320, mLon = 111320 * Math.cos(c0[1] * Math.PI / 180);
-  const M = q => [(q[0] - c0[0]) * mLon, (q[1] - c0[1]) * mLat];
-  let L = +f.L, l = +f.P, ang = +f.a || 0;
-  if (l > L) { [L, l] = [l, L]; ang += 90; }                        // le faîtage suit le grand côté
-  while (ang > 90) ang -= 180; while (ang <= -90) ang += 180;
-  if (faitage > egout && (faitage - egout) / (l / 2) > 1.2) aVerifier.push('Pente de toit très forte avec ces hauteurs : vérifier les mesures du client.');
-  const ring = T.parcelle.geometrie.coordinates[0][0].map(M);
-  const xs = ring.map(p => p[0]), ys = ring.map(p => p[1]);
-  const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
-  const W = Math.max(...xs) - Math.min(...xs) + 12, H = Math.max(...ys) - Math.min(...ys) + 12;
-  // Fenêtre du plan de masse au 1/250 : la parcelle entière si elle tient (70 m x 58 m utiles), sinon centrée sur la construction.
-  // Grande parcelle : la fenêtre glisse vers le centre de la parcelle autant que possible, la construction restant à 8 m au moins du bord.
-  const tient = W <= 70 && H <= 58, fw = tient ? Math.max(W, 30) : 70, fh = tient ? Math.max(H, 26) : 58, r = Math.hypot(L, l) / 2 + 8;
-  const borne = (c, t) => Math.max(r - t / 2, Math.min(t / 2 - r, c));
-  const ox = tient ? cx : borne(cx, fw), oy = tient ? cy : borne(cy, fh);
-  const fenetre = [ox - fw / 2, oy - fh / 2, ox + fw / 2, oy + fh / 2].map(v => Math.round(v * 10) / 10);
-  if (!tient) aVerifier.push('Grande parcelle : le plan de masse est centré sur la construction, toute la parcelle n\'y figure pas.');
-  // Voie : le côté de la parcelle le plus proche du point de l'adresse ; nom de rue tiré de l'adresse.
-  const lieu = cmd.lieu && Number.isFinite(+cmd.lieu.lon) ? M([+cmd.lieu.lon, +cmd.lieu.lat]) : [cx, cy];
-  let best = null;
-  for (let i = 0; i < ring.length - 1; i++) {
-    const a = ring[i], b = ring[i + 1], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    if (len < 3) continue;
-    const d = Math.hypot(mx - lieu[0], my - lieu[1]);
-    if (!best || d < best.d) best = {d, a, b, mx, my, len};
-  }
-  const rue = String(cmd.adresse || '').replace(/\b\d{5}\b.*$/, '').replace(/^\s*\d+\s*(bis|ter|b|t)?\s*,?\s*/i, '').trim() || 'Voie publique';
-  let voie = {texte: rue, pos: [cx, cy], rot: 0};
-  if (best) {
-    const ux = (best.b[0] - best.a[0]) / best.len, uy = (best.b[1] - best.a[1]) / best.len;
-    let nx = -uy, ny = ux; if ((best.mx + nx - cx) ** 2 + (best.my + ny - cy) ** 2 < (best.mx - nx - cx) ** 2 + (best.my - ny - cy) ** 2) { nx = -nx; ny = -ny; }   // vers l'extérieur
-    let rot = Math.atan2(uy, ux) * 180 / Math.PI; if (rot > 90) rot -= 180; if (rot < -90) rot += 180;
-    voie = {texte: rue, pos: [Math.round((best.mx + nx * 4) * 10) / 10, Math.round((best.my + ny * 4) * 10) / 10], rot: Math.round(rot)};
-  }
-  aVerifier.push(`Voie supposée du côté de la parcelle le plus proche de l'adresse (« ${rue} ») : vérifier sa position sur le plan de masse.`);
-
-  // ---- photos : la première image de chaque pièce ; positions de prise de vue supposées
-  const image = ids => (cmd.fichiers || []).find(x => ids.includes(x.piece) && /^(jpe?g|png|heic|heif|webp)$/i.test(x.type || ''));
-  const proche = image(regul ? ['regul-photos', 'endroit'] : ['endroit', 'regul-photos']), loin = image(['rue']);
+  const proche = image(cmd, regul ? ['regul-photos', 'endroit'] : ['endroit', 'regul-photos']), loin = image(cmd, ['rue']);
   if (!proche) manques.push('Photo de l\'endroit des travaux manquante.');
   if (!loin) manques.push('Photo de la maison vue de la rue manquante.');
   if (manques.length) return {manques, aVerifier};
-  const dirC = Math.hypot(cx, cy) > 1 ? [cx / Math.hypot(cx, cy), cy / Math.hypot(cx, cy)] : [0, -1];
-  const dist = Math.max(L, l) / 2 + 7;
-  const posP = [Math.round(dirC[0] * dist * 10) / 10, Math.round(dirC[1] * dist * 10) / 10];
-  const posL = best ? [Math.round((best.mx + (voie.pos[0] - best.mx) * 0.5) * 10) / 10, Math.round((best.my + (voie.pos[1] - best.my) * 0.5) * 10) / 10] : [cx, cy];
-  aVerifier.push('Emplacements des prises de vue supposés (vue proche depuis le centre du terrain, vue lointaine depuis la rue) : à corriger s\'ils sont faux.');
 
-  // ---- textes
+  const c0 = [+f.c[0], +f.c[1]];
+  let L = +f.L, l = +f.P, ang = +f.a || 0;
+  if (l > L) { [L, l] = [l, L]; ang += 90; }                        // le faîtage suit le grand côté
+  while (ang > 90) ang -= 180; while (ang <= -90) ang += 180;
+  // Écart entre ce que le client a écrit et ce qu'il a tracé sur le plan
+  const ecrits = metres(ancien).filter(v => v >= 1.5);
+  if (ecrits.length && !ecrits.some(v => Math.abs(v - L) < 0.3)) aVerifier.push(`Le client a tracé ${m2(L)} m x ${m2(l)} m sur le plan mais écrit « ${ancien.slice(0, 60)} » : le plan est retenu, à confirmer avec lui.`);
+  if ((faitage - egout) / (l / 2) > 1.2) aVerifier.push('Pente de toit très forte avec ces hauteurs : vérifier les mesures du client.');
+  const K = cadre(cmd, T, c0, Math.hypot(L, l) / 2, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  const n = Math.hypot(K.cx, K.cy), dirC = n > 1 ? [K.cx / n, K.cy / n] : [0, -1], dist = Math.max(L, l) / 2 + 7;
+  const posP = [arr(dirC[0] * dist), arr(dirC[1] * dist)];
+  // vue lointaine : dans la rue, décalée de 6 m le long de la voie pour ne pas recouvrir son nom
+  const posL = K.best ? [arr(K.best.mx + K.dehors[0] * 2 + K.best.u[0] * 6), arr(K.best.my + K.dehors[1] * 2 + K.best.u[1] * 6)] : [K.cx, K.cy];
+  aVerifier.push('Emplacements des prises de vue supposés (vue proche depuis le centre du terrain, vue lointaine depuis la rue) : à corriger s\'ils sont faux.');
   const nomC = cmd.projet === 'annexe' ? 'Annexe' : 'Abri de jardin';
-  const emprise = Math.round(L * l * 100) / 100;
   const dMurs = phrase(murs) || 'bois', dToit = phrase(toit.replace(/deux pentes|2 pentes|a deux pans|double pente/gi, '').replace(/^[\s,;:]+/, '')) || 'bac acier gris';
   const materiaux = {
     murs: `Murs : ${dMurs}`, portes: `Porte : ${porte.largeur.toFixed(2).replace('.', ',')} m x ${porte.hauteur.toFixed(2).replace('.', ',')} m, même teinte que les murs`,
@@ -120,42 +142,111 @@ function construire(cmd, T) {
     coupe: [`Murs : ${dMurs}.`, `Charpente bois, couverture : ${dToit}.`, 'Dalle béton.'],
     note: 'Eaux de toiture infiltrées sur la parcelle.'
   };
-  const dem = (txt(cmd, 'cerfa-nom').split('\n')[0] || cmd.nom_client || '').slice(0, 60) || 'Demandeur';
-  const par = [T.parcelle.section, String(T.parcelle.numero || '').replace(/^0+/, '')].filter(Boolean).join(' ');
-  const com = (T.commune && T.commune.nom) || T.parcelle.commune || '';
-  const zone = T.zone ? `Zone ${T.zone.libelle}${T.zone.document ? ' du document d\'urbanisme' : ''}` : (T.commune && T.commune.rnu ? 'Règlement national d\'urbanisme' : 'Document d\'urbanisme : à préciser');
-  const date = new Date().toLocaleDateString('fr-FR', {timeZone: 'Europe/Paris'});
-  const dp = cmd.kind !== 'pc';
-  const hyp = ['Dimensions, hauteurs et matériaux déclarés par le demandeur.'];
-  const projet = {
-    dossier: dp ? 'DP' : 'PCMI', titre: `${nomC}${regul ? ' à régulariser' : ''}`, adresse: cmd.adresse, adresse_public: com, parcelle: par,
-    surface_terrain: Math.round(+T.parcelle.contenance || 0), plu: zone, demandeur: dem, date,
-    origine_lonlat: c0, fenetre, voie, regularisation: regul,
-    abri: Object.assign({nom: nomC, longueur: L, largeur: l, egout, faitage, plancher: 0.1, debord_egout: 0.2, debord_rive: 0.15, angle_deg: ang, porte}, regul && /\b(19|20)\d{2}\b/.test(txt(cmd, 'regul-date')) ? {annee: +txt(cmd, 'regul-date').match(/\b(19|20)\d{2}\b/)[0]} : {}),
-    materiaux, hypotheses: hyp, regles: {},
-    situation: [{fichier: 'images/situation-25000.jpg', titre: 'Situation dans la commune', echelle: '1/25 000', barre: [1000, 25000]},
-      {fichier: 'images/situation-5000.jpg', titre: 'Situation dans le quartier', echelle: '1/5 000', barre: [200, 5000]}],
-    situation_source: `Fond de plan : Plan IGN (Géoplateforme), consulté le ${date}. Limites : cadastre (apicarto.ign.fr).`,
+  const an = regul && txt(cmd, 'regul-date').match(/\b(19|20)\d{2}\b/);
+  const projet = Object.assign({}, K.entete, {
+    titre: `${nomC}${regul ? ' à régulariser' : ''}`, regularisation: regul,
+    abri: Object.assign({nom: nomC, longueur: L, largeur: l, egout, faitage, plancher: 0.1, debord_egout: 0.2, debord_rive: 0.15, angle_deg: ang, porte}, an ? {annee: +an[0]} : {}),
+    materiaux, hypotheses: ['Dimensions, hauteurs et matériaux déclarés par le demandeur.'],
     photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: posP, vise: [0, 0]},
       {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain, depuis la voie', pos: posL, vise: [0, 0]}]
-  };
-  if (!projet.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
-  const m2 = v => String(Math.round(v * 100) / 100).replace('.', ',');
+  });
   const notice = {
-    code: dp ? 'Notice' : 'PCMI4', auteur: 'Le Bon Permis', pied: `${dem} - ${cmd.adresse}`,
-    sous_titre: `${projet.titre} - ${cmd.adresse} - parcelle ${par} (${projet.surface_terrain} m²)`,
+    code: K.dp ? 'Notice' : 'PCMI4', auteur: 'Le Bon Permis', pied: `${K.dem} - ${cmd.adresse}`,
+    sous_titre: `${projet.titre} - ${cmd.adresse} - parcelle ${K.par} (${projet.surface_terrain} m²)`,
     blocs: [
-      {h: '1. Le terrain', p: [`Terrain de ${projet.surface_terrain} m² situé ${cmd.adresse}, parcelle ${par}${com ? ', commune de ' + com : ''}. ${zone}.`]},
-      {h: '2. Le projet', p: [`${regul ? 'Régularisation d\'un' : 'Construction d\'un'} ${nomC.toLowerCase()} de ${m2(L)} m x ${m2(l)} m, soit ${m2(emprise)} m² d'emprise au sol, non habitable.`,
+      {h: '1. Le terrain', p: [`Terrain de ${projet.surface_terrain} m² situé ${cmd.adresse}, parcelle ${K.par}${K.com ? ', commune de ' + K.com : ''}. ${K.zone}.`]},
+      {h: '2. Le projet', p: [`${regul ? 'Régularisation d\'un' : 'Construction d\'un'} ${nomC.toLowerCase()} de ${m2(L)} m x ${m2(l)} m, soit ${m2(L * l)} m² d'emprise au sol, non habitable.`,
         `Hauteur à l'égout : ${m2(egout)} m. Hauteur au faîtage : ${m2(faitage)} m. Toit à deux pentes.`]},
       {h: '3. Matériaux et teintes', p: [`${materiaux.murs}. ${materiaux.couverture}.`]},
       {h: '4. Accès et réseaux', p: ['Accès inchangé depuis la voie publique. Aucun raccordement aux réseaux. Eaux de toiture infiltrées sur la parcelle.']}
     ],
     plu: [], sources: 'Dimensions et matériaux déclarés par le demandeur. Limites et surfaces : cadastre.'
   };
-  aVerifier.push('Règles du PLU non lues : compléter la relecture avec le règlement de la commune (emprise, implantation, hauteur, aspect).');
-  aVerifier.push('Insertion (photomontage) et Cerfa à faire par l\'équipe.');
-  return {projet, notice, cerfa: {formulaire: dp ? '13703' : '13406', champs: {}, coches: [], ignorer: true}, photos: {'proche.jpg': proche.id, 'lointaine.jpg': loin.id}, aVerifier, manques};
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': proche.id, 'lointaine.jpg': loin.id}, aVerifier, manques};
+}
+
+// ------------------------------------------------------------------ clôture sur les limites du terrain
+function cloture(cmd, T) {
+  const manques = [], aVerifier = [];
+  const plan = (cmd.pieces || []).find(p => p.type === 'plan'), cotes = plan && plan.plan && (plan.plan.cotes || []);
+  if (!cotes || !cotes.length) manques.push('Le client n\'a pas touché sur le plan les côtés du terrain à clore.');
+  const regul = cmd.regul === true || cmd.regul === 'true';
+  const t = txt(cmd, 'cloture'), s = sansAccent(t);
+  if (!t) manques.push('Hauteur, type et couleur de la clôture non donnés.');
+  // Hauteur : la mesure suivie de « haut », sinon la plus grande mesure plausible (0,8 à 2,6 m). Muret : la mesure accolée au mot « muret ».
+  const mur = (s.match(/muret[^\d]{0,14}(\d+(?:[.,]\d+)?\s*(?:cm|m\b)?)/) || s.match(/(\d+(?:[.,]\d+)?\s*(?:cm|m\b)?)[^\d]{0,10}muret/) || [])[1];
+  const muret = mur ? (metres(/[a-z]/.test(mur) ? mur : mur + ' cm')[0] || 0) : 0;
+  const hh = metres((t.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?haut/gi) || []).join(' ; ')).filter(v => v >= 0.8 && v <= 2.6);
+  const tous = metres(t).filter(v => v >= 0.8 && v <= 2.6 && Math.abs(v - muret) > 0.01);
+  const hauteur = hh.length ? Math.max(...hh) : tous.length ? Math.max(...tous) : 0;
+  if (t && !hauteur) manques.push(`Hauteur de la clôture introuvable dans « ${t.slice(0, 70)} ».`);
+  if (t && !hh.length && hauteur) aVerifier.push(`Hauteur lue dans le texte du client : ${m2(hauteur)} m. À confirmer.`);
+  if (/haie|vegeta|arbuste|thuya|laurier/.test(s) && !/grillage|panneau|mur|claustra|lame|palissade/.test(s)) manques.push('Haie végétale seule : pas de planche de clôture à fabriquer.');
+  const type = /\bmur\b|parpaing|agglo|pierre|brique|beton|gabion/.test(s.replace(/muret/g, '')) ? 'mur' : /panneau|claustra|lame|palissade|occultant|bois|composite|alu|pvc|brise.vue|barreaudage|tole/.test(s) ? 'panneaux' : 'grillage';
+  if (t && !/grillage|panneau|claustra|lame|palissade|mur|parpaing|bois|alu|pvc|composite|ganivelle|barreaud/.test(s)) aVerifier.push('Type de clôture non reconnu dans le texte : dessinée en grillage.');
+  const p1 = image(cmd, ['rue'], 0), p2 = image(cmd, ['rue'], 1) || image(cmd, ['loin', 'secte-photos'], 0);
+  if (!p1) manques.push('Photo de la clôture actuelle vue de la rue manquante.');
+  if (manques.length) return {manques, aVerifier};
+  if (!p2) aVerifier.push('Une seule photo reçue : elle sert de vue proche et de vue lointaine. Demander au client une vue de plus loin.');
+  if (hauteur > 2) aVerifier.push(`Clôture de ${m2(hauteur)} m : beaucoup de règlements limitent la hauteur à 2 m ou moins.`);
+  if (muret >= hauteur) return {manques: ['Muret aussi haut que la clôture : texte du client à relire.'], aVerifier};
+
+  // Centre du repère : milieu de la parcelle (les fonds de carte et le plan de masse sont centrés dessus)
+  const brut = T.parcelle.geometrie.coordinates[0][0], lo = brut.map(q => q[0]), la = brut.map(q => q[1]);
+  const c0 = [(Math.min(...lo) + Math.max(...lo)) / 2, (Math.min(...la) + Math.max(...la)) / 2];
+  const K = cadre(cmd, T, c0, 0, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  const segs = cotes.filter(k => k >= 0 && k < K.ring.length).map(k => [K.ring[k], K.ring[(k + 1) % K.ring.length]]);
+  if (!segs.length) return {manques: ['Les côtés choisis par le client ne correspondent plus au cadastre.'], aVerifier};
+  const lin = segs.reduce((a, [p, q]) => a + Math.hypot(q[0] - p[0], q[1] - p[1]), 0);
+  // Grande parcelle : plan de masse au 1/500 pour que toute la clôture soit visible
+  const xs = K.ring.map(p => p[0]), ys = K.ring.map(p => p[1]), W = Math.max(...xs) - Math.min(...xs) + 16, H = Math.max(...ys) - Math.min(...ys) + 16;
+  const grand = W > 70 || H > 58;
+  if (grand) {
+    K.entete.fenetre = [-Math.max(W, 60) / 2, -Math.max(H, 52) / 2, Math.max(W, 60) / 2, Math.max(H, 52) / 2].map(v => arr(v)); K.entete.echelle_masse = 500;
+    const i = aVerifier.findIndex(x => /Grande parcelle/.test(x)); if (i >= 0) aVerifier.splice(i, 1);
+  }
+  else {            // un peu de rue autour du terrain, pour y placer les prises de vue
+    const F = K.entete.fenetre, e2 = Math.max(0, Math.min(6, (70 - (F[2] - F[0])) / 2, (58 - (F[3] - F[1])) / 2));
+    K.entete.fenetre = [F[0] - e2, F[1] - e2, F[2] + e2, F[3] + e2].map(v => arr(v));
+  }
+  if (W > 140 || H > 116) aVerifier.push('Très grande parcelle : elle dépasse du plan de masse au 1/500.');
+  // Prises de vue : devant le premier côté clos, de près puis de plus loin
+  const [a, b] = segs[0], len = Math.hypot(b[0] - a[0], b[1] - a[1]), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
+  let nx = -(b[1] - a[1]) / len, ny = (b[0] - a[0]) / len; if ((mx + nx - K.cx) ** 2 + (my + ny - K.cy) ** 2 < (mx - nx - K.cx) ** 2 + (my - ny - K.cy) ** 2) { nx = -nx; ny = -ny; }
+  const ux = (b[0] - a[0]) / len, uy = (b[1] - a[1]) / len, e = grand ? 2 : 1;
+  const photos = [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: [arr(mx + nx * 5 * e - ux * len * 0.25), arr(my + ny * 5 * e - uy * len * 0.25)], vise: [arr(mx - ux * len * 0.25), arr(my - uy * len * 0.25)]},
+    {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain', pos: [arr(mx + nx * 10 * e + ux * len * 0.3), arr(my + ny * 10 * e + uy * len * 0.3)], vise: [arr(mx), arr(my)]}];
+  aVerifier.push('Emplacements des prises de vue supposés (devant le premier côté clos) : à corriger s\'ils sont faux.');
+  if (/plus1|plus2/.test(String(cmd.options || ''))) aVerifier.push('Le dossier comprend un autre projet (un portail, par exemple) : il n\'est pas dessiné. À ajouter à la main.');
+  if (/portail|portillon/.test(s)) aVerifier.push('Le client parle d\'un portail ou d\'un portillon : il n\'est pas dessiné. À ajouter à la main.');
+  const description = phrase(t.replace(/[,;]?\s*\d+(?:[.,]\d+)?\s*m?\s*(?:de\s+long|le\s+long)[^,.;]*/gi, '').replace(/^[\s,;:]+/, '')) || 'grillage';
+  const projet = Object.assign({}, K.entete, {
+    generateur: 'cloture', titre: `Clôture${regul ? ' à régulariser' : ''}`, regularisation: regul,
+    cloture: {cotes, hauteur, muret, type, description, teinte: teinte(t.replace(/muret(\s+(de|en))?\s+\d+(?:[.,]\d+)?\s*(cm|m)?/gi, ''), type === 'mur' ? '#d8ccb4' : '#4b4f55')},
+    hypotheses: ['Hauteur, type et teinte déclarés par le demandeur. Longueurs mesurées sur le cadastre.'], photos
+  });
+  const notice = {
+    code: K.dp ? 'Notice' : 'PCMI4', auteur: 'Le Bon Permis', pied: `${K.dem} - ${cmd.adresse}`,
+    sous_titre: `${projet.titre} - ${cmd.adresse} - parcelle ${K.par} (${projet.surface_terrain} m²)`,
+    blocs: [
+      {h: '1. Le terrain', p: [`Terrain de ${projet.surface_terrain} m² situé ${cmd.adresse}, parcelle ${K.par}${K.com ? ', commune de ' + K.com : ''}. ${K.zone}.`]},
+      {h: '2. Le projet', p: [`${regul ? 'Régularisation' : 'Pose'} d'une clôture sur ${segs.length} côté${segs.length > 1 ? 's' : ''} du terrain, soit ${m2(arr(lin))} m au total, à l'intérieur de la limite de propriété.`,
+        `Hauteur : ${m2(hauteur)} m depuis le terrain naturel${muret ? `, dont un muret de ${m2(muret)} m` : ''}. Le terrain n'est pas modifié.`]},
+      {h: '3. Matériaux et teintes', p: [`Clôture : ${description}.`]},
+      {h: '4. Accès', p: ['Accès au terrain inchangé.']}
+    ],
+    plu: [], sources: 'Hauteur, type et teinte déclarés par le demandeur. Limites et longueurs : cadastre.'
+  };
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': p1.id, 'lointaine.jpg': (p2 || p1).id}, aVerifier, manques};
+}
+
+function construire(cmd, T) {
+  if (!COUVERTS.includes(cmd.projet)) return {manques: [`Projet « ${cmd.nom} » : la fabrication automatique ne le couvre pas encore.`], aVerifier: []};
+  if (!T || !T.parcelle || !T.parcelle.geometrie) return {manques: ['Parcelle introuvable au cadastre pour ce dossier.'], aVerifier: []};
+  return cmd.projet === 'cloture' ? cloture(cmd, T) : abri(cmd, T);
 }
 
 module.exports = {construire, metres, COUVERTS};
