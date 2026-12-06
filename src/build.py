@@ -11,6 +11,7 @@ Sources :
 Sortie : site/index.html, site/<page>/index.html, site/assets/, site/sitemap.xml, site/robots.txt
 Les images de site/img/ ne sont pas touchées.
 """
+import re
 import json, html, shutil
 from pathlib import Path
 
@@ -56,6 +57,22 @@ BASE = {'petits': 79, 'ext': 79, 'agrandir': 349, 'garage': 319, 'toit': 79, 'ma
         'usage': 349, 'demol': 79, 'cu': 89, 'modif': 249, 'daact': 49}
 
 e = lambda s: html.escape(s, quote=True)
+
+
+def typo(h):
+    """Espaces insécables de la typographie française dans le texte des pages (hors balises, scripts et styles) :
+    avant ? ! ; : » et après «, et entre un nombre et son unité (79 €, 48 h, 20 m², 30 %), pour qu'aucun signe ne se retrouve seul à la ligne."""
+    def texte(t):
+        t = re.sub(r' ([?!;:»])', '\u00a0\\1', t)
+        t = re.sub(r'« ', '«\u00a0', t)
+        return re.sub(r'(\d) (€|%|h\b|m²|m\b|cm\b|jours?\b|minutes?\b)', '\\1\u00a0\\2', t)
+    out = []
+    for bloc in re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<textarea\b.*?</textarea>)', h, flags=re.S | re.I):
+        if bloc[:7].lower() in ('<script', '<style ', '<style>', '<textar'):
+            out.append(bloc)
+        else:
+            out.append(''.join(x if x.startswith('<') else texte(x) for x in re.split(r'(<[^>]+>)', bloc)))
+    return ''.join(out)
 
 
 def nom(k):
@@ -1095,37 +1112,37 @@ def main():
     shutil.copy(SRC / 'style.css', SITE / 'assets' / 'style.css')
     shutil.copytree(SRC / 'cerfa', SITE / 'assets' / 'cerfa', dirs_exist_ok=True)
     shutil.copytree(SRC / 'fonts', SITE / 'assets' / 'fonts', dirs_exist_ok=True)
-    (SITE / 'index.html').write_text(accueil(), encoding='utf-8')
+    (SITE / 'index.html').write_text(typo(accueil()), encoding='utf-8')
     chemins = ['']
     for k in PAGES:
         d = SITE / URL[k]
         d.mkdir(exist_ok=True)
-        (d / 'index.html').write_text(page(k), encoding='utf-8')
+        (d / 'index.html').write_text(typo(page(k)), encoding='utf-8')
         chemins.append(URL[k] + '/')
     for slug, titre in LEGAL:
         (SITE / slug).mkdir(exist_ok=True)
-        (SITE / slug / 'index.html').write_text(legale(slug, titre), encoding='utf-8')
+        (SITE / slug / 'index.html').write_text(typo(legale(slug, titre)), encoding='utf-8')
         chemins.append(slug + '/')
     for chemin, titre, desc, ident, script, large in APPS:
         (SITE / chemin).mkdir(parents=True, exist_ok=True)
-        (SITE / chemin / 'index.html').write_text(page_app(chemin, titre, desc, ident, script, large), encoding='utf-8')
+        (SITE / chemin / 'index.html').write_text(typo(page_app(chemin, titre, desc, ident, script, large)), encoding='utf-8')
     (SITE / 'plan-de-masse').mkdir(exist_ok=True)
-    (SITE / 'plan-de-masse' / 'index.html').write_text(page_plan_masse(), encoding='utf-8')
+    (SITE / 'plan-de-masse' / 'index.html').write_text(typo(page_plan_masse()), encoding='utf-8')
     chemins.append('plan-de-masse/')
     (SITE / 'plan-de-situation').mkdir(exist_ok=True)
-    (SITE / 'plan-de-situation' / 'index.html').write_text(page_plan_situation(), encoding='utf-8')
+    (SITE / 'plan-de-situation' / 'index.html').write_text(typo(page_plan_situation()), encoding='utf-8')
     chemins.append('plan-de-situation/')
     copier_exemples()
     for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions),
                              ('exemple-plan-de-masse', page_exemple_masse), ('comment-faire-un-plan-de-masse', page_tuto_masse),
                              ('plan-de-coupe', page_coupe), ('pieces-du-dossier', page_pieces)):
         (SITE / chemin).mkdir(exist_ok=True)
-        (SITE / chemin / 'index.html').write_text(fabrique(), encoding='utf-8')
+        (SITE / chemin / 'index.html').write_text(typo(fabrique()), encoding='utf-8')
         chemins.append(chemin + '/')
     (SITE / 'tarifs').mkdir(exist_ok=True)
-    (SITE / 'tarifs' / 'index.html').write_text(page_tarifs(), encoding='utf-8')
+    (SITE / 'tarifs' / 'index.html').write_text(typo(page_tarifs()), encoding='utf-8')
     chemins.append('tarifs/')
-    (SITE / '404.html').write_text(page_404(), encoding='utf-8')
+    (SITE / '404.html').write_text(typo(page_404()), encoding='utf-8')
     (SITE / (INDEXNOW + '.txt')).write_text(INDEXNOW, encoding='utf-8')
     # Preuve de propriété pour Google Search Console (propriété https://bonpermis.fr/) : ne pas supprimer.
     (SITE / 'google31aaa23d49f801da.html').write_text('google-site-verification: google31aaa23d49f801da.html', encoding='utf-8')
