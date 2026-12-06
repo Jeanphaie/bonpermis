@@ -2,7 +2,7 @@
 /* Relances des dossiers pas finalisés.
    Deux cas : dossier créé mais pas validé (acompte non réglé), dossier validé mais pièces manquantes.
    - Automatiques : seulement si l'équipe les a activées dans l'espace équipe (réglage « relancesAuto », éteint par défaut).
-     Une passe toutes les 30 minutes, envois entre 9 h et 19 h (heure de Paris), du lundi au vendredi.
+     Une passe toutes les 30 minutes, envois entre 9 h et 19 h (heure de Paris) en semaine, entre 10 h et 19 h le week-end.
    - À la main : bouton « Relancer le client » sur la fiche du dossier (POST /api/admin/relancer?ref=).
    Jamais de relance pour un dossier archivé, livré, ou dont le client a cliqué « ne plus me relancer ».
    Les relances automatiques ne partent pas pour un dossier resté plus de 15 jours sans suite. */
@@ -14,7 +14,8 @@ const {crypto, CONF, repondre, lireJson, journal, envoyerMail, euro, signature} 
 
 const JOUR = 86400e3;
 // Jours écoulés depuis le début de la phase avant chaque relance.
-const PLAN = {paiement: [1, 4, 10], pieces: [2, 6]};
+// En jours depuis le début de l'attente. Pièces manquantes : première relance une heure après, tant que le client a son projet en tête.
+const PLAN = {paiement: [1, 4, 10], pieces: [1 / 24, 1, 4]};
 const AGE_MAX = 15 * JOUR;
 const REGLAGES = 'reglages.json';
 const reglages = () => Object.assign({relancesAuto: false}, B.lire(REGLAGES) || {});
@@ -81,12 +82,15 @@ function due(cmd, maintenant) {
   if (maintenant - debut > AGE_MAX) return false;
   if (e.phase === 'pieces' && !manquantes(cmd).length) return false;
   if (e.dernier && maintenant - new Date(e.dernier).getTime() < 20 * 3600e3) return false;
+  // L'équipe vient d'écrire au client : pas de relance automatique par-dessus dans les 20 heures.
+  const me = (cmd.messages || []).filter(m => m.de === 'equipe').pop();
+  if (me && me.date && maintenant - new Date(me.date).getTime() < 20 * 3600e3) return false;
   return maintenant - debut >= PLAN[e.phase][e.n] * JOUR;
 }
 const heureOuvree = d => {
   const p = new Intl.DateTimeFormat('fr-FR', {timeZone: 'Europe/Paris', hour: 'numeric', weekday: 'short', hour12: false}).formatToParts(d);
   const h = +p.find(x => x.type === 'hour').value, j = p.find(x => x.type === 'weekday').value;
-  return h >= 9 && h < 19 && !/^(sam|dim)/.test(j);
+  return /^(sam|dim)/.test(j) ? h >= 10 && h < 19 : h >= 9 && h < 19;      // le week-end aussi : c'est là que les particuliers s'occupent de leurs travaux
 };
 let enCours = false;
 async function passe() {
