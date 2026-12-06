@@ -17,7 +17,7 @@ const {crypto, repondre, lireCorps, journal} = B;
 
 const DOSSIER = 'visites';
 const ROBOT = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|monitor|uptime|curl|wget|python|scrapy|facebookexternalhit|whatsapp|telegram|bingpreview|gptbot|claude|perplexity|semrush|ahrefs|dataprovider/i;
-const ETAPES = ['simu', 'prix', 'continuer', 'defile', 'adr']; // simulateur ouvert, prix affiché, clic sur « Continuer » ou « Créer mon dossier », moitié de la page parcourue, adresse commencée
+const ETAPES = ['simu', 'prix', 'continuer', 'defile', 'adr', 'rappel']; // simulateur ouvert, prix affiché, clic sur « Continuer » ou « Créer mon dossier », moitié de la page parcourue, adresse commencée
 const MAX_CLES = 400;      // au plus 400 pages, sources ou campagnes différentes par jour
 const MAX_PAR_VISITEUR = 300; // signaux par visiteur et par jour (au-delà : ignoré)
 

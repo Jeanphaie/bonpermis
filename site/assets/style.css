@@ -817,3 +817,15 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 .voffre{margin:10px 0 0;background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.4}
 .voffre b{display:block;color:var(--accent);font:500 11px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase}
 @media (min-width:561px){.prices.formules.deux{grid-template-columns:1fr 1fr;max-width:760px}}
+
+/* Écran du prix : un bouton principal, le rappel, un exemple, le détail replié */
+.vrap{margin-top:8px}
+.vex{margin:14px 0 0;border:1px solid var(--line,#E3E6EE);border-radius:12px;overflow:hidden;background:#fff}
+.vex img{display:block;width:100%;height:auto}
+.vex figcaption{padding:6px 10px;font-size:12px;color:var(--muted);border-top:1px solid var(--line,#E3E6EE)}
+.vdetail{margin-top:14px;border-top:1px solid var(--line,#E3E6EE);padding-top:4px}
+.vdetail>summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.vdetail>summary::-webkit-details-marker{display:none}
+.vdetail>summary::after{content:'+';font-size:20px;color:var(--accent);font-weight:400}
+.vdetail[open]>summary::after{content:'−'}
+.vprix b{white-space:nowrap}

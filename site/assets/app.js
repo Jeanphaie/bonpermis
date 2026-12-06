@@ -164,10 +164,12 @@
         : 'On vérifie que votre projet respecte les règles de votre commune, à l\'emplacement que vous avez choisi, et on trace tous les plans.';
       const KIND = {dp:['Déclaration de travaux','Une déclaration de travaux suffit.'], pc:['Permis de construire','Il vous faut un permis de construire.'], pd:['Permis de démolir','Il vous faudra peut-être un permis de démolir.'], svc:[v.title, v.h3]}[v.kind];
       body.innerHTML = `<div class="verdict"><span class="kind">${S.regul?'Travaux déjà faits · ':''}${KIND[0]}</span><h3>${KIND[1]}</h3><p class="qhelp">${S.opt.concept ? 'Vous recevez une première proposition sous 5 jours. Une fois validée, votre dossier est prêt en ' + delay + '.' : (v.kind==='svc'?'Prêt':'Votre dossier est prêt') + ' en ' + delay + ' après réception de vos photos.'}</p>
-        <p class="vprix"><b>${euro(total(v))} TTC</b><span>${OFFRE ? 'à régler après avoir vu vos plans' : 'dont ' + euro(acompte(v)) + ' d\'acompte'}</span></p>
-        ${OFFRE ? '<p class="voffre"><b>Offre de lancement</b> Vous ne payez qu\'après avoir vu l\'aperçu de vos plans.</p>' : ''}
-        <button class="btn blue-btn vgo" type="button" data-next>Créer mon dossier</button>
-        <p class="small-note vgo-n">Gratuit et sans engagement : rien à payer maintenant. Le détail et les options sont juste en dessous.</p>
+        <p class="vprix"><b>${euro(total(v))} TTC</b><span>${OFFRE ? '0 € aujourd\'hui, payé après avoir vu vos plans' : 'dont ' + euro(acompte(v)) + ' d\'acompte'}</span></p>
+        <button class="btn blue-btn vgo" type="button" data-next>${OFFRE ? 'Commencer, 0 € aujourd\'hui' : 'Créer mon dossier'}</button>
+        <button class="btn ghost vgo vrap" type="button" data-call>Je préfère être rappelé</button>
+        <p class="small-note vgo-n">Sans engagement. Vous envoyez un croquis et une photo, on fait le reste.</p>
+        <figure class="vex"><img src="${BASE}img/exemple-abri/pcmi2-plan-de-masse-p.webp" alt="Exemple de plan de masse livré pour un abri de jardin" loading="lazy" width="720" height="509"><figcaption>Un plan tiré d'un vrai dossier</figcaption></figure>
+        <details class="vdetail"${S.detail ? ' open' : ''}><summary>Le détail et les options</summary>
         <div class="need"><b>Ce qu'on vous demandera</b><small>Votre projet tel que vous l'avez, même en croquis à main levée. ${OFFRE ? 'Une fois le dossier créé' : 'Après le paiement'}, depuis votre téléphone, avec un guide pas à pas.</small>
           <ul><li><i>Le projet</i>${ndP}</li><li><i>Les mesures</i>${nd[1]}</li><li><i>Les photos</i>${nd[2]}</li></ul>
           ${['agrandir','garage','toit','usage'].includes(c)?'<p>Vous n\'avez encore qu\'une idée, sans croquis ni devis ? La conception du projet se fait sur devis : appelez-nous.</p>':''}
@@ -193,7 +195,9 @@
         <p class="small-note">Avant le solde, vous voyez un aperçu de vos plans en basse qualité, avec un filigrane. Vous les relisez nets après le paiement, et les corrections sont comprises.</p>`}
         <p class="small-note">Compris : la vérification des règles de votre mairie, tous les plans et pièces du dossier, le formulaire rempli, la relecture. Si la mairie refuse à cause de nous, on corrige sans frais.</p>
         </div><button class="btn blue-btn" type="button" data-next>Continuer</button>
-        <button class="btn ghost" type="button" data-save style="margin-top:10px">Enregistrer dans mon espace</button><p class="small-note" data-saved aria-live="polite"></p>${back}`;
+        <button class="btn ghost" type="button" data-save style="margin-top:10px">Enregistrer dans mon espace</button><p class="small-note" data-saved aria-live="polite"></p></details>${back}`;
+      const det = body.querySelector('.vdetail'); if (det) det.addEventListener('toggle', () => { S.detail = det.open; });
+      const rap = body.querySelector('.vrap'); if (rap) rap.addEventListener('click', () => { if (window.bpMesure) window.bpMesure('rappel'); S.stage='c'; S.call=true; render(); });
       body.querySelectorAll('[data-o]').forEach(cb => cb.addEventListener('change', () => {
         const o = cb.dataset.o;
         // Projets en plus : plus1 = un projet, plus2 = deux projets, jamais les deux à la fois.
