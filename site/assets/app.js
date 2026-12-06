@@ -300,7 +300,7 @@
         <div class="mini-carte" data-carte hidden></div>
         <p class="terrain-info" data-terrain hidden></p>
         <label class="field"><span>${call?'Votre téléphone':'Votre e-mail'}</span><input name="mail" type="${call?'tel':'email'}" autocomplete="${call?'tel':'email'}" required></label>
-        ${call?'':'<label class="field"><span>Votre téléphone <small style="font-weight:400;color:#6b7280">(facultatif, pour vous aider si besoin)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="06 12 34 56 78"></label>'}
+        ${call?'':'<label class="field"><span>Votre téléphone <small style="font-weight:400;color:#6b7280">(pour vous aider à finir votre dossier, jamais de démarchage)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="06 12 34 56 78" required pattern="[0-9+ .]{9,20}"></label>'}
         ${call?'':`<div class="co-code" data-code hidden><label class="field"><span data-code-lab>Code reçu par e-mail</span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000000"></label><button type="button" class="more-btn" data-code-renvoi>Renvoyer le code</button></div>`}
         <p class="form-err" role="alert" hidden></p>
         <button class="btn blue-btn" type="submit">${call?'Me faire rappeler':'Créer mon dossier'}</button>

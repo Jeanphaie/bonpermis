@@ -389,6 +389,9 @@ async function creerDossier(req, res) {
   const x = analyser(d); if (x.erreur) return repondre(res, 400, x);
   const adresse = texte(d.adresse, 300);
   if (adresse.length < 5) return repondre(res, 400, {erreur: 'Indiquez l\'adresse des travaux.', champ: 'adr'});
+  // Téléphone obligatoire à la création : il permet à l'équipe de rappeler un client qui s'arrête en route.
+  const tel = texte(d.tel, 24).replace(/[^\d+ .]/g, '').trim();
+  if (tel.replace(/\D/g, '').length < 9) return repondre(res, 400, {erreur: 'Indiquez votre numéro de téléphone : il nous sert à vous aider à finir votre dossier.', champ: 'tel'});
   let u = C.sessionClient(req);
   if (!u) {
     const email = texte(d.email, 254).toLowerCase(), code = texte(d.code, 12).replace(/\D/g, '');
@@ -415,9 +418,7 @@ async function creerDossier(req, res) {
     }
   }
   const cmd = nouveauDossier(x, u, adresse, lieuValide(d.lieu)); noterOrigine(cmd, req);
-  // Téléphone facultatif laissé à la création : sert à l'équipe pour aider un client qui s'arrête en route.
-  const tel = texte(d.tel, 24).replace(/[^\d+ .]/g, '');
-  if (tel.replace(/\D/g, '').length >= 9) { cmd.tel = tel; sauver(cmd); }
+  cmd.tel = tel; sauver(cmd);
   repondre(res, 200, {ref: cmd.ref, url: `/espace/dossier/?ref=${cmd.ref}&nouveau=1`});
   mailsDossierCree(cmd).catch(e => journal('mails dossier', e.message));
 }
