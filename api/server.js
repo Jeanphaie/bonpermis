@@ -162,6 +162,8 @@ const ROUTES = {
   'POST /api/admin/appliquer': D.equipeAppliquer,
   'POST /api/admin/generer': D.equipeGenerer,
   'POST /api/admin/auto': D.equipeAuto,
+  'POST /api/admin/banc': D.equipeBanc,
+  'GET /api/admin/banc': D.equipeBancImage,
   'POST /api/admin/classer': D.equipeClasser,
   'POST /api/admin/fichier': D.equipeFichier,
   'POST /api/admin/message': D.equipeMessage,

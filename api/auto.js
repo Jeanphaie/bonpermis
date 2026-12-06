@@ -7,7 +7,9 @@
    piscine enterrée rectangulaire sans abri (gen/piscine.py).
    Le photomontage (insertion) et le Cerfa restent à l'équipe : ils ne sont pas fabriqués ici. */
 
-const COUVERTS = ['abri', 'annexe', 'cloture', 'portail', 'piscine'];
+const EXISTANT = {toiture: 'Réfection de la toiture', facade: 'Ravalement de façade', menuiseries: 'Remplacement de menuiseries', solaire: 'Panneaux solaires', velux: 'Fenêtres de toit'};
+const COUVERTS = ['abri', 'annexe', 'cloture', 'portail', 'piscine', 'carport', 'pergola', 'terrasse'].concat(Object.keys(EXISTANT));
+const PLAN_REQUIS = ['abri', 'annexe', 'cloture', 'portail', 'piscine', 'carport', 'pergola'];      // sans le plan du client, rien ne dit où est l'ouvrage
 const txt = (cmd, id) => { const p = (cmd.pieces || []).find(x => x.id === id); return p && p.texte ? String(p.texte).trim() : ''; };
 const sansAccent = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const arr = (v, n = 10) => Math.round(v * n) / n;
@@ -383,12 +385,205 @@ function piscine(cmd, T) {
   return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': proche.id, 'lointaine.jpg': loin.id}, aVerifier, manques};
 }
 
+// ------------------------------------------------------------------ outils de géométrie (mètres)
+const dans = (p, R) => { let in_ = false; for (let i = 0, j = R.length - 1; i < R.length; j = i++) { const a = R[i], b = R[j]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) in_ = !in_; } return in_; };
+const dSeg = (p, a, b) => { const vx = b[0] - a[0], vy = b[1] - a[1], q = Math.max(0, Math.min(1, ((p[0] - a[0]) * vx + (p[1] - a[1]) * vy) / (vx * vx + vy * vy || 1))); return Math.hypot(p[0] - a[0] - q * vx, p[1] - a[1] - q * vy); };
+const dLimite = (pts, ring) => { let m = Infinity; for (const p of pts) for (let i = 0; i < ring.length; i++) m = Math.min(m, dSeg(p, ring[i], ring[(i + 1) % ring.length])); return m; };
+const batis = (T, K, sauf) => (T.batiments || []).filter(x => x.surParcelle && (sauf == null || x.id !== sauf)).map(x => x.contour.map(K.M));
+// Vue proche : à `dist` du centre de l'ouvrage, d'abord vers le centre du terrain, sinon en tournant, jusqu'à tomber dans le jardin.
+function vueProche(K, T, dist) {
+  const n = Math.hypot(K.cx, K.cy), a0 = n > 1 ? Math.atan2(K.cy, K.cx) : -Math.PI / 2, B = batis(T, K);
+  for (const dd of [dist, dist - 3]) for (const da of [0, 45, -45, 90, -90, 135, -135, 180]) {
+    const q = [arr(Math.cos(a0 + da * Math.PI / 180) * dd), arr(Math.sin(a0 + da * Math.PI / 180) * dd)];
+    if (dans(q, K.ring) && !B.some(R => dans(q, R))) return q;
+  }
+  return [arr(Math.cos(a0) * dist), arr(Math.sin(a0) * dist)];
+}
+const vueRue = K => K.best ? [arr(K.best.mx + K.dehors[0] * 2 + K.best.u[0] * 6), arr(K.best.my + K.dehors[1] * 2 + K.best.u[1] * 6)] : [K.cx, K.cy];
+// Deux photos : la vue proche et la vue lointaine, prises dans l'ordre des pièces données ; une seule photo sert aux deux, et c'est signalé.
+function deuxPhotos(cmd, proches, lointaines, manques, aVerifier) {
+  let p = image(cmd, proches), l = image(cmd, lointaines);
+  if (p && l && p === l) l = image(cmd, lointaines, 1) || image(cmd, proches, 1) || l;
+  if (!p && !l) { manques.push('Aucune photo reçue.'); return null; }
+  if (!p || !l || p === l) { p = p || l; l = l || p; aVerifier.push('Une seule photo reçue : elle sert de vue proche et de vue lointaine. Demander l\'autre vue au client.'); }
+  return {'proche.jpg': p.id, 'lointaine.jpg': l.id};
+}
+const centreParcelle = T => { const b = T.parcelle.geometrie.coordinates[0][0], lo = b.map(q => q[0]), la = b.map(q => q[1]); return [(Math.min(...lo) + Math.max(...lo)) / 2, (Math.min(...la) + Math.max(...la)) / 2]; };
+const sansMesures = t => phrase(String(t || '').replace(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:x|par|sur)\s*\d+(?:[.,]\d+)?\s*(?:cm|m)?/gi, '').replace(/\d+(?:[.,]\d+)?\s*(?:cm|m)\s*(?:de\s+)?(?:haut\w*|large\w*|long\w*)?/gi, '').replace(/(\s*[,;]\s*)+/g, ', ').replace(/^[\s,;:]+|[\s,;:]+$/g, ''));
+const noticeDe = (cmd, K, projet, blocs, sources) => ({code: K.dp ? 'Notice' : 'PCMI4', auteur: 'Le Bon Permis', pied: `${K.dem} - ${cmd.adresse}`,
+  sous_titre: `${projet.titre} - ${cmd.adresse} - parcelle ${K.par} (${projet.surface_terrain} m²)`,
+  blocs: [{h: '1. Le terrain', p: [`Terrain de ${projet.surface_terrain} m² situé ${cmd.adresse}, parcelle ${K.par}${K.com ? ', commune de ' + K.com : ''}. ${K.zone}.`]}].concat(blocs), plu: [], sources});
+
+// ------------------------------------------------------------------ carport, pergola, abri ou annexe à toit plat ou à une pente
+function volume(cmd, T) {
+  const manques = [], aVerifier = [], P = cmd.projet, ouvert = P === 'carport' || P === 'pergola';
+  const plan = (cmd.pieces || []).find(p => p.type === 'plan'), f = plan && plan.plan && (plan.plan.formes || []).find(x => x.t === 'rect' || x.t === 'accole');
+  if (!f) manques.push('Le client n\'a pas placé sa construction sur le plan.');
+  const regul = cmd.regul === true || cmd.regul === 'true';
+  const t = [txt(cmd, 'dimensions-et-hauteur'), txt(cmd, 'abri-hauteurs'), txt(cmd, 'abri-toit'), txt(cmd, 'abri-murs')].filter(Boolean).join(', '), s = sansAccent(t);
+  if (!t) manques.push((cmd.fichiers || []).some(x => x.piece === 'modele') ? 'Dimensions données seulement par la fiche du modèle : à lire à la main.' : 'Dimensions et hauteur non données.');
+  if (manques.length) return {manques, aVerifier};
+  const accole = f.t === 'accole';
+  let L = +f.L, l = +f.P, c0, ang;
+  if (accole) {       // rectangle collé à une façade : centre et orientation recalculés depuis la façade (le côté -largeur/2 est contre le mur)
+    const mLat = 111320, mLon = 111320 * Math.cos(f.fa[1] * Math.PI / 180), b = [(f.fb[0] - f.fa[0]) * mLon, (f.fb[1] - f.fa[1]) * mLat], lb = Math.hypot(b[0], b[1]) || 1;
+    const u = [b[0] / lb, b[1] / lb], n = [f.s * -u[1], f.s * u[0]], c = [u[0] * (f.d + L / 2) + n[0] * l / 2, u[1] * (f.d + L / 2) + n[1] * l / 2];
+    c0 = [f.fa[0] + c[0] / mLon, f.fa[1] + c[1] / mLat]; ang = Math.atan2(f.s * u[1], f.s * u[0]) * 180 / Math.PI;
+  } else {
+    c0 = [+f.c[0], +f.c[1]]; ang = +f.a || 0;
+    if (l > L) { [L, l] = [l, L]; ang += 90; }
+    while (ang > 90) ang -= 180; while (ang <= -90) ang += 180;
+    if (/fixe|adosse|accole|contre (le|la|un|une) (mur|maison|garage|facade)/.test(s)) aVerifier.push('Le client dit que l\'ouvrage est fixé à une construction : il est dessiné là où il l\'a tracé, sans mur d\'appui. À contrôler.');
+  }
+  // Hauteurs : les mesures suivies de « haut », sinon celles entre 1,8 et 4,5 m qui ne sont ni la longueur ni la largeur.
+  const hh = metres((t.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?haut/gi) || []).join(' ; ')).filter(v => v >= 1.8 && v <= 6);
+  const autres = metres(t).filter(v => v >= 1.8 && v <= 4.5 && Math.abs(v - L) > 0.06 && Math.abs(v - l) > 0.06);
+  const hs = [...new Set(hh.length ? hh : autres)];
+  if (!hs.length) return {manques: [`Hauteur introuvable dans « ${t.slice(0, 70)} ».`], aVerifier};
+  if (!hh.length) aVerifier.push(`Hauteur lue dans le texte du client : ${hs.map(m2).join(' et ')} m. À confirmer.`);
+  let haut = Math.max(...hs), bas = hs.length > 1 ? Math.min(...hs) : haut;
+  const pente = /une pente|1 pente|monopente|mono pente|un pan\b|1 pan\b|en pente|incline/.test(s);
+  if (/deux pentes|2 pentes|double pente|deux pans|2 pans/.test(s)) aVerifier.push('Le client parle d\'un toit à deux pentes : l\'ouvrage est dessiné avec un toit plat ou à une pente. À reprendre à la main si besoin.');
+  if (pente && bas === haut) { bas = Math.round((haut - Math.max(0.2, l * 0.06)) * 100) / 100; aVerifier.push(`Toit en pente mais une seule hauteur donnée : point bas supposé à ${m2(bas)} m.`); }
+  if (!pente && bas < haut && haut - bas > 1.2) aVerifier.push('Grand écart entre les deux hauteurs : vérifier qu\'elles concernent bien le même ouvrage.');
+  if (bas < haut && !accole) aVerifier.push('Sens de la pente supposé (elle descend dans la largeur) : à vérifier avec le client.');
+  const photos = deuxPhotos(cmd, P === 'pergola' ? ['facade', 'endroit', 'regul-photos'] : regul ? ['regul-photos', 'endroit'] : ['endroit', 'regul-photos'], ['rue'], manques, aVerifier);
+  if (manques.length) return {manques, aVerifier};
+  const K = cadre(cmd, T, c0, Math.hypot(L, l) / 2, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  const r = ang * Math.PI / 180, coins = [[-L / 2, -l / 2], [L / 2, -l / 2], [L / 2, l / 2], [-L / 2, l / 2]].map(([u, v]) => [u * Math.cos(r) - v * Math.sin(r), u * Math.sin(r) + v * Math.cos(r)]);
+  const interieur = coins.map(p => [p[0] * 0.96, p[1] * 0.96]);
+  if (!interieur.every(p => dans(p, K.ring))) return {manques: ['L\'ouvrage tracé par le client dépasse de sa parcelle : emplacement à reprendre avec lui.'], aVerifier};
+  if (batis(T, K, accole ? f.bat : null).some(R => interieur.some(p => dans(p, R)) || R.some(p => dans(p, coins)))) aVerifier.push('L\'ouvrage tracé touche ou recouvre une construction existante : vérifier l\'emplacement avec le client.');
+  const dmin = dLimite(coins, K.ring);
+  aVerifier.push(`Ouvrage à ${m2(arr(dmin))} m de la limite la plus proche${dmin < 3 ? ' (moins de 3 m)' : ''} : comparer aux règles d'implantation de la commune.`);
+  if (L * l > 20) aVerifier.push(`Emprise de ${m2(arr(L * l))} m² : au-delà de 20 m², vérifier si un permis de construire est nécessaire.`);
+  aVerifier.push('Emplacements des prises de vue supposés : à corriger s\'ils sont faux.');
+  const nom = {carport: 'Carport', pergola: 'Pergola', annexe: 'Annexe'}[P] || 'Abri de jardin';
+  const tToit0 = P === 'pergola' ? (/lame/.test(s) ? 'lames orientables' : /toile|store/.test(s) ? 'toile' : /vitr|verre/.test(s) ? 'vitrage' : /polycarbonate/.test(s) ? 'polycarbonate' : '') : phrase(txt(cmd, 'abri-toit').replace(/toit plat|une pente|monopente/gi, '').replace(/^[\s,;:]+/, ''));
+  const COUV = [[/bac acier/, 'bac acier'], [/tuile/, 'tuiles'], [/ardoise/, 'ardoises'], [/polycarbonate/, 'polycarbonate'], [/tole/, 'tôle'], [/membrane|epdm|bitume|shingle/, 'membrane d\'étanchéité'], [/zinc/, 'zinc'], [/vegetalis/, 'toiture végétalisée'], [/photovolta|solaire/, 'panneaux photovoltaïques']];
+  const tToit = tToit0 || ((COUV.find(([re]) => re.test(s)) || [])[1] || '');
+  const structure = sansMesures((txt(cmd, 'abri-murs') || txt(cmd, 'dimensions-et-hauteur')).replace(/,?\s*toit[^,;.]*/gi, '').replace(/\b(hauteurs?|une pente|monopente|en pente|tuiles?|ardoises?|bac acier|polycarbonate|t[oô]le|toile|lames( orientables)?)\b/gi, '').replace(/(^|,)\s*(et|de|en)\s*(?=,|$)/gi, '$1')).replace(/^(et|de|en)[\s,]+/i, '').replace(/^[\s,]+/, '') || '';
+  if (accole) { const R = (T.batiments || []).find(x => x.id === f.bat); if (R && dans(c0, R.contour)) aVerifier.push('L\'ouvrage accolé tombe à l\'intérieur de la construction : côté du mur à vérifier sur le plan du client.'); }
+  if (!structure) aVerifier.push('Matériau et couleur non décrits : à demander au client.');
+  if (!tToit) aVerifier.push('Couverture non décrite : à demander au client.');
+  const tp = txt(cmd, 'abri-porte'), dPorte = metres(tp).filter(v => v >= 0.6 && v <= 3.5);
+  const porte = dPorte.length >= 2 ? {largeur: Math.min(...dPorte.slice(0, 2)), hauteur: Math.max(...dPorte.slice(0, 2))} : {largeur: 0.9, hauteur: 1.9};
+  if (!ouvert && dPorte.length < 2) aVerifier.push('Dimensions de la porte non données : dessinée à 0,90 m x 1,90 m, sur le grand côté.');
+  const titre = `${nom}${regul ? ' à régulariser' : ''}`;
+  const projet = Object.assign({}, K.entete, {
+    generateur: 'volume', titre, regularisation: regul,
+    volume: {nom, longueur: L, largeur: l, haut, bas, angle_deg: arr(ang, 100), ouvert, accole, bat: accole ? f.bat : null, teinte: teinte(structure, ouvert ? '#4b4f55' : '#b98f5e'), teinte_toit: teinte(tToit, '#9aa1a8'),
+      structure: structure || 'à préciser', couverture: tToit || 'à préciser', porte},
+    hypotheses: ['Dimensions, hauteurs et matériaux déclarés par le demandeur.'],
+    photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: vueProche(K, T, Math.max(L, l) / 2 + 7), vise: [0, 0]},
+      {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain, depuis la voie', pos: vueRue(K), vise: [0, 0]}]
+  });
+  const notice = noticeDe(cmd, K, projet, [
+    {h: '2. Le projet', p: [`${regul ? 'Régularisation' : 'Construction'} d'${nom === 'Annexe' ? 'une' : 'un'} ${nom.toLowerCase()} de ${m2(L)} m x ${m2(l)} m, soit ${m2(arr(L * l))} m² d'emprise au sol, ${ouvert ? 'ouvert sur ses côtés' : 'non habitable'}${accole ? ', fixé contre la construction existante' : ''}.`,
+      haut - bas < 0.03 ? `Hauteur : ${m2(haut)} m. Toit plat.` : `Hauteur : ${m2(haut)} m au plus haut, ${m2(bas)} m au plus bas. Toit à une pente.`, `L'ouvrage se trouve à ${m2(arr(dmin))} m de la limite de propriété la plus proche.`]},
+    {h: '3. Matériaux et teintes', p: [`${ouvert ? 'Structure' : 'Murs'} : ${structure || 'à préciser'}. Toit : ${tToit || 'à préciser'}.`]},
+    {h: '4. Accès et réseaux', p: ['Accès inchangé depuis la voie publique. Eaux de toiture infiltrées sur la parcelle.']}], 'Dimensions et matériaux déclarés par le demandeur. Limites et distances : cadastre.');
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos, aVerifier, manques};
+}
+
+// ------------------------------------------------------------------ terrasse de forme libre
+function terrasse(cmd, T) {
+  const manques = [], aVerifier = [];
+  const t = [txt(cmd, 'ce-que-vous-faites'), txt(cmd, 'dimensions')].filter(Boolean).join(', '), s = sansAccent(t);
+  if (!t) manques.push('Travaux non décrits.');
+  const autre = /\bclim|pompe a chaleur|\bpac\b|groupe exterieur|\bmur\b|muret|soutenement/.test(s);
+  if (t && !/terrasse|deck|platelage|dalle/.test(s)) manques.push(autre ? 'Mur ou climatisation : seule la terrasse est fabriquée automatiquement.' : 'Le texte du client ne parle pas d\'une terrasse : dossier à lire à la main.');
+  else if (autre) aVerifier.push('Le client parle aussi d\'un mur ou d\'une climatisation : seuls les plans de la terrasse sont fabriqués.');
+  const plan = (cmd.pieces || []).find(p => p.type === 'plan'), f = plan && plan.plan && (plan.plan.formes || []).find(x => x.t === 'poly' && (x.pts || []).length >= 3);
+  if (!f) manques.push('Le client n\'a pas tracé sa terrasse sur le plan.');
+  if (/couverte|toit|pergola|veranda/.test(s) && !/non couverte|sans toit/.test(s)) aVerifier.push('Le client parle d\'une couverture : la terrasse est dessinée non couverte.');
+  const regul = cmd.regul === true || cmd.regul === 'true';
+  const photos = deuxPhotos(cmd, ['facade', 'endroit', 'regul-photos'], ['rue'], manques, aVerifier);
+  if (manques.length) return {manques, aVerifier};
+  const hm = t.match(/\d+(?:[.,]\d+)?\s*(?:cm|m)\s*(?:au[- ]dessus|de\s+haut|du\s+sol|de\s+hauteur)/i) || t.match(/sur[ée]lev\w*[^\d]{0,18}\d+(?:[.,]\d+)?\s*(?:cm|m)/i) || t.match(/hauteur[^\d]{0,10}\d+(?:[.,]\d+)?\s*(?:cm|m)/i);
+  const mh = hm ? (hm[0].match(/\d+(?:[.,]\d+)?\s*(?:cm|m)/) || [''])[0] : '';
+  let hauteur = mh ? (/cm/.test(mh) ? parseFloat(mh.replace(',', '.')) / 100 : parseFloat(mh.replace(',', '.'))) : 0;
+  if (!(hauteur >= 0 && hauteur <= 4)) hauteur = 0;
+  if (!hm && !/plain.pied|niveau du sol|ras du sol|au sol/.test(s)) aVerifier.push('Hauteur de la terrasse au-dessus du sol non trouvée : dessinée de plain-pied. À demander au client.');
+  if (hauteur > 0.6) aVerifier.push(`Terrasse à ${m2(hauteur)} m du sol : vérifier le garde-corps et si elle compte dans l'emprise au sol.`);
+  const lo = f.pts.map(q => +q[0]), la = f.pts.map(q => +q[1]), c0 = [lo.reduce((a, b) => a + b) / lo.length, la.reduce((a, b) => a + b) / la.length];
+  const K0 = {mLon: 111320 * Math.cos(c0[1] * Math.PI / 180)}, brut = f.pts.map(q => [(q[0] - c0[0]) * K0.mLon, (q[1] - c0[1]) * 111320]);
+  const rayon = Math.max(...brut.map(p => Math.hypot(p[0], p[1])));
+  const K = cadre(cmd, T, c0, rayon, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  const pts = brut.map(p => [arr(p[0], 100), arr(p[1], 100)]);
+  if (!pts.map(p => [p[0] * 0.96, p[1] * 0.96]).every(p => dans(p, K.ring))) return {manques: ['La terrasse tracée par le client dépasse de sa parcelle : emplacement à reprendre avec lui.'], aVerifier};
+  let aire = 0; for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length]; aire += a[0] * b[1] - b[0] * a[1]; } aire = Math.abs(aire) / 2;
+  const ecrits = t.match(/(\d+(?:[.,]\d+)?)\s*m?\s*(?:x|par)\s*(\d+(?:[.,]\d+)?)/i);
+  if (ecrits) { const e = parseFloat(ecrits[1].replace(',', '.')) * parseFloat(ecrits[2].replace(',', '.')); if (Math.abs(e - aire) > Math.max(2, aire * 0.2)) aVerifier.push(`Le client a tracé ${m2(arr(aire))} m² sur le plan mais écrit ${ecrits[0]} (${m2(arr(e))} m²) : le plan est retenu, à confirmer avec lui.`); }
+  const dmin = dLimite(pts, K.ring);
+  aVerifier.push(`Terrasse à ${m2(arr(dmin))} m de la limite la plus proche : comparer aux règles d'implantation de la commune.`);
+  aVerifier.push('Emplacements des prises de vue supposés : à corriger s\'ils sont faux.');
+  const description = sansMesures(txt(cmd, 'dimensions').replace(/terrasse/i, '').replace(/,?\s*(au[- ]dessus|sur[ée]lev)[^,;.]*/gi, '')).replace(/\s+(de|du|en)\s*(?=,|$)/gi, '').replace(/^[\s,]+|[\s,]+$/g, '') || '';
+  if (!description) aVerifier.push('Matériau de la terrasse non décrit : à demander au client.');
+  const titre = `Terrasse${regul ? ' à régulariser' : ''}`;
+  const projet = Object.assign({}, K.entete, {generateur: 'terrasse', titre, regularisation: regul,
+    terrasse: {pts, hauteur, description: description || 'revêtement à préciser', teinte: teinte(description, '#b98f5e')},
+    hypotheses: ['Forme tracée par le demandeur sur le plan. Hauteur et matériau déclarés par le demandeur.'],
+    photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: vueProche(K, T, rayon + 6), vise: [0, 0]},
+      {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain, depuis la voie', pos: vueRue(K), vise: [0, 0]}]});
+  const notice = noticeDe(cmd, K, projet, [
+    {h: '2. Le projet', p: [`${regul ? 'Régularisation' : 'Création'} d'une terrasse non couverte de ${m2(arr(aire))} m², ${hauteur ? `à ${m2(hauteur)} m au-dessus du terrain naturel` : 'de plain-pied'}.`, `Elle se trouve à ${m2(arr(dmin))} m de la limite de propriété la plus proche.`]},
+    {h: '3. Matériaux et teintes', p: [`Terrasse : ${description || 'revêtement à préciser'}.`]},
+    {h: '4. Accès et réseaux', p: ['Accès inchangé depuis la voie publique. Eaux de pluie infiltrées sur la parcelle.']}], 'Forme, hauteur et matériau déclarés par le demandeur. Limites et distances : cadastre.');
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos, aVerifier, manques};
+}
+
+// ------------------------------------------------------------------ travaux sur la construction existante : planches de base seulement
+function existant(cmd, T) {
+  const manques = [], aVerifier = [], objet = EXISTANT[cmd.projet];
+  const IDS = {toiture: ['materiau', 'pente'], facade: ['teinte', 'isolation'], menuiseries: ['liste'], solaire: ['panneaux', 'pose'], velux: ['nombre-et-reference', 'position']}[cmd.projet];
+  const rep = (cmd.pieces || []).filter(p => IDS.includes(p.id) && (p.texte || '').trim());
+  if (!rep.length) manques.push('Travaux non décrits par le client.');
+  const regul = cmd.regul === true || cmd.regul === 'true';
+  const photos = deuxPhotos(cmd, ['facade', 'photo-du-pan-de-toit', 'toiture-photos', 'regul-photos', 'endroit'], ['rue'], manques, aVerifier);
+  if (manques.length) return {manques, aVerifier};
+  const K = cadre(cmd, T, centreParcelle(T), 0, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  const plan = ((cmd.pieces || []).find(p => p.type === 'plan') || {}).plan || {}, sur = (T.batiments || []).filter(b => b.surParcelle);
+  const facades = (plan.facades || []).map(x => [K.M(x.a).map(v => arr(v, 100)), K.M(x.b).map(v => arr(v, 100))]);
+  let bats = [...new Set([...(plan.bats || []), ...(plan.facades || []).map(x => x.bat)].filter(x => x != null))];
+  if (!bats.length && sur.length) { const g = sur.slice().sort((a, b) => (b.emprise || 0) - (a.emprise || 0))[0]; if (g.id != null) bats = [g.id]; aVerifier.push('Le client n\'a pas montré la construction sur le plan : la plus grande construction de la parcelle est retenue.'); }
+  if (!sur.length) aVerifier.push('Aucune construction connue sur la parcelle (IGN BD TOPO) : plan de masse à compléter à la main.');
+  if (cmd.projet === 'solaire' && /sol\b|au sol|jardin/.test(sansAccent(txt(cmd, 'pose')))) aVerifier.push('Panneaux posés au sol ? Ils ne sont pas dessinés sur le plan de masse : à ajouter à la main.');
+  const exterieur = cmd.projet === 'facade' && /exterieur|ite\b/.test(sansAccent(txt(cmd, 'isolation')));
+  if (exterieur) aVerifier.push('Isolation par l\'extérieur : l\'épaisseur ajoutée modifie l\'emprise et peut dépasser sur la voie ou le voisin. À traiter à la main.');
+  aVerifier.push('Planche des façades ou de la toiture, état actuel et état futur : non fabriquée, à dessiner par l\'équipe à partir des photos.');
+  aVerifier.push('Emplacements des prises de vue supposés : à corriger s\'ils sont faux.');
+  const c = facades.length ? [(facades[0][0][0] + facades[0][1][0]) / 2, (facades[0][0][1] + facades[0][1][1]) / 2] : [K.cx, K.cy];
+  const n = Math.hypot(c[0] - K.cx, c[1] - K.cy) || 1, vers = facades.length ? [(c[0] - K.cx) / n, (c[1] - K.cy) / n] : K.dehors;
+  const titre = `${objet}${regul ? ' à régulariser' : ''}`;
+  const court = p => String(p.nom || p.id).replace(/\s*\?.*$/, '').slice(0, 34), val = p => p.texte.trim().replace(/\s+/g, ' ');
+  const projet = Object.assign({}, K.entete, {generateur: 'existant', titre, regularisation: regul,
+    existant: {objet, bats, facades, sans_emprise: !exterieur, lignes: rep.map(p => [court(p), val(p).slice(0, 44) + (val(p).length > 44 ? '…' : '')]), notes: []},
+    hypotheses: ['Travaux décrits par le demandeur.'],
+    photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: [arr(c[0] + vers[0] * 7), arr(c[1] + vers[1] * 7)], vise: c.map(v => arr(v))},
+      {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain, depuis la voie', pos: vueRue(K), vise: [arr(K.cx), arr(K.cy)]}]});
+  const notice = noticeDe(cmd, K, projet, [
+    {h: '2. Le projet', p: [`${objet} sur la construction existante.`].concat(exterieur ? [] : ['Ni l\'emprise au sol ni la hauteur de la construction ne changent.'])},
+    {h: '3. Description des travaux', p: rep.map(p => `${court(p)} : ${val(p)}${/[.!?]$/.test(val(p)) ? '' : '.'}`)},
+    {h: '4. Accès et réseaux', p: ['Accès inchangé depuis la voie publique.']}], 'Travaux décrits par le demandeur. Limites : cadastre. Constructions : IGN BD TOPO.');
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos, aVerifier, manques};
+}
+
 function construire(cmd, T) {
   if (!COUVERTS.includes(cmd.projet)) return {manques: [`Projet « ${cmd.nom} » : la fabrication automatique ne le couvre pas encore.`], aVerifier: []};
   if (!T || !T.parcelle || !T.parcelle.geometrie) return {manques: ['Parcelle introuvable au cadastre pour ce dossier.'], aVerifier: []};
-  const r = cmd.projet === 'cloture' ? cloture(cmd, T) : cmd.projet === 'portail' ? portail(cmd, T) : cmd.projet === 'piscine' ? piscine(cmd, T) : abri(cmd, T);
+  // Abri ou annexe : toit plat ou à une pente -> volume simple ; sinon toit à deux pentes.
+  const toitSimple = /plat|toit terrasse|une pente|1 pente|monopente|mono pente|un pan\b|1 pan\b/.test(sansAccent([txt(cmd, 'abri-toit'), txt(cmd, 'dimensions-et-hauteur')].join(' ')));
+  const P = cmd.projet, r = P === 'cloture' ? cloture(cmd, T) : P === 'portail' ? portail(cmd, T) : P === 'piscine' ? piscine(cmd, T) : P === 'terrasse' ? terrasse(cmd, T) : EXISTANT[P] ? existant(cmd, T)
+    : (P === 'carport' || P === 'pergola' || toitSimple) ? volume(cmd, T) : abri(cmd, T);
   if (T.parcelle.approchee) r.aVerifier.unshift(`L'adresse tombe sur la rue : la parcelle la plus proche (${T.parcelle.section} ${String(T.parcelle.numero).replace(/^0+/, '')}) a été retenue. Vérifier que c'est bien celle du client.`);
   return r;
 }
 
-module.exports = {construire, metres, COUVERTS};
+module.exports = {construire, metres, COUVERTS, PLAN_REQUIS};

@@ -82,7 +82,7 @@ const apres = piece => /^cerfa-/.test(piece.id);
 const AVANT_APERCU = ['brouillon', 'elements', 'verification', 'preparation'];
 // Le plan où le client place son projet est facultatif en général, mais indispensable pour les projets fabriqués automatiquement.
 // Il l'est aussi pour une piscine ou un carport : sans lui, rien ne dit où l'ouvrage se trouve sur le terrain.
-const planExige = (piece, cmd) => piece.type === 'plan' && (require('./auto').COUVERTS.includes(cmd.projet) || cmd.projet === 'carport');
+const planExige = (piece, cmd) => piece.type === 'plan' && require('./auto').PLAN_REQUIS.includes(cmd.projet);
 // « Le projet en quelques mots » fait double emploi dès que le projet a ses propres questions (dimensions, matériaux, liste des fenêtres) :
 // il n'est exigé que là où il est la seule description (certificat d'urbanisme, fin de travaux, permis modificatif, projet sans liste).
 const decritAilleurs = cmd => cmd.kind !== 'svc' && !!(PIECES && PIECES.projets[cmd.projet]) && !['cu', 'daact', 'modif'].includes(cmd.projet);
@@ -993,6 +993,41 @@ async function equipeAuto(req, res, url) {
   cmd.auto = {date: new Date().toISOString(), aVerifier: a.aVerifier}; sauver(cmd);
   return fabriquer(res, cmd, a);
 }
+// Banc d'essai de l'équipe (POST /api/admin/banc?ref=&cas=) : fabrique les planches d'un projet fictif {projet, kind, pieces, photos: [id de pièce]}
+// sur le terrain et avec les photos d'un dossier existant, dans un dossier temporaire. Rien n'est écrit dans le dossier, aucun e-mail ne part.
+// GET /api/admin/banc?ref=&cas=&f=PCMI2 : la planche fabriquée, en image.
+const BANC = path.join(require('os').tmpdir(), 'bp-banc');
+const casBanc = url => String(url.searchParams.get('cas') || 'essai').replace(/[^\w-]/g, '').slice(0, 40) || 'essai';
+async function equipeBanc(req, res, url) {
+  const src = cmdEquipe(req, res, url); if (!src) return;
+  if (!src.lieu) return repondre(res, 400, {erreur: 'Dossier sans point sur la carte.'});
+  const d = await lireJson(req, 200000); if (!d || !d.projet || !Array.isArray(d.pieces)) return repondre(res, 400, {erreur: 'Il faut projet et pieces.'});
+  const imgs = src.fichiers.filter(x => /^(jpe?g|png|heic|heif|webp)$/i.test(x.type || ''));
+  if (!imgs.length) return repondre(res, 400, {erreur: 'Le dossier source n\'a aucune photo.'});
+  const fichiers = (d.photos || []).map((piece, i) => Object.assign({}, imgs[i % imgs.length], {piece}));
+  const cmd = Object.assign({}, src, {projet: d.projet, nom: d.projet, kind: d.kind || 'dp', regul: false, options: '', pieces: d.pieces, fichiers});
+  const t = await require('./terrain').lireTerrain(+src.lieu.lon, +src.lieu.lat);
+  if (!t || !t.parcelle) return repondre(res, 502, {erreur: 'Fiche terrain indisponible (cadastre).'});
+  const a = require('./auto').construire(cmd, t);
+  if (a.manques && a.manques.length) return repondre(res, 422, {manques: a.manques, aVerifier: a.aVerifier});
+  const job = path.join(BANC, casBanc(url)); fs.rmSync(job, {recursive: true, force: true}); fs.mkdirSync(path.join(job, 'images'), {recursive: true});
+  for (const [nom, fid] of Object.entries(a.photos || {})) {
+    const f = imgs.find(x => x.id === fid); if (!f) return repondre(res, 400, {erreur: `Photo inconnue : ${nom}`});
+    fs.copyFileSync(['jpg', 'jpeg', 'png'].includes(f.type) ? path.join(dDir(src.ref), 'fichiers', f.id + '.' + f.type) : path.join(dDir(src.ref), 'vues', f.id + '.jpg'), path.join(job, 'images', path.basename(nom)));
+  }
+  for (const [nom, v] of [['terrain.json', t], ['projet.json', a.projet], ['notice.json', a.notice], ['cerfa.json', a.cerfa]]) fs.writeFileSync(path.join(job, nom), JSON.stringify(v));
+  const r = await lancerPython([path.join(GEN, 'run.py'), job], 240000);
+  let sortie = null; try { sortie = JSON.parse(r.so.trim().split('\n').pop()); } catch {}
+  if (r.e || !sortie) return repondre(res, 500, {erreur: 'La fabrication a échoué.', detail: (r.se || r.so).slice(-1500), aVerifier: a.aVerifier});
+  repondre(res, 200, {pieces: sortie.pieces.map(p => p.code + ' ' + p.nom), chiffres: sortie.chiffres, aVerifier: a.aVerifier, fenetre: a.projet.fenetre,
+    images: fs.readdirSync(path.join(job, 'sortie')).filter(x => /\.png$/.test(x)).map(x => x.replace('.png', ''))});
+}
+function equipeBancImage(req, res, url) {
+  const src = cmdEquipe(req, res, url); if (!src) return;
+  const f = path.join(BANC, casBanc(url), 'sortie', String(url.searchParams.get('f') || '').replace(/[^\w-]/g, '') + '.png');
+  if (!fs.existsSync(f)) return repondre(res, 404, {erreur: 'Planche introuvable.'});
+  res.writeHead(200, {'Content-Type': 'image/png', 'Cache-Control': 'no-store'}); res.end(fs.readFileSync(f));
+}
 async function fabriquer(res, cmd, d) {
   const t0 = await lancerPython(['-c', 'import matplotlib, shapely, reportlab, pypdf, PIL'], 30000);
   if (t0.e) return repondre(res, 503, {erreur: 'Le générateur de planches n\'est pas installé sur le serveur (image à reconstruire).', detail: t0.se.slice(-400)});
@@ -1063,6 +1098,6 @@ module.exports = {
   verifierPromo, creerDossier, payerDossier,
   REF_RE, STATUTS, nomClient, lireCmd, sauver, vueCmd, commande, etatCommande, paiementRecu, enregistrerProjet, supprimerProjet, commanderProjet, espace,
   clientDossier, clientTexte, clientPlusTard, clientPlan, clientFichier, clientSupprimerFichier, clientMessage, clientConfirmer, clientTerminer, clientValider, clientVoir, clientTelecharger,
-  equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeAuto, equipeGenerer, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
+  equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeAuto, equipeBanc, equipeBancImage, equipeGenerer, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
   equipeSupprimerLivrable, equipeEnvoyerApercu, equipeZip, analyser, partAcompte, piecesInitiales, listePieces
 };
