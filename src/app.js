@@ -300,6 +300,7 @@
         <div class="mini-carte" data-carte hidden></div>
         <p class="terrain-info" data-terrain hidden></p>
         <label class="field"><span>${call?'Votre téléphone':'Votre e-mail'}</span><input name="mail" type="${call?'tel':'email'}" autocomplete="${call?'tel':'email'}" required></label>
+        ${call?'':'<label class="field"><span>Votre téléphone <small style="font-weight:400;color:#6b7280">(facultatif, pour vous aider si besoin)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="06 12 34 56 78"></label>'}
         ${call?'':`<div class="co-code" data-code hidden><label class="field"><span data-code-lab>Code reçu par e-mail</span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000000"></label><button type="button" class="more-btn" data-code-renvoi>Renvoyer le code</button></div>`}
         <p class="form-err" role="alert" hidden></p>
         <button class="btn blue-btn" type="submit">${call?'Me faire rappeler':'Créer mon dossier'}</button>
@@ -354,7 +355,7 @@
       if (attendCode && f.code.value.length !== 6) { f.code.focus(); return; }
       btn.disabled = true; btn.textContent = call ? 'Envoi…' : 'Création du dossier…'; err.hidden = true;
       const data = {p:S.p, a:S.a, regul:S.regul, opt:S.opt, adresse:f.adr.value.trim(), lieu};
-      if (call) { data.tel = f.mail.value.trim(); data.motif = v.kind; } else { data.email = f.mail.value.trim(); if (attendCode) data.code = f.code.value; }
+      if (call) { data.tel = f.mail.value.trim(); data.motif = v.kind; } else { data.email = f.mail.value.trim(); if (f.tel && f.tel.value.trim()) data.tel = f.tel.value.trim(); if (attendCode) data.code = f.code.value; }
       try {
         const r = await fetch(API + (call ? '/rappel' : '/dossier/creer'), {method:'POST', headers:{'Content-Type':'application/json'}, credentials:'same-origin', body:JSON.stringify(data)});
         const j = await r.json().catch(() => ({}));

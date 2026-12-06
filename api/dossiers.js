@@ -138,7 +138,7 @@ function vueCmd(cmd, pourEquipe) {
     lignes: cmd.lignes || null, promo: cmd.promo || null
   };
   if (pourEquipe) { try { o.relances = require('./relances').resume(cmd); } catch (e) { o.relances = null; } }
-  if (pourEquipe) { o.auto = cmd.auto || null; o.autoPossible = require('./auto').COUVERTS.includes(cmd.projet); }
+  if (pourEquipe) { o.tel = cmd.tel || ''; o.auto = cmd.auto || null; o.autoPossible = require('./auto').COUVERTS.includes(cmd.projet); }
   if (pourEquipe) Object.assign(o, {archive: !!cmd.archive, email: cmd.email, client: nomClient(cmd), reponses: cmd.reponses, reponsesLisibles: lisibles(cmd), projet: cmd.projet, regul: cmd.regul, historique: cmd.historique, lignes: cmd.lignes || null, session: cmd.session, analyse: cmd.analyse || null, aFaire: aFaire(cmd), liensStripe: [cmd.paiements.acompte && cmd.paiements.acompte.pi, cmd.paiements.solde && cmd.paiements.solde.pi].filter(Boolean)});
   return o;
 }
@@ -415,6 +415,9 @@ async function creerDossier(req, res) {
     }
   }
   const cmd = nouveauDossier(x, u, adresse, lieuValide(d.lieu)); noterOrigine(cmd, req);
+  // Téléphone facultatif laissé à la création : sert à l'équipe pour aider un client qui s'arrête en route.
+  const tel = texte(d.tel, 24).replace(/[^\d+ .]/g, '');
+  if (tel.replace(/\D/g, '').length >= 9) { cmd.tel = tel; sauver(cmd); }
   repondre(res, 200, {ref: cmd.ref, url: `/espace/dossier/?ref=${cmd.ref}&nouveau=1`});
   mailsDossierCree(cmd).catch(e => journal('mails dossier', e.message));
 }
