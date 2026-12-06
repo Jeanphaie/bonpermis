@@ -724,9 +724,14 @@ def page_qui():
 
 def page_projets():
     sections = f'''<section class="page-sec chooser" style="padding-top:0">
-  <div class="wrap">{HERO_OFFRE}
+  <div class="wrap"><div class="prj-top"><div>{HERO_OFFRE}
   <div class="outil-carte hero-adr prj-adr"><div class="adr" data-id="prj" data-label="1. Votre adresse" data-bouton="Valider"></div>
-    <p class="pm-note" id="prj-adr-note">Elle sert à vérifier les règles de votre mairie. Vous pouvez aussi choisir votre projet tout de suite.</p></div>
+    <p class="pm-note" id="prj-adr-note">Elle sert à vérifier les règles de votre mairie. Vous pouvez aussi choisir votre projet tout de suite.</p></div></div>
+  <figure class="avap">
+    <div class="avap-c"><span>Vous envoyez</span><img src="../img/39-croquis.webp" alt="Un croquis de terrain fait à la main sur une feuille quadrillée, avec la maison et l'extension" width="640" height="640"></div>
+    <div class="avap-p"><span>Vous recevez</span><img src="../img/exemple-extension/pcmi2-plan-de-masse-p.webp" alt="Plan de masse d'un dossier d'extension de maison, tracé à l'échelle" width="720" height="509"></div>
+    <figcaption>Croquis : illustration. Plan : tiré d'un dossier réel.</figcaption>
+  </figure></div>
   <h2 class="prj-h" id="prj-choix">2. Votre projet</h2>
   <div id="groups" class="tout">{tuiles_accueil('../', True)}</div>
   <div class="facts" style="margin:28px 0 0">{FAIT_OFFRE}<span><b>Dès 79 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 79 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>

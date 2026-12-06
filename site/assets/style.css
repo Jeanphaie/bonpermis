@@ -842,3 +842,8 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 .prj-h{font-size:22px;margin:0 0 6px;scroll-margin-top:90px}
 .tile-p{display:block;font-style:normal;font-weight:600;font-size:12.5px;color:var(--accent);margin-top:3px}
 @media (max-width:560px){.chooser .tout .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;overflow:visible;margin-right:0;padding-right:0;padding-bottom:0}.chooser .tout .tile{flex:initial;font-size:12.5px;padding:6px 6px 10px}.tout .tile-p{font-size:12px}.tout .tile small{font-size:11px}}
+
+/* Liste des projets : l'adresse à gauche, l'illustration « vous envoyez, vous recevez » à droite (dessous sur téléphone) */
+.prj-top{display:grid;grid-template-columns:minmax(0,480px) minmax(0,440px);gap:56px;align-items:center;justify-content:space-between;margin-bottom:34px}
+.prj-top .prj-adr{margin-bottom:0}
+@media (max-width:900px){.prj-top{grid-template-columns:1fr;gap:26px}.prj-top .avap{max-width:420px}}
