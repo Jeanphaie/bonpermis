@@ -71,11 +71,18 @@ function piecesInitiales(kind, p, ctx) {
 // Pièces à fournir, pour les e-mails : obligatoires d'abord, puis « si vous l'avez ».
 function listePieces(cmd) {
   const l = cmd.pieces.filter(p => p.id !== 'autre');
-  return l.filter(p => !p.facultatif).map(p => '- ' + p.nom).join('\n') + (l.some(p => p.facultatif) ? '\nSi vous les avez :\n' + l.filter(p => p.facultatif).map(p => '- ' + p.nom).join('\n') : '');
+  const fac = p => facultative(p, cmd), plus = l.filter(p => fac(p) && !apres(p));
+  return l.filter(p => !fac(p)).map(p => '- ' + p.nom).join('\n') + (plus.length ? '\nSi vous les avez :\n' + plus.map(p => '- ' + p.nom).join('\n') : '');
 }
 // Une pièce « sauf » n'est plus exigée dès que le client a envoyé un fichier pour la pièce citée (ses plans, la fiche du modèle).
 const couverte = (piece, cmd) => !!piece.sauf && (piece.sauf === 'plan' ? cmd.pieces.some(x => x.type === 'plan' && x.plan) : cmd.fichiers.some(f => f.piece === piece.sauf));
-const facultative = (piece, cmd) => !!piece.facultatif || couverte(piece, cmd);
+// Pour commencer les plans, on ne demande que ce qui sert à dessiner. Les renseignements du formulaire de la mairie (identité, adresse postale)
+// ne sont exigés qu'une fois l'aperçu envoyé : le client les donne quand il a vu ses plans. Les précisions pour l'ABF se demandent à la relecture.
+const apres = piece => /^cerfa-/.test(piece.id);
+const AVANT_APERCU = ['brouillon', 'elements', 'verification', 'preparation'];
+// Le plan où le client place son projet est facultatif en général, mais indispensable pour les projets fabriqués automatiquement.
+const planExige = (piece, cmd) => piece.type === 'plan' && require('./auto').COUVERTS.includes(cmd.projet);
+const facultative = (piece, cmd) => (!!piece.facultatif && !planExige(piece, cmd)) || couverte(piece, cmd) || (piece.id === 'projet' && require('./auto').COUVERTS.includes(cmd.projet)) || piece.id === 'secte-references' || (apres(piece) && AVANT_APERCU.includes(cmd.statut));
 function etatPiece(piece, cmd) {
   if (piece.statut === 'valide' || piece.statut === 'a_refaire') return piece.statut;
   const plein = piece.type === 'texte' ? !!(piece.texte || '').trim() : piece.type === 'plan' ? !!piece.plan : cmd.fichiers.some(f => f.piece === piece.id);
@@ -130,7 +137,7 @@ function vueCmd(cmd, pourEquipe) {
     ref: cmd.ref, nom: cmd.nom, adresse: cmd.adresse, statut: cmd.statut, statutTexte: STATUTS[cmd.statut], date: cmd.date,
     echeance: cmd.echeance || null, delai: delaiJours(cmd), options: cmd.options, kind: cmd.kind, lieu: cmd.lieu || null, projet: cmd.projet,
     total: cmd.total, acompte: cmd.acompte, solde: cmd.solde, paiements: {acompte: cmd.paiements.acompte ? {montant: cmd.paiements.acompte.montant, date: cmd.paiements.acompte.date, offre: !!cmd.paiements.acompte.offre} : null, solde: cmd.paiements.solde ? {montant: cmd.paiements.solde.montant, date: cmd.paiements.solde.date} : null},
-    pieces: cmd.pieces.map(p => ({id: p.id, nom: p.nom, aide: p.aide, exemple: p.exemple || '', type: p.type, facultatif: facultative(p, cmd), couverte: couverte(p, cmd) && etatPiece(p, cmd) === 'manquant', texte: p.texte || '', etat: etatPiece(p, cmd), motif: p.motif || '', plusTard: !!p.plusTard && etatPiece(p, cmd) === 'manquant', ...(p.type === 'plan' ? {mode: p.mode, plan: p.plan || null} : {})})),
+    pieces: cmd.pieces.map(p => ({id: p.id, nom: p.nom, aide: p.aide, exemple: p.exemple || '', type: p.type, facultatif: facultative(p, cmd), apres: apres(p), couverte: couverte(p, cmd) && etatPiece(p, cmd) === 'manquant', texte: p.texte || '', etat: etatPiece(p, cmd), motif: p.motif || '', plusTard: !!p.plusTard && etatPiece(p, cmd) === 'manquant', ...(p.type === 'plan' ? {mode: p.mode, plan: p.plan || null} : {})})),
     fichiers: cmd.fichiers.map(fichierPublic), messages: cmd.messages, recues: r,
     livrables: cmd.livrables.map(l => (!pourEquipe && reservee(cmd, l) ? {id: l.id, code: l.code, nom: l.nom, pages: 0, reservee: true, date: l.date} : {id: l.id, code: l.code, nom: l.nom, pages: l.pages, taille: l.taille, date: l.date})),
     depot: aDepot(cmd.options) ? {fait: cmd.depot || null} : null,
@@ -1036,7 +1043,7 @@ async function equipeEnvoyerApercu(req, res, url) {
   sauver(cmd); repondre(res, 200, vueCmd(cmd, true));
   const u = C.lireUser(cmd.uid), lien = u ? C.lienLong(u, '/espace/dossier/?ref=' + cmd.ref) : '';
   if (u && regle) await envoyerMail(cmd.email, `Dossier ${cmd.ref} : la version corrigée est prête`, `Bonjour,\n\nVos corrections sont faites. Le dossier à jour est à télécharger dans votre espace :\n${lien}\n\nRelisez-le, et dites-nous si tout est bon.${signature}`, CONF.mailA);
-  else if (u) await envoyerMail(cmd.email, `Dossier ${cmd.ref} : votre dossier est prêt`, `Bonjour,\n\nVotre dossier est prêt. Un aperçu de chaque plan vous attend dans votre espace :\n${lien}\n\nCet aperçu est volontairement en basse qualité, avec un filigrane : il montre que le dossier est fait, les cotes ne s'y lisent pas.\n${cmd.solde > 0 ? `Réglez le solde de ${euro(cmd.solde)} pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.` : 'Validez-le pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.'}\nVous les relisez ensuite tranquillement : si quelque chose ne va pas, on corrige, c'est compris dans le prix.${signature}`, CONF.mailA);
+  else if (u) await envoyerMail(cmd.email, `Dossier ${cmd.ref} : votre dossier est prêt`, `Bonjour,\n\nVotre dossier est prêt. Un aperçu de chaque plan vous attend dans votre espace :\n${lien}\n\n${cmd.pieces.some(p => apres(p) && etatPiece(p, cmd) === 'manquant') ? 'Pour que nous remplissions le formulaire officiel de la mairie, indiquez aussi dans votre espace votre nom, votre date de naissance et votre adresse.\n\n' : ''}Cet aperçu est volontairement en basse qualité, avec un filigrane : il montre que le dossier est fait, les cotes ne s'y lisent pas.\n${cmd.solde > 0 ? `Réglez le solde de ${euro(cmd.solde)} pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.` : 'Validez-le pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.'}\nVous les relisez ensuite tranquillement : si quelque chose ne va pas, on corrige, c'est compris dans le prix.${signature}`, CONF.mailA);
 }
 function equipeZip(req, res, url) {
   const cmd = cmdEquipe(req, res, url); if (!cmd) return;

@@ -59,14 +59,16 @@
     "nom": "Les murs",
     "type": "texte",
     "aide": "Leur matériau et leur couleur.",
-    "exemple": "Exemple : bois, lasure naturelle"
+    "exemple": "Exemple : bois, lasure naturelle",
+    "facultatif": true
    },
    {
     "id": "abri-porte",
     "nom": "La porte",
     "type": "texte",
     "aide": "Sa largeur et sa hauteur, et de quel côté elle est : le grand côté ou le petit côté. Y a-t-il des fenêtres ?",
-    "exemple": "Exemple : 1,60 m x 1,90 m, sur le petit côté, pas de fenêtre"
+    "exemple": "Exemple : 1,60 m x 1,90 m, sur le petit côté, pas de fenêtre",
+    "facultatif": true
    }
   ],
   "annexe": [
@@ -209,6 +211,7 @@
     "aide": "Tout le long concerné, en plusieurs photos si besoin."
    },
    {
+    "facultatif": true,
     "id": "loin",
     "nom": "Votre terrain vu de plus loin",
     "type": "photo",

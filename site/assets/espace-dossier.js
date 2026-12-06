@@ -155,6 +155,7 @@
     const plan = d.pieces.find(p => p.type === 'plan'), L = d.pieces.filter(p => p.type !== 'plan'), S = [];
     GROUPES.forEach(([g, t]) => {
       const lot = L.filter(p => groupe(p) === g).sort((a, b) => a.facultatif - b.facultatif);
+      if (g === 'formulaire') return;      // identité pour le formulaire : demandée après l'aperçu, pas pour commencer
       if (lot.length) S.push({id: g, titre: t, pieces: lot});
       if (g === 'projet' && plan) S.push({id: 'plan', titre: 'Placez votre projet sur le plan', pieces: [plan]});
     });
@@ -254,7 +255,10 @@
     const pages = l.reservee ? '<div class="sans-ap">Cette pièce est prête. Elle vous est remise avec le dossier complet.</div>'
       : l.pages ? Array.from({length: l.pages}, (_, k) => `<img class="page-ap" src="/api/espace/voir?ref=${R}&l=${l.id}&n=${k + 1}" alt="${esc(l.code)}, aperçu de la page ${k + 1}" loading="lazy">`).join('')
       : '<div class="sans-ap">Aperçu indisponible pour cette pièce. Elle vous est remise avec le dossier complet.</div>';
-    return `<section class="dz-carte" id="plans"><h2 class="dz-h2">Votre dossier est prêt</h2>
+    // Identité pour le formulaire de la mairie : demandée seulement maintenant, quand le client a vu ses plans.
+    const idManque = d.pieces.some(p => p.apres && p.etat === 'manquant' && !p.facultatif);
+    const avisId = idManque ? '<p class="ap-avis" style="background:#EAF1FF"><b>Il reste une chose pour le formulaire de la mairie.</b> Plus bas sur cette page, indiquez votre nom, votre date de naissance et votre adresse : nous remplissons le formulaire officiel à votre place.</p>' : '';
+    return `<section class="dz-carte" id="plans"><h2 class="dz-h2">Votre dossier est prêt</h2>${avisId}
         <p style="margin:0 0 12px">${d.livrables.length} pièce${d.livrables.length > 1 ? 's' : ''} préparée${d.livrables.length > 1 ? 's' : ''}. ${d.solde > 0 ? (off() ? 'Réglez ' + euro(d.solde) : 'Réglez le solde') : 'Validez'} pour recevoir tous vos plans en pleine qualité, avec le formulaire rempli.</p>
         <p class="ap-avis"><b>Cet aperçu est volontairement en basse qualité, avec un filigrane.</b> Il montre que votre dossier est fait : les cotes et les petits textes ne s'y lisent pas, c'est normal. Vos plans nets arrivent dès ${d.solde > 0 ? (off() ? 'le paiement reçu' : 'le solde réglé') : 'votre validation'}, et vous les relisez à ce moment-là.</p>
         <div class="livr-tabs" role="group" aria-label="Pièces du dossier">${d.livrables.map(x => `<button type="button" data-l="${x.id}" aria-pressed="${x.id === l.id}">${esc(x.code)}</button>`).join('')}</div>
