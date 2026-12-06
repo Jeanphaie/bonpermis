@@ -157,7 +157,7 @@ def pied(base):
     blocs = ''.join(
         f'<div><b>{e(t)}</b><ul>' + ''.join(f'<li><a href="{base}{URL[k]}/">{e(nom(k))}</a></li>' for k in ks if k in URL) + '</ul></div>'
         for t, ks in cols)
-    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
+    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}prix-declaration-prealable/">Prix d\'une déclaration préalable</a></li><li><a href="{base}faire-faire-sa-declaration-prealable/">Faire faire sa déclaration</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
     return f'''<footer>
   <div class="wrap">
     <nav class="plan" aria-label="Tous les projets">{blocs}</nav>
@@ -1003,6 +1003,112 @@ def page_coupe():
                             ('exemple-plan-de-coupe-abri-de-jardin', "Exemple de plan de coupe d'un abri de jardin", "Plan en coupe d'un abri de jardin : abri et terrain en tranche, hauteurs.")]))
 
 
+# ---------- guides « prix » et « faire faire » : les deux questions qu'on pose avant de commander ----------
+# Prix du marché : relevé des prix affichés dans les annonces Google de 9 services le 05/12/2026
+# (doc projet claude/bonpermis-sea-annonces-concurrents-2026-12-05.md) et d'une plateforme de freelances en octobre 2026.
+# Nos prix : les mêmes que src/prix.js. À relire si la grille change.
+_SRC_DP = ('<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F17578" rel="noopener">Déclaration préalable de travaux</a>, '
+           '<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F23263" rel="noopener">Taxe d\'aménagement</a> (service-public.gouv.fr)')
+
+
+def page_prix_dp():
+    qr = [("Combien coûte une déclaration préalable de travaux ?", "Le dépôt en mairie est gratuit. Ce qui se paie, c'est la préparation du dossier si vous la confiez à quelqu'un : de 19 € à 149 € avec un outil où vous dessinez vous-même, de 69 € à 510 € pour un dossier fait à votre place, d'après les prix affichés en décembre 2026. Au Bon Permis, 79 € pour un petit projet."),
+          ("La mairie fait-elle payer la déclaration préalable ?", "Non. Le dépôt et l'instruction sont gratuits. En revanche, si vous créez de la surface, une taxe d'aménagement peut être due après l'autorisation."),
+          ("Peut-on faire sa déclaration préalable soi-même, gratuitement ?", "Oui. Le formulaire officiel est gratuit et vous pouvez dessiner les plans vous-même. Il faut compter plusieurs heures, et vérifier seul que le projet respecte le règlement de votre mairie."),
+          ("Pourquoi de tels écarts de prix ?", "Trois choses changent le prix : qui dessine les plans (vous ou le prestataire), si le règlement de votre mairie est vérifié, et la taille du projet. Un abri de jardin et une extension de 35 m² ne demandent pas le même travail."),
+          ("Qu'est-ce qui est compris dans le prix du Bon Permis ?", "La vérification des règles de votre mairie, tous les plans d'après votre croquis, la notice et le formulaire rempli. Si la mairie refuse à cause de nous, on reprend tout gratuitement.")]
+    sections = f'''<section class="page-sec" style="padding-top:0">
+  <div class="wrap narrow">
+    <h2>Ce que coûte le dépôt en mairie : rien</h2>
+    <p>Déposer une déclaration préalable est gratuit, sur papier comme en ligne. La mairie répond en un mois, deux mois en secteur protégé.</p>
+    <h2>Ce que coûte la préparation du dossier</h2>
+    <ul class="need-list">
+      <li><i>Vous faites tout vous-même : 0 €</i>Le formulaire est gratuit. Vous dessinez le plan de situation, le plan de masse, la coupe, les façades. Comptez plusieurs heures.</li>
+      <li><i>Un outil en ligne : 19 € à 149 €</i>Vous saisissez votre projet, l'outil sort les plans. Personne ne vérifie le règlement de votre mairie.</li>
+      <li><i>Un dossier fait pour vous, en ligne : 69 € à 510 €</i>Prix d'appel affichés, déclaration ou permis confondus. Certains passent ensuite par un devis.</li>
+      <li><i>Un indépendant sur une plateforme : 88 € à 187 €</i>Selon le projet et le délai.</li>
+      <li><i>Un dessinateur ou un architecte près de chez vous : sur devis</i>Utile si le projet reste à concevoir.</li>
+    </ul>
+    <p class="rules-src">Prix affichés dans les annonces Google de neuf services, relevés le 5 décembre 2026, et sur une plateforme de freelances en octobre 2026. Ils changent souvent : vérifiez avant de commander.</p>
+    <h2>Nos prix, sans devis</h2>
+    <ul class="need-list">
+      <li><i>Petit projet : 79 €</i>Abri de jardin, piscine, clôture, portail, pergola, carport, fenêtres, toiture, façade, panneaux solaires. Déclaration ou permis, même prix.</li>
+      <li><i>Garage transformé en pièce : 319 €</i>Nouvelle façade comprise.</li>
+      <li><i>Agrandissement : 349 €</i>Extension, véranda, combles aménagés, en déclaration préalable.</li>
+      <li><i>Un plan seul</i><a href="../plan-de-masse/">Plan de masse</a> à {PRIX_PLAN} €, <a href="../plan-de-situation/">plan de situation</a> gratuit.</li>
+    </ul>
+    <p>Le prix comprend la vérification des règles de votre mairie, tous les plans, la notice et le formulaire rempli. Vous ne payez qu'après avoir vu l'aperçu de vos plans. Le détail et les options sont sur la page <a href="../tarifs/">Tarifs</a>.</p>
+    <div class="cta-box"><div><b>Votre prix en deux ou trois questions</b><span>Choisissez votre projet : le prix s'affiche avant de créer le dossier.</span></div><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
+  </div>
+</section>
+
+<section class="page-sec alt">
+  <div class="wrap narrow">
+    <h2>Les frais qu'on oublie</h2>
+    <ul class="need-list">
+      <li><i>La taxe d'aménagement</i>Due une seule fois quand le projet crée de la surface close et couverte de plus de 5 m², et pour une piscine. Son montant dépend des taux votés par votre commune et votre département.</li>
+      <li><i>Un dossier à refaire</i>Si le projet ne respecte pas le règlement de la mairie, il est refusé et il faut recommencer. C'est pour ça qu'on lit le règlement avant de dessiner.</li>
+      <li><i>Le secteur protégé</i>Près d'un monument historique, le dossier demande plus de pièces et le délai passe à deux mois.</li>
+    </ul>
+    <p class="guide-liens">À lire aussi : <a href="../faire-faire-sa-declaration-prealable/">Faire faire sa déclaration préalable</a> · <a href="../pieces-du-dossier/">Les pièces du dossier</a> · <a href="../comment-ca-marche/">Comment ça marche</a></p>
+    <p class="rules-src">Sources : {_SRC_DP}. Mis à jour le {date_txt('2026-12-06')}.</p>
+  </div>
+</section>
+
+<section id="faq" class="page-sec">
+  <div class="wrap narrow"><h2>Questions fréquentes</h2>{_faq_bloc(qr)}</div>
+</section>'''
+    return _page_simple('prix-declaration-prealable/', 'Prix d\'une déclaration préalable de travaux en 2026 : dès 79 €',
+                        "Le dépôt en mairie est gratuit. La préparation du dossier coûte de 0 € (vous-même) à plus de 500 €. Les prix relevés en décembre 2026, et les nôtres.",
+                        'Prix d\'une déclaration préalable de travaux', "Le dépôt en mairie est gratuit. Ce qui se paie, c'est la préparation du dossier : de 0 € si vous le faites vous-même à plus de 500 €. Au Bon Permis, 79 € pour un petit projet.",
+                        sections, [faq_ld(_faq_bloc(qr))], fil='Prix d\'une déclaration préalable')
+
+
+def page_faire_faire():
+    qr = [("Qui peut faire ma déclaration préalable de travaux ?", "Vous-même, un service en ligne comme Le Bon Permis, un dessinateur ou un architecte. Aucun professionnel n'est imposé pour une déclaration préalable."),
+          ("Faut-il un architecte pour une déclaration préalable ?", "Non, jamais. L'architecte n'est obligatoire que pour un permis de construire, quand la maison dépasse 150 m² après travaux ou quand le projet est au nom d'une société."),
+          ("Quelqu'un peut-il déposer le dossier à ma place ?", "Oui, avec votre accord écrit. Chez nous, c'est l'option « Dépôt et suivi jusqu'à la réponse de la mairie », à 99 €."),
+          ("Combien de temps pour avoir un dossier prêt ?", "Au Bon Permis, 48 h pour une déclaration préalable une fois vos éléments reçus. La mairie a ensuite un mois pour répondre, deux mois en secteur protégé."),
+          ("Que se passe-t-il si la mairie demande une pièce en plus ou refuse ?", "Si l'erreur vient de nous, on corrige et on reprend le dossier gratuitement. Si la mairie demande autre chose, on vous dit ce qu'il faut et ce que ça coûte avant de le faire.")]
+    sections = f'''<section class="page-sec" style="padding-top:0">
+  <div class="wrap narrow">
+    <h2>Quatre façons de faire</h2>
+    <ul class="need-list">
+      <li><i>Vous-même</i>Gratuit. Vous remplissez le formulaire et dessinez les plans. C'est faisable pour un projet simple si vous avez le temps. Nos guides : <a href="../pieces-du-dossier/">les pièces du dossier</a>, <a href="../comment-faire-un-plan-de-masse/">faire un plan de masse</a>.</li>
+      <li><i>Un outil en ligne</i>Vous saisissez votre projet et l'outil sort les plans. Rapide, mais c'est à vous de vérifier le règlement de votre mairie.</li>
+      <li><i>Un service qui fait le dossier pour vous</i>Vous envoyez un croquis et des photos, vous recevez le dossier prêt à déposer. C'est ce que fait Le Bon Permis, dès 79 €.</li>
+      <li><i>Un dessinateur ou un architecte</i>Sur devis. Le bon choix si le projet reste à concevoir ou s'il est complexe.</li>
+    </ul>
+    <h2>Ce qu'il faut vérifier avant de choisir</h2>
+    <ul class="need-list">
+      <li><i>Le règlement de votre mairie est-il lu ?</i>C'est la première cause de refus : distance au voisin, hauteur, couleur des tuiles. Un plan bien dessiné ne suffit pas.</li>
+      <li><i>Le prix est-il ferme ?</i>Un prix d'appel peut cacher un devis. Demandez le prix de votre projet, pas le « à partir de ».</li>
+      <li><i>Le formulaire est-il compris ?</i>Certains ne livrent que les plans. Le formulaire officiel reste alors à remplir.</li>
+      <li><i>Que se passe-t-il si la mairie refuse ?</i>Demandez qui corrige, et à quel prix.</li>
+      <li><i>Quand payez-vous ?</i>Avant d'avoir vu quoi que ce soit, ou après un aperçu.</li>
+    </ul>
+    <h2>Comment ça se passe chez nous</h2>
+    <ol class="guide-etapes">
+      <li><h3>Vous envoyez un croquis</h3><p>Avec vos mesures et quelques photos, depuis votre téléphone. Pour un abri ou une pergola du commerce, la fiche du modèle suffit.</p></li>
+      <li><h3>On vérifie les règles de votre mairie</h3><p>Si une règle bloque votre projet, on vous le dit avant de dessiner, avec ce que le règlement autorise.</p></li>
+      <li><h3>Vous recevez le dossier prêt à déposer</h3><p>Tous les plans, la notice, le formulaire rempli. En 48 h. Vous ne payez qu'après avoir vu l'aperçu de vos plans.</p></li>
+    </ol>
+    <div class="cta-box"><div><b>On fait votre déclaration préalable, dès 79 €</b><span>Règles de votre mairie vérifiées, tous les plans, le formulaire. Prêt en 48 h.</span></div><a class="btn blue-btn" href="../projets/">Voir mon prix</a></div>
+    <p class="guide-liens">À lire aussi : <a href="../prix-declaration-prealable/">Le prix d'une déclaration préalable</a> · <a href="../comment-ca-marche/">Comment ça marche</a> · <a href="../regularisation-travaux/">Travaux déjà faits</a></p>
+    <p class="rules-src">Sources : {_SRC_DP}. Mis à jour le {date_txt('2026-12-06')}.</p>
+  </div>
+</section>
+
+<section id="faq" class="page-sec alt">
+  <div class="wrap narrow"><h2>Questions fréquentes</h2>{_faq_bloc(qr)}</div>
+</section>'''
+    return _page_simple('faire-faire-sa-declaration-prealable/', 'Faire faire sa déclaration préalable de travaux : par qui, à quel prix',
+                        "Qui peut préparer votre déclaration préalable : vous, un outil en ligne, un service ou un dessinateur. Ce qu'il faut vérifier avant de choisir. Dès 79 €.",
+                        'Faire faire sa déclaration préalable de travaux', "Aucun professionnel n'est imposé. Vous pouvez la faire vous-même, ou la confier : voici les quatre solutions, et ce qu'il faut vérifier avant de choisir.",
+                        sections, [faq_ld(_faq_bloc(qr))], fil='Faire faire sa déclaration préalable')
+
+
+
 def page_pieces():
     def carte(code, nom, texte, img=None, lien=None):
         vis = '' if not img else (f'<img src="../img/{img}" alt="{e(nom)} : illustration" loading="lazy" width="640" height="640" style="aspect-ratio:720/509;object-fit:cover">' if img.endswith('.webp')
@@ -1183,7 +1289,7 @@ def main():
     (SITE / 'plan-de-situation' / 'index.html').write_text(typo(page_plan_situation()), encoding='utf-8')
     chemins.append('plan-de-situation/')
     copier_exemples()
-    for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions), ('qui-sommes-nous', page_qui),
+    for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions), ('qui-sommes-nous', page_qui), ('prix-declaration-prealable', page_prix_dp), ('faire-faire-sa-declaration-prealable', page_faire_faire),
                              ('exemple-plan-de-masse', page_exemple_masse), ('comment-faire-un-plan-de-masse', page_tuto_masse),
                              ('plan-de-coupe', page_coupe), ('pieces-du-dossier', page_pieces)):
         (SITE / chemin).mkdir(exist_ok=True)
