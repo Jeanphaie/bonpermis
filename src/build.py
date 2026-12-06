@@ -99,6 +99,7 @@ def head(titre, desc, chemin, base, jsonld):
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="msvalidate.01" content="7D9A72B8F5C6BA60670DD6B7865403A7">
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
