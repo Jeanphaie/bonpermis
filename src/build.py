@@ -660,18 +660,18 @@ PS_FAQ = [
 ]
 
 
-def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=None, scripts_sup='', fil=None, serre=False):
+def _page_simple(chemin, titre_page, desc, h1, chapo, corps_sections, ld_sup=None, scripts_sup='', fil=None, serre=False, hero=None):
     base = '../'
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Le Bon Permis", "item": DOMAINE + "/"},
         {"@type": "ListItem", "position": 2, "name": fil or h1, "item": DOMAINE + "/" + chemin}]}] + (ld_sup or [])
     corps = f"""<main id="top">
 <section class="page-hero{' serre' if serre else ''}">
-  <div class="wrap narrow">
+  {hero or f'''<div class="wrap narrow">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>{e(fil or h1)}</span></nav>
     <h1>{e(h1)}</h1>
     <p class="answer">{e(chapo)}</p>
-  </div>
+  </div>'''}
 </section>
 {corps_sections}
 </main>
@@ -724,14 +724,7 @@ def page_qui():
 
 def page_projets():
     sections = f'''<section class="page-sec chooser" style="padding-top:0">
-  <div class="wrap"><div class="prj-top"><div>{HERO_OFFRE}
-  <div class="outil-carte hero-adr prj-adr"><div class="adr" data-id="prj" data-label="1. Votre adresse" data-bouton="Valider"></div>
-    <p class="pm-note" id="prj-adr-note">Elle sert à vérifier les règles de votre mairie. Vous pouvez aussi choisir votre projet tout de suite.</p></div></div>
-  <figure class="avap">
-    <div class="avap-c"><span>Vous envoyez</span><img src="../img/39-croquis.webp" alt="Un croquis de terrain fait à la main sur une feuille quadrillée, avec la maison et l'extension" width="640" height="640"></div>
-    <div class="avap-p"><span>Vous recevez</span><img src="../img/exemple-extension/pcmi2-plan-de-masse-p.webp" alt="Plan de masse d'un dossier d'extension de maison, tracé à l'échelle" width="720" height="509"></div>
-    <figcaption>Croquis : illustration. Plan : tiré d'un dossier réel.</figcaption>
-  </figure></div>
+  <div class="wrap">
   <h2 class="prj-h" id="prj-choix">2. Votre projet</h2>
   <div id="groups" class="tout">{tuiles_accueil('../', True)}</div>
   <div class="facts" style="margin:28px 0 0">{FAIT_OFFRE}<span><b>Dès 79 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 79 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
@@ -741,11 +734,26 @@ def page_projets():
     <div class="cta-box"><div><b>Vous ne trouvez pas votre projet ?</b><span>Appelez-nous au {TEL}, du lundi au vendredi. On vous dit quelle démarche il faut.</span></div><a class="btn blue-btn" href="{TEL_HREF}">Appeler</a></div>
   </div>
 </section>'''
+    hero = f'''<div class="wrap prj-top">
+    <div>
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>Projets</span></nav>
+      <h1>Votre dossier de travaux, fait sur mesure</h1>
+      <p class="answer">Déclaration préalable ou permis de construire, dès 79 €. Un croquis suffit, on fait le reste.</p>
+      {HERO_OFFRE}
+      <div class="outil-carte hero-adr prj-adr"><div class="adr" data-id="prj" data-label="1. Votre adresse" data-bouton="Valider"></div>
+        <p class="pm-note" id="prj-adr-note">Elle sert à vérifier les règles de votre mairie. Vous pouvez aussi choisir votre projet tout de suite.</p></div>
+    </div>
+    <figure class="avap">
+      <div class="avap-c"><span>Vous envoyez</span><img src="../img/39-croquis.webp" alt="Un croquis de terrain fait à la main sur une feuille quadrillée, avec la maison et l'extension" width="640" height="640"></div>
+      <div class="avap-p"><span>Vous recevez</span><img src="../img/exemple-extension/pcmi2-plan-de-masse-p.webp" alt="Plan de masse d'un dossier d'extension de maison, tracé à l'échelle" width="720" height="509"></div>
+      <figcaption>Croquis : illustration. Plan : tiré d'un dossier réel.</figcaption>
+    </figure>
+  </div>'''
     return _page_simple('projets/', 'Tous les projets : déclaration ou permis ? | Le Bon Permis',
                         "Abri, piscine, extension, véranda, clôture, toiture, maison neuve, travaux déjà faits : choisissez votre projet et voyez la démarche, le prix et le délai.",
                         'Votre dossier de travaux, fait sur mesure',
                         "Déclaration préalable ou permis de construire, dès 79 €. Un croquis suffit, on fait le reste.",
-                        sections, fil='Projets', serre=True, scripts_sup='<script src="../assets/adresse.js"></script>\n')
+                        sections, fil='Projets', serre=True, scripts_sup='<script src="../assets/adresse.js"></script>\n', hero=hero)
 
 
 def page_comment():

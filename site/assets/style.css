@@ -843,7 +843,19 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 .tile-p{display:block;font-style:normal;font-weight:600;font-size:12.5px;color:var(--accent);margin-top:3px}
 @media (max-width:560px){.chooser .tout .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;overflow:visible;margin-right:0;padding-right:0;padding-bottom:0}.chooser .tout .tile{flex:initial;font-size:12.5px;padding:6px 6px 10px}.tout .tile-p{font-size:12px}.tout .tile small{font-size:11px}}
 
-/* Liste des projets : l'adresse à gauche, l'illustration « vous envoyez, vous recevez » à droite (dessous sur téléphone) */
-.prj-top{display:grid;grid-template-columns:minmax(0,480px) minmax(0,440px);gap:56px;align-items:center;justify-content:space-between;margin-bottom:34px}
-.prj-top .prj-adr{margin-bottom:0}
-@media (max-width:900px){.prj-top{grid-template-columns:1fr;gap:26px}.prj-top .avap{max-width:420px}}
+/* Liste des projets : titre, message et adresse à gauche, illustration « vous envoyez, vous recevez » à droite.
+   Sur téléphone, l'illustration passe sous l'adresse, en bande basse : croquis et plan côte à côte. */
+.prj-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:64px;align-items:center}
+.prj-top h1{max-width:13ch}
+.prj-top .prj-adr{margin:0;max-width:520px}
+.prj-top .hero-pay{max-width:520px}
+.page-hero.serre + .chooser .prj-h{margin-top:8px}
+@media (max-width:900px){
+  .prj-top{grid-template-columns:1fr;gap:22px}
+  .prj-top h1{max-width:none}
+  .prj-top .avap{max-width:none;display:grid;grid-template-columns:36% 1fr;gap:12px;align-items:center;padding:0}
+  .prj-top .avap-c{width:auto;padding:24px 8px 8px;transform:rotate(-2deg)}
+  .prj-top .avap-p{width:auto;margin:0;padding:24px 8px 8px}
+  .prj-top .avap span{top:8px;left:10px;font-size:9.5px}
+  .prj-top .avap figcaption{grid-column:1 / -1;margin-top:0;text-align:left;font-size:11.5px}
+}
