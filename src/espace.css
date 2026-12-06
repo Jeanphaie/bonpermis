@@ -441,7 +441,9 @@ body[data-page=admin] header.top nav{display:none}
 .dz-plan-t{flex:1 1 260px}
 .dz-plan-t h3{margin:0;font-family:var(--f-body);font-weight:600;font-size:17px;letter-spacing:0;color:#fff}
 .dz-plan-t p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#C9D1E4}
-.dz-plan-b{display:flex;flex-direction:column;align-items:center;gap:8px}
+.dz-plan-b{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.dz-plan-b .btn{width:100%;justify-content:center;text-align:center}
+.dz-plan-b .lien{align-self:center}
 .dz-plan .btn{background:#fff;color:var(--ink);border-color:#fff}
 .dz-plan .btn:hover{background:var(--accent-soft);border-color:var(--accent-soft)}
 .dz-plan .btn.ghost{background:transparent;color:#fff;border-color:#C9D1E4}
