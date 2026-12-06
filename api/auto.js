@@ -3,10 +3,10 @@
    construire(cmd, terrain) rend {projet, notice, cerfa, photos, aVerifier, manques}.
    - manques   : ce qui empêche de fabriquer (le dossier reste à faire à la main ou à compléter par le client) ;
    - aVerifier : ce que le serveur a supposé, à contrôler par l'équipe à la relecture.
-   Couvert aujourd'hui : abri de jardin ou annexe simple (rectangle, toit à deux pentes, gen/abri.py) ; clôture sur les limites du terrain (gen/cloture.py).
+   Couvert aujourd'hui : abri de jardin ou annexe simple (rectangle, toit à deux pentes, gen/abri.py) ; clôture sur les limites du terrain et portail (gen/cloture.py).
    Le photomontage (insertion) et le Cerfa restent à l'équipe : ils ne sont pas fabriqués ici. */
 
-const COUVERTS = ['abri', 'annexe', 'cloture'];
+const COUVERTS = ['abri', 'annexe', 'cloture', 'portail'];
 const txt = (cmd, id) => { const p = (cmd.pieces || []).find(x => x.id === id); return p && p.texte ? String(p.texte).trim() : ''; };
 const sansAccent = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const arr = (v, n = 10) => Math.round(v * n) / n;
@@ -243,10 +243,64 @@ function cloture(cmd, T) {
   return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': p1.id, 'lointaine.jpg': (p2 || p1).id}, aVerifier, manques};
 }
 
+// ------------------------------------------------------------------ portail seul, posé sur une limite du terrain
+function portail(cmd, T) {
+  const manques = [], aVerifier = [];
+  const plan = (cmd.pieces || []).find(p => p.type === 'plan'), pt = plan && plan.plan && (plan.plan.formes || []).find(x => x.t === 'point');
+  if (!pt) manques.push('Le client n\'a pas placé son portail sur le plan.');
+  const regul = cmd.regul === true || cmd.regul === 'true';
+  const t = txt(cmd, 'largeur-et-hauteur'), s = sansAccent(t);
+  if (!t) manques.push('Largeur, hauteur et matériau du portail non donnés (ou seulement dans la fiche du modèle : à lire à la main).');
+  const lu = re => metres(((t.match(re) || [])[0]) || '')[0];
+  const tous = metres(t);
+  const largeur = lu(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?(?:large|largeur)/i) || lu(/(?:large|largeur)[^\d]{0,8}\d+(?:[.,]\d+)?\s*(?:cm|m)?/i) || Math.max(0, ...tous.filter(v => v >= 2.5 && v <= 7));
+  const hauteur = lu(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?(?:haut|hauteur)/i) || lu(/(?:haut|hauteur)[^\d]{0,8}\d+(?:[.,]\d+)?\s*(?:cm|m)?/i) || Math.max(0, ...tous.filter(v => v >= 0.8 && v < 2.5));
+  if (t && !(largeur >= 0.8 && largeur <= 8)) manques.push(`Largeur du portail introuvable dans « ${t.slice(0, 70)} ».`);
+  if (t && !(hauteur >= 0.8 && hauteur <= 3)) manques.push(`Hauteur du portail introuvable dans « ${t.slice(0, 70)} ».`);
+  const p1 = image(cmd, ['rue'], 0), p2 = image(cmd, ['rue'], 1) || image(cmd, ['loin', 'secte-photos'], 0);
+  if (!p1) manques.push('Photo de l\'entrée actuelle vue de la rue manquante.');
+  if (manques.length) return {manques, aVerifier};
+  if (!p2) aVerifier.push('Une seule photo reçue : elle sert de vue proche et de vue lointaine. Demander au client une vue de plus loin.');
+  if (hauteur > 2) aVerifier.push(`Portail de ${m2(hauteur)} m : beaucoup de règlements limitent la hauteur à 2 m ou moins.`);
+  const brut = T.parcelle.geometrie.coordinates[0][0], lo = brut.map(q => q[0]), la = brut.map(q => q[1]);
+  const c0 = [(Math.min(...lo) + Math.max(...lo)) / 2, (Math.min(...la) + Math.max(...la)) / 2];
+  const K = cadre(cmd, T, c0, 0, aVerifier);
+  if (!K.entete.surface_terrain) return {manques: ['Surface de la parcelle absente du cadastre.'], aVerifier};
+  const F = K.entete.fenetre, e2 = Math.max(0, Math.min(6, (70 - (F[2] - F[0])) / 2, (58 - (F[3] - F[1])) / 2));
+  K.entete.fenetre = [F[0] - e2, F[1] - e2, F[2] + e2, F[3] + e2].map(v => arr(v));
+  const pos = K.M([+pt.p[0], +pt.p[1]]).map(v => arr(v));
+  // vers l'extérieur du terrain, depuis le portail
+  const n = Math.hypot(pos[0] - K.cx, pos[1] - K.cy) || 1, nx = (pos[0] - K.cx) / n, ny = (pos[1] - K.cy) / n;
+  const photos = [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: [arr(pos[0] + nx * 5 - ny * 1.5), arr(pos[1] + ny * 5 + nx * 1.5)], vise: pos},
+    {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain', pos: [arr(pos[0] + nx * 8 + ny * 7), arr(pos[1] + ny * 8 - nx * 7)], vise: pos}];
+  aVerifier.push('Emplacements des prises de vue supposés (devant le portail) : à corriger s\'ils sont faux.');
+  const coul = /coulissant/.test(s);
+  const description = phrase(t.replace(/\d+(?:[.,]\d+)?\s*(?:cm|m)?\s*(?:de\s+)?(?:large|largeur|haut|hauteur)\s*[,;]?/gi, '').replace(/^[\s,;:]+/, '')) || (coul ? 'coulissant' : 'deux vantaux');
+  const tt = teinte(t, '#4b4f55');
+  const projet = Object.assign({}, K.entete, {
+    generateur: 'cloture', titre: `Portail${regul ? ' à régulariser' : ''}`, regularisation: regul,
+    cloture: {seul: true, cotes: [], hauteur, muret: 0, type: 'panneaux', description, teinte: tt, portail: {largeur, hauteur, description, pos, teinte: tt, coulissant: coul}},
+    hypotheses: ['Dimensions, matériau et teinte déclarés par le demandeur.'], photos
+  });
+  const notice = {
+    code: K.dp ? 'Notice' : 'PCMI4', auteur: 'Le Bon Permis', pied: `${K.dem} - ${cmd.adresse}`,
+    sous_titre: `${projet.titre} - ${cmd.adresse} - parcelle ${K.par} (${projet.surface_terrain} m²)`,
+    blocs: [
+      {h: '1. Le terrain', p: [`Terrain de ${projet.surface_terrain} m² situé ${cmd.adresse}, parcelle ${K.par}${K.com ? ', commune de ' + K.com : ''}. ${K.zone}.`]},
+      {h: '2. Le projet', p: [`${regul ? 'Régularisation' : 'Pose'} d'un portail de ${m2(largeur)} m de large et ${m2(hauteur)} m de haut${coul ? ', coulissant' : ''}, à l'intérieur de la limite de propriété. Il s'ouvre vers l'intérieur du terrain.`]},
+      {h: '3. Matériaux et teintes', p: [`Portail : ${description}.`]},
+      {h: '4. Accès', p: ['Accès au terrain par le même endroit qu\'aujourd\'hui, sauf mention contraire du demandeur.']}
+    ],
+    plu: [], sources: 'Dimensions, matériau et teinte déclarés par le demandeur. Limites : cadastre.'
+  };
+  fin(aVerifier);
+  return {projet, notice, cerfa: cerfaVide(K.dp), photos: {'proche.jpg': p1.id, 'lointaine.jpg': (p2 || p1).id}, aVerifier, manques};
+}
+
 function construire(cmd, T) {
   if (!COUVERTS.includes(cmd.projet)) return {manques: [`Projet « ${cmd.nom} » : la fabrication automatique ne le couvre pas encore.`], aVerifier: []};
   if (!T || !T.parcelle || !T.parcelle.geometrie) return {manques: ['Parcelle introuvable au cadastre pour ce dossier.'], aVerifier: []};
-  return cmd.projet === 'cloture' ? cloture(cmd, T) : abri(cmd, T);
+  return cmd.projet === 'cloture' ? cloture(cmd, T) : cmd.projet === 'portail' ? portail(cmd, T) : abri(cmd, T);
 }
 
 module.exports = {construire, metres, COUVERTS};

@@ -47,6 +47,6 @@ pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('PC1', 'Plan de situation', 'PC
           ('PC7', 'Photos proche et lointaine (PCMI7 et PCMI8)', 'PCMI7-8.pdf')]
 if d.get('dossier') == 'DP':
     pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('DP1', 'Plan de situation', 'PCMI1.pdf'), ('DP2', 'Plan de masse', 'PCMI2.pdf'), ('DP3', 'Plan en coupe', 'PCMI3.pdf'),
-              ('DP4', 'Élévation de la clôture' if GEN == 'cloture.py' else 'Plan des façades et toitures', 'PCMI5.pdf'), ('DP6', "Insertion dans l'environnement", 'PCMI6.pdf'),
+              ('DP4', 'Élévation' if GEN == 'cloture.py' else 'Plan des façades et toitures', 'PCMI5.pdf'), ('DP6', "Insertion dans l'environnement", 'PCMI6.pdf'),
               ('DP7', 'Photos proche et lointaine (DP7 et DP8)', 'PCMI7-8.pdf'), ('NOTICE', 'Notice descriptive', 'PCMI4.pdf')]
 print(json.dumps({'pieces': [dict(code=c, nom=n, fichier=os.path.join(S, f)) for c, n, f in pieces if os.path.exists(os.path.join(S, f))], 'chiffres': out}))

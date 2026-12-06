@@ -30,14 +30,16 @@ HT, MU = C['hauteur'], C.get('muret') or 0.0
 TYPE = C.get('type', 'grillage')
 TEINTE = C.get('teinte', '#4b4f55')
 PORT = C.get('portail')
+SEUL = bool(C.get('seul'))                 # portail seul, sans clôture : pas de tronçon ni de coupe sur la limite
+OBJ = 'Portail' if SEUL else 'Clôture'
 REGUL = bool(d.get('regularisation'))
 ETAT = 'à régulariser' if REGUL else 'en projet'
 DP = d.get('dossier') == 'DP'
 PFX = 'DP' if DP else 'PCMI'
 CODES_DP = {'PCMI1': 'DP1', 'PCMI2': 'DP2', 'PCMI5': 'DP4', 'PCMI7-8': 'DP7-8'}
 SOUS = {'PCMI1': 'Localisation du terrain dans la commune',
-        'PCMI2': f'Clôture {ETAT} repérée sur les limites du terrain, longueurs et prises de vue',
-        'PCMI5': f'Aspect de la clôture {ETAT} : hauteur, matériaux et teintes',
+        'PCMI2': f'Portail {ETAT} repéré sur la limite du terrain et prises de vue' if SEUL else f'Clôture {ETAT} repérée sur les limites du terrain, longueurs et prises de vue',
+        'PCMI5': f'Aspect du portail {ETAT} : dimensions, matériaux et teintes' if SEUL else f'Aspect de la clôture {ETAT} : hauteur, matériaux et teintes',
         'PCMI7-8': 'Environnement proche et paysage lointain, angles reportés sur le plan de masse'}
 PDFS = []
 
@@ -147,14 +149,18 @@ def masse():
     # colonne de droite
     x = x1 - col + 6; y = y1 - 4
     pl.texte(x, y, 'LÉGENDE', 2.2, gras=True); y -= 7
-    pl.ligne([(x, y + 1.2), (x + 9, y + 1.2)], lw=LW_COUPE * 3.2, c=ROUGE); pl.texte(x + 12, y, f'Clôture {ETAT}', 1.8); y -= 7
+    if SEUL:
+        pl.cercle((x + 4.5, y + 1.2), 2.0, fc='white', ec=ROUGE, lw=LW_COUPE)
+    else:
+        pl.ligne([(x, y + 1.2), (x + 9, y + 1.2)], lw=LW_COUPE * 3.2, c=ROUGE)
+    pl.texte(x + 12, y, f'{OBJ} {ETAT}', 1.8); y -= 7
     pl.rect(x, y - 1, 9, 4.5, fc='#b9bfc6', ec=ENCRE, lw=LW_VUE); pl.texte(x + 12, y, 'Construction existante conservée', 1.8); y -= 7
     pl.rect(x, y - 1, 9, 4.5, fc='#e3e5e8', ec=GRIS, lw=LW_VUE); pl.texte(x + 12, y, 'Bâti voisin (IGN BD TOPO)', 1.8); y -= 7
     pl.ligne([(x, y + 1.2), (x + 9, y + 1.2)], lw=LW_COUPE, ls=(0, (10, 2.5, 2, 2.5))); pl.texte(x + 12, y, 'Limite de la parcelle (cadastre)', 1.8); y -= 7
     pl.ligne([(x + 1, y + 1.2), (x + 9, y + 3.2)], lw=LW_FIN, c=VERT); pl.ligne([(x + 1, y + 1.2), (x + 9, y - 0.8)], lw=LW_FIN, c=VERT)
     pl.texte(x + 12, y, 'Prise de vue photographique', 1.8); y -= 11
-    pl.texte(x, y, 'LA CLÔTURE', 2.2, gras=True); y -= 6
-    lignes = [('Terrain', f"{d['surface_terrain']:,} m²".replace(',', ' ')), ('Longueur totale', f'{fr(LIN, 1)} m'), ('Nombre de côtés clos', str(len(SEGS))), ('Hauteur', f'{fr(HT)} m')]
+    pl.texte(x, y, 'LE PORTAIL' if SEUL else 'LA CLÔTURE', 2.2, gras=True); y -= 6
+    lignes = [('Terrain', f"{d['surface_terrain']:,} m²".replace(',', ' '))] + ([] if SEUL else [('Longueur totale', f'{fr(LIN, 1)} m'), ('Nombre de côtés clos', str(len(SEGS))), ('Hauteur', f'{fr(HT)} m')])
     if MU:
         lignes.append(('dont muret', f'{fr(MU)} m'))
     if PORT:
@@ -164,8 +170,8 @@ def masse():
         pl.ligne([(x, y - 1.6), (x + col - 10, y - 1.6)], lw=LW_TRES_FIN, c='#d5d9de'); y -= 5
     y -= 6
     pl.texte(x, y, 'IMPLANTATION', 2.2, gras=True); y -= 6
-    notes = ["Clôture posée sur la limite du terrain, côté terrain du projet, sans empiéter sur le fonds voisin ni sur la voie.",
-             f"Hauteur mesurée depuis le terrain naturel, non modifié : {fr(HT)} m.",
+    notes = [f"{OBJ} posé{'' if SEUL else 'e'} sur la limite du terrain, côté terrain du projet, sans empiéter sur le fonds voisin ni sur la voie.",
+             f"Hauteur mesurée depuis le terrain naturel, non modifié : {fr(PORT['hauteur'] if SEUL else HT)} m.",
              d.get('acces') or f"Accès depuis la voie publique ({v['texte']}), inchangé."] + (d.get('hypotheses') or [])
     for t in notes:
         for i, ll in enumerate(textwrap.wrap(t, 70)):
@@ -210,45 +216,54 @@ def troncon(pl, x, y, k, long_m):
 
 def elevation():
     k = 20.0                                                                                # 1/50
-    pl = planche('PCMI5', 'Élévation de la clôture', '1/50')
+    pl = planche('PCMI5', 'Élévation du portail' if SEUL else 'Élévation de la clôture', '1/25' if SEUL else '1/50')
     x0, y0, x1, y1 = ZONE
     long_m = min(7.5, max(2.5, LIN))
     x, y = x0 + 22, y0 + 120
-    pl.titre_vue(x, y + HT * k + 26, 'ÉLÉVATION TYPE - VUE DEPUIS LA VOIE OU LE TERRAIN VOISIN', '1/50')
-    troncon(pl, x, y, k, long_m)
-    xr = x + long_m * k + 12
-    pl.cote((xr, y), (xr, y + HT * k), 6, f'{fr(HT)}')
-    if MU:
-        pl.cote((x - 4, y), (x - 4, y + MU * k), -6, f'{fr(MU)}')
-    pl.cote((x, y - 8), (x + long_m * k, y - 8), -4, f'tronçon de {fr(long_m)} m sur {fr(LIN, 1)} m au total')
-    pl.niveau(xr + 14, y, '±0,00  terrain naturel'); pl.niveau(xr + 14, y + HT * k, f'+{fr(HT)}  haut de clôture')
+    if not SEUL:
+        pl.titre_vue(x, y + HT * k + 26, 'ÉLÉVATION TYPE - VUE DEPUIS LA VOIE OU LE TERRAIN VOISIN', '1/50')
+        troncon(pl, x, y, k, long_m)
+        xr = x + long_m * k + 12
+        pl.cote((xr, y), (xr, y + HT * k), 6, f'{fr(HT)}')
+        if MU:
+            pl.cote((x - 4, y), (x - 4, y + MU * k), -6, f'{fr(MU)}')
+        pl.cote((x, y - 8), (x + long_m * k, y - 8), -4, f'tronçon de {fr(long_m)} m sur {fr(LIN, 1)} m au total')
+        pl.niveau(xr + 14, y, '±0,00  terrain naturel'); pl.niveau(xr + 14, y + HT * k, f'+{fr(HT)}  haut de clôture')
     # portail
-    yb = y0 + 30
+    yb = y0 + 110 if SEUL else y0 + 30
     if PORT:
-        lw_, hp = PORT['largeur'] * k, PORT['hauteur'] * k
-        pl.titre_vue(x, yb + hp + 16, 'PORTAIL', '1/50')
-        pl.ligne([(x - 8, yb), (x + lw_ + 8, yb)], lw=LW_COUPE)
-        for xx in (x - 3, x + lw_):
-            pl.rect(xx, yb, 3, hp + 3, fc='#d9dcdf', ec=ENCRE, lw=LW_VUE)
-        for xa in (x, x + lw_ / 2):
-            pl.rect(xa + 0.4, yb + 1.5, lw_ / 2 - 0.8, hp - 1.5, fc=PORT.get('teinte', TEINTE), ec=ENCRE, lw=LW_VUE)
-        pl.cote((x, yb - 6), (x + lw_, yb - 6), -4, f"{fr(PORT['largeur'])}")
-        pl.cote((x + lw_ + 8, yb), (x + lw_ + 8, yb + hp), 6, f"{fr(PORT['hauteur'])}")
+        kp = 40.0 if SEUL else k                                                          # portail seul : dessiné au 1/25
+        lw_, hp = PORT['largeur'] * kp, PORT['hauteur'] * kp
+        pl.titre_vue(x, yb + hp + 16, 'PORTAIL - VUE DEPUIS LA VOIE', '1/25' if SEUL else '1/50')
+        pl.ligne([(x - 10, yb), (x + lw_ + 10, yb)], lw=LW_COUPE)
+        pl.rect(x - 10, yb - 4, lw_ + 20, 4, fc='none', ec='none', lw=0, hatch='////')
+        pt_ = 0.15 * kp
+        for xx in (x - pt_, x + lw_):
+            pl.rect(xx, yb, pt_, hp + 0.15 * kp, fc='#d9dcdf', ec=ENCRE, lw=LW_VUE)
+        vantaux = [x] if PORT.get('coulissant') else [x, x + lw_ / 2]
+        lv = lw_ / len(vantaux)
+        for xa in vantaux:
+            pl.rect(xa + 0.4, yb + 0.05 * kp, lv - 0.8, hp - 0.05 * kp, fc=PORT.get('teinte', TEINTE), ec=ENCRE, lw=LW_VUE)
+        pl.cote((x, yb - 8), (x + lw_, yb - 8), -4, f"{fr(PORT['largeur'])}")
+        pl.cote((x + lw_ + 14, yb), (x + lw_ + 14, yb + hp), 6, f"{fr(PORT['hauteur'])}")
+        pl.niveau(x + lw_ + 30, yb, '±0,00  terrain naturel')
     # coupe de principe et matériaux, colonne de droite
-    cx = x1 - 118; cy = y0 + 120
-    pl.titre_vue(cx, cy + HT * k + 26, 'COUPE DE PRINCIPE SUR LA LIMITE', '1/50')
-    pl.ligne([(cx, cy), (cx + 90, cy)], lw=LW_COUPE)
-    pl.rect(cx, cy - 4, 90, 4, fc='none', ec='none', lw=0, hatch='////')
-    if MU:
-        pl.rect(cx + 44, cy, 4, MU * k, fc='#d9dcdf', ec=ENCRE, lw=LW_VUE)
-    pl.rect(cx + 45.2, cy + MU * k, 1.6, (HT - MU) * k, fc=TEINTE, ec=ENCRE, lw=LW_VUE)
-    pl.ligne([(cx + 48, cy - 8), (cx + 48, cy + HT * k + 10)], lw=LW_FIN, c=ROUGE, ls=(0, (10, 2.5, 2, 2.5)))
-    pl.texte(cx + 49.5, cy + HT * k + 7, 'limite de propriété', 1.7, couleur=ROUGE)
-    pl.texte(cx + 20, cy + 3, 'Terrain du projet', 1.8, ha='center', couleur=GRIS); pl.texte(cx + 70, cy + 3, 'Voie ou terrain voisin', 1.8, ha='center', couleur=GRIS)
-    pl.cote((cx + 36, cy), (cx + 36, cy + HT * k), -6, f'{fr(HT)}')
+    cx = x1 - 118
+    if not SEUL:
+        cy = y0 + 120
+        pl.titre_vue(cx, cy + HT * k + 26, 'COUPE DE PRINCIPE SUR LA LIMITE', '1/50')
+        pl.ligne([(cx, cy), (cx + 90, cy)], lw=LW_COUPE)
+        pl.rect(cx, cy - 4, 90, 4, fc='none', ec='none', lw=0, hatch='////')
+        if MU:
+            pl.rect(cx + 44, cy, 4, MU * k, fc='#d9dcdf', ec=ENCRE, lw=LW_VUE)
+        pl.rect(cx + 45.2, cy + MU * k, 1.6, (HT - MU) * k, fc=TEINTE, ec=ENCRE, lw=LW_VUE)
+        pl.ligne([(cx + 48, cy - 8), (cx + 48, cy + HT * k + 10)], lw=LW_FIN, c=ROUGE, ls=(0, (10, 2.5, 2, 2.5)))
+        pl.texte(cx + 49.5, cy + HT * k + 7, 'limite de propriété', 1.7, couleur=ROUGE)
+        pl.texte(cx + 20, cy + 3, 'Terrain du projet', 1.8, ha='center', couleur=GRIS); pl.texte(cx + 70, cy + 3, 'Voie ou terrain voisin', 1.8, ha='center', couleur=GRIS)
+        pl.cote((cx + 36, cy), (cx + 36, cy + HT * k), -6, f'{fr(HT)}')
     mx, my = cx, y0 + 78
     pl.texte(mx, my, 'MATÉRIAUX ET TEINTES', 2.2, gras=True); my -= 8
-    mats = [(TEINTE, f"Clôture : {C['description']}")] + ([('#d9dcdf', f"Muret : {C.get('muret_description') or 'maçonnerie enduite'}, {fr(MU)} m")] if MU else []) \
+    mats = ([] if SEUL else [(TEINTE, f"Clôture : {C['description']}")]) + ([('#d9dcdf', f"Muret : {C.get('muret_description') or 'maçonnerie enduite'}, {fr(MU)} m")] if MU else []) \
         + ([(PORT.get('teinte', TEINTE), f"Portail : {PORT['description']}")] if PORT else [])
     for fc, t in mats:
         pl.rect(mx, my - 1.2, 7, 4.5, fc=fc, ec=ENCRE, lw=LW_FIN)
