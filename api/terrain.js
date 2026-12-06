@@ -100,7 +100,25 @@ async function analyserTerrain(lon, lat) {
   const out = {point: [lon, lat], parcelle: null, batiments: [], zone: null, commune: null, protections: [], erreurs};
   const m = versMetres([lon, lat]);
 
-  const fp = parc && (parc.features || [])[0];
+  let fp = parc && (parc.features || [])[0];
+  // Le point de l'adresse tombe parfois sur la rue : on retient alors la parcelle la plus proche, à 15 m au plus, et on le signale.
+  let approchee = false;
+  if (!fp && parc) {
+    const dLa = 15 / 111320, mLo = 111320 * Math.cos(lat * Math.PI / 180), dLo = 15 / mLo;
+    const carre = encodeURIComponent(JSON.stringify({type: 'Polygon', coordinates: [[[lon - dLo, lat - dLa], [lon + dLo, lat - dLa], [lon + dLo, lat + dLa], [lon - dLo, lat + dLa], [lon - dLo, lat - dLa]]]}));
+    const pres = await essai('cadastre', () => lireUrl(`${CARTO}/cadastre/parcelle?geom=${carre}&_limit=30`));
+    const distance = g => {
+      let best = Infinity; const rings = !g ? [] : g.type === 'MultiPolygon' ? g.coordinates.flat() : g.coordinates;
+      for (const r of rings) for (let i = 0; i < r.length - 1; i++) {
+        const ax = (r[i][0] - lon) * mLo, ay = (r[i][1] - lat) * 111320, bx = (r[i + 1][0] - lon) * mLo, by = (r[i + 1][1] - lat) * 111320;
+        const dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy, t = l2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2)) : 0;
+        best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy));
+      }
+      return best;
+    };
+    const proches = ((pres && pres.features) || []).map(x => ({x, d: distance(x.geometry)})).filter(o => o.d <= 15).sort((p, q) => p.d - q.d);
+    if (proches.length) { fp = proches[0].x; approchee = true; }
+  }
   let ringsParcelle = [];
   if (fp) {
     const p = fp.properties;
@@ -110,6 +128,7 @@ async function analyserTerrain(lon, lat) {
       contenance: p.contenance, geometrie: fp.geometry && {type: fp.geometry.type, coordinates: fp.geometry.coordinates},
       surfaceCalculee: Math.round(ringsParcelle.reduce((s, r) => s + aire(r, m), 0))
     };
+    if (approchee) out.parcelle.approchee = true;
   }
 
   // Bâtiments autour de la parcelle (ou du point), avec une marge de 15 m pour voir les voisins.

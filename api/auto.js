@@ -300,7 +300,9 @@ function portail(cmd, T) {
 function construire(cmd, T) {
   if (!COUVERTS.includes(cmd.projet)) return {manques: [`Projet « ${cmd.nom} » : la fabrication automatique ne le couvre pas encore.`], aVerifier: []};
   if (!T || !T.parcelle || !T.parcelle.geometrie) return {manques: ['Parcelle introuvable au cadastre pour ce dossier.'], aVerifier: []};
-  return cmd.projet === 'cloture' ? cloture(cmd, T) : cmd.projet === 'portail' ? portail(cmd, T) : abri(cmd, T);
+  const r = cmd.projet === 'cloture' ? cloture(cmd, T) : cmd.projet === 'portail' ? portail(cmd, T) : abri(cmd, T);
+  if (T.parcelle.approchee) r.aVerifier.unshift(`L'adresse tombe sur la rue : la parcelle la plus proche (${T.parcelle.section} ${String(T.parcelle.numero).replace(/^0+/, '')}) a été retenue. Vérifier que c'est bien celle du client.`);
+  return r;
 }
 
 module.exports = {construire, metres, COUVERTS};
