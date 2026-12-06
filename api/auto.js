@@ -585,6 +585,8 @@ function construire(cmd, T) {
   const toitSimple = /plat|toit terrasse|une pente|1 pente|monopente|mono pente|un pan\b|1 pan\b/.test(sansAccent([txt(cmd, 'abri-toit'), txt(cmd, 'dimensions-et-hauteur')].join(' ')));
   const P = cmd.projet, r = P === 'cloture' ? cloture(cmd, T) : P === 'portail' ? portail(cmd, T) : P === 'piscine' ? piscine(cmd, T) : P === 'terrasse' ? terrasse(cmd, T) : EXISTANT[P] ? existant(cmd, T)
     : (P === 'carport' || P === 'pergola' || toitSimple) ? volume(cmd, T) : abri(cmd, T);
+  const pp = (cmd.pieces || []).find(x => x.type === 'plan');
+  if (pp && pp.plusTard && !pp.plan && r.manques && r.manques.length) r.manques.unshift(`Le client a demandé qu'on place son projet sur le plan pour lui : l'appeler${cmd.tel ? ' au ' + cmd.tel : ''}.`);
   if (T.parcelle.approchee) r.aVerifier.unshift(`L'adresse tombe sur la rue : la parcelle la plus proche (${T.parcelle.section} ${String(T.parcelle.numero).replace(/^0+/, '')}) a été retenue. Vérifier que c'est bien celle du client.`);
   return r;
 }

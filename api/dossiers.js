@@ -596,8 +596,11 @@ async function clientPlusTard(req, res, url) {
   const d = await lireJson(req, 2000); if (!d) return repondre(res, 400, {erreur: 'Demande illisible.'});
   const p = cmd.pieces.find(x => x.id === d.piece); if (!p) return repondre(res, 400, {erreur: 'Pièce inconnue.'});
   if (!modifiable(cmd)) return repondre(res, 409, {erreur: 'Dossier livré : écrivez-nous un message.'});
-  p.plusTard = d.oui !== false;
+  const avant = !!p.plusTard; p.plusTard = d.oui !== false;
+  if (p.type === 'plan' && p.plusTard && !avant) histo(cmd, 'Le client demande qu\'on place son projet sur le plan pour lui');
   sauver(cmd); repondre(res, 200, vueCmd(cmd));
+  // Le client demande de l'aide pour le plan : l'équipe est prévenue pour le rappeler.
+  if (p.type === 'plan' && p.plusTard && !avant) await envoyerMail(CONF.mailA, `À rappeler ${cmd.ref} : placer le projet sur le plan`, `Le client du dossier ${cmd.ref} (${cmd.nom}, ${cmd.adresse}) demande qu'on place son projet sur le plan pour lui.\n\nTéléphone : ${cmd.tel || 'non donné'}\nE-mail : ${cmd.email}\n\nL'appeler, puis placer le projet avec lui depuis l'espace équipe.`).catch(() => {});
 }
 // Plan du projet (src/plan.js) : formes en longitude / latitude, mesures et résumé lisible.
 const MODES_PLAN = ['rect', 'rects', 'accole', 'polygone', 'limites', 'point', 'facades', 'toit', 'batiment', 'parcelle'];

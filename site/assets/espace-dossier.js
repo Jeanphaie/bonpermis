@@ -131,9 +131,9 @@
     return `<section class="dz-plan" id="p-${p.id}">
       ${p.plan ? `<div class="plan-mini" data-plan-ap="${p.id}"></div>` : '<svg width="120" height="84" viewBox="0 0 120 84" aria-hidden="true"><rect width="120" height="84" rx="10" fill="#27304D"/><path d="M16 14 L96 10 L104 70 L20 74 Z" fill="none" stroke="#8EA2FF" stroke-width="2" stroke-dasharray="4 3"/><rect x="40" y="26" width="40" height="22" fill="#4A5578"/><rect x="48" y="48" width="26" height="14" fill="none" stroke="#FFD34D" stroke-width="2.5"/></svg>'}
       <div class="dz-plan-t"><h3>${p.plan ? 'Votre projet est placé sur le plan' : 'Placez votre projet sur le plan'}</h3>
-        <p>${p.plan ? (p.texte ? esc(p.texte) : 'Vous pouvez encore le déplacer ou le modifier.') : 'Dessinez-le à sa place, à la bonne taille : on en tire le plan de masse. 2 minutes, au doigt ou à la souris.'}</p>
+        <p>${p.plan ? (p.texte ? esc(p.texte) : 'Vous pouvez encore le déplacer ou le modifier.') : (p.plusTard ? 'C\'est noté : nous vous appelons pour le placer avec vous. Vous pouvez continuer avec les photos.' : 'Dessinez-le à sa place, à la bonne taille : on en tire le plan de masse. 2 minutes. C\'est plus confortable sur un ordinateur : le lien de votre dossier est dans l\'e-mail que nous vous avons envoyé. Vous préférez qu\'on s\'en occupe ? Dites-le, nous le plaçons avec vous au téléphone.')}</p>
         ${p.etat === 'a_refaire' && p.motif ? `<p class="motif">${esc(p.motif)}</p>` : ''}</div>
-      ${modif ? `<div class="dz-plan-b"><button class="btn${p.plan ? ' ghost' : ''}" type="button" data-plan="${p.id}">${p.plan ? 'Modifier' : 'Ouvrir le plan'}</button><button class="lien" type="button" data-autrement>Je préfère décrire autrement</button></div>` : `<span class="pill ${ETATS[p.etat][1]}">${ETATS[p.etat][0]}</span>`}
+      ${modif ? `<div class="dz-plan-b"><button class="btn${p.plan ? ' ghost' : ''}" type="button" data-plan="${p.id}">${p.plan ? 'Modifier' : 'Ouvrir le plan'}</button>${p.plan ? '' : p.facultatif ? '<button class="lien" type="button" data-autrement>Je préfère décrire autrement</button>' : `<button class="lien" type="button" data-plan-aide="${p.plusTard ? 'non' : 'oui'}" data-pid="${p.id}">${p.plusTard ? 'Finalement, je le place moi-même' : 'Placez-le pour moi'}</button>`}</div>` : `<span class="pill ${ETATS[p.etat][1]}">${ETATS[p.etat][0]}</span>`}
     </section>`;
   }
 
@@ -431,6 +431,11 @@
     if (!window.BPPlan) return;
     el.querySelectorAll('[data-plan-ap]').forEach(c => { const p = d.pieces.find(x => x.id === c.dataset.planAp); if (p && p.plan) window.BPPlan.apercu(c, p.plan, d.projet); });
     el.querySelectorAll('[data-autrement]').forEach(b => b.addEventListener('click', decrireAutrement));
+    el.querySelectorAll('[data-plan-aide]').forEach(b => b.addEventListener('click', async () => {
+      b.disabled = true;
+      const r = await api('POST', '/espace/dossier/plus-tard?ref=' + R, {piece: b.dataset.pid, oui: b.dataset.planAide === 'oui'}).catch(() => ({}));
+      if (r.ok) { d = r.j; afficher(); } else { b.disabled = false; alert((r.j && r.j.erreur) || 'Pas enregistré : vérifiez votre connexion.'); }
+    }));
     el.querySelectorAll('[data-plan]').forEach(b => b.addEventListener('click', () => {
       const p = d.pieces.find(x => x.id === b.dataset.plan);
       window.BPPlan.ouvrir({mode: p.mode, projet: d.projet, lieu: d.lieu, adresse: d.adresse, plan: p.plan, titre: d.nom, autrement: decrireAutrement,

@@ -44,12 +44,16 @@ function texteRelance(cmd, phase, n, lien) {
   const tel = '01 84 16 65 53';
   if (phase === 'paiement') {
     const acompte = euro(cmd.acompte);
+    // Offre de lancement : un dossier resté en brouillon se valide sans rien payer. La relance le dit, au lieu de réclamer un acompte.
+    const offre = CONF.offre ? `\n\nBonne nouvelle : vous n'avez plus rien à payer pour commencer. Validez votre dossier, envoyez vos photos, et vous ne réglez qu'après avoir vu l'aperçu de vos plans.` : '';
+    if (CONF.offre && n === 0) return [`Votre dossier ${cmd.ref} vous attend`,
+      `Bonjour,\n\nVotre dossier « ${cmd.nom} » (${cmd.adresse}) est prêt dans votre espace, mais il n'est pas encore validé.${offre}\n\nReprendre mon dossier : ${lien}${signature}${stop}`];
     if (n === 0) return [`Votre dossier ${cmd.ref} vous attend`,
       `Bonjour,\n\nVotre dossier « ${cmd.nom} » (${cmd.adresse}) est prêt dans votre espace, mais il n'est pas encore validé.\n\nNous commençons dès que l'acompte de ${acompte} est réglé : lecture du règlement de votre mairie, puis vos plans.\n\nReprendre mon dossier : ${lien}\n\nVous pouvez envoyer vos photos avant ou après, rien n'est perdu.${signature}${stop}`];
     if (n === 1) return [`Une question sur votre dossier ${cmd.ref} ?`,
-      `Bonjour,\n\nVotre dossier « ${cmd.nom} » n'est toujours pas validé. Si quelque chose vous retient, dites-le nous : une réponse à cet e-mail suffit, ou appelez le ${tel}.\n\nPour rappel : chaque mairie a son propre règlement, et un seul détail oublié peut faire refuser un dossier. Nous lisons celui de votre commune avant de dessiner, et si une règle bloque votre projet, nous vous le disons tout de suite.\n\nReprendre mon dossier : ${lien}${signature}${stop}`];
+      `Bonjour,\n\nVotre dossier « ${cmd.nom} » n'est toujours pas validé. Si quelque chose vous retient, dites-le nous : une réponse à cet e-mail suffit, ou appelez le ${tel}.${offre}\n\nPour rappel : chaque mairie a son propre règlement, et un seul détail oublié peut faire refuser un dossier. Nous lisons celui de votre commune avant de dessiner, et si une règle bloque votre projet, nous vous le disons tout de suite.\n\nReprendre mon dossier : ${lien}${signature}${stop}`];
     return [`Dernier rappel pour votre dossier ${cmd.ref}`,
-      `Bonjour,\n\nC'est notre dernier message au sujet de votre dossier « ${cmd.nom} ». Il reste dans votre espace, avec tout ce que vous avez déjà envoyé, et vous pouvez le valider quand vous voulez.\n\nReprendre mon dossier : ${lien}\n\nSi votre projet a changé ou si vous avez une question, répondez simplement à cet e-mail.${signature}${stop}`];
+      `Bonjour,\n\nC'est notre dernier message au sujet de votre dossier « ${cmd.nom} ». Il reste dans votre espace, avec tout ce que vous avez déjà envoyé, et vous pouvez le valider quand vous voulez.${offre}\n\nReprendre mon dossier : ${lien}\n\nSi votre projet a changé ou si vous avez une question, répondez simplement à cet e-mail.${signature}${stop}`];
   }
   const m = manquantes(cmd), liste = m.length ? '\n\nCe qu\'il nous manque :\n' + m.map(x => '- ' + x).join('\n') : '';
   const rien = cmd.paiements && cmd.paiements.acompte && cmd.paiements.acompte.offre ? '\n\nPour rappel, vous n\'avez rien à payer avant d\'avoir vu l\'aperçu de vos plans.' : '';
