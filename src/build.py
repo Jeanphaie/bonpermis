@@ -197,22 +197,24 @@ def scripts(base):
     return f'<script src="{base}assets/data.js"></script>\n<script src="{base}assets/prix.js"></script>\n<script src="{base}assets/app.js"></script>\n{cons}<script src="{base}assets/mesure.js" defer></script>\n</body>\n</html>\n'
 
 
-def tuile(k, base, simu=True):
+def tuile(k, base, simu=True, prix=False):
     p = P[k]
     sub = f"<small>{e(p['sub'])}</small>" if p.get('sub') else ''
+    if prix and BASE.get(p.get('cat')):
+        sub += f"<em class=\"tile-p\">Dès {BASE[p['cat']]} €</em>"
     return (f'<a class="tile" href="{base}{URL[k]}/"' + (f' data-p="{k}"' if simu else '') + f'><img src="{base}img/{p["img"]}.webp" alt="{e(p["n"])} : croquis du projet" loading="lazy" width="480" height="480">'
             f'<span>{e(p["n"])}{sub}</span></a>')
 
 
-def tuiles_accueil(base=''):
+def tuiles_accueil(base='', prix=False):
     out = []
     for i, g in enumerate(GROUPS):
         out.append(f'<div class="group"><div class="group-h"><h3>{e(g["t"])}</h3><small>{e(g["s"])}</small></div>'
-                   f'<div class="tiles">{"".join(tuile(k, base, False) for k in g["k"])}</div></div>')
+                   f'<div class="tiles">{"".join(tuile(k, base, False, prix) for k in g["k"])}</div></div>')
     # Les travaux déjà faits : un groupe à part entière, avec les autres projets.
     def t_regul(k, titre, sous, image):
         return (f'<a class="tile" href="{base}{URL[k]}/"><img src="{base}img/{image}.webp" alt="" loading="lazy" width="480" height="480">'
-                f'<span>{titre}<small>{sous}</small></span></a>')
+                f'<span>{titre}<small>{sous}</small>' + ('<em class="tile-p">Dès 79 €</em>' if prix else '') + '</span></a>')
     out.append('<div class="group"><div class="group-h"><h3>Travaux déjà faits, à régulariser</h3><small>Dès 79 €</small></div><div class="tiles">'
                + t_regul('regul', 'Véranda déjà posée', 'Jamais déclarée', REGUL_IMG)
                + t_regul('regul', 'Abri déjà construit', 'Jamais déclaré', '46-regul-abri')
@@ -722,7 +724,11 @@ def page_qui():
 
 def page_projets():
     sections = f'''<section class="page-sec chooser" style="padding-top:0">
-  <div class="wrap">{HERO_OFFRE}<div id="groups">{tuiles_accueil('../')}</div>
+  <div class="wrap">{HERO_OFFRE}
+  <div class="outil-carte hero-adr prj-adr"><div class="adr" data-id="prj" data-label="1. Votre adresse" data-bouton="Valider"></div>
+    <p class="pm-note" id="prj-adr-note">Elle sert à vérifier les règles de votre mairie. Vous pouvez aussi choisir votre projet tout de suite.</p></div>
+  <h2 class="prj-h" id="prj-choix">2. Votre projet</h2>
+  <div id="groups" class="tout">{tuiles_accueil('../', True)}</div>
   <div class="facts" style="margin:28px 0 0">{FAIT_OFFRE}<span><b>Dès 79 €</b>Déclaration préalable, prête en 48 h</span><span><b>Dès 79 €</b>Permis de construire, prêt en 5 jours</span><span><b>Sans frais</b>Si refus de notre fait</span></div></div>
 </section>
 <section class="page-sec alt">
@@ -733,8 +739,8 @@ def page_projets():
     return _page_simple('projets/', 'Tous les projets : déclaration ou permis ? | Le Bon Permis',
                         "Abri, piscine, extension, véranda, clôture, toiture, maison neuve, travaux déjà faits : choisissez votre projet et voyez la démarche, le prix et le délai.",
                         'Votre dossier de travaux, fait sur mesure',
-                        "Déclaration préalable et permis de construire dès 79 €. Un croquis suffit : on trace vos plans sur mesure, on remplit le formulaire, et chaque dossier est vérifié avec le règlement de votre commune. Choisissez votre projet pour voir votre prix.",
-                        sections, fil='Projets', serre=True)
+                        "Déclaration préalable ou permis de construire, dès 79 €. Un croquis suffit, on fait le reste.",
+                        sections, fil='Projets', serre=True, scripts_sup='<script src="../assets/adresse.js"></script>\n')
 
 
 def page_comment():

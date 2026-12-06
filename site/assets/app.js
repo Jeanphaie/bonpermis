@@ -406,6 +406,9 @@
     el.querySelectorAll('[data-hv]').forEach(b => b.addEventListener('click', () => open(p, b, false, {[q.id]: b.dataset.hv})));
   });
   // Adresse choisie dans le haut d'une page projet : le parcours s'ouvre sur ce terrain.
+  // Liste des projets : l'adresse validée, on confirme et on descend aux projets.
+  document.addEventListener('bp-lieu', () => { const n = document.getElementById('prj-adr-note'), c = document.getElementById('prj-choix'); if (!n || !c) return;
+    n.textContent = 'Adresse enregistrée. Choisissez maintenant votre projet.'; n.classList.add('ok'); c.scrollIntoView({behavior: 'smooth', block: 'start'}); });
   document.addEventListener('bp-lieu', () => { const p = document.body.dataset.page; if (P[p] || p === 'regul') open(p, document.querySelector('.adr input')); });
   // Accès direct : bonpermis.fr/#extension ouvre directement le projet
   const fromHash = () => { const k = decodeURIComponent(location.hash.slice(1)); if (P[k] || k==='regul') open(k, null); };
