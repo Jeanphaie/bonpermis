@@ -18,12 +18,10 @@ def masse():
     lignes = [('Terrain', f"{d['surface_terrain']:,} m²".replace(',', ' '))] + [tuple(x) for x in (E_.get('lignes') or [])]
     v = d['voie']
     leg = [(dict(fc='#f1c9c4', ec=ROUGE, lw=LW_COUPE), 'Construction concernée par les travaux')] if MARQ else []
+    if FAC:
+        leg.append((dict(fc=ROUGE, ec=ROUGE, lw=0), 'Façade ou côté du toit concerné'))
     m.colonne(leg, OBJ.upper(), lignes, ['L\'emprise au sol et le volume de la construction ne changent pas.' if E_.get('sans_emprise', True) else 'Voir la notice.',
                                          d.get('acces') or f"Accès depuis la voie publique ({v['texte']}), inchangé."] + (E_.get('notes') or []) + (d.get('hypotheses') or []))
-    if FAC:
-        x0, y0, x1, y1 = ZONE
-        m.pl.ligne([(m.ox, m.oy - 16), (m.ox + 9, m.oy - 16)], lw=LW_COUPE * 3.2, c=ROUGE)
-        m.pl.texte(m.ox + 12, m.oy - 17, 'Façade ou côté du toit concerné', 1.8)
     fin(m.pl, 'PCMI2')
 
 

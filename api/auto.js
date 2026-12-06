@@ -560,12 +560,15 @@ function existant(cmd, T) {
   aVerifier.push('Emplacements des prises de vue supposés : à corriger s\'ils sont faux.');
   const c = facades.length ? [(facades[0][0][0] + facades[0][1][0]) / 2, (facades[0][0][1] + facades[0][1][1]) / 2] : [K.cx, K.cy];
   const n = Math.hypot(c[0] - K.cx, c[1] - K.cy) || 1, vers = facades.length ? [(c[0] - K.cx) / n, (c[1] - K.cy) / n] : K.dehors;
+  // Vue proche : face à la façade concernée, à 7 m si le terrain le permet, sinon plus près, pour rester dans la parcelle.
+  let posP = [arr(c[0] + vers[0] * 3), arr(c[1] + vers[1] * 3)];
+  for (const dd of [7, 5, 4]) { const q = [arr(c[0] + vers[0] * dd), arr(c[1] + vers[1] * dd)]; if (dans(q, K.ring)) { posP = q; break; } }
   const titre = `${objet}${regul ? ' à régulariser' : ''}`;
   const court = p => String(p.nom || p.id).replace(/\s*\?.*$/, '').slice(0, 34), val = p => p.texte.trim().replace(/\s+/g, ' ');
   const projet = Object.assign({}, K.entete, {generateur: 'existant', titre, regularisation: regul,
     existant: {objet, bats, facades, sans_emprise: !exterieur, lignes: rep.map(p => [court(p), val(p).slice(0, 44) + (val(p).length > 44 ? '…' : '')]), notes: []},
     hypotheses: ['Travaux décrits par le demandeur.'],
-    photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: [arr(c[0] + vers[0] * 7), arr(c[1] + vers[1] * 7)], vise: c.map(v => arr(v))},
+    photos: [{code: '7', fichier: 'images/proche.jpg', titre: 'Environnement proche', pos: posP, vise: c.map(v => arr(v))},
       {code: '8', fichier: 'images/lointaine.jpg', titre: 'Paysage lointain, depuis la voie', pos: vueRue(K), vise: [arr(K.cx), arr(K.cy)]}]});
   const notice = noticeDe(cmd, K, projet, [
     {h: '2. Le projet', p: [`${objet} sur la construction existante.`].concat(exterieur ? [] : ['Ni l\'emprise au sol ni la hauteur de la construction ne changent.'])},
