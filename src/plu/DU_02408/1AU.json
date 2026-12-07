@@ -1,0 +1,249 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement avec Firecrawl, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : zone 1AU p.73-76 et p.78-83. NON LU : page 77 (aucun texte extrait, deux tentatives), qui porte les articles 1AU 5, 1AU 6 (recul sur voie) et le début de 1AU 7 (limites séparatives) ; page 81 quasi vide (fin de liste seulement, probablement une illustration). Éléments communs repris de la fiche UB : dispositions générales (p.5-10), annexes et glossaire (p.114-115). Non lu : règlement graphique, OAP, servitudes, PPR mouvements de terrain. Le texte extrait perd les lettres « ti » (ligature) : chiffres et règles relus dans leur contexte.",
+  "document": {
+    "nom": "PLU de Laon, règlement écrit",
+    "partition": "DU_02408",
+    "gpu_doc_id": "67471fc2586a79da1329e7f6433a1f86",
+    "idurba": "02408_PLU_20251215",
+    "fichier": "02408_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 17/02/2026, statut en vigueur). La page de garde parle d'une modification simplifiée, la date de délibération n'y est pas lisible",
+    "communes": [
+      "Laon"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Laon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser mixte à vocation dominante habitat intégrant commerces et activités. Secteur 1AUb : emprise au sol maximale plus faible (40 %) et hauteur 9 m. Secteur 1AUr : risque d'inondation par remontées de nappes (source mairie)",
+    "page": 73
+  },
+  "champ_application": {
+    "texte": "Le règlement ne s'applique pas dans le Site Patrimonial Remarquable de Laon",
+    "page": 5
+  },
+  "ouverture_urbanisation": {
+    "condition_habitat": "Constructions à usage d'habitation admises « sous forme d'opérations groupées, si elles s'intègrent dans une réflexion globale de la zone, en cohérence avec les objectifs fixés par la commune »",
+    "operation_ensemble": "opération groupée exigée pour l'habitat ; aucun seuil (nombre de logements, surface minimale) ni obligation d'aménager toute la zone en une fois n'est écrit",
+    "OAP": "aucun renvoi aux OAP dans les pages lues ; à vérifier dans le dossier d'OAP du PLU",
+    "equipements": "aucune condition de réalisation préalable des équipements (voirie, réseaux) écrite dans les pages lues ; seules les règles de desserte des articles 3 et 4 s'appliquent",
+    "particulier_seul": "Une maison individuelle isolée construite par un particulier seul ne correspond pas à la condition « opérations groupées » : en l'état du texte, elle n'est pas admise. Le changement de destination de constructions existantes reste possible. L'extension d'une habitation existante n'est ni citée à l'article 2 ni interdite à l'article 1 : point à faire confirmer par le service instructeur",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "interdits": {
+    "texte": "Création d'établissements industriels, nouveaux bâtiments agricoles ou forestiers, entrepôts isolés, carrières, dépôts de toute nature, camping et caravanage, habitations légères de loisirs, stationnement de caravanes (sauf sur le terrain de la résidence de l'utilisateur)",
+    "secteur_1AUr": "sous-sols interdits ; premier niveau de plancher à 50 cm au moins au-dessus de tout point du terrain naturel",
+    "habitation": "Habitation non interdite, mais admise seulement en opérations groupées (article 2). Maison individuelle isolée : non admise en l'état du texte. Extension d'habitation existante : non traitée",
+    "page": 73
+  },
+  "autorises_sous_conditions": {
+    "habitat": {
+      "texte": "Constructions à usage d'habitation sous forme d'opérations groupées, intégrées dans une réflexion globale de la zone, en cohérence avec les objectifs fixés par la commune",
+      "page": 73
+    },
+    "changement_destination": {
+      "texte": "Admis si la nouvelle destination n'est pas interdite par 1AU 1 et n'aggrave pas le danger et les inconvénients pour le voisinage",
+      "page": 73
+    },
+    "entrepots": {
+      "texte": "Admis s'ils sont liés aux activités et commerces de la zone",
+      "page": 74
+    },
+    "activites": {
+      "texte": "Établissements et installations classées ou non, extensions et mises aux normes : admis si leur présence est justifiée en milieu urbain, s'ils sont compatibles avec l'habitat et si des dispositions évitent gêne et risques pour le voisinage",
+      "page": 74
+    },
+    "services_publics": {
+      "texte": "Constructions et installations nécessaires aux services publics ou d'intérêt collectif ; constructions, dépôts, exhaussements et affouillements nécessaires au service public ferroviaire",
+      "page": 74
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux occupations autorisées ou justifiés par la nature du sol ou la topographie",
+      "page": 74
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée ouverte au public, directement ou par passage aménagé sur fonds voisin (article 682 du Code civil). Accès adaptés à l'opération (incendie, ordures ménagères, protection civile, sécurité routière)",
+    "voirie": "voies nouvelles adaptées à la desserte (PMR, incendie, ordures ménagères) ; voies publiques en impasse avec demi-tour pour livraison, pompiers et collecte",
+    "constructions_groupees": "les logements peuvent n'avoir que des accès piétons, avec accès automobiles exceptionnels réservés aux services et urgences",
+    "acces_multiples": "caractéristiques soumises à l'avis du gestionnaire de la voirie, notamment en cas d'accès multiples",
+    "garages_groupes": "un seul accès sur la voie publique",
+    "interdits": "accès directs sur la RN2 et la RD1044",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Pas d'emprise au sol maximale en 1AU et 1AUr. Secteur 1AUb : 40 % au maximum",
+    "secteur_1AUb_max_pct": 40,
+    "definition_lexique": "pas de définition de l'emprise au sol dans le glossaire",
+    "pages": [
+      78,
+      115
+    ]
+  },
+  "hauteur": {
+    "max_m": 16,
+    "regle": "16 m au point le plus élevé, hors superstructures, en 1AU et 1AUr",
+    "secteur_1AUb_max_m": 9,
+    "annexes_max_m": 4,
+    "mesure": "à partir du terrain naturel, au point le plus élevé. Terrain en pente : façades divisées en sections de 30 m au plus, hauteur prise au milieu de chacune",
+    "exceptions": "article non applicable aux équipements publics et aux ouvrages techniques d'infrastructure et de service public",
+    "superstructure_lexique": "souches, cheminées, antennes, extracteurs, machineries d'ascenseur, sorties d'escalier en terrasse",
+    "pages": [
+      78,
+      115
+    ]
+  },
+  "recul_voie": {
+    "regle": null,
+    "texte": "Non lu : l'article 1AU 6 se trouve en page 77, dont aucun texte n'a pu être extrait",
+    "min_m": null,
+    "page": 77
+  },
+  "limites_separatives": {
+    "regle": null,
+    "texte": "Article 1AU 7 lu seulement en partie : le début (page 77) n'a pas pu être extrait. Partie lue : annexes de 20 m² au plus à 1 m minimum des limites séparatives ; autres implantations « admises ou imposées » pour les services publics ou d'intérêt collectif",
+    "annexes": "annexes de 20 m² au plus : 1 m minimum des limites",
+    "min_m": null,
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      77,
+      78
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins entre deux constructions sur une même propriété (passage du matériel incendie). Autres implantations « admises ou imposées » pour les services publics (faculté du service instructeur)",
+    "page": 78
+  },
+  "aspect_general": {
+    "texte": "Simplicité de volume, unité d'aspect et de matériaux, conservation des vues sur la cathédrale. Refus possible au titre de R.111-27",
+    "derogation": "projet architectural contemporain accepté par la commune sur notice explicative et justificative",
+    "interdits": "pastiche d'une architecture étrangère à la région, constructions précaires, matériaux à enduire laissés nus",
+    "terrain": "respect des mouvements naturels du sol ; relief artificiel en surélévation interdit ; garage en sous-sol seulement si la pente le permet (sous-sols interdits en 1AUr) ; plain-pied de préférence",
+    "pages": [
+      78,
+      79
+    ]
+  },
+  "toiture": {
+    "types": "toiture à pente(s) ou toiture terrasse, en juxtaposition harmonieuse avec les immeubles voisins",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée imposée",
+    "interdits": "matériaux de qualité ou d'aspect médiocre (bardeaux aspect bitumeux, tôle)",
+    "ouvertures_de_toit": "lucarnes, châssis, verrières : nombre, forme et dimensions conformes à la composition hiérarchisée des façades (schéma p.79)",
+    "solaire": "capteurs solaires intégrés à l'aspect architectural du bâtiment",
+    "equipements_techniques": "cages d'ascenseur, climatisations, VMC à l'intérieur du volume bâti de préférence ; excroissances admises si impact visuel limité et dans le gabarit autorisé",
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "facades": {
+    "materiaux": "matériaux traditionnels locaux, joints fins ; constructions en pierre locale à préserver, sans aspect ciment ni peinture ; murs sur sous-sol d'aspect continu sur toute la hauteur",
+    "enduits": "teintés dans la masse, tons proches des matériaux locaux, en harmonie avec le voisinage",
+    "interdits": "couleurs violentes (y compris le blanc pur), matériaux à enduire laissés nus, plus de deux matériaux différents en décor, bardage aspect tôle ondulée, pierres apparentes dispersées dans l'enduit, motifs en relief et faux joints, paraboles en applique sur les façades sur rue",
+    "page": 80
+  },
+  "ouvertures": {
+    "regle": "formes et dimensions conformes aux constructions environnantes ; ouvertures de sous-sol en harmonie ; linteaux droits",
+    "ferronnerie": "grilles et balcons simples, barreaudage vertical de préférence",
+    "volets": "volets roulants à caisson proéminent interdits sur le bâti traditionnel et de la reconstruction",
+    "couleurs": "couleurs violentes interdites",
+    "page": 80
+  },
+  "annexes": {
+    "definition": "bâtiment distinct du bâtiment principal, local secondaire de dimensions réduites (pas de surface chiffrée dans le glossaire)",
+    "hauteur_max_m": 4,
+    "seuil_20m2": "20 m² : seuil pour l'implantation à 1 m des limites",
+    "interdits": "garages préfabriqués de toutes natures et matériaux, constructions précaires",
+    "garages_en_bande": "plus de 5 garages : seulement si intégration harmonieuse",
+    "extension_definition": "bâtiment attenant au bâtiment principal, de dimensions significativement inférieures",
+    "piscines": "aucune règle écrite dans les pages lues (page 77 non lue)",
+    "pages": [
+      78,
+      80,
+      81,
+      115
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "clôtures non obligatoires ; mur plein de 1,20 m au plus, pouvant être surmonté d'une grille, d'un grillage ou d'une palissade, le tout à 2 m au plus. Barreaudage vertical type fer carré « à l'antique » recommandé. Murs pleins : matériaux traditionnels ou agglomérés enduits deux faces (pas d'agglomérés apparents ni de béton coulé)",
+    "existant": "murs et murets existants en pierre à conserver en pierre",
+    "interdits": "murs en plaques de béton (sauf en soubassement), plaques ciment ou béton entre poteaux saillants, brise-vues (sauf en harmonie avec l'environnement immédiat), imitations peintes (fausses briques, fausses pierres, faux pans de bois), couleurs violentes, grilles aux motifs compliqués",
+    "erp": "dépassement possible pour les établissements recevant du public (sécurité)",
+    "portails": "aucune règle propre aux portails dans l'article ; voir accès (p.74-75)",
+    "page": 82
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Surfaces libres et délaissés de stationnement aménagés en paysager, matériaux perméables favorisés. Aucun pourcentage d'espace vert imposé",
+    "stationnement": "1 arbre pour 200 m² de terrain voué au stationnement (places, voies, espaces verts)",
+    "plantations": "plantations existantes maintenues ou remplacées ; essences locales obligatoires (liste p.114)",
+    "ecrans": "dépôts, citernes, aires de stockage et installations techniques masqués par des écrans de verdure",
+    "voie_ferree": "pas d'arbre de haute tige à moins de 6 m de la limite du chemin de fer",
+    "pages": [
+      83,
+      114
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement au minimum, hors des voies publiques",
+    "visiteurs": "opérations de plus de 4 logements : 1 place visiteur pour 2 logements, regroupées sur une aire intégrée à l'unité foncière",
+    "autres": "étude à la charge de l'auteur du projet",
+    "pages": [
+      82,
+      83
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire ; assainissement individuel en zone non collective",
+    "eaux_activites": "prétraitement des eaux résiduaires et de refroidissement",
+    "eaux_pluviales": "infiltration à la parcelle en premier ; sinon infiltration et stockage ; en dernier recours rejet selon le règlement d'assainissement",
+    "electricite_telecom": "branchements enterrés en priorité",
+    "fibre_recharge": "fourreau pour la fibre et circuit pour la recharge des véhicules électriques dans tout projet d'aménagement",
+    "performance_energetique": "non réglementé (article 15)",
+    "pages": [
+      75,
+      76,
+      83
+    ]
+  },
+  "articles_supprimes": {
+    "texte": "Article 1AU 14 (occupation des sols) supprimé par la loi ALUR. Article 1AU 5 en page 77, non lu",
+    "pages": [
+      77,
+      83
+    ]
+  },
+  "vigilance": [
+    "Page 77 non lue (aucun texte extrait) : recul sur voie (1AU 6) et règle principale des limites séparatives (1AU 7) inconnus. À lire sur le PDF avant toute réponse client",
+    "Habitat seulement en « opérations groupées » intégrées dans une « réflexion globale de la zone » : formule non chiffrée, appréciée par la commune. Un particulier seul pour une maison isolée est a priori exclu (p.73)",
+    "Extension d'une habitation existante : ni admise ni interdite expressément (p.73-74), à faire confirmer par le service instructeur",
+    "Aucun renvoi aux OAP dans les pages lues alors qu'une zone 1AU en a normalement : vérifier le dossier d'OAP du PLU",
+    "Article 2 commence par « nonobstant les dispositions de l'article 1AU.1 » : formule ambiguë, les occupations listées ne contredisent pourtant pas l'article 1 (p.73)",
+    "Secteur 1AUr : sous-sols interdits et plancher bas à +50 cm du terrain naturel (p.73). Délimitation à vérifier au plan de zonage ; risque signalé « source mairie »",
+    "Secteurs 1AUb et 1AUr : vérifier au plan de zonage dans quel secteur se trouve la parcelle (emprise 40 % et hauteur 9 m en 1AUb)",
+    "Schéma « composition hiérarchisée des façades » (p.79) non lisible en texte",
+    "Page 81 presque vide dans l'extraction : probablement une illustration non lue",
+    "Exceptions « admises ou imposées » (limites, entre constructions) : faculté du service instructeur, réservées aux services publics (p.78)",
+    "Vues sur la cathédrale : motif de refus écrit à l'article 11.1 (p.78)",
+    "Abords de monuments historiques fréquents à Laon : avis de l'architecte des Bâtiments de France, à vérifier parcelle par parcelle (servitude AC1, Géoportail de l'urbanisme)",
+    "Plan de prévention des risques mouvements de terrain et périmètres de captage sur la commune (p.8) ; retrait-gonflement des argiles, remontées de nappe, risque sismique, munitions de guerre cités à titre d'information (p.8)",
+    "Droit de préemption urbain sur les zones U et AU (p.8)"
+  ]
+}

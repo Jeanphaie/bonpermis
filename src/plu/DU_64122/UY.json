@@ -1,0 +1,186 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15), zone UY (p.109-115). Non lu : p.13 (schéma des hauteurs, image), règlement graphique (secteurs UYi, UY*, UYt, lignes de recul, parcs protégés, linéaire rue Luis Mariano), PEB, courbes isopsophiques. Texte extrait correct.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Établissements à usage commercial et industriel. Secteurs : UYi (voisinage de l'aérodrome), UY* (activités artisanales ; commerces nouveaux, hôtels et restaurants interdits sauf au carrefour Barroilhet dans les bâtiments existants jusqu'à 300 m²), UYt (hôtels et hébergement près des zones d'activités et de l'aérodrome)",
+    "page": 109
+  },
+  "interdits": {
+    "texte": "Partout : habitations, camping, caravanage, résidences mobiles, exploitations et constructions agricoles, stationnement isolé de caravanes, carrières. UY et UYi : hôtels et résidences hôtelières. UY* : nouveaux commerces (sauf liés à une production sur place), services financiers, restauration, hôtels. UYt : installations industrielles. Parcs protégés : constructions interdites sauf article 2",
+    "pages": [
+      109,
+      110
+    ]
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "Installations classées compatibles avec les constructions existantes et l'aérodrome en UYi",
+      "page": 110
+    },
+    "logement_fonction": {
+      "texte": "Un logement de fonction si la nature de l'exploitation le nécessite, intégré à l'installation, hors zone A des courbes isopsophiques",
+      "page": 110
+    },
+    "ouvrages": {
+      "texte": "Ouvrages d'infrastructure ou d'intérêt général ne pouvant être ailleurs",
+      "page": 110
+    },
+    "linéaire_commercial": {
+      "texte": "Rue Luis Mariano : changement de destination en logement des rez-de-chaussée commerciaux interdit",
+      "page": 110
+    },
+    "UY*_Barroilhet": {
+      "texte": "Surfaces commerciales dans les bâtiments existants, 300 m² au plus, façade maçonnée sur l'entrée de ville",
+      "page": 110
+    },
+    "UYt": {
+      "texte": "Installations artisanales compatibles avec le voisinage",
+      "page": 110
+    },
+    "parcs_proteges": {
+      "texte": "Seulement : aménagements légers, extension mesurée de 25 m² dont 20 m² de surface de plancher, abris de 9 m², garages et locaux techniques de 3,50 m et 25 m², piscines non couvertes sans emprise, stationnement sous boisé, structures temporaires, ouvrages publics, eaux pluviales, services publics de 20 m²",
+      "page": 110
+    }
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage. Accès adaptés à l'incendie et à la sécurité. Impasses temporaires ou définitives si parti d'aménagement délibéré, avec demi-tour. Tracé des voies et cheminements piétons soumis à conditions",
+    "page": 111
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 111
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de l'unité foncière en UY, UYi, UY* et UYt",
+    "definition_dispositions_generales": "projection verticale de la surface hors œuvre, débords jusqu'à 0,80 m exclus",
+    "pages": [
+      8,
+      9,
+      113
+    ]
+  },
+  "hauteur": {
+    "max_m": 10,
+    "regle": "Constructions d'activités : 10 m. Hauteurs supérieures « peuvent être acceptées » si justifiées techniquement",
+    "mesure": "depuis le sol naturel de la parcelle (dispositions générales B-7 b) jusqu'au sommet, ouvrages techniques, cheminées et superstructures exclus",
+    "toiture_terrasse": "1,00 m de plus à l'acrotère pour installations de développement durable",
+    "SPR": "en cas de divergence avec le SPR, la servitude la plus récente s'applique",
+    "a_verifier": "seules les constructions « à usage d'activités » ont une hauteur écrite ; le paragraphe 3 renvoie par erreur au « paragraphe 3 » au lieu du 2 ; aucune hauteur pour les hôtels de UYt",
+    "pages": [
+      10,
+      113
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sans ligne au plan : 25 m de l'axe de la RD 810 et du boulevard du BAB pour les activités (35 m pour l'habitation) ; 5 m de l'alignement des voies d'au moins 10 m de plateforme ; 10 m de l'axe des autres voies ; 4 m des cours d'eau. Le plan peut porter une ligne de recul minimal (tireté bleu) ou une marge de 0 à 4,00 m (tireté rouge)",
+    "min_m": 5,
+    "stockage": "stockages, dépôts, expositions à plus de 3,00 m de l'alignement",
+    "exceptions": "Implantation différente « acceptée ou imposée » : architecture, arbres, sécurité, extension, intérêt général",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "piscines": "piscines, spas et jacuzzis exclus",
+    "page": 112
+  },
+  "limites_separatives": {
+    "regle": "En limite si les règles de sécurité sont respectées, ou à 4 m au moins ; en outre D ≥ h - 5 m",
+    "min_m": 4,
+    "exceptions": "implantation différente « peut être acceptée » pour l'extension-aménagement des bâtiments existants à la date de révision du PLU et pour les réseaux",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "piscines": "piscines, spas et jacuzzis exclus",
+    "page": 112
+  },
+  "entre_constructions": {
+    "regle": "Quart de la somme des hauteurs, minimum 3 m",
+    "min_m": 3,
+    "page": 113
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte au caractère des lieux. Lotissement refusable. Pas d'autre prescription architecturale",
+    "page": 113
+  },
+  "toiture": {
+    "pente_deg": null,
+    "regle": "Aucune pente imposée",
+    "interdits": "bac acier en toiture et bardage, sauf support photovoltaïque et bâtiments commerciaux, industriels ou entrepôts",
+    "page": 114
+  },
+  "facades": {
+    "regle": "Aucune règle de matériaux ou couleurs, hors bac acier en bardage interdit (sauf bâtiments commerciaux, industriels, entrepôts)",
+    "page": 114
+  },
+  "ouvertures": {
+    "volets_roulants": "coffre extérieur interdit ; coffre intérieur autorisé",
+    "page": 114
+  },
+  "annexes": {
+    "regle": "Pas de règle propre aux annexes hors parcs protégés",
+    "page": 110
+  },
+  "piscines": {
+    "regle": "Piscines, spas et jacuzzis exclus des articles 6, 7 et 8",
+    "pages": [
+      112,
+      113
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 2.5,
+    "regle": "2,50 m au plus, harmonisées avec les clôtures voisines ; plus haut si justifié techniquement",
+    "interdits": "grillage sans haie, panneaux béton, plastique (polycarbonate), clins de bois",
+    "page": 114
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Dépôts à l'air libre invisibles des voies. 1 arbre de haute tige pour 100 m² de terrain libre ; 1 arbre pour 3 places de stationnement ; toits de garages en terrasse paysagés ; essences locales ; plantations conservées sur 4 m le long des voies et 2 m le long des clôtures mitoyennes ; alignements d'arbres conservés",
+    "cbs": "défini aux dispositions générales (p.15), sans valeur fixée pour UY",
+    "pages": [
+      114,
+      115
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places par logement (cas du logement de fonction)",
+    "hotels": "1 place par chambre, minimum 1 pour 60 m²",
+    "commerces_bureaux_services": "2 places plus 1 place pour 30 m²",
+    "entrepots_artisanat": "1 pour 100 m², minimum 1 par activité",
+    "existant": "seuls les besoins nouveaux",
+    "page": 114
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire, prétraitement des eaux industrielles",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération",
+    "reseaux_cables": "enterrés",
+    "page": 111
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 115
+  },
+  "vigilance": [
+    "Zone d'activités : maison et extension d'habitation interdites ; seul un logement de fonction intégré à l'installation, hors zone A des courbes isopsophiques, est admis (p.109, 110)",
+    "PEB de l'aérodrome en UYi (p.109)",
+    "Article 9 cite un secteur « UYt* » qui n'existe pas dans la présentation de la zone (p.113)",
+    "Hauteur : renvoi interne erroné (paragraphe 3 au lieu de 2) et pas de hauteur pour les hôtels de UYt (p.113)",
+    "Dépassements de hauteur et exceptions d'implantation : faculté du service instructeur (p.112, 113)",
+    "Page 13 (schéma des hauteurs) non lisible en texte"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UH (p.126-145). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteur 3b), règlement graphique (quadrilatère ABCD de la Pointe Sainte-Barbe, SDU, bande littorale), PPRi.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine spécialisée réservée aux hébergements hôteliers et touristiques. Sites : Pointe de Sainte-Barbe (rue Gaëtan de Bernoville), Iratzea (chemin d'Erromardie), Berain (entre voie ferrée et RD 810), Chantaco (avenue de Chantaco). Secteur UHa (Iratzea, mitoyen de la pinède d'Etchebiague). Sous-secteur AVAP-SPR 3b",
+    "page": 126
+  },
+  "interdits": {
+    "texte": "Habitation (sauf logement de fonction ou gardiennage), commerce, activités de service, bureaux, restauration (sauf locaux accessoires à l'hôtel), industrie, destination exclusive d'entrepôts, artisanat, exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères sans fondation, dépôts de véhicules et de toute nature, carrières, toute construction dans la bande littorale des 100 m, commerce et services dans les SDU",
+    "page": 129
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "ICPE nécessaires au fonctionnement des hébergements hôteliers et touristiques",
+      "page": 127
+    },
+    "logement_gardiennage": {
+      "texte": "Habitation admise pour les personnes dont la présence est indispensable au fonctionnement ou au gardiennage des hébergements",
+      "page": 127
+    },
+    "locaux_accessoires": {
+      "texte": "Commerce de détail, restauration et bureaux admis s'ils sont liés au fonctionnement des hébergements",
+      "page": 127
+    },
+    "UH_3b": {
+      "texte": "Secteur UH-3b : cahier AVAP-SPR et loi Littoral hors zone agglomérée ; constructions nouvelles et annexes isolées interdites ; seulement aménagement, réfection et extension des établissements hôteliers existants, dans la limite de 25 % de la surface utile existante, par bâtiment",
+      "page": 127
+    },
+    "equipements": {
+      "texte": "Équipements techniques (sécurité, eau, énergie, ordures, mobilités) admis ; équipements recevant du public exclus",
+      "page": 127
+    },
+    "SDU": {
+      "texte": "SDU du plan : extensions limitées à 25 % de la surface de plancher constatée à la modification n°1, par bâtiment",
+      "page": 129
+    },
+    "risques": {
+      "texte": "PPRi et anticipation ; remontées de nappe ; argiles",
+      "page": 128
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés aux secours ; accès sur la voie la plus gênante pouvant être interdit ; le long de la RD 918, accès interdits s'ils peuvent se faire par une voie moins fréquentée",
+    "page": 143
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 132
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "UH (hors Pointe Sainte-Barbe) : 3 niveaux (R+2). UHa : de 2 à 4 niveaux, maximum R+3 plus combles techniques. Pointe Sainte-Barbe : 8 m hors tout depuis le niveau moyen de l'avenue Gaëtan de Bernoville au droit du terrain, et 8,70 m en corniche ou acrotère depuis le sol naturel ; dans le quadrilatère ABCD (côté C-D d'au moins 40 m le long de l'alignement), pas au-dessus du niveau de l'avenue",
+    "niveaux_max": {
+      "UH": 3,
+      "UHa": 4
+    },
+    "pointe_sainte_barbe_max_m": 8,
+    "pointe_sainte_barbe_corniche_max_m": 8.7,
+    "hauteur_relative_voie": "H ≤ D (alignement opposé), depuis le sol naturel",
+    "hauteur_relative_limites": "H ≤ D + 3 m ; +1 m pour pignon sur limite",
+    "exceptions": "Pointe Sainte-Barbe : hauteurs différentes « peuvent être acceptées » si un passage public piéton de 3 m au moins et un point de vue sur les falaises sont aménagés (emplacement réservé) ; réhabilitation conservant la volumétrie",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      132,
+      133,
+      134
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait : 5 m depuis la limite d'emprise si plateforme de plus de 10 m et le long de la rue du Chevalier Van-Bree ; 10 m depuis l'axe si moins de 10 m ; A63 : 40 m de l'axe",
+    "min_m": 5,
+    "exceptions": "Autre implantation « admise ou imposée » : extension dans le prolongement, harmonie, éléments protégés, équipements, contraintes techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      130,
+      131
+    ]
+  },
+  "limites_separatives": {
+    "regle": "D ≥ H - 3 m ; sur la limite ou à 2 m au moins",
+    "min_m": 2,
+    "piscines": "aucune distance imposée",
+    "page": 131
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m de façade à façade, sauf annexes et équipements techniques",
+    "page": 132
+  },
+  "aspect_general": {
+    "texte": "Cahier AVAP-SPR (3b) prévalant ; règles d'intégration comparables à UB",
+    "page": 135
+  },
+  "toiture": {
+    "types": "Deux pans ou deux pans et croupes ; toits plats en architecture contemporaine",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "interdits": "combles à la Mansart ou cylindriques, sheds",
+    "page": 137
+  },
+  "facades": {
+    "regle": "Prescriptions comparables à UB (matériaux nobles, pas de matériaux à enduire nus, menuiseries dans les tons traditionnels), à relire si projet",
+    "pages": [
+      135,
+      136
+    ]
+  },
+  "ouvertures": {
+    "regle": "Percements respectant le caractère des constructions traditionnelles (comme UB)",
+    "page": 135
+  },
+  "annexes": {
+    "regle": "Annexes isolées interdites en UH-3b. Ailleurs pas de règle chiffrée ; dispensées de la distance entre constructions",
+    "piscines": "aucune distance aux limites",
+    "pages": [
+      127,
+      131,
+      132
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "texte": "Règles comparables à UB : 1,50 m sur voie (mur bahut de 1 m surmonté de claire-voie ou grillage doublé de haie) ; AVAP-SPR ou 1,50 m en limite (non relu ligne à ligne)",
+    "page": 137
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "texte": "Espaces libres d'au moins 20 % de l'unité foncière, conservés en pleine terre ; plantations existantes prises en compte",
+    "page": 138
+  },
+  "stationnement": {
+    "logement": "1,5 place par logement, 1 pour LLS et accession sociale",
+    "commerce": "1 place pour 25 m² de surface de vente",
+    "bureaux_services": "1 place pour 50 m²",
+    "hotel": "1 place pour 2 chambres",
+    "velos": "non réglementé",
+    "page": 140
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "gestion à la parcelle ; zonage pluvial communautaire",
+    "energie_telecom": "réseaux enterrés",
+    "pages": [
+      7,
+      144,
+      145
+    ]
+  },
+  "vigilance": [
+    "Zone hôtelière : maison individuelle interdite ; seul le logement de gardiennage est admis (p.127, 129)",
+    "Loi Littoral : UH-3b hors zone agglomérée limité à l'extension des hôtels existants (+25 % de surface utile) ; bande des 100 m inconstructible (p.127, 129)",
+    "Pointe Sainte-Barbe : hauteur limitée par le quadrilatère ABCD du document graphique, figuré « à titre indicatif » (p.134)",
+    "Incohérences : le caractère annonce « trois sites » mais en liste quatre (p.126) ; la règle d'accès cite la RD 918 qui ne dessert aucun site UH listé (p.143)",
+    "SDU : extension limitée à 25 % de la surface de plancher (p.129)"
+  ]
+}

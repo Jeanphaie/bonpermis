@@ -1,0 +1,181 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UE (p.107-125). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteurs 1, 2, 3b, 3c, 3d, 3f, 3g), règlement graphique, PPRi.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine spécialisée réservée aux équipements d'intérêt collectif et services publics, publics ou privés (services publics, petite enfance, enseignement, santé, action sociale, culture, sport, infrastructures ferroviaires et portuaires). Secteurs : UEi (gare et équipements d'Urdazuri, pôle de Chantaco-Sud, zone inondable du PPRi), UEp (emprises portuaires terrestres du port de Saint-Jean-de-Luz / Ciboure), UEtr (trinquets). Sous-secteurs AVAP-SPR 1, 2, 3b, 3c, 3d, 3f, 3g",
+    "page": 107
+  },
+  "interdits": {
+    "texte": "Habitation (sauf logement de gardiennage), industrie (sauf UEp), commerce (sauf UEp et UEtr sous conditions), destination exclusive d'entrepôts, artisanat, hébergement hôtelier et touristique (sauf UEtr sous conditions), exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères sans fondation, dépôts de véhicules et de toute nature, carrières, toute construction dans la bande littorale des 100 m (sauf services publics et activités exigeant la proximité de l'eau)",
+    "pages": [
+      110,
+      111
+    ]
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "ICPE nécessaires aux équipements d'intérêt collectif et services publics, rendues compatibles",
+      "page": 108
+    },
+    "logement_gardiennage": {
+      "texte": "Habitation admise seulement pour les personnes dont la présence est indispensable au fonctionnement ou au gardiennage des équipements",
+      "page": 108
+    },
+    "avap_spr": {
+      "texte": "Secteurs indicés 1, 2, 3b, 3c, 3d, 3f et 3g : cahier AVAP-SPR (le texte écrit « de la zone UB » par erreur)",
+      "page": 108
+    },
+    "UEp": {
+      "texte": "Seulement les constructions et installations liées à l'activité, au fonctionnement et à l'exploitation du port de Saint-Jean-de-Luz / Ciboure et à la mise en valeur du patrimoine maritime (y compris commerces), et les ICPE compatibles",
+      "page": 109
+    },
+    "loi_littoral_existant": {
+      "texte": "Zones UE de Chantaco-Sud (UE-3b et UEi-3b), de la Fapa et du chemin d'Irachabal (L.121-8) : seulement aménagement, réfection, démolition-reconstruction et extension de l'existant, surface de plancher créée limitée à 25 % de celle constatée à l'approbation du PLU",
+      "page": 109
+    },
+    "UEtr": {
+      "texte": "Activités commerciales ou économiques liées à l'activité des trinquets (aire de jeu) admises",
+      "page": 109
+    },
+    "risques": {
+      "texte": "PPRi et anticipation du projet de PPRi ; remontées de nappe ; argiles",
+      "pages": [
+        109,
+        110
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Identique aux autres zones U : accès adaptés aux secours ; accès sur la voie la plus gênante pouvant être interdit",
+    "pages": [
+      121,
+      122
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 114
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "UE, UEi et UEp : 15 m hors tout. UEtr : 11 m hors tout",
+    "UEtr_max_m": 11,
+    "mesure": "hors tout, depuis le terrain naturel ou le sol fini extérieur s'il est plus bas",
+    "hauteur_relative_voie": "H ≤ D (alignement opposé), depuis le sol naturel",
+    "hauteur_relative_limites": "règle des autres zones U a priori (H ≤ D + 3 m), non relue en détail ; dépassement de 1 m pour pignon sur limite",
+    "exceptions": "Réhabilitation conservant la volumétrie (AVAP) ; combles techniques non comptés ; extension mesurée d'une construction plus haute sans dépasser sa hauteur initiale ; équipements techniques non réglementés",
+    "pages": [
+      115,
+      116
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait (sauf marge graphique) : 5 m depuis la limite d'emprise si plateforme de plus de 10 m ; 10 m depuis l'axe si moins de 10 m ; RD 810 hors agglomération : 35 m de l'axe (habitation, restauration, hébergement) ou 25 m (autres) ; A63 : 50 m de l'axe",
+    "min_m": 5,
+    "exceptions": "Autre implantation « admise ou imposée » : extension dans le prolongement, harmonie, éléments protégés, équipements techniques, contraintes techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      112,
+      113
+    ]
+  },
+  "limites_separatives": {
+    "regle": "D ≥ H - 3 m ; sur la limite ou à 2 m au moins ; bande inconstructible de 6 m de part et d'autre des cours d'eau répertoriés",
+    "min_m": 2,
+    "exceptions": "équipements techniques, saillies non closes, éléments protégés, autres réglementations",
+    "page": 113
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m de façade à façade, sauf annexes et équipements techniques",
+    "page": 114
+  },
+  "aspect_general": {
+    "texte": "Cahier AVAP-SPR prévalant ; intégration dans le site",
+    "page": 116
+  },
+  "toiture": {
+    "types": "Composition simple ; toitures plates ou courbes admises",
+    "pente_deg": null,
+    "couverture": "tous matériaux autorisés, teintes vives interdites",
+    "equipements": "incorporés sans saillie excessive",
+    "page": 117
+  },
+  "facades": {
+    "regle": "Tous matériaux de parement admis selon le parti architectural, sauf matériaux à enduire laissés nus ; façades latérales, postérieures et annexes traitées avec le même soin",
+    "page": 117
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre aux ouvertures",
+    "page": 117
+  },
+  "annexes": {
+    "regle": "Pas de règle chiffrée ; dispensées de la distance entre constructions ; traitées avec le même soin que les façades",
+    "piscines": null,
+    "pages": [
+      114,
+      117
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "texte": "Sur voie : mur bahut de 1 m surmonté de claire-voie ou treillage doublé de haie, 1,50 m au plus (2 m pour le site de la station d'épuration). En limite séparative : AVAP-SPR ou, hors AVAP, murs de 1,50 m au plus (2 m pour la station d'épuration)",
+    "pages": [
+      117,
+      118
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "texte": "Espaces libres d'au moins 10 % de l'unité foncière, conservés en pleine terre. Aires de stationnement de plus de 200 m² plantées (1 arbre pour 4 places a priori). Lisières boisées du site de la nouvelle station d'épuration préservées",
+    "page": 118
+  },
+  "stationnement": {
+    "logement": "1,5 place par logement, 1 place pour LLS et accession sociale ; rayon de 500 m autour de la gare réduit",
+    "commerce": "moins de 100 m² de vente : 1 place ; au-delà : 1 pour 25 m²",
+    "equipements": "selon nature, fréquentation, desserte et foisonnement",
+    "pages": [
+      119,
+      120,
+      121
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "gestion à la parcelle ; zonage pluvial communautaire",
+    "energie_telecom": "réseaux enterrés",
+    "pages": [
+      7,
+      123,
+      124
+    ]
+  },
+  "vigilance": [
+    "Zone d'équipements : maison individuelle interdite, seul le logement de gardiennage est admis (p.108, 110)",
+    "Loi Littoral : bande des 100 m inconstructible ; Chantaco-Sud, Fapa et chemin d'Irachabal limités à l'évolution de l'existant (+25 % de surface de plancher) (p.109, 111)",
+    "Erreur de rédaction : l'alinéa AVAP renvoie à « la zone UB » au lieu de UE (p.108)",
+    "Secteur UEi et PPRi ; renvoi à l'article 11 des dispositions générales au lieu de 12",
+    "Le caractère cite UEp et le port : vérifier aussi les servitudes du domaine public maritime"
+  ]
+}

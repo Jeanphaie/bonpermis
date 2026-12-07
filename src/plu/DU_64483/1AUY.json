@@ -1,0 +1,145 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone 1AUY (p.211-227). Pas de lexique dans les dispositions générales. Non lu : OAP du site Jalday 4 (polygones d'implantation, hauteurs).",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "1AUY",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à caractère naturel ouverte à l'urbanisation immédiate, spécialisée pour les activités économiques tertiaires, commerciales, hôtelières ou de service. Site de « Jalday 4 » au Nord-Est, en continuité de la ZAE de Jalday et du site Boardriders (campus)",
+    "page": 211
+  },
+  "interdits": {
+    "texte": "Habitation (sauf logement de gardiennage), exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères, dépôts de véhicules et de toute nature, carrières",
+    "pages": [
+      213,
+      214
+    ]
+  },
+  "autorises_sous_conditions": {
+    "principe": {
+      "texte": "Tout ce qui n'est pas limité ou interdit est autorisé",
+      "page": 212
+    },
+    "icpe": {
+      "texte": "ICPE nécessaires au fonctionnement de l'hébergement hôtelier et touristique, du commerce de détail, de la restauration, des équipements sportifs, des bureaux et des services, rendues compatibles",
+      "page": 212
+    },
+    "logement_gardiennage": {
+      "texte": "Logement admis pour une présence indispensable aux activités, intégré au même volume et d'une surface au plus égale au tiers de celle de l'activité",
+      "page": 212
+    },
+    "equipements": {
+      "texte": "Équipements admis à l'exclusion notamment des locaux accueillant du public des administrations et des centres de congrès (liste partiellement lue)",
+      "page": 212
+    }
+  },
+  "acces": {
+    "regle": "Voies et accès selon l'OAP et les règles communes (non relus en détail)",
+    "pages": [
+      224,
+      225
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de l'unité foncière ; appréciation par parcelle en cas de division",
+    "definition": "Tous éléments bâtis soumis à permis ou déclaration, hors débords de 1 m au plus, sous-sols et dalles terrasses",
+    "bonus": "Dépassement de 20 % de l'emprise maximale autorisé pour les constructions à exemplarité énergétique ou environnementale ou à énergie positive (L.151-28), critères définis en note (RT 2012 -20 % logements, -40 % bureaux ; niveau carbone 2 ; niveau énergie 3)",
+    "page": 217
+  },
+  "hauteur": {
+    "max_m": 11,
+    "regle": "Selon l'OAP : constructions étagées sur les versants recomposés de 3 à 4 niveaux (R+2 à R+3) ; constructions en partie haute autour du plan d'eau : 11 m hors tout",
+    "mesure": "11 m hors tout par rapport au sol fini extérieur (partie haute autour du plan d'eau)",
+    "hauteur_relative_limites": "H ≤ 2(D + 5,50 m), ou H ≤ 2(D + 3 m) en limite de zone plus contraignante",
+    "exceptions": "équipements techniques non réglementés",
+    "a_verifier": "Phrase dupliquée et confuse pour les versants (« entre 3 et 4 niveaux ... 3 niveaux superposés ... et 4 niveaux superposés »)",
+    "page": 218
+  },
+  "recul_voie": {
+    "regle": "Respect des schémas de l'OAP et, en outre, retrait de 5 m depuis la limite d'emprise si plateforme de plus de 10 m, 10 m depuis l'axe si moins de 10 m",
+    "min_m": 5,
+    "nature_exception": "Dispositions particulières « admise ou imposée » : faculté du service instructeur",
+    "page": 215
+  },
+  "limites_separatives": {
+    "regle": "Respect de l'OAP ; D ≥ H/2 - 5,50 m (11 m de haut en limite), ou D ≥ H/2 - 3 m en limite de zone plus contraignante (6 m en limite)",
+    "min_m": 0,
+    "page": 216
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non réglementé",
+    "page": 216
+  },
+  "aspect_general": {
+    "texte": "Intégration ; règles proches de UY",
+    "page": 219
+  },
+  "toiture": {
+    "regle": "Comparable à UY (toitures simples, plates ou courbes admises), non relu ligne à ligne",
+    "page": 219
+  },
+  "facades": {
+    "regle": "Façades latérales, postérieures et annexes traitées comme les façades principales ; couleurs vives ou agressives interdites ; couleurs d'entreprise ou de marque admises sur une surface limitée",
+    "page": 219
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre relevée",
+    "page": 219
+  },
+  "annexes": {
+    "regle": "Traitées avec le même soin que les façades principales",
+    "page": 219
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "texte": "2 m au plus, grilles ou claire-voie doublées ou non de haies (autres alinéas comparables à UY, non relus ligne à ligne)",
+    "page": 220
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pas de pourcentage relevé ; pas de stockage entre l'emprise publique et les façades ; 1 arbre de haute tige pour 4 places",
+    "pages": [
+      220,
+      221
+    ]
+  },
+  "stationnement": {
+    "texte": "Normes par destination comparables à UY (commerce, hôtel, bureaux, livraisons, vélos), activités touristiques et ludiques selon fréquentation",
+    "pages": [
+      222,
+      223,
+      224
+    ]
+  },
+  "reseaux": {
+    "texte": "Règles communes aux zones U",
+    "pages": [
+      225,
+      226,
+      227
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison individuelle interdite, logement de gardiennage seulement (p.212, 213)",
+    "Implantation et hauteurs renvoyées à l'OAP de Jalday 4 non lue (p.215, 218)",
+    "Bonus d'emprise de 20 % pour exemplarité énergétique : critères RT 2012 et référentiel E+C- datés (p.217)"
+  ]
+}

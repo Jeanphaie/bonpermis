@@ -1,0 +1,183 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone 1AUe (p.323-338) lue par extraction des articles 1, 2, 6, 7, 9 à 13 et recherches ciblées ; articles 3, 4, 8 non détaillés. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "1AUe",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartier d'Arrousets, secteurs pas encore urbanisés ; ouverture conditionnée aux équipements internes et à un projet d'aménagement d'ensemble ; essentiellement habitat, retrait de l'alignement, ordre discontinu. Secteurs 1AUea (habitat individuel en maisons accolées) et 1AUeb (habitat collectif, équipements de quartier, commerces et services de proximité). Document 3B-3 : espaces et ouvrages publics",
+    "page": 323
+  },
+  "secteurs": [
+    "1AUea",
+    "1AUeb"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts ; artisanat classé ; résidences de tourisme ; habitations légères de loisirs ; camping ; caravanes ; agricole ; centres équestres ; installations et travaux divers hors article 2 ; carrières ; reconstruction hors article 2 ; tout ce qui n'est pas prévu à l'article 2",
+    "pages": [
+      323,
+      324
+    ]
+  },
+  "autorises_sous_conditions": {
+    "condition_generale": {
+      "texte": "Dans un projet d'aménagement d'ensemble de la zone, avec desserte interne suffisante",
+      "page": 324
+    },
+    "1AUea": {
+      "texte": "Habitat, équipements publics, lotissements d'habitation",
+      "page": 324
+    },
+    "1AUeb": {
+      "texte": "Habitat collectif, équipements, commerce, bureaux et services, stationnement, artisanat non classé",
+      "page": 324
+    },
+    "fosses": {
+      "texte": "Le long des fossés drainants à préserver : passage des engins d'entretien",
+      "page": 324
+    }
+  },
+  "acces": {
+    "regle": "Non détaillé dans cette fiche (articles 3 et 4 non relus en détail) ; fossés drainants et écoulements à maintenir selon le document 3B-3",
+    "pages": [
+      325,
+      326
+    ]
+  },
+  "emprise": {
+    "max_pct": {
+      "1AUea": 30,
+      "1AUeb": 40
+    },
+    "regle": "1AUea : 0,3, implantation selon l'article 11. 1AUeb : 0,4, porté à 0,45 pour du stationnement enterré ou semi-enterré ; immeubles collectifs répartis en bâtiments de 600 m² d'emprise au plus chacun. Équipements non réglementés ; locaux techniques en bande de recul de 20 m² au plus chacun",
+    "page": 330
+  },
+  "hauteur": {
+    "principe": "nombre de niveaux et hauteur de façade appliqués simultanément",
+    "niveaux_max": "3 niveaux habitables (rez-de-chaussée + 2)",
+    "facade_max_m": 8.6,
+    "mesure": "depuis le terrain naturel avant déblai ou remblai jusqu'à l'égout ou l'acrotère",
+    "1AUeb_pente": "pente naturelle de moins de 10 % : + 1,50 m au plus au point bas ; de 10 à 15 % : + 2 m au plus, pour des constructions sur socle intégrant le stationnement",
+    "toiture": "gabarit 45° depuis la façade ; faîtage au plus 3 m au-dessus de l'égout",
+    "locaux_techniques": "3,50 m au faîtage dans les marges de recul",
+    "nature_exception": "autres hauteurs admises seulement pour les équipements d'infrastructure",
+    "pages": [
+      330,
+      331
+    ]
+  },
+  "recul_voie": {
+    "regle": "Au moins 5 m de l'alignement des voies et emprises publiques, sauf indication graphique ; locaux techniques et locaux à ordures de 20 m² d'emprise et 3,5 m au faîtage au plus admis dans la bande. Voies privées internes aux îlots : implantation libre",
+    "min_m": 5,
+    "page": 328
+  },
+  "limites_separatives": {
+    "regle": "En limite en cas de permis groupé, de limite avec le secteur Nl ou de construction de 3 m de haut au plus ; sinon D au moins H - 3",
+    "min_m": null,
+    "min_note": "pas de minimum fixe écrit hors la formule H - 3",
+    "annexes": "3 m de haut au plus en limite",
+    "autres": "saillies, équipements, extensions, adossement à un bâtiment voisin ; continuité obligatoire graphique",
+    "nature_exception": "faculté du service instructeur",
+    "page": 329
+  },
+  "entre_constructions": {
+    "regle": "Article 8 non relu en détail",
+    "min_m": null,
+    "page": 330
+  },
+  "aspect_general": {
+    "texte": "Aucune référence stylistique privilégiée ; architectures d'inspiration traditionnelle sous conditions ; adaptation à la topographie. 1AUea : maisons accolées par unités de 1 à 6 habitations au plus",
+    "pages": [
+      331
+    ]
+  },
+  "toiture": {
+    "pente": "matériaux en rapport avec l'architecture ; pentes autres que traditionnelles admises pour technologies particulières (pas de pourcentage cité)",
+    "pente_pct": null,
+    "ouvertures_de_toit": "proportionnées",
+    "terrasses": "admises si non intégrées dans une toiture en pente ; étanchéité masquée, végétalisation si possible",
+    "page": 331
+  },
+  "facades": {
+    "regle": "rythme harmonisé, toutes façades soignées, coloration traditionnelle de la ville",
+    "interdits": "matériaux à enduire laissés nus, bardages et plaques plastiques, carreaux vernissés ou de grès, pierres étrangères",
+    "page": 331
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée",
+    "page": 331
+  },
+  "annexes": {
+    "limites": "3 m de haut au plus en limite",
+    "pages": [
+      329,
+      475
+    ]
+  },
+  "piscines": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "clotures": {
+    "alignement": "soubassement maçonné de 0,6 m au plus doublé d'une haie (autres types : début de texte p.332) ; hauteur totale 1,40 m ; murs pleins de moins de 1,40 m tolérés en soutènement",
+    "hauteur_max_m": 1.4,
+    "limites_separatives": "1,80 m, ramenée à 1,40 m dans les 4 derniers mètres avant la rue ; majoritairement à claire-voie, parties pleines au plus 1/5",
+    "interdits": "grillages seuls sans haie, panneaux béton, plastique, clin de bois",
+    "pages": [
+      332,
+      333
+    ]
+  },
+  "espaces_libres": {
+    "min_pct": 35,
+    "regle": "35 % au moins de l'unité foncière ; au-delà de 2 000 m², en plus 40 % de la bande de retrait (sauf façade de moins de 12 m ou alignement) ; commerce : 10 % et 30 %",
+    "pleine_terre_min_pct": null,
+    "dalles": "hors bande de retrait, moitié sur dalle à 1,20 m au plus avec 60 cm de terre",
+    "page": 337
+  },
+  "stationnement": {
+    "1AUea": "2 places par logement ; lotissements et permis groupés : 1 place visiteur pour 4 lots ou logements",
+    "1AUeb": "studio et deux pièces : 1 place ; autres : 1,7 place ; plus 10 % de places visiteurs ; 1,5 m² deux-roues par logement en collectif",
+    "commerce_artisanat": "1 place sous 50 m², puis barème",
+    "page": 335
+  },
+  "reseaux": {
+    "texte": "zonage pluvial ; fossés drainants du document 3B-3 à préserver",
+    "page": 326
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison individuelle : possible seulement en 1AUea, en maisons accolées (1 à 6 unités) et dans un projet d'aménagement d'ensemble de la zone ; pas en 1AUeb (habitat collectif)",
+    "ZAC d'Arrousets : document 3B-3 non lu",
+    "Articles 3, 4 et 8 non relus en détail"
+  ]
+}

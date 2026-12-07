@@ -1,0 +1,168 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone UE (p.225-241) lue par extraction des articles 1, 2, 6, 7, 9 à 13 et recherches ciblées ; articles 3, 4, 8 et le détail du gabarit non relus intégralement. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs destinés principalement aux équipements. Sous-secteurs UEm (site de la Citadelle, espaces libres) et UEv (tri et valorisation des déchets). OAP sur le site de la Clinique Amade (mise en compatibilité du 15/02/2025)",
+    "page": 225
+  },
+  "secteurs": [
+    "UEm (Citadelle)",
+    "UEv (déchets)",
+    "OAP Clinique Amade"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie sauf UEv ; artisanat, commerce, entrepôts classés et non admis ; habitation sauf article 2 ; agricole ; habitations légères de loisirs ; camping ; caravanes ; carrières ; installations et travaux divers hors article 2 ; reconstruction hors article 2",
+    "page": 225
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Équipements d'infrastructure et de superstructure (enseignement, soins, sport, militaire, administratif, culturel, cultuel) ; en UEv, tri et valorisation des déchets et industrie classée liée",
+      "page": 226
+    },
+    "activites_liees": {
+      "texte": "Bureaux, services, commerce de détail, entrepôts liés au fonctionnement des équipements ; restauration dans les zones d'équipements sportifs",
+      "page": 226
+    },
+    "habitation": {
+      "texte": "Habitation ou hôtellerie seulement liées aux équipements admis",
+      "page": 226
+    }
+  },
+  "acces": {
+    "regle": "Articles 3 et 4 non relus en détail",
+    "pages": [
+      227,
+      228,
+      229
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 232
+  },
+  "hauteur": {
+    "principe": "gabarit sur voie (dans la bande de 20 m) + hauteur plafond",
+    "plafonds": {
+      "habitation": "15,3 m au faîtage ou 11,3 m à l'acrotère",
+      "enseignement": "18 m au faîtage ou 14 m à l'acrotère",
+      "tribunes": "30 m",
+      "autres": "22 m"
+    },
+    "max_m": 22,
+    "mesure": "sol naturel avant travaux ou sol fini de la voie à l'alignement ; section de 20 m si pente de plus de 10 % ; jusqu'au faîtage ou à l'acrotère",
+    "depassements": "lucarnes, cheminées, locaux techniques ; UEv : superstructures techniques ; acrotères + 1 m",
+    "gabarit_voie": "formule non relue en détail (p.232)",
+    "pages": [
+      232,
+      233
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 10 m : à l'alignement ou retrait d'au moins 5 m. UEv : 30 m minimum de l'axe de la RD 817 et 40 m d'une autre voie (texte tronqué). Voies de 10 m ou moins : non relu en détail",
+    "min_m": 0,
+    "page": 230
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 2 m au moins, et D au moins H - 3 ; UEv : 7 m au moins des limites",
+    "min_m": 2,
+    "nature_exception": "autres implantations admises ou imposées",
+    "page": 231
+  },
+  "entre_constructions": {
+    "regle": "Angle de 60° devant les baies des pièces principales des habitations et bureaux",
+    "min_m": null,
+    "page": 231
+  },
+  "aspect_general": {
+    "texte": "Composition urbaine du contexte ; inspiration traditionnelle sous conditions ; patrimoine protégé ; UEv : recherche de rythmes pour les grands volumes",
+    "pages": [
+      233,
+      234,
+      235
+    ]
+  },
+  "toiture": {
+    "pente": "non relue en détail",
+    "pente_pct": null,
+    "pages": [
+      235
+    ]
+  },
+  "facades": {
+    "regle": "UE et UEm : rythme harmonisé, toutes façades soignées",
+    "page": 235
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée relevée",
+    "pages": [
+      235
+    ]
+  },
+  "annexes": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "piscines": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "clotures": {
+    "regle": "1,80 m ; murs pleins 1,50 m sauf pierre ; soubassement mixte 0,60 à 1,20 m ; grillages sans haie, panneaux béton, plastique, clin de bois interdits ; limites séparatives 1,80 m",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "page": 236
+  },
+  "espaces_libres": {
+    "min_pct": 20,
+    "regle": "20 % au moins de l'unité foncière, paysagés et végétalisés ; UEm : trames paysagères graphiques à respecter",
+    "pleine_terre_min_pct": null,
+    "pages": [
+      240,
+      241
+    ]
+  },
+  "stationnement": {
+    "regle": "Article 12 non relu en détail (normes par destination)",
+    "page": 237
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison individuelle : interdite ; seule une habitation liée à un équipement admis (gardien, logement de fonction) est possible",
+    "UEm (Citadelle) : abords de monument historique, avis ABF",
+    "UEv : installation de traitement des déchets, reculs de 30 et 40 m",
+    "Articles 3, 4, 8, 12 et gabarit non relus en détail"
+  ]
+}

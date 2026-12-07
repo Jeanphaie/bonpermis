@@ -1,0 +1,241 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UA (p.8-26), annexes (p.235-236). Le règlement n'a pas de lexique ni de glossaire : les définitions (emprise au sol, hauteur, sablière) sont dans les articles de zone. Non lu ou illisible : plans d'épannelage (p.25-26, images, seuls les noms de rues sont extraits), croquis des hauteurs (p.236, image), schémas 7.4, 8.1, 10.1, règlement graphique, OAP, annexes (atlas incendie de forêt, PPRT, servitudes).",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville de Biscarrosse-Bourg (UA) et de Biscarrosse-Plage (secteur UAa), mixité habitat, commerces, services, équipements publics. Plans d'épannelage sur les axes structurants",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Constructions nouvelles et extensions destinées à l'industrie, à l'exploitation agricole ou forestière ou à l'entrepôt ; camping, caravanes, stationnement de caravanes en habitat permanent ; HLL, résidences mobiles de loisirs et parcs résidentiels ; stockage ou traitement de déchets non liés à une activité autorisée ; commerces mobiles assimilables à du mobilier urbain (sauf foires et marchés) ; constructions incompatibles avec la sécurité, la salubrité ou le voisinage ; carrières ; changement de destination des rez-de-chaussée commerciaux ou de services vers l'habitation pendant 5 ans à compter de l'approbation de la 3e modification",
+    "page": 8
+  },
+  "autorises_sous_conditions": {
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique d'un bâtiment détruit ou démoli depuis moins de dix ans (L.111-15), régulièrement édifié, sous réserve de l'article 11",
+      "page": 9
+    },
+    "icpe": {
+      "texte": "ICPE compatibles avec la zone urbaine et répondant aux besoins des habitants (boulangeries, laveries, drogueries)",
+      "page": 9
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions et parkings souterrains, avec précautions pour les terrains contigus et l'écoulement des eaux",
+      "page": 9
+    },
+    "incendie_foret": {
+      "texte": "En zone d'aléa fort ou d'interface 1 de l'atlas départemental du risque incendie de forêt (annexe 5.6) : prescriptions spéciales (R.111-3), notamment bande inconstructible de 12 m minimum entre constructions et zone d'aléa, réduite à 6 m avec voie périphérique ; accès au massif tous les 500 m",
+      "page": 9
+    },
+    "artisanat": {
+      "texte": "Activités artisanales compatibles avec la sécurité, la salubrité et le voisinage",
+      "page": 9
+    },
+    "linéaires_commerciaux": {
+      "texte": "Le long des « linéaires destinés à la diversité commerciale » du plan de zonage : rez-de-chaussée commerciaux existants préservés ; constructions nouvelles avec rez-de-chaussée affecté au commerce, à l'artisanat ou aux services publics sur 8 m de profondeur au moins depuis la façade sur voie",
+      "page": 9
+    },
+    "rdc_commerce": {
+      "texte": "Rez-de-chaussée affectable au commerce si hauteur sous plancher de 3,20 m au moins",
+      "page": 9
+    },
+    "mixite_sociale": {
+      "texte": "Opérations de plus de 9 logements et/ou d'au moins 500 m² de surface de plancher : 25 % au moins de logements sociaux par phase",
+      "page": 9
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage sur fonds voisin (art. 682 Code civil). Largeur d'accès de 3,5 m au moins",
+    "acces_multiples": "Un seul accès pour les terrains de 14 m de façade ou moins. Règle générale d'un accès par unité foncière, avec dérogation possible selon la circulation",
+    "interdits": "accès juxtaposés et places de stationnement juxtaposées directement accessibles depuis la voie publique",
+    "impasses": "voies nouvelles en impasse avec aire de demi-tour pour les véhicules de service public (une seule manœuvre en marche arrière au plus)",
+    "page": 10
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Emprise au sol non réglementée",
+    "definition": "Projection verticale du volume de la construction, débords et surplombs inclus. Exclus : débords de toiture, balcons, marquises, auvents jusqu'à 1 m de débord (au-delà, tout le débord compte), sous-sols, piscines",
+    "page": 15
+  },
+  "hauteur": {
+    "UA_bourg": {
+      "sabliere_acrotere_max_m": 9,
+      "faitage_max_m": 12,
+      "attique": "étage en attique de 50 % au plus de la surface de plancher du niveau inférieur : 12 m à la sablière ou à l'acrotère et 14 m au faîtage ; façades de l'attique en retrait de 2 m au moins des voies et des limites séparatives latérales",
+      "bonus_commerce": "+1,50 m pour un rez-de-chaussée de commerce ou d'artisanat occupant au moins 70 % de la surface de plancher du rez-de-chaussée",
+      "annexes": "annexes non incorporées : 3,50 m à l'égout du toit ; en limite séparative 3,50 m en tout point ; adossées à une construction plus haute : hauteur inférieure ou égale"
+    },
+    "UAa_plage": {
+      "sabliere_max_m": 9,
+      "faitage_max_m": 12,
+      "tolerance": "0 à 10 % pour un nombre entier d'étages si la topographie le justifie",
+      "boulevard_des_Sables": "sur 20 m depuis l'alignement, hauteur et nombre d'étages fixés par le plan d'épannelage (p.25). Combles : 75 % au plus de l'étage inférieur, remontée des murs de 1,10 m au plus aux sablières, pente de toit de 40 % à 45 % ; sous-sol jusqu'à 1 m au-dessus du sol naturel, non habitable"
+    },
+    "mesure": "depuis le terrain naturel avant exhaussement ou affouillement. Sablière : intersection entre l'arase supérieure du mur de façade et la sous-face de l'avant-toit. Hauteur à l'acrotère augmentable de 1 m au plus pour un garde-corps",
+    "exceptions": "constructions existantes plus hautes (surélévation ou reconstruction limitée à la hauteur initiale), réhabilitation d'immeubles à toit terrasse sans surface de plancher créée, ouvrages techniques de 20 m² au plus, équipements publics et d'intérêt collectif (pas de règle)",
+    "pages": [
+      15,
+      16,
+      17
+    ]
+  },
+  "recul_voie": {
+    "UA_bourg": "À l'alignement si trait continu jaune au plan de zonage, si l'unité foncière est dans le plan d'épannelage, ou si le rez-de-chaussée est commercial (8 m de profondeur). Alignement sur au moins la moitié du linéaire de façade. Sinon (pas de rez-de-chaussée commercial) : retrait dans une bande de 3 à 5 m, traitée en espace planté. Recul du rez-de-chaussée possible sur 3 m de profondeur et 4,50 m de haut (galerie)",
+    "UAa_plage": "À défaut d'indication au plan de zonage : à l'alignement ou en retrait de 5 m. Alignement imposé : sur au moins la moitié du linéaire",
+    "mesure": "au nu du mur de façade (balcons, avant-toits, emmarchements, acrotères non compris). Balcons en saillie sur le domaine public interdits sur voies de 8 m d'emprise ou moins",
+    "exceptions": "poursuite des alignements existants « pourra être imposée » ; implantation selon une construction existante sur parcelle contiguë ; limite non linéaire avec le domaine public (implantation dans la bande des 5 m) ; reconstruction à l'identique ; ouvrages techniques de 20 m² au plus ; extension dans le prolongement de l'existant ; équipements publics sans règle",
+    "nature_exception": "Les poursuites d'alignement « pourront être imposées » et les extensions « pourront être autorisées » : faculté du service instructeur, pas un droit",
+    "pages": [
+      12,
+      13
+    ]
+  },
+  "limites_separatives": {
+    "UA_bourg": "Ordre continu (d'une limite latérale à l'autre) ou semi-continu (sur une limite latérale, et sur l'autre à d ≥ H/2 avec 3 m minimum)",
+    "UAa_plage": "Même règle : continu ou semi-continu avec d ≥ H/2, 3 m minimum",
+    "min_m": 3,
+    "mesure": "H = différence d'altitude entre le point de la construction et le point le plus proche de la limite. Avant-toits jusqu'à 70 cm, emmarchements et acrotères non compris",
+    "piscines": "3 m minimum des limites séparatives",
+    "exceptions": "ouvrages techniques de 20 m² au plus, extensions dans le prolongement de l'existant (« pourront être autorisées »), équipements publics",
+    "a_verifier": "le texte ne traite pas l'implantation en fond de parcelle (limite arrière) ni le cas d'une construction isolée sans aucune limite latérale",
+    "pages": [
+      13,
+      14
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 5,
+    "texte": "d ≥ H/2 avec 5 m minimum, H mesurée à la sablière ou à l'acrotère de la construction la plus haute ; façade avec baie : d = H avec 9 m minimum. Non réglementé pour les piscines. Le texte écrit « au moins égale à la hauteur » puis « d ≥ H/2 » : formule à confirmer sur le schéma 8.1",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "aspect_general": {
+    "texte": "Préserver la forme urbaine continue et semi-continue, rythme de façade calé sur la trame parcellaire. Constructions nouvelles : architecture traditionnelle locale (implantation, volumétrie, expression), architecture contemporaine ou environnementale possible (L.111-16)",
+    "batiments_proteges": "bâtiments protégés L.151-19 : conservation et restauration, démolition seulement pour impératif de sécurité",
+    "interdits": "pastiches et imitations de styles extérieurs à la région",
+    "pages": [
+      17,
+      18,
+      19
+    ]
+  },
+  "toiture": {
+    "types": "deux pentes minimum ; toitures contemporaines ou environnementales possibles si intégrées",
+    "pente_pct": "35 % à 45 % (40 % à 45 % pour les combles sous plan d'épannelage du boulevard des Sables)",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles plates de Marseille ou tuiles terre cuite canal à fort galbe, teinte unie naturelle claire ; tuiles béton, méridionales et romanes interdites",
+    "existant": "couvertures traditionnelles (canal, plate, Marseille) conservées et restaurées",
+    "solaire": "capteurs admis s'ils sont intégrés à l'architecture ; sur l'existant, solutions non visibles depuis l'espace public privilégiées",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées » selon la tuile ou l'environnement ; pentes inférieures pour traitements ponctuels",
+    "pages": [
+      18,
+      19
+    ]
+  },
+  "facades": {
+    "enduits": "teinte claire dominante (blanc, blanc cassé, sable clair), lissé, taloché ou projeté fin ; couleur ponctuelle pour souligner l'architecture. Existant : enduit à la chaux sur maçonneries traditionnelles, sans ciment",
+    "menuiseries": "peintes, laquées ou pré-teintées ; vernis et lasures ton bois interdits (neuf) ; deux couleurs au plus par construction",
+    "equipements": "climatiseurs et paraboles non visibles du domaine public ni posés sur une ouverture",
+    "commerces": "pas de bandeau ni de vitrine continue réunissant des immeubles distincts",
+    "pages": [
+      18,
+      19,
+      20
+    ]
+  },
+  "ouvertures": {
+    "regle": "Fenêtres de proportions verticales (hauteur ≥ 1,4 fois la largeur), baies vitrées permises. Menuiseries en fond de tableau (neuf) ; sur l'existant, à 15-20 cm du nu de façade. Rythme des percements harmonisé avec le parcellaire",
+    "pages": [
+      18,
+      19
+    ]
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m minimum, ou toiture terrasse contemporaine",
+    "facades": "comme la construction principale, ou bardage ou clins bois de teinte naturelle",
+    "hauteur": "3,50 m à l'égout du toit ; 3,50 m en tout point en limite séparative (UA bourg)",
+    "piscines": "exclues de l'emprise au sol ; 3 m minimum des limites séparatives ; pas de distance entre constructions",
+    "pages": [
+      15,
+      16,
+      20,
+      13,
+      14
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.6,
+    "sur_voie_types": "mur enduit de 1 m au plus surmonté d'un claire-voie (espacement de 2 cm au moins), le tout à 1,60 m ; haie vive d'essences locales doublée ou non d'un grillage simple torsion ou d'échalas de châtaignier (ganivelle) à 1,60 m ; planches de bois verticales à 1,60 m",
+    "interdits": "brande, ossature béton brut préfabriquée, bois tressés ; clôtures maçonnées le long de la craste de la Rose",
+    "proteges": "murs de clôture et portails d'origine protégés conservés et restaurés à l'identique",
+    "page": 20
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "texte": "20 % minimum de pleine terre par parcelle individuelle, enherbée et plantée d'arbres et d'arbustes (UA et UAa). Pas de construction enterrée sous la pleine terre exigée",
+    "stationnement": "1 arbre de haute tige pour 4 places non couvertes ; stationnement interdit dans les marges de recul (sauf accès au stationnement dans la construction)",
+    "arbres": "taille adulte de 10 à 15 m",
+    "old": "obligation légale de débroussaillement sur la totalité des terrains en zone urbaine (règlement interdépartemental du 7 juillet 2023)",
+    "pages": [
+      23,
+      24
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places minimum par logement",
+    "collectif": "1 place si 40 m² ou moins ; 1,5 place de 40 à 75 m² ; 2 places au-delà de 75 m². Réduction de 25 % si parking public de 40 places au moins à 300 m",
+    "velos": "collectif : 1 place couverte de 1,50 m² par logement",
+    "bureaux": "1 place par 100 m² de surface de plancher",
+    "commerce": "pas de règle",
+    "hotel": "0,5 place par chambre",
+    "dimensions": "12,50 m² par place (habitat individuel), 25 m² accès compris (autres), largeur 2,50 m",
+    "UA_bourg": "50 % au moins des places des constructions nouvelles dans le bâti (garage, silo, semi-enterré ou sous-sol)",
+    "existant": "une place par logement créé en réhabilitation",
+    "logement_social": "1 place par logement",
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire avec dispositif anti-retour",
+    "eaux_usees": "raccordement au réseau collectif obligatoire",
+    "eaux_pluviales": "résorbées en priorité sur la parcelle ; rejet limité à 3 l/s/ha (retour 10 ans)",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe des crastes, classées ou non",
+    "electricite_telecom": "branchements souterrains obligatoires",
+    "page": 11
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : le règlement ne le rappelle qu'à propos des espaces boisés classés (p.6) ; à vérifier sur le plan de zonage et les servitudes",
+    "Risque incendie de forêt : bande inconstructible de 12 m (6 m avec voie périphérique) en aléa fort ou interface 1, carte en annexe 5.6 non lue (p.9) ; obligation de débroussaillement de toute la parcelle en zone urbaine (p.24)",
+    "Plans d'épannelage (boulevard des Sables à la Plage, centre du Bourg) : images non lisibles (p.25-26). Le nombre d'étages imposé ou optionnel est à relever sur le plan",
+    "Traits jaunes d'alignement et linéaires commerciaux : uniquement au plan de zonage",
+    "Maison individuelle et extension d'habitation : possibles en UA et UAa (habitation non interdite), sous réserve de l'implantation continue ou semi-continue et de 20 % de pleine terre",
+    "Changement de destination d'un rez-de-chaussée commercial vers l'habitation interdit pendant 5 ans après la 3e modification (approuvée le 16/12/2024 selon le Géoportail) (p.8)",
+    "Article 8 : formule contradictoire (« au moins égale à la hauteur » puis « d ≥ H/2, 5 m minimum »), à confirmer sur le schéma (p.14)",
+    "Numérotation de l'article 10 incohérente (10.2.1.1 puis 10.1.1.2 et 10.1.1.3) : la règle de l'attique et des annexes est lue comme applicable au bourg (p.16)",
+    "Bande non aedificandi de 5 m de part et d'autre des crastes (p.11)",
+    "Secteurs de bruit le long des RD 652, 146, 305 et 83 (p.5) ; zones 1AUt, 1AUs et 1AU « Lette du petit Cugne » inapplicables après l'arrêt de la CAA de Bordeaux (p.4)"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UC (p.61-84). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteurs 2, 3a, 3d, 3f, 3g), règlement graphique (bande littorale, SDU, bandes de recul A63 et RD 810, cours d'eau, ER n°4 et 5), PPRi, OAP Fargeot.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers de densité moyenne (maisons individuelles, petits collectifs, constructions groupées, activités compatibles) ; plus vaste zone urbaine de la ville, tissus à dominante pavillonnaire à l'Est du centre et au-delà de l'autoroute (Karsinenea, Urtaburu), et quartiers périphériques au Nord-Est (Beraun, Acotz) aux capacités d'extension très limitées par la loi Littoral. Secteurs : UCa « évolution douce » (Sainte-Barbe en AVAP et espaces proches du rivage, Saint-Joseph, Acotz-Nord à Berain) avec sous-secteur UCa-epr (Lafitenia-Kokotia, espaces proches du rivage) ; UCb évolution modérée ; UCc évolution soutenue (Urquijo Baïta, Iduski Eder, Kechiloa, Urtaburu, Karsinenea) ; UCd quartier dense de l'avenue Argi Eder. Sous-secteurs AVAP-SPR 2, 3a, 3d, 3f, 3g",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "interdits": {
+    "texte": "Industrie, destination exclusive d'entrepôts, exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères sans fondation (sauf alinéa I.2.4), dépôts de véhicules, dépôts de toute nature, carrières. Bande littorale des 100 m reportée au plan (L.121-16) : toute construction interdite sauf services publics ou activités exigeant la proximité immédiate de l'eau. SDU du secteur UCa : commerce et activités de services interdits. Le commerce de gros n'est pas interdit en UC (contrairement à UA et UB)",
+    "page": 65
+  },
+  "autorises_sous_conditions": {
+    "principe": {
+      "texte": "Tout ce qui n'est pas limité ou interdit est autorisé",
+      "page": 63
+    },
+    "icpe_affouillements_caravanes": {
+      "texte": "Mêmes conditions qu'en UA et UB : ICPE liées au commerce de détail, à l'artisanat ou aux services ; affouillements nécessaires ; constructions légères seulement pour manifestation, chantier, bâtiment public ou abri de jardin",
+      "page": 63
+    },
+    "avap_spr": {
+      "texte": "Secteurs indicés 2, 3a, 3d, 3f et 3g : cahier de règles de l'AVAP-SPR",
+      "page": 63
+    },
+    "risques": {
+      "texte": "PPRi en vigueur (secteurs i) et anticipation du projet de PPRi ; remontées de nappe (plancher +0,30 m, pas de sous-sol dans les secteurs sensibles) ; argiles",
+      "pages": [
+        64,
+        65
+      ]
+    },
+    "SDU_UCa": {
+      "texte": "Dans les SDU du secteur UCa : extensions limitées des constructions existantes, surface de plancher créée limitée à 25 % de celle constatée à la date de la modification n°1 du PLU, par bâtiment",
+      "page": 65
+    },
+    "mixite_sociale": {
+      "texte": "Même grille qu'en UA : 20 % d'accession sociale dès 5 logements (ou plus de 400 m² SDP) ; 30 %, 40 % puis 50 % de LLS à partir de 8, 16 et plus de 40 logements. Fargeot : OAP. Emplacements réservés logement n°4 et n°5 : exclusivement logement social (LLS ou PSLA, BRS)",
+      "page": 66
+    }
+  },
+  "acces": {
+    "regle": "Identique à UA et UB : accès adaptés aux secours ; accès sur la voie la plus gênante pouvant être interdit ; le long de la RD 810, accès interdits si possible depuis une voie moins fréquentée",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "emprise": {
+    "max_pct": {
+      "UCa-epr": 20,
+      "UCa": 25,
+      "UCb": 40,
+      "UCc": 60,
+      "UCd": null
+    },
+    "regle": "Emprise totale limitée à 20 % de l'unité foncière en UCa-epr, 25 % en UCa, 40 % en UCb, 60 % en UCc ; non réglementée en UCd. En lotissement ou division, appréciation sur chaque parcelle créée",
+    "definition": "Somme des emprises de tous les éléments bâtis soumis à permis ou déclaration (principaux et annexes). Exclus : débords de toiture, balcons, marquises, auvents de 1 m au plus, sous-sols, piscines non couvertes, dalles terrasses",
+    "exceptions": "équipements techniques, éléments protégés AVAP-SPR ou paysagers, autres réglementations",
+    "page": 70
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Nombre de niveaux : UCa, UCa-epr et UCd : 2 niveaux (R+1). UCb : 2 niveaux et combles aménageables (R+1+combles). UCc : 3 niveaux (R+2)",
+    "niveaux_max": {
+      "UCa": 2,
+      "UCa-epr": 2,
+      "UCd": 2,
+      "UCb": "2 + combles aménageables",
+      "UCc": 3
+    },
+    "hauteur_relative_voie": "H ≤ D (distance à l'alignement opposé), mesurée depuis le sol naturel",
+    "hauteur_relative_limites": "UCa, UCa-epr et UCb : H ≤ D + 3 m. UCc : H ≤ 2 x D. UCd : pas de règle écrite. Dépassement de 1 m au plus pour pignon sur limite",
+    "mesure": "Sol naturel pour les hauteurs relatives. Niveau = plancher avec plus de 1,80 m sous dalle ou toiture ; plancher bas à plus de 1 m au-dessus du sol naturel ou fini compté comme deuxième niveau (sauf cote PPRi)",
+    "exceptions": "Réhabilitation conservant la volumétrie (AVAP) ; un niveau supplémentaire « peut être autorisé » pour sujétions topographiques ; équipements techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait (sauf marge graphique) : 5 m depuis la limite d'emprise si plateforme de plus de 10 m ; 10 m depuis l'axe si plateforme de moins de 10 m",
+    "min_m": 5,
+    "a63": "60 m de l'axe pour habitation, restauration, hébergement hôtelier et touristique ; 40 m pour les autres destinations",
+    "rd810_hors_agglomeration": "35 m de l'axe pour habitation, restauration, hébergement ; 25 m pour les autres (bande de recul au plan de zonage)",
+    "exceptions": "Autre implantation « admise ou imposée » : extension ou surélévation dans le prolongement de l'existant, harmonie avec les voisins, éléments protégés, équipements techniques, contraintes techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UCa, UCa-epr et UCb : D ≥ H - 3 m. UCc : D ≥ H/2 ; implantation en limite « peut être autorisée » pour une construction de 3 m de hauteur absolue au plus. UCd : ordre continu d'une limite latérale à l'autre (sauf annexes en arrière) et D ≥ H - 3 m par rapport au fond. Dans tous les cas : sur la limite ou à 2 m au moins",
+    "min_m": 2,
+    "cours_d_eau": "bande inconstructible de 6 m au moins de part et d'autre des cours d'eau répertoriés, depuis le sommet de berge",
+    "piscines": "aucune distance imposée",
+    "exceptions": "saillies non closes, équipements techniques, éléments protégés, autres réglementations",
+    "a_verifier": "En UCc, la règle D ≥ H/2 et la faculté d'implantation en limite jusqu'à 3 m de haut se combinent mal avec « sur la limite ou à 2 m au moins »",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "entre_constructions": {
+    "min_m": {
+      "UCa": 10,
+      "UCa-epr": 10,
+      "UCb": 2,
+      "UCc": 2,
+      "UCd": 2
+    },
+    "texte": "Distance de façade à façade entre constructions non contiguës : 10 m en UCa et UCa-epr ; 2 m en UCb, UCc et UCd. Non applicable aux annexes et piscines",
+    "page": 69
+  },
+  "aspect_general": {
+    "texte": "Identique à UB : cahier AVAP-SPR prévalant ; intégration, simplicité des volumes ; architecture contemporaine admise après examen ; cônes de vue AVAP protégés",
+    "page": 73
+  },
+  "toiture": {
+    "types": "Simple, deux pans ou deux pans et croupes ; toits plats autorisés en architecture contemporaine",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "couverture": "tuiles canal ou similaire si pente",
+    "interdits": "combles cylindriques et sheds",
+    "superstructures": "intégrées ; lucarnes dans une composition d'ensemble",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "facades": {
+    "regle": "Identique à UB : unité d'aspect, matériaux nobles, pignons soignés",
+    "interdits": "matériaux à enduire laissés nus, imitations, soubassements de plus de 0,40 m en matériau différent, climatiseurs en saillie",
+    "menuiseries": "rouge basque, vert foncé, marron, bleu luzien ou gris clair ; teintes proches après appréciation",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "ouvertures": {
+    "regle": "Percements respectant le caractère des constructions traditionnelles",
+    "page": 73
+  },
+  "annexes": {
+    "regle": "Pas de règle chiffrée propre. Annexes comptées dans l'emprise au sol. Dispensées de la distance entre constructions ; en UCd, dispensées de l'ordre continu si en arrière",
+    "piscines": "non couvertes exclues de l'emprise ; aucune distance aux limites séparatives ; dispensées de la distance entre constructions",
+    "pages": [
+      68,
+      69,
+      70
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "sur_voie": "Mur bahut de 1 m au plus surmonté d'une claire-voie, 1,50 m au total, sans occultation ajoutée ; ou treillage métallique doublé de haie vive, ou claire-voie, 1,50 m au plus",
+    "limites_separatives": "AVAP-SPR dans son périmètre ; hors AVAP, murs de clôture limités à 1,50 m",
+    "page": 75
+  },
+  "espaces_libres": {
+    "surface_vegetalisee_min_pct": {
+      "UCa-epr": 60,
+      "UCa": 40,
+      "UCb": 25,
+      "UCc": 15,
+      "UCd": null
+    },
+    "part_pleine_terre_de_la_surface_vegetalisee_pct": {
+      "UCa": 60,
+      "UCa-epr": 60,
+      "UCb": 50,
+      "UCc": 50,
+      "UCd": null
+    },
+    "texte": "Surface végétalisée minimale de l'unité foncière : 60 % en UCa-epr, 40 % en UCa, 25 % en UCb, 15 % en UCc, non réglementée en UCd. Part à conserver en pleine terre : 60 % de la surface végétalisée en UCa et UCa-epr, 50 % en UCb et UCc. Règle appliquée à chaque parcelle issue d'une division",
+    "definitions": "Surface végétalisée : espaces libres à dominante végétale, y compris sur dalle avec 80 cm de terre au moins. Pleine terre : revêtement perméable, aucun aménagement autre que jardin ni construction au-dessus ou au-dessous sur 10 m de profondeur ; réseaux souterrains admis ; stationnements et accès exclus",
+    "coefficient_compensation": "Le texte annonce une conversion de la pleine terre en surface végétalisée pondérée par un « Coefficient de Compensation de Pleine Terre ci-après », mais aucun coefficient n'est écrit dans le chapitre",
+    "stationnement": "aires de plus de 200 m² : 1 arbre de haute tige pour 4 places",
+    "arbres_proteges": "préservés ou remplacés, recul de 2 m au moins du houppier ; EVP préservés",
+    "pages": [
+      75,
+      76,
+      77
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement (1 place pour un seul logement) ; 1 place pour LLS et accession sociale ; dans les 500 m de la gare : 1 place, 0,5 pour logement locatif aidé. Plus de 20 logements : 1 place visiteur pour 5 logements",
+    "bureaux_services": "1 place pour 50 m²",
+    "hotel": "1 place pour 2 chambres",
+    "commerce": "moins de 100 m² de vente : 1 place ; au-delà : 1 place pour 25 m² de surface de vente",
+    "extension": "calcul sur la seule surface créée",
+    "velos": "aucune obligation sous 3 logements ; 1,5 m² par logement dès 5 logements",
+    "impossibilite": "places à moins de 50 m ou parc à moins de 500 m",
+    "pages": [
+      77,
+      78,
+      79,
+      80
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire au réseau public",
+    "eaux_pluviales": "gestion à la parcelle (type bassin de rétention) sans aggraver le débit de fuite ; zonage pluvial communautaire",
+    "energie_telecom": "réseaux enterrés",
+    "dechets": "locaux de tri accessibles",
+    "pages": [
+      7,
+      82,
+      83,
+      84
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : bande littorale des 100 m inconstructible (p.65) ; UCa-epr en espaces proches du rivage (extension limitée de l'urbanisation) ; quartiers du Nord-Est aux capacités d'extension extrêmement limitées (p.61, 62)",
+    "Secteurs déjà urbanisés (SDU) de UCa : extension limitée à 25 % de la surface de plancher par bâtiment, commerces interdits (p.65). Repérer les SDU au plan de zonage",
+    "Coefficient de compensation de pleine terre annoncé mais non défini dans le chapitre (p.76)",
+    "UCd : aucune règle de hauteur relative aux limites séparatives écrite (p.71)",
+    "Distance entre constructions de 10 m en UCa : contrainte forte pour une deuxième maison sur le terrain (p.69)",
+    "Stationnement : 2 places par logement en UC (p.78)",
+    "AVAP-SPR (2, 3a, 3d, 3f, 3g) et PPRi (renvoi à l'article 11 des dispositions générales au lieu de 12) (p.63, 64)",
+    "Reculs A63 (60 m ou 40 m) et RD 810 hors agglomération (35 m ou 25 m) matérialisés au plan (p.67)",
+    "Maison individuelle et extension d'habitation : possibles en UC, dans la limite de l'emprise, des niveaux et des surfaces végétalisées du secteur ; dans les SDU de UCa, seulement l'extension limitée des constructions existantes semble visée ; bande littorale inconstructible"
+  ]
+}

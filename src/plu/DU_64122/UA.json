@@ -1,0 +1,277 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15), zone UA (p.17-34). Non lu : p.13 (illustration graphique des règles de hauteur, page image sans texte), règlement graphique (hauteurs R à 6 par parcelle, lignes d'implantation, liserés à denticules, parcs protégés, linéaires commerciaux, plan de masse UAc), règlement du SPR/AVAP, OAP. Texte extrait correct, pas de perte de lettres relevée.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Parties agglomérées les plus denses du centre-ville, construction en majorité en ordre continu de logements, commerces et bureaux. Patrimoine architectural exceptionnel. Secteurs : UAc (plan de masse angle avenue Louis Barthou / avenue de Verdun), UAg (extension des équipements en sous-sol), UAh (hôtel Bellevue, hauteurs en m NGF), UAs (stationnement de l'hypercentre)",
+    "page": 17
+  },
+  "interdits": {
+    "texte": "Nouvelles installations classées soumises à autorisation, stationnement isolé de caravanes, camping et caravanage, carrières, habitations légères de loisirs et parcs résidentiels de loisirs, résidences mobiles de loisirs, constructions agricoles. Dans les parcs et espaces verts protégés (trame à petits ronds) : constructions interdites sauf article 2. En UAg : tout interdit sauf équipements publics",
+    "pages": [
+      17,
+      18
+    ]
+  },
+  "autorises_sous_conditions": {
+    "mixite_sociale": {
+      "texte": "Immeubles collectifs (sauf UAg) : 4 à 12 logements ou 400 à 800 m² de surface de plancher : 40 % minimum de logements sociaux (30 % locatif social PLUS, PLAI ou PLS et 10 % BRS) ; 13 à 50 logements ou 801 à 3500 m² : 30 % minimum (le détail cite 40 % PLUS ou PLAI et 10 % maximum PLS ou BRS) ; plus de 50 logements ou plus de 3500 m² : 70 % minimum (le détail cite 50 % PLUS ou PLAI et 20 % maximum PLS ou BRS)",
+      "page": 18
+    },
+    "changement_destination_logements": {
+      "texte": "Changement de destination créant plus de 6 logements collectifs : 40 % de logements locatifs sociaux, dont au moins 30 % PLAI ou PLUS et au plus 10 % PLS. Non applicable si l'opération relève d'un projet d'aménagement délibéré",
+      "page": 19
+    },
+    "linéaires_commerciaux": {
+      "texte": "Changement de destination des rez-de-chaussée commerciaux sur rue le long des linéaires de préservation commerciale (rues du Vieux-Port, Gambetta, Mazagran, avenues Victor Hugo, Foch, Verdun, Edouard VII, places Sainte-Eugénie et Clémenceau, etc.) en logement ou annexe à l'habitation interdit",
+      "page": 19
+    },
+    "icpe": {
+      "texte": "Installations classées soumises à déclaration et extension des installations soumises à autorisation, si compatibles avec la sécurité, la salubrité, la commodité du voisinage et le caractère de la zone",
+      "page": 19
+    },
+    "solaire": {
+      "texte": "Panneaux solaires autorisables sous réserve de l'article 11",
+      "page": 19
+    },
+    "parcs_proteges": {
+      "texte": "Dans les parcs et espaces verts protégés (trame à petits ronds), sans atteinte aux arbres de haute tige ni aux bâtiments protégés, seulement : aménagements légers non bâtis, extension mesurée des constructions existantes de 25 m² d'emprise au sol au plus dont 20 m² de surface de plancher au plus, abris de jardin ou de piscine de 9 m² d'emprise au plus, garages et locaux techniques de 3,50 m de haut au plus et 25 m² d'emprise au plus, piscines non couvertes et aires de sport sans emprise, stationnement sous boisé (1 arbre de haute tige pour 80 m²), structures temporaires démontables, ouvrages publics, gestion des eaux pluviales, services publics limités à 20 m² d'emprise. En UAg : équipements publics en sous-sol avec 1,00 m de terre végétale en couverture, ouvrages de ventilation et d'accès de sécurité limités à 30 m²",
+      "page": 19
+    }
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage par acte authentique ou voie judiciaire. Accès et voirie adaptés à la défense incendie, à la protection civile et à la collecte des ordures. Impasses admises si parti d'aménagement délibéré, avec retournement",
+    "dispositions_generales": "Unité foncière bordée de plusieurs voies : accès normalement sur la voie la moins fréquentée",
+    "pages": [
+      12,
+      20
+    ]
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 20
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Pas d'emprise au sol fixée, sauf en UAc où un polygone d'implantation au plan de masse fixe l'emprise maximale du bâti dépassant le niveau du trottoir",
+    "definition_dispositions_generales": "Projection verticale de la surface hors œuvre sur le sol avant travaux, balcons, modénature et débords de toit exclus jusqu'à 0,80 m de débord ; piscines non couvertes et tennis non compris",
+    "pages": [
+      8,
+      9,
+      23
+    ]
+  },
+  "hauteur": {
+    "regle": "Hauteur fixée au plan de zonage au 1/2000e par parcelle ou groupe de parcelles, avec un étage partiel supplémentaire en comble",
+    "niveaux": {
+      "R": "4 m à l'acrotère ou l'égout et 8 m au faîtage ; rez-de-chaussée et 1 étage en comble",
+      "1": "6 m à l'égout ou acrotère et 10 m au faîtage ; R+1+comble",
+      "2": "8,50 m et 14 m ; R+2+comble",
+      "3": "12,50 m et 18 m ; R+3+comble",
+      "4": "15 m et 21 m ; R+4+comble",
+      "5": "18 m et 24 m ; R+5+comble",
+      "6": "21 m et 27 m ; R+6+comble"
+    },
+    "par_defaut": "sans cote au plan : R+1+C, soit 6 m à l'acrotère ou à l'égout et 10 m au faîtage",
+    "max_m": null,
+    "mesure": "Construction à l'alignement : depuis le niveau du trottoir au droit de l'alignement (voie en pente : sections de 20 m, point le plus haut de chaque section). Construction en retrait : depuis le sol naturel de la parcelle, moyenne entre le point le plus haut et le plus bas en limite d'emprise du bâti projeté. Égout pris sous le débord de toit avec 0,30 m d'épaisseur maximale de toiture. Acrotère au nu supérieur du relevé d'étanchéité. Faîtage au point le plus haut hors cheminées",
+    "comble": "un seul étage en comble au-delà de l'égout, hauteur sous plafond de 3,00 m au plus ; étage en comble = plancher au-dessus de l'égout moins 1,00 m",
+    "plusieurs_voies": "la hauteur la plus basse s'applique au moins sur la bande de 16 m de la voie concernée",
+    "majoration_logement_social": "jusqu'à 35 % en UA et UAs dans les secteurs délimités au plan, si bonne insertion ; dans les espaces proches du rivage seulement si extension limitée de l'urbanisation (L121-13)",
+    "extension": "extension d'un bâtiment plus haut : hauteur de l'existant comme plafond, sous réserve d'insertion",
+    "toiture_terrasse": "1,00 m de plus à l'acrotère possible pour installations de développement durable, sans surface de plancher",
+    "secteur_UAc": "zone A : 6 m à l'acrotère ; zone B : rue Louis Barthou référence 27,06 m NGF, 8,50 m à l'égout et 13 m au faîtage ; avenue de Verdun référence 26,09 m NGF, 9,50 m à l'égout et 14 m au faîtage ; hors façades sur espace public 11,50 m à l'égout au-dessus de 27,06 m NGF ; R+2+combles, attique possible",
+    "secteur_UAh": "34,50 m NGF à l'égout ou acrotère et 37 m NGF au faîtage ; R+3+comble côté avenue Edouard VII, R+6+comble côté boulevard Charles de Gaulle",
+    "SPR": "dans le périmètre de l'AVAP des dispositions spécifiques peuvent être imposées ; en cas de divergence entre PLU et SPR, la servitude la plus récente s'applique",
+    "pages": [
+      9,
+      10,
+      11,
+      23,
+      24,
+      25
+    ]
+  },
+  "recul_voie": {
+    "regle": "À l'alignement en l'absence de ligne d'implantation au plan. Le plan peut porter une ligne d'implantation stricte ou une marge de 0 à 4,00 m",
+    "min_m": 0,
+    "piscines": "piscines, spas et jacuzzis exclus de la règle",
+    "exceptions": "Implantation différente « acceptée ou imposée » : meilleure architecture ou insertion, sauvegarde d'arbres, marge de reculement existante, sécurité à l'angle de deux voies, extension de l'existant, intérêt général et locaux techniques",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "saillies": "balcons, bow-windows, débords de toit sur voies de plus de 8,00 m, à partir de 4,30 m de haut (3,50 m si trottoir de plus de 1,30 m), 0,80 m de saillie au plus ; bandeaux et modénature de 0,22 m au plus sur toute hauteur",
+    "page": 21
+  },
+  "limites_separatives": {
+    "bande_16m_laterales": "Dans la bande de 16 m depuis l'alignement : implantation obligatoire sur les limites latérales, sur toute la largeur de l'unité foncière. Interruption possible si façade sur rue d'au moins 15 m : alors sur au moins une limite latérale",
+    "bande_16m_arriere": "Règle la plus favorable : D ≥ H/2 ou D ≥ H - 3 m. Ou en limite si hauteur de 3 m au plus (4 m en pignon), ou à 2 m au moins de la limite",
+    "au_dela_16m": "Limites latérales et arrière : D ≥ H/2 ou D ≥ H - 3 m (la plus favorable). Ou en limite si hauteur de 3 m au plus (4 m pour les pignons), ou à 2 m au moins",
+    "adossement": "implantation différente admise contre la façade aveugle d'un bâtiment existant",
+    "saillies": "débords de toit, contreforts, murets non clos admis dans la bande de 2 m",
+    "piscines": "piscines, spas et jacuzzis exclus de la règle",
+    "exceptions": "Implantation différente « acceptée ou imposée » : architecture, arbres, extension de l'existant, intérêt général, réseaux",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "secteur_UAc": "façade à 10 m au moins de la façade Est de la villa « La Chaumière »",
+    "pages": [
+      21,
+      22,
+      23
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Distance au moins égale au quart de la somme des hauteurs, minimum 2 m. Non applicable aux volumes reconstruits sans aggravation. Piscines, spas et jacuzzis exclus",
+    "min_m": 2,
+    "page": 23
+  },
+  "aspect_general": {
+    "texte": "Refus possible si atteinte au caractère des lieux, sites, paysages et perspectives monumentales. Règles distinctes pour constructions traditionnelles (avant le milieu du XXe siècle), constructions patrimoniales repérées par liseré (types chalet, néo-basque, villa en pierre, immeuble urbain), constructions récentes homogènes et constructions neuves. Démolition des constructions à liseré refusable. Extension : aspect relationnel avec l'existant. Architecture contemporaine et durable acceptée si bonne insertion. Façades sur espace public dans un plan vertical du sol à l'égout",
+    "interdits": "matériaux à enduire laissés nus, grandes surfaces métalliques brillantes, murs-miroirs ; bac acier interdit en couverture et bardage sur les constructions traditionnelles",
+    "pages": [
+      25,
+      26,
+      30,
+      31
+    ]
+  },
+  "toiture": {
+    "pente_max_pct": 40,
+    "regle": "Toitures à deux pentes non brisées : 40 % au plus. Pentes différentes possibles pour raisons architecturales sans créer plus de surface habitable",
+    "interdits": "couvertures bitumineuses, fibrociment, polyester ondulé, tôle ondulée, bac acier (bac acier admis pour support photovoltaïque ou bâtiments commerciaux, industriels, entrepôts)",
+    "lucarnes": "plus hautes que larges, baies plus étroites que les fenêtres, dans l'axe d'une fenêtre du niveau inférieur ; chien-couché, chien assis, à guitare, joues galbées, trapèze interdits",
+    "chassis_patrimoine": "constructions patrimoniales : châssis de toit limités en nombre, 0,85 m x 1,10 m au plus ; pente, forme et matériau d'origine conservés",
+    "solaire": "au sol, en toiture ou en terrasse ; en pente : même pente, saillie de 10 cm au plus, en partie haute près du faîtage ; en terrasse : 0,50 m au plus au-dessus de l'acrotère ; interdit sur toitures des immeubles de 1re catégorie ZPPAUP ; limité au tiers du pan en 2e catégorie",
+    "equipements": "paraboles, climatiseurs, extracteurs interdits en façade, balcon, appui de fenêtre ; refusables en toiture ; éoliennes de toiture refusables",
+    "pages": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "facades": {
+    "regle": "Constructions traditionnelles : techniques anciennes ou matériaux de substitution ; pierre de taille ni enduite ni peinte ; moellon enduit ; néo-basque : remplissage enduit blanc ou chaulé, pan de bois restauré, charpentes apparentes peintes. Constructions récentes homogènes : composition des façades respectée, occultation de balcons ou loggias interdite si elle altère la composition",
+    "fermeture_balcons": "vitrage des garde-corps de balcons et loggias interdit s'il s'oppose à la composition d'origine",
+    "pages": [
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "ouvertures": {
+    "volets_roulants": "interdits avec coffre extérieur ; admis avec coffre à l'intérieur du bâti",
+    "patrimoine": "ordonnancement des baies respecté (plus hautes que larges, alignées) ; agrandissement excessif d'ouvertures interdictible sur bâti à liseré",
+    "pages": [
+      26,
+      27,
+      29,
+      31
+    ]
+  },
+  "annexes": {
+    "regle": "Pas de règle chiffrée générale propre aux annexes. Les annexes sont des constructions neuves au sens de l'article 11",
+    "parcs_proteges": "abris de jardin ou de piscine de 9 m² d'emprise au plus ; garages et locaux techniques de 3,50 m de haut et 25 m² d'emprise au plus",
+    "limite_separative": "en limite si 3 m de haut au plus (4 m en pignon)",
+    "pages": [
+      19,
+      22,
+      30
+    ]
+  },
+  "piscines": {
+    "regle": "Piscines, spas et jacuzzis exclus des règles des articles 6, 7 et 8. Piscines non couvertes hors emprise au sol. Dans les parcs protégés : piscines non couvertes admises sans emprise, abri de piscine de 9 m² au plus",
+    "pages": [
+      9,
+      19,
+      21,
+      23
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "limites_separatives": "2,00 m au plus",
+    "sur_rue": "2 m au plus : murs pleins, haies éventuellement doublant grille ou grillage, murs bahuts surmontés de grille ou claire-voie. Dans les rues ou lotissements à murs bahuts : mur bahut de 1,00 m au plus, surmonté éventuellement d'une grille ; mur bahut imposable",
+    "interdits": "grillage non doublé d'une haie, panneaux béton, plastique (polycarbonate) ou clins de bois ; occultation des clôtures ajourées existantes (toiles, canisses, verre dépoli, maçonnerie)",
+    "depassement": "hauteur supérieure acceptable pour raisons techniques ou esthétiques (mur de soutènement, continuité avec clôture plus haute)",
+    "declaration": "clôtures soumises à déclaration préalable",
+    "pages": [
+      11,
+      17,
+      30,
+      31
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage d'espace vert ou de pleine terre imposé. Espaces libres en continuité de l'espace public traités en harmonie (pierre calcaire, porphyre ou granit recommandés). Conservation des arbres de haute tige et plantation de grands sujets imposables. Alignements d'arbres du plan conservés et complétés. Zonage pluvial à respecter. EBC : L.130",
+    "cbs": "le coefficient de biotope est défini aux dispositions générales (p.15) mais aucune valeur n'est fixée pour la zone UA",
+    "pages": [
+      15,
+      33,
+      34
+    ]
+  },
+  "stationnement": {
+    "logement_collectif": "1 place pour 60 m² de surface de plancher, minimum 1 place par logement, plus 1 m² par logement pour les deux-roues",
+    "maison_individuelle": "2 places par logement sur la parcelle",
+    "logement_social": "1 place par logement locatif aidé",
+    "hotels": "1 place pour 2 chambres",
+    "commerces": "1 place pour 60 m², minimum 1 par commerce",
+    "bureaux": "1 place pour 30 m², minimum 1 par activité",
+    "entrepots_artisanat": "1 place pour 100 m²",
+    "transformation_hotels": "1 place pour 120 m² réaménagés, minimum 1 place pour 2 logements",
+    "existant": "changement d'affectation, extension, reconstruction après sinistre : places pour les seuls besoins nouveaux",
+    "secteur_UAs": "places exigées seulement au-delà de 600 m² de surface de plancher ou 8 logements : 1 place pour 60 m², minimum 1 par logement",
+    "dimensions": "5 m x 2,30 m, dégagement 6 m (dispositions générales)",
+    "pages": [
+      12,
+      32,
+      33
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire, réseau séparatif en attente si besoin",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération annexé au PLU",
+    "reseaux_cables": "enterrés ou dissimulés en façade",
+    "pages": [
+      14,
+      20
+    ]
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 34
+  },
+  "vigilance": [
+    "Une maison ou une extension d'habitation est possible en UA (zone mixte d'habitat dense), mais en ordre continu dans la bande de 16 m et avec 2 places de stationnement par logement individuel (p.21, 33)",
+    "Hauteur fixée au plan de zonage au 1/2000e par niveaux R à 6 : à lire parcelle par parcelle ; par défaut R+1+C (p.23-24)",
+    "Lignes d'implantation, liserés à denticules (bâti protégé), parcs protégés à petits ronds, linéaires commerciaux et alignements d'arbres : tous portés au règlement graphique, non lu",
+    "Site patrimonial remarquable (AVAP/ZPPAUP) : avis de l'architecte des Bâtiments de France ; en cas de divergence de hauteur, la servitude la plus récente s'applique (p.24, 32)",
+    "Exceptions d'implantation « acceptées ou imposées » : faculté du service instructeur (p.21, 22)",
+    "Mixité sociale : seuils dès 4 logements ou 400 m² ; les pourcentages du tableau de la p.18 semblent incohérents entre le minimum global et le détail (30 % global mais 40 % + 10 % en détail pour 13 à 50 logements)",
+    "Espaces proches du rivage (loi Littoral) : majoration de hauteur de 35 % encadrée (p.24)",
+    "Périmètres archéologiques et zones de bruit des infrastructures au plan de zonage (p.6, 7)",
+    "Page 13 (schéma des règles de hauteur) non lisible en texte",
+    "Le règlement se réfère à l'ancienne codification (avant 2016) et mentionne encore la ZPPAUP (p.3)"
+  ]
+}

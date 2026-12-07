@@ -1,0 +1,192 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UL (p.146-163). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteur 3b, Chantaco), règlement graphique (localisation des 11 sites, marges A63, cours d'eau), projet de PPRi.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UL",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Ensembles bâtis non en continuité avec l'agglomération ou un village au sens de la loi Littoral (L.121-8), trop peu denses pour une extension de l'urbanisation : aucune construction principale nouvelle, seulement l'extension de l'existant. Quartier patrimonial de Chantaco (golf, colline, Fagosse, bords de Nivelle, AVAP-SPR secteur 3b) et 10 autres sites : Uhartea, Mendi Eder, avenue Claude Farrère (Erromardie) en espaces proches du rivage, chemin de Precha, Irazabal, Anterenea, abords du château de Fagosse, lotissement Basabeltz, Merinorenborda et Beherekoborda (RD 918). En partie dans le périmètre du projet de PPRi",
+    "page": 146
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière ; habitation, commerce et activités de service, équipements (sauf cas autorisés ci-dessous) ; autres activités des secteurs secondaire ou tertiaire ; camping, caravanage, PRL et HLL ; constructions légères sans fondation ; dépôts de véhicules et de toute nature ; carrières. Nouvelles constructions, y compris annexes isolées du bâti existant, interdites",
+    "pages": [
+      147,
+      149
+    ]
+  },
+  "autorises_sous_conditions": {
+    "habitation_existante": {
+      "texte": "Seulement aménagement, réfection et extension des habitations existantes à l'approbation du PLU, surface de plancher créée en une ou plusieurs fois limitée à 25 % de celle constatée à cette date, par bâtiment",
+      "page": 147
+    },
+    "commerce_services_existants": {
+      "texte": "Même règle (25 % de surface de plancher par bâtiment) pour les commerces et activités de service existants",
+      "page": 147
+    },
+    "icpe_existantes": {
+      "texte": "Aménagement, réfection, démolition-reconstruction et extension des ICPE existantes, rendues compatibles",
+      "page": 147
+    },
+    "affouillements": {
+      "texte": "Admis s'ils sont nécessaires aux travaux admis",
+      "page": 147
+    },
+    "avap_spr": {
+      "texte": "Secteur indicé 3b : cahier de règles de l'AVAP-SPR",
+      "page": 147
+    },
+    "equipements": {
+      "texte": "Équipements techniques (sécurité, eau, énergie, mobilités, ordures) admis ; équipements recevant du public exclus",
+      "pages": [
+        147,
+        148
+      ]
+    },
+    "risque_inondation": {
+      "texte": "Règles d'anticipation du projet de PPRi dans son périmètre (renvoi à l'article 11 des dispositions générales, en réalité article 12)",
+      "page": 148
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés aux secours ; prescriptions selon le trafic (règle commune aux zones U)",
+    "pages": [
+      161,
+      162
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Pas de coefficient : l'article ne contient que la clause de préservation des éléments protégés de l'AVAP-SPR. La limite effective est l'extension de 25 % de la surface de plancher",
+    "page": 153
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "2 niveaux maximum (R+1)",
+    "niveaux_max": 2,
+    "hauteur_relative_voie": "H ≤ D (alignement opposé), depuis le sol naturel",
+    "hauteur_relative_limites": "H ≤ D + 3 m ; +1 m pour pignon sur limite",
+    "mesure": "Niveau = plancher avec plus de 1,80 m sous dalle ou toiture ; plancher bas à plus de 1 m au-dessus du sol naturel ou fini compté comme deuxième niveau",
+    "exceptions": "Réhabilitation conservant la volumétrie (AVAP) ; un niveau supplémentaire « peut être autorisé » pour sujétions topographiques ; équipements techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      153,
+      154,
+      155
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait : 5 m depuis la limite d'emprise si plateforme de plus de 10 m ; 10 m depuis l'axe si moins de 10 m ; A63 (hors marges graphiques) : 60 m de l'axe pour l'habitation, 40 m pour les autres destinations",
+    "min_m": 5,
+    "exceptions": "Autre implantation « admise ou imposée » : extension dans le prolongement des murs existants, harmonie, éléments protégés, contraintes techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      151,
+      152
+    ]
+  },
+  "limites_separatives": {
+    "regle": "D ≥ H - 3 m ; sur la limite ou à 2 m au moins ; bande inconstructible de 6 m de part et d'autre des cours d'eau répertoriés",
+    "min_m": 2,
+    "piscines": "aucune distance imposée",
+    "pages": [
+      152,
+      153
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Seule la clause AVAP-SPR figure à l'article ; pas de distance chiffrée",
+    "page": 153
+  },
+  "aspect_general": {
+    "texte": "Cahier AVAP-SPR (3b) prévalant ; intégration ; architecture contemporaine admise après examen, ABF juge in fine dans l'AVAP",
+    "page": 156
+  },
+  "toiture": {
+    "types": "Deux pans ou deux pans et croupes ; toits plats en architecture contemporaine",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "couverture": "tuiles canal ou similaire",
+    "interdits": "combles cylindriques et sheds",
+    "lucarnes": "composition d'ensemble",
+    "page": 157
+  },
+  "facades": {
+    "regle": "Unité d'aspect, matériaux nobles, pignons soignés",
+    "interdits": "matériaux à enduire nus, imitations, soubassements de plus de 0,40 m en matériau différent, climatiseurs en saillie",
+    "menuiseries": "rouge basque, vert foncé, marron, bleu luzien ou gris clair",
+    "pages": [
+      156,
+      157
+    ]
+  },
+  "ouvertures": {
+    "regle": "Percements respectant le caractère des constructions traditionnelles",
+    "page": 156
+  },
+  "annexes": {
+    "regle": "Annexes isolées du bâti existant interdites ; seules les extensions accolées sont possibles",
+    "piscines": "aucune distance aux limites ; le texte ne dit pas si une piscine non bâtie est une annexe isolée interdite",
+    "pages": [
+      147,
+      152
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "chantaco_UL_3b": "Murs seulement en bordure de voie, 1 m au plus, surmontés d'une claire-voie jusqu'à 1,50 m ou accompagnés d'une haie mélangée, sans occultation. En limites séparatives : murs exclus ; grillage sur piquets bois ou métal noir ou vert foncé, doublé de haies mélangées ; haies mono-spécifiques (thuyas, troène) interdites ; hauteur des clôtures végétales non réglementée",
+    "reste_zone": "Sur voie : mur bahut de 1 m surmonté de claire-voie, ou treillage doublé de haie, ou claire-voie, 1,50 m au plus. En limite : murs de 1,50 m au plus",
+    "page": 158
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "texte": "Espaces libres d'au moins 30 % de l'unité foncière, en pleine terre (revêtement perméable, aucune construction dessus ni dessous sur 10 m). Arbres et EVP protégés",
+    "pages": [
+      158,
+      159
+    ]
+  },
+  "stationnement": {
+    "logement": null,
+    "texte": "Aucune norme chiffrée : stationnement assuré hors des voies publiques, sur le terrain même. Vélos non réglementés",
+    "pages": [
+      159,
+      160
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire (à vérifier pour les sites hors réseau)",
+    "eaux_pluviales": "gestion à la parcelle ; zonage pluvial communautaire",
+    "pages": [
+      7,
+      162,
+      163
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral (L.121-8) : aucune construction principale nouvelle ; maison neuve impossible. Extension d'habitation possible : +25 % de la surface de plancher existante à l'approbation du PLU, par bâtiment, en une ou plusieurs fois (p.146, 147)",
+    "Annexes isolées (garage, abri, pool house) interdites ; statut de la piscine non tranché (p.147)",
+    "Date de référence des 25 % : « date d'approbation du présent PLU », à distinguer de la date de la modification n°1 utilisée pour les SDU des autres zones (p.147)",
+    "Tableau de mixité sociale reproduit alors que la création de logements est interdite (p.150)",
+    "Chantaco : AVAP-SPR secteur 3b, clôtures très encadrées (p.158)",
+    "Projet de PPRi sur une partie de la zone ; renvoi à l'article 11 au lieu de 12 des dispositions générales (p.148)",
+    "Espaces proches du rivage pour Uhartea, Mendi Eder, avenue Claude Farrère (p.146)"
+  ]
+}

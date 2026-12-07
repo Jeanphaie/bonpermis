@@ -1,0 +1,313 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UC (p.42-62). Pas de lexique dans ce règlement. Non lu : plan de masse Caravosse Bosquet du secteur UCk (p.62, image), carte du village de Larrigade (p.42, image), croquis des hauteurs (p.236, image), règlement graphique (espaces proches du rivage, SDU, agglomérations et villages au sens de la loi Littoral), PEB des aérodromes, atlas incendie.",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers résidentiels récents à dominante pavillonnaire (périphérie est du bourg, arrière de Biscarrosse-Plage, Navarrosse, rives du lac de Cazaux et de Sanguinet). Secteurs : UCa (village aéronautique des lacs, village économique loi Littoral), UCg (village de Larrigade sous pinède), UCh (sites hôteliers : Latécoère, En Chon, golf, hôtels Saint Hubert, Transaquitain, La Forestière, Les Vagues), UCk (anciens campings Le Bosquet et Caravosse, plan de masse), UCl (lotissements sous pinède : arrière de la Plage, La Broustasse, Larrigade, Hautes Rives), UCr (urbanisation ancienne de résidences secondaires : Navarrosse, La Broustasse, Larrigade, Ispe)",
+    "page": 42
+  },
+  "secteurs_loi_littoral": {
+    "texte": "UCg, UCl (Les Hauts d'Ipse), UCh (club-house) et UCr (La Montagne) forment le village à extension encadrée de Larrigade. UCg, UCr et UCl en partie en espaces proches du rivage (tracé au plan de zonage). UC et secteurs UCh, UCk, UCl, UCr hors agglomération ou village : en partie Secteurs Déjà Urbanisés (SDU) du SCoT du Born",
+    "page": 42
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, entrepôt, et commerce de plus de 50 m² de vente en UC et UCh ; hébergement hôtelier, bureaux, commerce et artisanat en UCa, UCk et UCr ; bureaux, commerce et artisanat en UCl ; dans les parties de UC, UCh, UCk, UCl, UCr identifiées comme SDU par le SCoT du Born, toute destination autre que l'amélioration de l'offre de logement et les services publics ; en UCh, UCl et UCr hors agglomération, village ou SDU au sens de la loi Littoral : constructions nouvelles et démolitions-reconstructions (sauf reconstruction à l'identique) ; camping, caravanes, HLL, résidences mobiles ; dépôts de déchets ; commerces mobiles ; carrières",
+    "page": 43
+  },
+  "autorises_sous_conditions": {
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique (L.111-15) sous réserve de l'article 11",
+      "page": 44
+    },
+    "commerce": {
+      "texte": "En UC et UCh : commerce de 50 m² de surface de vente au plus",
+      "page": 44
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions et parkings souterrains ; en UCg, affouillements limités à 2 m et exhaussements à 1 m",
+      "pages": [
+        44,
+        45
+      ]
+    },
+    "lotissements": {
+      "texte": "Règles appréciées lot par lot (R.151-21)",
+      "page": 44
+    },
+    "UCa": {
+      "texte": "Habitation admise si chaque habitation a un garage pour aéronef",
+      "page": 44
+    },
+    "UCh": {
+      "texte": "Uniquement hébergement hôtelier et constructions liées (maintenance, gardiennage, parkings ouverts au public, loisirs, piscines), avec aménagement cohérent",
+      "page": 44
+    },
+    "UCk": {
+      "texte": "Uniquement habitation, conforme au plan de masse annexé",
+      "page": 44
+    },
+    "UCg": {
+      "texte": "Uniquement habitation, et hébergement hôtelier sur unité foncière de plus de 4 000 m²",
+      "page": 44
+    },
+    "extension_EPR_hors_agglo": {
+      "texte": "En UCh, UCl et UCr en espaces proches du rivage et hors agglomération, village ou SDU : extension des bâtiments existants limitée à 50 % de l'emprise au sol existante si celle-ci est de 80 m² ou moins, 30 % de 80 à 150 m², 25 % au-delà de 150 m²",
+      "page": 44
+    },
+    "incendie_foret": {
+      "texte": "En aléa fort ou interface 1 : bande inconstructible de 12 m minimum (6 m avec voie périphérique), accès au massif tous les 500 m",
+      "page": 45
+    },
+    "bruit_aerodromes": {
+      "texte": "Respect du plan d'exposition au bruit des aérodromes",
+      "page": 45
+    },
+    "mixite_sociale": {
+      "texte": "En UC : plus de 9 logements et/ou au moins 500 m² de surface de plancher : 25 % de logements sociaux",
+      "page": 45
+    },
+    "artisanat": {
+      "texte": "En UC hors SDU : activités artisanales compatibles avec le voisinage",
+      "page": 45
+    },
+    "plancher_surleve": {
+      "texte": "En UC : constructions nouvelles avec plancher à +30 cm au moins au-dessus du terrain naturel (débordements pluviaux, remontées de nappe) ; non applicable aux annexes (garage, abri de jardin)",
+      "page": 45
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, largeur de 3,5 m au moins ; en principe un accès par unité foncière",
+    "portail": "portail en retrait de 5 m de l'alignement",
+    "interdits": "nouvel accès sur les RD 146, 305 et 652 hors zones agglomérées ; nouvelles bandes d'accès ; accès ou places juxtaposés depuis la voie",
+    "voirie": "moins de 5 logements : 3,50 m d'emprise (5 m au-delà de 50 m) ; 5 à 10 : 5 m d'emprise ; 11 à 20 : chaussée de 5 m ; plus de 20 : chaussée de 5,50 m",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "emprise": {
+    "max_pct": 30,
+    "regle": "UC : 30 % de l'unité foncière. UCa : 20 %. UCg : 25 %. UCk : 40 %. UCl et UCr : 30 % (hors espace proche du rivage) ; en espace proche du rivage, 25 % dans une agglomération, village ou SDU, et hors agglomération 50 % pour une emprise de 80 m² ou moins, 30 % de 80 à 150 m², 25 % au-delà. UCh : 60 % hors espace proche du rivage ; en espace proche du rivage hors agglomération mêmes paliers 50/30/25 %",
+    "definition": "Projection verticale, débords inclus ; exclus : débords jusqu'à 1 m, sous-sols, piscines",
+    "a_verifier": "tableau UCl/UCr/UCh mal extrait : la case « UCh, dans une agglomération, en espace proche du rivage » paraît vide ; les paliers 50/30/25 % semblent s'appliquer à l'emprise de la construction et non à la parcelle, lecture à confirmer sur le PDF",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "hauteur": {
+    "UC": {
+      "sabliere_acrotere_max_m": 6,
+      "faitage_max_m": 9
+    },
+    "UCa": {
+      "faitage_max_m": 8
+    },
+    "UCg": {
+      "sabliere_acrotere_max_m": 7
+    },
+    "UCh": {
+      "sabliere_acrotere_max_m": 10,
+      "faitage_max_m": 13
+    },
+    "UCl": {
+      "sabliere_acrotere_max_m": 6,
+      "faitage_max_m": 10
+    },
+    "UCk_UCr": {
+      "egout_acrotere_max_m": 3.5,
+      "faitage_max_m": 5.5,
+      "toit_terrasse": "3,50 m à l'acrotère"
+    },
+    "annexes_max_m": 4,
+    "lucarnes": "largeur au plus le quart du linéaire de façade, sommet à 0,50 m au moins sous le faîtage",
+    "mesure": "depuis le terrain naturel avant travaux ; sablière = intersection arase du mur et sous-face de l'avant-toit ; acrotère augmentable de 1 m pour garde-corps",
+    "exceptions": "existant plus haut (sans dépasser la hauteur initiale), réhabilitation de toits terrasses, éléments techniques, ouvrages de 20 m² au plus",
+    "a_verifier": "UCa : seul le faîtage (8 m) est fixé, la sablière de 6 m de la zone UC s'applique a priori. UCg : seule la sablière (7 m) est fixée, pas de faîtage",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sauf indication graphique : 5 m au moins de l'alignement des voies et emprises publiques",
+    "min_m": 5,
+    "routes_departementales": "hors zones agglomérées : 25 m de l'axe de la RD 305 et 35 m de l'axe des RD 146 et 652 ; clôtures à 5,50 m de l'axe plus les dépendances de la route",
+    "UCk": "dans les polygones d'implantation du plan de masse",
+    "piscines": "3 m minimum de l'alignement",
+    "mesure": "au nu du mur de façade (balcons, avant-toits, emmarchements, acrotères non compris)",
+    "exceptions": "reconstruction à l'identique, ouvrages techniques de 20 m² au plus, extension dans le prolongement de l'existant, équipements publics",
+    "nature_exception": "Extensions « pourront être autorisées » : faculté du service instructeur",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "limites_separatives": {
+    "UC": "Soit sur une seule limite latérale avec, dans la bande de 0 à 3,5 m, 4,50 m au faîtage et 3 m à la sablière, et en retrait de l'autre ; soit en retrait des deux : d ≥ H (différence d'altitude), avec 3 m minimum si hauteur à la sablière ou à l'acrotère de 3 m ou moins, 4 m minimum au-delà",
+    "fond_de_parcelle": "UC hors UCa et UCk : façade avec baies à 4 m au moins ; sans baie, en limite possible avec 3 m de haut en tout point dans la bande de 0 à 3,5 m",
+    "UCa_UCl_UCg": "recul de toutes les limites : d ≥ H/2 avec 4 m minimum",
+    "UCg_golf": "limite mitoyenne d'un parcours de golf : bande non aedificandi de 10 m, coupe d'arbres interdite",
+    "UCk": "polygones du plan de masse, fusion possible en cas de regroupement de lots",
+    "piscines": "3 m minimum des limites latérales et de fond",
+    "mesure": "avant-toits jusqu'à 70 cm, emmarchements, acrotères non compris",
+    "exceptions": "ouvrages techniques de 20 m² au plus, extension dans le prolongement (« pourront être autorisées »)",
+    "a_verifier": "en UC le retrait latéral est d ≥ H (et non H/2) ; UCr et UCh n'ont pas de règle propre, la règle UC s'applique a priori",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "3 m au moins entre constructions non contiguës ; UCg : 8 m ; piscines non réglementées",
+    "page": 50
+  },
+  "aspect_general": {
+    "texte": "Intégration harmonieuse, architecture traditionnelle locale, contemporaine ou environnementale possible (L.111-16). Façades parallèles à la voie",
+    "UCk": "volumétrie simple, pentes de 35 à 45 %, débord de 0,50 m, tuiles de Marseille ou canal, façades en bardage aspect bois (vernis et lasures autorisés)",
+    "interdits": "pastiches de styles extérieurs à la région",
+    "pages": [
+      53,
+      54,
+      55,
+      56
+    ]
+  },
+  "toiture": {
+    "types": "deux pentes minimum ; toitures contemporaines ou environnementales possibles si intégrées",
+    "pente_pct": "35 % à 45 %",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles plates de Marseille ou canal terre cuite à fort galbe, teinte unie naturelle claire ; tuiles béton, méridionales et romanes interdites ; tuiles panachées autorisées en UCg",
+    "solaire": "admis s'il est intégré à l'architecture",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées », pentes inférieures pour traitements ponctuels",
+    "page": 55
+  },
+  "facades": {
+    "enduits": "teinte claire dominante, lissé, taloché ou projeté fin",
+    "menuiseries": "peintes, laquées ou pré-teintées ; vernis et lasures ton bois interdits sauf UCk ; deux couleurs au plus",
+    "equipements": "climatiseurs et paraboles non visibles du domaine public",
+    "pages": [
+      54,
+      55,
+      56
+    ]
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales (hauteur ≥ 1,4 fois la largeur), baies vitrées permises ; menuiseries en fond de tableau ; lucarnes limitées au quart du linéaire de façade",
+    "pages": [
+      52,
+      55
+    ]
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m ou toiture terrasse contemporaine",
+    "facades": "comme la construction principale, ou bardage ou clins bois naturel",
+    "hauteur_max_m": 4,
+    "implantation": "en limite latérale : 3 m à la sablière et 4,50 m au faîtage dans la bande de 0 à 3,5 m ; en fond de parcelle sans baie : 3 m en tout point",
+    "plancher_surleve": "non exigé pour les annexes",
+    "piscines": "hors emprise au sol ; 3 m minimum de l'alignement et des limites",
+    "pages": [
+      45,
+      49,
+      52,
+      56
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "UC_bourg": {
+      "sur_voie_max_m": 1.6,
+      "sur_voie": "mur enduit de 1 m au plus surmonté d'un claire-voie, 1,60 m au total ; haie vive doublée ou non de grillage ou ganivelle, 1,60 m ; planches de bois verticales, 1,60 m ; le long de la RD 652 en traversée de bourg (giratoires de l'hydravion et des Ragueys), mur enduit plein de 1,60 m planté de grimpantes",
+      "limites_max_m": 1.8,
+      "limites": "grillage ou treillage métallique ou planches de bois verticales, 1,80 m ; construction en limite latérale : mur maçonné enduit de 1,80 m sur 7 m au plus depuis la façade arrière"
+    },
+    "UCh_UCk_UCl_UCr": {
+      "sur_voie_max_m": 1.4,
+      "sur_voie": "mur enduit de 0,60 m au plus surmonté d'un claire-voie, 1,40 m au total ; haie, planches de bois ou ganivelle, 1,40 m ; barrière paddock de 0,90 m ; soutènement berlinoise bois de 1 m surmonté seulement d'une haie",
+      "limites_max_m": 1.8
+    },
+    "UCa_UCg": {
+      "sur_voie_max_m": 1.4,
+      "sur_voie": "haie vive doublée ou non, planches de bois, ganivelle, 1,40 m ; berlinoise bois de 1 m ; aucun mur",
+      "limites": "grillage ou treillage métallique seulement, 1,80 m"
+    },
+    "interdits": "brande, ossature béton brut préfabriquée, bois tressés",
+    "proteges": "murs et portails d'origine protégés conservés à l'identique",
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "UC_UCa_UCl": "pleine terre selon la parcelle : 30 % jusqu'à 700 m², 40 % de 700 à 1 500 m², 45 % de 1 500 à 2 100 m², 50 % au-delà",
+    "UCg": "50 % de pleine terre en essences locales ; couvert boisé jamais inférieur à la moitié du terrain",
+    "UCh_UCr_UCk": "30 %",
+    "UCl": "coupe d'arbres interdite hors emprise des constructions, couvert boisé de 50 % au moins",
+    "UCk": "arbres du plan de masse à respecter",
+    "arbres": "1 arbre de haute tige (10/12) pour 50 m² de pleine terre ; arbres supprimés compensés en 16/18",
+    "stationnement": "1 arbre pour 4 places ; stationnement interdit dans la marge de recul de 5 m sauf au droit de l'accès au garage",
+    "old": "débroussaillement obligatoire de toute la parcelle en zone urbaine",
+    "pages": [
+      59,
+      60,
+      61
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places minimum par logement ; UCg : 4 places pour une maison de plus de 300 m² de surface de plancher",
+    "collectif": "1 / 1,5 / 2 places selon la surface (40 m², 75 m²)",
+    "bureaux": "1 place par 15 m² jusqu'à 100 m², puis 1 par 30 m²",
+    "commerce_artisanat": "2 places jusqu'à 70 m², puis 1 par 25 m²",
+    "hotel": "0,5 place par chambre",
+    "velos": "collectif : 1 place de 1,50 m² par logement",
+    "dimensions": "12,50 m² (individuel), 25 m² (autres), largeur 2,50 m",
+    "logement_social": "1 place par logement",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire ; à défaut, dispositif agréé conforme au schéma directeur, raccordable ultérieurement",
+    "eaux_pluviales": "résorption sur la parcelle en priorité, 3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe des crastes",
+    "UCg": "arrosage raccordé au réseau d'eau brute",
+    "electricite_telecom": "branchements souterrains",
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : le droit à construire dépend de la position de la parcelle (agglomération, village, SDU, hors agglomération, espaces proches du rivage). Ces limites sont sur le plan de zonage et la carte p.42 (image non lue). Hors agglomération, village ou SDU, en UCh, UCl et UCr, aucune construction nouvelle : seulement extension limitée de l'existant (p.43, 44)",
+    "Maison individuelle : possible en UC, UCa (avec garage pour aéronef), UCg, UCk (plan de masse), UCl et UCr dans les parties d'agglomération ou de village ; dans les SDU, seules les constructions améliorant l'offre de logement (p.43). Extension d'habitation possible partout, plafonnée en espace proche du rivage hors agglomération",
+    "Article 2.11 (p.44) : la liste des conditions d'extension s'arrête après les pourcentages d'emprise, la suite semble manquer dans le texte",
+    "Tableau d'emprise UCl, UCr, UCh (p.51) : extraction en colonnes difficile, valeurs à confirmer sur le PDF",
+    "Plan de masse Caravosse Bosquet (UCk) : image non lue (p.62)",
+    "Risque incendie de forêt (pinèdes) : bande de 12 m (6 m avec voie périphérique) en aléa fort ou interface 1 (p.45) ; débroussaillement de toute la parcelle (p.61)",
+    "Plancher à +30 cm au-dessus du terrain naturel exigé en UC (remontées de nappe) (p.45)",
+    "Plan d'exposition au bruit des aérodromes de Biscarrosse-Parentis et Cazaux (p.45)",
+    "Bande de 10 m non aedificandi le long du golf en UCg (p.50) et bande de 5 m le long des crastes (p.48)",
+    "Numérotation doublée des alinéas 13.14 et 13.15 (p.60-61) et 11.3.10 (p.54) : sans effet sur le fond"
+  ]
+}

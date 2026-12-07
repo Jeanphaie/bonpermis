@@ -1,0 +1,253 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone UC lue en entier (p.183-203), par comparaison ligne à ligne avec UB puis vérification des règles chiffrées. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine bâtie de manière discontinue, de densité moyenne, essentiellement habitat avec équipements et animation. Secteurs : UCa (quartier Saint-Bernard, emprise au sol) et UCe (entrées de ville, continuité urbaine, implantation et hauteurs)",
+    "page": 183
+  },
+  "secteurs": [
+    "UCa",
+    "UCe"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Liste identique à UB : industrie, artisanat et commerce classés soumis à autorisation, entrepôts classés et non admis à UC 2, agricole, habitations légères de loisirs, camping, caravanes isolées, carrières, reconstruction hors article 2",
+    "pages": [
+      183,
+      184
+    ]
+  },
+  "autorises_sous_conditions": {
+    "entrepots": {
+      "texte": "Liés à une occupation admise (rayon identique à UB) et d'une emprise inférieure à 300 m²",
+      "page": 184
+    },
+    "reconstruction": {
+      "texte": "Après sinistre de moins de 10 ans, dispensée des articles UC 3 à UC 14",
+      "page": 184
+    },
+    "autres": {
+      "texte": "Artisanat, relais sur bâtiment, affouillements liés à une opération, éléments protégés L.151-19 : comme UB",
+      "page": 184
+    }
+  },
+  "acces": {
+    "regle": "Comme UB",
+    "interdits": "aucun nouvel accès direct sur la RN 10 ni, en agglomération, sur la RN 117 sauf accord du gestionnaire",
+    "voirie_nouvelle": "plus de 50 m et plus de 20 logements ou lots : emprise 11,50 m, chaussée 5,5 m, trottoirs 3 m ; autres : comme UB",
+    "pages": [
+      185,
+      186
+    ]
+  },
+  "terrain_minimum": {
+    "texte": "Non réglementé",
+    "page": 188
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "Coefficient d'emprise de 0,4 (0,3 pour les unités foncières de 1 500 m² ou plus et en UCa). Hors UCa, porté à 0,45 (0,35 au-delà de 1 500 m²) pour du stationnement semi-enterré. UCe : non réglementé",
+    "depassement_existant": "+ 20 m² sur l'emprise existante (extension, annexes d'habitation)",
+    "pages": [
+      191
+    ]
+  },
+  "hauteur": {
+    "principe": "hauteur de façade et hauteur de toiture appliquées simultanément (pas de gabarit sur voie en UC)",
+    "facade_max_m": {
+      "UC": 8.6,
+      "UC_mise_hors_d_eau": 10,
+      "UCe": 10.4
+    },
+    "facade_note": "8,60 m, ou 10 m pour mise hors d'eau du plancher bas (zone inondable) ; pignon : façade latérale",
+    "majoration": "+1,50 m au plus pour hauteurs sous plafond de plus de 2,50 m ou rez-de-chaussée non résidentiel de plus de 3 m",
+    "toiture": "gabarit 45° ; toiture au plus 4 m au-dessus de la façade autorisée au faîtage, 3 m à l'acrotère de l'attique",
+    "mesure": "sol naturel avant travaux ; pente de plus de 10 % : axe d'une section de 20 m ; jusqu'à la sous-face de toiture ou l'acrotère ; attique : sol fini de la terrasse",
+    "autres": "extension d'un existant plus haut ; équipements + 5 m ; + 2 m de continuité ; + 1 m acrotères",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      192,
+      193
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 10 m : UCe, constructions neuves à l'alignement (ou limite substituée, alignement obligatoire) ou à la marge de recul, redents admis si parcellaire biais ; reste de la zone : retrait d'au moins 5 m de l'alignement ou marge de recul. Voie de 10 m ou moins : au moins 10 m de l'axe ou marge de recul",
+    "min_m": 5,
+    "piscines": "3 m minimum le long des voies privées de moins de 10 lots avec haie, ou d'une des deux voies sur terrain d'angle",
+    "exceptions": "extension dans la bande sans réduire le retrait, rampes, équipements, déchets ; retrait supplémentaire de 10 m au plus imposable ; servitude de 50 m autour de la maison d'arrêt ; façades de plus de 70 m",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      188,
+      189
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UC (hors UCe) : 2 m au moins ou sur une limite, et D au moins H - 3 ; UCe : sur au moins une limite latérale, 2 m minimum du fond, D au moins H - 3 en retrait",
+    "min_m": 2,
+    "surelevation": "hors UCe : surélévation d'une habitation existante d'un étage courant, 6,5 m de façade au plus côté limite, sans dépasser l'emprise existante",
+    "piscines": "1 m des limites",
+    "annexes": "3 m de haut au plus en limite",
+    "autres": "équipements en limite, adossement, servitude de la maison d'arrêt, patrimoine, continuité obligatoire",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      189,
+      190
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Angle de 60° au-dessus de l'horizontale devant les baies des pièces principales",
+    "min_m": null,
+    "page": 190
+  },
+  "aspect_general": {
+    "texte": "Comme UB (sobriété, identité, topographie) ; plaquages proscrits sauf projet cohérent sur tout l'édifice ; extensions harmonisées (ouvertures, pentes, matériaux)",
+    "pages": [
+      193,
+      194
+    ]
+  },
+  "toiture": {
+    "pente": "harmonie ; pentes traditionnelles 35 à 45 % citées, autres pentes admises ou imposées",
+    "pente_pct": [
+      35,
+      45
+    ],
+    "ouvertures_de_toit": "40 % au plus de la longueur du pan (texte identique à UB)",
+    "terrasses": "admises si non intégrées dans une toiture en pente ; étanchéité masquée",
+    "solaire": "comme UB",
+    "pages": [
+      195,
+      197
+    ]
+  },
+  "facades": {
+    "regle": "rythme harmonisé avec les voisins, toutes façades traitées avec soin, coloration générale et traditionnelle de la ville sauf parti valorisant",
+    "interdits": "matériaux à enduire laissés nus ou seulement peints, bardages plastiques nervurés et plaques plastiques, carreaux vernissés ou de grès, placages de pierres étrangères à la région (admissibles si parti architectural cohérent et sobre)",
+    "devantures": "respect des éléments structurels du bâtiment",
+    "antennes": "à l'intérieur ou sans saillie des façades sauf impossibilité",
+    "pages": [
+      152,
+      153,
+      155
+    ]
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée hors ouvertures de toit",
+    "pages": [
+      195
+    ]
+  },
+  "annexes": {
+    "limites": "3 m de haut au plus en limite",
+    "emprise": "+ 20 m² sur l'existant",
+    "definition": "voir lexique p.475",
+    "pages": [
+      190,
+      191,
+      475
+    ]
+  },
+  "piscines": {
+    "recul_voie": "3 m minimum (voies privées de moins de 10 lots, avec haie)",
+    "limites": "1 m",
+    "pages": [
+      189,
+      190
+    ]
+  },
+  "clotures": {
+    "alignement": "mur plein, soubassement maçonné avec haie et éléments ajourés, ou haie doublée ou non d'un grillage ; 1,80 m ; mur plein 1,50 m sauf pierre ; soubassement mixte 0,60 à 1,20 m",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "limites_separatives": "1,80 m, continuité écologique",
+    "soutenement": "comme UB",
+    "exceptions": "2 m le long des voies à grande circulation",
+    "pages": [
+      195,
+      196,
+      197
+    ]
+  },
+  "espaces_libres": {
+    "min_pct": 40,
+    "bande_retrait_min_pct": 60,
+    "regle": "40 % au moins de l'unité foncière et 60 % de la bande de retrait (sauf alignement 6.2 et façade de moins de 12 m) ; 35 % pour une extension ne pouvant respecter la règle ; commerce ou artisanat : 10 % et 30 % de la bande",
+    "pleine_terre_min_pct": null,
+    "pleine_terre_note": "hors bande de retrait, moitié des espaces libres possible sur dalle à 1,20 m au plus du sol avec 60 cm de terre",
+    "UCe": "bande végétale de 1,20 m à l'alignement dans la marge de recul (sauf extensions)",
+    "plantations": "voies plantées d'arbres de haute tige ; haies de plus de 20 m pluri-espèces ; EBC, trames L.151-19",
+    "pages": [
+      202,
+      203
+    ]
+  },
+  "stationnement": {
+    "logement": "1,7 place par logement ; 1,2 en secteur de minoration 3B-8",
+    "collectif": "20 % visiteurs, plus de 20 logements : 50 % en sous-sol (sauf zone inondable), 1,5 m² deux-roues par logement",
+    "lotissement": "1 place visiteur pour 3 lots",
+    "foyer_logement": "1 place par chambre",
+    "seniors": "0,5 place en secteur de minoration",
+    "commerce": "1 place sous 50 m², puis 1 par 40 m², puis 7 places et 1 par 25 m² entre 300 et 1 000 m²",
+    "dimensions": "comme UB",
+    "pages": [
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "séparatif obligatoire",
+    "eaux_pluviales": "zonage pluvial (88 mm, 3 l/s/ha, dès 40 m²)",
+    "electricite_telecom": "souterrain ou encastré",
+    "pages": [
+      186,
+      187,
+      188
+    ]
+  },
+  "cos": {
+    "texte": "UC 14 : sans objet présumé (titre lu, contenu en fin de page)",
+    "page": 203
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison et extension d'habitation : possibles (vocation habitat)",
+    "Zones inondables : sous-sols interdits en UC (sauf UC des Arènes), plancher habitable à +30 cm de la cote (p.16) ; la hauteur passe alors à 10 m",
+    "Périmètre de 50 m autour de la maison d'arrêt (quartier Saint-Esprit) : implantation imposable (p.9, 189, 190)",
+    "Secteur UCa (Saint-Bernard) : emprise limitée à 0,3 sans bonus de stationnement semi-enterré",
+    "Recul, hauteurs et limites : dérogations « admises ou imposées », faculté du service instructeur"
+  ]
+}

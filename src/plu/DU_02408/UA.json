@@ -1,0 +1,289 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu en entier : zone UA (p.11-22, la zone se termine p.22 avec l'article UA 16, la p.23 ouvre la zone UB). Éléments communs repris de la fiche UB (dispositions générales p.5-10, annexes et glossaire p.114-115), non relus ici. Non lu : règlement graphique (EBC, emplacements réservés, éléments protégés L.151-19, limites des secteurs UAa, UAb, UAr), liste des servitudes, PPR mouvements de terrain, OAP. La p.20 ne contient aucun texte extrait et la p.16 presque rien (probablement des schémas). Le texte extrait perd les lettres « ti » (ligature) : chiffres et règles relus dans leur contexte.",
+  "document": {
+    "nom": "PLU de Laon, règlement écrit",
+    "partition": "DU_02408",
+    "gpu_doc_id": "67471fc2586a79da1329e7f6433a1f86",
+    "idurba": "02408_PLU_20251215",
+    "fichier": "02408_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 17/02/2026, statut en vigueur). La page de garde parle d'une modification simplifiée, la date de délibération n'y est pas lisible",
+    "communes": [
+      "Laon"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Laon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte à vocation dominante habitat intégrant commerces et activités",
+    "page": 11
+  },
+  "secteurs": {
+    "UAa": {
+      "definition": "bourg historique de densité plus forte",
+      "regles_propres": [
+        "hauteur limitée à 10 m au point le plus élevé (hors superstructures) depuis le terrain naturel, « ou s'adapter aux constructions voisines » (p.15)",
+        "immeubles en « séries composées » (mitoyens de typologie identique) : tous travaux doivent préserver la valeur d'ensemble (p.17)",
+        "menuiseries et ferronneries non restaurables : remplacement à l'identique des dimensions, profils, décomposition et formes d'origine ou de celles des constructions voisines de même type (p.19)"
+      ],
+      "page": 11
+    },
+    "UAb": {
+      "definition": "cités ou opérations groupées historiques",
+      "regles_propres": [
+        "surélévations et excavations interdites (p.11)",
+        "extensions autorisées seulement si elles ne sont pas visibles de la voie principale (p.12)",
+        "hauteur plafonnée à la hauteur maximale des constructions existantes (hors superstructures) à la date d'approbation du PLU (p.15)",
+        "immeubles en « séries composées » : tous travaux doivent préserver la valeur d'ensemble (p.17)",
+        "clôtures : attention particulière à la préservation du caractère patrimonial existant (p.21)"
+      ],
+      "page": 11
+    },
+    "UAr": {
+      "definition": "zone de reconversion urbaine mixte",
+      "regles_propres": [
+        "règles d'implantation sur voie (UA 6) et sur limites séparatives (UA 7) non applicables aux constructions existantes, à leur extension et aux travaux d'amélioration (p.14, 15)",
+        "hauteur 16 m comme la zone UA (p.15)",
+        "constructions et installations devant respecter l'harmonie créée par les bâtiments existants et le site (p.17)"
+      ],
+      "page": 11
+    }
+  },
+  "champ_application": {
+    "texte": "Le règlement ne s'applique pas dans le Site Patrimonial Remarquable de Laon",
+    "page": 5
+  },
+  "interdits": {
+    "texte": "Création ou extension d'établissements industriels, nouveaux bâtiments agricoles ou forestiers, entrepôts isolés, carrières, dépôts de toute nature, camping et caravanage, habitations légères de loisirs, stationnement de caravanes (sauf sur le terrain de la résidence de l'utilisateur). En UAb : surélévations et excavations interdites",
+    "page": 11
+  },
+  "autorises_sous_conditions": {
+    "changement_destination": {
+      "texte": "Admis si la nouvelle destination n'est pas interdite par UA 1 et n'aggrave pas le danger et les inconvénients pour le voisinage",
+      "page": 11
+    },
+    "batiments_agricoles_existants": {
+      "texte": "Extensions et modifications admises si elles n'aggravent pas le danger et les inconvénients pour le voisinage (insalubrité, nuisances sonores, pollution, bruit)",
+      "page": 11
+    },
+    "entrepots": {
+      "texte": "Admis s'ils sont liés aux activités et commerces existants dans la zone",
+      "page": 11
+    },
+    "activites": {
+      "texte": "Établissements et installations classées ou non, extensions et mises aux normes, justifiés en milieu urbain : admis si compatibles avec l'habitat environnant et avec dispositions contre la gêne et les risques pour le voisinage",
+      "page": 12
+    },
+    "services_publics_ferroviaire": {
+      "texte": "Constructions et installations nécessaires aux services publics ou d'intérêt collectif et au service public ferroviaire admises",
+      "page": 12
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux occupations autorisées ou justifiés par la nature du sol ou la topographie",
+      "page": 12
+    },
+    "extensions_UAb": {
+      "texte": "En UAb, extensions autorisées à condition de ne pas être visibles de la voie principale",
+      "page": 12
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée ouverte au public, directement ou par passage aménagé sur fonds voisin (art. 682 du Code civil). Accès adaptés à l'opération (incendie, ordures ménagères, protection civile, sécurité routière)",
+    "voies_nouvelles": "impasses aménagées pour le demi-tour des véhicules de livraison, d'incendie et de collecte des ordures",
+    "constructions_groupees": "logements pouvant n'avoir que des accès piétons, accès automobiles exceptionnels réservés aux services et urgences",
+    "acces_multiples": "Pas de nombre maximal d'accès par terrain. Les caractéristiques des accès sont soumises à l'avis du gestionnaire de la voirie, notamment en cas d'accès multiples",
+    "garages_groupes": "un seul accès sur la voie publique, conforme aux règles minimales de sécurité",
+    "interdits": "aucun interdit d'accès sur une voie nommée dans l'article UA 3 (contrairement à UB)",
+    "pages": [
+      12,
+      13
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "definition_lexique": "pas de définition de l'emprise au sol dans le glossaire",
+    "pages": [
+      15,
+      115
+    ]
+  },
+  "hauteur": {
+    "max_m": 16,
+    "regle": "16 m au point le plus élevé, hors superstructures, en UA et UAr",
+    "secteur_UAa_max_m": 10,
+    "secteur_UAa": "10 m au point le plus élevé hors superstructures, « ou s'adapter aux constructions voisines »",
+    "secteur_UAb": "hauteur maximale des constructions existantes (hors superstructures) à la date d'approbation du PLU ; surélévations interdites",
+    "annexes_max_m": 4,
+    "mesure": "à partir du terrain naturel, au point le plus élevé. Terrain en pente : façades divisées en sections de 30 m au plus, hauteur prise au milieu de chacune",
+    "exceptions": "autres hauteurs « admises ou imposées » pour les services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "superstructure_lexique": "souches, cheminées, antennes, extracteurs, machineries d'ascenseur, sorties d'escalier en terrasse",
+    "pages": [
+      15,
+      16,
+      115
+    ]
+  },
+  "recul_voie": {
+    "regle": "Implantation soit à l'alignement de fait, soit à l'alignement de l'une des deux constructions voisines",
+    "min_m": null,
+    "recul_chiffre": "aucun recul chiffré prévu (pas d'option de retrait de 5 m comme en UB)",
+    "routes_departementales": "même règle le long des RD 181, RD 967 et RD 5",
+    "exceptions": "Autres implantations « admises ou imposées » : continuité bâtie ou ordonnance architecturale, annexes de 20 m² au plus et 4 m de haut au plus, services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "secteur_UAr": "règles non applicables aux constructions existantes, à leur extension et aux travaux d'amélioration",
+    "page": 14
+  },
+  "limites_separatives": {
+    "bande_15m": "Dans les 15 m depuis l'alignement : construction sur une ou plusieurs limites autorisée. Parcelles de moins de 8 m de large : implantation obligatoire d'une limite séparative à l'autre",
+    "au_dela_15m": "En limite seulement pour : annexes (abri de jardin, garage, abri bois, atelier), adossement à un bâtiment en bon état en limite (profondeur et hauteur inférieures ou égales), cours communes (art. R.471 et suivants cités), services publics",
+    "retrait": "distance au moins égale à la moitié de la hauteur du bâtiment, sans être inférieure à 3 m (L = H/2)",
+    "min_m": 3,
+    "annexes": "annexes de 20 m² au plus : 1 m minimum des limites",
+    "secteur_UAr": "règles non applicables aux constructions existantes, à leur extension et aux travaux d'amélioration",
+    "exceptions": "autres implantations « admises ou imposées » pour les services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "a_verifier": "pour une annexe au-delà de 15 m, « en limite » ou « à 1 m » sont tous deux écrits, pas d'entre-deux prévu ; le cas de l'extension en retrait de moins de 3 m n'est pas traité",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins entre deux constructions sur une même propriété (passage du matériel incendie). Exceptions « admises ou imposées » pour les services publics",
+    "page": 15
+  },
+  "aspect_general": {
+    "texte": "Simplicité de volume, unité d'aspect et de matériaux, conservation des vues sur la cathédrale. Refus possible au titre de R.111-27",
+    "derogation": "projet architectural contemporain accepté par la commune sur notice explicative et justificative",
+    "interdits": "pastiche d'une architecture étrangère à la région, constructions précaires, matériaux à enduire laissés nus",
+    "series_composees": "en UAa et UAb, immeubles mitoyens de typologie identique : tous travaux doivent préserver la valeur d'ensemble",
+    "UAr": "respect de l'harmonie créée par les bâtiments existants et le site",
+    "terrain": "respect des mouvements naturels du sol ; relief artificiel en surélévation apparente interdit ; garage en sous-sol seulement si la pente le permet sans tranchée préjudiciable",
+    "page": 17
+  },
+  "toiture": {
+    "types": "constructions principales principalement à deux pentes, sans débordement latéral en pignon ; débords de 15 cm maximum pouvant être admis après examen",
+    "debord_max_cm": 15,
+    "faitage": "ligne de faîtage principale parallèle à la rue ou dans l'axe principal des constructions environnantes",
+    "toiture_terrasse": "admise pour les constructions principales si le parti architectural et l'intégration au site le justifient ; possible pour les annexes et garages accolés ; de préférence végétalisée",
+    "une_pente": "admise pour les constructions principales si traitée en harmonie avec les constructions voisines et pente en harmonie avec l'environnement immédiat",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée imposée",
+    "ouvertures_de_toit": "lucarnes, châssis, verrières : nombre, forme et dimensions selon la composition hiérarchisée des façades ; lucarnes de forme traditionnelle et de dimensions modestes ; chiens assis et lucarnes rampantes interdits ; châssis de toit encastrés dans la mesure du possible",
+    "cheminees": "simples, massives, bien proportionnées ; interdites si trop grêles, trop près de l'égout ou à paroi inclinée",
+    "materiaux": "aspect ardoise naturelle, petits carreaux aspect fibre-ciment ton schiste, aspect tuile plate ou mécanique ton nuancé, verre ou translucide neutre (vérandas, verrières), toitures végétalisées, aspect zinc. Annexes non visibles du domaine public : matériaux similaires possibles. Teintes en harmonie avec les constructions voisines",
+    "adaptations": "adaptations « pourront être tolérées » pour s'harmoniser avec les parcelles voisines",
+    "solaire": "aucune règle sur les capteurs solaires dans l'article UA 11",
+    "pages": [
+      17,
+      18,
+      19
+    ]
+  },
+  "facades": {
+    "materiaux": "matériaux traditionnels locaux, joints fins ; constructions en pierre locale à préserver, sans revêtement aspect ciment ni peinture ; murs sur sous-sol en continuité d'aspect",
+    "enduits": "teintés dans la masse, tons proches des matériaux locaux, en harmonie avec le voisinage",
+    "interdits": "couleurs violentes (y compris le blanc pur), matériaux à enduire laissés nus (carreaux aspect plâtre, briques creuses, parpaings), plus de deux matériaux différents en décor, bardage aspect tôle ondulée, pierres apparentes dispersées dans l'enduit, motifs fantaisistes en relief, faux joints, paraboles en applique sur les façades sur rue",
+    "page": 19
+  },
+  "ouvertures": {
+    "regle": "formes et dimensions conformes aux constructions environnantes ; ouvertures des sous-sols en harmonie ; linteaux droits",
+    "ferronnerie": "grilles et balcons simples, barreaudage vertical de préférence",
+    "UAa": "menuiseries et ferronneries non restaurables remplacées à l'identique de l'origine ou des constructions voisines de même type",
+    "volets": "volets roulants à caisson proéminent interdits sur le bâti traditionnel et de la reconstruction",
+    "couleurs": "couleurs violentes interdites",
+    "page": 19
+  },
+  "annexes": {
+    "definition": "bâtiment distinct du bâtiment principal, local secondaire de dimensions réduites (pas de surface chiffrée dans le glossaire)",
+    "hauteur_max_m": 4,
+    "seuil_20m2": "20 m² : seuil pour l'implantation à 1 m des limites et pour l'exception au recul sur voie",
+    "interdits": "garages préfabriqués de toutes natures et matériaux, constructions précaires",
+    "garages_en_bande": "plus de 5 garages : seulement si intégration harmonieuse",
+    "toiture": "toiture terrasse possible pour les annexes et garages accolés",
+    "extension_definition": "bâtiment attenant au bâtiment principal, de dimensions significativement inférieures",
+    "piscines": "aucune règle propre aux piscines dans la zone UA",
+    "pages": [
+      14,
+      15,
+      18,
+      19,
+      21,
+      115
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "mur plein de 1,20 m au plus, pouvant être surmonté d'une grille, d'un grillage ou d'une palissade, le tout à 2 m au plus. Clôtures sobres, barreaudage vertical type fer carré « à l'antique » recommandé. Murs pleins : matériaux traditionnels ou agglomérés enduits deux faces",
+    "existant": "murs et murets existants en pierre à conserver en pierre",
+    "interdits": "plaques de béton (sauf en soubassement), plaques ciment ou béton entre poteaux saillants, brise-vues (sauf en harmonie avec l'environnement immédiat), imitations peintes (fausses briques, fausses pierres, faux pans de bois), couleurs violentes, grilles aux motifs compliqués",
+    "erp": "dépassement possible pour les établissements recevant du public (sécurité)",
+    "UAb": "attention particulière à la préservation du caractère patrimonial existant",
+    "portails": "aucune règle propre aux portails dans l'article ; voir accès (p.12-13)",
+    "page": 21
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Surfaces libres et délaissés de stationnement aménagés en paysager, matériaux perméables favorisés. Aucun pourcentage d'espace vert imposé",
+    "stationnement": "1 arbre pour 200 m² d'aire de stationnement",
+    "plantations": "plantations existantes maintenues ou remplacées ; essences locales obligatoires (liste p.114)",
+    "ecrans": "citernes, dépôts et aires de stockage masqués par des écrans de verdure",
+    "voie_ferree": "pas d'arbre de haute tige à moins de 6 m de la limite du chemin de fer",
+    "pages": [
+      22,
+      114
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement au minimum, hors des voies publiques",
+    "autres": "étude à la charge de l'auteur du projet",
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire ; assainissement individuel en zone non collective ; prétraitement des eaux d'activité",
+    "eaux_pluviales": "infiltration à la parcelle en premier ; sinon infiltration et stockage ; en dernier recours rejet selon le règlement d'assainissement",
+    "electricite_telecom": "branchements enterrés en priorité",
+    "fibre_recharge": "fourreau pour la fibre et circuit pour la recharge des véhicules électriques dans tout projet d'aménagement",
+    "pages": [
+      13,
+      22
+    ]
+  },
+  "articles_sans_regle": {
+    "UA 5": "supprimé par la loi ALUR (p.13)",
+    "UA 9": "non réglementé (p.15)",
+    "UA 14": "supprimé par la loi ALUR (p.22)",
+    "UA 15": "non réglementé (p.22)"
+  },
+  "vigilance": [
+    "Vues sur la cathédrale : motif de refus écrit à l'article UA 11.1 (p.17)",
+    "Abords de monuments historiques fréquents à Laon : avis de l'architecte des Bâtiments de France, à vérifier parcelle par parcelle (servitude AC1, Géoportail de l'urbanisme)",
+    "Site Patrimonial Remarquable : hors champ de ce règlement (p.5)",
+    "Plan de prévention des risques mouvements de terrain et périmètres de captage sur la commune (p.8)",
+    "Retrait-gonflement des argiles, remontées de nappe, risque sismique, munitions de guerre : cités à titre d'information (p.8)",
+    "Recul voie : pas de recul chiffré, seulement l'alignement de fait ou celui d'une construction voisine. Un projet en retrait dépend des exceptions « admises ou imposées », faculté du service instructeur (p.14)",
+    "Hauteur UAa : « 10 m ou s'adapter aux constructions voisines », formulation ambiguë (plafond ou alternative permettant de dépasser 10 m ?) (p.15)",
+    "Hauteur : la phrase « en zone UA et UAr » ne vise pas UAb, plafonnée à l'existant ; UAa a sa propre règle à 10 m (p.15)",
+    "UAb : surélévations et excavations interdites, extensions non visibles de la voie principale ; « voie principale » non définie (p.11, 12)",
+    "Toiture : renvoi à un schéma « composition hiérarchisée des façades (voir ci-dessous) » non lisible dans le texte extrait (p.18) ; p.16 et p.20 sans texte extrait, sans doute des illustrations",
+    "Limites séparatives : renvoi aux « articles R.471 et suivants » pour les cours communes, référence ancienne du Code de l'urbanisme (p.14)",
+    "Séries composées : l'article dit « en zone UAa et UAb », règle propre à ces secteurs (p.17)",
+    "Limites des secteurs UAa, UAb et UAr : voir le plan de zonage",
+    "Éléments protégés L.151-19 et espaces boisés classés : voir le règlement graphique (p.5, 7)",
+    "Droit de préemption urbain sur les zones U et AU (p.8)"
+  ]
+}

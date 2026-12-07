@@ -1,0 +1,272 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone UA lue en entier (p.64-87), par comparaison ligne à ligne avec UB puis vérification des règles chiffrées. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs denses de la ville : habitat et toutes occupations confortant mixité et centralité ; constructions à l'alignement et en ordre continu. Secteurs : UAa, UAc, UAd (dont plan masse « Pôle Emploi »), UAe (hauteurs, stationnement), UAg (plan masse Tête de Pont), secteurs d'OAP « Sourigues-Briand-Brigadier Muscar » et « Le Vigilant », plan masse « Pôle santé mobilité de la gare ». UAf et UAp ont leur propre règlement",
+    "page": 64
+  },
+  "secteurs": [
+    "UAa",
+    "UAc",
+    "UAd",
+    "UAe",
+    "UAg",
+    "OAP Sourigues-Briand-Brigadier Muscar",
+    "OAP Le Vigilant",
+    "plan masse Pôle Emploi (3B-13)",
+    "plan masse Pôle santé mobilité de la gare (3B-14)",
+    "plan masse Tête de Pont UAg (3B-9)"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie ; artisanat et commerce classés soumis à autorisation (sauf commerce en UAg) ; entrepôts classés et non admis à UA 2 ; constructions agricoles ou forestières ; habitations légères de loisirs ; camping ; caravanes isolées ; carrières ; reconstruction hors article 2",
+    "page": 65
+  },
+  "autorises_sous_conditions": {
+    "entrepots": {
+      "texte": "Liés à une occupation admise, dans un rayon de 500 m (surface : texte identique à UB présumé)",
+      "page": 65
+    },
+    "reconstruction": {
+      "texte": "Après sinistre de moins de 10 ans, dispensée des articles UA 3 à UA 14",
+      "page": 65
+    },
+    "maison_d_arret": {
+      "texte": "Dans le périmètre de protection de l'établissement pénitentiaire (3B-1 secteur 2) : règles particulières de hauteur, plantations et aspect",
+      "page": 66
+    },
+    "servitude_L123-2a": {
+      "texte": "Dans le périmètre de la servitude L.123-2 a (3B-1 secteur 2) : constructions nouvelles limitées à 250 m² de surface de plancher",
+      "page": 66
+    },
+    "oap": {
+      "texte": "Compatibilité avec les OAP (document 2B)",
+      "page": 66
+    }
+  },
+  "acces": {
+    "regle": "Accès limitables pour la sécurité",
+    "interdits": "aucun nouvel accès direct sur la N10 et le boulevard du BAB sauf accord du gestionnaire",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "terrain_minimum": {
+    "texte": "Non réglementé",
+    "page": 69
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "non_aedificandi": "zones non aedificandi graphiques",
+    "page": 73
+  },
+  "hauteur": {
+    "principe": "gabarit sur voie + hauteur de façade + hauteur de toiture, simultanément (sauf UAg, Pôle Emploi, OAP Sourigues et Le Vigilant : hauteurs propres)",
+    "facade_max_m": {
+      "UA": 14,
+      "UAc": 19.4,
+      "UAd": 11.3,
+      "UAe": 11.3
+    },
+    "UAa": "façade au plus 6 m au-dessus de la façade mitoyenne la plus basse, sans dépasser 11,30 m",
+    "facade_note": "prise au droit de l'alignement, sauf hauteur de façade spécifique au document graphique",
+    "majoration": "+1,50 m au plus (hauteurs sous plafond de plus de 2,50 m, rez-de-chaussée non résidentiel de plus de 3 m, parking semi-enterré)",
+    "toiture": "gabarit enveloppe 45° depuis la façade autorisée ; faîtage au plus 4 m au-dessus de la hauteur de façade autorisée, ramené à 3 m sur le quai Bergeret",
+    "gabarit_voie": "dans la bande de 20 m : voie de 6 m ou moins, H au plus L + L/2 ; voie de plus de 6 m, H au plus L + 3 m (L + 5 m en UAc)",
+    "mesure": "dans la bande de 20 m : depuis le sol fini de la voie à l'alignement (section de 20 m si pente de plus de 10 %), façade arrière : même référence que la façade avant ; au-delà de 20 m : depuis le sol naturel avant travaux. Jusqu'à la sous-face de toiture ou l'acrotère ; attique : sol fini de la terrasse",
+    "maison_d_arret": "dans les 50 m du mur d'enceinte : 9 m pour l'habitat, 11 m pour les activités (règle pouvant être nuancée)",
+    "OAP_Sourigues": "couronne bâtie des 15 m : façade au plus 3 m au-dessus de la façade mitoyenne, 11,30 m maximum, faîtage + 4 m, pas d'attique sur rue ; au-delà : hauteur des bâtiments mitoyens, ou 6 m de façade sans mitoyen",
+    "OAP_Le_Vigilant": "façade au plus à 16 m NGF, plancher bas habitable à 3 m NGF minimum, faîtage + 4 m, pas d'attique sur rue",
+    "autres": "extension d'un existant plus haut ; continuité volumétrique jusqu'à + 2 m",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      73,
+      74,
+      75,
+      76
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 6 m : à l'alignement sur toute la longueur (ou limite qui s'y substitue). Voie de 6 m ou moins : à 3 m de l'axe ou à la marge de recul graphique",
+    "min_m": 0,
+    "saillies": "balcons et encorbellements 0,20 m ; corniches 0,40 m ; oriels, auvents, marquises 1,50 m",
+    "exceptions": "retrait aligné sur les voisins imposable ; pans coupés ; retrait jusqu'à 5 m (patrimoine, perspective), 10 m (équipements) ; redents de 2 m ; ruptures si façade de plus de 40 m ; maintien du recul existant en extension ; retrait de 1,5 m pour accessibilité ; servitude de la maison d'arrêt ; recul de 2 m le long d'emprises publiques sauf voisins à l'alignement",
+    "OAP": "Sourigues et Le Vigilant : recul admis pour un jardinet sur rue clos",
+    "plans_de_masse": "UAg (3B-9), Pôle Emploi (3B-13), Pôle santé (3B-14) : emprises graphiques",
+    "nature_exception": "« pourra être imposé » ou « admis » : faculté du service instructeur",
+    "pages": [
+      69,
+      70,
+      71
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Bande des 20 m depuis l'alignement : bande avant de 10 m, construction de limite à limite sur toute la largeur ; bande arrière de 10 m, en limite ou en retrait d'au moins 5 m. Au-delà de 20 m ou en limite de zone (sauf UAf et UAp) : en limite ou retrait d'au moins 2 m, avec D au moins H - 3 ; en limite au-delà de 20 m seulement en adossement à un bâtiment voisin en bon état dans son gabarit",
+    "min_m": 2,
+    "marge_recul": "surplomb de 0,50 m admis dans une marge de recul graphique",
+    "autres": "retrait de 2 m imposable pour la salubrité des voisins ; retraits jusqu'à 5 m (ordonnance, patrimoine, façade de plus de 40 m) ; équipements ; extensions en retrait ; servitude de la maison d'arrêt",
+    "OAP_Sourigues": "couronne des 15 m : sur une ou deux limites ; au-delà, en limite par adossement",
+    "OAP_Le_Vigilant": "recul de 2 m minimum, en limite si adossement",
+    "piscines": "pas de règle propre",
+    "annexes": "pas de règle propre : mêmes règles que la construction principale (lexique)",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      71,
+      72,
+      480,
+      481
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Angle de 60° au-dessus de l'horizontale devant les baies des pièces principales ; autres implantations admises ou imposées",
+    "min_m": null,
+    "page": 73
+  },
+  "aspect_general": {
+    "texte": "Prise en compte de la composition urbaine (alignement, volumétrie, échelles, reliefs, rythmes des percements, pleins et vides, registres du soubassement au couronnement) ; continuité, transition ou contraste selon le contexte ; refus possible",
+    "maison_d_arret": "dans les 50 m : pignons et façades ayant vue sur le mur d'enceinte aveugles",
+    "UAg": "locaux techniques intégrés en toiture ou dans le volume ; conteneurs enterrés ou intégrés",
+    "pages": [
+      77,
+      78,
+      79,
+      80
+    ]
+  },
+  "toiture": {
+    "pente": "pentes traditionnelles 35 à 45 % citées, autres admises ou imposées",
+    "pente_pct": [
+      35,
+      45
+    ],
+    "ouvertures_de_toit": "40 % au plus de la longueur du pan",
+    "terrasses": "admises si non intégrées dans une toiture en pente ; étanchéité masquée",
+    "solaire": "comme UB",
+    "pages": [
+      79,
+      81
+    ]
+  },
+  "facades": {
+    "regle": "harmonie avec le contexte",
+    "interdits": "plaquages non compatibles (carreaux vernissés ou de grès, pierres étrangères) ; matériaux à enduire laissés nus (admis si parti cohérent et sobre)",
+    "pages": [
+      78,
+      79
+    ]
+  },
+  "ouvertures": {
+    "regle": "rythmes des percements à prendre en compte ; pas de règle chiffrée ; vues interdites vers la maison d'arrêt",
+    "pages": [
+      77,
+      79
+    ]
+  },
+  "annexes": {
+    "regle": "aucune règle propre en UA : selon le lexique, les annexes non précisées suivent les règles de la construction principale",
+    "pages": [
+      475
+    ]
+  },
+  "piscines": {
+    "regle": "aucune règle propre en UA",
+    "pages": []
+  },
+  "clotures": {
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "regle": "1,80 m ; murs pleins 1,50 m sauf pierre apparente ; clôture mixte : soubassement de 0,60 m à 1,20 m ; unité d'aspect en opération d'ensemble ; grillages sans haie et panneaux interdits ; clôtures anciennes conservées",
+    "exceptions": "2 m le long des voies à grande circulation si pierre ou végétalisé",
+    "mesure": "sol fini de la voie, ou sol avant travaux en limite ; sections de 5 m si pente de plus de 5 %",
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "espaces_libres": {
+    "min_pct": null,
+    "regle": "Unité foncière de moins de 500 m² et plan masse Pôle santé : aucun minimum. 500 à 2 000 m² : 10 % au moins de la partie hors bande de 20 m. Plus de 2 000 m² : 20 % au moins de la partie hors bande de 20 m (pas pour les terrains traversants), réductible à 15 % pour moins de 10 lots ou logements. OAP Le Vigilant : 20 % de l'unité foncière",
+    "pleine_terre_min_pct": null,
+    "dalles": "espaces libres admis sur dalle jusqu'à 3,90 m au-dessus du sol naturel avec 60 cm de terre",
+    "maison_d_arret": "ni construction ni arbre de haute tige à moins de 6 m du mur d'enceinte",
+    "stationnement": "1 arbre pour 4 places (texte identique à UB)",
+    "pages": [
+      85,
+      86,
+      87
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement ; UAe : 0,8",
+    "collectif": "20 % visiteurs ; 1,5 m² deux-roues par logement",
+    "lotissement": "1 place pour 3 lots",
+    "foyer": "1 place pour 2 chambres",
+    "etudiant_services": "0,5 place par logement",
+    "hotel": "1 place pour 2 unités",
+    "commerce": "réduction jusqu'à 50 % si parc public à 350 m ; UAg : ensemble commercial de plus de 5 000 m², 1 place par 80 m²",
+    "bureaux": "réduction jusqu'à 50 % (hors secteurs de minoration) ou 80 % si parc public à 350 m",
+    "pages": [
+      81,
+      82,
+      83,
+      84,
+      85
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "séparatif ; assainissement autonome possible pour une extension en l'absence de réseau",
+    "eaux_pluviales": "zonage pluvial (88 mm, 3 l/s/ha)",
+    "pages": [
+      67,
+      68,
+      69
+    ]
+  },
+  "cos": {
+    "texte": "Sans objet (UA 14)",
+    "page": 87
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison et extension d'habitation : possibles ; la règle impose l'alignement et l'ordre continu dans la bande avant de 10 m, peu adaptée à une maison isolée",
+    "Pas d'emprise maximale ; densité réglée par les bandes de 20 m, le gabarit et les espaces libres",
+    "Maison d'arrêt (Saint-Esprit) : hauteur limitée à 9 m pour l'habitat, façades aveugles, pas d'arbre à moins de 6 m dans les 50 m",
+    "Servitude L.123-2 a (3B-1 secteur 2) : 250 m² de surface de plancher au plus pour les constructions nouvelles",
+    "Secteurs à plan masse et OAP : hauteurs et implantations fixées hors règlement écrit (3B-9, 3B-13, 3B-14, document 2B)",
+    "Le centre ancien (Grand et Petit Bayonne) est en secteur sauvegardé, hors PLU"
+  ]
+}

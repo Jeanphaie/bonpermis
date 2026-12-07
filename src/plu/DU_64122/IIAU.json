@@ -1,0 +1,168 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15), zone IIAU (p.124-129). Non lu : p.13 (schéma des hauteurs, image), règlement graphique (secteurs IIAUg et IIAUy, indications d'implantation, parcs protégés). Texte extrait correct.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "IIAU",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "alias_zone": [
+    "II AU",
+    "2AU"
+  ],
+  "vocation": {
+    "texte": "Terrains urbanisables à court ou moyen terme pour l'habitat, les activités et les équipements, ouverts à l'urbanisation par modification ou révision du PLU sur la base d'un projet d'aménagement d'ensemble. IIAUg : équipements essentiellement ; IIAUy : activités",
+    "page": 124
+  },
+  "interdits": {
+    "texte": "Tous types d'occupation et d'utilisation du sol interdits, sauf aménagements pour le passage de réseaux et aménagements destinés aux activités agricoles, dans les conditions de l'article 2. Parcs protégés : constructions interdites sauf article 2",
+    "page": 124
+  },
+  "autorises_sous_conditions": {
+    "ouvrages_publics": {
+      "texte": "Ouvrages techniques des services publics (voirie, réseaux, drainage) et affouillements ou exhaussements liés, s'ils ne compromettent pas l'aménagement du secteur",
+      "page": 124
+    },
+    "agricole": {
+      "texte": "Aménagements à usage agricole liés aux activités existantes",
+      "page": 124
+    },
+    "parcs_proteges": {
+      "texte": "Liste type des parcs protégés : aménagements légers, extension mesurée de 25 m² dont 20 m² de surface de plancher, abris de 9 m², garages et locaux techniques de 3,50 m et 25 m², etc.",
+      "page": 125
+    },
+    "solaire": {
+      "texte": "Panneaux solaires autorisés sous réserve de l'article 11",
+      "page": 125
+    }
+  },
+  "conditions_ouverture": {
+    "texte": "Ouverture à l'urbanisation par modification ou révision du PLU sur la base d'un projet d'aménagement d'ensemble",
+    "page": 124
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage. Accès adaptés. Impasses temporaires ou définitives si parti d'aménagement délibéré",
+    "page": 125
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 126
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Il n'est pas fixé d'emprise au sol",
+    "page": 127
+  },
+  "hauteur": {
+    "max_m": 16,
+    "regle": "16 m ; hauteurs supérieures « peuvent être acceptées » pour les réseaux si justifiées techniquement",
+    "mesure": "depuis le sol naturel de la parcelle (dispositions générales B-7 b) jusqu'au sommet, ouvrages techniques, cheminées et superstructures exclus",
+    "SPR": "en cas de divergence avec le SPR, la servitude la plus récente s'applique",
+    "pages": [
+      10,
+      127
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sauf indication au plan : 25 m (activités) et 35 m (habitations) de l'axe de la RD 810 et du boulevard du BAB ; 5 m de l'alignement si plateforme de 10 m au moins ; 10 m de l'axe des autres voies ; 4 m des cours d'eau",
+    "min_m": 5,
+    "exceptions": "Implantation différente « acceptée ou imposée » : plantations, sécurité, extension des constructions existantes à la date de révision du POS (sic), réseaux",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 126
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; en outre D ≥ h - 3 m",
+    "min_m": 3,
+    "pignon": "dépassement de 1 m admis pour pignons en limite",
+    "saillies": "éléments non clos admis dans la bande de 2 m",
+    "exceptions": "réseaux : implantation différente « peut être acceptée »",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      126,
+      127
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Quart de la somme des hauteurs, minimum 2 m",
+    "min_m": 2,
+    "page": 127
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte au caractère des lieux. Lotissement refusable",
+    "page": 127
+  },
+  "toiture": {
+    "pente_deg": null,
+    "regle": "Aucune règle de toiture",
+    "page": 127
+  },
+  "facades": {
+    "regle": "Aucune règle",
+    "page": 127
+  },
+  "ouvertures": {
+    "regle": "Aucune règle",
+    "page": 127
+  },
+  "annexes": {
+    "regle": "Pas de règle propre hors parcs protégés",
+    "page": 125
+  },
+  "piscines": {
+    "regle": "Aucune règle propre ; piscines non couvertes hors emprise au sol (dispositions générales)",
+    "page": 9
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "regle": "2,00 m au plus et 1,00 m pour les murs bahuts ; plus haut si justifié techniquement",
+    "page": 128
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Opérations de logement (groupes, lotissements) : espaces libres communs supérieurs à la surface des voies et du stationnement à l'air libre et au moins égaux à 20 % de l'unité foncière d'origine. Localisation et aménagement des espaces libres soumis à conditions. EBC. Zonage pluvial",
+    "espaces_libres_communs_min_pct": 20,
+    "page": 129
+  },
+  "stationnement": {
+    "logement_collectif": "1 place pour 60 m², minimum 1 par logement, plus 1 m² deux-roues",
+    "maison_individuelle": "2 places par logement (1 si prêt aidé)",
+    "hotels": "1 place par chambre, minimum 1 pour 60 m²",
+    "commerces_bureaux_services": "2 places plus 1 pour 30 m²",
+    "entrepots_artisanat": "1 pour 100 m²",
+    "page": 128
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération",
+    "reseaux_cables": "enterrés",
+    "pages": [
+      125,
+      126
+    ]
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 129
+  },
+  "vigilance": [
+    "Zone fermée à l'urbanisation : aucune construction nouvelle, ni maison ni extension d'habitation (seuls réseaux, ouvrages publics et aménagements agricoles liés à l'existant). Les règles des articles 6 à 13 ne serviront qu'après ouverture par modification ou révision du PLU (p.124)",
+    "L'article 6 mentionne l'extension des constructions existantes à la date de « révision du Plan d'Occupation du Sol », alors que l'article 1 n'autorise pas d'extension : incohérence (p.126)",
+    "L'article 1 renvoie à un « article 2AU 2 » au lieu de IIAU 2 (p.124)",
+    "Secteurs IIAUg et IIAUy cités sans règle propre ; limites au plan de zonage, non lu (p.124)",
+    "Page 13 (schéma des hauteurs) non lisible en texte"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UE (p.91-99). Pas de lexique dans ce règlement. Non lu : règlement graphique, servitudes aéronautiques de dégagement, PEB, atlas incendie.",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone spécialisée d'équipements collectifs publics ou privés (enseignement, sport, santé, vie sociale et culturelle, loisirs, petite enfance). Secteur UEa : plate-forme aéroportuaire de Biscarrosse-Parentis (village économique au sens de la loi Littoral). Secteur UEp : installations d'accueil des bateaux sur les deux lacs (Maguide, Navarrosse)",
+    "page": 91
+  },
+  "interdits": {
+    "texte": "En UE et UEp : industrie, hébergement hôtelier, bureaux, artisanat, exploitation agricole ou forestière, entrepôt ; en UE : commerces, sauf ceux intégrés au projet d'aménagement global du site Latécoère ; camping, caravanes, HLL, résidences mobiles ; dépôts de déchets ; constructions incompatibles avec le voisinage",
+    "page": 91
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Constructions de services publics ou d'intérêt collectif publics et privés (administrations, crèches, enseignement, santé, action sociale, culture, sport, activités portuaires et nautiques, installations techniques)",
+      "page": 92
+    },
+    "habitation": {
+      "texte": "Logements seulement pour les personnes dont la présence est indispensable au fonctionnement ou au gardiennage des équipements",
+      "page": 92
+    },
+    "icpe": {
+      "texte": "ICPE nécessaires aux équipements",
+      "page": 92
+    },
+    "UEa": {
+      "texte": "Uniquement services aéronautiques (installations techniques, aérogares, hangars, magasins, stations-service), logement de gardiennage d'une surface de 50 m² au plus, un par unité foncière, intégré au bâtiment d'activité ou au portail d'accès, équipements publics, services et commerces liés aux aérogares, activités complémentaires (hôtellerie, restauration, tertiaire et formation, location de véhicules)",
+      "page": 92
+    },
+    "UEp": {
+      "texte": "Dragage, appontements, quais, installations techniques et commerces liés à l'activité portuaire ou nautique, à l'exclusion de toute autre construction",
+      "page": 92
+    },
+    "incendie_foret": {
+      "texte": "Opération en aléa fort ou interface 1 : bande inconstructible de 12 m (6 m avec voie périphérique), possible sur les parcelles riveraines en zone N",
+      "page": 93
+    },
+    "bruit_aerodromes": {
+      "texte": "Respect du plan d'exposition au bruit",
+      "page": 93
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, largeur de 3,5 m au moins",
+    "interdits": "nouvel accès sur les RD 146, 305 et 652 hors zones agglomérées",
+    "impasses": "aire de demi-tour",
+    "pages": [
+      93,
+      94
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 96
+  },
+  "hauteur": {
+    "UE": "non réglementée",
+    "UEa": "non réglementée pour les constructions admises ; servitudes aéronautiques de dégagement à respecter",
+    "UEp_max_m": 13,
+    "annexes_max_m": 4,
+    "hauteur_relative": "distance horizontale à l'alignement opposé au moins égale à la différence d'altitude (H ≤ L) ; à l'angle de deux voies, référence à la voie la plus large si le retour sur la plus étroite ne dépasse pas deux fois sa largeur",
+    "mesure": "depuis le terrain naturel avant travaux, à l'égout des toitures ou à l'acrotère",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sauf indication graphique : 5 m au moins de l'alignement",
+    "min_m": 5,
+    "routes_departementales": "hors zones agglomérées : 25 m de l'axe de la RD 305, 35 m de l'axe des RD 146 et 652 ; clôtures à 5,50 m de l'axe plus les dépendances",
+    "exceptions": "retrait aligné sur une construction existante de la parcelle ou des parcelles mitoyennes ; terrain d'angle (alignement sur une seule voie) ; reconstruction à l'identique ; ouvrages techniques de 20 m² au plus",
+    "nature_exception": "L'alignement sur un voisin « peut » être retenu : marge d'appréciation du service instructeur",
+    "page": 95
+  },
+  "limites_separatives": {
+    "laterales": "Sur une limite latérale ou en retrait d ≥ H/2 avec 3 m minimum",
+    "fond_de_parcelle": "avec baies : 3 m au moins ; sans baie : en limite avec 4 m de haut au plus dans la bande de 3 m",
+    "min_m": 3,
+    "exceptions": "annexes isolées de 30 m² de surface de plancher au plus ; ouvrages techniques de 20 m² au plus",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non réglementé",
+    "page": 96
+  },
+  "aspect_general": {
+    "texte": "Intégration harmonieuse ; création contemporaine et équipements publics admis s'ils sont exemplaires et respectueux de l'environnement ; simplicité des volumes, unité des matériaux",
+    "page": 97
+  },
+  "toiture": {
+    "pente_max_pct": 45,
+    "debord_min_m": 0.5,
+    "regle": "pente de 45 % au plus, débord de 0,50 m si couverture traditionnelle en tuiles ; tous matériaux admis ; toitures plates ou courbes « pourront être admises » ; teintes vives interdites",
+    "page": 97
+  },
+  "facades": {
+    "regle": "tous matériaux selon le caractère du bâtiment, sauf matériaux à enduire laissés nus",
+    "page": 97
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 97
+  },
+  "annexes": {
+    "hauteur_max_m": 4,
+    "implantation": "annexes isolées de 30 m² au plus : hors règles de limites séparatives",
+    "piscines": "pas de règle propre",
+    "pages": [
+      96
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.4,
+    "interdits": "brande, ossature béton brut, bois tressés",
+    "proteges": "murs et portails d'origine protégés conservés",
+    "page": 97
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pas de pourcentage. Espaces verts aménagés en jardin ou plantés ; dispositifs d'infiltration privilégiés ; pas de construction enterrée sous la pleine terre exigée",
+    "page": 99
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places par logement",
+    "enseignement": "1 place pour 4 personnes (étudiants ou personnel) et aire deux-roues de 3 m² par classe",
+    "commerce": "2 places jusqu'à 70 m², puis 1 par 25 m²",
+    "autres_erp": "selon la nature, la fréquentation et les parkings proches",
+    "page": 98
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif ; à défaut, dispositif agréé",
+    "eaux_pluviales": "résorption sur la parcelle, 3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe",
+    "electricite_telecom": "branchements souterrains",
+    "page": 94
+  },
+  "vigilance": [
+    "Maison individuelle : non. Seul un logement de gardien ou de fonction lié aux équipements est admis (50 m² au plus en UEa) (p.92)",
+    "UEa : servitudes aéronautiques de dégagement et plan d'exposition au bruit (p.93, 96)",
+    "UEp : constructions limitées aux installations portuaires et nautiques, rives des lacs (loi Littoral, espaces proches du rivage à vérifier au plan de zonage)",
+    "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) pour les opérations en aléa fort ou interface 1 (p.93)",
+    "Pas de paragraphe sur l'obligation légale de débroussaillement dans ce chapitre (p.99), alors que le règlement interdépartemental vise toute la zone urbaine",
+    "Commerces en UE limités au projet global du site Latécoère, non décrit dans le règlement (p.91)"
+  ]
+}

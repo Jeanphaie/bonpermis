@@ -1,0 +1,237 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone UAf lue en entier (p.89-109), par comparaison ligne à ligne avec UA puis vérification des règles chiffrées. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "UAf",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Petits secteurs de type « faubourgs » : habitat et mixité ; construction à l'alignement et en ordre continu avec une souplesse d'implantation pour garder le tissu « aléatoire ». Secteurs : UAfa (évolutions limitées du bâti existant), UAfy (vieux Saint-Bernard, nouvelles habitations interdites)",
+    "page": 89
+  },
+  "secteurs": [
+    "UAfa",
+    "UAfy"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie ; artisanat et commerce classés soumis à autorisation ; entrepôts classés et non admis ; agricole et forestier ; habitations légères de loisirs ; camping ; caravanes ; carrières ; reconstruction hors article 2. En UAfa : tout ce qui ne répond pas à l'article 2. En UAfy : nouvelles constructions d'habitation",
+    "pages": [
+      89,
+      90
+    ]
+  },
+  "autorises_sous_conditions": {
+    "installations_classees": {
+      "texte": "Aménagement et extension des installations classées existantes (y compris soumises à autorisation) sans augmentation des risques et nuisances",
+      "page": 90
+    },
+    "entrepots": {
+      "texte": "Liés à une occupation admise, dans un rayon de 500 m (en UAfy, autorisés sans condition)",
+      "page": 90
+    },
+    "UAfy_habitations": {
+      "texte": "Aménagement et extension des habitations existantes dans la limite de 20 m² de surface de plancher supplémentaires",
+      "page": 90
+    },
+    "UAfa": {
+      "texte": "Seuls : reconstruction à l'identique après sinistre ; aménagement, restauration et extension mesurée de l'existant, par un volume nouveau d'un seul niveau prolongeant le rampant et la façade d'un volume existant sur le terrain jusqu'à la limite latérale, ou d'un volume existant sur le terrain voisin (le plus petit volume sert de référence)",
+      "page": 91
+    }
+  },
+  "acces": {
+    "interdits": "aucun nouvel accès direct sur la RN 10 ni, en agglomération, sur la RN 117 sauf accord du gestionnaire",
+    "voirie_nouvelle": "plus de 50 m et plus de 20 logements ou lots : emprise 11,50 m, chaussée 5,5 m, trottoirs 3 m ; autres : emprise 9 m, chaussée 5,5 m ; réductions possibles (moins de 4 lots, écluse 3,50 m)",
+    "pages": [
+      91,
+      92
+    ]
+  },
+  "terrain_minimum": {
+    "texte": "Non réglementé",
+    "page": 94
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "Coefficient d'emprise de 0,7 ; 0,80 pour du stationnement semi-enterré ; UAfa non réglementé ; équipements publics non réglementés",
+    "pages": [
+      97
+    ]
+  },
+  "hauteur": {
+    "principe": "gabarit sur voie (dans la bande de 20 m) + façade + toiture",
+    "facade_max_m": 8.6,
+    "majoration": "+1,50 m au plus (sous plafond de plus de 2,50 m, rez-de-chaussée non résidentiel de plus de 3 m, parking semi-enterré)",
+    "toiture": "gabarit 45° ; toiture au plus 4 m au-dessus de la façade autorisée au faîtage, 3 m à l'acrotère de l'attique ; dépassements de 1 m (souches)",
+    "gabarit_voie": "voie de 6 m ou moins : H au plus L + L/2 (formule identique à UA) ; voie de plus de 6 m : H au plus L + 3 m",
+    "mesure": "dans la bande de 20 m depuis le sol fini de la voie à l'alignement ; au-delà depuis le sol naturel (section de 20 m si pente de plus de 10 %) ; jusqu'à la sous-face de toiture ou l'acrotère ; attique : sol fini de la terrasse",
+    "autres": "extension d'un existant plus haut ; équipements + 5 m ; continuité volumétrique + 2 m imposable",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      97,
+      98,
+      99,
+      100
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 6 m : à l'alignement ou en retrait de 5 m au plus. Voie de 6 m ou moins : entre 3 et 8 m de l'axe, ou en limite ou à 5 m au plus de la marge de recul graphique",
+    "min_m": 0,
+    "max_m": 5,
+    "saillies": "balcons 0,20 m, corniches 0,40 m, oriels et auvents 1,50 m",
+    "exceptions": "alignement sur les voisins ou à l'angle imposable ; retrait de 5 m imposable (arbres, patrimoine) ; équipements jusqu'à 10 m ; extensions ; rampes ; terrains à plusieurs façades : règle appliquée sur une voie au moins, retrait plus grand admis sur les autres pour un espace libre paysager",
+    "nature_exception": "« pourront être admises ou imposées » : faculté du service instructeur",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Bande des 20 m : sur une ou les limites, ou en retrait d'au moins 2 m avec D au moins H - 3. Au-delà de 20 m : en limite ou retrait d'au moins 2 m, D au moins H - 3 ; correction si terrain plus haut en limite",
+    "min_m": 2,
+    "autres": "retrait imposable pour la salubrité des voisins ; implantation imposable pour le patrimoine ; adossement en limite au-delà de 20 m dans le gabarit du voisin ; continuité obligatoire graphique",
+    "piscines": "pas de règle propre",
+    "annexes": "pas de règle propre (règles de la construction principale)",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Angle de 60° devant les baies des pièces principales (texte identique à UA présumé)",
+    "min_m": null,
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "aspect_general": {
+    "texte": "Prise en compte de la composition urbaine (alignement, volumétrie, échelles, reliefs, rythmes des percements, pleins et vides, registres du soubassement au couronnement) ; continuité, transition ou contraste selon le contexte ; refus possible",
+    "pages": [
+      100,
+      101,
+      102
+    ]
+  },
+  "toiture": {
+    "pente": "pentes traditionnelles 35 à 45 % citées, autres admises ou imposées",
+    "pente_pct": [
+      35,
+      45
+    ],
+    "ouvertures_de_toit": "40 % au plus de la longueur du pan",
+    "terrasses": "admises si non intégrées dans une toiture en pente ; étanchéité masquée",
+    "solaire": "comme UB",
+    "pages": [
+      102,
+      104
+    ]
+  },
+  "facades": {
+    "regle": "harmonie avec le contexte",
+    "interdits": "plaquages non compatibles (carreaux vernissés ou de grès, pierres étrangères) ; matériaux à enduire laissés nus (admis si parti cohérent et sobre)",
+    "pages": [
+      101,
+      102
+    ]
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée hors ouvertures de toit (40 % du pan)",
+    "pages": [
+      102
+    ]
+  },
+  "annexes": {
+    "regle": "aucune règle propre : règles de la construction principale (lexique)",
+    "pages": [
+      475
+    ]
+  },
+  "piscines": {
+    "regle": "aucune règle propre",
+    "pages": []
+  },
+  "clotures": {
+    "hauteur_max_m": 1.8,
+    "regle": "1,80 m ; clôtures anciennes conservées et rehaussables dans cette limite ; haies de plus de 20 m pluri-espèces ; murs pleins et soubassements : texte identique à UA présumé (1,50 m, 0,60 à 1,20 m)",
+    "exceptions": "2 m le long des voies à grande circulation",
+    "pages": [
+      103
+    ]
+  },
+  "espaces_libres": {
+    "min_pct": null,
+    "regle": "Unité foncière de 2 000 m² ou moins : 20 % au moins de la partie hors bande de 20 m ; plus de 2 000 m² : 30 % de cette partie. Extension d'un existant déjà au-delà de 20 m : 10 % de l'unité foncière",
+    "pleine_terre_min_pct": null,
+    "dalles": "sur dalle admise jusqu'à 1,20 m au-dessus du sol avec 60 cm de terre",
+    "stationnement": "1 arbre de haute tige pour 4 places",
+    "pages": [
+      104,
+      108,
+      109
+    ]
+  },
+  "stationnement": {
+    "logement": "1,5 place par logement ; 1,2 en secteur de minoration 3B-8",
+    "collectif": "20 % visiteurs ; 1,5 m² deux-roues par logement",
+    "lotissement": "places visiteurs sur parties communes (ratio identique à UA présumé)",
+    "foyer": "1 place pour 2 chambres",
+    "etudiant": "1 place par logement",
+    "hotel": "la plus contraignante de 1 place par unité ou 1 par 50 m²",
+    "pages": [
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "séparatif obligatoire",
+    "eaux_pluviales": "zonage pluvial (88 mm, 3 l/s/ha, dès 40 m²)",
+    "pages": [
+      92,
+      93,
+      94
+    ]
+  },
+  "cos": {
+    "texte": "UAf 14 : titre lu, contenu en fin de page (sans objet présumé)",
+    "page": 109
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison et extension d'habitation : possibles en UAf ; en UAfa seule une extension mesurée d'un niveau dans le prolongement d'un volume existant ; en UAfy aucune nouvelle habitation, extension limitée à 20 m² de surface de plancher",
+    "Retrait sur voie plafonné à 5 m : une maison en fond de parcelle n'est pas conforme sauf exceptions",
+    "Emprise élevée (0,7) mais espaces libres comptés hors bande de 20 m",
+    "Exceptions d'implantation « admises ou imposées » : faculté du service instructeur"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone 1AU (p.158-179). Pas de lexique dans ce règlement. Non lu : schémas (images), OAP (Piroulet, Scierie, Allée des Bécassines, Capagut-Pastebuch, Cugnes, Larrigade 1AUg), règlement graphique (points de passage, secteurs écologiques L.151-23, espaces proches du rivage).",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à vocation d'habitat, ouvertes sous conditions des Orientations d'Aménagement : sites de Piroulet (allée des Chênes), de la Scierie (avenue de Caupos), de l'allée des Bécassines autour du bourg ; Cugnes à Biscarrosse-Plage. Capagut-Pastebuch : secteurs 1AUec1 (collectif), 1AUec2 (semi-collectif et individuel dense), 1AUec3 (individuel), 1AUec4 (espace collectif paysager et infrastructures). Secteurs 1AUs (établissement de santé à Lily), 1AUt (soins marins et hébergement au nord de la Plage, espace proche du rivage, L.121-13), 1AUg (continuité du village de Larrigade, conditionné à l'OAP)",
+    "page": 158
+  },
+  "interdits": {
+    "texte": "Constructions isolées ou indépendantes d'une opération d'aménagement groupé ; opérations incompatibles avec les Orientations d'Aménagement ; industrie, artisanat, exploitation agricole ou forestière, entrepôt ; camping, caravanes, HLL ; commerces mobiles ; dépôts de déchets ; constructions incompatibles avec le voisinage ; carrières",
+    "page": 159
+  },
+  "autorises_sous_conditions": {
+    "tous_secteurs": {
+      "texte": "Pas de nuisance pour le voisinage ; règles appréciées lot par lot (R.151-21) ; constructions nouvelles avec plancher à +30 cm au moins au-dessus du terrain naturel (hors annexes) ; en aléa fort ou interface 1 de feu de forêt, bande inconstructible de 12 m (6 m avec voie périphérique) et accès au massif tous les 500 m",
+      "page": 160
+    },
+    "1AU": {
+      "texte": "Opérations d'ensemble (lotissements d'habitation, habitat collectif, opérations groupées) d'au moins 0,5 ha (reliquat inférieur constructible en fin d'opérations), conformes aux orientations d'aménagement, raccordables aux réseaux ; n'y sont admis que l'habitation et les équipements publics",
+      "page": 160
+    },
+    "1AUs": {
+      "texte": "Établissements de santé de soins de suite ou de réadaptation, premier plancher à la cote de 21,55 m NGF au moins, sans cave ni sous-sol",
+      "page": 161
+    },
+    "1AUt": {
+      "texte": "Établissement de soins marins et hébergement hôtelier ou para-hôtelier lié",
+      "page": 161
+    },
+    "1AUec": {
+      "texte": "Opérations d'au moins 3 ha (ou totalité des parcelles constructibles si moins), points de passage obligés, aménagement paysager des bandes, 25 % de logements sociaux pour plus de 9 logements et/ou au moins 500 m² ; bande inconstructible de 12 m plantée et engazonnée le long des limites au contact du massif forestier",
+      "page": 161
+    },
+    "1AUg": {
+      "texte": "Seules les habitations sont autorisées",
+      "page": 161
+    }
+  },
+  "acces": {
+    "regle": "Accès direct, largeur de 3,5 m au moins ; habitation individuelle : sas d'entrée obligatoire avec portail en recul de 5 m",
+    "acces_multiples": "un accès si façade de 14 m ou moins ; deux au plus, distants de 8 m, au-delà (hors ensembles d'habitation)",
+    "interdits": "bande d'accès ou servitude de passage ; accès ou places juxtaposés",
+    "voirie": "chaussée de 4,50 m (double sens) ou 3 m (sens unique), éclairage public ; impasses provisoires prolongées jusqu'à la limite voisine ; 1AUec : voie primaire de 16 m (points A à H), secondaires de 13 m (J-D, K-F, C-D, E-F) ou 10 m (I, B), tertiaires de 8 m",
+    "pages": [
+      162,
+      163
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "1AU : 40 % ; 1AUt : 30 % ; 1AUs : non réglementée ; 1AUg : 25 % ; 1AUec1 : 40 % ; 1AUec2 : 50 % ; 1AUec3 : 30 %",
+    "definition": "Projection verticale ; exclus débords jusqu'à 1 m, sous-sols, piscines",
+    "pages": [
+      167,
+      168
+    ]
+  },
+  "hauteur": {
+    "1AU": {
+      "sabliere_acrotere_max_m": 6,
+      "faitage_max_m": 9
+    },
+    "1AUs_1AUt": {
+      "sabliere_acrotere_max_m": 10,
+      "mesure_1AUs": "à partir de la cote de 21,55 m NGF"
+    },
+    "1AUg": {
+      "sabliere_acrotere_max_m": 7
+    },
+    "1AUec1": {
+      "sabliere_acrotere_max_m": 9,
+      "faitage_max_m": 12,
+      "attique": "attique en retrait de 2 m, 50 % au plus : 12 m et 14 m au faîtage"
+    },
+    "1AUec2": {
+      "sabliere_acrotere_max_m": 6,
+      "faitage_max_m": 9,
+      "attique": "50 % au plus : 9 m et 11 m au faîtage"
+    },
+    "1AUec3": {
+      "sabliere_acrotere_max_m": 6,
+      "faitage_max_m": 9
+    },
+    "annexes": "annexes isolées : 4 m en tout point ; en 1AUec, 3,50 m à la sablière",
+    "mesure": "depuis le terrain naturel avant travaux, à la partie haute de la sablière ou à l'acrotère ; acrotère augmentable de 1 m pour garde-corps",
+    "a_verifier": "1AUs, 1AUt et 1AUg : pas de hauteur au faîtage fixée",
+    "pages": [
+      168,
+      169,
+      170
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sauf indication graphique : 5 m au moins de l'alignement",
+    "min_m": 5,
+    "1AUec1_1AUec3": "5 m au moins des voies publiques et privées",
+    "1AUec2": "en limite d'emprise ou à 5 m au moins ; alignement sur au moins la moitié de la façade",
+    "piscines": "3 m minimum",
+    "exceptions": "terrain d'angle (une seule voie), reconstruction à l'identique, ouvrages techniques, équipements publics",
+    "page": 164
+  },
+  "limites_separatives": {
+    "hors_1AUg": "Sur une limite latérale avec 4 m de haut au plus dans la bande de 3 m, ou en recul d ≥ H/2 avec 3 m minimum",
+    "fond_de_parcelle": "avec baies : 3 m ; sans baie : en limite avec 4 m au plus dans la bande de 3 m",
+    "1AUg": "recul de toutes les limites d ≥ H/2 avec 4 m minimum ; bande non aedificandi de 10 m le long d'un golf, coupe d'arbres interdite",
+    "1AUec1": "retrait des limites latérales et arrière d ≥ H/2 avec 5 m minimum",
+    "1AUec2": "sur les deux limites latérales ou sur l'une avec retrait d ≥ H/2 (3 m) ; arrière à 4 m",
+    "1AUec3": "semi-continu (sur une limite, 4,50 m au faîtage et 3 m à l'égout dans la bande de 0 à 3,5 m) ou discontinu (d ≥ H/2, 3 m) ; arrière à 4 m",
+    "min_m": 3,
+    "piscines": "3 m minimum",
+    "a_verifier": "les règles générales 7.1 et 7.4 et les règles des secteurs 1AUec se superposent sans hiérarchie écrite",
+    "pages": [
+      164,
+      165,
+      166
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "3 m ; 8 m en 1AUg ; 1AUec1 : d ≥ H/2 avec 5 m, façade avec baie d = H avec 9 m ; piscines non réglementées",
+    "page": 167
+  },
+  "aspect_general": {
+    "texte": "Forme urbaine continue et semi-continue dans le respect du tissu environnant ; façades parallèles à la voie",
+    "interdits": "pastiches",
+    "page": [
+      170,
+      171
+    ]
+  },
+  "toiture": {
+    "types": "deux pentes minimum ; toitures contemporaines ou environnementales (L.111-16) possibles",
+    "pente_pct": "35 % à 45 %",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles plates de Marseille ou canal terre cuite à fort galbe, teinte unie claire ; tuiles béton, méridionales et romanes interdites ; tuiles panachées admises en 1AUg",
+    "solaire": "intégré à l'architecture",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées »",
+    "page": 171
+  },
+  "facades": {
+    "enduits": "teinte claire, lissé, taloché ou projeté fin",
+    "menuiseries": "peintes, laquées ou pré-teintées ; ton bois interdit ; deux couleurs",
+    "equipements": "climatiseurs et paraboles non visibles du domaine public",
+    "pages": [
+      171,
+      172
+    ]
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales (hauteur ≥ 1,4 fois la largeur), baies vitrées permises, menuiseries en fond de tableau",
+    "page": 171
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m ou toiture terrasse contemporaine",
+    "facades": "comme la construction principale ou bardage bois naturel",
+    "hauteur": "4 m en tout point (3,50 m à la sablière en 1AUec)",
+    "piscines": "hors emprise ; 3 m des voies et des limites",
+    "pages": [
+      164,
+      166,
+      168,
+      170,
+      172
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.4,
+    "1AUt": "clôtures perméables (dynamique sédimentaire)",
+    "1AUec1": "limites : grillage foncé ou haie, 1,80 m ; voie : haie de 2 m au plus ou ganivelle de 1,20 m",
+    "1AUec2": "limites : parois opaques ou claire-voie de préférence, 1,80 m ; voie : haie de 2 m ou ganivelle de 1,20 m",
+    "1AUec3": "limites : grillage doublé ou non d'une haie ; planches de bois sur la limite bâtie ; mur enduit de 1,80 m sur 7 m depuis la façade arrière ; voie : haie de 2 m ou ganivelle de 1,20 m",
+    "1AUg": "voie : haie, planches de bois ou ganivelle de 1,40 m, berlinoise bois de 1 m ; limites : grillage seulement, 1,80 m",
+    "interdits": "brande, ossature béton brut, bois tressés",
+    "pages": [
+      172,
+      173
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Opérations d'ensemble : 20 % au moins d'espaces de pleine terre collectifs plantés (surlargeurs de voies de 3,50 m, placettes, franges, noues). 1AUg : 50 % de pleine terre par parcelle en essences locales, couvert boisé de la moitié du terrain au moins. 1AUec : 20 % du terrain d'assiette en espace collectif paysager ; par parcelle 40 % de pleine terre plantée (1AUec1, 1AUec2), 60 % (1AUec3), dont 80 % des espaces libres en pleine terre",
+    "foret": "bandes plantées en limite de forêt avec piste de 6 m pour les véhicules de lutte contre l'incendie",
+    "stationnement": "interdit dans la marge de recul sauf au droit du garage ; 1 arbre pour 4 places",
+    "old": "débroussaillement des lotissements et terrains en zone urbaine",
+    "pa_1AU": "zone 1AU proprement dite : aucun pourcentage de pleine terre par parcelle",
+    "pages": [
+      176,
+      177,
+      178
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places par logement ; 1AUg : 4 places au-delà de 300 m² de surface de plancher",
+    "collectif": "1 / 1,5 / 2 places (40 m², 75 m²)",
+    "hotel": "0,5 place par chambre",
+    "velos": "collectif : 1 place par logement",
+    "operations_ensemble": "une demi-place par lot sur les espaces communs en plus des places sur la parcelle",
+    "dimensions": "12,50 m² (individuel), 25 m² (autres), largeur 2,50 m",
+    "collectif_secteur": "50 % des places dans le bâti pour le collectif neuf « dans le secteur 1AUZec1 » (sans doute 1AUec1)",
+    "recharge": "parcs clos des immeubles d'au moins deux logements alimentés",
+    "pages": [
+      174,
+      175,
+      176
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire",
+    "eaux_pluviales": "3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m",
+    "electricite_telecom": "souterrain",
+    "page": 163
+  },
+  "vigilance": [
+    "Maison individuelle : seulement dans une opération d'ensemble d'au moins 0,5 ha (1AU) ou 3 ha (1AUec) conforme aux OAP ; construction isolée interdite (p.159-161). En 1AUg, habitation seule admise (p.161)",
+    "Arrêt de la CAA de Bordeaux du 14/12/2021 : 1AUt « Lette du vivier », 1AUs « Lily » et 1AU « Lette du petit Cugne » inapplicables (p.158)",
+    "Secteur 1AUa cité dans les dispositions générales (p.5) mais absent du chapitre 1AU",
+    "Renvoi erroné « secteur 1AUZec1 » dans l'article 12 (p.175), probablement 1AUec1 ; renvoi à « l'article UC7 » pour la bande du golf (p.177)",
+    "Loi Littoral : 1AUt en espace proche du rivage (L.121-13) ; 1AUg en continuité du village de Larrigade, conditionné à l'OAP (p.158)",
+    "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) ; bande inconstructible de 12 m le long du massif en 1AUec (p.160-161)",
+    "Plancher à +30 cm au-dessus du terrain naturel ; 1AUs : premier plancher à 21,55 m NGF, sans sous-sol (p.160-161)",
+    "Secteurs à protéger pour motif écologique (L.151-23, diagnostic de juillet 2018) au plan de zonage (p.158)"
+  ]
+}

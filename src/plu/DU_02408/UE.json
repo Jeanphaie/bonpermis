@@ -1,0 +1,207 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu en entier : zone UE (p.33-39). Repris de la fiche UB sans relecture : dispositions générales (p.5-10), annexes et glossaire (p.114-115). La page 37 ne contient que la fin d'une phrase de l'article UE 11.1 (le reste est vraisemblablement une illustration non extraite). Non lu : règlement graphique, liste des servitudes, PPR mouvements de terrain, OAP. Le texte extrait perd les lettres « ti » (ligature) : chiffres et règles relus dans leur contexte, pas de doute relevé.",
+  "document": {
+    "nom": "PLU de Laon, règlement écrit",
+    "partition": "DU_02408",
+    "gpu_doc_id": "67471fc2586a79da1329e7f6433a1f86",
+    "idurba": "02408_PLU_20251215",
+    "fichier": "02408_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 17/02/2026, statut en vigueur). La page de garde parle d'une modification simplifiée, la date de délibération n'y est pas lisible",
+    "communes": [
+      "Laon"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Laon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine destinée à recevoir des constructions et installations nécessaires aux services publics ou d'intérêt collectif. Aucun secteur n'est défini dans le chapitre. Maison individuelle : interdite, sauf logement exclusivement destiné aux personnes dont la présence permanente est nécessaire à la surveillance et à la sécurité des constructions autorisées (gardiennage). Extension d'une habitation existante : non prévue par le texte (ni interdite ni admise expressément), à traiter comme non admise sauf logement de gardiennage",
+    "page": 33
+  },
+  "champ_application": {
+    "texte": "Le règlement ne s'applique pas dans le Site Patrimonial Remarquable de Laon",
+    "page": 5
+  },
+  "interdits": {
+    "texte": "Constructions à usage d'habitation ; création d'établissements industriels, artisanaux, commerciaux et de services ; hébergement hôtelier ; bâtiments agricoles ou forestiers ; entrepôts isolés ; carrières ; dépôts de toute nature ; camping et caravanage ; habitations légères de loisirs ; stationnement de caravanes (sauf sur le terrain de la construction achevée constituant la résidence de l'utilisateur)",
+    "page": 33
+  },
+  "autorises_sous_conditions": {
+    "habitation": {
+      "texte": "Admise seulement si exclusivement destinée au logement des personnes dont la présence permanente est nécessaire pour la surveillance et la sécurité des constructions autorisées",
+      "page": 33
+    },
+    "changement_destination": {
+      "texte": "Admis si la nouvelle destination n'est pas interdite par UE 1 et n'aggrave pas le danger et les inconvénients pour le voisinage",
+      "page": 33
+    },
+    "ferroviaire": {
+      "texte": "Constructions et installations ferroviaires nécessaires à l'exploitation et à l'entretien du réseau ferré",
+      "page": 33
+    },
+    "entrepots": {
+      "texte": "Admis s'ils sont liés aux constructions et installations existantes dans la zone",
+      "page": 33
+    },
+    "activites": {
+      "texte": "Établissements et installations classées ou non, leur extension et mise aux normes, si leur présence est justifiée en milieu urbain, compatibles avec l'habitat environnant et sans gêne ni risque pour le voisinage",
+      "pages": [
+        33,
+        34
+      ]
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux occupations autorisées ou justifiés par la nature du sol ou la topographie",
+      "page": 34
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée ouverte au public, directement ou par passage aménagé sur fonds voisin (ou obtenu par l'article 682 du Code civil). Accès adaptés à l'opération (incendie, ordures ménagères, protection civile, sécurité routière)",
+    "voirie": "voies nouvelles publiques en impasse : demi-tour des véhicules de livraison, d'incendie et de ramassage des ordures",
+    "acces_multiples": "Pas de nombre maximal d'accès. Caractéristiques des accès soumises à l'avis du gestionnaire de la voirie, notamment en cas d'accès multiples",
+    "garages_groupes": "aucune règle en UE (la règle d'un seul accès pour les groupes de garages n'y figure pas)",
+    "interdits": "accès directs sur la RN 2 et la RD 1044",
+    "page": 34
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "definition_lexique": "pas de définition de l'emprise au sol dans le glossaire",
+    "pages": [
+      36,
+      115
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Constructions à usage d'habitation : 10 m au plus au point le plus élevé, hors superstructures. Autres constructions : pas de hauteur maximale fixée",
+    "habitation_max_m": 10,
+    "annexes_max_m": 4,
+    "mesure": "à partir du terrain naturel, au point le plus élevé (hors superstructures). Pas de règle de découpage pour terrain en pente dans ce chapitre",
+    "exceptions": "autres hauteurs « admises ou imposées » pour les constructions et installations nécessaires aux services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "superstructure_lexique": "souches, cheminées, antennes, extracteurs, machineries d'ascenseur, sorties d'escalier en terrasse",
+    "pages": [
+      36,
+      115
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait minimum de 5 m par rapport aux voies et emprises publiques",
+    "min_m": 5,
+    "exceptions": "Autres implantations « admises ou imposées » pour les annexes de 20 m² au plus, et pour les constructions et installations nécessaires aux services publics ou d'intérêt collectif dont l'implantation est commandée par des impératifs techniques liés à l'exploitation ferroviaire",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 35
+  },
+  "limites_separatives": {
+    "regle": "Constructions et installations nécessaires aux services publics ou d'intérêt collectif : en limite séparative, ou à 3 m au moins des limites",
+    "min_m": 3,
+    "exceptions": "Autres implantations « admises ou imposées » pour les équipements dont l'implantation est commandée par des impératifs techniques liés à l'exploitation ferroviaire",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "a_verifier": "la règle ne vise que les constructions nécessaires aux services publics ou d'intérêt collectif : rien n'est écrit pour le logement de gardiennage, les entrepôts ou les annexes",
+    "page": 36
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 36
+  },
+  "aspect_general": {
+    "texte": "Simplicité de volume, unité d'aspect et de matériaux, conservation des vues sur la cathédrale. Refus possible au titre de R.111-27",
+    "derogation": "projet architectural contemporain accepté par la commune sur notice explicative et justificative",
+    "interdits": "pastiche d'une architecture étrangère à la région, constructions précaires",
+    "terrain": "respect des mouvements naturels du sol ; relief artificiel en surélévation apparente interdit ; garage en sous-sol seulement si la pente le permet sans tranchée préjudiciable ; plain-pied de préférence",
+    "pages": [
+      36,
+      37,
+      38
+    ]
+  },
+  "toiture": {
+    "types": "toiture à pente(s) ou toiture terrasse, en harmonie (forme, couleur ou matériaux) avec les bâtiments voisins",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée imposée",
+    "couleurs": "toitures non traitées en terrasse : ton noir, ardoise, brun ou vert foncé",
+    "appendices": "sorties, ventilations et autres appendices en toiture masqués pour préserver les vues vers la cathédrale",
+    "solaire": "capteurs solaires admis s'ils s'intègrent dans l'aspect architectural du bâtiment",
+    "page": 38
+  },
+  "facades": {
+    "texte": "Pas d'article façades ou revêtements extérieurs en UE : seules s'appliquent les dispositions générales de l'article 11.1 (simplicité, unité d'aspect et de matériaux)",
+    "materiaux": null,
+    "page": 38
+  },
+  "ouvertures": {
+    "texte": "Aucune règle sur les ouvertures et menuiseries en UE",
+    "page": 38
+  },
+  "annexes": {
+    "definition": "bâtiment distinct du bâtiment principal, local secondaire de dimensions réduites (pas de surface chiffrée dans le glossaire)",
+    "hauteur_max_m": 4,
+    "seuil_20m2": "20 m² : seuil pour l'assouplissement possible du recul sur voie",
+    "interdits": "aucune interdiction propre aux annexes en UE (pas d'article 11 annexes)",
+    "piscines": "aucune règle propre aux piscines en UE",
+    "pages": [
+      35,
+      36,
+      115
+    ]
+  },
+  "clotures": {
+    "obligatoires": false,
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "mur plein de 1,20 m au plus, pouvant être surmonté d'une grille, d'un grillage ou d'une palissade, le tout à 2 m au plus. Clôtures sobres, sans ornementation fantaisiste, matériaux en harmonie avec les constructions principales",
+    "interdits": "murs en plaques de béton (sauf en soubassement), plaques ciment ou béton entre poteaux saillants, imitations peintes de matériaux naturels, couleurs violentes ou discordantes, grilles aux motifs compliqués",
+    "erp": "pour certains établissements recevant du public, le mur plein peut dépasser 1,20 m et aller au-delà de 2 m (contraintes techniques ou de sécurité publique)",
+    "portails": "aucune règle propre aux portails",
+    "page": 38
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Surfaces libres et délaissés des aires de stationnement en aménagement paysager. Aucun pourcentage d'espace vert imposé, pas de ratio d'arbres par place",
+    "plantations": "essences locales obligatoires (liste en annexe, p.114)",
+    "pages": [
+      39,
+      114
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement au minimum, hors des voies publiques",
+    "autres": "selon les besoins des constructions et les dispositions réglementaires en vigueur, hors des voies publiques ; aucun ratio chiffré",
+    "page": 39
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire (pas de mention de l'assainissement non collectif en UE) ; eaux d'activités avec prétraitement",
+    "eaux_pluviales": "infiltration à la parcelle en premier ; sinon infiltration et stockage ; en dernier recours rejet selon le règlement d'assainissement",
+    "electricite_telecom": "branchements enterrés en priorité",
+    "fibre_recharge": "fourreau pour la fibre et circuit pour la recharge des véhicules électriques dans tout projet d'aménagement",
+    "performance_energetique": "non réglementé (UE 15)",
+    "pages": [
+      34,
+      35,
+      39
+    ]
+  },
+  "vigilance": [
+    "Zone réservée aux équipements : maison neuve interdite, sauf logement de gardiennage (p.33). Extension d'une habitation existante ni prévue ni interdite expressément : à faire confirmer par le service instructeur",
+    "Commerces, services et artisanat : création interdite (p.33)",
+    "Hauteur : 10 m pour l'habitation, aucun plafond pour les autres constructions (p.36). La phrase sur les annexes (4 m) suit celle sur l'habitation : à lire comme applicable à toutes les annexes, mais formulation ambiguë",
+    "Limites séparatives : règle rédigée pour les seuls équipements publics ou d'intérêt collectif (p.36), silence pour les autres constructions admises",
+    "Recul voie, limites et hauteur : exceptions « admises ou imposées », faculté du service instructeur (p.35, 36)",
+    "Page 37 presque vide à l'extraction : une illustration a pu être perdue, sans règle chiffrée manquante apparente",
+    "Vues sur la cathédrale : motif de refus écrit à l'article UE 11.1 (p.36) et masquage des appendices de toiture (p.38)",
+    "Abords de monuments historiques fréquents à Laon : avis de l'architecte des Bâtiments de France, à vérifier parcelle par parcelle (servitude AC1, Géoportail de l'urbanisme)",
+    "Site Patrimonial Remarquable : hors champ de ce règlement (p.5)",
+    "Plan de prévention des risques mouvements de terrain et périmètres de captage sur la commune (p.8)",
+    "Retrait-gonflement des argiles, remontées de nappe, risque sismique, munitions de guerre : cités à titre d'information (p.8)",
+    "Éléments protégés L.151-19 et espaces boisés classés : voir le règlement graphique (p.5, 7)",
+    "Droit de préemption urbain sur les zones U et AU (p.8)"
+  ]
+}

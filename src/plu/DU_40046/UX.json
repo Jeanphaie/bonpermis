@@ -1,0 +1,155 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UX (p.109-118). Pas de lexique dans ce règlement. Non lu : règlement graphique, atlas incendie, PEB.",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques. UXc : commerce (Laouadie, avenue Lyautey, Pastebuch). UXi : mixte commerce, industrie, artisanat (La Mountagnotte, au nord de la RD 652). UXa : activités sur l'aérodrome de Biscarrosse-Parentis (village économique au sens de la loi Littoral)",
+    "page": 109
+  },
+  "interdits": {
+    "texte": "UXc : artisanat, industrie, exploitation agricole ou forestière, habitation. UXa et UXi : exploitation agricole ou forestière et habitation. Partout : camping, caravanes, HLL, résidences mobiles ; déchets non liés à une activité (sauf déchetteries) ; constructions incompatibles avec le voisinage ; carrières",
+    "page": 109
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "ICPE nécessaires aux activités, hors établissements SEVESO",
+      "page": 110
+    },
+    "UXa": {
+      "texte": "Seulement bureaux, commerce, artisanat, industrie et équipements publics",
+      "page": 110
+    },
+    "incendie_foret": {
+      "texte": "Opération en aléa fort ou interface 1 : bande inconstructible de 12 m (6 m avec voie périphérique)",
+      "page": 110
+    },
+    "bruit_aerodromes": {
+      "texte": "Respect du plan d'exposition au bruit",
+      "page": 110
+    }
+  },
+  "acces": {
+    "regle": "Accès de 3,5 m au moins",
+    "portail": "portail en retrait de 5 m, largeur de 3 m au moins, pan coupé à 45°",
+    "interdits": "nouvel accès sur la RD 652 hors zones agglomérées ; accès ou places juxtaposés",
+    "page": 111
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % de l'unité foncière",
+    "definition": "projection verticale ; exclus débords jusqu'à 1 m, sous-sols, piscines",
+    "page": 114
+  },
+  "hauteur": {
+    "UXa_UXc_max_m": 10,
+    "UXi_max_m": 15,
+    "annexes_max_m": 4,
+    "mesure": "depuis le terrain naturel avant travaux, à la partie haute de la sablière ou à l'acrotère",
+    "page": 114
+  },
+  "recul_voie": {
+    "regle": "5 m au moins de l'alignement ; 10 m lorsque la voie borde une zone d'habitat existante ou à urbaniser",
+    "min_m": 5,
+    "routes_departementales": "35 m de l'axe de la RD 652 hors zones agglomérées ; clôtures à 4 m de l'axe plus les dépendances",
+    "exceptions": "terrain d'angle, reconstruction à l'identique, ouvrages techniques de 20 m² au plus",
+    "page": 112
+  },
+  "limites_separatives": {
+    "regle": "En limite (latérale ou de fond) ou en retrait d ≥ H/2 avec 3 m minimum ; 10 m minimum en limite de zone au contact d'une zone d'habitat",
+    "min_m": 3,
+    "incendie": "recul majoré par rapport à la zone d'aléa fort de feu de forêt : 20 m pour l'industrie, 30 m pour les ICPE à risque d'incendie ou d'explosion",
+    "icpe": "implantation plus contraignante « pourra être imposée »",
+    "page": 113
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins",
+    "page": 113
+  },
+  "aspect_general": {
+    "texte": "Qualité architecturale, volumes simples, unité des matériaux ; rythmes recherchés sur les grands volumes",
+    "page": 115
+  },
+  "toiture": {
+    "regle": "Deux pans ou deux pans et croupes, volumes peu nombreux ; tous matériaux ; teintes vives interdites",
+    "pente_pct": null,
+    "page": 115
+  },
+  "facades": {
+    "materiaux": "enduit clair (blanc, blanc cassé, sable clair) lissé, taloché ou projeté fin ; bardage bois ; bardage métallique laqué ou plastique ; façades tout verre autorisées",
+    "interdits": "couleurs vives ou agressives (couleurs d'entreprise sur une surface limitée), matériaux à enduire laissés nus",
+    "equipements": "chauffage et climatisation non visibles du domaine public",
+    "page": 115
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre hors recherche de rythme",
+    "page": 115
+  },
+  "annexes": {
+    "hauteur_max_m": 4,
+    "facades": "traitées avec le même soin que les façades principales",
+    "page": [
+      114,
+      115
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.8,
+    "types": "sur voie et en limites : treillage métallique doublé de haies d'essences rustiques, ou claire-voie",
+    "interdits": "haies mono-spécifiques de résineux",
+    "page": 115
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "texte": "20 % minimum de pleine terre par parcelle, enherbée et plantée ; 1 arbre de haute tige (10/12) pour 50 m² de pleine terre",
+    "stationnement": "1 arbre pour 4 places",
+    "depots": "interdits en façade sur voie, masqués par une haie épaisse persistante",
+    "old": "débroussaillement de toute la parcelle en zone urbaine",
+    "pages": [
+      117,
+      118
+    ]
+  },
+  "stationnement": {
+    "habitation": "2 places par logement",
+    "bureaux": "1 place par 25 m² jusqu'à 100 m², puis 1 par 50 m²",
+    "commerce": "2 places jusqu'à 70 m² de vente, puis 1 par 25 m²",
+    "artisanat_industrie": "2 places jusqu'à 100 m², puis 1 par 30 m²",
+    "page": 116
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif ; à défaut, dispositif agréé",
+    "eaux_pluviales": "3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m",
+    "electricite_telecom": "souterrain",
+    "pages": [
+      111,
+      112
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle : non. Habitation interdite dans tous les secteurs (p.109). La norme de stationnement « habitation » (p.116) ne vaut que pour l'existant",
+    "Recul de 10 m sur voie et sur limite au contact des zones d'habitat (p.112-113)",
+    "Recul majoré de 20 à 30 m face à l'aléa fort de feu de forêt (p.113)",
+    "UXa : plan d'exposition au bruit et servitudes aéronautiques de l'aérodrome à vérifier"
+  ]
+}

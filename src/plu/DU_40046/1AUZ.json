@@ -1,0 +1,240 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone 1AUZ (p.139-157). Pas de lexique dans ce règlement. Non lu : plans de composition et aires d'implantation du secteur 1AUZec3, secteurs D, E et H (p.156-157, images), schémas, plan d'aménagement de zone de la ZAC de Lapuyade valant OAP, règlement graphique (points de passage).",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "1AUZ",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser de la ZAC de Lapuyade (approuvée le 28 juin 2010), 53 ha au nord-est du centre-ville, aménagée par tranches selon le plan d'aménagement de zone valant OAP, points du plan de zonage reliés entre eux. Objectif de 25 % de logements aidés et plus de 40 % d'espaces verts. Secteurs : 1AUZec1 collectif et semi-collectif discontinu ; 1AUZec2 semi-collectif et individuel dense continu ou semi-continu ; 1AUZec3 individuel pavillonnaire ; 1AUZep naturel protégé (stations de bruyère du Portugal, Erica lusitanica)",
+    "page": 139
+  },
+  "interdits": {
+    "texte": "Constructions isolées ou indépendantes d'une opération d'aménagement groupé ; opérations incompatibles avec les Orientations d'Aménagement ; commerces de plus de 300 m² de surface de plancher ; industrie, exploitation agricole ou forestière, entrepôt ; camping, caravanes, HLL ; dépôts de déchets ; constructions incompatibles avec le voisinage ; carrières ; en 1AUZep, tout aménagement sauf mise en valeur et préservation des stations de bruyère du Portugal",
+    "pages": [
+      139,
+      140
+    ]
+  },
+  "autorises_sous_conditions": {
+    "operations_amenagement": {
+      "texte": "Lotissements et groupes d'habitations conformes aux orientations d'aménagement, sans terrains enclavés, sans compromettre le reste de la zone, raccordés aux réseaux, respectant les points de passage obligés",
+      "page": 140
+    },
+    "equipements": {
+      "texte": "Ouvrages techniques et équipements publics intégrés à un schéma cohérent",
+      "page": 140
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique (L.111-15)",
+      "page": 140
+    },
+    "incendie_foret": {
+      "texte": "Opération en aléa fort ou interface : bande inconstructible de 12 m (6 m avec voie périphérique), accès au massif tous les 500 m",
+      "pages": [
+        140,
+        141
+      ]
+    },
+    "plancher_surleve": {
+      "texte": "Constructions nouvelles avec plancher à +30 cm au moins au-dessus du terrain naturel (hors annexes)",
+      "page": 141
+    }
+  },
+  "acces": {
+    "regle": "Accès direct, largeur de 3,50 m au moins",
+    "portail": "portail en retrait de 5 m des voies publiques et privées (sas pour conteneur), sauf en 1AUZec1, 1AUZec2 et pour les équipements publics",
+    "interdits": "bande d'accès ou servitude de passage ; accès ou places juxtaposés",
+    "voirie": "schéma de desserte de l'OAP et points de passage : 1AUZec1 C1, D1 ; 1AUZec2 A2, B2, C2, D2, G2, H2 ; 1AUZec3 D3 à N3 ; impasse définitive de 60 m au plus",
+    "pages": [
+      141,
+      142
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "1AUZec1_pct": 40,
+    "1AUZec2_pct": 50,
+    "1AUZec3_pct": 30,
+    "regle": "Appréciée lot par lot (R.151-21). 1AUZec1 : 40 % ; 1AUZec2 : 50 % ; 1AUZec3 : 30 %",
+    "definition": "Projection verticale ; exclus débords jusqu'à 1 m, sous-sols, piscines",
+    "surface_plancher_max": "1AUZec1 : 30 000 m² ; 1AUZec2 : 40 000 m² ; 1AUZec3 : 40 400 m² (article 14)",
+    "pages": [
+      146,
+      155
+    ]
+  },
+  "hauteur": {
+    "1AUZec1": {
+      "sabliere_acrotere_max_m": 9,
+      "faitage_max_m": 12,
+      "attique": "attique en retrait de 2 m, 50 % au plus du niveau inférieur : 12 m à la sablière ou à l'acrotère, 14 m au faîtage",
+      "bonus_stationnement": "+1,50 m pour un niveau semi-enterré de stationnement d'au moins 1,20 m"
+    },
+    "1AUZec2_1AUZec3": {
+      "sabliere_acrotere_max_m": 6,
+      "faitage_max_m": 9,
+      "attique": "attique en retrait de 2 m, 50 % au plus : 9 m à la sablière ou à l'acrotère, 11 m au faîtage"
+    },
+    "annexes": "3,50 m à l'égout ; en limite latérale 3,50 m en tout point",
+    "mesure": "depuis le terrain naturel avant travaux, à la partie haute de la sablière (intersection arase du mur et sous-face de l'avant-toit) ou au sommet de l'acrotère ; acrotère augmentable de 1 m pour garde-corps",
+    "pages": [
+      147,
+      148
+    ]
+  },
+  "recul_voie": {
+    "1AUZec1": "retrait de 5 m au moins des voies publiques et privées, sauf indication graphique",
+    "1AUZec2": "en limite d'emprise ou en retrait de 5 m au moins",
+    "1AUZec3": "aires d'implantation du plan de composition annexé ; à défaut, retrait de 5 m au moins ; en cas de réunion de lots, retraits reportés sur la nouvelle limite",
+    "min_m": 5,
+    "exception": "limite non linéaire avec le domaine public : implantation dans la bande des 5 m « pourra être autorisée » ; alignement sur au moins la moitié de la façade",
+    "nature_exception": "faculté du service instructeur",
+    "piscines": "3 m minimum",
+    "pages": [
+      143,
+      144
+    ]
+  },
+  "limites_separatives": {
+    "1AUZec1": "retrait des limites latérales d ≥ H/2 avec 3 m minimum ; limite arrière à 4 m minimum",
+    "1AUZec2": "sur les deux limites latérales, ou sur l'une et en retrait de l'autre (d ≥ H/2, 3 m minimum) ; arrière à 4 m si la façade a des baies",
+    "1AUZec3": "dans les aires d'implantation du plan de composition ; semi-continu sur une seule limite latérale avec, dans la bande de 0 à 3,5 m, 4,50 m au faîtage et 3 m à la sablière, retrait de l'autre d ≥ H/2 (3 m minimum), arrière à 4 m ; ou discontinu : retrait de toutes les limites d ≥ H/2, 3 m minimum",
+    "min_m": 3,
+    "piscines": "3 m minimum des limites latérales et arrières",
+    "pages": [
+      144,
+      145
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "espace suffisant, 3 m minimum ; 1AUZec1 : d ≥ H/2 avec 5 m minimum, façade avec baie d = H avec 9 m minimum",
+    "a_verifier": "liaisons entre bâtiments « devra être générateur de d'emprise au sol », rédaction douteuse",
+    "pages": [
+      145,
+      146
+    ]
+  },
+  "aspect_general": {
+    "texte": "Caractère forestier et de quartier jardin ; architecture traditionnelle locale, contemporaine ou environnementale possible (L.111-16)",
+    "interdits": "pastiches",
+    "page": 149
+  },
+  "toiture": {
+    "types": "deux pans minimum ; toitures contemporaines ou environnementales possibles",
+    "pente_pct": "35 % à 45 %",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles terre cuite canal à fort galbe, teinte unie claire ; tuiles noires ou vernissées interdites",
+    "orientation": "égouts et faîtages parallèles ou perpendiculaires à la voie ou aux limites latérales",
+    "solaire": "intégré à l'architecture",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées »",
+    "page": 149
+  },
+  "facades": {
+    "enduits": "teinte claire, lissé, taloché ou projeté fin ; enduits bruts peints",
+    "bardage": "bardage bois d'aspect naturel admis",
+    "menuiseries": "peintes, laquées ou pré-teintées ; ton bois interdit ; deux couleurs",
+    "equipements": "climatiseurs et paraboles non visibles du domaine public",
+    "pages": [
+      149,
+      150
+    ]
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales (hauteur supérieure à la largeur), baies vitrées permises, menuiseries en fond de tableau",
+    "page": 149
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m ou toiture terrasse contemporaine",
+    "facades": "comme la construction principale ou bardage bois naturel",
+    "hauteur": "3,50 m à l'égout",
+    "garage": "garage individuel de 15 m² et 5 m de profondeur au moins",
+    "piscines": "hors emprise ; 3 m des voies et des limites",
+    "pages": [
+      148,
+      150,
+      152
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.4,
+    "1AUZec1": "limites : grillage foncé ou haie vive locale, 1,80 m",
+    "1AUZec2": "limites : de préférence parois opaques ou claire-voie (mur, panneaux bois), haie ou ganivelle, 1,80 m",
+    "1AUZec3": "limites : grillage foncé doublé ou non d'une haie, 1,80 m ; sur la limite bâtie, planches de bois verticales de 1,80 m ; mur enduit de 1,80 m sur 7 m au plus depuis la façade arrière si construction en limite",
+    "sur_voie": "haie vive locale de 2 m au plus (doublable d'un treillage foncé) ou ganivelle de 1,20 m",
+    "interdits": "brande, ossature béton brut, bois tressés",
+    "a_verifier": "plafond de 1,40 m sur voie contredit par les haies admises jusqu'à 2 m",
+    "pages": [
+      150,
+      151
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "1AUZec1_pct": 40,
+    "1AUZec2_pct": 40,
+    "1AUZec3_pct": 60,
+    "texte": "Espace libre planté par parcelle : 40 % (1AUZec1, 1AUZec2), 60 % (1AUZec3), dont 80 % au moins en pleine terre traitée en espace vert ; 30 % du terrain d'assiette de l'opération en espace collectif paysager",
+    "arbres": "taille adulte de 10 à 15 m ; 1 arbre (10/12) pour 4 places ; feuillus préservés sur 10 m depuis l'axe des crastes ; couvert forestier reconstitué",
+    "stationnement": "interdit dans la marge de recul sauf au droit du garage",
+    "old": "débroussaillement obligatoire (ZAC et lotissements visés)",
+    "pages": [
+      153,
+      154,
+      155
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places par logement",
+    "collectif": "1 / 1,5 / 2 places (40 m², 75 m²)",
+    "bureaux": "1 place par 15 m² jusqu'à 100 m², puis 1 par 30 m²",
+    "commerce_artisanat": "2 places jusqu'à 70 m², puis 1 par 25 m²",
+    "hotel": "0,5 place par chambre",
+    "velos": "collectif : 1 place par logement",
+    "constructions_nouvelles": "50 % au moins des places dans le bâti ; garage individuel de 15 m² et 5 m de profondeur au moins",
+    "dimensions": "12,50 m² (individuel), 25 m² (autres), largeur 2,50 m",
+    "recharge": "parcs clos des immeubles d'au moins deux logements alimentés",
+    "pages": [
+      151,
+      152,
+      153
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire",
+    "eaux_pluviales": "résorption sur la parcelle, 3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe",
+    "electricite_telecom": "branchements souterrains",
+    "pages": [
+      142,
+      143
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle : possible seulement dans une opération d'aménagement groupée conforme au plan d'aménagement de la ZAC ; construction isolée interdite (p.139). 1AUZep inconstructible",
+    "Plans de composition et aires d'implantation du secteur 1AUZec3 (p.156-157) : images non lues, ils fixent l'implantation des maisons",
+    "Plafonds de surface de plancher par secteur (article 14, p.155) : à suivre au fil des tranches",
+    "Plancher à +30 cm au-dessus du terrain naturel (p.141)",
+    "50 % des places de stationnement dans le bâti, y compris pour une maison : lecture littérale (p.152)",
+    "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) pour les opérations en aléa fort ou interface (p.140)",
+    "Bruyère du Portugal (1AUZep) : protection écologique (p.139-140)"
+  ]
+}

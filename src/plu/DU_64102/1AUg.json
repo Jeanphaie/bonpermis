@@ -1,0 +1,170 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone 1AUg (p.351-368) lue par extraction des articles 1, 2, 6, 7, 9 à 13 et recherches ciblées ; articles 3, 4, 8 et le détail des clôtures non relus intégralement. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "1AUg",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Terrains peu ou pas urbanisés du secteur du Prissé ; urbanisation conditionnée aux équipements internes et à un projet d'aménagement d'ensemble (lotissement, ZAC, projet d'ensemble) ; habitat et équipements collectifs dont un pôle médical ; retrait de l'alignement, ordre discontinu. Deux OAP (document 2B)",
+    "page": 351
+  },
+  "secteurs": [],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts ; nouvel artisanat hors article 2 ; agricole ; habitations légères de loisirs ; camping ; caravanes ; carrières ; reconstruction hors article 2 ; tout ce qui n'est pas mentionné à l'article 2",
+    "page": 351
+  },
+  "autorises_sous_conditions": {
+    "condition_generale": {
+      "texte": "Dans un projet d'aménagement d'ensemble ou sans compromettre l'aménagement de la zone, avec desserte interne suffisante",
+      "page": 352
+    },
+    "destinations": {
+      "texte": "Habitations, hôtellerie, commerce de détail, bureaux et services, stationnement, équipements, lotissements",
+      "page": 352
+    }
+  },
+  "acces": {
+    "regle": "Articles 3 et 4 non relus en détail",
+    "pages": [
+      353,
+      354,
+      355
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 358
+  },
+  "hauteur": {
+    "principe": "façade + toiture",
+    "facade_max_m": {
+      "equipements": 28,
+      "habitation": 17,
+      "hotellerie": 17,
+      "autres": 11.3
+    },
+    "exceptions_graphiques": "parcelles du document 3B-1 secteur 4 : hauteurs spécifiques ; périmètre « habitat collectif haut » de l'OAP secteur 5 : jusqu'à R+8 sur 30 % de la surface de plancher du programme",
+    "majoration": "+1,50 m au plus sous conditions (comme UB)",
+    "toiture": "toiture au plus 4 m au-dessus de la façade au faîtage, 3 m à l'acrotère de l'attique",
+    "mesure": "sol naturel avant travaux ; section de 20 m en pente ; sous-face de toiture ou acrotère ; attique au sol fini de la terrasse",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      358,
+      359
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 10 m : retrait d'au moins 4 m de l'alignement ou marge de recul ; voie de 10 m ou moins : au moins 9 m de l'axe ou marge de recul",
+    "min_m": 4,
+    "page": 356
+  },
+  "limites_separatives": {
+    "regle": "À 2 m au moins ou sur une des limites, et D au moins H - 3 ; correction si terrain plus haut en limite",
+    "min_m": 2,
+    "annexes": "3 m de haut au plus en limite",
+    "zone_N": "en limite avec la zone N, implantation en limite possible pour une meilleure insertion",
+    "nature_exception": "faculté du service instructeur",
+    "page": 357
+  },
+  "entre_constructions": {
+    "regle": "Angle de 60° devant les baies des pièces principales",
+    "min_m": null,
+    "page": 357
+  },
+  "aspect_general": {
+    "texte": "Aucune référence stylistique privilégiée ; inspiration traditionnelle sous conditions ; adaptation à la topographie ; patrimoine L.151-19 à préserver",
+    "pages": [
+      359,
+      360
+    ]
+  },
+  "toiture": {
+    "pente": "pentes traditionnelles 35 à 45 % ; autres pentes pour technologies particulières",
+    "pente_pct": [
+      35,
+      45
+    ],
+    "ouvertures_de_toit": "proportionnées",
+    "page": 361
+  },
+  "facades": {
+    "regle": "rythme harmonisé avec les voisins, toutes façades traitées avec soin, coloration générale et traditionnelle de la ville sauf parti valorisant",
+    "interdits": "matériaux à enduire laissés nus ou seulement peints, bardages plastiques nervurés et plaques plastiques, carreaux vernissés ou de grès, placages de pierres étrangères à la région (admissibles si parti architectural cohérent et sobre)",
+    "devantures": "respect des éléments structurels du bâtiment",
+    "antennes": "à l'intérieur ou sans saillie des façades sauf impossibilité",
+    "pages": [
+      360,
+      361
+    ]
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée",
+    "page": 361
+  },
+  "annexes": {
+    "limites": "3 m de haut au plus en limite",
+    "pages": [
+      357,
+      475
+    ]
+  },
+  "piscines": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "clotures": {
+    "alignement": "1,80 m ; murs pleins 1,50 m sauf pierre ; soubassement mixte de 0,60 m à 1,20 m (texte proche de UB)",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "limites_separatives": "1,80 m, continuité écologique",
+    "page": 362
+  },
+  "espaces_libres": {
+    "min_pct": 30,
+    "bande_retrait_min_pct": 40,
+    "regle": "30 % de l'unité foncière et 40 % de la bande de retrait (sauf alignement et façade de moins de 12 m) ; 25 % pour une extension ; commerce : 10 % et 30 %",
+    "pleine_terre_min_pct": null,
+    "page": 367
+  },
+  "stationnement": {
+    "logement": "1,6 place par logement",
+    "collectif": "20 % visiteurs ; au-delà de 20 logements 50 % en sous-sol",
+    "page": 364
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison ou extension d'habitation : admise dans un projet d'ensemble ou si elle ne compromet pas l'aménagement de la zone (appréciation du service instructeur)",
+    "Hauteurs très élevées possibles (17 m habitat, 28 m équipements, R+8 dans un périmètre de l'OAP) : vérifier le document graphique 3B-1 secteur 4 et l'OAP secteur 5",
+    "Articles 3, 4 et 8 non relus en détail"
+  ]
+}

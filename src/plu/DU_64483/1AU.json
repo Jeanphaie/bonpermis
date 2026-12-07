@@ -1,0 +1,165 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone 1AU (p.192-210). Pas de lexique dans les dispositions générales. Non lu : OAP des sites Ur Mendi, Balcoïn, Karcingo Borda et Errota Zahar (polygones d'implantation, densités, gradation des hauteurs), règlement graphique (secteur de mixité sociale).",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à caractère naturel ouverte à l'urbanisation immédiate, réseaux suffisants en périphérie, dans le respect des OAP et du règlement. Vocation principale de logement, commerces, bureaux et services admis. 4 sites : Ur Mendi (chemin d'Ametzague), Balcoïn (avenue Lahanchipia) et Karcingo Borda dans l'ancienne ZAC de Karsinenea ; Errota Zahar au Sud de la commune, « hameau nouveau intégré à l'environnement » au sens de L.121-8",
+    "page": 192
+  },
+  "interdits": {
+    "texte": "Industrie, artisanat, destination exclusive d'entrepôts, exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères (sauf cas admis), dépôts de véhicules et de toute nature, carrières. Sur Errota Zahar : commerce de gros et hébergement hôtelier interdits",
+    "page": 195
+  },
+  "autorises_sous_conditions": {
+    "operations_d_ensemble": {
+      "texte": "Seules les opérations d'ensemble (lotissements d'habitation, habitat collectif, opérations groupées) sont admises, à condition simultanément de respecter les OAP, de ne pas créer de terrains enclavés ou délaissés, de porter sur 0,5 ha au moins (un reliquat de moins de 0,5 ha en fin d'opération pouvant être construit), de ne pas compromettre l'urbanisation du reste de la zone et d'être immédiatement raccordables à tous les réseaux",
+      "page": 193
+    },
+    "destinations": {
+      "texte": "Dans ces opérations : habitation, commerce, hébergement hôtelier, bureaux, activités de services ; ICPE liées au commerce de détail, à l'artisanat ou aux services ; affouillements nécessaires ; constructions légères pour manifestation, chantier, bâtiment public ou abri de jardin ; reconstruction à l'identique après moins de 10 ans",
+      "pages": [
+        193,
+        194
+      ]
+    },
+    "risques": {
+      "texte": "Remontées de nappe (plancher +0,30 m, pas de sous-sol dans les secteurs sensibles) et argiles",
+      "page": 194
+    },
+    "mixite_sociale": {
+      "texte": "Hors Errota Zahar : secteur de mixité sociale du plan de zonage et OAP : au moins 50 % des logements et de la surface de plancher d'habitation en locatif social (PLUS, PLAI, PLS) et 20 % en accession sociale (PSLA) sur l'ensemble de la zone 1AU considérée ; applicable aussi aux restructurations lourdes, changements de destination et divisions. Errota Zahar : non réglementé",
+      "page": 195
+    }
+  },
+  "acces": {
+    "regle": "Voies conformes aux principes des OAP (espaces publics et réseaux de déplacements ; circulations, voiries et stationnement de chaque site) ; impasses seulement si prévues par l'OAP, avec retournement des secours",
+    "page": 208
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementée par unité foncière ; respect des « principes de densité » et de la gradation de densité des OAP de chaque site",
+    "page": 198
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Gradation selon les OAP : Ur Mendi et Karcingo Borda de 2 niveaux (R+1) à 4 niveaux (R+3) ; Balcoïn de 2 niveaux (R+1) à 3 niveaux (R+2) ; Errota Zahar 2 niveaux (R+1) au plus",
+    "niveaux_max": {
+      "Ur Mendi": 4,
+      "Karcingo Borda": 4,
+      "Balcoïn": 3,
+      "Errota Zahar": 2
+    },
+    "hauteur_relative_voie": "H ≤ D (alignement opposé)",
+    "hauteur_relative_limites": "H ≤ D + 3 m",
+    "mesure": "définitions des niveaux comme en zone U (plus de 1,80 m sous dalle ; plancher bas à plus de 1 m compté comme deuxième niveau), a priori, non relues ligne à ligne",
+    "pages": [
+      199,
+      200
+    ]
+  },
+  "recul_voie": {
+    "regle": "Respect des schémas des OAP (polygones d'implantation, marges de recul) et, en outre, retrait de 5 m depuis la limite d'emprise si plateforme de plus de 10 m, 10 m depuis l'axe si moins de 10 m ; A63 : 60 m de l'axe (habitation, restauration, hébergement) ou 40 m (autres)",
+    "min_m": 5,
+    "exceptions": "Autre implantation « admise ou imposée » pour équipements techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "page": 196
+  },
+  "limites_separatives": {
+    "regle": "Respect des OAP ; en outre D ≥ H/2 ; sur la limite ou à 2 m au moins",
+    "min_m": 2,
+    "page": 197
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non relu en détail",
+    "page": 198
+  },
+  "aspect_general": {
+    "texte": "Intégration ; architecture contemporaine admise après examen des choix architecturaux et techniques",
+    "page": 201
+  },
+  "toiture": {
+    "types": "Deux pans ou deux pans et croupes ; toits plats en architecture contemporaine",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "couverture": "tuiles canal ou similaire si pente",
+    "page": 202
+  },
+  "facades": {
+    "regle": "Prescriptions de façade comparables aux zones U (matériaux, couleurs, menuiseries), non relues ligne à ligne",
+    "pages": [
+      201,
+      202
+    ]
+  },
+  "ouvertures": {
+    "regle": "Comme les zones U, a priori",
+    "page": 201
+  },
+  "annexes": {
+    "regle": null,
+    "texte": "Pas de règle propre relevée ; abris de jardin admis comme constructions légères",
+    "page": 194
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "texte": "Sur voie : mur bahut de 1 m au plus surmonté de claire-voie ou grillage doublé de haie, 1,50 m au plus (comme UB, a priori). En limites séparatives privées : murs de 1,50 m au plus",
+    "pages": [
+      202,
+      203
+    ]
+  },
+  "espaces_libres": {
+    "surface_vegetalisee_min_pct": 15,
+    "part_pleine_terre_de_la_surface_vegetalisee_pct": 50,
+    "texte": "Par unité foncière : 15 % au moins en surface végétalisée, dont 50 % au moins en pleine terre. Errota Zahar : surface végétalisée portée à 40 %. Espaces verts collectifs de l'opération selon les OAP et jamais inférieurs à 10 % de l'emprise totale de l'opération (surlargeurs de voies de 3,50 m au moins, placettes, franges paysagères, noues). Parkings de plus de 200 m² : 1 arbre de moyenne tige (8 à 10 m adulte) pour 4 places",
+    "Errota_Zahar_surface_vegetalisee_pct": 40,
+    "espaces_verts_collectifs_min_pct": 10,
+    "pages": [
+      203,
+      204
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement, 1 pour LLS et accession sociale ; places visiteurs 1 pour 5 logements au-delà de 20 logements (comme UC)",
+    "commerce": "1 place pour 50 m² de surface de vente à partir de 100 m²",
+    "velos": "règle des zones U",
+    "pages": [
+      205,
+      206,
+      207
+    ]
+  },
+  "reseaux": {
+    "texte": "Raccordement immédiat à tous les réseaux exigé pour les opérations ; règles communes aux zones U",
+    "pages": [
+      193,
+      209,
+      210
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle isolée impossible : seules les opérations d'ensemble d'au moins 0,5 ha conformes aux OAP sont admises (p.193)",
+    "Loi Littoral : Errota Zahar est un « hameau nouveau intégré à l'environnement » (L.121-8) (p.192)",
+    "Mixité sociale forte : 50 % de LLS et 20 % de PSLA hors Errota Zahar (p.195)",
+    "Hauteurs, densités et implantations renvoyées aux OAP non lues (p.196-200)",
+    "Incohérence : limites séparatives D ≥ H/2 mais hauteur relative H ≤ D + 3 m ; numérotation doublée (deux alinéas 3) dans les interdits (p.195, 197, 199)"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15), zone 1AUy (p.117-123). Non lu : p.13 (schéma des hauteurs, image), règlement graphique (emplacements réservés, flèches de raccordement, lignes d'implantation, parcs protégés). La zone est écrite « IAUy », « I AUy », « 1AUy » ou « 1Auy » selon les pages. Texte extrait correct.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "1AUy",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "alias_zone": [
+    "IAUy",
+    "I AUy",
+    "1Auy"
+  ],
+  "vocation": {
+    "texte": "Espaces non ou insuffisamment équipés destinés à l'extension de l'urbanisation à court terme, par projets portant sur l'ensemble de chaque secteur (projet d'ensemble, lotissement, groupement d'habitations, AFU). Secteur IAUy : urbanisation de même type que la zone UY (activités)",
+    "page": 117
+  },
+  "interdits": {
+    "texte": "Habitations, hôtels et résidences hôtelières (sauf article 2), nouvelles installations classées soumises à autorisation, camping et caravanage, exploitations agricoles, stationnement isolé de caravanes, résidences mobiles, carrières. Parcs protégés : constructions interdites sauf article 2",
+    "page": 117
+  },
+  "autorises_sous_conditions": {
+    "ouvrages_publics": {
+      "texte": "Ouvrages techniques des services publics et affouillements ou exhaussements liés, s'ils ne compromettent pas l'aménagement du secteur",
+      "page": 118
+    },
+    "icpe": {
+      "texte": "Installations classées soumises à déclaration compatibles avec le voisinage",
+      "page": 118
+    },
+    "existant": {
+      "texte": "Réaménagement et changement de destination des locaux existants pour des activités sportives, d'animation ou de loisir sans entraver l'aménagement de la zone. Extension des activités industrielles et artisanales hors aménagement d'ensemble jusqu'à 50 % de l'emprise existante",
+      "page": 118
+    },
+    "hotels": {
+      "texte": "Hôtels et résidences hôtelières jusqu'à 3500 m² de surface de plancher sur l'ensemble de la zone",
+      "page": 118
+    },
+    "parcs_proteges": {
+      "texte": "Seulement : aménagements légers, extension mesurée de 25 m² dont 20 m² de surface de plancher, abris de 9 m², garages et locaux techniques de 3,50 m et 25 m², piscines non couvertes sans emprise, stationnement sous boisé, structures temporaires, ouvrages publics, eaux pluviales, services publics de 20 m²",
+      "page": 118
+    }
+  },
+  "conditions_ouverture": {
+    "texte": "Urbanisation par projets portant sur l'ensemble de chaque secteur ; extension des activités existantes possible hors aménagement d'ensemble dans la limite de 50 % d'emprise supplémentaire",
+    "pages": [
+      117,
+      118
+    ]
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage. Accès adaptés à l'incendie et à la sécurité. Impasses temporaires ou définitives si parti d'aménagement délibéré. L'aménagement d'ensemble tient compte des voiries projetées et des points de raccordement (flèches noires) portés au plan, adaptables",
+    "pages": [
+      118,
+      119
+    ]
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 119
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de l'unité foncière",
+    "page": 121
+  },
+  "hauteur": {
+    "max_m": 10,
+    "regle": "10 m. Pour les constructions d'activités, hauteurs supérieures « peuvent être acceptées » si justifiées techniquement",
+    "mesure": "depuis le sol naturel de la parcelle (dispositions générales B-7 b) jusqu'au sommet, ouvrages techniques, cheminées et superstructures exclus",
+    "SPR": "en cas de divergence avec le SPR, la servitude la plus récente s'applique",
+    "a_verifier": "renvoi interne au « paragraphe 3 ci-dessus » au lieu du 2",
+    "pages": [
+      10,
+      121
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sans ligne au plan : 25 m (activités) et 35 m (habitations) de l'axe de la D810 et du boulevard du BAB ; 5 m de l'alignement si plateforme de 10 m au moins ; 10 m de l'axe des autres voies ; 4 m des cours d'eau. Le plan peut imposer une ligne stricte ou une marge de 0 à 4,00 m",
+    "min_m": 5,
+    "stockage": "stockages et expositions à plus de 10,00 m de l'alignement, ramenés à 3,00 m en secteur IAUy",
+    "exceptions": "Implantation différente « acceptée ou imposée » : architecture, arbres, sécurité, extension, intérêt général",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 120
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 4,00 m au moins ; en outre D ≥ h - 5 m",
+    "min_m": 4,
+    "pignon": "dépassement de 1 m admis pour pignons en limite",
+    "saillies": "éléments non clos admis dans la bande de 4,00 m",
+    "exceptions": "réseaux : implantation différente « peut être acceptée »",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 120
+  },
+  "entre_constructions": {
+    "regle": "Quart de la somme des hauteurs, minimum 2 m",
+    "min_m": 2,
+    "page": 121
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte au caractère des lieux. Lotissement refusable",
+    "page": 121
+  },
+  "toiture": {
+    "pente_deg": null,
+    "regle": "Aucune pente imposée",
+    "interdits": "bac acier en toiture et bardage, sauf photovoltaïque et bâtiments commerciaux, industriels, entrepôts",
+    "page": 122
+  },
+  "facades": {
+    "regle": "Aucune règle de matériaux ou couleurs hors bac acier en bardage",
+    "page": 122
+  },
+  "ouvertures": {
+    "volets_roulants": "coffre extérieur interdit, coffre intérieur autorisé",
+    "page": 122
+  },
+  "annexes": {
+    "regle": "Pas de règle propre hors parcs protégés",
+    "page": 118
+  },
+  "piscines": {
+    "regle": "Aucune règle propre ; piscines non couvertes hors emprise au sol (dispositions générales)",
+    "page": 9
+  },
+  "clotures": {
+    "hauteur_max_m": 2.5,
+    "regle": "2,50 m au plus, harmonisées avec les clôtures voisines ; plus haut si justifié techniquement",
+    "interdits": "grillage sans haie, panneaux béton, plastique, clins de bois",
+    "pages": [
+      121,
+      122
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage. Alignements d'arbres conservés et complétés ; plantations imposables sur les parkings ; conservation d'arbres de haute tige et plantation de grands sujets imposables ; EBC ; zonage pluvial",
+    "pages": [
+      122,
+      123
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places par logement",
+    "hotels": "1 place par chambre, minimum 1 pour 60 m²",
+    "commerces_bureaux_services": "2 places plus 1 pour 30 m²",
+    "entrepots_artisanat": "1 pour 100 m², minimum 1 par activité",
+    "existant": "seuls les besoins nouveaux",
+    "a_verifier": "premier alinéa de l'article recopié deux fois",
+    "page": 122
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire, prétraitement industriel",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération",
+    "reseaux_cables": "enterrés",
+    "page": 119
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 123
+  },
+  "vigilance": [
+    "Zone d'activités à urbaniser : maison et extension d'habitation interdites (habitations interdites, aucun logement de fonction prévu, contrairement à UY) (p.117)",
+    "Urbanisation par projet d'ensemble sur chaque secteur ; voiries projetées et points de raccordement au plan à respecter (p.117, 119)",
+    "Hôtels plafonnés à 3500 m² de surface de plancher sur l'ensemble de la zone : capacité restante à vérifier (p.118)",
+    "Pas d'OAP citée dans ce chapitre ; à vérifier dans le dossier (seule l'OAP 18 00 est publiée au Géoportail)",
+    "Dépassement de hauteur et exceptions d'implantation : faculté du service instructeur (p.120, 121)",
+    "Page 13 (schéma des hauteurs) non lisible en texte"
+  ]
+}

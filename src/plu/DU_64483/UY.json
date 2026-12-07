@@ -1,0 +1,168 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UY (p.174-191). Pas de lexique dans les dispositions générales. Non lu : règlement graphique (bandes de recul A63 et RD 810, cours d'eau), PPRi.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine spécialisée pour les activités économiques (industrie, artisanat, tertiaire, commerce, hôtellerie, services) : ZAE de Jalday et Layats, centre commercial d'Urtaburu, emprise de Larrebidea entre RD 810 et A63 hors enveloppe agglomérée. UY : production industrielle et artisanale. UYa et UYb (Layats et ancien lotissement Jalday 3) : règles d'implantation et de hauteur propres. UYc : commerce de biens lourds. Sous-secteur UYac (partie de Layats réservée au commerce)",
+    "page": 174
+  },
+  "interdits": {
+    "texte": "Habitation (sauf logement de gardiennage), commerces et activités de service (sauf cas admis), bureaux et hébergement hôtelier (sauf UYc et UYac), exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères, dépôts et carrières",
+    "page": 177
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "ICPE nécessaires aux activités de la zone, rendues compatibles",
+      "page": 175
+    },
+    "logement_gardiennage": {
+      "texte": "Logement admis pour une présence indispensable (fonctionnement ou gardiennage), intégré au même volume que l'activité et d'une surface d'au plus un tiers de celle de l'activité",
+      "page": 175
+    },
+    "locaux_commerciaux_accessoires": {
+      "texte": "Admis s'ils sont liés à une activité artisanale ou industrielle de production : surface de vente inférieure à 25 % de la surface utile et à 50 m²",
+      "page": 176
+    },
+    "extensions_commerces": {
+      "texte": "Commerces de plus de 300 m² de vente existants : extension jusqu'à 30 % de la surface de plancher existante",
+      "page": 176
+    },
+    "extensions_hotels": {
+      "texte": "Hôtels existants : extension jusqu'à 30 % de la surface utile existante",
+      "page": 176
+    },
+    "UYc_UYac": {
+      "texte": "Commerces de biens lourds de plus de 300 m² de vente, activités de services avec accueil de clientèle, bureaux de direction et de gestion des entreprises",
+      "page": 176
+    },
+    "risques": {
+      "texte": "Remontées de nappe et argiles",
+      "page": 176
+    }
+  },
+  "acces": {
+    "regle": "Règle commune aux zones U (non relue en détail)",
+    "pages": [
+      188,
+      189
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de l'unité foncière ; en lotissement ou division, appréciation par parcelle créée",
+    "exceptions": "équipements techniques et autres cas listés",
+    "page": 181
+  },
+  "hauteur": {
+    "max_m": 11,
+    "regle": "11 m hors tout dans UY, UYa, UYb et UYc",
+    "mesure": "par rapport au terrain naturel ou au sol fini extérieur s'il est plus bas",
+    "hauteur_relative_limites": "UY et UYc : H ≤ 2(D + 5,50 m), ou H ≤ 2(D + 3 m) en limite de zone plus contraignante. UYa et UYb : le texte écrit « augmentée de 5,50 mètres » puis « H ≤ D + 5 mètres » (incohérence), et en limite de zone plus contraignante la fin de la règle n'a pas été lue",
+    "exceptions": "combles techniques ; extension mesurée d'un bâtiment plus haut sans dépasser l'existant ; hauteur supplémentaire « peut être accordée » pour sujétions techniques de production dûment justifiées ; équipements techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      181,
+      182
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait : 5 m depuis la limite d'emprise si plateforme de plus de 10 m ; 10 m depuis l'axe si moins de 10 m ; A63 : 50 m de l'axe (habitation, restauration, hébergement) ou 40 m (autres) ; RD 810 hors agglomération : 35 m ou 25 m (bande au plan)",
+    "min_m": 5,
+    "nature_exception": "Dispositions particulières « admise ou imposée » : faculté du service instructeur",
+    "page": 178
+  },
+  "limites_separatives": {
+    "regle": "Sur la limite ou à 2 m au moins. UY et UYc : D ≥ H/2 - 5,50 m (soit 11 m de haut en limite), ou D ≥ H/2 - 3 m en limite de zone plus contraignante (6 m en limite). UYa et UYb : D ≥ H - 5 m (5 m en limite), ou D ≥ H - 3 m en limite de zone plus contraignante (3 m en limite). Bande inconstructible de 6 m le long des cours d'eau (a priori, comme les autres zones)",
+    "min_m": 2,
+    "pages": [
+      179,
+      180
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non relu en détail",
+    "page": 180
+  },
+  "aspect_general": {
+    "texte": "Intégration ; pour les grands volumes, recherche de rythmes (formes, structures, traitements, ouvertures)",
+    "page": 183
+  },
+  "toiture": {
+    "types": "Composition simple ; toitures plates ou courbes admises",
+    "couverture": "tous matériaux, teintes vives interdites",
+    "page": 183
+  },
+  "facades": {
+    "regle": "Tous matériaux de parement, sauf matériaux à enduire laissés nus ; rythmes pour les grands volumes",
+    "page": 183
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre hors rythme des grands volumes",
+    "page": 183
+  },
+  "annexes": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 183
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": 1.5,
+    "texte": "2 m au plus en grilles ou claire-voie doublées ou non de haies ; mur plein limité à 1,50 m ; sans gêne pour la visibilité ; canisses, voilages et simples grillages interdits",
+    "page": 183
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage d'espace vert écrit. Plantations existantes préservées ; espaces verts inaccessibles aux véhicules, de préférence en bordure de voie ; pas de stockage entre la voie et les façades principales ; 1 arbre de haute tige pour 4 places ; dispositifs d'infiltration sur parkings et voiries",
+    "page": 184
+  },
+  "stationnement": {
+    "commerce": "selon la fréquentation de pointe, avec minimum : alimentaire de moins de 1 000 m² de vente : 1 place pour 30 m² ; alimentaire de 1 000 m² et plus : 1 place pour 20 m² dans la limite des trois quarts de la surface de vente ; autres commerces : 1 place pour 30 m² ; restauration : 2 places pour 10 m² de salle",
+    "hotel": "1 place pour 2 chambres et un emplacement autocar",
+    "artisanat_industrie": "1 place pour 100 m² de plancher",
+    "entrepot": "1 place pour 200 m² de plancher",
+    "livraisons": "bureaux dès 2 000 m² et commerce, artisanat, industrie, entrepôt dès 1 000 m² : 1 aire pour 1 000 m²",
+    "velos": "bureaux : 1,5 m² par 100 m² dès 100 m² ; commerce, artisanat, industrie : 2 places de 1,5 m² par 100 m² de 100 à 1 000 m² de vente ; hôtels : 1,5 m² pour 4 chambres",
+    "pages": [
+      185,
+      186,
+      187,
+      188
+    ]
+  },
+  "reseaux": {
+    "eaux_usees": "raccordement obligatoire ; eaux non domestiques soumises à autorisation",
+    "eaux_pluviales": "gestion à la parcelle ; zonage pluvial communautaire",
+    "pages": [
+      7,
+      189,
+      190,
+      191
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison individuelle interdite ; logement de gardiennage intégré au volume et limité au tiers de la surface d'activité (p.175)",
+    "Incohérence de rédaction : en UYa et UYb, la règle de hauteur relative cite « augmentée de 5,50 mètres » puis « H ≤ D + 5 mètres » (p.181)",
+    "Larrebidea hors enveloppe agglomérée : loi Littoral à vérifier (p.174)",
+    "Reculs A63 et RD 810 hors agglomération matérialisés au plan (p.178)"
+  ]
+}

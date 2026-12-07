@@ -1,0 +1,195 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UD (p.85-106). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteurs 3a, 3b, 3f), règlement graphique (bande littorale, SDU, limites UDa et UDa-rtc), Stratégie locale de gestion des risques littoraux, PPRi.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers peu denses où il n'est pas souhaitable d'augmenter la densité, surtout au Nord de l'agglomération dans les espaces proches du rivage (Sainte-Barbe, Itsas-Baster, Chokoan, rue Gaëtan de Bernoville, Sansu-Etcheverria), et quelques ensembles (Sud de la Fapa, chemin de Chantaco, Jauregia, Brana). Secteur UDa : sites en covisibilité directe avec la baie, extensions très limitées (paysage et risque). Sous-secteur UDa-rtc (Pointe de Sainte-Barbe) : ouvrages de lutte contre le recul du trait de côte. Sous-secteurs AVAP-SPR 3a, 3b, 3f",
+    "page": 85
+  },
+  "interdits": {
+    "texte": "Industrie, destination exclusive d'entrepôts, exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères sans fondation (sauf alinéa I.2.4), dépôts de véhicules et de toute nature, carrières. Bande littorale des 100 m : toute construction interdite sauf services publics, activités exigeant la proximité de l'eau et ouvrages de lutte contre l'érosion. SDU : commerce et activités de services interdits",
+    "page": 88
+  },
+  "autorises_sous_conditions": {
+    "principe": {
+      "texte": "Tout ce qui n'est pas limité ou interdit est autorisé",
+      "page": 86
+    },
+    "icpe_affouillements_caravanes": {
+      "texte": "Mêmes conditions qu'en UA à UC",
+      "page": 86
+    },
+    "avap_spr": {
+      "texte": "Secteurs indicés 3a, 3b et 3f : cahier de règles de l'AVAP-SPR",
+      "page": 86
+    },
+    "UDa_extensions": {
+      "texte": "Extension des constructions existantes limitée à 20 % de l'emprise au sol actuelle, par bâtiment, sans aggraver l'exposition au risque ni créer de nouvel hébergement. Annexes isolées autorisées. Construction détruite par le recul du trait de côte non reconstructible",
+      "pages": [
+        86,
+        87
+      ]
+    },
+    "UDa_rtc": {
+      "texte": "Ouvrages de lutte contre l'érosion admis s'ils sont compatibles avec la Stratégie locale de gestion des risques littoraux de la Communauté d'Agglomération Pays Basque",
+      "page": 87
+    },
+    "SDU": {
+      "texte": "Dans les SDU du plan de zonage : extensions limitées à 25 % de la surface de plancher constatée à la date de la modification n°1, par bâtiment",
+      "page": 88
+    },
+    "risques": {
+      "texte": "PPRi et anticipation du projet de PPRi ; remontées de nappe ; argiles",
+      "pages": [
+        87,
+        88
+      ]
+    },
+    "mixite_sociale": {
+      "texte": "Même grille qu'en UA (20 % d'accession sociale dès 5 logements, LLS à partir de 8 logements)",
+      "page": 89
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés aux secours ; accès sur la voie la plus gênante pouvant être interdit ; prescriptions selon le trafic",
+    "page": 104
+  },
+  "emprise": {
+    "max_pct": 15,
+    "regle": "Emprise totale limitée à 15 % de l'unité foncière (zone et secteur UDa). En lotissement ou division, appréciation par parcelle créée. En UDa, l'extension est en outre limitée à 20 % de l'emprise existante",
+    "definition": "Comme en UC : tous les éléments bâtis soumis à permis ou déclaration, hors débords de 1 m au plus, sous-sols, piscines non couvertes, dalles terrasses (définition supposée identique, p.93 lue partiellement)",
+    "exceptions": "équipements techniques, éléments protégés, autres réglementations",
+    "page": 93
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "2 niveaux maximum (R+1)",
+    "niveaux_max": 2,
+    "hauteur_relative_voie": "H ≤ D (distance à l'alignement opposé), depuis le sol naturel",
+    "hauteur_relative_limites": "H ≤ D + 3 m ; dépassement de 1 m au plus pour pignon sur limite",
+    "mesure": "Sol naturel ; niveau = plancher avec plus de 1,80 m sous dalle ou toiture ; plancher bas à plus de 1 m du sol naturel ou fini compté comme deuxième niveau",
+    "exceptions": "Réhabilitation conservant la volumétrie (AVAP) ; niveau supplémentaire possible pour sujétions topographiques (comme en UB et UC, à confirmer) ; équipements techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait (sauf marge graphique) : 5 m depuis la limite d'emprise si plateforme de plus de 10 m ; 10 m depuis l'axe si plateforme de moins de 10 m",
+    "min_m": 5,
+    "exceptions": "Autre implantation « admise ou imposée » : extension dans le prolongement de l'existant, harmonie, éléments protégés, équipements techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "page": 90
+  },
+  "limites_separatives": {
+    "regle": "D ≥ H - 3 m ; sur la limite ou à 2 m au moins",
+    "min_m": 2,
+    "piscines": "aucune distance imposée (comme UB et UC, a priori)",
+    "exceptions": "saillies non closes, équipements techniques, éléments protégés",
+    "page": 91
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au moins de façade à façade en UD et UDa, sauf annexes et piscines",
+    "page": 92
+  },
+  "aspect_general": {
+    "texte": "Identique à UB et UC : cahier AVAP-SPR prévalant, intégration, architecture contemporaine admise après examen, cônes de vue protégés",
+    "page": 96
+  },
+  "toiture": {
+    "types": "Deux pans ou deux pans et croupes ; toits plats en architecture contemporaine",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "couverture": "tuiles canal ou similaire",
+    "interdits": "combles cylindriques et sheds",
+    "page": 97
+  },
+  "facades": {
+    "regle": "Identique à UB et UC",
+    "menuiseries": "rouge basque, vert foncé, marron, bleu luzien ou gris clair",
+    "interdits": "matériaux à enduire nus, imitations, climatiseurs en saillie",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "ouvertures": {
+    "regle": "Percements respectant le caractère des constructions traditionnelles",
+    "page": 96
+  },
+  "annexes": {
+    "regle": "Pas de règle chiffrée propre ; comptées dans l'emprise de 15 %. En UDa, annexes isolées autorisées en plus des extensions limitées",
+    "piscines": "non couvertes exclues de l'emprise ; pas de distance aux limites",
+    "pages": [
+      86,
+      93
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "sur_voie": "Mur bahut de 1 m au plus surmonté d'une claire-voie, 1,50 m au total, sans occultation ; ou treillage métallique doublé de haie vive, ou claire-voie, 1,50 m au plus",
+    "limites_separatives": "AVAP-SPR dans son périmètre ; hors AVAP, murs limités à 1,50 m",
+    "page": 98
+  },
+  "espaces_libres": {
+    "surface_vegetalisee_min_pct": 40,
+    "part_pleine_terre_de_la_surface_vegetalisee_pct": 60,
+    "texte": "Surface végétalisée d'au moins 40 % de l'unité foncière, dont au moins 60 % en pleine terre (zone et secteur UDa). Définitions identiques à UC (dalle avec 80 cm de terre ; pleine terre sur 10 m de profondeur)",
+    "stationnement": "aires de plus de 200 m² : 1 arbre pour 4 places (comme UC, a priori)",
+    "pages": [
+      98,
+      99
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement (1 pour un seul logement), 1 place pour LLS et accession sociale ; plus de 20 logements : 1 place visiteur pour 5 logements. Pas de réduction près de la gare",
+    "bureaux_services": "1 place pour 50 m²",
+    "hotel": "1 place pour 2 chambres",
+    "commerce": "aucune norme commerce écrite dans le tableau (p.101 lue en partie)",
+    "velos": "comme UA à UC",
+    "pages": [
+      100,
+      101,
+      102
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "gestion à la parcelle ; zonage pluvial communautaire",
+    "energie_telecom": "réseaux enterrés",
+    "pages": [
+      7,
+      105,
+      106
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : espaces proches du rivage (extension limitée de l'urbanisation, L.121-13) et bande littorale des 100 m inconstructible (p.85, 88)",
+    "Recul du trait de côte : en UDa, construction détruite par l'érosion non reconstructible ; ouvrages de lutte en UDa-rtc selon la stratégie locale (p.87)",
+    "Incohérence de renvoi : l'alinéa UDa-rtc renvoie à « l'alinéa 8 ci-dessus » au lieu de l'alinéa 7 ; l'article emprise cite les secteurs AVAP 2, 3a, 3d, 3f, 3g (copiés de UC) alors que UD relève des secteurs 3a, 3b, 3f (p.87, 93)",
+    "Emprise très faible (15 %) et 40 % de surface végétalisée dont 60 % en pleine terre : vérifier dès l'esquisse (p.93, 99)",
+    "SDU : extension limitée à 25 % de la surface de plancher par bâtiment, commerces interdits (p.88)",
+    "AVAP-SPR (3a, 3b, 3f) et PPRi (renvoi à l'article 11 au lieu de 12 des dispositions générales)",
+    "Maison individuelle : possible en UD hors bande littorale et SDU, dans la limite de 15 % d'emprise et R+1. Extension d'habitation : possible ; en UDa seulement 20 % de l'emprise existante sans nouvel hébergement"
+  ]
+}

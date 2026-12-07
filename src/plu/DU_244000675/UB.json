@@ -1,0 +1,389 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud. Le fichier du Géoportail (244000675_reglement_20260923.pdf) est refusé par /api/terrain/reglement (« Fichier trop lourd ») et par Firecrawl (plus de 50 Mo). Texte lu à la place dans la version MS4 publiée par l'agglomération (grand-dax.fr, 3.1.0_Reglement_ecrit_MS4.pdf, 156 pages, page de garde « Modification simplifiée n°4 approuvée le 23 septembre 2026 », même procédure que l'idurba). Le règlement n'a PAS de chapitre par zone : les règles sont communes et chaque article renvoie à un tableau par zone avec des numéros de règle. Les tableaux extraits sont parfois brouillés (tableau des destinations p.29, tableau des hauteurs p.56) : ils ont été recoupés avec les fiches récapitulatives par zone publiées par l'agglomération (REGLEMENT-ZONE-xx.pdf, décembre 2025, donc version MS3, documents de synthèse non opposables). Pages = pagination imprimée du règlement MS4, reconstituée à partir du sommaire (le PDF n'a pas de numéro de page lisible) : marge d'erreur d'une page. Lu : sommaire (p.3-6), dispositions générales et risques (p.7-18), chapitres 1 à 3 en entier (p.19-117), lexique (p.119-129). Non lu ou illisible : cartes annexes p.143-146 (bonne desserte TC, hauteurs du SPR de Dax, axes routiers, ORT), fiches typologiques p.147-155 en partie, règlement graphique, règlement du SPR (ZPPAUP), PPRI, OAP.",
+  "document": {
+    "nom": "PLUi-H du Grand Dax, règlement écrit (3.1)",
+    "partition": "DU_244000675",
+    "gpu_doc_id": "e6b1bc6263c47030930d5f3f190af8e5",
+    "idurba": "244000675_PLUi_20260923",
+    "fichier": "244000675_reglement_20260923.pdf",
+    "fichier_lu": "https://www.grand-dax.fr/wp-content/uploads/2026/11/3.1.0_Reglement_ecrit_MS4.pdf",
+    "approbation": "2026-09-23",
+    "approbation_initiale": "2019-12-18",
+    "approbation_a_verifier": "dates lues sur la page de garde du règlement MS4 (p.1) : PLUi-H approuvé le 18/12/2019, dernière procédure modification simplifiée n°4 du 23/09/2026 ; document en vigueur au Géoportail (publié le 02/10/2026). Contenu du fichier GPU non comparé octet par octet avec celui de grand-dax.fr",
+    "communes": [
+      "Angoumé",
+      "Bénesse-lès-Dax",
+      "Candresse",
+      "Dax",
+      "Gourbera",
+      "Herm",
+      "Heugas",
+      "Mées",
+      "Narrosse",
+      "Oeyreluy",
+      "Rivière-Saas-et-Gourby",
+      "Saint-Pandelon",
+      "Saint-Paul-lès-Dax",
+      "Saint-Vincent-de-Paul",
+      "Saugnac-et-Cambran",
+      "Seyresse",
+      "Siest",
+      "Tercis-les-Bains",
+      "Téthieu",
+      "Yzosse"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Dax (règle commune aux 20 communes du Grand Dax)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone dense et mixte destinée à l'habitat, aux services et activités complémentaires à l'habitat. Secteur UBp : éléments bâtis et paysagers à caractère patrimonial, prescriptions qualitatives particulières (L.151-19)",
+    "pages": [
+      21
+    ]
+  },
+  "interdits": {
+    "destinations": "exploitations agricole et forestière, industrie",
+    "usages": "camping et PRL, terrains pour résidences démontables, sports ou loisirs motorisés, parcs d'attraction, golf, dépôts de plus de 10 véhicules ou caravanes, aires d'accueil des gens du voyage, caravane plus de 3 mois par an, carrières, dépôts de ferraille, matériaux, déchets ou véhicules désaffectés",
+    "pages": [
+      29,
+      34
+    ]
+  },
+  "autorises_sous_conditions": {
+    "destinations": {
+      "tableau": {
+        "logement": "oui",
+        "hebergement": "oui",
+        "artisanat_commerce_detail": "oui sous P5",
+        "restauration": "oui",
+        "commerce_de_gros": "oui sous P5",
+        "accueil_clientele": "oui",
+        "hebergement_hotelier": "oui",
+        "cinema": "oui sous P9",
+        "equipements_publics": "oui (locaux techniques sous P5)",
+        "entrepot": "oui sous P5",
+        "bureau": "oui",
+        "centre_congres": "oui sous P9"
+      },
+      "source": "tableau p.29 (symboles illisibles après extraction) recoupé avec la fiche récapitulative de zone de l'agglomération (version MS3) ; conditions P1 à P14 p.30-31",
+      "pages": [
+        29,
+        30,
+        31
+      ]
+    },
+    "conditions": [
+      "P5 : artisanat, commerce de détail, commerce de gros, locaux techniques des administrations et entrepôts autorisés s'ils sont compatibles avec le voisinage d'habitations, sans nuisance et avec intégration paysagère et urbaine",
+      "P9 : cinémas (et centres de congrès selon la fiche) autorisés dans ou près d'un périmètre de centralité ou d'une desserte en transport collectif"
+    ],
+    "usages": "affouillements et exhaussements (plus de 2 m et 100 m²) seulement liés à une construction autorisée ou à l'aménagement paysager (f) ; ICPE si mesures prises pour les rendre compatibles avec le caractère de la zone (h)",
+    "mixite_sociale": "Dax : règle 1 en UB et UBp (30 % de logements locatifs sociaux à partir de 12 logements hors ORT, 20 logements dans l'ORT), sauf QPV",
+    "pages": [
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      37,
+      38
+    ]
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée ouverte à la circulation, directement ou par servitude de passage aménagée sur fonds voisin ; voie adaptée à l'opération, aux secours et à la sécurité. Voies en impasse de plus de 60 m : aire de retournement (schémas en T ou en L)",
+    "largeur_min_m": 3.5,
+    "largeur": "accès (portail et bande d'accès, y compris en servitude) d'au moins 3,50 m, sauf porches, portes d'entrée, garages et travaux d'amélioration d'une construction existante",
+    "routes_departementales": "en agglomération : accès favorable sous réserve de sécurité ; hors agglomération : accès individuels directs interdits sur les RD de catégories 1 à 3 sauf dérogation du Département, autorisés sur la catégorie 4",
+    "recul_portail": "un recul de 5 m du portail par rapport au domaine public « pourra être imposé » pour raison de sécurité ; un portail ne peut jamais déborder sur le domaine public routier",
+    "nature_exception": "accès commun, regroupement ou recul de 5 m : faculté du service instructeur, pas un droit",
+    "pages": [
+      110,
+      111,
+      112
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de la surface du terrain en UB et UBp",
+    "exceptions": "services publics ; réhabilitation, surélévation ou changement de destination d'une construction dépassant déjà le maximum, sans emprise supplémentaire",
+    "definition_lexique": "projection verticale du volume, débords et surplombs inclus sauf modénatures et débords de toit non soutenus ; balcons, loggias, dépendances et piscines inclus ; sous-sols exclus",
+    "pages": [
+      54,
+      55,
+      122
+    ]
+  },
+  "hauteur": {
+    "max_niveaux": "R+3",
+    "max_m": null,
+    "mesure": "depuis le sol du terrain naturel avant travaux ; en mètres : au faîtage ou à l'acrotère ; en niveaux : hauteur hors comble au plus 3,50 m par niveau autorisé ; un comble dont le pied-droit dépasse 0,50 m compte comme un niveau ; niveaux semi-enterrés comptés ; cheminées et capteurs solaires exclus ; terrain en pente : au point du terrain naturel",
+    "correspondance": "RDC 3,50 m ; R+1 7 m ; R+2 10,5 m ; R+3 14 m ; R+4 17,5 m de façade hors combles (habitation)",
+    "exceptions": "il « pourra être imposé » de s'aligner sur la hauteur des voisins ; dépassement possible en adossement à un bâtiment voisin en limite sans dépasser celui-ci ; services publics non soumis",
+    "nature_exception": "harmonisation et dépassement en adossement : faculté du service instructeur, pas un droit",
+    "pages": [
+      56,
+      57,
+      58,
+      59,
+      123
+    ],
+    "regle": "hauteur totale R+3 au plus en UB et UBp (14 m de façade hors combles selon la correspondance)",
+    "a_verifier": "tableau p.56 brouillé à l'extraction ; R+3 confirmé par la fiche de zone de l'agglomération"
+  },
+  "recul_voie": {
+    "regle": "3 m minimum en retrait de l'alignement existant ou à créer, débords de toit exclus (règle 2), sauf indication graphique",
+    "min_m": 3,
+    "routes_departementales": "hors agglomération, recul minimum par rapport à l'axe des RD : catégorie 1 RD 824 voie express et déviation 100 m, RD 824 et RD 947 vers Castets 75 m, RD 947 au sud de la RD 824 50 m ; catégorie 2 : 35 m ; catégorie 3 : 25 m ; catégorie 4 : 15 m (sauf dispositions graphiques). Autres voies hors agglomération : même règle qu'en agglomération",
+    "emprises_publiques": "emprises publiques : 10 m minimum depuis le haut des berges d'un cours d'eau ; 3 m de la limite légale du chemin de fer (sauf mur de clôture) ; le long d'espaces verts et parcs publics, règles des limites séparatives",
+    "exceptions": "Dans les secteurs d'unité d'aspect, il « pourra être imposé » de s'aligner sur les voisins (alignement, même recul, ou prolongement). Règles non applicables aux services publics et aux locaux à conteneurs de moins de 3 m (possibles à l'alignement). Extension dans le prolongement d'une construction déjà dans la marge admise sans réduire le recul existant. Dans la marge : balcons, décors, débords et dispositifs d'énergie renouvelable jusqu'à 0,80 m, isolation extérieure de l'existant, accessibilité PMR",
+    "nature_exception": "alignement sur les voisins : faculté du service instructeur (« pourra être imposé »), pas un droit",
+    "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ]
+  },
+  "limites_separatives": {
+    "regle": "retrait : distance de tout point de la construction (hors avant-toit) à la limite au moins égale à la moitié de la différence d'altitude, minimum 3 m (d ≥ h/2, min 3 m) ; ou sur limite si, dans une bande de 3 m depuis la limite, la hauteur ne dépasse pas 3,50 m, et si un mur pignon en limite a un faîtage de 4,50 m au plus",
+    "min_m": 3,
+    "retrait_formule": "d ≥ h/2, minimum 3 m",
+    "hauteur_max_en_limite_m": 3.5,
+    "pignon_en_limite_faitage_max_m": 4.5,
+    "feu_de_foret": "aléa feu de forêt : 12 m minimum des limites jouxtant la zone d'aléa fort (réduit à 6 m pour les petites parcelles non issues de division et pour les piscines) ; au sein de l'aléa fort, espace libre de 12 m autour des constructions ; bande tampon commune de 6 m en périphérie des opérations",
+    "exceptions": "non applicables (sauf règle feu de forêt) aux services publics ; piscines extérieures à 1 m des limites, compté depuis les margelles ; abris de jardin ou annexes de moins de 15 m² d'emprise et moins de 2,50 m de haut entre 0 et 3 m de la limite. Implantation en limite « pourra être autorisée » en adossement à un bâtiment voisin en limite ; implantation sur une ou deux limites « pourra être autorisée ou imposée » pour un front bâti continu ; extension dans le prolongement d'un existant mal implanté admise sans aggraver",
+    "nature_exception": "adossement et front bâti continu : faculté du service instructeur (« pourra être autorisée ou imposée »), pas un droit",
+    "mesure": "hauteur prise au point le plus proche de la limite : égout, faîtage pour un pignon, ou sommet de l'acrotère ; balcons compris dans le calcul ; débords, balcons et dispositifs d'énergie renouvelable admis dans la marge jusqu'à 0,80 m, isolation par l'extérieur de l'existant admise",
+    "pages": [
+      46,
+      47,
+      48,
+      49,
+      51
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "distance entre deux bâtiments non contigus sur une même unité foncière au moins égale à la demi-somme des hauteurs à l'égout, minimum 3 m ; non applicable aux services publics, piscines et annexes non accolées ; contigus si plus de 25 % de la façade est accolée",
+    "page": 52
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-27). Harmonie des volumes, proportions, façades, matériaux et couleurs avec la typologie dominante des constructions les plus proches. Architecture contemporaine admise si l'insertion est justifiée",
+    "interdits": "pastiches et imitations de styles extérieurs au territoire (mas provençal, maison alsacienne, chalet, rondins, fustes, madriers)",
+    "volumetrie": "volumes géométriques simples, hiérarchisés, assemblés de façon orthogonale ; faîtages parallèles ou perpendiculaires ; nombre de pans limité",
+    "implantation": "constructions adaptées au terrain naturel et non l'inverse ; croupes sur façades ouest à privilégier ; orientation sud d'un pan de toit à étudier",
+    "regles_alternatives": "règles alternatives appliquées aux projets à exemplarité énergétique ou environnementale et aux projets de création architecturale justifiés",
+    "bati_existant": "respect de la composition, des matériaux et colorations d'origine ; extensions par prolongement de toiture latérale ou à l'arrière ; coffrets de volets roulants non visibles en façade ; réemploi des matériaux « pourra être autorisé ou imposé »",
+    "fiches_typologiques": "styles de référence p.147 à 155, dont le style Art déco pour Dax et Saint-Paul-lès-Dax",
+    "pages": [
+      60,
+      61,
+      68,
+      69
+    ],
+    "secteur_UBp": "prescriptions des sous-secteurs « p » : démolitions partielles encadrées, extensions de préférence non visibles depuis les voies et limitées à 50 % de la surface de plancher, constructions nouvelles inspirées du bâti patrimonial (densité, implantation, végétal) (p.90)"
+  },
+  "toiture": {
+    "types": "couverture en tuiles canal, romane (ronde à emboîtement) ou mécanique type Marseille, à fort galbe pour canal et romane",
+    "pente_pct_min": 35,
+    "pente_pct_max": 45,
+    "pente": "pentes de toiture comprises entre 35 % et 45 %",
+    "pans": "nombre de pans limité ; au plus 6 pans pour une construction de moins de 150 m² de surface de plancher",
+    "couleur": "tons terre cuite ocre, rouge à rouge-brun, panachés ou vieillis ; tuiles foncées (noir, gris, brun foncé) interdites",
+    "debords_min_cm": 50,
+    "debords": "débords de toiture d'au moins 50 cm ; aucun débord sur le fonds voisin pour une construction en limite séparative (chéneau possible)",
+    "extensions_annexes": "même matériau, même teinte et même pente que la couverture principale",
+    "interdits": "décrochements de toiture sans lien avec la façade ; toitures ondulées ou d'aspect médiocre (tôle ondulée, bitumeux, tuile béton, plaques plastique, fibrociment, bac acier) sur les toitures en pente de plus de 10° (17,6 %)",
+    "translucide": "admis pour vérandas, verrières, fenêtres de toit",
+    "toit_terrasse": "admis (toit plat ou pente inférieure à 10°) pour bâtiments d'activité, équipements et immeubles collectifs, toitures végétalisées, vérandas ; peut aussi « être autorisé », avec acrotère masquant la couverture, pour des volumes en RDC de 30 % au plus de l'emprise totale, des annexes de 30 m² au plus et des éléments de liaison",
+    "exceptions": "règles non applicables aux services publics, bâtiments d'activité ou d'équipement couverts à plus de 50 % de panneaux photovoltaïques, serres, abris de jardin et annexes de moins de 15 m² et moins de 2,50 m de haut",
+    "nature_exception": "toit terrasse des petits volumes, annexes de 30 m² et liaisons : faculté du service instructeur, pas un droit",
+    "solaire": "panneaux photovoltaïques dans la pente du toit, de préférence en partie basse, visibilité depuis le domaine public à éviter ; panneaux au sol interdits sauf autoconsommation ou friche",
+    "pages": [
+      62,
+      63,
+      66,
+      84
+    ]
+  },
+  "facades": {
+    "composition": "symétrie et alignement des ouvertures ; percements plus hauts que larges recommandés ; linteaux horizontaux ; occultation des vitrines limitée à 15 % de la surface vitrée",
+    "materiaux": "matériaux destinés à être recouverts obligatoirement enduits ; façades bois ou pans de bois admises dans l'esprit des constructions bois traditionnelles, bardage vertical à privilégier",
+    "couleurs": "teintes selon le nuancier du règlement (blanc, blanc cassé, gris perle, beiges, pierre, doré clair, brun clair, grège, cendre beige) ; deux couleurs au plus, la seconde pour différencier des volumes ou souligner des encadrements dans la limite de 20 % de la surface enduite ; matériaux de couleur vive ou brillants interdits",
+    "batiments_activite": "bardages béton, métal, polycarbonate admis, couleurs du nuancier RAL du règlement",
+    "menuiseries": "teinte en harmonie avec la façade, nuancier RAL des menuiseries ; gouttières en zinc ou couleur zinc ou teinte de l'enduit",
+    "elements_techniques": "équipements techniques peu visibles ou intégrés ; paraboles, climatiseurs, pompes à chaleur discrets, ni devant les fenêtres ni à l'aplomb du domaine public",
+    "exceptions": "services publics, serres, abris et annexes de moins de 15 m² et moins de 2,50 m ; autres matériaux « peuvent être admis »",
+    "nature_exception": "autres matériaux de façade : faculté du service instructeur, pas un droit",
+    "pages": [
+      64,
+      65,
+      66,
+      67
+    ]
+  },
+  "ouvertures": {
+    "regle": "percements plus hauts que larges et alignés (recommandation) ; linteaux horizontaux ; fenêtres de toit dans la trame de la façade ; nouveaux percements sur l'existant intégrés à la composition ; volets des maisons traditionnelles conservés ou remplacés à l'identique",
+    "pages": [
+      64,
+      69
+    ]
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites, inférieure à la construction principale, accolée ou non, sans accès direct depuis celle-ci, implantée à faible distance (lexique)",
+    "limites": "abris de jardin et annexes de moins de 15 m² d'emprise et moins de 2,50 m de haut : entre 0 et 3 m de la limite séparative",
+    "aspect": "même couverture que le bâtiment principal ; règles de toiture et de façade non applicables sous 15 m² et 2,50 m (matériaux brillants et couleurs vives proscrits) ; toit terrasse possible pour une annexe de 30 m² au plus (faculté)",
+    "entre_constructions": "pas de distance minimale entre construction principale et annexe non accolée, ni entre annexes",
+    "cbs": "annexe de 40 m² d'emprise au plus dispensée du CBS si l'existant n'est pas aggravé",
+    "pages": [
+      48,
+      52,
+      62,
+      65,
+      97,
+      120
+    ]
+  },
+  "piscines": {
+    "limites": "piscines extérieures à 1 m des limites séparatives, compté depuis les margelles (règle alternative)",
+    "emprise": "les piscines sont comptées dans l'emprise au sol (lexique)",
+    "entre_constructions": "règle de distance entre constructions non applicable aux piscines",
+    "feu_foret": "distance aux limites jouxtant l'aléa fort réduite à 6 m pour les piscines",
+    "cbs": "surface de piscine comptée à 0 dans le calcul du CBS (exemple du règlement)",
+    "recul_voie": "aucune règle propre : le recul sur voie vise les « constructions », sans précision pour les piscines",
+    "pages": [
+      48,
+      52,
+      98,
+      122
+    ]
+  },
+  "clotures": {
+    "general": "clôtures non obligatoires ; déclaration préalable obligatoire sur tout le Grand Dax (p.11) ; aspect simple, cohérent avec la construction ; parties maçonnées enduites sur les 2 faces ; prescriptions de sécurité possibles aux carrefours et courbes",
+    "zone_inondable": "terrain exposé à l'inondation : clôture perméable sur toute sa hauteur, partie pleine sous la cote de référence limitée à 1/3 de la surface ; portails pleins non comptés comme ajourés",
+    "voies": "Dax, en bordure des voies et emprises publiques (y compris voies privées et impasses) : mur plein ou mur bahut de 0,60 m au plus, total 1,50 m au plus ; partie à claire-voie (grille, grillage, barreaudage, lisses) avec au moins 50 % de vide ; doublage par haie ou plantes grimpantes possible ; occultations rapportées (canisse, brande, bâche, plastique, bois) et plaques pleines interdites ; piliers de portail jusqu'à 20 cm au-dessus du point haut de la clôture. Hauteur mesurée depuis le sol fini de la voie",
+    "mur_voie_max_m": 0.6,
+    "hauteur_voie_max_m": 1.5,
+    "limites_separatives": "Dax, en limite séparative : mur plein ou mur bahut surmonté d'un dispositif, 1,80 m au plus, ou dispositif à claire-voie 1,80 m au plus ; brise-vue maçonné ou bois de 2 m de haut et 5 m de long au plus dans le prolongement d'une construction en limite ; en limite avec une zone A ou N, clôture de type agricole et murs interdits. Hauteur mesurée depuis le terrain naturel avant travaux",
+    "hauteur_ls_max_m": 1.8,
+    "portails": "à Dax, coffrets et boîtes aux lettres intégrés au mur bahut de 0,60 m ou dans un muret technique de 1,50 m au plus, débordant de 0,50 m au plus de part et d'autre des coffrets ; portails simples, ouvrant vers l'intérieur, en principe à l'alignement",
+    "exceptions": "type identique aux clôtures voisines « pourra être proposé ou imposé » dans une séquence bâtie homogène ; hauteur supérieure ou type différent « peuvent être admis » en continuité d'un mur de qualité existant (et en UX pour la sécurité) ; clôtures existantes refaites à l'identique ; clôtures protégées L.151-19 conservées",
+    "nature_exception": "type ou hauteur différents : faculté du service instructeur, pas un droit",
+    "pages": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      78,
+      79,
+      80,
+      82,
+      83
+    ]
+  },
+  "espaces_libres": {
+    "cbs_min": 0.3,
+    "pleine_terre_min": 0.2,
+    "texte": "CBS minimum 0.3 dont pleine terre minimum 0.2 (part de la surface de la parcelle ou de l'unité foncière)",
+    "arbres": "1 arbre par tranche de 400 m² de terrain (arrondi au supérieur), non exigé pour les terrains de 400 m² ou moins",
+    "operations": "opérations de plus de 5 000 m² ou plus de 10 lots : au moins 10 % de pleine terre dont la moitié d'un seul tenant ; opérations de 4 ha et plus : 2 000 m² d'un seul tenant au minimum",
+    "pleine_terre_definition": "revêtement perméable sur 2,30 m de profondeur, seulement des réseaux, plantable ; stationnement et accès exclus, même végétalisés ; pas de sous-sol dessous",
+    "cbs_calcul": "CBS = surface éco-aménageable / surface de la parcelle ; coefficients : pleine terre 1 ; espace vert sur dalle d'au moins 30 cm de terre 0,5 ; surfaces semi-ouvertes (graviers, dalles engazonnées) 0,5 ; murs végétalisés 0,5 ; surfaces imperméables 0 (la piscine est comptée à 0 dans l'exemple du règlement)",
+    "exceptions_cbs": "non applicable aux services publics, à l'extension justifiée par des contraintes, à la réhabilitation dans le volume, aux annexes de 40 m² d'emprise au plus, sous réserve de ne pas aggraver l'existant",
+    "qualitatif": "espaces non bâtis végétalisés, essences locales, espèces invasives interdites ; EBC et éléments paysagers L.151-19 protégés (travaux à moins de 5 m d'un arbre ou d'une haie protégés soumis à déclaration) ; aucune construction à moins de 10 m des berges d'un cours d'eau ou d'une zone humide (trame verte et bleue)",
+    "pages": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      122
+    ],
+    "exemple": "exemple du règlement en UB : maison sur 429 m², pleine terre 0,5 et CBS 0,57, objectif atteint (p.99)"
+  },
+  "coefficient_biotope": {
+    "cbs_min": 0.3,
+    "pleine_terre_min": 0.2,
+    "page": 97
+  },
+  "stationnement": {
+    "regles_applicables": "1,2,3,4,6,7,8,9",
+    "detail": {
+      "1": "stationnement hors emprises publiques ; exigé pour toute construction nouvelle, changement de destination générant des besoins, création de logement ; normes du tableau p.103-104",
+      "2": "normes différenciées dans le périmètre de bonne desserte en transport en commun (carte p.143)",
+      "3": "pas de place exigée pour changement de destination, division d'un volume existant en logements, extension de 20 % de surface de plancher au plus (zones USpr, UA et secteur UBp)",
+      "4": "revêtements perméables ou absorbants exigés, « sans minimum de place » (zones UA, USpr, UB, UX)",
+      "6": "opérations de plus de 5 logements hors zone inondable : 50 % au moins des places dans l'emprise d'un bâtiment (UA, USpr, UB, UC2)",
+      "7": "opérations de plus de 5 lots ou logements : 1 place visiteur par tranche de 5 lots ou logements supplémentaires",
+      "8": "transformation d'un garage en pièce habitable : places supprimées à recréer sur la parcelle si la norme n'est plus atteinte",
+      "9": "arbres : 1 pour 3 places en longitudinal, 1 pour 6 places en épi ou bataille, fosses de 4 m³"
+    },
+    "logement": "logement : 1 place par logement de moins de 30 m² de surface de plancher, 2 places au-delà ; dans le périmètre de bonne desserte TC : 1 place par logement ; logement locatif aidé : 1 place (0,5 en périmètre TC) ; deux-roues : 1 emplacement par logement à partir de 2 logements ; ces normes logement « ne s'appliquent pas en zone USpr »",
+    "autres": "hébergement hôtelier 1 place pour 2 chambres (1 pour 4 en périmètre TC) ; restauration 1 place pour 10 m² de salle ; commerce de détail exonéré jusqu'à 50 m² puis 1 place par 30 m² ; bureau 1 place par 30 m² jusqu'à 400 m² créés, puis 1 par 50 m² ; équipements selon les besoins",
+    "modalites": "places de 5 m x 2,50 m, dégagement 7 m en bataille ; calcul par tranche entamée ; mutualisation possible (réduction d'un quart au plus) ; places en parc public ou privé proche si impossibilité",
+    "pages": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "a_verifier": "le tableau MS4 p.100 cite la règle 3 pour UB et UBp, mais le texte de la règle 3 (p.101) ne vise que USpr, UA et le secteur UBp, et la fiche MS3 ne la cite pas pour UB : exonération à considérer comme réservée à UBp"
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif dans les secteurs desservis ou à desservir ; sinon assainissement non collectif conforme",
+    "eaux_pluviales": "zonage pluvial et règlement de l'organisme compétent ; limiter l'imperméabilisation ; stationnement en surfaces perméables ; infiltration privilégiée après validation ; rejet au milieu naturel ou au réseau limité à 3 l/s/ha ; pas de résurgence sur les fonds voisins",
+    "zone_inondable": "clapet anti-retour sur les eaux usées, regards étanches sous les cotes critiques, protection des sols, murs et seuils",
+    "reseaux_divers": "électricité et télécoms en souterrain pour toute construction nouvelle ; fourreaux fibre ; pré-câblage de recharge des véhicules électriques pour certains ensembles",
+    "dechets": "local de stockage des déchets obligatoire sauf pour les maisons individuelles ; aire de collecte pour logements collectifs, opérations des OAP et zones d'activités",
+    "eau_thermale": "raccordement possible au réseau d'eau thermale pour les établissements thermaux, sous réserve d'accord",
+    "pages": [
+      114,
+      115,
+      116,
+      117
+    ]
+  },
+  "performances_energetiques": {
+    "regles": "1 à 4, bonus de gabarit de 10 % en zone U pour exemplarité",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation : possibles (logement autorisé), recul de 3 m sur voie, emprise 70 %, R+3, pleine terre 20 %",
+    "Secteur UBp : extensions limitées à 50 % de la surface de plancher et prescriptions patrimoniales (p.90) ; limites UB/UBp au plan de zonage",
+    "Risque inondation de l'Adour : Dax est couverte par un PPRI annexé au PLUi-H (annexe 4.5) ; zones R, QN, O et B ; les règles du PPRI s'ajoutent ou se substituent au règlement, à vérifier parcelle par parcelle (p.13-15)",
+    "Remontée de nappe (atlas BRGM, annexe 4.19) : en zone d'inondation de cave, caves et sous-sols interdits ; en zone de débordement de nappe, caves et sous-sols interdits et plancher bas à +0,30 m au moins du terrain naturel, sauf étude démontrant l'absence d'aléa (p.18)",
+    "Clôtures en zone inondable : perméables sur toute la hauteur, partie pleine limitée à 1/3 sous la cote de référence (p.70)",
+    "Aléa feu de forêt reporté au règlement graphique : reculs de 12 m des limites jouxtant l'aléa fort, obligations légales de débroussaillement (p.15, 48)",
+    "Autres risques cités pour Dax dans le tableau p.13 (lecture du tableau incertaine après extraction) : archéologie, retrait-gonflement des argiles, cavités, sismicité faible, transport de matières dangereuses, plan d'exposition au bruit de l'aérodrome militaire Dax-Seyresse (p.17), bruit des infrastructures terrestres",
+    "Site patrimonial remarquable de Dax (ancienne ZPPAUP du 25/02/1997) et abords de monuments historiques : avis de l'architecte des Bâtiments de France, règle la plus restrictive entre SPR et PLUi (p.22, 41)",
+    "Éléments bâtis, clôtures et jardins protégés au titre du L.151-19, EBC, trame verte et bleue, emplacements réservés : voir le règlement graphique (plans Dax Centre, Dax Nord, Dax Sud), non lu",
+    "Les règles graphiques peuvent compléter ou remplacer la règle écrite (« sauf indications contraires portées au document graphique ») (p.8, 41)",
+    "Lotissement et permis valant division : règles appréciées sur l'ensemble du projet et non lot par lot (R.151-21) (p.10)",
+    "Clôtures soumises à déclaration préalable, permis de démolir et ravalement soumis à autorisation sur tout le Grand Dax (p.11)",
+    "Mixité sociale à Dax : hors ORT, toute opération de 12 logements ou plus doit comporter 30 % de logement locatif social ; dans l'ORT (hors QPV et USpr), à partir de 20 logements ; non applicable dans les QPV ; carte des secteurs annoncée « p.143 » alors que cette page porte le périmètre de bonne desserte TC (renvoi à vérifier) (p.36-38)",
+    "Bonus de gabarit annoncé pour exemplarité énergétique ou environnementale : 10 % en zone U, 20 % en zone AU (p.84)",
+    "Pages : pagination imprimée reconstituée depuis le sommaire, marge d'une page ; plusieurs renvois internes du règlement sont faux (plan des hauteurs du SPR annoncé page 123 au lieu de 144, carte des routes page 113)",
+    "Droit de préemption urbain et règlement local de publicité intercommunal (prescriptions remontées par l'API)"
+  ]
+}

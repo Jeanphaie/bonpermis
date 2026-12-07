@@ -1,0 +1,286 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (page imprimée = page PDF moins 4). Lu : sommaire (p.3), définitions communes (p.7-12), dispositions communes DC (p.13-24), toutes les zones U et AU (p.29-99). Pages blanches ou de garde sans texte utile : 2, 4, 6, 26, 28, 30, 38, 40, 48, 58, 64, 66, 72, 78, 82, 84, 86, 94, 96, 100. Non lu : règlement graphique, plans de masse (pièce surf_14), plans 4E, 4F, 4G, 4A-1, inventaire du patrimoine 3.3, zonage pluvial (annexe 5L), OAP, servitudes. Règlement rédigé sous l'ancien régime (articles 1 à 14, Code de l'urbanisme avant Grenelle II, p.13). Les règles de zone s'ajoutent aux dispositions communes (DC) et au lexique, elles ne les remplacent pas (p.13). Texte extrait sans perte de lettres notable.",
+  "document": {
+    "nom": "PLU d'Anglet, règlement écrit (pièce 3.1, règlement d'urbanisme)",
+    "partition": "DU_64024",
+    "gpu_doc_id": "265c2bef1d468d184af9318dc0c0951c",
+    "idurba": "64024_PLU_20241207",
+    "fichier": "64024_reglement_20241207.pdf",
+    "approbation": "2024-12-07",
+    "approbation_a_verifier": "PLU révisé approuvé le 14 juin 2013 ; date retenue = modification n°7 approuvée le 07 décembre 2024 (page de garde p.1 et pied de page). Publié sur le Géoportail de l'urbanisme le 20/12/2024, statut en vigueur",
+    "communes": [
+      "Anglet"
+    ]
+  },
+  "zone": "UT",
+  "commune": "Anglet",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'hébergement principalement touristique et hôtelier, avec commerces et équipements de loisirs. Secteurs des espaces proches du rivage : UT1 (arrière-dune) et UT2 (front de mer)",
+    "secteurs": [
+      "UT1",
+      "UT2"
+    ],
+    "page": 73
+  },
+  "interdits": {
+    "texte": "industrie, entrepôt, agricole et forestier ; habitation sauf article 2 ; dépôts de véhicules ; carrières ; ICPE soumises à enregistrement ou autorisation ; affouillements non liés",
+    "pages": [
+      73
+    ]
+  },
+  "autorises_sous_conditions": {
+    "logement_integre": {
+      "texte": "locaux d'habitation liés et nécessaires à une destination autorisée, dans la même construction",
+      "page": 73
+    },
+    "loisirs": {
+      "texte": "constructions sportives, de loisirs et de plein air ; services publics ; ICPE à déclaration compatibles",
+      "page": 73
+    },
+    "UT2": {
+      "texte": "sur terrains bâtis, seules les extensions et changements de destination des constructions existantes, dans la limite de 5 % de surface de plancher supplémentaire, une fois ; changement de destination vers une destination autorisée",
+      "page": 74
+    },
+    "residences_services": {
+      "texte": "résidences avec services autorisées dans la zone hors secteurs UT1 et UT2",
+      "page": 74
+    }
+  },
+  "acces": {
+    "regle": "Accès direct ou indirect aux voies ouvertes au public obligatoire. Voies adaptées à la destination, aux engins incendie et à la collecte des ordures ménagères",
+    "largeur": "tout accès desservant au moins 2 logements : 4 m minimum, 6 m maximum pour un accès simple, 7 m pour un accès groupé",
+    "divisions": "en cas de division foncière, accès mutualisés à privilégier",
+    "securite": "accès sur une voie dangereuse pouvant être interdit si le terrain est desservi par plusieurs voies",
+    "pages": [
+      15,
+      74
+    ],
+    "zone": "pas de disposition spécifique (p.74)"
+  },
+  "emprise": {
+    "max_pct": {
+      "UT_hors_secteurs": 30
+    },
+    "regle": "UT1 : augmentation limitée à 10 % de l'emprise existante à l'approbation du PLU ; en cas de démolition, emprise existante + 10 % au plus. UT2 : augmentation limitée à 5 % de l'emprise existante. Reste de la zone : 30 % du terrain. Services publics : non réglementé",
+    "pages": [
+      75,
+      8,
+      17,
+      18
+    ],
+    "definition_lexique": "Projection verticale du volume, débords et surplombs inclus (R.420-1). Balcons, loggias, coursives et débords soutenus par des poteaux inclus. Dépendances et piscines incluses. Sous-sols enterrés exclus, mais pas leurs éléments aériens (p.8)",
+    "majoration_LLS": "Majoration L.127-1 dans les secteurs du plan 4G pour opérations avec logements locatifs sociaux : +5 % (30 % de LLS), +10 % (31 à 39 %), +15 % (40 % et plus) (p.17)",
+    "services_publics": "emprise différente « peut être admise » (faculté) pour les services publics ou d'intérêt collectif (p.18)"
+  },
+  "hauteur": {
+    "mesure": "Depuis le terrain naturel sous l'emprise de la construction, avant affouillement ou exhaussement, jusqu'à l'égout du toit (toiture traditionnelle) ou l'acrotère (toit plat ou terrasse, ou tout élément au-dessus du toit). Ouvrages techniques exclus dans la limite de 2 m. Terrain en pente et construction de plus de 20 m de long : sections de façade de 20 m au plus, hauteur au point médian de chacune. Règle exprimée en niveaux depuis le rez-de-chaussée et en mètres. Niveaux = rez-de-chaussée et étages pleins, combles compris (sous-sols et mezzanines exclus) ; rez-de-chaussée = plancher bas à 1,50 m au plus au-dessus de la voie",
+    "max_m": {
+      "UT_hors_secteurs": 13,
+      "UT1_UT2_terrain_nu": 7
+    },
+    "niveaux_max": {
+      "UT_hors_secteurs": "4 (R+3)",
+      "UT1_UT2_terrain_nu": "2 (R+1)"
+    },
+    "regle": "UT1 et UT2 : terrains bâtis, hauteur égale à celle des constructions déjà existantes « dans la zone » à l'approbation du PLU ; terrains non bâtis, 7 m (R+1). Reste de la zone : 13 m (R+3)",
+    "heberge": "construction sur limite adossée à un bâtiment existant : hauteur possible égale au mur d'héberge ou aveugle, dans le gabarit de la façade (p.18)",
+    "bati_protege": "contre un « Bâti protégé » type 1 ou 2 : pas plus de 3,50 m au-dessus de l'égout de la construction protégée, sur au moins 6 m de largeur depuis sa façade (p.18)",
+    "services_publics": "hauteur différente « peut être admise » (faculté) pour les services publics ou d'intérêt collectif (p.19)",
+    "pages": [
+      9,
+      10,
+      18,
+      19,
+      75
+    ]
+  },
+  "recul_voie": {
+    "regle": "R1 de 5 m au moins. Voies piétonnes et cyclables : 1,50 m",
+    "min_m": 5,
+    "voies_pietonnes_m": 1.5,
+    "pages": [
+      74,
+      11,
+      16,
+      17
+    ],
+    "definition": "R1 mesuré horizontalement entre la limite d'emprise de la voie et la façade, en tout point. Débords de toit, balcons et modénatures admis jusqu'à 1 m dans la marge. R1 ne s'applique pas à la surélévation de l'existant (p.11)",
+    "dispositions_communes": {
+      "piscines": "bassins à 2 m minimum des voies publiques ou privées et des emprises publiques (R1 non applicable)",
+      "garages_acces": "R1 ne s'applique pas aux accès (voies privées de desserte interne) ni aux garages",
+      "exceptions": "Implantation différente « admise ou imposée » : sauvegarde d'arbres protégés (inventaire 3.3), garages à l'alignement pour limiter l'imperméabilisation, alignement sur l'un des bâtiments voisins en cas de décrochement, services publics ou d'intérêt collectif",
+      "nature_exception": "Faculté laissée au service instructeur, pas un droit. En revanche la non-application de R1 aux garages et accès est écrite comme une règle",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit. En revanche la non-application de R1 aux garages et accès est écrite comme une règle"
+  },
+  "limites_separatives": {
+    "regle": "retrait obligatoire : R2 au moins égal à H - 3 m, minimum 3 m. Habitations à 10 m au moins des limites jouxtant les golfs et le lac de Chiberta",
+    "min_m": 3,
+    "sur_limite": "interdit",
+    "pages": [
+      74
+    ],
+    "definition": "R2 = distance horizontale entre la construction et la limite séparative. Débords de toit, balcons et modénatures admis jusqu'à 1 m dans la marge. Limites latérales (touchant la voie) et limites de fond de terrain (sans contact avec la voie) (p.10, 11)",
+    "dispositions_communes": {
+      "piscines": "bassins à 2 m minimum des limites séparatives (R2 non applicable)",
+      "exceptions": "Implantation différente « admise ou imposée » : sauvegarde d'arbres protégés, services publics ou d'intérêt collectif",
+      "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+      "division": "en cas de division en propriété ou en jouissance, règle appliquée à chaque lot",
+      "pages": [
+        17
+      ]
+    },
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit"
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Pas de disposition",
+    "page": 75
+  },
+  "aspect_general": {
+    "texte": "Les constructions ne doivent pas porter atteinte au caractère ou à l'intérêt des lieux avoisinants, aux sites, aux paysages naturels ou urbains (DC 11.1)",
+    "locaux_techniques": "ouvrages techniques intégrés à la construction sauf impossibilité ; dispositif de stockage des déchets obligatoire sur le terrain pour toute construction nouvelle",
+    "equipements": "antennes et paraboles intégrées sans saillie en façade sauf impossibilité ; climatiseurs et ventilations non visibles depuis l'espace public ; dispositifs d'énergie renouvelable intégrés et discrets",
+    "pages": [
+      19,
+      21
+    ],
+    "zone": "pas de disposition spécifique (p.76)"
+  },
+  "toiture": {
+    "types": "aucun type imposé",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "materiaux": "choix fondé sur une bonne intégration au milieu environnant",
+    "toiture_terrasse": "dispositif de protection masquant le matériau d'étanchéité obligatoire",
+    "bati_protege": "mêmes matériaux que la construction initiale recommandés (recommandation, pas obligation)",
+    "solaire": "dispositifs d'énergie renouvelable intégrés à la conception et discrets (p.21)",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "facades": {
+    "regle": "toutes les façades, pignons, gaines et conduits traités avec le même soin. Façade sur voie de plus de 15 m : éléments de composition ou de volumétrie pour rompre la linéarité",
+    "rdc_actifs": "rez-de-chaussée commerce, bureaux, hôtel, artisanat : préserver formes et proportions des éléments structurels",
+    "acces_vehicules": "conçus pour limiter leur impact sur la façade, fermeture en harmonie",
+    "materiaux_couleurs": "aucune palette ni liste de matériaux imposée",
+    "pages": [
+      19
+    ]
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Aucune règle de forme, de proportion ou de menuiserie dans les dispositions communes",
+    "pages": [
+      19
+    ]
+  },
+  "annexes": {
+    "definition": "pas de définition d'annexe dans le lexique. Les dépendances et piscines comptent dans l'emprise au sol (p.8)",
+    "aspect": "locaux annexes et ouvrages techniques traités avec le même soin que la construction principale et en harmonie (p.21)",
+    "piscines": "bassin à 2 m minimum des voies, emprises publiques et limites séparatives (p.16, 17) ; incluse dans l'emprise au sol (p.8). Aucune autre règle propre (hauteur, local technique)",
+    "garages": "R1 non applicable aux garages (p.16)",
+    "pages": [
+      8,
+      16,
+      17,
+      21
+    ]
+  },
+  "clotures": {
+    "hauteur_voie_max_m": 1.7,
+    "mur_plein_max_m": 1.0,
+    "hauteur_limites_max_m": 2,
+    "types_voie": "mur plein de 1,00 m au plus surmonté ou non d'un dispositif à claire-voie laissant passer le regard, ou haie vive rustique doublée ou non d'un grillage à l'arrière non visible depuis la voie ; total 1,70 m au plus mesuré depuis la voie",
+    "denivele": "hauteur mesurée depuis le terrain naturel le plus haut. Dénivelé de plus de 90 cm : clôture limitée à 1,10 m et à claire-voie. Dénivelé de moins de 90 cm : soutènement compris, 1,70 m sur voie et 2 m sur limites",
+    "materiaux": "en harmonie avec la construction principale ; aucun matériau destiné à être recouvert laissé à nu",
+    "ebc": "dans les espaces boisés classés : piquets et grillage à moutons, de préférence doublés d'une haie",
+    "elargissement_voirie": "reconstruction à l'identique possible sur le nouvel alignement",
+    "equipements_publics": "règles non applicables en cas d'impératif de fonctionnement ou de sécurité",
+    "portails": "coffrets de distribution à intégrer dans les clôtures ou piliers de portail (p.16) ; pas d'autre règle sur les portails",
+    "pages": [
+      16,
+      20
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": {
+      "UT_hors_secteurs": 15,
+      "UT1": 40,
+      "UT2": 40
+    },
+    "texte": "Hors secteurs : 15 % de pleine terre. UT1 et UT2 : 40 %. Surfaces de pleine terre plantées d'arbres ou d'arbustes ; à partir de 100 m² de pleine terre, 1 arbre de haute tige par tranche de 100 m² (toute tranche commencée compte) ; essences des boisements de proximité ou du terrain",
+    "pages": [
+      76
+    ],
+    "dispositions_communes": {
+      "pleine_terre_definition": "aucun aménagement autre que jardin ni construction, ni au-dessus ni au-dessous du terrain naturel sur 10 m de profondeur ; réseaux admis. Non applicable aux terrains couverts par un plan de masse (p.11)",
+      "bande_paysagere": "bande végétale de 3 m minimum plantée sur au moins la moitié du linéaire de façade du terrain si toute la construction est en retrait",
+      "stationnement": "1 arbre par tranche de 4 places extérieures (bosquet possible)",
+      "arbres": "arbres de haute tige existants maintenus ou remplacés",
+      "ebc": "constructions à 3 m minimum d'un espace boisé classé",
+      "terrain_impermeabilise": "pas plus de pleine terre exigée que l'existant sur un terrain déjà imperméabilisé, sauf démolition préalable de la dalle",
+      "division": "règle appliquée à chaque lot (sauf IAUe)",
+      "interet_paysager": "secteurs d'intérêt paysager de 5 m depuis la voie (plan 4A-1, Pignada) : masse végétale à conserver ou créer, seuls les accès y sont admis",
+      "zonage_pluvial": "le zonage pluvial de l'agglomération (annexe 5L) fixe aussi des taux minimum de pleine terre, des volumes de stockage, une surélévation des constructions et des reculs (p.16) : non lu",
+      "pages": [
+        11,
+        16,
+        23,
+        24
+      ]
+    }
+  },
+  "stationnement": {
+    "habitation": "1 place pour 50 m² de surface de plancher (arrondi à l'entier supérieur) ; pour un logement de plus de 100 m², 2 places au plus exigées",
+    "visiteurs": "1 place visiteur par tranche de 200 m² de surface de plancher, seulement pour les opérations de plus de 200 m²",
+    "minoration_4E": "dans les secteurs du plan 4E (desserte en transports en commun) : 1 place pour 60 m² et pas de places visiteurs",
+    "dimensions": "place 2,50 m x 5 m minimum ; place longitudinale 2 m x 5,50 m ; aire de retournement pour sortir face à la voie",
+    "enterrement": "opérations de plus de 10 logements collectifs ou de 800 m² de surface de plancher d'habitation (hors logement aidé) : 50 % des places au moins enterrées, semi-enterrées ou en superstructure",
+    "bureaux_commerce": "2 places pour les premiers 50 m², puis 1 place par 40 m² supplémentaires",
+    "artisanat_industrie_entrepot": "1 place pour 100 m²",
+    "hotel": "1 place pour 60 m²",
+    "residence_services": "1 place pour 100 m² et 1 place visiteur par tranche de 200 m²",
+    "services_publics": "1 place pour 60 m², modulable",
+    "velos": "au-delà de 300 m² de surface de plancher (habitation, hôtel, commerce, bureaux, services publics) : local commun, 2 m² par logement ou 2 m² par tranche de 50 m²",
+    "division": "règle appliquée à chaque lot",
+    "pages": [
+      21,
+      22,
+      23
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau public obligatoire, réseau séparatif",
+    "eaux_pluviales": "respect du zonage pluvial de l'agglomération (annexe 5L) : pleine terre minimale, stockage compensatoire, surélévation, reculs",
+    "electricite_telecom": "réseaux enterrés sur le terrain de toute construction nouvelle ; coffrets intégrés à la construction, aux clôtures ou aux piliers de portail",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle impossible : habitation interdite sauf logement intégré à une activité autorisée. Extension d'une habitation existante non prévue, sauf en UT2 où toute construction existante peut s'étendre de 5 % une fois (p.73, 74)",
+    "UT1 et UT2 : hauteur des terrains bâtis égale à celle des constructions existantes « dans la zone », formulation ambiguë (terrain ou zone entière ?) (p.75)",
+    "UT1 : emprise limitée à l'existant + 10 %, UT2 : + 5 % ; références à la date d'approbation du PLU (14 juin 2013 ?) à confirmer",
+    "Espaces proches du rivage (loi Littoral), front de mer et arrière-dune : risques littoraux possibles, voir règlement graphique",
+    "Bande inconstructible de 6 m de part et d'autre du pied de berge de tout cours d'eau ou écoulement à ciel ouvert, public ou privé (DC 1, p.13)",
+    "Secteurs à risques naturels repérés au règlement graphique : seuls ouvrages publics et extensions d'habitations existantes de 5 % au plus de la surface de plancher existante (DC 2, p.14-15). Vérifier le plan de zonage",
+    "Servitudes de mixité sociale (pièce 3.2) et secteurs de diversité sociale (plan 4F) : programme de logements imposé (p.14)",
+    "Bâti protégé type 1 et 2 et éléments naturels protégés (inventaire 3.3) : contraintes sur les travaux et sur les hauteurs voisines (p.14, 18)",
+    "Zonage pluvial de l'agglomération (annexe 5L) non lu : il fixe ses propres taux de pleine terre et règles de recul, qui se cumulent avec ceux de la zone (p.16)",
+    "Emplacements réservés, espaces boisés classés (recul de 3 m), secteurs d'intérêt paysager (plan 4A-1) : voir le règlement graphique (p.12, 23)",
+    "Commune littorale (loi Littoral, espaces proches du rivage). L'API terrain signale aussi des obligations légales de débroussaillement, un périmètre de sursis à statuer Ouest boulevard du BAB, une zone à risque plomb, séisme et argiles modérés : à vérifier à la parcelle"
+  ]
+}

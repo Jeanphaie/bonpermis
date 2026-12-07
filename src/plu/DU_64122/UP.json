@@ -1,0 +1,212 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15, dont coefficient de biotope p.15), zone UP (p.100-108). Non lu : p.13 (schéma des hauteurs, image), règlement graphique (polygones d'implantation et numéros d'îlots), OAP « Secteur Aguilera » (valeur du CBS), dossier de mise en compatibilité Aguilera. Texte extrait correct.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Construction en ordre discontinu d'habitations, d'équipements sportifs, de commerces et de services ; correspond en partie à l'orientation d'aménagement du plateau d'Aguilera ; secteur de mixité sociale et fonctionnelle",
+    "page": 100
+  },
+  "interdits": {
+    "texte": "Nouvelles installations classées soumises à autorisation, stationnement isolé de caravanes, camping et caravanage, HLL, PRL et résidences mobiles, carrières, installations artisanales et industrielles, constructions et installations agricoles",
+    "page": 100
+  },
+  "autorises_sous_conditions": {
+    "mixite_sociale": {
+      "texte": "Toute opération d'habitation : 60 % minimum de logements sociaux, dont 30 % minimum PLAI, 40 % minimum PLUS, 30 % maximum BRS. Changement de destination créant plus de 4 logements collectifs : 60 % minimum de locatif social. Sauf projet d'aménagement délibéré",
+      "pages": [
+        100,
+        101
+      ]
+    },
+    "compatibilite_OAP": {
+      "texte": "Habitat, commerces, activités sportives, équipements publics, bureaux et services admis s'ils sont compatibles avec l'orientation d'aménagement « Secteur Aguilera »",
+      "page": 101
+    },
+    "solaire": {
+      "texte": "Panneaux solaires autorisables sous réserve de l'article 11",
+      "page": 101
+    }
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage. Accès adaptés à l'incendie et à la sécurité. Impasses avec retournement si parti d'aménagement délibéré",
+    "page": 101
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 102
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de l'unité foncière pour les constructions à destination d'habitation ; pas de plafond écrit pour les autres destinations. Bâtiment existant au-delà : reconstruction sur l'emprise initiale",
+    "definition_dispositions_generales": "projection verticale de la surface hors œuvre, débords jusqu'à 0,80 m exclus ; piscines non couvertes et tennis non compris",
+    "pages": [
+      8,
+      9,
+      103
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Dans les polygones d'implantation, par îlot : îlots 1 et 5 : 18 m à l'acrotère ou à l'égout et 24 m à l'acrotère de l'attique ou au faîtage (R+5+attique ou combles) ; îlot 2 : 12,50 m et 18 m (R+3+attique ou combles) ; îlots 3 et 4 : 8,50 m et 14 m (R+2+attique ou combles). Hors polygones : équipements publics, sportifs et d'intérêt collectif 30,00 m à l'acrotère ou à l'égout",
+    "par_ilot": {
+      "1": "18 m / 24 m, R+5+1",
+      "2": "12,50 m / 18 m, R+3+1",
+      "3": "8,50 m / 14 m, R+2+1",
+      "4": "8,50 m / 14 m, R+2+1",
+      "5": "18 m / 24 m, R+5+1"
+    },
+    "mesure": "depuis le sol naturel de la parcelle (dispositions générales B-7 b) jusqu'au sommet, ouvrages techniques, cheminées et superstructures exclus",
+    "bonus_commerce": "+1 m par îlot si commerce ou services en rez-de-chaussée",
+    "depassement": "hauteurs supérieures « peuvent être acceptées » si justifiées techniquement",
+    "extension": "extension d'un bâtiment plus haut : hauteur de l'existant comme plafond",
+    "toiture_terrasse": "1,00 m de plus à l'acrotère pour installations de développement durable",
+    "a_verifier": "aucune hauteur écrite pour une construction d'habitation hors polygones",
+    "pages": [
+      10,
+      103,
+      104
+    ]
+  },
+  "recul_voie": {
+    "regle": "Implantation libre dans les polygones d'implantation du plan. Hors polygones : ligne stricte ou marge de 0 à 4,00 m si portée au plan ; sinon 35 m de l'axe du boulevard du BAB (habitations), 25 m (commerces et services), 5 m de l'alignement des voies d'au moins 10 m de plateforme, 10 m de l'axe des autres voies",
+    "min_m": 5,
+    "stockage": "stockages, véhicules, expositions à plus de 10,00 m de l'alignement",
+    "exceptions": "Implantation différente « acceptée ou imposée » : architecture, arbres, sécurité, extension, équipements et réseaux",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "piscines": "pas d'exclusion des piscines écrite dans ce chapitre",
+    "page": 102
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; en outre D ≥ H - 3 m",
+    "min_m": 3,
+    "pignon": "dépassement de 1 m admis pour pignons en limite",
+    "saillies": "débords et éléments non clos admis dans la bande de 3 m",
+    "exceptions": "implantation différente « peut être acceptée » pour les réseaux et en adossement à une façade aveugle",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      102,
+      103
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "regle": "Non réglementé",
+    "page": 103
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte au caractère des lieux. Architecture contemporaine et durable acceptée. Constructions neuves (dont extensions, annexes, clôtures) : aspect relationnel avec l'environnement ; données dominantes de la rue imposables ; façades sur espace public dans un plan vertical. Dispositions différentes acceptables pour les équipements sportifs",
+    "interdits": "matériaux à enduire laissés nus, grandes surfaces métalliques brillantes, murs-miroirs",
+    "pages": [
+      104,
+      105
+    ]
+  },
+  "toiture": {
+    "pente_min_pct": 30,
+    "pente_max_pct": 40,
+    "regle": "Couvertures obliques entre 30 % et 40 % ; toitures à deux pentes non brisées 40 % au plus ; autres pentes admises pour architecture contemporaine sans surface habitable supplémentaire. Toitures à la Mansart interdites",
+    "interdits": "couvertures bitumineuses, fibrociment, polyester ondulé, tôle ondulée, bac acier (bac acier admis seulement pour support photovoltaïque)",
+    "lucarnes": "plus hautes que larges, dans l'axe d'une fenêtre inférieure, couverture identique ; chien-couché, chien assis, guitare, joues galbées, trapèze interdits",
+    "solaire": "au sol, en toiture ou en terrasse ; en pente : même pente, en partie haute près du faîtage ; en terrasse : 0,50 m au plus au-dessus de l'acrotère ; refusables pour atteinte à l'architecture ou au paysage",
+    "equipements": "paraboles, climatiseurs, extracteurs interdits en façade, balcon, appui ; citernes invisibles de la voie",
+    "pages": [
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  "facades": {
+    "regle": "Façades sur espace public dans un plan vertical du sol à l'égout ; fermeture des balcons et loggias selon un plan de composition",
+    "pages": [
+      104,
+      105
+    ]
+  },
+  "ouvertures": {
+    "regle": "Pas de règle sur les volets roulants dans ce chapitre",
+    "page": 104
+  },
+  "annexes": {
+    "regle": "Annexes traitées comme constructions neuves (aspect) ; pas de règle chiffrée propre",
+    "page": 105
+  },
+  "piscines": {
+    "regle": "Aucune règle propre ; piscines non couvertes hors emprise au sol (dispositions générales)",
+    "page": 9
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "limites_separatives": "2,00 m",
+    "sur_rue": "1,50 m : murs pleins, haies doublant grille ou grillage, murs bahuts surmontés ; mur bahut de 1,00 m dans les rues à murs bahuts, imposable",
+    "interdits": "grillage sans haie, panneaux béton, plastique, clins de bois ; occultation des clôtures ajourées existantes",
+    "depassement": "plus haut si justifié (soutènement, continuité) ou pour équipements sportifs",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "texte": "Constructions neuves d'habitation : 30 % au moins du terrain d'assiette en pleine terre avec traitement paysager, plantée d'arbres ou d'arbustes d'essences locales. 1 arbre de haute tige pour 80 m² libres ; 1 arbre pour 4 places de stationnement ; toits de garages en terrasse paysagés ; plantations de haute tige conservées sur 4 m le long des voies ; alignements d'arbres conservés",
+    "cbs": "constructions neuves d'habitation : coefficient de biotope par surface à atteindre, valeur fixée par l'OAP « Secteur d'Aguilera » (non lue) ; méthode de calcul p.15",
+    "pages": [
+      15,
+      107,
+      108
+    ]
+  },
+  "coefficient_biotope": {
+    "valeur": null,
+    "texte": "Valeur fixée dans l'OAP « Secteur d'Aguilera », non lue. Coefficients : imperméable 0, semi-perméable 0,3, semi-ouvert 0,5, espaces verts sur dalle de moins de 80 cm 0,5, sur dalle de plus de 80 cm 0,7, pleine terre 1,0, pleine terre plantée d'arbres 1,2, toiture classique 0,2, mur végétalisé 0,5, toiture végétalisée 0,7",
+    "pages": [
+      15,
+      108
+    ]
+  },
+  "stationnement": {
+    "logement_collectif": "1 place pour 60 m², minimum 1 par logement, plus 1,5 m² deux-roues par logement ; 1 place maximum exigible par logement locatif social",
+    "maison_individuelle": "2 places par logement sur la parcelle (1 si prêt aidé)",
+    "hotels": "1 place par chambre, minimum 1 pour 60 m²",
+    "commerces_bureaux_services": "1 place pour 30 m², minimum 2",
+    "existant": "seuls les besoins nouveaux",
+    "page": 107
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération",
+    "reseaux_cables": "enterrés",
+    "page": 101
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 108
+  },
+  "vigilance": [
+    "Une maison est juridiquement possible (habitat admis) mais toute opération d'habitation doit comporter 60 % de logements sociaux, ce qui rend une maison individuelle libre difficilement réalisable ; compatibilité avec l'OAP Aguilera exigée (p.100, 101)",
+    "Polygones d'implantation et îlots 1 à 5 : au règlement graphique, non lu (p.102, 103)",
+    "Valeur du coefficient de biotope fixée par l'OAP « Secteur d'Aguilera », non lue (p.108)",
+    "Mise en compatibilité « Aménagement du secteur Aguilera » approuvée le 17/02/2024 (p.1)",
+    "Hauteur hors polygones écrite seulement pour les équipements (30 m) ; rien pour l'habitat hors polygones (p.104)",
+    "Exceptions d'implantation et dépassements de hauteur « peuvent être acceptés » : faculté du service instructeur (p.102, 104)",
+    "Page 13 (schéma des hauteurs) non lisible en texte"
+  ]
+}

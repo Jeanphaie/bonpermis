@@ -1,0 +1,117 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone 2AU (p.228-235). Zone fermée : la plupart des articles sont non réglementés. Non lu : OAP des Hauts de Jalday.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à caractère naturel destinée à être ouverte à l'urbanisation après modification du PLU (réseaux insuffisants). Vocation future principale de logement (commerces, bureaux, services admis dans certains cas). Site des « Hauts de Jalday », futur quartier d'habitat en continuité de la ZAE de Jalday, topographie affirmée",
+    "page": 228
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas admis à l'article I.2 est interdit (formulation de l'article I.3)",
+    "page": 230
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Seuls les équipements d'intérêt collectif et services publics liés à la sécurité, à la gestion des eaux, à l'énergie, aux mobilités, etc., à l'exclusion des équipements recevant du public, bien intégrés et sans compromettre ni renchérir l'aménagement futur de la zone",
+      "page": 229
+    },
+    "risques": {
+      "texte": "Remontées de nappe et argiles",
+      "page": 229
+    }
+  },
+  "acces": {
+    "regle": null,
+    "texte": "Non réglementé (accès et voirie)",
+    "page": 232
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 231
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Non réglementé",
+    "page": 231
+  },
+  "recul_voie": {
+    "regle": "Constructions autorisées à l'alignement ou en recul d'au moins 1 m, si elles ne compromettent pas ni ne renchérissent l'aménagement futur de la zone",
+    "min_m": 1,
+    "page": 231
+  },
+  "limites_separatives": {
+    "regle": "Sur une ou plusieurs limites ou en retrait d'au moins 1 m, sous la même réserve",
+    "min_m": 1,
+    "page": 231
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non réglementé",
+    "page": 231
+  },
+  "aspect_general": {
+    "texte": "Aspect compatible avec les lieux ; intégration par la simplicité des volumes, la qualité des matériaux, l'harmonie des couleurs ; principes pouvant être imposés",
+    "page": 231
+  },
+  "toiture": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 231
+  },
+  "facades": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 231
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 231
+  },
+  "annexes": {
+    "regle": null,
+    "texte": "Sans objet (seuls les équipements techniques sont admis)",
+    "page": 229
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas de règle chiffrée",
+    "page": 231
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Article court, non chiffré (non relu en détail)",
+    "page": 232
+  },
+  "stationnement": {
+    "texte": "Stationnement hors des voies publiques, sur le terrain même ; vélos non réglementés",
+    "page": 232
+  },
+  "reseaux": {
+    "texte": "Eau potable et assainissement : règles communes ; eaux pluviales gérées sans eau stagnante",
+    "page": 232
+  },
+  "vigilance": [
+    "Zone fermée : ouverture à l'urbanisation subordonnée à une modification du PLU ; aucune maison ni extension d'habitation possible aujourd'hui (p.228, 229)",
+    "Contradiction de rédaction : l'article I.1 autorise tout ce qui n'est pas limité ou interdit, l'article I.3 interdit tout ce qui n'est pas admis ; c'est la lecture restrictive qui prévaut en pratique (p.229, 230)",
+    "Futur site des Hauts de Jalday : OAP à consulter"
+  ]
+}

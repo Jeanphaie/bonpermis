@@ -1,0 +1,161 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone UY (p.243-261) lue par extraction des articles 1, 2, 6, 7, 9 à 13 et recherches ciblées ; articles 3, 4, 8, 12, le gabarit et les hauteurs plafond NGF des secteurs non relus intégralement. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à vocation principale d'activités : industrie, artisanat, commerce, tertiaire. Secteurs UYa (commerce, artisanat, tertiaire) dont UYas (avenue du 8 Mai 1945, aérodrome) ; UYc (commerce, tertiaire) dont UYcb (rue B. Gomez / Castera, OAP), UYcf (Forum et Donzacq), UYcg, UYcs ; UYs",
+    "page": 243
+  },
+  "secteurs": [
+    "UYa",
+    "UYas",
+    "UYc",
+    "UYcb",
+    "UYcf",
+    "UYcg",
+    "UYcs",
+    "UYs"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Habitation sauf article 2 ; agricole ; camping ; dépôts de caravanes d'exposition ou de vente dans les secteurs ; carrières et gravières ; constructions incompatibles avec la sécurité, la salubrité ou le caractère du voisinage",
+    "page": 244
+  },
+  "autorises_sous_conditions": {
+    "industrie_classee": {
+      "texte": "Admise sauf dans UYc, UYcb, UYcf, UYcg, UYcs, UYa, UYas",
+      "page": 244
+    },
+    "habitation": {
+      "texte": "Seulement pour le gardiennage ou la surveillance, 100 m² de surface de plancher au plus, intégrée dans la construction autorisée",
+      "page": 244
+    },
+    "habitations_existantes": {
+      "texte": "Aménagement et restauration sans extension des habitations existantes",
+      "page": 245
+    },
+    "equipements": {
+      "texte": "Équipements compatibles avec la vocation de la zone",
+      "page": 245
+    }
+  },
+  "acces": {
+    "regle": "Articles 3 et 4 non relus en détail",
+    "pages": [
+      246,
+      247,
+      248
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementée",
+    "page": 251
+  },
+  "hauteur": {
+    "principe": "gabarit sur voie + façade + toiture + plafond NGF en UYs, UYas et UYcs",
+    "facade_max_m": {
+      "UYs": 17,
+      "reste": 12.5
+    },
+    "toiture": "faîtage au plus 4 m au-dessus de la façade autorisée",
+    "plafonds_NGF": "UYs, UYas, UYcs : non relus en détail",
+    "pages": [
+      251,
+      252
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 10 m : retrait d'au moins 8 m de l'alignement ou à la marge de recul graphique ; voie de 10 m ou moins : 12 m de l'axe (suite non relue)",
+    "min_m": 8,
+    "page": 249
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; en limite de zone, marge de recul d'au moins 4 m avec D au moins H - 3 et haie plantée",
+    "min_m": 3,
+    "page": 250
+  },
+  "entre_constructions": {
+    "regle": "Article 8 non relu en détail",
+    "min_m": null,
+    "page": 250
+  },
+  "aspect_general": {
+    "texte": "Volumes simples, unité de l'ensemble bâti, matériaux contemporains ou traditionnels ; aspect provisoire interdit possible ; RN117 : maçonnerie enduite ou bardage métallique vertical, gamme de gris",
+    "page": 253
+  },
+  "toiture": {
+    "pente": "harmonie avec la construction et le paysage (suite non relue)",
+    "pente_pct": null,
+    "page": 253
+  },
+  "facades": {
+    "regle": "rythme harmonisé, toutes façades soignées, parti cohérent et sobre",
+    "page": 253
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée relevée",
+    "page": 253
+  },
+  "annexes": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "piscines": {
+    "regle": "sans objet",
+    "pages": []
+  },
+  "clotures": {
+    "alignement": "muret maçonné de 1 m ; ou haie mixte doublée d'un grillage côté privé, ou muret de 1 m doublé d'une haie : 1,80 m. Chemin des Barthes et rue des Sarcelles : végétalisées côté public, 1,80 m. UYcf : murets de 1 m",
+    "limites_separatives": "1,80 m : muret, haie mixte avec grillage, ou grillage rigide",
+    "hauteur_max_m": 1.8,
+    "page": 255
+  },
+  "espaces_libres": {
+    "min_pct": 10,
+    "regle": "10 % au moins de l'unité foncière et 70 % de la bande de recul lorsqu'elle existe (suite non relue)",
+    "pleine_terre_min_pct": null,
+    "page": 259
+  },
+  "stationnement": {
+    "regle": "Article 12 non relu en détail (normes par destination)",
+    "page": 256
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison individuelle : interdite ; logement de gardiennage de 100 m² au plus intégré au bâtiment d'activité ; habitations existantes : aménagement sans extension",
+    "UYas : proximité de l'aérodrome (plan d'exposition au bruit, servitudes aéronautiques)",
+    "Zone inondable : règles propres à UY (sous-sols interdits, plancher à +30 cm, p.17)",
+    "Plafonds NGF de UYs, UYas, UYcs, gabarit et articles 3, 4, 8, 12 non relus"
+  ]
+}

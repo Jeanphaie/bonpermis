@@ -1,0 +1,232 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone UAp (p.111-137) lue par comparaison avec UA et extraction des règles chiffrées ; les prescriptions détaillées de restauration (p.118-131 environ) ont été survolées et résumées, pas transcrites. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "UAp",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Partie la plus ancienne du quartier Saint-Esprit, intérêt historique, architectural et urbain à préserver ; bâti majoritairement à l'alignement et en ordre continu",
+    "page": 111
+  },
+  "secteurs": [],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie ; commerce classé soumis à autorisation (texte partiel) ; constructions agricoles ; entrepôts ; habitations légères et parcs résidentiels de loisirs ; relais de radiotéléphonie visibles du domaine public ; reconstruction hors article 2",
+    "page": 111
+  },
+  "autorises_sous_conditions": {
+    "artisanat": {
+      "texte": "Artisanat classé ou non, si compatible avec le voisinage",
+      "page": 112
+    },
+    "reconstruction": {
+      "texte": "À l'identique après sinistre de moins de 10 ans ; doit respecter les articles 1, 2 et 11",
+      "page": 112
+    },
+    "elements_proteges": {
+      "texte": "Travaux sur bâtiments protégés (document graphique 3B-5, liste titre 2-D) : seulement s'ils les mettent en valeur et respectent les articles UAp 3 à 13",
+      "page": 112
+    }
+  },
+  "acces": {
+    "regle": "Desserte adaptée ; accès limitables",
+    "interdits": "aucun nouvel accès direct sur la RN 10 sauf accord du gestionnaire",
+    "impasses": "voies nouvelles en impasse interdites",
+    "pages": [
+      112,
+      113
+    ]
+  },
+  "terrain_minimum": {
+    "texte": "Non réglementé",
+    "page": 115
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 117
+  },
+  "hauteur": {
+    "principe": "Hf (façade au droit de l'alignement) au plus égale à la façade la plus haute du bâtiment protégé le plus proche le long de la rue ; Ht (faîtage ou acrotère) au plus égale à la toiture la plus haute de ce même bâtiment ; tout point de toiture entre ces deux hauteurs ; sauf dispositions graphiques contraires",
+    "max_m": null,
+    "depassement": "1 m pour garde-corps ajourés et ouvrages listés",
+    "surelevation": "interdite pour les immeubles listés au titre 2-D ; ailleurs, un étage courant au plus et dans les limites Hf et Ht",
+    "pages": [
+      117,
+      118
+    ]
+  },
+  "recul_voie": {
+    "regle": "Constructions sur toute leur longueur en limite des voies et emprises publiques, sauf indication graphique",
+    "min_m": 0,
+    "saillies": "balcons 0,20 m, corniches 0,40 m, oriels et auvents 1,50 m",
+    "exceptions": "continuité ou transition, patrimoine, arbres, équipements (10 m), redents, extensions, accessibilité, servitudes : implantation à distance constante de 0 à 10 m, continuité restituée par une clôture",
+    "nature_exception": "« pourront être admises ou imposées » : faculté du service instructeur",
+    "pages": [
+      115,
+      116
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Bande de 0 à 10 m : de limite à limite sur toute la largeur (retrait latéral de 3 m au moins admis ou imposé pour conforter un vide voisin). Bande de 10 à 20 m : de limite à limite ou retrait d'au moins 3 m. Au-delà de 20 m ou en limite de zone : construction seulement adossée aux héberges de bâtiments à préserver ; sinon interdite",
+    "min_m": 3,
+    "au_dela_20m": "constructions non autorisées sauf adossement à un bâtiment protégé",
+    "autres": "salubrité, patrimoine, ordonnance, saillies, équipements : 0 à 3 m des limites latérales",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      116,
+      117
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Angle de 60° devant les baies des pièces principales ; extension en continuité sans masquer une façade protégée",
+    "min_m": null,
+    "page": 117
+  },
+  "aspect_general": {
+    "texte": "Respect de l'identité urbaine ; aucune référence stylistique privilégiée (création, interprétation contemporaine ou imitation fidèle) ; composition urbaine à respecter ; parti sobre ; refus ou prescriptions possibles. Prescriptions très détaillées de restauration pour les immeubles protégés : pierre, pans de bois, enduits à la chaux, jointoiement, menuiseries, couvertures, lucarnes, devantures",
+    "pages": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ]
+  },
+  "toiture": {
+    "pente": "formes, pentes et matériaux en rapport avec l'architecture ; autres pentes admises ou imposées pour les ensembles remarquables ; en réfection, matériaux traditionnels et pente selon le type d'architecture",
+    "pente_pct": null,
+    "lucarnes": "chiens assis et coques moulées interdits ; lucarnes rentrantes, retroussées, rampantes ou de moins de 0,8 m x 0,8 m proscrites ; réunion de lucarnes interdite ; châssis de 1 m² au plus, espacés de 2 m, dans les deux premiers tiers du versant (prescriptions de restauration)",
+    "materiaux": "gouttières en zinc ou cuivre, dauphins en fonte, feuilles bitumineuses apparentes interdites",
+    "solaire": "parallèles à la toiture, saillie de 10 cm au plus ; avis ABF possible",
+    "pages": [
+      127,
+      128,
+      129,
+      131,
+      132,
+      133
+    ]
+  },
+  "facades": {
+    "regle": "matériaux à enduire jamais à nu ; pierre de taille apparente ; enduits à la chaux, finition talochée ou lissée, grattés proscrits ; couleurs soumises à accord",
+    "interdits": "bardages et placages de briques, carreaux vernissés, marbres, ardoises, plastiques, miroirs, pierres étrangères ; imitations bois ou pierre ; films et hydrofuges ; frisette ; couleurs outrancières et surfaces réfléchissantes ; volets roulants pleins ou à mailles et vitrage miroir (menuiseries)",
+    "pages": [
+      119,
+      120,
+      121,
+      126,
+      131
+    ]
+  },
+  "ouvertures": {
+    "regle": "rythme des percements du contexte ; prescriptions de restauration des menuiseries ; peintures mates",
+    "pages": [
+      126
+    ]
+  },
+  "annexes": {
+    "regle": "aucune règle propre (règles de la construction principale)",
+    "pages": [
+      475
+    ]
+  },
+  "piscines": {
+    "regle": "aucune règle propre",
+    "pages": []
+  },
+  "clotures": {
+    "sur_rue": "soubassement surmonté d'éléments ajourés ; 1,80 m ; murs pleins 1,50 m ; soubassement mixte de 0,50 m à 1,40 m ; clôtures pleines admises ou imposées pour certaines voies ou la sécurité ; clôtures anciennes conservées",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "limites_separatives": "2 m au plus ; parties pleines au plus 4/5 de la surface ; continuité écologique",
+    "haies": "plus de 15 m : plusieurs espèces",
+    "immeubles_proteges": "murs de pierre ou mur bahut avec chaperon et barreaudage droit, 1,80 m au plus",
+    "pages": [
+      126,
+      132,
+      133
+    ]
+  },
+  "espaces_libres": {
+    "min_pct": null,
+    "regle": "Espaces libres à préserver ou à créer repérés sur les documents graphiques ; paysagés, en légère dépression ; essences locales de la palette annexée ; haies pluri-espèces",
+    "pleine_terre_min_pct": null,
+    "pages": [
+      137
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement",
+    "foyer": "1 place pour 4 chambres",
+    "etudiant": "0,7 place par logement",
+    "hotel": "la plus contraignante de 1 place par unité ou 1 par 50 m²",
+    "commerce": "pas de place sous 50 m² ; barème au-delà",
+    "pages": [
+      133,
+      134,
+      135,
+      136,
+      137
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "séparatif ; unitaire maintenu en cas d'impossibilité majeure",
+    "eaux_pluviales": "zonage pluvial",
+    "pages": [
+      113,
+      114,
+      115
+    ]
+  },
+  "cos": {
+    "texte": "Sans objet",
+    "page": 137
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison ou extension d'habitation : possibles en principe (pas d'interdiction de l'habitat), mais tissu continu à l'alignement ; au-delà de 20 m de profondeur aucune construction sauf adossement à un bâtiment protégé",
+    "Hauteurs fixées par référence au bâtiment protégé le plus proche : à mesurer sur place, aucun chiffre écrit",
+    "Liste des immeubles protégés et surélévations interdites au titre 2-D (p.26-54), à vérifier adresse par adresse",
+    "Abords de monuments et site patrimonial (Saint-Esprit) : avis de l'architecte des Bâtiments de France très probable",
+    "Zone inondable possible (règles UA du titre 2-A, p.16)"
+  ]
+}

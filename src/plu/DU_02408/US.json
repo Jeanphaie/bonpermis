@@ -1,0 +1,227 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : zone US p.40-42 et p.44-48. NON LU : page 43 (articles US 6 recul sur voie et US 7 limites séparatives), absente de l'extraction à deux reprises (lecture p.40-48 et p.42-44), lecture isolée de la page en échec. Repris de la fiche UB sans relecture : dispositions générales (p.5-10), annexes et glossaire (p.114-115). Non lu : règlement graphique, liste des servitudes (dont la servitude aéronautique citée à US 10), PPR mouvements de terrain, OAP. Le texte extrait perd les lettres « ti » (ligature) : chiffres et règles relus dans leur contexte.",
+  "document": {
+    "nom": "PLU de Laon, règlement écrit",
+    "partition": "DU_02408",
+    "gpu_doc_id": "67471fc2586a79da1329e7f6433a1f86",
+    "idurba": "02408_PLU_20251215",
+    "fichier": "02408_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 17/02/2026, statut en vigueur). La page de garde parle d'une modification simplifiée, la date de délibération n'y est pas lisible",
+    "communes": [
+      "Laon"
+    ]
+  },
+  "zone": "US",
+  "commune": "Laon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à vocation de services, destinée aux constructions et installations nécessaires aux services publics ou d'intérêt collectif ainsi qu'aux constructions à vocation de commerces et de bureaux. Aucun secteur n'est défini dans le chapitre. Maison individuelle : interdite, sauf logement exclusivement destiné aux personnes dont la présence permanente est nécessaire à la surveillance et à la sécurité des constructions autorisées (gardiennage). Extension d'une habitation existante : non prévue par le texte, à traiter comme non admise sauf logement de gardiennage",
+    "page": 40
+  },
+  "champ_application": {
+    "texte": "Le règlement ne s'applique pas dans le Site Patrimonial Remarquable de Laon",
+    "page": 5
+  },
+  "loi_barnier": {
+    "texte": "Article L.111-6 du Code de l'urbanisme : en dehors des espaces urbanisés, toute construction et installation interdite dans une bande de 75 m de part et d'autre de l'axe de la RD 1044",
+    "bande_m": 75,
+    "page": 40
+  },
+  "interdits": {
+    "texte": "Constructions à usage d'habitation ; création d'établissements industriels et artisanaux ; hébergement hôtelier ; bâtiments agricoles ou forestiers ; entrepôts isolés ; carrières ; dépôts de toute nature ; camping et caravanage ; habitations légères de loisirs ; stationnement de caravanes (sauf sur le terrain de la construction achevée constituant la résidence de l'utilisateur)",
+    "page": 40
+  },
+  "autorises_sous_conditions": {
+    "sanitaire": {
+      "texte": "Nonobstant US 1 : constructions et installations nécessaires au centre d'urgence sanitaire du Centre 15, du SAMU-SMUR et du CESU, et à l'hélistation sanitaire",
+      "page": 40
+    },
+    "habitation": {
+      "texte": "Admise seulement si exclusivement destinée au logement des personnes dont la présence permanente est nécessaire pour la surveillance et la sécurité des constructions autorisées",
+      "page": 40
+    },
+    "changement_destination": {
+      "texte": "Admis si la nouvelle destination n'est pas interdite par US 1 et n'aggrave pas le danger et les inconvénients pour le voisinage",
+      "page": 40
+    },
+    "entrepots": {
+      "texte": "Admis s'ils sont liés aux constructions et installations existantes dans la zone",
+      "page": 41
+    },
+    "activites": {
+      "texte": "Établissements et installations classées ou non, leur extension et mise aux normes, si leur présence est justifiée en milieu urbain, compatibles avec l'habitat environnant et sans gêne ni risque pour le voisinage",
+      "page": 41
+    },
+    "equipements": {
+      "texte": "Constructions et installations nécessaires aux services publics ou d'intérêt collectif",
+      "page": 41
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux occupations autorisées ou justifiés par la nature du sol ou la topographie",
+      "page": 41
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée ouverte au public, directement ou par passage aménagé sur fonds voisin (ou obtenu par l'article 682 du Code civil). Accès adaptés à l'opération (incendie, ordures ménagères, protection civile, sécurité routière)",
+    "voirie": "voies nouvelles en impasse : demi-tour des véhicules de livraison, d'incendie et de ramassage des ordures",
+    "acces_multiples": "Pas de nombre maximal d'accès. Caractéristiques des accès soumises à l'avis du gestionnaire de la voirie, notamment en cas d'accès multiples",
+    "garages_groupes": "un seul accès sur la voie publique, conforme aux règles minimales de sécurité",
+    "interdits": "accès directs sur la RD 1044 ; un accès de service pourra être créé sur la RD 1044",
+    "page": 41
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "definition_lexique": "pas de définition de l'emprise au sol dans le glossaire",
+    "pages": [
+      44,
+      115
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m au point le plus élevé, hors superstructures, en dehors des espaces concernés par la servitude aéronautique",
+    "annexes_max_m": 4,
+    "mesure": "à partir du terrain naturel, au point le plus élevé (hors superstructures). Pas de règle de découpage pour terrain en pente dans ce chapitre",
+    "servitude_aeronautique": "dans les espaces concernés, aucune hauteur n'est donnée par l'article : se reporter à la servitude (non lue)",
+    "exceptions": "autres hauteurs « admises ou imposées » pour les constructions et installations nécessaires aux services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "superstructure_lexique": "souches, cheminées, antennes, extracteurs, machineries d'ascenseur, sorties d'escalier en terrasse",
+    "pages": [
+      44,
+      115
+    ]
+  },
+  "recul_voie": {
+    "regle": null,
+    "min_m": null,
+    "texte": "NON LU : article US 6 en page 43, non extraite",
+    "connu_par_ailleurs": "bande inconstructible de 75 m de l'axe de la RD 1044 hors espaces urbanisés (L.111-6, p.40)",
+    "page": 43
+  },
+  "limites_separatives": {
+    "regle": null,
+    "min_m": null,
+    "texte": "NON LU : article US 7 en page 43, non extraite",
+    "page": 43
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins entre deux constructions sur une même propriété (passage et fonctionnement du matériel de lutte contre l'incendie)",
+    "exceptions": "autres implantations « admises ou imposées » pour les constructions et installations nécessaires aux services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 44
+  },
+  "aspect_general": {
+    "texte": "Simplicité de volume, unité d'aspect et de matériaux, conservation des vues sur la cathédrale. Refus possible au titre de R.111-27",
+    "derogation": "projet architectural contemporain accepté par la commune sur notice explicative et justificative",
+    "interdits": "pastiche d'une architecture étrangère à la région, constructions précaires, matériaux à enduire ou à parer laissés nus",
+    "terrain": "respect des mouvements naturels du sol ; relief artificiel en surélévation apparente interdit ; garage en sous-sol seulement si la pente le permet sans tranchée préjudiciable ; plain-pied de préférence",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "toiture": {
+    "types": "toiture à pente(s) ou toiture terrasse, en harmonie avec les immeubles voisins",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée imposée",
+    "couleurs": "aucune couleur de couverture imposée",
+    "interdits": "matériaux de qualité ou d'aspect médiocre (bardeaux aspect bitumeux, type tôle)",
+    "ouvertures_de_toit": "lucarnes, châssis, verrières : nombre, forme et dimensions cohérents avec la composition hiérarchisée des façades (schéma en p.45)",
+    "equipements_techniques": "cages d'ascenseur, climatisations, VMC, locaux techniques dans l'enveloppe bâtie de préférence ; excroissances admises si impact visuel limité et dans le gabarit autorisé",
+    "solaire": "capteurs solaires admis s'ils s'intègrent dans l'aspect architectural du bâtiment",
+    "page": 45
+  },
+  "facades": {
+    "materiaux": "matériaux traditionnels locaux appareillés simplement, joints fins ; murs sur sous-sol avec continuité d'aspect sur toute la hauteur",
+    "enduits": "teintés dans la masse, tons proches des matériaux locaux, en harmonie avec les constructions avoisinantes",
+    "interdits": "couleurs violentes ou discordantes (y compris le blanc pur), matériaux destinés à être enduits laissés nus (aspect plâtre, briques creuses, parpaings), plus de deux matériaux différents en décor, bardage aspect tôle ondulée, pierres apparentes dispersées dans l'enduit, motifs en relief fantaisistes, faux joints, paraboles en applique sur les façades sur rue",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "ouvertures": {
+    "regle": "formes et dimensions conformes aux constructions environnantes ; ouvertures de sous-sol en harmonie ; linteaux droits ou surbaissés",
+    "ferronnerie": "grilles et balcons simples, barreaudage vertical de préférence",
+    "volets": "volets roulants à caisson proéminent interdits sur le bâti traditionnel et de la reconstruction",
+    "couleurs": "couleurs violentes ou discordantes interdites",
+    "page": 46
+  },
+  "annexes": {
+    "definition": "bâtiment distinct du bâtiment principal, local secondaire de dimensions réduites (pas de surface chiffrée dans le glossaire)",
+    "hauteur_max_m": 4,
+    "interdits": "garages préfabriqués de toutes natures et matériaux, constructions précaires",
+    "garages_en_bande": "plus de 5 garages : seulement si intégration harmonieuse (volume, matériaux)",
+    "extension_definition": "bâtiment attenant au bâtiment principal, de dimensions significativement inférieures",
+    "piscines": "aucune règle propre aux piscines dans les pages lues",
+    "pages": [
+      44,
+      46,
+      115
+    ]
+  },
+  "clotures": {
+    "obligatoires": false,
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "mur plein de 1,20 m au plus, pouvant être surmonté d'une grille, d'un grillage ou d'une palissade, le tout à 2 m au plus. Barreaudage vertical type fer carré « à l'antique » recommandé. Murs pleins : matériaux traditionnels locaux ou agglomérés enduits deux faces (pas d'agglomérés apparents ni de béton coulé)",
+    "interdits": "murs en plaques de béton (sauf en soubassement), plaques ciment ou béton entre poteaux saillants, brise-vues (sauf en harmonie avec l'environnement immédiat), imitations peintes de matériaux naturels, couleurs violentes ou discordantes, grilles aux motifs compliqués",
+    "erp": "pour certains établissements recevant du public, le mur plein peut dépasser 1,20 m et aller au-delà de 2 m (contraintes techniques ou de sécurité publique)",
+    "portails": "aucune règle propre aux portails",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Surfaces libres et délaissés des aires de stationnement en aménagement paysager, matériaux perméables favorisés. Aucun pourcentage d'espace vert imposé",
+    "stationnement": "1 arbre pour 200 m² de terrain voué au stationnement (places, voies, espaces verts)",
+    "plantations": "plantations existantes maintenues ou remplacées par des plantations équivalentes ; essences locales obligatoires (liste en annexe, p.114)",
+    "ecrans": "dépôts, citernes de gaz ou de mazout, aires de stockage extérieures et installations techniques masqués par des écrans de verdure",
+    "pages": [
+      47,
+      114
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement au minimum, hors des voies publiques",
+    "autres": "étude précisant le nombre de places nécessaires, à la charge de l'auteur du projet",
+    "page": 47
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire ; assainissement individuel en zone d'assainissement non collectif ; eaux d'activités avec prétraitement",
+    "eaux_pluviales": "infiltration à la parcelle en premier ; sinon infiltration et stockage ; en dernier recours rejet selon le règlement d'assainissement",
+    "electricite_telecom": "branchements enterrés en priorité",
+    "fibre_recharge": "fourreau pour la fibre et circuit pour la recharge des véhicules électriques dans tout projet d'aménagement",
+    "performance_energetique": "non réglementé (US 15)",
+    "pages": [
+      42,
+      48
+    ]
+  },
+  "vigilance": [
+    "Page 43 non lue : recul sur voie (US 6) et limites séparatives (US 7) inconnus. À relire avant tout usage de la fiche",
+    "Zone de services : maison neuve interdite, sauf logement de gardiennage (p.40). Extension d'une habitation existante non prévue : à faire confirmer par le service instructeur",
+    "Commerces et bureaux admis par le caractère de la zone (p.40) ; industrie, artisanat et hôtellerie interdits",
+    "RD 1044 : bande inconstructible de 75 m de l'axe hors espaces urbanisés (L.111-6, p.40) ; limite des espaces urbanisés à vérifier sur place et au plan",
+    "Hauteur : 12 m seulement hors des espaces concernés par la servitude aéronautique (p.44). Ni la servitude ni son périmètre ne sont décrits dans le chapitre (hélistation sanitaire citée p.40) : consulter le plan des servitudes",
+    "Hauteur et distance entre constructions : exceptions « admises ou imposées », faculté du service instructeur (p.44)",
+    "Article US 2 : « compatibles avec l'habitat environnant » alors que l'habitation est interdite dans la zone, formulation reprise d'autres zones",
+    "Vues sur la cathédrale : motif de refus écrit à l'article US 11.1 (p.44)",
+    "Abords de monuments historiques fréquents à Laon : avis de l'architecte des Bâtiments de France, à vérifier parcelle par parcelle (servitude AC1, Géoportail de l'urbanisme)",
+    "Site Patrimonial Remarquable : hors champ de ce règlement (p.5)",
+    "Plan de prévention des risques mouvements de terrain et périmètres de captage sur la commune (p.8)",
+    "Retrait-gonflement des argiles, remontées de nappe, risque sismique, munitions de guerre : cités à titre d'information (p.8)",
+    "Éléments protégés L.151-19 et espaces boisés classés : voir le règlement graphique (p.5, 7)",
+    "Droit de préemption urbain sur les zones U et AU (p.8)"
+  ]
+}

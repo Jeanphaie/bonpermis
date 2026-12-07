@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone 1AUf (p.339-349) lue par extraction des articles 1, 2, 6, 7, 9 à 13 et recherches ciblées ; articles 3, 4, 8 non détaillés. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "1AUf",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Terrains pas encore urbanisés ; urbanisation conditionnée aux équipements de desserte et à un projet d'aménagement d'ensemble ; destinée notamment aux bureaux et équipements collectifs. OAP dans le document 2B (boulevard d'Aritxague, chemin de Lestanquet)",
+    "page": 339
+  },
+  "secteurs": [],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Industrie ; entrepôts ; commerce ; agricole ; habitations légères de loisirs ; résidences de tourisme ; camping ; caravanes ; carrières ; reconstruction hors article 2 ; tout ce qui n'est pas mentionné à l'article 2",
+    "page": 339
+  },
+  "autorises_sous_conditions": {
+    "condition_generale": {
+      "texte": "Dans un projet d'aménagement d'ensemble, avec desserte interne suffisante",
+      "page": 340
+    },
+    "destinations": {
+      "texte": "Habitation, bureaux et services, équipements publics ; reconstruction après sinistre",
+      "page": 340
+    }
+  },
+  "acces": {
+    "regle": "Articles 3 et 4 non relus en détail",
+    "pages": [
+      341,
+      342
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 344
+  },
+  "hauteur": {
+    "principe": "hauteur plafond depuis le sol naturel avant travaux jusqu'au faîtage ou à l'acrotère",
+    "max_m": 10,
+    "depassements": "sheds, casquettes, lucarnes jusqu'à 2 m de plus ; constructions plus hautes admises jusqu'à 28 m NGF sur 20 % au plus du terrain d'assiette ; équipements et ouvrages techniques en saillie",
+    "pages": [
+      344,
+      345
+    ]
+  },
+  "recul_voie": {
+    "regle": "Boulevard d'Aritxague : au moins 28 m de l'axe ; chemin de Lestanquet : au moins 15 m de l'axe ; voies privées : implantation libre",
+    "min_m": null,
+    "exceptions": "autres implantations admises ou imposées (extensions...)",
+    "nature_exception": "faculté du service instructeur",
+    "page": 343
+  },
+  "limites_separatives": {
+    "regle": "À 2 m au moins des limites et D au moins H - 3",
+    "min_m": 2,
+    "autres": "saillies ; équipements de 3 m de haut au plus en limite ; extensions ; arbres",
+    "nature_exception": "faculté du service instructeur",
+    "page": 344
+  },
+  "entre_constructions": {
+    "regle": "Article 8 non relu en détail",
+    "min_m": null,
+    "page": 344
+  },
+  "aspect_general": {
+    "texte": "Aucune référence stylistique privilégiée ; affouillements limités sauf pour masquer le stationnement ; unité de matériaux et couleurs sur le boulevard d'Aritxague ; toiture traitée comme une cinquième façade",
+    "page": 345
+  },
+  "toiture": {
+    "pente": "matériaux en rapport avec l'architecture ; pas de pente imposée",
+    "pente_pct": null,
+    "ouvertures_de_toit": "proportionnées",
+    "terrasses": "étanchéité masquée ; toitures végétalisées ou de gestion des eaux pluviales à privilégier",
+    "page": 345
+  },
+  "facades": {
+    "regle": "toutes façades soignées, matériaux cohérents avec la destination",
+    "page": 345
+  },
+  "ouvertures": {
+    "regle": "pas de règle chiffrée",
+    "page": 345
+  },
+  "annexes": {
+    "regle": "aucune règle propre relevée",
+    "pages": [
+      475
+    ]
+  },
+  "piscines": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "clotures": {
+    "regle": "intégrées au projet architectural et paysager (métal ou maçonnerie architecturée, ou végétale)",
+    "hauteur_max_m": 1.8,
+    "page": 345
+  },
+  "espaces_libres": {
+    "min_pct": null,
+    "regle": "Selon l'OAP ; bandes de retrait paysagées (talus végétalisés et fossé le long du boulevard d'Aritxague, bouquets d'arbres le long du chemin de l'Estanquet) ; trame « plantations à réaliser »",
+    "pleine_terre_min_pct": null,
+    "page": 349
+  },
+  "stationnement": {
+    "logement": "1,6 place par logement",
+    "bureaux": "1 place sous 50 m², puis 1 place par 40 m²",
+    "page": 348
+  },
+  "cos": {
+    "texte": "Sans objet",
+    "page": 349
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison individuelle : l'habitation est admise, mais seulement dans un projet d'aménagement d'ensemble conforme à l'OAP ; zone orientée bureaux et équipements, peu adaptée à une maison isolée",
+    "OAP du document 2B à lire avant tout projet",
+    "Articles 3, 4 et 8 non relus en détail"
+  ]
+}

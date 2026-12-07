@@ -1,0 +1,167 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud. Zone 1AUy (p.402-421) lue par extraction des articles 1, 2, 6, 7, 9, 10, 13 et recherches ciblées ; articles 3, 4, 8, 11 (hors clôtures), 12 et le détail des secteurs non relus intégralement. Lu : sommaire (p.1-3), dispositions générales (p.7-12), titre 2 en survol (zones inondables p.16-18, diversité sociale p.55-57 lus ; listes patrimoniales p.19-54 survolées), lexique et croquis (p.474-489). Non lu : règlement graphique (3B-1 à 3B-12), OAP, PPRI, servitudes, zonage pluvial. Pages sans texte renvoyé par l'API (pages blanches probables) : 58, 88, 110, 138, 162, 204, 242, 262, 264, 350, 401, 443, 455, 471. Le texte perd parfois les lettres « ti » ou des espaces : relu dans le contexte.",
+  "document": {
+    "nom": "PLU de Bayonne, règlement écrit",
+    "partition": "DU_64102",
+    "gpu_doc_id": "e5bdd76ef742f32cf7e8df73f161b034",
+    "idurba": "64102_PLU_20250927",
+    "fichier": "64102_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée de l'idurba (publié sur le Géoportail le 09/10/2025, statut en vigueur). La page de garde cite une révision approuvée le 25 mai 2007 et, en dernier, une « mise en compatibilité approuvée le 27 septembre / Institut du Sport » sans année lisible",
+    "communes": [
+      "Bayonne"
+    ]
+  },
+  "zone": "1AUy",
+  "commune": "Bayonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs peu ou pas urbanisés pour l'extension à court terme dans un aménagement cohérent (lotissement, projet d'ensemble, ZAC) ; activités industrielles, artisanales, commerciales et tertiaires comme en UY. Secteurs : 1AUya (quai Resplandy, commerce et artisanat), 1AUyb (extension de la zone industrielle de Saint-Étienne), 1AUych (chaufferie bois de Sainte-Croix), 1AUys, 1AUyk et autres (liste complète non relue ; le titre 1 cite aussi 1AUyd, 1AUye, 1AUyf)",
+    "page": 402
+  },
+  "secteurs": [
+    "1AUya",
+    "1AUyb",
+    "1AUych",
+    "1AUys",
+    "1AUyk",
+    "1AUyd, 1AUye, 1AUyf (cités p.10, non vérifiés)"
+  ],
+  "lexique": {
+    "emprise_au_sol": "projection au sol de toutes parties du bâtiment de plus de 0,60 m au-dessus du terrain naturel avant travaux, hors saillies ne reposant pas sur le sol (p.477)",
+    "annexes": "piscines non couvertes, installations sportives et de loisirs liées à l'habitation, locaux de faible dimension (surface de plancher de 20 m² au plus selon le texte, symbole de comparaison illisible) distincts de la construction principale : remises, abris de jardin, garages, locaux vélos, celliers. Annexes non précisées dans un article = mêmes règles que la construction principale (p.475)",
+    "espaces_libres": "espaces à l'air libre non affectés aux constructions, au stationnement, à la circulation motorisée ou aux dépôts ; places, cheminements, trottoirs, espaces verts compris (p.477)",
+    "voies_art_6_et_10": "seules comptent les voies ouvertes à la circulation générale desservant au moins trois propriétés et d'une largeur d'au moins 4 m (p.477)",
+    "arbre_haute_tige": "au moins 2 m à la plantation et 7 m à l'âge adulte (p.477)"
+  },
+  "interdits": {
+    "texte": "Habitation sauf article 2 ; agricole ; constructions incompatibles avec la sécurité, la salubrité, le voisinage ou la capacité des équipements (liste complète non relue)",
+    "page": 403
+  },
+  "autorises_sous_conditions": {
+    "condition_generale": {
+      "texte": "Sans compromettre l'aménagement global du secteur, avec desserte interne suffisante",
+      "page": 404
+    },
+    "destinations": {
+      "texte": "Équipements, commerces, artisanat, bureaux et services (suite non relue)",
+      "page": 404
+    },
+    "habitation": {
+      "texte": "Seulement pour le gardiennage ou la surveillance, 100 m² de surface de plancher au plus, intégrée dans la construction autorisée",
+      "page": 404
+    },
+    "1AUya": {
+      "texte": "Extension mesurée de 20 m² de surface de plancher admissible (contexte de la phrase incomplet)",
+      "page": 404
+    }
+  },
+  "acces": {
+    "regle": "Articles 3 et 4 non relus en détail",
+    "pages": [
+      405,
+      406,
+      407,
+      408
+    ]
+  },
+  "terrain_minimum": {
+    "texte": "Non réglementé",
+    "page": 409
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 411
+  },
+  "hauteur": {
+    "principe": "gabarit sur voie + façade + toiture",
+    "facade_max_m": {
+      "general": 12.5,
+      "1AUys": 7
+    },
+    "1AUyk": "règle propre non relue",
+    "pages": [
+      411,
+      412
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voie de plus de 9 m : retrait d'au moins 8 m de l'alignement (5 m le long des voies ferrées) ou marge de recul graphique ; voies plus étroites : non relu",
+    "min_m": 8,
+    "exceptions": "extensions, rampes, équipements, arbres (jusqu'à 10 m imposable), alignement sur les voisins",
+    "nature_exception": "faculté du service instructeur",
+    "pages": [
+      409,
+      410
+    ]
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; en limite de zone (sauf UY, AUy, 2AUy), marge de recul de 4 m minimum avec D au moins H - 3",
+    "min_m": 3,
+    "page": 410
+  },
+  "entre_constructions": {
+    "regle": "Article 8 non relu",
+    "min_m": null,
+    "page": 410
+  },
+  "aspect_general": {
+    "texte": "Article 11 non relu hors clôtures",
+    "page": 413
+  },
+  "toiture": {
+    "pente": "non relue",
+    "pente_pct": null,
+    "page": 414
+  },
+  "facades": {
+    "regle": "non relue",
+    "page": 413
+  },
+  "ouvertures": {
+    "regle": "non relue",
+    "page": 414
+  },
+  "annexes": {
+    "regle": "aucune règle propre relevée",
+    "pages": []
+  },
+  "piscines": {
+    "regle": "sans objet",
+    "pages": []
+  },
+  "clotures": {
+    "regle": "Muret maçonné de 1 m ; ou haie mixte (grillage côté privé) ou muret de 1 m doublé d'une haie : 1,80 m",
+    "hauteur_max_m": 1.8,
+    "page": 415
+  },
+  "espaces_libres": {
+    "min_pct": 10,
+    "regle": "10 % au moins de l'unité foncière et 70 % de la bande de recul (40 % si la bande fait 4 m ou plus) ; clôtures latérales doublées d'une haie dans la bande ; sauf façade de moins de 12 m ou alignement",
+    "pleine_terre_min_pct": null,
+    "page": 420
+  },
+  "stationnement": {
+    "regle": "Article 12 non relu",
+    "page": 417
+  },
+  "vigilance": [
+    "Secteur sauvegardé (PSMV, Site patrimonial remarquable) du centre ancien : hors champ du PLU (p.7). Vérifier que la parcelle n'est pas dans le périmètre du PSMV",
+    "Zones inondables (PPRI approuvé le 23/07/2012, document graphique 3B-6) : règles propres au titre 2-A (p.16-18), à vérifier parcelle par parcelle",
+    "Secteurs de diversité sociale (document graphique 3B-7) : pourcentage de logements sociaux ou en accession aidée au-delà de 20 logements ou 1 400 m² de surface de plancher (p.55-57)",
+    "Éléments et ensembles bâtis protégés au titre de l'article L.151-19 (documents graphiques 3B-1, liste titre 2-C p.22-25) : prescriptions de restauration du titre 2-B (p.19-21)",
+    "Commune soumise à la loi Littoral (rive de l'Adour, p.7), zones archéologiques (déclaration au Préfet de Région, p.9), plan d'exposition au bruit et secteurs affectés par le bruit des infrastructures (annexes)",
+    "Monuments historiques nombreux (servitude AC1, avis de l'architecte des Bâtiments de France) : à vérifier sur le Géoportail de l'urbanisme",
+    "Zonage pluvial de l'Agglomération annexé au PLU : rétention de 88 mm avec débit de fuite de 3 l/s/ha au-delà de 40 m² d'imperméabilisation supplémentaire (article 4.2.3 de chaque zone)",
+    "Lotissements de plus de 10 ans dont les règles ont été maintenues : liste en annexe du PLU (p.9)",
+    "Maison individuelle : interdite ; logement de gardiennage de 100 m² au plus intégré à une construction d'activité",
+    "1AUyb (Saint-Étienne) et 1AUych (chaufferie bois) : voisinage d'activités industrielles",
+    "Zone inondable possible : règles 1AU du titre 2-A ; site Resplandy cité pour remblais (p.17)",
+    "Fiche partielle : articles 3, 4, 8, 11, 12 et règles des secteurs non relus"
+  ]
+}

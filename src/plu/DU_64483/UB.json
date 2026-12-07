@@ -1,0 +1,237 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UB (p.40-60). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteurs 2, 3a, 3e), règlement graphique (marges de recul, SDU du secteur UBh, EBC, EVP), PPRi.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers à vocation principale d'habitat collectif ; logements, hébergement hôtelier, commerces, bureaux, services, équipements. Secteurs : UBa (petits collectifs quartier Saint-Joseph, hauteur limitée), UBb (opération Elgar à Erromardie, logement abordable), UBc (site de Trikaldi, mixité du logement, règles de hauteur et de limites spécifiques), UBd (opération Alturan, La Fapa), UBh (Urtaburu, hôtellerie, personnes âgées et services), UBi (quartier d'Urdazuri en zone inondable du PPRi). Sous-secteurs AVAP-SPR (2, 3a, 3e) et sous-secteurs indicés i",
+    "page": 40
+  },
+  "interdits": {
+    "texte": "Industrie, commerce de gros, destination exclusive d'entrepôts, exploitation agricole et forestière, camping, caravanage, PRL et HLL, constructions légères sans fondation (sauf alinéa I.2.4), dépôts de véhicules, dépôts de toute nature, carrières. En UBh : habitation, bureaux, artisanat, industrie, entrepôts, exploitation agricole ou forestière interdits, sauf hébergement hôtelier et hébergement des personnes âgées. Dans les SDU du secteur UBh : commerce et activités de services interdits",
+    "page": 43
+  },
+  "autorises_sous_conditions": {
+    "principe": {
+      "texte": "Tout ce qui n'est pas limité ou interdit est autorisé",
+      "page": 41
+    },
+    "icpe": {
+      "texte": "Liées à l'artisanat, au commerce de détail ou aux services, nécessaires aux habitants, rendues compatibles",
+      "page": 41
+    },
+    "affouillements_exhaussements": {
+      "texte": "Si nécessaires aux constructions admises, à l'intégration paysagère ou à une infrastructure routière",
+      "page": 41
+    },
+    "caravanes_constructions_legeres": {
+      "texte": "Seulement pour manifestation temporaire, chantier, bâtiments publics ou abris de jardin",
+      "page": 41
+    },
+    "avap_spr": {
+      "texte": "Secteurs indicés 2, 3a, 3e et 3b : respect du cahier de règles de l'AVAP-SPR",
+      "page": 41
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique après moins de 10 ans, sauf PLU (zones à risque) ou PPRN contraires",
+      "page": 41
+    },
+    "risques": {
+      "texte": "PPRi en vigueur dans les secteurs indicés i et règles d'anticipation du projet de PPRi ; remontées de nappe (plancher rehaussé de 0,30 m, caves et sous-sols interdits dans les secteurs sensibles) ; argiles (fondations adaptées)",
+      "pages": [
+        42,
+        43
+      ]
+    },
+    "SDU_UBh": {
+      "texte": "Dans les secteurs déjà urbanisés (SDU) du secteur UBh : extensions limitées des constructions existantes, surface de plancher créée en une ou plusieurs fois limitée à 25 % de celle constatée à la date de la modification n°1 du PLU, par bâtiment",
+      "page": 43
+    },
+    "mixite_sociale": {
+      "texte": "Même grille qu'en UA : 5 à 7 logements (plus de 400 à 600 m² SDP) : 20 % d'accession sociale ; 8 à 15 : 30 % LLS et 20 % accession ; 16 à 40 : 40 % LLS et 20 % accession ; plus de 40 : 50 % LLS et 20 % accession (PLS 20 % maximum, PLAI 30 % minimum). Applicable au neuf, restructuration lourde, changement de destination, division d'une habitation",
+      "page": 44
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés (secours, handicapés, ordures). Accès sur la voie la plus gênante pouvant être interdit. Le long de la RD 810, accès interdits s'ils peuvent se faire par une voie moins fréquentée. Impasses avec retournement des secours",
+    "page": 58
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 47
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Nombre de niveaux : UB, UBi et UBd : 4 niveaux (R+3). UBa et UBh : 3 niveaux (R+2). UBb : 5 niveaux (R+4) pour la moitié des immeubles de l'opération au plus (le texte ne fixe pas la hauteur des autres immeubles UBb ; la règle générale de 4 niveaux s'applique a priori). UBc : 6 niveaux (R+5), dernier niveau obligatoirement en attique",
+    "niveaux_max": {
+      "UB": 4,
+      "UBi": 4,
+      "UBd": 4,
+      "UBa": 3,
+      "UBh": 3,
+      "UBb": 5,
+      "UBc": 6
+    },
+    "hauteur_relative_voie": "H ≤ D, mesurée à partir du sol naturel, D étant la distance au point le plus proche de l'alignement opposé",
+    "hauteur_relative_limites": "H ≤ D + 3 m par rapport aux limites latérales et de fond ; dépassement de 1 m au plus pour un pignon sur limite",
+    "mesure": "à partir du sol naturel pour les hauteurs relatives ; hauteur absolue en niveaux (niveau = plancher avec plus de 1,80 m sous dalle ou toiture ; plancher bas à plus de 1 m au-dessus du sol naturel ou du sol fini compté comme deuxième niveau, sauf cote PPRi)",
+    "exceptions": "Réhabilitation conservant la volumétrie (AVAP-SPR) ; un niveau supplémentaire « peut être autorisé » si la topographie l'impose ; pignon sur limite +1 m ; équipements techniques non réglementés ; cônes de vue AVAP",
+    "nature_exception": "Niveau supplémentaire et dépassements : faculté du service instructeur, pas un droit",
+    "pages": [
+      47,
+      48,
+      49
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait de l'alignement (sauf marge graphique) : 5 m depuis la limite d'emprise si la plateforme de la voie fait plus de 10 m ; 10 m depuis l'axe si elle fait moins de 10 m ; 50 m depuis l'axe de l'autoroute A63. UBb : implantation libre par rapport aux voies de desserte intérieures du projet",
+    "min_m": 5,
+    "a63_m": 50,
+    "exceptions": "Autre implantation « admise ou imposée » : extension ou surélévation dans le prolongement de l'existant, harmonie avec l'ordonnancement voisin, éléments protégés AVAP-SPR ou paysagers, équipements techniques, contraintes techniques ou de sécurité (angle de voies)",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "a_verifier": "Plateforme de voie d'exactement 10 m : cas non prévu par le texte",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "limites_separatives": {
+    "regle": "D ≥ H - 3 m. Implantation sur la limite ou à 2 m au moins",
+    "min_m": 2,
+    "piscines": "aucune distance imposée",
+    "saillies": "débords de toit, contreforts, murets et éléments non clos admis dans la marge",
+    "UBc": "équipements techniques admis dans la marge de reculement graphique",
+    "exceptions": "équipements techniques, éléments protégés AVAP-SPR ou paysagers, autres réglementations",
+    "reference_niveau": "hauteur en limite mesurée depuis le terrain naturel du pétitionnaire à la date d'approbation du PLU (dispositions générales)",
+    "pages": [
+      17,
+      46,
+      47
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au moins de façade à façade entre constructions non contiguës, sauf annexes, piscines, équipements techniques, éléments protégés",
+    "page": 47
+  },
+  "aspect_general": {
+    "texte": "Cahier AVAP-SPR prévalant (secteurs 2, 3a, 3e). Aspect compatible avec les lieux ; simplicité des volumes, qualité des matériaux, harmonie des couleurs ; principes de volumétrie, implantation, hauteur et toiture pouvant être imposés",
+    "derogation": "Architecture contemporaine ou bioclimatique admise avec formes et matériaux différents après examen ; ABF juge in fine dans l'AVAP-SPR",
+    "cones_de_vue": "Cônes de vues remarquables AVAP-SPR : construction, clôture haute ou arbre de haute tige fermant la perspective interdits",
+    "page": 50
+  },
+  "toiture": {
+    "types": "Simple, deux pans ou deux pans et croupes. Toits plats autorisés en architecture contemporaine. UBd : toiture-terrasse avec protection rapportée obligatoire",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "couverture": "tuiles canal ou similaire si pente",
+    "interdits": "combles cylindriques et sheds",
+    "superstructures": "intégrées pour limiter l'impact visuel ; lucarnes dans une composition d'ensemble",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "facades": {
+    "regle": "Unité d'aspect, matériaux nobles sur voie, pignons traités comme les façades, couleurs en harmonie avec la région",
+    "interdits": "matériaux à enduire laissés nus, imitations et décors non constructifs, soubassements de plus de 0,40 m et tympans en matériaux différents, climatiseurs en saillie",
+    "menuiseries": "rouge basque, vert foncé, marron, bleu luzien ou gris clair ; teintes proches après appréciation des services municipaux. UBd : menuiseries sans recoupement, en blanc, gris ou bois naturel",
+    "energies_paraboles": "discrètes depuis l'espace public",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "ouvertures": {
+    "regle": "Percements respectant le caractère des constructions traditionnelles",
+    "page": 51
+  },
+  "annexes": {
+    "regle": "Pas de règle chiffrée propre aux annexes. Abris de jardin admis comme constructions légères. Annexes dispensées de la distance de 2 m entre constructions",
+    "piscines": "aucune distance aux limites séparatives ; dispensées de la distance entre constructions ; recul sur voie non précisé (règle générale a priori)",
+    "pages": [
+      41,
+      46,
+      47
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "sur_voie": "Soit mur bahut de 1 m au plus surmonté d'une claire-voie, total 1,50 m au plus, sans dispositif occultant ajouté (brandes, tressage, treillis plastifié) ; soit treillage métallique doublé d'une haie vive, ou claire-voie, 1,50 m au plus",
+    "mur_bahut_max_m": 1,
+    "limites_separatives": "Dans l'AVAP-SPR : règles de l'AVAP. Hors AVAP : murs de clôture limités à 1,50 m",
+    "autorisation": "Clôtures soumises à autorisation sur toute la commune",
+    "pages": [
+      11,
+      52
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage d'espace vert ou de pleine terre imposé",
+    "stationnement": "aires de plus de 200 m² à l'air libre : 1 arbre de haute tige pour 4 emplacements",
+    "arbres_proteges": "préservés ou remplacés, recul de 2 m au moins par rapport au houppier",
+    "evp": "préservés et si possible en pleine terre",
+    "essences": "palette des essences de Saint-Jean-de-Luz",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "stationnement": {
+    "logement": "1,5 place par logement (1 place pour un seul logement) ; 1 place pour LLS et accession sociale ; rayon de 500 m autour de la gare : 1 place, 0,5 pour logement locatif aidé. Plus de 20 logements : places visiteurs banalisées, 1 pour 5 logements",
+    "bureaux_services": "1 place pour 50 m², au moins 1 par activité",
+    "hotel": "1 place pour 2 chambres ; personnes âgées 1 pour 3 chambres",
+    "commerce": "moins de 100 m² de vente : 1 place ; à partir de 100 m² : 1 place pour 25 m² de surface de vente (50 m² en UA) ; livraisons au-delà de 100 m² de réserves",
+    "extension": "calcul sur la seule surface créée",
+    "velos": "aucune obligation pour l'existant et moins de 3 logements ; 1,5 m² par logement dès 5 logements",
+    "impossibilite": "places à moins de 50 m ou parc à moins de 500 m",
+    "pages": [
+      53,
+      54,
+      55,
+      56,
+      57
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire au réseau public",
+    "eaux_pluviales": "gestion prioritaire à la parcelle sans aggraver le débit de fuite ; zonage pluvial communautaire applicable",
+    "energie_telecom": "réseaux enterrés",
+    "dechets": "locaux de tri accessibles depuis la voie",
+    "pages": [
+      7,
+      59,
+      60
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : bande des 100 m et espaces proches du rivage au plan de zonage (p.11)",
+    "AVAP valant SPR (secteurs 2, 3a, 3e) : cahier prévalant, avis ABF. L'article I.2.5 cite aussi un secteur 3b non repris ailleurs dans la zone (p.41). Cahier non lu",
+    "Risque inondation : secteur UBi et sous-secteurs i (PPRi en vigueur) et périmètre du projet de PPRi (p.13-16, 42). Renvoi erroné à l'article 11 des dispositions générales au lieu de l'article 12",
+    "Secteur UBh : habitation interdite, SDU avec extension limitée à 25 % de la surface de plancher par bâtiment ; le secteur s'écrit « Ubh » au texte (p.43)",
+    "UBb : 5 niveaux pour la moitié des immeubles au plus ; la hauteur de l'autre moitié n'est pas écrite (p.49)",
+    "Recul voie selon la largeur de plateforme (plus ou moins de 10 m) : mesurer la voie, cas des 10 m exacts non prévu (p.45)",
+    "Clôtures limitées à 1,50 m sur voie et en limite hors AVAP (p.52)",
+    "Stationnement vélos : rien d'écrit pour 3 et 4 logements neufs (p.56)",
+    "Maison individuelle ou extension d'habitation : possibles en UB et dans ses secteurs, sauf en UBh où l'habitation est interdite (extensions limitées dans les SDU seulement)"
+  ]
+}

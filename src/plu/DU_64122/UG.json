@@ -1,0 +1,229 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15), zone UG (p.77-88). Non lu : p.13 (schéma des hauteurs, image), règlement graphique (secteurs UGi, UGi*, UGvi, UGa, UGai, UGbi, plan de masse et PAZ de la ZAC des Rocailles, lignes d'implantation, parcs protégés), PEB, règlement du SPR. Texte extrait correct.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "UG",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'équipements scolaires, sportifs, culturels, administratifs, avec les logements afférents et les services. Secteurs : UGi (zone de bruit de l'aéroport, zones B et C), UGi* (idem, avenue Kennedy, commerces, artisanat et services interdits), UGvi (terrain familial des gens du voyage, habitat adapté), UGa (ZAC des Rocailles, plan de masse), UGai (services techniques des collectivités), UGbi (espace proche du rivage)",
+    "page": 77
+  },
+  "interdits": {
+    "texte": "Habitations (sauf extension et démolition de l'existant, et logements liés à la fonction de l'équipement, sous conditions de l'article 2), nouvelles installations classées ou soumises à autorisation, commerce et artisanat (sauf UGi), stationnement isolé de caravanes, camping, PRL, mobil-homes (sauf UGvi), carrières, installations agricoles (sauf UGbi), lotissements d'activités. UGi* et UGvi : commerce, artisanat, services financiers, restauration. UGvi : constructions autres que sanitaires et sécurité. Parcs protégés : constructions interdites sauf article 2",
+    "pages": [
+      77,
+      78
+    ]
+  },
+  "autorises_sous_conditions": {
+    "UGi": {
+      "texte": "Sous réserve d'isolation acoustique : rénovation, réhabilitation et extension des constructions existantes sans accroissement de la population exposée ; équipements nécessaires à l'activité aéronautique ou aux populations existantes ; commerces, artisanat et services compatibles ; logements de fonction liés au programme ; installations classées soumises à déclaration ; ouvrages techniques ; énergies renouvelables ; gestion des eaux pluviales",
+      "page": 78
+    },
+    "logements_etudiants": {
+      "texte": "En UG : logements étudiants sur une unité foncière scolaire ou mitoyenne",
+      "page": 78
+    },
+    "UGvi": {
+      "texte": "Habitat adapté des gens du voyage si nécessaire au programme ; caravanes et installations des terrains familiaux à titre temporaire",
+      "page": 78
+    },
+    "UGai": {
+      "texte": "Services, bureaux, installations techniques (ateliers, stockage, déchetterie) affectés aux services techniques des collectivités",
+      "page": 79
+    },
+    "UGbi": {
+      "texte": "Constructions liées à l'exploitation agricole et à la vente de ses produits",
+      "page": 79
+    },
+    "linéaires_commerciaux": {
+      "texte": "Avenue du Maréchal Foch : changement de destination en logement des rez-de-chaussée commerciaux interdit",
+      "page": 79
+    },
+    "parcs_proteges": {
+      "texte": "Seulement : aménagements légers, extension mesurée de 25 m² d'emprise dont 20 m² de surface de plancher, abris de jardin ou de piscine de 9 m², garages et locaux techniques de 3,50 m et 25 m², piscines non couvertes sans emprise, stationnement sous boisé, structures temporaires, ouvrages publics, eaux pluviales, services publics de 20 m², énergies renouvelables sur surfaces déjà imperméabilisées",
+      "page": 79
+    },
+    "solaire": {
+      "texte": "Panneaux solaires autorisés sous réserve de l'article 11",
+      "page": 79
+    }
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage. Accès adaptés à l'incendie et à la sécurité. Impasses avec retournement",
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 80
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de la parcelle pour les équipements ; 50 % pour les parcelles déjà occupées par des habitations et des bureaux. Non applicable en UGa et aux équipements de plein air (sport, cimetières, espaces événementiels). Bâtiment existant au-delà : reconstruction sur l'emprise initiale possible",
+    "habitations_bureaux_pct": 50,
+    "pages": [
+      9,
+      82
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m dans toute la zone sauf UGa, hors constructions d'intérêt général et extensions des cliniques ou établissements de soins existants",
+    "secteur_UGa": "14 m ; adaptations possibles selon le PAZ originel de la ZAC ; mesure depuis le sol des espaces publics au contact de la limite d'emprise maximale, au point le plus haut si plusieurs espaces publics",
+    "secteur_UGbi": "7 m à l'égout ou à l'acrotère et 10 m au faîtage ; dépassement ponctuel admis pour meilleure insertion",
+    "secteurs_UGi_UGi*": "hauteur limitable à celle de la construction mitoyenne la plus haute ; avenue de la Milady : plus de 12 m possible dans la limite des constructions mitoyennes côté ouest et si meilleure insertion",
+    "mesure": "depuis le sol naturel de la parcelle (dispositions générales B-7 b) jusqu'au sommet, ouvrages techniques, cheminées et superstructures exclus",
+    "extension": "extension d'un bâtiment plus haut : hauteur de l'existant comme plafond",
+    "toiture_terrasse": "1,00 m de plus à l'acrotère pour installations de développement durable",
+    "SPR": "en cas de divergence avec le SPR, la servitude la plus récente s'applique",
+    "pages": [
+      10,
+      82,
+      83
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sans ligne au plan : 5 m de l'alignement si plateforme de 10 m au moins ; 10 m de l'axe des autres voies ; 25 m (activités) et 35 m (habitations) de l'axe de la RD 810 et du boulevard du BAB ; 4 m des cours d'eau. Le plan peut imposer une ligne stricte ou une marge de 0 à 4,00 m",
+    "min_m": 5,
+    "UGa": "une façade sur la ligne du plan de masse sur au moins 50 % de son linéaire ; sans ligne, pas de règle",
+    "stockage": "stockages et expositions à plus de 10,00 m de l'alignement",
+    "piscines": "piscines, spas et jacuzzis exclus",
+    "exceptions": "Implantation différente « acceptée ou imposée » : architecture, arbres, sécurité, extension, intérêt général",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; en outre D ≥ h - 3 m",
+    "min_m": 3,
+    "pignon": "dépassement de 1 m admis pour pignons en limite",
+    "saillies": "débords et éléments non clos admis dans la bande de 3 m",
+    "UGa_UGai": "non applicable en UGa entre parcelles destinées à des constructions publiques ; adaptations selon le PAZ",
+    "UGvi": "mobil-homes et caravanes à 3 m au moins des limites",
+    "exceptions": "réseaux : implantation différente « peut être acceptée »",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "piscines": "piscines, spas et jacuzzis exclus",
+    "page": 81
+  },
+  "entre_constructions": {
+    "regle": "Quart de la somme des hauteurs, minimum 2 m",
+    "min_m": 2,
+    "page": 82
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte au caractère des lieux. Architecture contemporaine acceptée si insertion. Démolition des bâtiments à liseré refusable. Lotissement refusable. UGai : prescriptions architecturales non applicables aux installations d'intérêt général exprimant leur fonction dans un projet d'ensemble",
+    "pages": [
+      83,
+      84,
+      86
+    ]
+  },
+  "toiture": {
+    "pente_deg": null,
+    "regle": "Aucune pente imposée",
+    "interdits": "bac acier en toiture et bardage (sauf photovoltaïque, commerce, industrie, entrepôt), règle écrite dans le paragraphe des constructions récentes homogènes",
+    "solaire": "au sol, en toiture ou en terrasse ; en pente : même pente, saillie de 10 cm au plus, en partie haute près du faîtage ; en terrasse : 0,50 m au plus au-dessus de l'acrotère ; interdit sur les pans de toiture des immeubles de 1re catégorie ZPPAUP ; limité au tiers du pan en 2e catégorie",
+    "equipements": "paraboles, climatiseurs, extracteurs interdits en façade ; citernes invisibles de la voie",
+    "pages": [
+      84,
+      85,
+      86
+    ]
+  },
+  "facades": {
+    "regle": "Immeubles récents homogènes : composition conservée, occultation et vitrage des balcons et loggias encadrés",
+    "page": 84
+  },
+  "ouvertures": {
+    "volets_roulants": "admis avec coffre à l'intérieur du bâti",
+    "page": 83
+  },
+  "annexes": {
+    "regle": "Pas de règle propre aux annexes hors parcs protégés",
+    "parcs_proteges": "abris de 9 m², garages et locaux techniques de 3,50 m et 25 m²",
+    "page": 79
+  },
+  "piscines": {
+    "regle": "Piscines, spas et jacuzzis exclus des articles 6, 7 et 8",
+    "pages": [
+      80,
+      81,
+      82
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "limites_separatives": "2,00 m",
+    "sur_rue": "1,50 m : murs pleins, haies doublant grille ou grillage, murs bahuts surmontés ; mur bahut de 1,00 m au plus dans les rues à murs bahuts, imposable",
+    "interdits": "grillage sans haie, panneaux béton, plastique, clins de bois ; occultation des clôtures ajourées existantes",
+    "depassement": "plus haut si justifié (soutènement, continuité)",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Sauf projet d'ensemble : 1 arbre de haute tige pour 80 m² de terrain libre, 1 arbre pour 4 places de stationnement, toits de garages en terrasse paysagés, essences locales. Plantations conservées sur 4 m le long des voies. Alignements d'arbres conservés. UGvi : arbres maintenus et haie périphérique",
+    "cbs": "défini aux dispositions générales (p.15), sans valeur fixée pour UG",
+    "pages": [
+      15,
+      87,
+      88
+    ]
+  },
+  "stationnement": {
+    "logement_collectif": "1 place pour 60 m², minimum 1 par logement, plus 1 m² deux-roues",
+    "maison_individuelle": "2 places par logement",
+    "hotels": "1 place par chambre, minimum 1 pour 60 m²",
+    "commerces_bureaux_services": "1 place pour 30 m², minimum 2",
+    "entrepots_artisanat": "1 pour 100 m²",
+    "scolaire": "1 place pour 150 m²",
+    "UGa": "ERP 1 pour 50 m², primaire 1 pour 150 m², supérieur 1 pour 200 m², habitation 1 pour 60 m² (minimum 1 par logement, 1 m² deux-roues), services 1 pour 33 m², restaurants 1 pour 30 m² jusqu'à 300 m² puis 1 pour 15 m²",
+    "services_publics": "nombre réductible",
+    "pages": [
+      86,
+      87
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération",
+    "reseaux_cables": "enterrés",
+    "page": 80
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 88
+  },
+  "vigilance": [
+    "Zone d'équipements : une maison neuve n'est pas possible (habitations interdites sauf logements liés à l'équipement et logements étudiants). Une extension d'habitation existante est admise sous les conditions de l'article 2, mais l'article 2 n'en fixe les conditions qu'en UGi (sans accroissement de la population exposée) (p.77, 78)",
+    "PEB de l'aéroport en UGi, UGi*, UGvi : isolation acoustique (p.77, 78)",
+    "UGa : règles renvoyant au PAZ originel de la ZAC des Rocailles, non lu (p.81, 82)",
+    "UGbi en espace proche du rivage (loi Littoral) (p.77)",
+    "Hauteur de 12 m non applicable aux constructions d'intérêt général et aux extensions de cliniques : pas de plafond écrit pour elles (p.82)",
+    "Exceptions d'implantation « acceptées ou imposées » : faculté du service instructeur (p.81)",
+    "Page 13 (schéma des hauteurs) non lisible en texte"
+  ]
+}

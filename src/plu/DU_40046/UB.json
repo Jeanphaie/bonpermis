@@ -1,0 +1,237 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UB (p.27-41), annexes (p.235-236). Pas de lexique dans ce règlement : définitions dans les articles de zone. Non lu : croquis des hauteurs (p.236, image), schéma 7.1, règlement graphique (traits jaunes, EBC, éléments L.151-19), annexe incendie de forêt, OAP.",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu de transition entre les centres anciens (Bourg et Plage) et les extensions pavillonnaires, bâti discontinu assez dense. Secteur UBa : cœurs d'îlots balnéaires de Biscarrosse-Plage, densification limitée. Secteur UBc : ensemble collectif du quartier Saint-Exupéry au sud du bourg",
+    "page": 27
+  },
+  "interdits": {
+    "texte": "Constructions nouvelles et extensions destinées à l'industrie, à l'exploitation agricole ou forestière ou à l'entrepôt ; en UBa, commerce et artisanat ; camping, caravanes en habitat permanent ; HLL, résidences mobiles de loisirs, parcs résidentiels ; commerces mobiles (sauf foires et marchés) ; stockage de déchets non liés à une activité autorisée ; constructions incompatibles avec la sécurité, la salubrité ou le voisinage ; carrières",
+    "pages": [
+      27,
+      28
+    ]
+  },
+  "autorises_sous_conditions": {
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique d'un bâtiment détruit ou démoli depuis moins de dix ans (L.111-15), sous réserve de l'article 11",
+      "page": 28
+    },
+    "icpe": {
+      "texte": "ICPE compatibles avec la zone et répondant aux besoins des habitants",
+      "page": 28
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions et parkings souterrains, avec précautions",
+      "page": 28
+    },
+    "incendie_foret": {
+      "texte": "Opération d'aménagement en aléa fort ou interface 1 (atlas départemental, annexe 5.6) : prescriptions spéciales, bande inconstructible de 12 m minimum (6 m avec voie périphérique), accès au massif tous les 500 m",
+      "page": 28
+    },
+    "lotissements": {
+      "texte": "Règles du PLU appréciées lot par lot et non sur l'ensemble du projet (R.151-21)",
+      "pages": [
+        28
+      ]
+    },
+    "mixite_sociale": {
+      "texte": "En UB : opérations de plus de 9 logements et/ou d'au moins 500 m² de surface de plancher avec 25 % au moins de logements sociaux par phase",
+      "page": 28
+    },
+    "artisanat": {
+      "texte": "En UB : activités artisanales compatibles avec la sécurité, la salubrité et le voisinage",
+      "page": 28
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage sur fonds voisin. Largeur d'accès de 3,5 m au moins",
+    "acces_multiples": "Règle générale d'un accès par unité foncière, dérogation possible",
+    "interdits": "nouvelles bandes d'accès ; accès ou places juxtaposés directement accessibles depuis la voie",
+    "voirie": "moins de 5 logements : emprise de 3,50 m (5 m au-delà de 50 m de long) ; 5 à 10 logements : emprise de 5 m ; 11 à 20 : chaussée de 5 m ; plus de 20 : chaussée de 5,50 m ; impasses avec demi-tour",
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "Emprise totale des constructions limitée à 50 % de l'unité foncière (UB, UBa, UBc)",
+    "definition": "Projection verticale du volume, débords et surplombs inclus ; exclus : débords de toiture, balcons, marquises, auvents jusqu'à 1 m, sous-sols, piscines",
+    "exceptions": "pas de règle pour les ouvrages techniques et les équipements publics",
+    "page": 33
+  },
+  "hauteur": {
+    "UB_UBa": {
+      "sabliere_acrotere_max_m": 7,
+      "faitage_max_m": null,
+      "combles": "combles aménageables si 75 % au plus de la surface de l'étage inférieur, remontée des murs de 1,10 m au plus aux sablières, aménagement sous rampant, pente de toit de 40 % à 45 %. Pignons percés et lucarnes admis. Sous-sol non habitable jusqu'à 1 m au-dessus du sol naturel"
+    },
+    "UBc_max_m": 13,
+    "annexes_max_m": 4,
+    "annexes": "annexes isolées : 4 m en tout point",
+    "mesure": "depuis le sol naturel avant travaux, à la partie haute de la sablière (intersection arase du mur et sous-face de l'avant-toit) ou à l'acrotère. Acrotère augmentable de 1 m pour un garde-corps",
+    "a_verifier": "aucune hauteur au faîtage n'est fixée en UB : la toiture est encadrée par les règles de combles (pente 40 à 45 %, 75 % de l'étage inférieur). Pour UBc, le texte ne précise pas si les 13 m sont à la sablière (rédaction « cette hauteur est portée à »)",
+    "exceptions": "existant plus haut (reconstruction ou extension sans dépasser la hauteur initiale), réhabilitation de toits terrasses, éléments techniques (cheminées), ouvrages de 20 m² au plus, équipements publics",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "recul_voie": {
+    "regle": "À l'alignement là où le plan de zonage porte un trait continu jaune (au moins la moitié du linéaire de façade) ; sinon en retrait dans une bande de 3 à 5 m des voies et emprises publiques, l'espace étant traité en espace planté",
+    "min_m": 3,
+    "max_m": 5,
+    "mesure": "au nu du mur de façade (balcons, avant-toits, emmarchements, acrotères non compris). Balcons en saillie sur le domaine public interdits sur voies de 10 m d'emprise ou moins",
+    "piscines": "3 m minimum de l'alignement",
+    "exceptions": "retrait semblable à une construction existante sur la parcelle ou les parcelles mitoyennes ; reconstruction à l'identique ; ouvrages techniques de 20 m² au plus ; extension dans le prolongement de l'existant ; équipements publics",
+    "nature_exception": "L'alignement sur un voisin « peut » être retenu et les extensions « pourront être autorisées » : faculté appréciée par le service instructeur",
+    "page": 31
+  },
+  "limites_separatives": {
+    "laterales": "Sur une des limites latérales ou en retrait ; hors limite, retrait d ≥ H/2 avec 3 m minimum",
+    "fond_de_parcelle": "façade avec baies : 3 m au moins ; façade sans baie : en limite possible avec 4 m de hauteur au plus en tout point dans une bande de 3 m depuis la limite",
+    "min_m": 3,
+    "piscines": "3 m minimum des limites latérales ou de fond",
+    "mesure": "avant-toits jusqu'à 70 cm, emmarchements, acrotères non compris",
+    "exceptions": "ouvrages techniques de 20 m² au plus, extensions dans le prolongement (« pourront être autorisées »), équipements publics",
+    "a_verifier": "la rédaction « recul vis-à-vis de la limite opposée » laisse entendre qu'une seule limite latérale peut être bâtie ; implantation sur les deux limites non prévue",
+    "pages": [
+      31,
+      32
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "3 m au moins entre deux constructions non contiguës ; UBc : demi-somme des hauteurs, 4 m minimum ; piscines non réglementées",
+    "page": 33
+  },
+  "aspect_general": {
+    "texte": "Préserver la forme urbaine et le rythme de façade parcellaire. Constructions nouvelles : architecture traditionnelle locale, contemporaine ou environnementale possible (L.111-16). Façades parallèles à la voie",
+    "batiments_proteges": "bâtiments L.151-19 conservés, démolition seulement pour sécurité",
+    "interdits": "pastiches de styles extérieurs à la région",
+    "pages": [
+      34,
+      35,
+      36,
+      37
+    ]
+  },
+  "toiture": {
+    "types": "deux pentes minimum ; toitures contemporaines ou environnementales possibles si intégrées",
+    "pente_pct": "35 % à 45 % (article 11) ; 40 % à 45 % si combles aménagés (article 10)",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles plates de Marseille ou canal terre cuite à fort galbe, teinte unie naturelle claire ; tuiles béton, méridionales et romanes interdites",
+    "solaire": "admis s'il est intégré à l'architecture",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées » ; pentes inférieures pour traitements ponctuels",
+    "pages": [
+      34,
+      35,
+      36
+    ]
+  },
+  "facades": {
+    "enduits": "teinte claire dominante (blanc, blanc cassé, sable clair), lissé, taloché ou projeté fin ; à la chaux sur maçonneries anciennes",
+    "menuiseries": "peintes, laquées ou pré-teintées ; vernis et lasures ton bois interdits (neuf) ; deux couleurs au plus",
+    "equipements": "climatiseurs et paraboles non visibles du domaine public",
+    "pages": [
+      35,
+      37
+    ]
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales (hauteur ≥ 1,4 fois la largeur), baies vitrées permises ; menuiseries en fond de tableau (neuf), à 15-20 cm du nu sur l'existant",
+    "pages": [
+      35,
+      37
+    ]
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m minimum, ou toiture terrasse contemporaine",
+    "facades": "comme la construction principale, ou bardage ou clins bois naturel",
+    "hauteur_max_m": 4,
+    "implantation": "en fond de parcelle sans baie : en limite avec 4 m au plus dans la bande de 3 m",
+    "piscines": "hors emprise au sol ; 3 m minimum de l'alignement et des limites ; pas de distance entre constructions",
+    "pages": [
+      31,
+      32,
+      33,
+      34,
+      37
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.6,
+    "sur_voie_types": "mur enduit de 1 m au plus surmonté d'un claire-voie (2 cm d'espacement au moins), 1,60 m au total ; haie vive locale doublée ou non d'un grillage ou d'une ganivelle, 1,60 m ; planches de bois verticales, 1,60 m ; le long de la RD 652 en traversée de bourg, mur enduit plein de 1,60 m planté de grimpantes tous les 2 m",
+    "interdits": "brande, ossature béton brut préfabriquée, bois tressés",
+    "proteges": "murs et portails d'origine protégés conservés à l'identique",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "texte": "20 % minimum de pleine terre par parcelle individuelle, enherbée et plantée",
+    "arbres": "1 arbre de haute tige (10/12) pour 50 m² de pleine terre ; arbres existants conservés au maximum, compensés en 16/18 ; taille adulte de 10 à 15 m",
+    "stationnement": "1 arbre pour 4 places non couvertes",
+    "old": "débroussaillement de la totalité des terrains en zone urbaine (règlement interdépartemental du 7 juillet 2023)",
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places minimum par logement",
+    "collectif": "1 place (40 m² ou moins), 1,5 (40 à 75 m²), 2 (plus de 75 m²)",
+    "bureaux": "1 place par 15 m² jusqu'à 100 m², puis 1 par 30 m²",
+    "commerce_artisanat": "2 places jusqu'à 70 m² de vente ou d'atelier, puis 1 par 25 m²",
+    "hotel": "0,5 place par chambre",
+    "velos": "collectif : 1 place de 1,50 m² par logement",
+    "dimensions": "12,50 m² (individuel), 25 m² accès compris (autres), largeur 2,50 m",
+    "existant": "une place par logement créé en réhabilitation",
+    "logement_social": "1 place par logement",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire",
+    "eaux_pluviales": "résorption sur la parcelle en priorité, rejet limité à 3 l/s/ha (retour 10 ans)",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe des crastes",
+    "electricite_telecom": "branchements souterrains obligatoires",
+    "page": 30
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation : possibles en UB, UBa et UBc, dans la limite de 50 % d'emprise, 7 m à la sablière (13 m en UBc) et 20 % de pleine terre",
+    "Hauteur UB : pas de faîtage chiffré, gabarit fixé par la sablière à 7 m et les règles de combles (p.34). Croquis en annexe p.236 non lisible",
+    "Trait jaune d'alignement : à lire sur le plan de zonage (p.31)",
+    "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) en aléa fort ou interface 1, carte en annexe 5.6 non lue (p.28) ; débroussaillement obligatoire de toute la parcelle (p.41)",
+    "Commune littorale (loi Littoral) : non rappelée dans le chapitre UB ; vérifier les espaces proches du rivage au plan de zonage",
+    "Bande non aedificandi de 5 m le long des crastes (p.30)",
+    "UBa : commerce et artisanat interdits (p.27)",
+    "Article 2.5 vise seulement les « opérations d'aménagement » et non les constructions isolées, contrairement à UA (p.28)"
+  ]
+}

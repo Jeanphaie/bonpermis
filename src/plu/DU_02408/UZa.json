@@ -1,0 +1,242 @@
+{
+  "_doc": "Fiche secteur PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu en entier pour cette fiche : zone UZ, partie 1 secteur UZa (p.57-64). Éléments communs repris de la fiche UB (dispositions générales p.5-10, annexes et glossaire p.114-115), non relus ici. Non lu : secteur UZc (pages suivantes), dossier de ZAC (documents graphiques P01 et P02, document n°5 « Orientations d'Aménagement ») auquel le texte renvoie, règlement graphique, servitudes, PPR, OAP. Le texte extrait perd les lettres « ti » (ligature) : chiffres et règles relus dans leur contexte, pas de doute relevé sur les chiffres.",
+  "document": {
+    "nom": "PLU de Laon, règlement écrit",
+    "partition": "DU_02408",
+    "gpu_doc_id": "67471fc2586a79da1329e7f6433a1f86",
+    "idurba": "02408_PLU_20251215",
+    "fichier": "02408_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 17/02/2026, statut en vigueur). La page de garde parle d'une modification simplifiée, la date de délibération n'y est pas lisible",
+    "communes": [
+      "Laon"
+    ]
+  },
+  "zone": "UZa",
+  "commune": "Laon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur UZa de la zone UZ. La zone UZ correspond aux terrains de la Zone d'Aménagement Concerté « ZAC Pôle d'activités du Griffon » à Laon, créée le 14 novembre 2003, périmètre sur le document graphique P01 du dossier de ZAC (ZAC confirmée par le texte). UZa : secteur destiné à recevoir des activités de service, bureaux, hôtellerie et restauration (UZc : activités artisanales et industrielles, avec un sous-secteur UZc1, non traité ici). Maison individuelle : NON, habitations et leurs annexes interdites, sauf logements nécessaires à la sécurité et au fonctionnement des installations intégrés dans le volume du bâtiment principal. Extension d'habitation : non prévue",
+    "page": 57
+  },
+  "champ_application": {
+    "texte": "Le règlement ne s'applique pas dans le Site Patrimonial Remarquable de Laon",
+    "page": 5
+  },
+  "interdits": {
+    "texte": "Création d'établissements industriels et artisanaux ; commerces (sauf UZa 2) ; constructions à usage d'habitation et leurs annexes (sauf UZa 2) ; dépôts à l'air libre de ferrailles et combustibles solides, casses automobiles ; bâtiments agricoles ; camping et caravanage ; habitations légères de loisirs ; stationnement de caravanes (sauf sur le terrain de la résidence de l'utilisateur) ; carrières ; décharges",
+    "page": 57
+  },
+  "autorises_sous_conditions": {
+    "commerces_exposition": {
+      "texte": "Locaux commerciaux et surfaces d'exposition liés à l'activité principale, si leur surface de plancher n'excède pas 15 % de la surface de plancher totale et s'ils sont intégrés dans le volume du bâtiment d'activité principal",
+      "page": 57
+    },
+    "services_bureaux_hotels": {
+      "texte": "Activités de service, bureaux, hôtellerie, restauration, situées en façade le long de la RN 2 et de la RD 3, de part et d'autre de l'entrée de la ZAC",
+      "page": 57
+    },
+    "logement_gardiennage": {
+      "texte": "Logements nécessaires à la sécurité et au fonctionnement des installations, intégrés dans le volume du bâtiment principal",
+      "page": 58
+    },
+    "services_publics": {
+      "texte": "Constructions et installations nécessaires aux services publics ou d'intérêt collectif ; constructions, dépôts, exhaussements et affouillements nécessaires au service public ferroviaire et aux services d'intérêt collectif",
+      "page": 58
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux occupations autorisées ou justifiés par la nature du sol ou la topographie",
+      "page": 58
+    },
+    "depots": {
+      "texte": "Dépôts non interdits par UZa 1 : seulement sur aires aménagées à l'arrière des bâtiments, non visibles depuis la voie publique, avec traitement paysager. Interdits sur les parcelles le long de l'autoroute, de sa bretelle d'accès, de l'entrée principale et de la RN2",
+      "page": 58
+    },
+    "activites_a_risques": {
+      "texte": "Activités à risques ou nuisances conformes à la réglementation, si elles sont rendues compatibles avec les milieux environnants et sans contrainte particulière pour les parcelles voisines",
+      "page": 58
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée ouverte au public, directement ou par passage aménagé sur fonds voisin (article 682 du Code civil). Accès adaptés à l'opération (incendie, ordures ménagères, protection civile, sécurité routière)",
+    "voirie": "voies nouvelles conformes aux règles minimales de desserte (PMR, incendie, ordures ménagères) ; voies publiques en impasse aménagées pour le demi-tour",
+    "acces_multiples": "Pas de nombre maximal d'accès par terrain. Caractéristiques soumises à l'avis du gestionnaire de la voirie, notamment en cas d'accès multiples",
+    "garages_groupes": "un seul accès sur la voie publique",
+    "interdits": "aucun accès interdit nommément dans l'article UZa 3",
+    "dossier_zac": "clôtures et accès conformes au document graphique P02 du dossier de ZAC (article UZa 11.6)",
+    "pages": [
+      58,
+      59,
+      63
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "Emprise au sol des constructions fixée à 50 %. Non applicable aux installations techniques de raccordement (postes de transformation électrique, postes de détente de gaz)",
+    "base": "le texte ne précise pas la surface de référence (parcelle ou unité foncière)",
+    "definition_lexique": "pas de définition de l'emprise au sol dans le glossaire",
+    "pages": [
+      61,
+      115
+    ]
+  },
+  "hauteur": {
+    "max_m": 9,
+    "regle": "9 m à l'acrotère, ou à l'égout dans le cas d'une toiture",
+    "annexes_max_m": null,
+    "annexes": "pas de hauteur propre aux annexes (habitations et leurs annexes sont interdites)",
+    "mesure": "sol de référence : terrain naturel avant tous travaux de terrassement réalisés par le constructeur ; mesure à l'acrotère ou à l'égout (et non au point le plus élevé)",
+    "superstructures": "exclues : ouvrages de faible emprise tels que cheminées, ventilations, locaux techniques, antennes",
+    "exceptions": "autres hauteurs « admises ou imposées » pour les services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 61
+  },
+  "recul_voie": {
+    "regle": "Marges de recul figurant sur le document graphique P01 du dossier de ZAC. Voies de desserte le long de la RN2, de part et d'autre de l'entrée principale et de la bretelle d'accès de l'autoroute : 8 m minimum de l'alignement. Autres voies : 10 m minimum de l'alignement",
+    "min_m": 8,
+    "autres_voies_m": 10,
+    "traitement": "espace de recul obligatoirement paysagé",
+    "non_applicable": "installations techniques de raccordement (postes de transformation électrique, postes de détente de gaz)",
+    "exceptions": "autres implantations « admises ou imposées » pour les services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 60
+  },
+  "limites_separatives": {
+    "regle": "Sous réserve des prescriptions des services de sécurité et d'incendie, marge d'isolement d'au moins 5 m, et distance au moins égale à la moitié de la hauteur (H/2 = L)",
+    "min_m": 5,
+    "en_limite": "aucune implantation en limite prévue (hors services publics par exception)",
+    "non_applicable": "installations techniques de raccordement",
+    "exceptions": "autres implantations « admises ou imposées » pour les services publics ou d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 60
+  },
+  "entre_constructions": {
+    "min_m": 3.5,
+    "texte": "Entre deux bâtiments non contigus d'un même terrain : au moins la moitié de la hauteur du plus élevé, mesurée à l'acrotère, et au moins 3,50 m (L = H/2). Bâtiments contigus admis. Autres implantations « admises ou imposées » pour les services publics",
+    "page": 61
+  },
+  "aspect_general": {
+    "texte": "Simplicité de volume, unité d'aspect et de matériaux, conservation des vues sur la cathédrale. Refus possible au titre de R.111-27",
+    "derogation": "projet architectural contemporain accepté par la commune sur notice explicative et justificative",
+    "terrain": "respect des mouvements naturels du sol ; relief artificiel en surélévation interdit ; garage en sous-sol seulement si la pente le permet ; plain-pied de préférence",
+    "page": 61
+  },
+  "toiture": {
+    "types": "constructions principales : deux pentes comprises entre 35° et 45°, ou toiture terrasse à faible pente (moins de 20 %) derrière un acrotère horizontal",
+    "pente_deg": {
+      "min": 35,
+      "max": 45
+    },
+    "terrasse_pente_max_pct": 20,
+    "couleurs": "toitures à fortes pentes de ton gris ou noir",
+    "solaire": "aucune règle propre aux capteurs solaires dans ce secteur",
+    "pages": [
+      62
+    ]
+  },
+  "facades": {
+    "le_long_RN2_entree": "le long de la RN2, de part et d'autre de l'entrée principale : façades à dominante minérale (50 % au moins) composées avec des matériaux verriers, des parements métalliques ou bois ; pignons minéraux sur 10 % au moins de leur surface",
+    "autres_voies": "composition associant toujours minéral, éléments verriers et parements métalliques ou bois",
+    "beton_prefabrique": "panneaux de béton préfabriqués admis s'ils respectent l'esprit du parc d'activités, aspect lisse ou gravillonné, granulométrie 0/15 maximum",
+    "enduits": "aspect fin uniquement, enduit rustique interdit",
+    "nombre_materiaux_max": 3,
+    "couleurs": "teintes dominantes discrètes et harmonisées ; couleurs vives admises pour menuiseries et accessoires métalliques, 5 % au plus de la surface des façades",
+    "interdits": "tôles ondulées, enduits rustiques, plus de 3 matériaux sur une même construction (hors accessoires de finition)",
+    "page": 62
+  },
+  "ouvertures": {
+    "regle": "Aucune règle propre aux ouvertures ; couleurs vives admises pour les menuiseries dans la limite de 5 % de la surface des façades",
+    "page": 62
+  },
+  "enseignes": {
+    "texte": "Lettres découpées en volume ou peintes, façade visible entre les lettres ; logos dans les mêmes conditions ; lettres lumineuses ou éclairées sauf le long de la RN2, de l'autoroute et de sa bretelle ; pas au-dessus de l'acrotère ou de l'égout ; 5 m² de lettres au plus par façade",
+    "page": 63
+  },
+  "annexes": {
+    "definition": "bâtiment distinct du bâtiment principal, local secondaire de dimensions réduites (pas de surface chiffrée dans le glossaire)",
+    "regle": "annexes des habitations interdites (UZa 1) ; aucune règle propre aux autres annexes",
+    "piscines": "non citées dans le secteur UZa",
+    "pages": [
+      57,
+      115
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "autorisees": "pour séparer parties privatives et publiques ou en limite séparative de deux lots",
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": null,
+    "sur_rue": "2 m au plus, treillage de couleur verte accompagné de plantes grimpantes à fleurs, plantations discontinues ; espaces libres de végétation sur 10 à 25 % de la longueur de clôture",
+    "floraisons": "axe central : rouge ; RN2 : jaune et blanc ; dessertes internes : rose pâle (« privilégieront »)",
+    "limites_separatives": "au minimum haies type charmille sur les côtés et alignements d'arbres fruitiers en fond de parcelle ; hauteur non chiffrée",
+    "dossier_zac": "clôtures et accès conformes au document graphique P02 du dossier de ZAC",
+    "portails": "aucune règle propre aux portails",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "espaces_verts_min_pct": 20,
+    "texte": "20 % au moins de la parcelle traités en espaces verts ; dalles de béton perforées (type evergreen) non comptées. Espaces libres en composition paysagère végétale cohérente avec le site",
+    "arbres": "tiges : au moins la moitié en arbres fruitiers productifs ou décoratifs (Malus, Pyrus, Prunus), conifères moins de 20 % des tiges ; arbustes à forte floraison toute l'année, persistants 50 % au plus (« on privilégiera »)",
+    "recul_voie": "espace de recul obligatoirement paysagé (UZa 6)",
+    "emprises_plantees_zac": "emprises de plantation du document graphique P01 du dossier de ZAC à planter et entretenir, inconstructibles et non aménageables en voirie",
+    "plantations": "essences locales obligatoires selon les dispositions communes (liste p.114) : non rappelé dans le chapitre UZa, à confirmer",
+    "pages": [
+      60,
+      64,
+      114
+    ]
+  },
+  "stationnement": {
+    "regle": "hors des voies publiques ; une place automobile comptée pour 25 m², accès compris",
+    "rn2_entree": "le long de la RN2 et de part et d'autre de l'entrée principale : stationnement latéral en limite séparative ou à l'arrière, traitement paysager, conforme au document graphique P02 du dossier de ZAC",
+    "autres_voies": "stationnement possible aussi à l'avant des constructions",
+    "poids_lourds": "places suffisantes à l'intérieur de chaque lot pour les heures de pointe, aucun stationnement toléré sur les voies de desserte",
+    "hotel": "1 place par chambre et 1 place pour 10 m² de salle de restaurant",
+    "bureaux": "surface de stationnement au moins égale à la surface de bureaux",
+    "entrepot": "surface de stationnement au moins égale à 10 % de la surface d'entrepôt",
+    "service_restauration": "« suivent uniquement les règles imposées dans les dispositions générales »",
+    "logement": "aucune norme pour les logements de gardiennage",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire ; assainissement individuel en zone non collective",
+    "eaux_activites": "pré-traitement des eaux résiduaires et de refroidissement ; l'établissement démontre la compatibilité avec les installations de la collectivité",
+    "eaux_pluviales": "infiltration à la parcelle en premier ; sinon infiltration et stockage ; en dernier recours rejet selon le règlement d'assainissement",
+    "electricite_telecom": "branchements enterrés en priorité",
+    "fibre_recharge": "fourreau pour la fibre et circuit pour la recharge des véhicules électriques dans tout projet d'aménagement",
+    "performance_energetique": "non réglementé (UZa 15)",
+    "page": 59
+  },
+  "vigilance": [
+    "Secteur de ZAC (ZAC Pôle d'activités du Griffon, créée le 14/11/2003) : le règlement renvoie aux documents graphiques P01 (marges de recul, emprises plantées) et P02 (clôtures, accès, stationnement) du dossier de ZAC et au document n°5 « Orientations d'Aménagement », non lus. Cahier des charges de cession de terrain probable, à demander à l'aménageur",
+    "Habitation et annexes d'habitation interdites ; seul un logement de sécurité ou de fonctionnement intégré au volume du bâtiment principal est admis (p.57, 58)",
+    "Localisation imposée : activités de service, bureaux, hôtellerie, restauration « situées en façade le long de la RN 2 et de la RD 3, de part et d'autre de l'entrée de la ZAC » (p.57). Portée à vérifier pour une parcelle hors de ces façades",
+    "Entrepôts : ni interdits ni listés comme admis dans UZa 1 et 2, mais une norme de stationnement leur est donnée (p.63). Statut ambigu",
+    "Stationnement des activités de service et de restauration renvoyé aux « dispositions générales » (p.64) : aucune norme chiffrée de stationnement n'a été relevée dans les dispositions générales (p.5-10) lors de la fiche UB, à revérifier. Numérotation 12.4 sans 12.4.1 (seul 12.4.2 Entrepôt) : texte probablement tronqué",
+    "Deux articles numérotés 11.6 (clôtures et enseignes) (p.62, 63)",
+    "Hauteur mesurée à l'acrotère ou à l'égout (9 m), pas au faîtage : une toiture à 35-45° peut dépasser 9 m au faîtage, le texte ne plafonne pas le faîtage (p.61, 62)",
+    "Toiture terrasse : pente exprimée en % (moins de 20 %), toitures à pentes en degrés (35 à 45°) (p.62)",
+    "Emprise 50 % sans base précisée (parcelle ou unité foncière) (p.61)",
+    "Limites séparatives : la règle des 5 m est « sous réserve des prescriptions des services de sécurité et d'incendie », qui peuvent donc l'aggraver (p.60)",
+    "Recul voie, limites, entre constructions, hauteur : exceptions « admises ou imposées » pour les services publics, faculté du service instructeur (p.60, 61)",
+    "Vues sur la cathédrale : motif de refus écrit à l'article UZa 11.1 (p.61)",
+    "Abords de monuments historiques : avis de l'architecte des Bâtiments de France, à vérifier parcelle par parcelle (servitude AC1, Géoportail de l'urbanisme)",
+    "Plan de prévention des risques mouvements de terrain et périmètres de captage sur la commune (p.8)",
+    "Retrait-gonflement des argiles, remontées de nappe, risque sismique, munitions de guerre : cités à titre d'information (p.8)",
+    "Éléments protégés L.151-19 et espaces boisés classés : voir le règlement graphique (p.5, 7)",
+    "Droit de préemption urbain sur les zones U et AU (p.8)",
+    "Numérotation : la zone UZ est titrée chapitre 3 (p.57) alors que UI, qui la précède, est le chapitre 5"
+  ]
+}

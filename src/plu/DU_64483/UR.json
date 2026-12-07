@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page imprimée = PDF + 3 environ). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UR (p.164-173). Pas de lexique dans les dispositions générales.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UR",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine spécialisée dédiée aux emprises de l'autoroute A63 et ses annexes : domaine public autoroutier concédé (gares, aires, plateformes, échangeurs, emplacements des sous-concessionnaires, grands chantiers)",
+    "page": 164
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière, habitation, commerce et activités de service, équipements (sauf techniques), autres activités secondaires ou tertiaires, camping, caravanage, PRL et HLL, constructions légères, dépôts de véhicules et de toute nature, carrières",
+    "pages": [
+      166,
+      167
+    ]
+  },
+  "autorises_sous_conditions": {
+    "autoroute": {
+      "texte": "Constructions, installations et dépôts nécessaires au fonctionnement, à la sécurité et à l'exploitation de l'autoroute, ou réalisés par les sous-concessionnaires pour des activités liées ; aménagements d'insertion environnementale et de traitement des nuisances ; ICPE nécessaires à l'exploitation",
+      "page": 165
+    },
+    "equipements": {
+      "texte": "Équipements techniques (sécurité, eau, énergie, mobilités) ; équipements recevant du public exclus",
+      "page": 165
+    },
+    "risques": {
+      "texte": "Remontées de nappe et argiles",
+      "page": 166
+    }
+  },
+  "acces": {
+    "regle": "Règle commune aux zones U (non relue en détail)",
+    "pages": [
+      171,
+      172
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "page": 169
+  },
+  "hauteur": {
+    "max_m": 11,
+    "regle": "11 m maximum",
+    "mesure": "par rapport au terrain naturel ou au sol fini extérieur s'il est plus bas",
+    "hauteur_relative_limites": "H ≤ D + 3 m",
+    "exceptions": "éléments techniques indispensables à l'exploitation de l'autoroute, équipements techniques",
+    "page": 169
+  },
+  "recul_voie": {
+    "regle": "Constructions et installations (nu du mur de façade, balcon non compris) à 30 m au moins de l'axe de l'autoroute, sauf implantation commandée par les impératifs techniques de l'exploitation",
+    "min_m": 30,
+    "page": 168
+  },
+  "limites_separatives": {
+    "regle": "D ≥ H - 3 m et 2 m au moins de la limite, sauf constructions commandées par les impératifs techniques de l'exploitation",
+    "min_m": 2,
+    "page": 168
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non réglementé",
+    "page": 168
+  },
+  "aspect_general": {
+    "texte": "Aspect compatible avec les lieux ; intégration par la simplicité des volumes, la qualité des matériaux, l'harmonie des couleurs ; principes architecturaux pouvant être imposés",
+    "pages": [
+      169,
+      170
+    ]
+  },
+  "toiture": {
+    "regle": null,
+    "texte": "Pas de règle de toiture relevée",
+    "page": 170
+  },
+  "facades": {
+    "regle": null,
+    "texte": "Pas de règle de façade relevée au-delà de l'aspect général",
+    "page": 170
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Non réglementé",
+    "page": 170
+  },
+  "annexes": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 170
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas de règle chiffrée ; intégration exigée par l'aspect général",
+    "page": 169
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces libres plantés ; remodelages sans modifier l'écoulement des eaux ; dépôts masqués par un écran de végétation épaisse et persistante",
+    "page": 170
+  },
+  "stationnement": {
+    "texte": "Stationnement hors des voies publiques, aménagé sur le terrain même ; pas de norme chiffrée",
+    "pages": [
+      170,
+      171
+    ]
+  },
+  "reseaux": {
+    "texte": "Règles communes aux zones U (non relues en détail)",
+    "pages": [
+      172,
+      173
+    ]
+  },
+  "vigilance": [
+    "Zone autoroutière : maison, extension d'habitation et toute construction privée sans lien avec l'autoroute interdites (p.165-167)",
+    "Article II.1.3 non réglementé et emprise non réglementée (p.168, 169)"
+  ]
+}

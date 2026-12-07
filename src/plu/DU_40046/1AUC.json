@@ -1,0 +1,206 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone 1AUC (p.120-138). Pas de lexique dans ce règlement. Non lu : schémas (images), Orientations d'Aménagement des secteurs 14 Juillet, Voie Nouvelle Nord et Triscos, règlement graphique (points de passage, retraits, plantations à réaliser).",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "1AUC",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser immédiatement constructible dans le respect des Orientations d'Aménagement, confortement du centre-ville aux lieux-dits « 14 Juillet », « Voie Nouvelle Nord » et « Triscos »",
+    "page": 120
+  },
+  "interdits": {
+    "texte": "Constructions isolées ou indépendantes de toute opération d'aménagement groupé ; opérations incompatibles avec les Orientations d'Aménagement ; habitation, commerces ou bureaux hors opération d'aménagement ; industrie, exploitation agricole ou forestière, entrepôt ; camping, caravanes, HLL ; dépôts de déchets ; constructions incompatibles avec le voisinage ; carrières",
+    "page": 120
+  },
+  "autorises_sous_conditions": {
+    "operations_amenagement": {
+      "texte": "Lotissements et groupes d'habitations ne compromettant pas le reste de la zone et respectant les points de passage obligés du plan de zonage, conformes aux Orientations d'Aménagement",
+      "page": 121
+    },
+    "equipements": {
+      "texte": "Ouvrages techniques et équipements publics intégrés à un schéma cohérent",
+      "page": 121
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique (L.111-15)",
+      "page": 121
+    },
+    "incendie_foret": {
+      "texte": "Opération en aléa fort ou interface 1 : bande inconstructible de 12 m (6 m avec voie périphérique), accès au massif tous les 500 m",
+      "page": 121
+    },
+    "lotissements": {
+      "texte": "Règles appréciées lot par lot (R.151-21)",
+      "page": 121
+    }
+  },
+  "acces": {
+    "regle": "Accès direct à une voie, largeur de 3,5 m au moins ; habitation individuelle : sas d'entrée possible avec portail en recul de 5 m",
+    "acces_multiples": "un seul accès si façade de 14 m ou moins ; deux au plus, distants de 8 m, au-delà (hors ensembles d'habitation)",
+    "interdits": "bande d'accès ou servitude de passage ; accès ou places juxtaposés",
+    "voirie": "14 Juillet : voies primaires et secondaires de 16 m (points A1 à E1), tertiaires de 10 m ; Voie Nouvelle Nord : 21,50 m (A2, B2) ; Triscos : 14 m (A3, B3), tertiaires de 10 m ; impasse définitive de 60 m au plus",
+    "pages": [
+      121,
+      122
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "Voie_Nouvelle_Nord": "75 % de la bande de 17 m depuis la voie (S1), non limitée si le rez-de-chaussée est à 70 % au moins du stationnement, des bureaux, du commerce ou de l'artisanat ; 50 % de la surface au-delà de la bande (S2)",
+    "14_Juillet_pct": 50,
+    "Triscos": "40 % de l'unité foncière, 50 % si façade de 12 m ou moins",
+    "definition": "Projection verticale ; exclus débords jusqu'à 1 m, sous-sols, piscines",
+    "page": 129
+  },
+  "hauteur": {
+    "regle_generale": {
+      "sabliere_acrotere_max_m": 9,
+      "faitage_max_m": 12,
+      "bonus": "+1,50 m pour un niveau semi-enterré de stationnement ou un rez-de-chaussée commercial ou artisanal (70 % au moins)",
+      "attique": "attique en retrait de 2 m, 50 % au plus du niveau inférieur : 12 m à la sablière ou à l'acrotère, 14 m au faîtage"
+    },
+    "Triscos": {
+      "sabliere_acrotere_max_m": 12,
+      "faitage_max_m": 15,
+      "attique": "15 m à la sablière ou à l'acrotère, 16 m au faîtage"
+    },
+    "annexes": "3,50 m à l'égout ; annexe de 30 m² SHOB au plus en limite : 3,50 m en tout point",
+    "mesure": "depuis le terrain naturel avant travaux, à la partie haute de la sablière ou à l'acrotère ; acrotère augmentable de 1 m pour garde-corps",
+    "a_verifier": "Triscos figure à la fois dans la règle générale (9/12 m) et dans la règle propre (12/15 m) : la règle propre plus permissive paraît prévaloir, à confirmer",
+    "pages": [
+      129,
+      130,
+      131
+    ]
+  },
+  "recul_voie": {
+    "Voie_Nouvelle_Nord_et_14_Juillet": "ordre continu ou semi-continu à l'alignement dans une bande de 17 m de profondeur ; si un retrait figure au plan, implantation sur ce retrait",
+    "14_Juillet_facade_15m": "façade de 15 m ou moins : en limite ou en retrait de 5 m ; garages et auvents de stationnement à 5 m au moins",
+    "Triscos": "en limite d'emprise ou en retrait de 5 m au moins",
+    "min_m": 5,
+    "piscines": "3 m minimum",
+    "balcons": "surplomb du domaine public possible sauf danger",
+    "pages": [
+      123,
+      124,
+      125
+    ]
+  },
+  "limites_separatives": {
+    "Voie_Nouvelle_Nord": "dans la bande de 17 m : continu ou semi-continu (d ≥ H/2, 3 m minimum) ; façade de 35 m ou plus : implantation en peigne possible, rez-de-chaussée continu sur deux tiers de la façade, vis-à-vis à H/2 avec 5 m minimum ; limite arrière : en limite sans baie, 4 m avec baies",
+    "14_Juillet": "semi-continu dans la bande de 17 m (d ≥ H/2, 3 m minimum) ; peigne possible au-delà de 35 m de façade ; façade de 15 m ou moins : continu ou semi-continu ; limite arrière : en limite sans baie, 4 m avec baies",
+    "Triscos": "retrait des limites latérales d ≥ H/2 avec 3 m minimum, limite arrière à 4 m ; façade de 15 m ou moins : continu ou semi-continu",
+    "min_m": 3,
+    "piscines": "3 m minimum",
+    "pages": [
+      125,
+      126,
+      127,
+      128
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 5,
+    "texte": "d ≥ H/2 avec 5 m minimum (H à l'égout ou à l'acrotère) ; façade avec baie : d = H avec 9 m minimum ; piscines non réglementées",
+    "page": 128
+  },
+  "aspect_general": {
+    "texte": "Intégration harmonieuse dans l'environnement, cadre de vie de qualité. Aucune prescription détaillée de matériaux, de couleur ou de forme",
+    "page": 131
+  },
+  "toiture": {
+    "regle": null,
+    "texte": "Article 11 sans règle de toiture (ni pente, ni matériau)",
+    "page": 131
+  },
+  "facades": {
+    "regle": null,
+    "texte": "Pas de règle de façade",
+    "page": 131
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle",
+    "page": 131
+  },
+  "annexes": {
+    "hauteur": "3,50 m à l'égout ; 3,50 m en tout point en limite (30 m² au plus)",
+    "piscines": "hors emprise au sol ; 3 m des voies et des limites",
+    "pages": [
+      125,
+      128,
+      130
+    ]
+  },
+  "clotures": {
+    "limites_separatives_max_m": 1.8,
+    "limites": "grillage ou treillage métallique, haie vive locale à port libre, 1,80 m",
+    "sur_voie": "haie vive locale de 2 m au plus (schéma 11.4) ; grille en fer forgé ou acier sur soubassement de 40 cm au plus, 1,40 m au total",
+    "interdits": "clôtures maçonnées le long de la craste de la Rose",
+    "pages": [
+      131,
+      132
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "80 % au moins des espaces libres exigés en pleine terre et espace vert. Voie Nouvelle Nord : non réglementé si parcelle de 19 m de profondeur ou moins ; sinon 25 % de la bande de 17 m (sauf rez-de-chaussée actif) et 30 % au-delà. 14 Juillet : 30 % si façade de 12 m ou moins ; sinon 25 % de la bande et 60 % au-delà. Triscos : 30 % si façade de 12 m ou moins, 40 % sinon. Opérations : 20 % d'espaces verts collectifs (14 Juillet, Triscos)",
+    "arbres": "1 arbre (10/12) pour 50 m² de pleine terre ; 1 arbre pour 4 places ; arbres conservés dans la bande de 20 m le long de la piste cyclable du canal",
+    "stationnement": "interdit dans les marges de recul et entre constructions en peigne",
+    "old": "débroussaillement de toute la parcelle",
+    "pages": [
+      134,
+      135,
+      136,
+      137
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places par logement",
+    "collectif": "1 / 1,5 / 2 places (40 m², 75 m²)",
+    "bureaux": "1 place par 100 m²",
+    "commerce_artisanat": "2 places jusqu'à 70 m², puis 1 par 25 m²",
+    "hotel": "0,5 place par chambre",
+    "velos": "collectif : 1 place par logement",
+    "constructions_nouvelles": "50 % au moins des places dans le bâti",
+    "dimensions": "12,50 m² (individuel), 25 m² (autres), largeur 2,50 m",
+    "recharge": "parcs clos et couverts des immeubles d'au moins deux logements alimentés pour la recharge",
+    "pages": [
+      132,
+      133,
+      134
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire",
+    "eaux_pluviales": "3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m",
+    "electricite_telecom": "souterrain",
+    "page": 123
+  },
+  "vigilance": [
+    "Maison individuelle : seulement dans une opération d'aménagement d'ensemble (lotissement, groupe d'habitations) conforme aux Orientations d'Aménagement ; construction isolée interdite (p.120)",
+    "Article 11 très succinct : aucune règle de toiture, façade ni ouverture (p.131)",
+    "Taille adulte des arbres : 15 à 25 m à l'alinéa 13.4 et 10 à 15 m aux alinéas 13.5.5 et 13.6.5 (p.134-136)",
+    "Hauteur à Triscos : double règle 9/12 m et 12/15 m (p.130-131)",
+    "Numérotation 13.4 et 13.5 doublée dans l'article 13 (p.134-135)",
+    "Points de passage, retraits graphiques et plantations à réaliser : uniquement sur le plan de zonage (p.122, 124, 137)",
+    "Risque incendie de forêt pour les opérations en aléa fort ou interface 1 (p.121)"
+  ]
+}

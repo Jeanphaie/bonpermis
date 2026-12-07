@@ -1,0 +1,225 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UZ (p.75-90). Pas de lexique dans ce règlement. Non lu : schémas 7.1 à 7.3.2, 8.1 et de hauteur (images), document d'orientations d'aménagement de la ZAC de Lapuyade, règlement graphique (points de passage obligés, indications graphiques d'implantation).",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Partie viabilisée de la ZAC de Lapuyade (approuvée le 28 juin 2010), au nord-est du centre-ville, 12 ha. Secteurs : UZec1 habitat collectif et semi-collectif discontinu (1,9 ha) ; UZec2 semi-collectif et individuel dense continu ou semi-continu (4,9 ha) ; UZec3 individuel pavillonnaire discontinu ou semi-continu (4,4 ha) ; UZec4 parc public de l'ancien cimetière de Sencion (0,8 ha)",
+    "page": 75
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, entrepôt ; opérations d'aménagement incompatibles avec les principes d'aménagement de la zone ; commerces de plus de 300 m² de surface de plancher ; camping, caravanes, HLL, résidences mobiles ; dépôts de déchets ; commerces mobiles ; constructions incompatibles avec le voisinage ; carrières",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "autorises_sous_conditions": {
+    "operations_amenagement": {
+      "texte": "Lotissements et groupes d'habitations compatibles avec le document d'orientations d'aménagement, sans terrains enclavés ou délaissés, sans compromettre le reste de la zone, raccordés aux réseaux, respectant les points de passage obligés du plan de zonage",
+      "page": 76
+    },
+    "equipements": {
+      "texte": "Constructions de services publics ou d'intérêt collectif, équipements de superstructure intégrés dans un schéma cohérent",
+      "page": 76
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique (L.111-15)",
+      "page": 76
+    },
+    "incendie_foret": {
+      "texte": "Opération en aléa fort ou interface 1 : bande inconstructible de 12 m minimum (6 m avec voie périphérique), pouvant être sur le terrain ou sur les parcelles riveraines en zone N ; accès au massif tous les 500 m",
+      "page": 76
+    }
+  },
+  "acces": {
+    "regle": "Accès direct à une voie publique ou privée, largeur de 3,50 m au moins",
+    "portail": "portail en retrait de 5 m des voies publiques et privées (sas pouvant accueillir un conteneur), sauf en UZec1 et UZec2",
+    "interdits": "accès par bande d'accès ou servitude de passage",
+    "impasses": "impasses provisoires admises avec prolongement prévu ; impasse définitive exceptionnelle de 60 m au plus hors aire de retournement",
+    "page": 77
+  },
+  "emprise": {
+    "max_pct": null,
+    "UZec1_pct": 40,
+    "UZec2_pct": 50,
+    "UZec3_pct": 30,
+    "regle": "Emprise au sol appréciée lot par lot (R.151-21). UZec1 : 40 % ; UZec2 : 50 % ; UZec3 : 30 % de l'unité foncière. UZec4 : pas de règle",
+    "definition": "Projection verticale, débords inclus ; exclus : débords jusqu'à 1 m, sous-sols, piscines",
+    "page": 82
+  },
+  "hauteur": {
+    "UZec1": {
+      "egout_acrotere_max_m": 9,
+      "faitage_max_m": 12,
+      "attique": "attique en retrait de 2 m au moins du nu de façade, 50 % au plus de la surface de plancher du niveau inférieur : 12 m à l'égout ou à l'acrotère, 14 m au faîtage",
+      "bonus_stationnement": "+1,50 m pour un niveau semi-enterré de stationnement d'au moins 1,20 m"
+    },
+    "UZec2_UZec3": {
+      "egout_acrotere_max_m": 6,
+      "faitage_max_m": 9,
+      "attique": "attique de 50 % au plus du niveau inférieur : 9 m à l'égout ou à l'acrotère, 11 m au faîtage"
+    },
+    "annexes": "annexes non incorporées : 3,50 m à l'égout ; en limite latérale, 3,50 m en tout point",
+    "mesure": "depuis le terrain naturel avant exhaussement ou affouillement, à l'égout du toit ou au sommet de l'acrotère",
+    "exceptions": "seulement les ouvrages techniques de 20 m² au plus",
+    "a_verifier": "UZec2 et UZec3 : le retrait de 2 m de l'attique n'est écrit que pour UZec1",
+    "pages": [
+      82,
+      83,
+      84
+    ]
+  },
+  "recul_voie": {
+    "UZec1_UZec3": "Retrait de 5 m au moins de la limite d'emprise des voies publiques et privées, sauf indication graphique",
+    "UZec2": "En limite d'emprise ou en retrait de 5 m au moins",
+    "UZec1_UZec2": "limite non linéaire avec le domaine public : implantation dans la bande des 5 m « pourra être autorisée » ; annexes et garages au-delà de 20 m sans compromettre une construction à l'alignement ; alignement sur au moins la moitié de la façade",
+    "min_m": 5,
+    "piscines": "3 m minimum de l'alignement ou des voies privées",
+    "mesure": "balcons, avant-toits, emmarchements, acrotères non compris",
+    "nature_exception": "Implantation dans la bande des 5 m : faculté du service instructeur",
+    "page": 79
+  },
+  "limites_separatives": {
+    "UZec1": "Retrait des limites latérales d ≥ H/2 avec 3 m minimum ; limite arrière : 4 m minimum",
+    "UZec2": "Sur les deux limites latérales, ou sur l'une et en retrait de l'autre (d ≥ H/2, 3 m minimum) ; limite arrière : 4 m minimum si la façade a des baies",
+    "UZec3": "Semi-continu : sur une seule limite latérale, hauteur de 4 m au plus dans la bande de 0 à 3 m, retrait de l'autre d ≥ H/2 (3 m minimum), arrière à 4 m ; ou discontinu : retrait de toutes les limites d ≥ H/2 avec 3 m minimum",
+    "min_m": 3,
+    "piscines": "3 m minimum des limites latérales et arrières",
+    "mesure": "avant-toits jusqu'à 70 cm, emmarchements, acrotères non compris ; H = hauteur de la construction au point considéré",
+    "exceptions": "ouvrages techniques de 20 m² au plus",
+    "a_verifier": "UZec2 : limite arrière sans baie non réglementée par le texte. UZec3 discontinu : la limite arrière suit d ≥ H/2 (3 m) alors que le semi-continu impose 4 m",
+    "pages": [
+      79,
+      80,
+      81
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "Espace suffisant (entretien, secours, éclairement) avec 3 m minimum ; UZec1 : d ≥ H/2 avec 5 m minimum, façade avec baie d = H avec 9 m minimum, H à l'égout ou à l'acrotère. Liaisons ponctuelles par éléments architecturaux possibles (créatrices d'emprise au sol)",
+    "a_verifier": "le texte écrit « devra être générateur de d'emprise au sol », probablement « non générateur » : à confirmer",
+    "pages": [
+      81
+    ]
+  },
+  "aspect_general": {
+    "texte": "Caractère forestier et de quartier jardin de la ZAC. Architecture traditionnelle locale, contemporaine ou environnementale possible (L.111-16)",
+    "interdits": "pastiches de styles extérieurs à la région",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "toiture": {
+    "types": "deux pans minimum ; toitures contemporaines ou environnementales possibles si intégrées",
+    "pente_pct": "35 % à 45 %",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles terre cuite canal à fort galbe, teinte unie naturelle claire ; tuiles noires ou vernissées interdites",
+    "orientation": "égouts et faîtages parallèles ou perpendiculaires à la façade sur voie ou aux limites latérales",
+    "solaire": "admis s'il est intégré à l'architecture",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées »",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "facades": {
+    "enduits": "teinte claire dominante, lissé, taloché ou projeté fin ; enduits bruts peints",
+    "bardage": "bardage bois d'aspect naturel admis",
+    "menuiseries": "peintes, laquées ou pré-teintées ; vernis et lasures ton bois interdits ; deux couleurs au plus",
+    "page": 85
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales (hauteur supérieure à la largeur), baies vitrées permises ; menuiseries en fond de tableau",
+    "page": 85
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m ou toiture terrasse contemporaine",
+    "facades": "comme la construction principale ou bardage ou clins bois naturel",
+    "hauteur": "3,50 m à l'égout ; 3,50 m en tout point en limite latérale",
+    "implantation": "UZec1 et UZec2 : annexes et garages possibles au-delà de 20 m de la voie",
+    "piscines": "hors emprise au sol ; 3 m de l'alignement et des limites",
+    "pages": [
+      79,
+      81,
+      83,
+      84,
+      85
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.4,
+    "UZec1_UZec3": "limites : grillage ou treillage métallique foncé, haie vive locale à port libre, 1,80 m. Sur voie : haie vive locale de 2 m au plus (doublable d'un treillage foncé, schéma), claire-voie en voliges de bois massif de 1,40 m, ganivelle de 1,20 m",
+    "UZec2": "limites : de préférence parois opaques ou à claire-voie (mur, panneaux bois), haie, ganivelle, 1,80 m ; sur voie : comme UZec1",
+    "interdits": "brande, ossature béton brut, bois tressés",
+    "a_verifier": "la règle générale limite les clôtures sur voie à 1,40 m mais les haies vives y sont admises jusqu'à 2 m",
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "UZec1_pct": 40,
+    "UZec2_pct": 40,
+    "UZec3_pct": 60,
+    "texte": "Espace libre planté minimum par parcelle : 40 % en UZec1 et UZec2, 60 % en UZec3 ; 80 % au moins de ces espaces libres en pleine terre traitée en espace vert. 30 % du terrain d'assiette de l'opération en espace collectif paysager",
+    "arbres": "taille adulte de 10 à 15 m ; couvert forestier reconstitué (pins, essences mésophiles) ; boisements de feuillus préservés sur 10 m depuis l'axe des crastes",
+    "stationnement": "1 arbre pour 4 places (UZec1, UZec2) ; stationnement interdit dans la marge de recul sauf au droit du garage",
+    "pages": [
+      88,
+      89,
+      90
+    ]
+  },
+  "stationnement": {
+    "maison_individuelle": "2 places minimum par logement",
+    "collectif": "1 / 1,5 / 2 places selon la surface (40 m², 75 m²)",
+    "bureaux": "1 place par 15 m² jusqu'à 100 m², puis 1 par 30 m²",
+    "commerce_artisanat": "2 places jusqu'à 70 m², puis 1 par 25 m²",
+    "hotel": "0,5 place par chambre",
+    "velos": "collectif : 1 place de 1,50 m² par logement",
+    "constructions_nouvelles": "50 % au moins des places exigées dans le bâti (garage, silo, semi-enterré ou sous-sol)",
+    "logement_social": "1 place par logement",
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif obligatoire",
+    "eaux_pluviales": "résorption sur la parcelle, 3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe",
+    "electricite_telecom": "branchements souterrains",
+    "page": 78
+  },
+  "vigilance": [
+    "Maison individuelle : possible en UZec2 et UZec3 (habitat individuel), et en UZec1 (vocation collective non exclusive). UZec4 est un parc public : pas de construction d'habitation prévue, aucune règle propre",
+    "ZAC de Lapuyade : compatibilité exigée avec le document d'orientations d'aménagement et les points de passage obligés du plan de zonage (p.76) ; documents non lus",
+    "Exigence de 50 % des places de stationnement dans le bâti pour toute construction nouvelle, y compris une maison en UZec3 : lecture littérale à confirmer avec le service instructeur (p.88)",
+    "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) pour les opérations en aléa fort ou interface 1 (p.76)",
+    "Pas d'article sur l'obligation légale de débroussaillement dans ce chapitre, contrairement aux zones UA à UD ; elle s'applique toutefois en zone urbaine selon le règlement interdépartemental cité ailleurs",
+    "Article 8.2 : « devra être générateur de d'emprise au sol », rédaction douteuse (p.81)",
+    "Schémas des articles 7, 8 et 10 non lisibles (images)"
+  ]
+}

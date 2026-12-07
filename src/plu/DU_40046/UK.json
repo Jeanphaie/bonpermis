@@ -1,0 +1,162 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UK (p.100-108). Pas de lexique dans ce règlement. Non lu : règlement graphique, atlas incendie.",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone spécialisée (L.121-9) réservée à l'hébergement touristique pour une clientèle qui ne peut y élire domicile : campings et caravanage, avec équipements communs, commerce et restauration liés",
+    "page": 100
+  },
+  "interdits": {
+    "texte": "Bureaux, artisanat, industrie, exploitation agricole ou forestière, entrepôt, habitation (sauf gardiennage et logement de fonction) ; stationnement isolé de caravanes en habitat permanent ; dépôts de déchets ; constructions incompatibles avec le voisinage ; carrières",
+    "page": 100
+  },
+  "autorises_sous_conditions": {
+    "campings": {
+      "texte": "Terrains de camping et de caravanes, parcs résidentiels pour tentes, caravanes, HLL (sauf au camping du Vivier) et résidences mobiles de loisirs",
+      "page": 101
+    },
+    "constructions_liees": {
+      "texte": "Strictement liés à l'exploitation : équipements communs, logements de gardiennage et de fonction, commerce, restauration et bureaux, équipements ludiques et de loisirs",
+      "page": 101
+    },
+    "icpe": {
+      "texte": "ICPE nécessaires aux campings",
+      "page": 101
+    },
+    "incendie_foret": {
+      "texte": "Opération en aléa fort ou interface 1 : bande inconstructible de 12 m (6 m avec voie périphérique), accès au massif tous les 500 m",
+      "page": 101
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie, largeur de 3,5 m au moins",
+    "interdits": "nouvel accès sur les RD 305 et 652 hors zones agglomérées",
+    "voirie_interne": "voies de gabarit suffisant et parkings intégrés au site",
+    "page": 102
+  },
+  "emprise": {
+    "max_pct": 10,
+    "regle": "Emprise totale des constructions limitée à 10 % de l'unité foncière",
+    "definition": "Projection verticale, débords inclus ; exclus : débords jusqu'à 1 m, sous-sols, piscines",
+    "a_verifier": "le texte ne dit pas si les HLL et résidences mobiles entrent dans les 10 %",
+    "pages": [
+      104,
+      105
+    ]
+  },
+  "hauteur": {
+    "egout_acrotere_max_m": 8,
+    "faitage_max_m": null,
+    "annexes_max_m": 4,
+    "mesure": "depuis le sol naturel avant travaux, à l'égout des toitures ou à l'acrotère",
+    "exceptions": "existant plus haut, éléments techniques, ouvrages de 20 m² au plus",
+    "page": 105
+  },
+  "recul_voie": {
+    "regle": "Constructions, HLL et emplacements de tentes et caravanes : 5 m au moins de l'alignement ; 3 m des voies privées internes du camping",
+    "min_m": 5,
+    "routes_departementales": "hors zones agglomérées : 25 m de l'axe de la RD 305, 35 m de l'axe de la RD 652 ; clôtures à 5,50 m de l'axe",
+    "exceptions": "alignement sur une construction voisine, terrain d'angle, reconstruction à l'identique, ouvrages techniques",
+    "nature_exception": "faculté appréciée par le service instructeur",
+    "pages": [
+      103,
+      104
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Constructions, HLL et emplacements : recul d ≥ H/2 avec 5 m minimum de toutes les limites",
+    "min_m": 5,
+    "bande_incendie": "toute opération nouvelle d'aménagement : bande inconstructible et débroussaillée de 50 m isolant les constructions des bois, forêts, landes (Code forestier)",
+    "page": 104
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins entre constructions non contiguës",
+    "page": 104
+  },
+  "aspect_general": {
+    "texte": "Architecture traditionnelle locale, contemporaine ou environnementale possible ; égouts et faîtages parallèles à la voie",
+    "interdits": "pastiches",
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "toiture": {
+    "types": "deux pentes minimum ; toitures contemporaines possibles",
+    "pente_pct": "35 % à 45 %",
+    "debord_min_m": 0.5,
+    "materiaux": "tuiles de Marseille ou canal terre cuite, teinte unie claire ; tuiles béton, méridionales et romanes interdites",
+    "HLL": "si pas de toit terrasse : pente de 35 à 45 %, tuiles rouges unies, débord de 0,50 m",
+    "page": 106
+  },
+  "facades": {
+    "enduits": "teinte claire, enduits bruts peints",
+    "menuiseries": "peintes, laquées ou pré-teintées ; ton bois interdit ; deux couleurs",
+    "HLL": "murs de préférence en tons soutenus, blanc et blanc cassé exclus ; bois en teintes sombres ou naturelles ; maçonnerie en un matériau unique apparent",
+    "page": 107
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales, baies vitrées permises, menuiseries en fond de tableau",
+    "page": 106
+  },
+  "annexes": {
+    "hauteur_max_m": 4,
+    "piscines": "hors emprise au sol, pas d'autre règle propre",
+    "page": 105
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "sur_voie_max_m": 1.4,
+    "interdits": "brande, ossature béton brut, bois tressés",
+    "page": 107
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pas de pourcentage. Écrans paysagers (haies, bandes boisées, talus) : en été, façades des hébergements à un tiers au plus de ce qui est visible de l'extérieur ; pas d'alignement excessif ; 1 arbre pour 4 places de stationnement",
+    "old": "débroussaillement des campings sur 50 m depuis la limite et sur toute leur emprise",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "stationnement": {
+    "regle": "hors des voies publiques, sans norme chiffrée",
+    "page": 107
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif ; à défaut, dispositif agréé",
+    "eaux_pluviales": "3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m",
+    "electricite_telecom": "souterrain",
+    "pages": [
+      102,
+      103
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle : non. Habitation seulement pour gardiennage et logement de fonction liés au camping (p.101)",
+    "Bande inconstructible de 50 m débroussaillée pour toute nouvelle opération d'aménagement (p.104) et débroussaillement sur 50 m autour des campings (p.108)",
+    "HLL interdites au camping du Vivier (p.101). Zones 1AUt « Lette du vivier » et voisines inapplicables après l'arrêt de la CAA de Bordeaux (p.100)",
+    "Loi Littoral : zone délimitée au titre de L.121-9 (p.100)"
+  ]
+}

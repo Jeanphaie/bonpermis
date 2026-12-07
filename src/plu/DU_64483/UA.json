@@ -1,0 +1,260 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (la page imprimée en pied de page vaut environ PDF + 3). Lu : sommaire (p.3), dispositions générales (p.5-17), zone UA (p.18-39). Pas de lexique dans les dispositions générales. Non lu : cahier de règles de l'AVAP valant SPR (secteurs 1, 2, 3c, 3e), règlement graphique (alignements commerciaux, EBC, EVP, marges de recul, cônes de vue), PPRi, OAP îlot Foch et Fargeot.",
+  "document": {
+    "nom": "PLU de Saint-Jean-de-Luz, règlement d'urbanisme pièce écrite (pièce 4.1)",
+    "partition": "DU_64483",
+    "gpu_doc_id": "5e87303cf7e7488d9a4213c1a3792470",
+    "idurba": "64483_PLU_20251206",
+    "fichier": "64483_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "Date du règlement écrit : mise en compatibilité par déclaration de projet approuvée par le conseil communautaire du 27/09/2025 (page de garde). Le document en vigueur sur le Géoportail porte la date du 06/12/2025 (idurba), procédure postérieure qui n'a pas modifié le règlement écrit publié",
+    "communes": [
+      "Saint-Jean-de-Luz"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Saint-Jean-de-Luz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville : mixité des fonctions, renouvellement et densification, caractère de centre historique et économique. Logement, commerces, bureaux, services, équipements publics. Couvre aussi le quartier du Lac, le front de mer du boulevard Thiers et le quartier Fargeot. Secteurs : UAa (centre historique, règles de hauteur et secteur 1 de l'AVAP-SPR), UAb (partie dense du quartier du Lac, rues Paul Gelos et Anderemarienea), UAc (front de mer boulevard Thiers, gel du gabarit des immeubles existants), UAi (Fargeot et partie du centre, risque inondation, PPRi). Sous-secteurs selon les secteurs AVAP-SPR (1, 2, 3c, 3d, 3e, 3g). OAP îlot Foch et Fargeot",
+    "page": 18
+  },
+  "interdits": {
+    "texte": "Industrie, commerce de gros, destination exclusive d'entrepôts, exploitation agricole et forestière, camping, caravanage, parcs résidentiels de loisirs et habitations légères de loisirs, constructions légères transportables sans fondation (y compris résidences démontables) sauf cas de l'alinéa I.2.4, aires de dépôt de véhicules et stockage de véhicules d'occasion en plein air, dépôts de toute nature, carrières",
+    "page": 21
+  },
+  "autorises_sous_conditions": {
+    "principe": {
+      "texte": "Tout ce qui n'est pas limité ou interdit est autorisé",
+      "page": 19
+    },
+    "icpe": {
+      "texte": "ICPE admises si liées à l'artisanat, au commerce de détail ou aux services, nécessaires à la vie des habitants de la zone et rendues compatibles avec le milieu",
+      "page": 19
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux travaux et aménagements admis, à l'intégration paysagère ou architecturale ou à une infrastructure routière, sans compromettre la stabilité des terrains contigus ni l'écoulement des eaux",
+      "page": 19
+    },
+    "caravanes_constructions_legeres": {
+      "texte": "Admis seulement pour manifestation temporaire, chantier temporaire, bâtiments publics ou abris de jardin",
+      "page": 19
+    },
+    "avap_spr": {
+      "texte": "Dans les secteurs indicés 1, 2, 3c et 3e : respect du cahier de règles de l'AVAP valant SPR",
+      "page": 19
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique d'un bâtiment détruit ou démoli depuis moins de 10 ans, régulièrement édifié, autorisée sauf disposition contraire du PLU (zones à risque) ou du PPRN",
+      "page": 19
+    },
+    "risque_inondation": {
+      "texte": "Secteurs indicés i : PPRi en vigueur (servitude) et règles d'anticipation du projet de PPRi des dispositions générales. Hors secteurs i mais dans le périmètre de révision du PPRi : règles d'anticipation",
+      "pages": [
+        13,
+        15,
+        16,
+        20
+      ]
+    },
+    "remontees_de_nappe": {
+      "texte": "Secteurs de nappe sub-affleurante ou sensibilité forte à très forte : plancher utile rehaussé de 0,30 m par rapport au terrain naturel avant décaissement ; caves et sous-sols enterrés ou semi-enterrés interdits",
+      "page": 20
+    },
+    "argiles": {
+      "texte": "Risque fort ou moyen : fondations sur semelles suffisamment profondes, ancrage homogène, chaînages, joints de rupture",
+      "pages": [
+        20,
+        21
+      ]
+    },
+    "mixite_sociale": {
+      "texte": "Hors OAP : 5 à 7 logements (ou plus de 400 à 600 m² SDP) : au moins 20 % d'accession sociale (PSLA ou BRS). 8 à 15 logements (plus de 600 à 1 150 m²) : au moins 30 % de LLS et 20 % d'accession sociale. 16 à 40 logements (plus de 1 150 à 3 200 m²) : au moins 40 % de LLS et 20 % d'accession sociale. Plus de 40 logements (plus de 3 200 m²) : au moins 50 % de LLS et 20 % d'accession sociale. LLS : 20 % maximum de PLS et 30 % minimum de PLAI. S'applique aussi aux restructurations lourdes, changements de destination et divisions d'une habitation en plusieurs logements",
+      "pages": [
+        21,
+        22
+      ]
+    },
+    "alignements_commerciaux": {
+      "texte": "Rez-de-chaussée le long des alignements commerciaux du plan de zonage obligatoirement affectés à l'activité commerciale (vente au détail, artisanat commercial, hôtel, restaurant, bar, services de proximité), sauf accès aux immeubles, locaux vélos et déchets, garages existants, équipements publics",
+      "page": 22
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés à la desserte, aux personnes handicapées, à l'incendie, à la protection civile et à la collecte des ordures. Accès sur la voie la plus gênante pouvant être interdit. Prescriptions spéciales possibles",
+    "rd810": "Le long de la RD 810, accès interdits s'ils peuvent être réalisés depuis une voie moins fréquentée",
+    "voirie": "Terrain desservi par une voie publique ou privée adaptée. Impasses admises à titre temporaire ou si parti d'aménagement délibéré, avec retournement des véhicules de secours",
+    "pages": [
+      37
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé. Terrains en OAP : respect des schémas de principe",
+    "page": 26
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Hauteur exprimée en nombre de niveaux. UA : 4 niveaux maximum (R+3). UAa : 3 niveaux (R+2). UAb : 3 niveaux (R+2). UAc : 9 niveaux (R+8) et 29,50 m maximum. UAi : 4 niveaux et combles non aménageables (R+3+combles non aménageables)",
+    "niveaux_max": {
+      "UA": 4,
+      "UAa": 3,
+      "UAb": 3,
+      "UAc": 9,
+      "UAi": 4
+    },
+    "UAc_max_m": 29.5,
+    "UAb_rue_des_Dunes": "parcelles BI 145, BI 146, BI 280, BI 356, BI 357, BI 405 et BI 406 : 6 m maximum dans la bande des 17 m depuis l'alignement",
+    "mesure": "UAb rue des Dunes et UAc : à partir du trottoir jusqu'au sommet du bâtiment, cheminées exclues. Pour les autres cas, la règle porte sur le nombre de niveaux, pas sur une cote",
+    "definition_niveau": "Niveau = plancher porteur avec hauteur sous dalle ou toiture supérieure à 1,80 m. Comble aménageable = plancher avec plus de 1,80 m sous les versants. Un niveau dont le plancher bas est à plus de 1 m au-dessus du sol naturel (ou du sol fini s'il est plus bas) compte comme deuxième niveau, sauf cote imposée par le PPRi. Non comptés : accès au parking souterrain au même niveau, combles techniques",
+    "hauteur_relative_limites": "Au-delà de la bande des 17 m : H ≤ D + 3 m par rapport aux limites latérales et de fond. Dépassement de 1 m au plus pour un pignon sur limite. Pas de règle de hauteur relative par rapport aux voies",
+    "depassement_possible": "Hauteur supérieure possible en UA, UAa et UAb si justifiée par un plan d'épannelage joint au permis et approuvée par l'Architecte des Bâtiments de France",
+    "UAc_edifices_a_conserver": "hauteur non modifiable sauf projet approuvé par l'ABF",
+    "exceptions": "Réhabilitation conservant la volumétrie existante (secteurs AVAP-SPR) ; adossement à une façade aveugle mitoyenne en bon état (gabarit similaire) ; équipements techniques d'intérêt collectif non réglementés ; cônes de vue AVAP",
+    "nature_exception": "Dépassements et hauteurs différentes « peuvent être autorisés » ou « admis » : faculté du service instructeur et de l'ABF, pas un droit",
+    "pages": [
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  "recul_voie": {
+    "regle": "Implantation à l'alignement actuel ou projeté des voies et emprises publiques et des voies privées ouvertes à la circulation, ou sur la marge de recul graphique",
+    "min_m": 0,
+    "reculs_imposes": "Rue Mazarin : 5 m. Angle promenade Jacques Thibault et rue Sopite : 25 m (résidence des Trois Couronnes). Rue Saint-Jacques, parcelles BD 126 et BD 127 (n° 11, 13 et 15) : 10 m",
+    "saillies": "Sur le domaine public : à 5 m au moins au-dessus du trottoir (sauf encorbellement de 0,20 m au plus ou surplomb d'un espace non accessible aux gros véhicules), débord de 0,80 m au plus, 0,30 m par niveau pour les encorbellements",
+    "exceptions": "Autre implantation « admise ou imposée » : OAP, extension ou surélévation dans le prolongement de l'existant, harmonie avec l'ordonnancement voisin, éléments protégés AVAP-SPR, éléments paysagers protégés, interruptions de façade si façade sur rue d'au moins 10 m, équipements techniques, contraintes techniques ou de sécurité",
+    "nature_exception": "Faculté du service instructeur (« admise ou imposée »), pas un droit",
+    "pages": [
+      23,
+      24
+    ]
+  },
+  "limites_separatives": {
+    "bande_17m": "Dans la bande de 17 m depuis l'alignement (ou la marge de recul) : implantation d'une limite latérale à l'autre (ordre continu), sauf annexes en arrière des bâtiments principaux et constructions concernées par une marge de recul graphique. Façade sur rue d'au moins 10 m ou servitudes anciennes : interruptions possibles, alors sur au moins une limite latérale et à 2 m au moins de l'autre",
+    "au_dela_17m": "D ≥ H - 3 m par rapport aux limites de fond et latérales. Implantation sur la limite arrière ou latérale, ou à 2 m au moins. Saillies non closes (débords de toit, contreforts, murets) admises dans la marge",
+    "min_m": 2,
+    "exceptions": "Implantation autre « admise ou imposée » : OAP, adossement à une façade aveugle mitoyenne en bon état (gabarit similaire), éléments protégés AVAP-SPR ou paysagers, équipements techniques, contraintes réglementaires ou techniques",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "reference_niveau": "Hauteur des bâtiments en limite mesurée depuis le terrain naturel du pétitionnaire à la date d'approbation du PLU (dispositions générales)",
+    "pages": [
+      17,
+      24,
+      25
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "Constructions non contiguës sur un même terrain : 2 m au moins de façade à façade. Non applicable aux annexes, piscines, équipements techniques, éléments protégés",
+    "page": 26
+  },
+  "aspect_general": {
+    "texte": "Règles édictées dans le respect du cahier de règles de l'AVAP valant SPR, qui prévaut. Aspect compatible avec les lieux ; simplicité des volumes, qualité des matériaux, harmonie des couleurs. Volumes et proportions apparentés à un type architectural traditionnel du centre ancien. Principes de volumétrie, implantation, hauteur et toiture pouvant être imposés",
+    "derogation": "Architecture contemporaine, bioclimatique ou écoconstruction autorisée avec proportions et aspect différents, après examen des pièces du permis ; dans l'AVAP-SPR l'ABF juge in fine",
+    "cones_de_vue": "Dans les cônes de vues remarquables de l'AVAP-SPR : toute construction, aménagement, clôture haute ou arbre de haute tige fermant la perspective est interdit",
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "toiture": {
+    "types": "Composition simple, volumes peu nombreux, à deux pans ou deux pans et croupes. Toits plats autorisés en cas d'architecture contemporaine",
+    "pente_pct": "25 à 35 %",
+    "pente_min_pct": 25,
+    "pente_max_pct": 35,
+    "couverture": "tuiles canal ou similaire si toiture en pente",
+    "interdits": "combles cylindriques et sheds",
+    "superstructures": "souches, extracteurs, machineries, dispositifs d'énergie renouvelable, relais : intégrés pour limiter l'impact visuel",
+    "lucarnes": "inscrites dans une composition d'ensemble",
+    "page": 31
+  },
+  "facades": {
+    "regle": "Unité d'aspect de tous les murs ; percements respectant le caractère des constructions traditionnelles ; matériaux nobles pour les façades sur voie ; pignons traités comme les façades",
+    "interdits": "matériaux à enduire laissés nus, imitations de matériaux et décors non constructifs, matériaux différents pour les soubassements de plus de 0,40 m et pour les tympans en pignon, climatiseurs et blocs techniques en saillie",
+    "couleurs": "en harmonie avec les matériaux de la région",
+    "menuiseries": "boiseries et menuiseries peintes dans un ton traditionnel : rouge basque, vert foncé, marron, bleu foncé dit luzien ou gris clair défini par le service urbanisme ; teintes proches possibles",
+    "energies_paraboles": "discrètes depuis l'espace public ou intégrées à la composition",
+    "facades_commerciales": "vitrines adaptées à l'architecture, limitées au rez-de-chaussée (sablière basse du premier étage pour une maison à colombages), limites séparatives marquées, suppression des portes d'entrée d'immeuble interdite ; Règlement local de publicité applicable",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "ouvertures": {
+    "regle": "Percements respectant le caractère des constructions traditionnelles (importance, nombre, répartition, forme, fermeture). Menuiseries dans les tons traditionnels",
+    "page": 30
+  },
+  "annexes": {
+    "regle": "Pas d'article propre aux annexes. Abris de jardin admis comme constructions légères (I.2.4). Annexes en arrière des bâtiments principaux dispensées de l'ordre continu dans la bande des 17 m. Annexes et piscines dispensées de la distance de 2 m entre constructions",
+    "piscines": "Aucune règle propre, seulement l'exemption de distance entre constructions",
+    "pages": [
+      19,
+      25,
+      26
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas d'article sur les clôtures dans la zone UA. Clôtures soumises à autorisation sur toute la commune (dispositions générales, art. 8). Intégration exigée (aspect général) et cahier de l'AVAP-SPR applicable. Clôtures hautes interdites dans les cônes de vue",
+    "pages": [
+      11,
+      29,
+      30
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage d'espace vert ou de pleine terre imposé",
+    "arbres_proteges": "arbres remarquables et alignements du plan préservés ou remplacés, recul de 2 m au moins des constructions par rapport au houppier",
+    "evp": "espaces verts protégés préservés et si possible en pleine terre",
+    "essences": "palette des essences de Saint-Jean-de-Luz (liste indicative)",
+    "page": 32
+  },
+  "stationnement": {
+    "logement": "1,5 place par logement (arrondi au supérieur à partir du deuxième logement ; 1 place pour un seul logement). 1 place par logement pour LLS et accession sociale BRS ou PSLA. Dans un rayon de 500 m autour de la gare Saint-Jean-de-Luz-Ciboure : 1 place par logement, 0,5 pour les logements locatifs aidés par l'État",
+    "bureaux_services": "1 place pour 50 m² de plancher, au moins 1 par bureau ou activité",
+    "hotel": "1 place pour 2 chambres",
+    "commerce": "moins de 100 m² de surface de vente : 1 place ; au-delà : 1 place pour 50 m² de surface de vente ; aucune place nouvelle pour un changement de destination en commerce le long des alignements commerciaux. Livraisons au-delà de 100 m² de réserves : aire d'au moins 10 % des réserves et 25 m²",
+    "extension": "calcul sur la seule surface de plancher créée, sauf changement de destination",
+    "dimensions": "places de 5,00 x 2,50 m (2,00 m en longitudinal), dégagement 5,50 m en perpendiculaire",
+    "velos": "aucune obligation pour l'existant et le neuf de moins de 3 logements ; 1,5 m² par logement pour le neuf de 5 logements et plus",
+    "impossibilite": "places créées à moins de 50 m sur des emprises maîtrisées, ou concession ou acquisition dans un parc à moins de 500 m",
+    "pages": [
+      33,
+      34,
+      35,
+      36
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire au réseau public",
+    "eaux_pluviales": "gestion prioritaire à la parcelle (type bassin de rétention), sans aggraver le débit de fuite ; pas d'eau stagnante (moustique tigre). Zonage pluvial communautaire du 5 février 2022 applicable (dispositions générales)",
+    "energie_telecom": "réseaux enterrés jusqu'au point de raccordement",
+    "dechets": "locaux ou équipements pour le tri sélectif accessibles depuis la voie",
+    "pages": [
+      7,
+      38,
+      39
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : commune littorale ; bande des 100 m et espaces proches du rivage reportés au plan de zonage (p.10, 11)",
+    "AVAP valant SPR : dans les secteurs 1, 2, 3c et 3e, le cahier de règles de l'AVAP prévaut ; la règle la plus contraignante s'applique ; avis de l'ABF (p.7, 19, 29). Cahier non lu",
+    "Risque inondation : PPRi en vigueur dans les secteurs indicés i et règles d'anticipation du projet de PPRi (zones Rf, RRu, RCu, R, verte) dans son périmètre (p.13-16, 20)",
+    "Incohérence de renvoi : le chapitre UA renvoie à l'article 11 des dispositions générales pour l'anticipation du PPRi, alors que cet article est numéroté 12 (p.13, 20)",
+    "Pas d'article clôtures ni d'article annexes ou piscines en zone UA : règles à chercher dans le cahier AVAP-SPR et l'aspect général",
+    "Hauteur en niveaux sans cote en mètres (sauf UAc et rue des Dunes) : vérifier la définition du niveau et la règle du plancher bas à plus de 1 m (p.27, 28)",
+    "Dépassement de hauteur par plan d'épannelage soumis à l'approbation de l'ABF : faculté, pas un droit (p.28)",
+    "Stationnement vélos : aucune règle écrite pour 3 et 4 logements neufs (tableau : moins de 3, puis 5 et plus) (p.35)",
+    "Mixité sociale dès 5 logements ou plus de 400 m² SDP, y compris division d'une habitation (p.21, 22)",
+    "OAP îlot Foch et Fargeot : schémas de principe opposables en compatibilité (p.18, 22, 24, 26)",
+    "Remontées de nappe : sous-sols interdits et plancher rehaussé de 0,30 m dans les secteurs exposés (p.20)",
+    "Maison individuelle ou extension d'habitation : possibles (habitation non interdite), sous réserve de l'ordre continu dans la bande des 17 m, des règles de l'AVAP-SPR et du PPRi"
+  ]
+}

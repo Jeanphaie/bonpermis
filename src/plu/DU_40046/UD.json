@@ -1,0 +1,211 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (236 pages). Lu : sommaire (p.2), dispositions générales (p.4-6), zone UD (p.63-74). Pas de lexique dans ce règlement. Non lu : croquis des hauteurs (p.236, image), règlement graphique (SDU, indications d'implantation), atlas incendie, PEB.",
+  "document": {
+    "nom": "PLU de Biscarrosse, règlement écrit (6e modification, intégrant la 5e)",
+    "partition": "DU_40046",
+    "gpu_doc_id": "d3f1379fdd5aa40e1b70a459e4d1c561",
+    "idurba": "40046_PLU_20260408",
+    "fichier": "40046_reglement_20260408.pdf",
+    "approbation": "2026-04-08",
+    "approbation_a_verifier": "date tirée du nom du document (délibérations d'approbation M5 et M6 du 08/04/2026 listées sur le Géoportail, publication le 05/05/2026, statut en vigueur). PLU initial approuvé le 06/03/2017. Annulation partielle par la CAA de Bordeaux (arrêt du 14/12/2021) citée p.4",
+    "communes": [
+      "Biscarrosse"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Biscarrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hameaux et quartiers extérieurs au bourg, développement pavillonnaire, en partie Secteurs Déjà Urbanisés (SDU) au sens de la loi Littoral (critères du SCoT du Born). Zonage tracé au plus près du bâti : conforte l'existant, très peu de capacités nouvelles",
+    "page": 63
+  },
+  "interdits": {
+    "texte": "Constructions nouvelles et extensions destinées au commerce, à l'artisanat, à l'industrie, à l'exploitation agricole ou forestière ou à l'entrepôt ; camping, caravanes, HLL, résidences mobiles ; dépôts de déchets ; constructions incompatibles avec le voisinage ; carrières",
+    "page": 63
+  },
+  "autorises_sous_conditions": {
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique (L.111-15) sous réserve de l'article 11",
+      "page": 64
+    },
+    "constructions_nouvelles": {
+      "texte": "Constructions nouvelles seulement à des fins exclusives d'amélioration de l'offre de logement et d'implantation de services publics ; aménagements, démolitions, extensions et surélévations de l'existant",
+      "page": 64
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions, avec précautions",
+      "page": 64
+    },
+    "incendie_foret": {
+      "texte": "Construction ou opération en aléa fort ou interface 1 : bande inconstructible de 12 m minimum (6 m avec voie périphérique), accès au massif tous les 500 m",
+      "page": 64
+    },
+    "bruit_aerodromes": {
+      "texte": "Respect du plan d'exposition au bruit des aérodromes",
+      "page": 64
+    },
+    "lotissements": {
+      "texte": "Règles appréciées lot par lot (R.151-21)",
+      "page": 64
+    },
+    "plancher_surleve": {
+      "texte": "Constructions nouvelles avec plancher à +30 cm au moins au-dessus du terrain naturel ; non applicable aux annexes",
+      "page": 64
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, largeur de 3,5 m au moins",
+    "portail": "portail en retrait de 5 m de l'alignement",
+    "interdits": "nouvel accès sur les RD 305 et 652 hors zones agglomérées ; nouvelles bandes d'accès ; accès ou places juxtaposés",
+    "impasses": "aire de demi-tour",
+    "page": 65
+  },
+  "emprise": {
+    "max_pct": 15,
+    "regle": "Emprise totale des constructions limitée à 15 % de l'unité foncière",
+    "definition": "Projection verticale, débords inclus ; exclus : débords jusqu'à 1 m, sous-sols, piscines",
+    "page": 68
+  },
+  "hauteur": {
+    "sabliere_max_m": 4.5,
+    "faitage_max_m": 7.5,
+    "annexes_max_m": 4,
+    "annexes": "annexes isolées : 4 m en tout point",
+    "mesure": "depuis le terrain naturel avant travaux ; sablière = intersection arase du mur et sous-face de l'avant-toit",
+    "exceptions": "existant plus haut (sans dépasser la hauteur initiale), éléments techniques, ouvrages de 20 m² au plus",
+    "pages": [
+      68
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sauf indication graphique : 10 m au moins de l'alignement des voies et emprises publiques",
+    "min_m": 10,
+    "routes_departementales": "hors zones agglomérées : 15 m de l'axe de la RD 333, 25 m de l'axe de la RD 305, 35 m de l'axe de la RD 652 ; clôtures à 5,50 m de l'axe plus les dépendances",
+    "piscines": "3 m minimum de l'alignement",
+    "mesure": "au nu du mur de façade",
+    "exceptions": "reconstruction à l'identique, ouvrages techniques de 20 m² au plus, extension dans le prolongement de l'existant",
+    "nature_exception": "Extensions « pourront être autorisées » : faculté du service instructeur",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Recul de 5 m au moins de toutes les limites (latérales et fond de parcelle)",
+    "min_m": 5,
+    "fosses_crastes": "limite constituée d'un fossé, ruisseau ou craste : 5 m minimum de l'axe ; clôtures laissant un accès pour l'entretien mécanisé des berges",
+    "piscines": "3 m minimum des limites",
+    "mesure": "avant-toits jusqu'à 70 cm, emmarchements, acrotères non compris",
+    "exceptions": "ouvrages techniques de 20 m² au plus, extension dans le prolongement (« pourront être autorisées »)",
+    "page": 67
+  },
+  "entre_constructions": {
+    "min_m": 5,
+    "texte": "5 m au moins entre constructions non contiguës ; piscines non réglementées",
+    "page": 67
+  },
+  "aspect_general": {
+    "texte": "Privilégier le cadre de vie naturel et l'insertion paysagère. Constructions nouvelles : architecture traditionnelle locale (L.111-16 réservé)",
+    "interdits": "pastiches de styles extérieurs à la région",
+    "pages": [
+      68,
+      69,
+      70
+    ]
+  },
+  "toiture": {
+    "types": "deux pentes minimum",
+    "pente_pct": "35 % à 45 %",
+    "debord_min_m": null,
+    "materiaux": "tuiles plates de Marseille ou canal terre cuite à fort galbe, teinte unie naturelle claire ; tuiles béton, méridionales et romanes interdites",
+    "ouvertures_de_toit": "sur l'existant, ouvertures de toit obligatoirement dans la pente",
+    "solaire": "admis s'il est intégré à l'architecture",
+    "exception": "pentes supérieures « pourront être autorisées ou imposées »",
+    "a_verifier": "pas de débord minimal fixé pour la construction principale (0,50 m seulement pour les annexes), ni de mention des toitures contemporaines, contrairement aux zones UA à UC",
+    "pages": [
+      69,
+      70
+    ]
+  },
+  "facades": {
+    "enduits": "teinte claire dominante, lissé, taloché ou projeté fin ; enduits bruts peints dans les tons traditionnels",
+    "menuiseries": "peintes, laquées ou pré-teintées ; vernis et lasures ton bois interdits ; deux couleurs au plus",
+    "equipements": "climatiseurs et paraboles non visibles du domaine public",
+    "pages": [
+      69,
+      71
+    ]
+  },
+  "ouvertures": {
+    "regle": "fenêtres verticales (hauteur ≥ 1,4 fois la largeur), baies vitrées permises ; menuiseries en fond de tableau",
+    "page": 71
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles avec débord de 0,50 m minimum (la rédaction « soit » n'ouvre pas d'autre option)",
+    "facades": "comme la construction principale, ou bardage ou clins bois naturel",
+    "hauteur_max_m": 4,
+    "plancher_surleve": "non exigé",
+    "piscines": "hors emprise au sol ; 3 m minimum de l'alignement et des limites",
+    "pages": [
+      64,
+      66,
+      67,
+      68,
+      71
+    ]
+  },
+  "clotures": {
+    "obligatoire": false,
+    "limites_separatives_max_m": 1.8,
+    "limites": "grillage ou treillage métallique, ganivelle, haie vive doublée ou non, planches de bois verticales, 1,80 m ; clôtures pleines interdites",
+    "sur_voie_max_m": 1.4,
+    "sur_voie": "mur enduit de 0,60 m au plus surmonté d'un claire-voie, 1,40 m au total ; haie vive doublée ou non, 1,40 m ; barrière paddock de 0,90 m ; ganivelle de 1,40 m",
+    "incendie": "en aléa fort ou interface 1 : pas de haies ou clôtures en végétaux secs et inflammables",
+    "interdits": "brande, ossature béton brut, bois tressés",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 70,
+    "texte": "70 % minimum de pleine terre par parcelle individuelle, enherbée et plantée",
+    "arbres": "1 arbre de haute tige (10/12) pour 50 m² de pleine terre ; compensation en 16/18",
+    "stationnement": "1 arbre pour 4 places ; stationnement interdit dans la marge de recul sauf au droit du garage",
+    "old": "débroussaillement de toute la parcelle en zone urbaine",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "stationnement": {
+    "habitation": "2 places par tranche de 80 m² de surface de plancher",
+    "autres": "1 place par tranche de 80 m²",
+    "logement_social": "1 place par logement",
+    "page": 72
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau collectif ; à défaut, dispositif agréé raccordable",
+    "eaux_pluviales": "résorption sur la parcelle, 3 l/s/ha",
+    "crastes": "bande non aedificandi de 5 m de part et d'autre de l'axe",
+    "electricite_telecom": "branchements souterrains",
+    "pages": [
+      65,
+      66
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : zone tracée au plus près du bâti (SDU). Constructions nouvelles admises seulement pour améliorer l'offre de logement ou implanter des services publics (p.64). Une maison neuve est possible à ce titre ; une extension d'habitation existante est possible",
+    "Règles très restrictives : 15 % d'emprise, 70 % de pleine terre, 10 m de recul sur voie, 5 m des limites, 4,50 m à la sablière (p.67-73)",
+    "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) en aléa fort ou interface 1 (p.64) ; clôtures non inflammables (p.71)",
+    "Plancher à +30 cm au-dessus du terrain naturel (p.64)",
+    "Plan d'exposition au bruit des aérodromes (p.64)",
+    "Retrait de 5 m depuis l'axe des fossés, ruisseaux et crastes (p.66-67)",
+    "Pas de débord de toit minimal pour la construction principale et pas d'ouverture vers les toitures contemporaines (p.70)"
+  ]
+}

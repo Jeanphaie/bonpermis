@@ -1,0 +1,303 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (page imprimée = page PDF moins 4). Lu : sommaire (p.3), définitions communes (p.7-12), dispositions communes DC (p.13-24), toutes les zones U et AU (p.29-99). Pages blanches ou de garde sans texte utile : 2, 4, 6, 26, 28, 30, 38, 40, 48, 58, 64, 66, 72, 78, 82, 84, 86, 94, 96, 100. Non lu : règlement graphique, plans de masse (pièce surf_14), plans 4E, 4F, 4G, 4A-1, inventaire du patrimoine 3.3, zonage pluvial (annexe 5L), OAP, servitudes. Règlement rédigé sous l'ancien régime (articles 1 à 14, Code de l'urbanisme avant Grenelle II, p.13). Les règles de zone s'ajoutent aux dispositions communes (DC) et au lexique, elles ne les remplacent pas (p.13). Texte extrait sans perte de lettres notable.",
+  "document": {
+    "nom": "PLU d'Anglet, règlement écrit (pièce 3.1, règlement d'urbanisme)",
+    "partition": "DU_64024",
+    "gpu_doc_id": "265c2bef1d468d184af9318dc0c0951c",
+    "idurba": "64024_PLU_20241207",
+    "fichier": "64024_reglement_20241207.pdf",
+    "approbation": "2024-12-07",
+    "approbation_a_verifier": "PLU révisé approuvé le 14 juin 2013 ; date retenue = modification n°7 approuvée le 07 décembre 2024 (page de garde p.1 et pied de page). Publié sur le Géoportail de l'urbanisme le 20/12/2024, statut en vigueur",
+    "communes": [
+      "Anglet"
+    ]
+  },
+  "zone": "IAU",
+  "commune": "Anglet",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs naturels destinés à l'urbanisation (habitat ou activités) selon les orientations d'aménagement et le règlement, soit par opération d'ensemble, soit au fur et à mesure des équipements internes. IAUa : habitat, reprend pour l'essentiel les règles de UB. IAUb : habitat sur les franges du site du Refuge, reprend pour l'essentiel UC4. IAUe : développement économique (Melville Lynch, Labordotte). Secteur à plan de masse n°18 (Latchague)",
+    "secteurs": [
+      "IAUa",
+      "IAUb",
+      "IAUe"
+    ],
+    "page": 87
+  },
+  "interdits": {
+    "IAUa": "Industrie, entrepôt, exploitation agricole et forestière ; camping et caravanage, camping hors terrain ; habitations légères de loisirs et garages collectifs de caravanes ou résidences mobiles ; dépôts de véhicules ; parcs résidentiels de loisirs ; carrières ; ICPE soumises à enregistrement ou autorisation ; affouillements et exhaussements non liés à une occupation admise",
+    "IAUb": "aucune liste propre à IAUb à l'article 1 (voir vigilance)",
+    "IAUe": "habitation sauf article 2 ; camping et caravanage ; résidences légères ; dépôts de véhicules ; parcs résidentiels et villages de vacances ; carrières",
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "autorises_sous_conditions": {
+    "IAUa_IAUb": {
+      "texte": "ICPE soumises à déclaration compatibles avec la zone",
+      "page": 88
+    },
+    "IAUe": {
+      "texte": "logement intégré lié à une activité autorisée ; services publics ; ICPE sans atteinte à la sécurité et à la salubrité",
+      "page": 88
+    },
+    "conditions_ouverture": {
+      "texte": "constructions admises lors d'une opération d'aménagement d'ensemble ou au fur et à mesure des équipements internes prévus par les OAP",
+      "page": 87
+    }
+  },
+  "acces": {
+    "regle": "Accès direct ou indirect aux voies ouvertes au public obligatoire. Voies adaptées à la destination, aux engins incendie et à la collecte des ordures ménagères",
+    "largeur": "tout accès desservant au moins 2 logements : 4 m minimum, 6 m maximum pour un accès simple, 7 m pour un accès groupé",
+    "divisions": "en cas de division foncière, accès mutualisés à privilégier",
+    "securite": "accès sur une voie dangereuse pouvant être interdit si le terrain est desservi par plusieurs voies",
+    "pages": [
+      15,
+      88
+    ],
+    "zone": "pas de disposition spécifique ; plan de masse n°18 : accès du plan (p.88)"
+  },
+  "emprise": {
+    "max_pct": {
+      "IAUa": 30,
+      "IAUe": null
+    },
+    "IAUb_formule": "E = S x 0,25 si S ≤ 400 m² ; 100 + (S - 400) x 0,15 de 401 à 700 m² ; 145 + (S - 700) x 0,10 de 701 à 1000 m² ; 175 + (S - 1000) x 0,05 au-delà de 1001 m² ; par lot en cas de division",
+    "regle": "IAUa : 30 % du terrain d'assiette. IAUb : formule dégressive selon la surface S de l'unité foncière. IAUe : pas de disposition, non plafonnée. Plan de masse n°18 : emprise du plan",
+    "pages": [
+      91,
+      8,
+      17,
+      18
+    ],
+    "definition_lexique": "Projection verticale du volume, débords et surplombs inclus (R.420-1). Balcons, loggias, coursives et débords soutenus par des poteaux inclus. Dépendances et piscines incluses. Sous-sols enterrés exclus, mais pas leurs éléments aériens (p.8)",
+    "majoration_LLS": "Majoration L.127-1 dans les secteurs du plan 4G pour opérations avec logements locatifs sociaux : +5 % (30 % de LLS), +10 % (31 à 39 %), +15 % (40 % et plus) (p.17)",
+    "services_publics": "emprise différente « peut être admise » (faculté) pour les services publics ou d'intérêt collectif (p.18)"
+  },
+  "hauteur": {
+    "mesure": "Depuis le terrain naturel sous l'emprise de la construction, avant affouillement ou exhaussement, jusqu'à l'égout du toit (toiture traditionnelle) ou l'acrotère (toit plat ou terrasse, ou tout élément au-dessus du toit). Ouvrages techniques exclus dans la limite de 2 m. Terrain en pente et construction de plus de 20 m de long : sections de façade de 20 m au plus, hauteur au point médian de chacune. Règle exprimée en niveaux depuis le rez-de-chaussée et en mètres. Niveaux = rez-de-chaussée et étages pleins, combles compris (sous-sols et mezzanines exclus) ; rez-de-chaussée = plancher bas à 1,50 m au plus au-dessus de la voie",
+    "max_m": {
+      "IAUa": 10,
+      "IAUb": 7,
+      "IAUe": null
+    },
+    "niveaux_max": {
+      "IAUa": "3 (R+2)",
+      "IAUb": "2 (R+1)"
+    },
+    "regle": "IAUa : 10 m (R+2). IAUb : 7 m (R+1). IAUe : pas de disposition, non plafonnée. Plan de masse n°18 : hauteurs du plan",
+    "heberge": "construction sur limite adossée à un bâtiment existant : hauteur possible égale au mur d'héberge ou aveugle, dans le gabarit de la façade (p.18)",
+    "bati_protege": "contre un « Bâti protégé » type 1 ou 2 : pas plus de 3,50 m au-dessus de l'égout de la construction protégée, sur au moins 6 m de largeur depuis sa façade (p.18)",
+    "services_publics": "hauteur différente « peut être admise » (faculté) pour les services publics ou d'intérêt collectif (p.19)",
+    "pages": [
+      9,
+      10,
+      18,
+      19,
+      92
+    ]
+  },
+  "recul_voie": {
+    "regle": "IAUa : R1 de 3 m ou alignement sur 60 % au plus du linéaire de façade. IAUb : R1 de 3 m ; commerces et bureaux à l'alignement sur 40 % au plus. IAUe : alignement ou 2 m au moins. Plan de masse n°18 : emprises du plan",
+    "min_m": {
+      "IAUa": 3,
+      "IAUb": 3,
+      "IAUe": 2
+    },
+    "pages": [
+      89,
+      11,
+      16,
+      17
+    ],
+    "definition": "R1 mesuré horizontalement entre la limite d'emprise de la voie et la façade, en tout point. Débords de toit, balcons et modénatures admis jusqu'à 1 m dans la marge. R1 ne s'applique pas à la surélévation de l'existant (p.11)",
+    "dispositions_communes": {
+      "piscines": "bassins à 2 m minimum des voies publiques ou privées et des emprises publiques (R1 non applicable)",
+      "garages_acces": "R1 ne s'applique pas aux accès (voies privées de desserte interne) ni aux garages",
+      "exceptions": "Implantation différente « admise ou imposée » : sauvegarde d'arbres protégés (inventaire 3.3), garages à l'alignement pour limiter l'imperméabilisation, alignement sur l'un des bâtiments voisins en cas de décrochement, services publics ou d'intérêt collectif",
+      "nature_exception": "Faculté laissée au service instructeur, pas un droit. En revanche la non-application de R1 aux garages et accès est écrite comme une règle",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit. En revanche la non-application de R1 aux garages et accès est écrite comme une règle"
+  },
+  "limites_separatives": {
+    "IAUa": "R2 au moins égal à (H - 3)/1,25, minimum 2 m. Sur limite si 3 m de haut au plus (pignon 4 m) et 10 m de longueur par limite ; aucune partie ne dépasse cette hauteur sur au moins 6 m depuis la limite",
+    "IAUb": "R2 au moins égal à H - 3 m, minimum 2 m. Sur limite si 3 m de haut au plus (pignon 4 m) et 10 m de longueur par limite ; aucune partie ne dépasse cette hauteur sur au moins 3 m depuis la limite",
+    "IAUe": "sur limite ou 2 m au moins ; 3 m au moins en limite avec UA, UB ou UC",
+    "min_m": {
+      "IAUa": 2,
+      "IAUb": 2,
+      "IAUe": 2
+    },
+    "plans_masse": "plan de masse n°18",
+    "pages": [
+      90
+    ],
+    "definition": "R2 = distance horizontale entre la construction et la limite séparative. Débords de toit, balcons et modénatures admis jusqu'à 1 m dans la marge. Limites latérales (touchant la voie) et limites de fond de terrain (sans contact avec la voie) (p.10, 11)",
+    "dispositions_communes": {
+      "piscines": "bassins à 2 m minimum des limites séparatives (R2 non applicable)",
+      "exceptions": "Implantation différente « admise ou imposée » : sauvegarde d'arbres protégés, services publics ou d'intérêt collectif",
+      "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+      "division": "en cas de division en propriété ou en jouissance, règle appliquée à chaque lot",
+      "pages": [
+        17
+      ]
+    },
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit"
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Pas de disposition, sauf plan de masse n°18",
+    "page": 91
+  },
+  "aspect_general": {
+    "texte": "Les constructions ne doivent pas porter atteinte au caractère ou à l'intérêt des lieux avoisinants, aux sites, aux paysages naturels ou urbains (DC 11.1)",
+    "locaux_techniques": "ouvrages techniques intégrés à la construction sauf impossibilité ; dispositif de stockage des déchets obligatoire sur le terrain pour toute construction nouvelle",
+    "equipements": "antennes et paraboles intégrées sans saillie en façade sauf impossibilité ; climatiseurs et ventilations non visibles depuis l'espace public ; dispositifs d'énergie renouvelable intégrés et discrets",
+    "pages": [
+      19,
+      21
+    ],
+    "zone": "aspect qualitatif ; IAUa : façades aveugles interdites sur limite de voie, ouverture(s) sur 2 m de haut depuis le plancher du rez-de-chaussée (p.92)"
+  },
+  "toiture": {
+    "types": "aucun type imposé",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "materiaux": "choix fondé sur une bonne intégration au milieu environnant",
+    "toiture_terrasse": "dispositif de protection masquant le matériau d'étanchéité obligatoire",
+    "bati_protege": "mêmes matériaux que la construction initiale recommandés (recommandation, pas obligation)",
+    "solaire": "dispositifs d'énergie renouvelable intégrés à la conception et discrets (p.21)",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "facades": {
+    "regle": "toutes les façades, pignons, gaines et conduits traités avec le même soin. Façade sur voie de plus de 15 m : éléments de composition ou de volumétrie pour rompre la linéarité",
+    "rdc_actifs": "rez-de-chaussée commerce, bureaux, hôtel, artisanat : préserver formes et proportions des éléments structurels",
+    "acces_vehicules": "conçus pour limiter leur impact sur la façade, fermeture en harmonie",
+    "materiaux_couleurs": "aucune palette ni liste de matériaux imposée",
+    "pages": [
+      19
+    ]
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Aucune règle de forme, de proportion ou de menuiserie dans les dispositions communes",
+    "pages": [
+      19
+    ]
+  },
+  "annexes": {
+    "definition": "pas de définition d'annexe dans le lexique. Les dépendances et piscines comptent dans l'emprise au sol (p.8)",
+    "aspect": "locaux annexes et ouvrages techniques traités avec le même soin que la construction principale et en harmonie (p.21)",
+    "piscines": "bassin à 2 m minimum des voies, emprises publiques et limites séparatives (p.16, 17) ; incluse dans l'emprise au sol (p.8). Aucune autre règle propre (hauteur, local technique)",
+    "garages": "R1 non applicable aux garages (p.16)",
+    "pages": [
+      8,
+      16,
+      17,
+      21
+    ],
+    "sur_limite": "IAUa et IAUb : annexe sur limite si 3 m de haut au plus (4 m en pignon), 10 m par limite (p.90)"
+  },
+  "clotures": {
+    "hauteur_voie_max_m": 1.7,
+    "mur_plein_max_m": 1.0,
+    "hauteur_limites_max_m": 2,
+    "types_voie": "mur plein de 1,00 m au plus surmonté ou non d'un dispositif à claire-voie laissant passer le regard, ou haie vive rustique doublée ou non d'un grillage à l'arrière non visible depuis la voie ; total 1,70 m au plus mesuré depuis la voie",
+    "denivele": "hauteur mesurée depuis le terrain naturel le plus haut. Dénivelé de plus de 90 cm : clôture limitée à 1,10 m et à claire-voie. Dénivelé de moins de 90 cm : soutènement compris, 1,70 m sur voie et 2 m sur limites",
+    "materiaux": "en harmonie avec la construction principale ; aucun matériau destiné à être recouvert laissé à nu",
+    "ebc": "dans les espaces boisés classés : piquets et grillage à moutons, de préférence doublés d'une haie",
+    "elargissement_voirie": "reconstruction à l'identique possible sur le nouvel alignement",
+    "equipements_publics": "règles non applicables en cas d'impératif de fonctionnement ou de sécurité",
+    "portails": "coffrets de distribution à intégrer dans les clôtures ou piliers de portail (p.16) ; pas d'autre règle sur les portails",
+    "pages": [
+      16,
+      20
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": {
+      "IAUa": 50,
+      "IAUb": 40,
+      "IAUe_Melville_Lynch": 15,
+      "IAUe_Labordotte": 30
+    },
+    "texte": "IAUa : 50 % de pleine terre au moins, plantée (Surfaces de pleine terre plantées d'arbres ou d'arbustes ; à partir de 100 m² de pleine terre, 1 arbre de haute tige par tranche de 100 m² (toute tranche commencée compte) ; essences des boisements de proximité ou du terrain). IAUb : 40 %. IAUe : 15 % à l'échelle du secteur de Melville Lynch (aucune règle à la parcelle), 30 % à l'échelle du secteur de Labordotte. Plan de masse n°18 : obligations du plan",
+    "pages": [
+      93,
+      23
+    ],
+    "dispositions_communes": {
+      "pleine_terre_definition": "aucun aménagement autre que jardin ni construction, ni au-dessus ni au-dessous du terrain naturel sur 10 m de profondeur ; réseaux admis. Non applicable aux terrains couverts par un plan de masse (p.11)",
+      "bande_paysagere": "bande végétale de 3 m minimum plantée sur au moins la moitié du linéaire de façade du terrain si toute la construction est en retrait",
+      "stationnement": "1 arbre par tranche de 4 places extérieures (bosquet possible)",
+      "arbres": "arbres de haute tige existants maintenus ou remplacés",
+      "ebc": "constructions à 3 m minimum d'un espace boisé classé",
+      "terrain_impermeabilise": "pas plus de pleine terre exigée que l'existant sur un terrain déjà imperméabilisé, sauf démolition préalable de la dalle",
+      "division": "règle appliquée à chaque lot (sauf IAUe)",
+      "interet_paysager": "secteurs d'intérêt paysager de 5 m depuis la voie (plan 4A-1, Pignada) : masse végétale à conserver ou créer, seuls les accès y sont admis",
+      "zonage_pluvial": "le zonage pluvial de l'agglomération (annexe 5L) fixe aussi des taux minimum de pleine terre, des volumes de stockage, une surélévation des constructions et des reculs (p.16) : non lu",
+      "pages": [
+        11,
+        16,
+        23,
+        24
+      ]
+    }
+  },
+  "stationnement": {
+    "habitation": "1 place pour 50 m² de surface de plancher (arrondi à l'entier supérieur) ; pour un logement de plus de 100 m², 2 places au plus exigées",
+    "visiteurs": "1 place visiteur par tranche de 200 m² de surface de plancher, seulement pour les opérations de plus de 200 m²",
+    "minoration_4E": "dans les secteurs du plan 4E (desserte en transports en commun) : 1 place pour 60 m² et pas de places visiteurs",
+    "dimensions": "place 2,50 m x 5 m minimum ; place longitudinale 2 m x 5,50 m ; aire de retournement pour sortir face à la voie",
+    "enterrement": "opérations de plus de 10 logements collectifs ou de 800 m² de surface de plancher d'habitation (hors logement aidé) : 50 % des places au moins enterrées, semi-enterrées ou en superstructure",
+    "bureaux_commerce": "2 places pour les premiers 50 m², puis 1 place par 40 m² supplémentaires",
+    "artisanat_industrie_entrepot": "1 place pour 100 m²",
+    "hotel": "1 place pour 60 m²",
+    "residence_services": "1 place pour 100 m² et 1 place visiteur par tranche de 200 m²",
+    "services_publics": "1 place pour 60 m², modulable",
+    "velos": "au-delà de 300 m² de surface de plancher (habitation, hôtel, commerce, bureaux, services publics) : local commun, 2 m² par logement ou 2 m² par tranche de 50 m²",
+    "division": "règle appliquée à chaque lot",
+    "pages": [
+      21,
+      22,
+      23
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau public obligatoire, réseau séparatif",
+    "eaux_pluviales": "respect du zonage pluvial de l'agglomération (annexe 5L) : pleine terre minimale, stockage compensatoire, surélévation, reculs",
+    "electricite_telecom": "réseaux enterrés sur le terrain de toute construction nouvelle ; coffrets intégrés à la construction, aux clôtures ou aux piliers de portail",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "vigilance": [
+    "IAUa et IAUb : maison individuelle et extension possibles, mais seulement dans le cadre d'une opération d'ensemble ou au fur et à mesure des équipements internes prévus par les OAP (p.87). OAP non lues",
+    "IAUe : maison neuve impossible (habitation interdite sauf logement intégré) ; extension d'une habitation existante non prévue (p.88)",
+    "IAUb : l'article 1 ne liste aucune interdiction pour ce secteur ; le texte dit seulement qu'il « reprend essentiellement » UC4. Rien n'interdit donc expressément industrie ou entrepôt en IAUb, à confirmer (p.87, 88)",
+    "IAUe : emprise et hauteur non plafonnées ; pleine terre appréciée à l'échelle du secteur, non de la parcelle (p.23, 93)",
+    "Plan de masse n°18 (Latchague) : règles du plan (non lu). Ce n°18 est aussi cité en zone UC article 3",
+    "Nom de zone écrit « IAU » (chiffre romain) dans le règlement ; le zonage GPU peut employer « 1AU » ou les libellés de secteur (IAUa, IAUb, IAUe)",
+    "Bande inconstructible de 6 m de part et d'autre du pied de berge de tout cours d'eau ou écoulement à ciel ouvert, public ou privé (DC 1, p.13)",
+    "Secteurs à risques naturels repérés au règlement graphique : seuls ouvrages publics et extensions d'habitations existantes de 5 % au plus de la surface de plancher existante (DC 2, p.14-15). Vérifier le plan de zonage",
+    "Servitudes de mixité sociale (pièce 3.2) et secteurs de diversité sociale (plan 4F) : programme de logements imposé (p.14)",
+    "Bâti protégé type 1 et 2 et éléments naturels protégés (inventaire 3.3) : contraintes sur les travaux et sur les hauteurs voisines (p.14, 18)",
+    "Zonage pluvial de l'agglomération (annexe 5L) non lu : il fixe ses propres taux de pleine terre et règles de recul, qui se cumulent avec ceux de la zone (p.16)",
+    "Emplacements réservés, espaces boisés classés (recul de 3 m), secteurs d'intérêt paysager (plan 4A-1) : voir le règlement graphique (p.12, 23)",
+    "Commune littorale (loi Littoral, espaces proches du rivage). L'API terrain signale aussi des obligations légales de débroussaillement, un périmètre de sursis à statuer Ouest boulevard du BAB, une zone à risque plomb, séisme et argiles modérés : à vérifier à la parcelle"
+  ]
+}

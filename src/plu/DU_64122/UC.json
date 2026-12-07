@@ -1,0 +1,246 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF (152 pages). Lu : sommaire (p.2-3), dispositions générales (p.4-15), zone UC (p.51-63). Non lu : p.13 (schéma des hauteurs, image), règlement graphique (lignes d'implantation, liserés, parcs protégés, limites UC* et UCc, plan de masse et îlots de la ZAC Kléber), cahier d'orientations de la ZAC, règlement du SPR. Texte extrait correct.",
+  "document": {
+    "nom": "PLU de Biarritz, règlement écrit",
+    "partition": "DU_64122",
+    "gpu_doc_id": "6345e561e148d0d60d85340d4b826649",
+    "idurba": "64122_PLU_20250927",
+    "fichier": "64122_reglement_20250927.pdf",
+    "approbation": "2025-09-27",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (modification simplifiée n°3 du 27/09/2025, publiée le 08/10/2025, en vigueur). PLU révisé le 22/12/2003 ; l'en-tête des pages indique encore « Modification n°13 appr. le 23/03/2024 »",
+    "communes": [
+      "Biarritz"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Biarritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu urbain diversifié et aéré, construction en ordre discontinu d'habitations (individuelles et petits collectifs), commerces et bureaux (St Martin, Ranquine, avenue de Tamames, La Négresse, rue de la Marne, avenue de Gramont, Domaine de Migron). Secteur UC* : hauteur réduite (transition UDa, UC, UH). Secteur UCc : ZAC Kléber, plan de masse",
+    "page": 51
+  },
+  "interdits": {
+    "texte": "Installations classées soumises à autorisation, stationnement isolé de caravanes, camping et caravanage, carrières, HLL et PRL, résidences mobiles de loisirs. Parcs et espaces verts protégés (petits ronds) : constructions interdites sauf article 2",
+    "page": 51
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "Installations classées soumises à déclaration si compatibles avec le voisinage et le caractère de la zone",
+      "page": 52
+    },
+    "solaire": {
+      "texte": "Panneaux solaires autorisables sous réserve de l'article 11",
+      "page": 52
+    },
+    "agricole": {
+      "texte": "En UC, constructions agricoles autorisées si compatibles avec le voisinage des habitations",
+      "page": 52
+    },
+    "mixite_sociale": {
+      "texte": "Sauf UCc : 4 à 12 logements ou 400 à 800 m² : 40 % minimum (30 % locatif social et 10 % BRS) ; 13 à 50 logements ou 801 à 3500 m² : 50 % minimum (40 % PLUS ou PLAI, 10 % maximum PLS ou BRS) ; plus de 50 logements ou plus de 3500 m² : 70 % minimum (50 % PLUS ou PLAI, 20 % maximum PLS ou BRS)",
+      "page": 52
+    },
+    "changement_destination_logements": {
+      "texte": "Changement de destination créant plus de 6 logements collectifs : 40 % de logements locatifs sociaux (au moins 30 % PLAI ou PLUS, au plus 10 % PLS), sauf projet d'aménagement délibéré",
+      "pages": [
+        52,
+        53
+      ]
+    },
+    "linéaires_commerciaux": {
+      "texte": "Changement de destination en logement des rez-de-chaussée commerciaux le long des linéaires (boulevards de Cascais et d'Augusta, avenue Kennedy, allée du Moura, carrefour de la Négresse) interdit",
+      "page": 53
+    },
+    "parcs_proteges": {
+      "texte": "Seulement : aménagements légers non bâtis, extension mesurée de 25 m² d'emprise au plus dont 20 m² de surface de plancher, abris de jardin ou de piscine de 9 m² au plus, garages et locaux techniques de 3,50 m de haut et 25 m² au plus, piscines non couvertes et aires de sport sans emprise, stationnement sous boisé (1 arbre pour 80 m²), structures temporaires, ouvrages publics, gestion des eaux pluviales",
+      "page": 53
+    },
+    "UCc": {
+      "texte": "Constructions nouvelles soumises au plan de masse annexé (emprises et hauteurs maximales), après démolition du bâti existant",
+      "page": 53
+    }
+  },
+  "acces": {
+    "regle": "Terrain enclavé inconstructible sans servitude de passage. Accès adaptés à la défense incendie et à la sécurité. Impasses avec retournement si parti d'aménagement délibéré. UCc : desserte par la voirie du plan de masse",
+    "dispositions_generales": "plusieurs voies : accès normalement sur la moins fréquentée",
+    "pages": [
+      12,
+      53
+    ]
+  },
+  "superficie_minimale": {
+    "regle": "Sans objet",
+    "page": 54
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "UC et UC* : 70 % de l'unité foncière. Bâtiment existant au-delà de 70 % : reconstruction possible sur l'emprise initiale. UCc : emprise limitée aux polygones du plan de masse (hors installations sportives de plein air, ouvrages souterrains émergeant de 0,60 m au plus, édicules des parkings souterrains)",
+    "definition_dispositions_generales": "projection verticale de la surface hors œuvre, débords jusqu'à 0,80 m exclus ; piscines non couvertes et tennis non compris",
+    "pages": [
+      8,
+      9,
+      56
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "UC : 4 niveaux, R+3+combles, 12 m à l'égout ou à l'acrotère et 18 m au faîtage. Sans combles sous toiture en pente : R+3",
+    "faitage_max_m": 18,
+    "secteur_UC*": "R+2+comble, 8,50 m à l'égout et 14,00 m au faîtage ; sans combles : R+2",
+    "secteur_UCc": "hauteur par îlot du plan de masse, en mètres au-dessus d'une cote RGF de rez-de-chaussée, mesurée au point le plus haut de la dalle de couverture (tableau p.57, par exemple îlot 10 : 13,00 m, cote 45,50 ; îlot 9 : jusqu'à 23,00 m sur 60 % de l'emprise)",
+    "mesure": "depuis le sol naturel de la parcelle (dispositions générales B-7 b : moyenne entre point haut et point bas en limite d'emprise du bâti projeté, sol avant travaux), jusqu'au sommet, ouvrages techniques, cheminées et superstructures exclus. UCc : référence à la voirie ou au trottoir si adaptation PMR",
+    "niveau": "volume dont une partie dépasse 1,80 m de hauteur",
+    "majoration_logement_social": "jusqu'à 35 % en UC et UC* dans les secteurs délimités au plan, si bonne insertion ; en espaces proches du rivage seulement si extension limitée de l'urbanisation",
+    "extension": "extension d'un bâtiment plus haut : hauteur de l'existant comme plafond",
+    "hors_hauteur": "locaux techniques, éléments décoratifs, acrotères et garde-corps, conduits, installations d'énergie renouvelable, recueil des eaux pluviales, épaisseur de toiture végétalisée",
+    "SPR": "en cas de divergence avec le SPR, la servitude la plus récente s'applique",
+    "pages": [
+      10,
+      56,
+      57,
+      58
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sans ligne d'implantation au plan : 5 m de l'alignement si la plateforme de la voie fait au moins 10 m ; 10 m de l'axe des autres voies ; 25 m de l'axe de la RD 810 et du boulevard du BAB pour les activités, 35 m pour les habitations ; 4 m le long des cours d'eau. Le plan peut porter une ligne de recul minimal (tireté bleu) ou une marge de 0 à 4,00 m",
+    "min_m": 5,
+    "UCc": "dans les polygones du plan de ZAC",
+    "stockage": "stockages, dépôts et expositions extérieures à plus de 10,00 m de l'alignement",
+    "piscines": "piscines, spas et jacuzzis exclus de la règle",
+    "exceptions": "Implantation différente « acceptée ou imposée » : architecture, arbres, marge existante, sécurité en angle, extension de l'existant, intérêt général et réseaux",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "a_verifier": "la règle des 5 m ne vise que les voies d'au moins 10 m de plateforme ; pour les voies plus étroites, le recul se mesure depuis l'axe (10 m)",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins. En outre (sauf UCc) : D ≥ h - 3 m, h étant la différence d'altitude entre le point de la construction et le point le plus proche de la limite",
+    "min_m": 3,
+    "pignon": "dépassement de 1 m au plus de la hauteur admis pour les pignons en limite",
+    "saillies": "débords de toit, contreforts, murets non clos admis dans la bande de 3 m",
+    "exceptions": "implantation différente « peut être acceptée » pour les réseaux et en adossement à une façade aveugle existante (insertion et harmonie)",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "UCc": "polygones du plan de ZAC",
+    "piscines": "piscines, spas et jacuzzis exclus",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Quart de la somme des hauteurs, minimum 2 m. Piscines, spas, jacuzzis exclus",
+    "min_m": 2,
+    "page": 56
+  },
+  "aspect_general": {
+    "texte": "Refus possible si atteinte au caractère des lieux et aux perspectives monumentales. Architecture contemporaine et durable acceptée si bonne insertion. Démolition des constructions à liseré refusable. Lotissement refusable pour atteinte au site. Constructions récentes homogènes : composition des façades respectée",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "toiture": {
+    "pente_min_pct": 30,
+    "pente_max_pct": 40,
+    "regle": "Couvertures obliques entre 30 % et 40 % ; autre disposition admise pour création contemporaine si insertion",
+    "interdits": "bac acier et assimilés en toiture et bardage, sauf support photovoltaïque et bâtiments commerciaux, industriels ou entrepôts",
+    "UCc": "toiture-terrasse ; toits obliques admis en composition contemporaine",
+    "parkings_souterrains": "couverture sous espaces verts apte à recevoir 0,80 m de terre végétale",
+    "lucarnes": "plus hautes que larges, dans l'axe d'une fenêtre inférieure, couverture identique au toit ; chien-couché, chien assis, guitare, joues galbées, trapèze interdits",
+    "solaire": "au sol, en toiture ou en terrasse ; en pente : même pente, saillie de 10 cm au plus, en partie haute près du faîtage ; en terrasse : 0,50 m au plus au-dessus de l'acrotère ; interdit sur les pans de toiture des immeubles de 1re catégorie ZPPAUP ; limité au tiers du pan en 2e catégorie",
+    "equipements": "paraboles, climatiseurs, extracteurs interdits en façade, balcon, appui de fenêtre ; citernes invisibles de la voie",
+    "pages": [
+      58,
+      59,
+      61
+    ]
+  },
+  "facades": {
+    "regle": "Pas de règle de matériaux ou de couleurs chiffrée. Constructions récentes homogènes : composition conservée, occultation des balcons et loggias interdite si elle altère la façade ; vitrage des garde-corps interdit s'il s'oppose à la composition",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "ouvertures": {
+    "volets_roulants": "admis avec coffre à l'intérieur du bâti",
+    "menuiseries": "cohérence d'ensemble pour les immeubles homogènes",
+    "page": 58
+  },
+  "annexes": {
+    "regle": "Pas de règle propre aux annexes hors parcs protégés",
+    "parcs_proteges": "abris de jardin ou de piscine de 9 m² au plus ; garages et locaux techniques de 3,50 m et 25 m² au plus",
+    "page": 53
+  },
+  "piscines": {
+    "regle": "Piscines, spas et jacuzzis exclus des articles 6, 7 et 8 ; piscines non couvertes hors emprise au sol (dispositions générales)",
+    "pages": [
+      9,
+      54,
+      55,
+      56
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.5,
+    "limites_separatives": "2,00 m au plus",
+    "sur_rue": "1,50 m au plus : murs pleins, haies éventuellement doublant grille ou grillage, murs bahuts surmontés de grille ou claire-voie ; mur bahut de 1,00 m au plus dans les rues et lotissements à murs bahuts, imposable",
+    "interdits": "grillage non doublé d'une haie, panneaux béton, plastique ou clins de bois ; occultation des clôtures ajourées existantes",
+    "depassement": "hauteur supérieure acceptable pour raisons techniques ou esthétiques (soutènement, continuité)",
+    "UCc": "principes du cahier d'orientations de la ZAC",
+    "declaration": "soumises à déclaration préalable",
+    "page": 60
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pas de pourcentage d'espace vert. Surfaces libres plantées d'un arbre de haute tige pour 80 m² (sauf UCc). Stationnement : 1 arbre de haute tige pour 4 places (sauf UCc). Toitures de garages en terrasse paysagées. Essences locales. Plantations intéressantes à conserver. Alignements d'arbres conservés. Terrains cultivés du plan conservés. Nouvel accès à travers un parc protégé refusable s'il existe déjà un accès",
+    "cbs": "défini aux dispositions générales (p.15), sans valeur fixée pour UC",
+    "pages": [
+      15,
+      63
+    ]
+  },
+  "stationnement": {
+    "logement_collectif": "1 place pour 60 m² de surface de plancher, minimum 1 par logement, plus 1 m² de local deux-roues par logement",
+    "maison_individuelle": "2 places par logement sur la parcelle",
+    "logement_social": "1 place par logement aidé",
+    "hotels": "1 place par chambre, minimum 1 pour 60 m²",
+    "commerces_bureaux_services": "1 place pour 30 m², minimum 2 par activité",
+    "entrepots_artisanat": "1 place pour 100 m²",
+    "existant": "changement d'affectation, extension : places pour les seuls besoins nouveaux",
+    "UCc": "locatif social 1 place, accession en bande 2 places, accession collectif 1 place, logements privés 1,4 place par logement, étudiants 1 place pour 2 logements, commerces et bureaux 1 pour 30 m² (minimum 2), équipements publics lots A et B : aucune",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire, séparatif en attente",
+    "eaux_pluviales": "zonage pluvial de l'Agglomération",
+    "reseaux_cables": "enterrés ou dissimulés",
+    "UCc": "raccordements selon les études de la ZAC Kléber",
+    "page": 54
+  },
+  "cos": {
+    "regle": "Sans objet",
+    "page": 63
+  },
+  "vigilance": [
+    "Une maison ou une extension d'habitation est possible en UC (habitat individuel et petits collectifs en ordre discontinu), avec 70 % d'emprise maximale et 2 places par logement individuel (p.51, 56, 62)",
+    "Recul de 35 m de l'axe de la RD 810 et du boulevard du BAB pour les habitations (p.55)",
+    "Lignes de recul au plan (tireté bleu), parcs protégés, terrains cultivés, alignements d'arbres, limites UC* et UCc : au règlement graphique, non lu",
+    "UCc (ZAC Kléber) : plan de masse et cahier d'orientations de ZAC non lus ; tableau des hauteurs par îlot mal aligné dans le texte extrait, à vérifier sur le PDF (p.57)",
+    "Exceptions d'implantation « acceptées ou imposées » : faculté du service instructeur (p.55, 56)",
+    "SPR (ZPPAUP/AVAP) possible selon le quartier : avis ABF, hauteur la plus récente en cas de conflit (p.57)",
+    "Mixité sociale dès 4 logements ou 400 m² (sauf UCc) (p.52)",
+    "Constructions agricoles autorisées en UC, à l'inverse des autres zones U (p.52)",
+    "Page 13 (schéma des hauteurs) non lisible en texte"
+  ]
+}

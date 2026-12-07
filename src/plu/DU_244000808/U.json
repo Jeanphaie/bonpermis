@@ -1,0 +1,340 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (le sommaire p.2 est décalé : il annonce les zones urbaines p.18, AU p.42 et le glossaire p.66 alors qu'ils sont en réalité p.19, p.46 et p.72). Lu : p.1 à 76 (sommaire, mode d'emploi, dispositions générales p.11-18, zone U p.19-45, page AU p.46, zones A et N survolées, glossaire p.72-76). Non lu : annexes p.77-83 (pages image sans texte : schémas, liste des essences régionales, règlement de voirie en lotissement probable), p.84 et suivantes (liste des changements de destination en A et N, hors sujet). PARTICULARITÉ MAJEURE : le PLUi n'a qu'une zone U unique ; les règles chiffrées (emprise, hauteur, implantations, fonctions urbaines, niveau de qualité architecturale) sont spatialisées sur des plans thématiques. Les valeurs de ces plans ne sont pas dans le texte : elles sont relevées à part dans la clé reglement_graphique_gpu à partir des prescriptions publiées sur le Géoportail de l'urbanisme, à vérifier parcelle par parcelle.",
+  "document": {
+    "nom": "PLUi de Mont de Marsan Agglomération, Livre 3 Règlement (modification n°1)",
+    "partition": "DU_244000808",
+    "gpu_doc_id": "1386344f13361e29faad9757796d2894",
+    "idurba": "244000808_PLUi_20260108",
+    "fichier": "244000808_reglement_20260108.pdf",
+    "approbation": "2026-01-08",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 21/01/2026, statut en vigueur). La page de garde indique « Modification n°1 » sans date lisible. L'API terrain donne une date de validité de zone au 12/12/2019 (approbation initiale du PLUi probable)",
+    "communes": [
+      "Benquet",
+      "Bostens",
+      "Bougue",
+      "Bretagne-de-Marsan",
+      "Campagne",
+      "Campet-et-Lamolère",
+      "Gaillères",
+      "Geloux",
+      "Laglorieuse",
+      "Lucbardez-et-Bargues",
+      "Mazerolles",
+      "Mont-de-Marsan",
+      "Pouydesseaux",
+      "Saint-Avit",
+      "Saint-Martin-d'Oney",
+      "Saint-Perdon",
+      "Saint-Pierre-du-Mont",
+      "Uchacq-et-Parentis"
+    ]
+  },
+  "zone": "U",
+  "commune": "Mont-de-Marsan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine unique couvrant l'ensemble du territoire urbanisé : constructions nouvelles, changements de destination et densification des parcelles bâties. La zone est découpée en secteurs par des plans thématiques : plan des fonctions urbaines (art. 1.1 à 1.3), plan d'implantation du bâti (art. 2.1), plan des coefficients d'emprise au sol, plan des hauteurs, plan de la qualité architecturale (art. 2.2)",
+    "secteurs_fonctions_urbaines": "Centre-ville (et hyper-centre cité à l'art. 2.4), Cœurs de quartier politique de la ville, Requalification urbaine, Bourgs et hameaux, Quartiers résidentiels, Activités économiques non commerciales, Activités commerciales, Parc technologique, Équipements, Équipements militaires",
+    "niveaux_qualite_architecturale": "1A centre-ville de Mont-de-Marsan et Saint-Pierre-du-Mont, 1B centre-bourg des communes rurales, 2A reste de Mont-de-Marsan et Saint-Pierre-du-Mont, 2B communes rurales hors centre-bourg, 3 développement économique",
+    "principe": "Tout ce qui n'est pas interdit ou soumis à conditions est autorisé par défaut",
+    "pages": [
+      8,
+      9,
+      19,
+      20
+    ]
+  },
+  "interdits": {
+    "tous_secteurs": "Défrichement des parcelles forestières aidées au titre du plan chablis (tempête Klaus) ; camping et caravaning hors zones touristiques et aires d'accueil des gens du voyage",
+    "risque_inondation_hors_centre_ville": "Toute construction ou changement de destination créant un nouveau logement ; sous-sols enterrés ou semi-enterrés ; démolitions-reconstructions causées par l'inondation. Mise hors d'eau de l'existant admise sans logement supplémentaire ; reconstructions, extensions, annexes conditionnées à R.111-2",
+    "centre_ville": "exploitations forestières, bâtiments agricoles nuisants, industries",
+    "coeurs_quartier_politique_ville_et_requalification_urbaine": "exploitations forestières, bâtiments agricoles, industries, cinémas",
+    "bourgs_et_hameaux": "cinémas, centres de congrès et d'exposition, exploitations forestières, bâtiments agricoles nuisants, industries, artisanat nuisant",
+    "quartiers_residentiels": "artisanat nuisant, commerce de détail et commerce de gros, cinémas, extension d'exploitations agricoles apportant des nuisances supplémentaires, exploitations forestières, bâtiments agricoles nuisants, industries",
+    "activites_economiques_non_commerciales": "logement, hébergement (sauf art. 1.2), cinémas, exploitations forestières, bâtiments agricoles nuisants, commerce de détail",
+    "activites_commerciales": "logement, hébergement (sauf art. 1.2), artisanat nuisant, cinémas, exploitations forestières, bâtiments agricoles",
+    "parc_technologique": "logement, cinémas, exploitations forestières, bâtiments agricoles",
+    "equipements": "logement (sauf art. 1.2), cinémas, artisanat, industrie, exploitations forestières, bâtiments agricoles",
+    "equipements_militaires": "non réglementé",
+    "plan_exposition_bruit": "habitations interdites sauf : liées à l'activité aéronautique ; en zones B et C logements de fonction des activités admises ; en zone C constructions individuelles non groupées en secteur urbanisé et desservi, à faible accroissement de population exposée. Rénovation, extension mesurée, reconstruction admises sans accroissement de la capacité d'accueil",
+    "pages": [
+      20,
+      21,
+      22
+    ]
+  },
+  "autorises_sous_conditions": {
+    "inondation_centre_ville": {
+      "texte": "Constructions nouvelles, changements de destination, extensions, démolitions-reconstructions (sauf après inondation) si le plancher des logements, locaux de travail et lieux recevant du public est au-dessus de la cote NGF 37. Sous cette cote : seulement stationnements ouverts et stockages, sans nouveau sous-sol. Travaux d'entretien (façades, toitures) admis",
+      "page": 23
+    },
+    "tous_secteurs": {
+      "texte": "Équipements publics ou d'intérêt collectif ; en secteurs à risques, prescriptions des PPR (ou refus possible en l'absence de PPR si risque connu) ; avis de l'Architecte des Bâtiments de France dans les périmètres des monuments historiques ; travaux sur éléments L.151-19 soumis aux règles de ces éléments ; affouillements et exhaussements seulement liés aux constructions autorisées",
+      "page": 24
+    },
+    "artisanat": {
+      "texte": "Admis sans nuisances en centre-ville, cœurs de quartier politique de la ville, requalification urbaine et quartiers résidentiels",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    "commerce_requalification_urbaine": {
+      "texte": "Commerce admis seulement en démolition-reconstruction, sans surface de vente supplémentaire ; transfert de surface de plancher commerciale possible vers une autre zone de requalification ou une zone où le commerce est autorisé",
+      "page": 24
+    },
+    "extension_exploitations_agricoles": {
+      "texte": "Admise en bourgs et hameaux et en quartiers résidentiels si pas de nuisances supplémentaires",
+      "page": 25
+    },
+    "hebergement_activites": {
+      "texte": "En secteurs d'activités commerciales et non commerciales : hébergement lié au gardiennage et à l'hôtellerie ; commerce de gros en activités non commerciales",
+      "page": 25
+    },
+    "equipements_militaires_parc_technologique": {
+      "texte": "Non réglementé",
+      "page": 25
+    },
+    "nuisances": {
+      "texte": "Isolation acoustique obligatoire dans les zones A, B et C du plan d'exposition au bruit de la base aérienne et le long des voies classées bruyantes (arrêté préfectoral de juin 2015)",
+      "pages": [
+        24,
+        25
+      ]
+    }
+  },
+  "mixite_sociale": {
+    "secteurs_L151_15": "nombre minimum de logements sociaux fixé sur le plan",
+    "pole_urbain_Mont_de_Marsan_Saint_Pierre_du_Mont": "hors quartiers politique de la ville (Le Peyrouat, Lamoustey) : au-delà de 15 logements ou 1200 m² de surface de plancher de logement, 25 % au moins de logement social (réhabilitations et changements de destination non concernés) ; au-delà de 60 logements ou 5000 m², 25 % au moins de la surface de plancher en logement libre. Quartier Bosquet : logement libre uniquement",
+    "page": 26
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage aménagé sur fonds voisin ; terrain enclavé inconstructible sans servitude de passage suffisante. Accès adaptés, de moindre gêne, au maximum regroupés. Accès sur une voie gênante ou dangereuse pouvant être interdit",
+    "voirie": "voies adaptées aux secours et aux ordures ménagères ; impasse de plus de 60 m avec demi-tour. Glossaire : création d'impasse déconseillée, admise en cas d'impossibilité technique démontrée, accès limités à trois contigus, rayon de braquage de 8 m minimum préféré",
+    "operations_ensemble": "piste périphérique de secours d'au moins 6 m de large, reliée à la voie publique, sans cul-de-sac, accès au massif tous les 500 m",
+    "reglement_voirie_lotissement": "annexé au règlement (non lu, pages image)",
+    "pages": [
+      44,
+      74
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Fixée par le plan des coefficients d'emprise au sol, pas dans le texte",
+    "definition": "projection verticale du volume (hors sous-sol) ; ornements, modénatures, marquises et débords de toit non soutenus par des poteaux exclus. Piscines de plus de 60 cm au-dessus du terrain naturel comptées",
+    "majoration_logement_social": "majoration du volume constructible (gabarit, hauteur, emprise) de 50 % au plus, « fixée pour chaque secteur », plafonnée au ratio logements sociaux / logements totaux",
+    "pages": [
+      8,
+      32,
+      75
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Hauteur maximale de façade fixée par le plan des hauteurs, pas dans le texte",
+    "mesure": "du terrain naturel à l'égout de toiture ou à l'acrotère. Faîtage encadré par la hauteur à l'égout combinée aux pentes de toit de l'art. 2.2. Pente : mesure à la partie médiane de la façade dans le sens de la pente. Glossaire : mesure au droit du trottoir pour les constructions à l'alignement, sinon depuis le sol naturel avant travaux ou le nouveau sol autorisé par un permis d'aménager ou une DP",
+    "en_limite_secteurs_R1_R2": "4,5 m maximum à l'égout du toit en tout point sur la limite séparative, sur une profondeur de 3 m",
+    "non_comptes": "ouvrages d'énergie renouvelable ou anti îlot de chaleur ; souches, ventilations, locaux d'ascenseur jusqu'à 1,5 m (2,5 m pour locaux d'ascenseur en cas de nécessité technique absolue) ; pas de règle pour les équipements collectifs",
+    "existant_plus_haut": "extensions et réhabilitations peuvent atteindre la hauteur de façade de l'existant sans la dépasser",
+    "bonus_energie": "dépassement de 1,5 m au plus si réseau de chaleur à 50 % renouvelable, ou production renouvelable couvrant 50 % de la consommation, ou consommation inférieure de 20 % à la réglementation thermique",
+    "pages": [
+      30,
+      31,
+      32,
+      73
+    ]
+  },
+  "recul_voie": {
+    "regle": "Fixé par le « Plan des alignements » : aucune construction ne peut dépasser la distance de retrait indiquée, mesurée au nu du mur ou des poteaux. Règle appliquée à chaque voie si plusieurs voies",
+    "min_m": null,
+    "hors_regle_generale": "équipements publics ; extensions et surélévations ; constructions de second rang et parcelles en drapeau ; constructions le long d'un espace vert, cheminement, voie verte, piste cyclable, cours d'eau, voie ferrée",
+    "constructions_60cm": "construction de 60 cm de haut au plus non soumise aux règles d'implantation",
+    "grands_axes": "RD 834, 932E, 824 et 934 (rocade) et routes à grande circulation, hors parties urbanisées : 75 ou 100 m de l'axe selon le document graphique (exceptions L.111-6 et L.111-7)",
+    "routes_departementales_hors_agglomeration": "50 m de l'axe (catégorie 1), 35 m (catégorie 2), 25 m (catégorie 3), 15 m (catégorie 4)",
+    "exceptions": "Autres implantations « exceptionnellement autorisées ou imposées » sur justification : harmonie avec l'ordonnancement voisin, extension en continuité d'un bâtiment implanté autrement, équipements techniques (ascenseur, escaliers, réseaux, énergies renouvelables), patrimoine L.151-19, terrain atypique (triangle, cœur d'îlot, fort dénivelé), opération d'ensemble, arbres protégés (retrait de 3 à 5 m au tronc selon essence), continuité végétale, isolation par l'extérieur avec débord sur l'espace public",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      28,
+      29,
+      30
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Fixée par le plan des implantations par rapport aux limites séparatives (latérales et fond), retrait mesuré au nu du mur et des poteaux",
+    "retrait": "en cas de retrait, distance au moins égale à la moitié de la hauteur (H/2), dans tous les secteurs",
+    "min_m": null,
+    "en_limite_secteurs_R1_R2": "4,5 m maximum à l'égout du toit sur une profondeur de 3 m",
+    "constructions_60cm": "non soumises aux règles d'implantation",
+    "espaces_non_clos_non_couverts": "cités parmi les cas dérogatoires",
+    "exceptions": "Autres implantations « exceptionnellement autorisées ou imposées » : équipement d'intérêt général, équipements techniques, patrimoine L.151-19, terrain atypique, arbres protégés (retrait d'au moins 5 m au tronc), continuité végétale, isolation par l'extérieur, extension en continuité d'un bâtiment implanté autrement",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Aucune règle de distance entre constructions sur une même propriété trouvée dans le chapitre de la zone U",
+    "pages": [
+      27,
+      32
+    ]
+  },
+  "aspect_general": {
+    "texte": "Règles selon le niveau de qualité architecturale du plan. Niveaux 1A, 1B : respect des caractéristiques des édifices patrimoniaux ; matériaux spécifiques imposables aux abords des monuments historiques ; formes et matériaux nouveaux possibles après avis de l'ABF. Niveaux 2A, 2B : simplicité et sobriété de l'architecture traditionnelle locale. Niveau 3 (développement économique) : insertion dans le site, simplicité de volume, unité d'aspect, formes nouvelles admises",
+    "technique": "antennes, paraboles peu visibles ; extracteurs et climatiseurs non visibles depuis le domaine public ; coffrets, compteurs, boîtes aux lettres, locaux déchets et vélos intégrés au bâti ou à la clôture",
+    "rnu": "R.111-2, R.111-4, R.111-26 et R.111-27 restent applicables",
+    "pages": [
+      11,
+      33,
+      37,
+      40
+    ]
+  },
+  "toiture": {
+    "pente": "si toiture en pente : 30 à 40 % (niveaux 1A, 1B, 2A, 2B)",
+    "pente_pct_min": 30,
+    "pente_pct_max": 40,
+    "niveaux_1B_2B": "toit à pente sur au moins 50 % du volume bâti, 2 à 6 pans (8 au plus au-delà de 150 m²) ; toit terrasse intégral seulement pour activités de plus de 200 m² ou bâtiment à énergie positive",
+    "niveaux_1A_2A": "toiture terrasse non interdite par le texte (seule la pente est encadrée si toit en pente)",
+    "couverture": "tuiles rouges, orangées ou panachées ; zinc autorisé sans contrainte de pente ; aspect tuile terre cuite privilégié pour les annexes",
+    "avant_toit": "préconisé, débord horizontal de 50 cm au plus",
+    "solaire": "panneaux intégrés à la toiture, au faîtage. Neuf et annexes : un pan de toiture au plus. Existant : 30 % de la couverture au plus en niveaux 1A, 1B ; 50 % en niveaux 2A, 2B. Interdits sur les bâtiments repérés comme patrimoine remarquable",
+    "niveau_3": "pas de règle de toiture",
+    "annexes_moins_20m2": "dispensées des règles de forme de toiture",
+    "pages": [
+      34,
+      35,
+      38
+    ]
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus ; imitations (fausse pierre, fausse brique, faux pans de bois) ; en niveau 1 bardage PVC blanc ; teintes sombres et exogènes sur grande surface ; verre réfléchissant (collision aviaire)",
+    "couleurs": "bardages bois et enduits proches du blanc, beige, gris souris ; bois naturel autorisé ; enduits blanc ou beige",
+    "ferronnerie": "garde-corps et barreaudages droits, verticaux, en tableau",
+    "commerces_niveau_1": "devantures limitées au rez-de-chaussée, axées sur les baies d'étage, sans saillie sauf devantures bois ; charte des enseignes",
+    "activites": "bardage métallique sombre et bardage bois admis aux abords des monuments historiques après avis de l'ABF (niveau 1)",
+    "annexes_moins_20m2": "dispensées",
+    "pages": [
+      33,
+      34,
+      37
+    ]
+  },
+  "ouvertures": {
+    "regle": "à dominante verticale sauf portes-fenêtres ; couleurs vives proscrites ; châssis de toit plats, encastrés, axés sur les ouvertures des étages",
+    "volets_niveau_1": "volets battants bois conservés sur les bâtiments existants qui en ont",
+    "pages": [
+      35,
+      38
+    ]
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites, inférieures à la construction principale, accolée ou non, à faible distance, sans accès direct depuis la construction principale",
+    "seuil_20m2": "annexes de moins de 20 m² dispensées des règles de façades et de toitures (niveaux 1 et 2)",
+    "hauteur_max_m": null,
+    "implantation": "aucune règle propre aux annexes ; constructions de 60 cm de haut au plus libres d'implantation",
+    "piscines": "comptées dans l'emprise au sol si elles dépassent 60 cm au-dessus du terrain naturel ; piscine enterrée de 60 cm au plus non soumise aux règles d'implantation (voies et limites)",
+    "pergola": "pergola de plus de 3 mois : DP sous 20 m², permis au-delà ; soumise aux règles de recul et de hauteur",
+    "pages": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      75
+    ]
+  },
+  "clotures": {
+    "autorisation": "clôtures soumises à déclaration préalable sur tout le territoire",
+    "niveau_1A_1B": "2 m au plus en limite séparative ; 1,5 m à l'alignement (dont 1 m de partie pleine au plus en 1B), mesurés depuis le fond dominant. À l'alignement, jusqu'à 2 m seulement avec grillage non rigide (1,5 m de partie rigide au plus). Murs pleins : perméabilité de 25 % au moins au pied. Clôtures patrimoniales conservées. En 1B, matériaux et coloris identiques aux façades. Murs maçonnés enduits deux faces",
+    "niveau_2A_2B": "1,5 m au plus sur voies et emprises publiques (dont 1 m de partie pleine en 2B) ; 2 m au plus en limites séparatives ; mesure depuis le sol naturel avant travaux. Matériaux libres, maçonnerie enduite deux faces, harmonie avec les façades",
+    "niveau_3": "2 m au plus à l'alignement et en limites ; plus haut admis pour besoins de sécurité ou confidentialité",
+    "hauteur_max_m": 2,
+    "portails": "simples, en harmonie de coloris avec les façades ; en niveau 2, grilles à barreaudage droit",
+    "inondation": "clôtures ajourées, hydrauliquement transparentes",
+    "derogation": "possible en cas de problème de sécurité, bruit ou nuisances",
+    "haies": "niches écologiques de plusieurs essences ; grillage doublé de haie d'essences régionales encouragé",
+    "pages": [
+      14,
+      35,
+      36,
+      39,
+      40,
+      41
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "regle": "Espaces non imperméabilisés : non réglementé. Seulement dans les secteurs où l'emprise au sol est limitée à 50 % : 30 % au moins du terrain en espaces végétalisés non imperméables",
+    "vegetalise_min_pct_secteurs_emprise_50": 30,
+    "plantations": "plantations existantes maintenues ou remplacées ; aménagements faisant largement appel aux plantations ; essences régionales, espèces invasives proscrites",
+    "elements_proteges": "EBC, éléments L.151-19 et L.151-23 conservés ; modification soumise à DP ; arbres remarquables : recul de 5 m au houppier ; jardins L.151-23 inconstructibles",
+    "cours_eau": "constructions interdites à moins de 10 m des berges (sauf intérêt collectif)",
+    "pages": [
+      16,
+      17,
+      41,
+      42
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par tranche de 75 m² de surface de plancher, arrondi à l'entier supérieur",
+    "hebergement": "0,2 place par hébergement",
+    "autres": "artisanat 1 place / 70 m² ; commerces 1 / 150 m² ; services avec clientèle 1 / 70 m² ; restauration 1 / 50 m² ; hôtels 0,5 / chambre ; bureaux 1 / 50 m² ; équipements selon besoins",
+    "velos": "logement : 5 % de la surface de plancher au-delà de 500 m² ; commerces et services de plus de 400 m² : 3 % ; bureaux de plus de 500 m² : 2 % ; écoles 3 par classe, collèges et lycées 5 par classe",
+    "centre_ville": "aucune place exigée dans le secteur centre-ville et hyper-centre du plan des fonctions urbaines",
+    "existant": "aucune place exigée sans nouveau logement ni hausse significative de fréquentation",
+    "mutualisation": "réduction de 30 % pour les opérations de plus de 50 logements et de plus de 500 m² d'une autre destination",
+    "collectif": "plus de 20 places : 50 % au moins en sous-sol ou rez-de-chaussée",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire, dispositif anti-retour si risque de pollution",
+    "eaux_usees": "raccordement au réseau public s'il existe, sous convention avec l'exploitant ; le texte de la zone U ne prévoit pas d'assainissement autonome",
+    "eaux_pluviales": "infiltration sur la parcelle (sauf problème pédologique justifié) ; traitement pour les opérations de 1000 m² imperméabilisés ou plus ; collecte ou réutilisation obligatoire pour toute construction neuve si les espaces libres font au moins 25 % du terrain",
+    "electricite_telecom": "branchements en souterrain",
+    "chaleur": "raccordement à un réseau de chaleur imposable dans les périmètres prioritaires",
+    "page": 45
+  },
+  "risques_feu_foret": {
+    "texte": "Projets ponctuels à 12 m au moins d'une zone d'aléa fort (20 m pour l'industrie, 30 m pour certaines ICPE). Opérations d'ensemble (DP valant division comprises) : recul de 12 m et piste périphérique de 6 m",
+    "page": 27
+  },
+  "nappe": {
+    "texte": "Zones d'inondation de cave par remontée de nappe : caves et sous-sols interdits. Zones de débordement de nappe : caves et sous-sols interdits, plancher à +30 cm au moins au-dessus du terrain naturel",
+    "page": 15
+  },
+  "reglement_graphique_gpu": {
+    "source": "Prescriptions surfaciques du document publiées sur le Géoportail de l'urbanisme (WFS wfs_du:prescription_surf), relevées le 2026-12-07 dans un rectangle englobant Mont-de-Marsan (déborde sur des communes voisines). Ce ne sont pas des chiffres du règlement écrit : valeur exacte à lire à la parcelle",
+    "emprise_au_sol": "50 %, 80 % ou non réglementé selon les secteurs",
+    "hauteur": "R+1, R+2, R+4+attique, R+5+attique, 10 m, 15 m, 18 m, 22 m, non réglementé ; « reste de l'intra-rocade : R+2, possibilité de monter à la hauteur d'un bâtiment plus haut dans un rayon de 150 m » ; « boulevards élargis : R+3+attique, même faculté dans un rayon de 100 ou 150 m »",
+    "implantation": "« au moins une façade dans une bande de 0 à 5 m de la limite d'emprise » ; « façades en retrait de toutes les limites, 3 m minimum » ; non réglementé ; reculs de 75 ou 100 m sauf en zone U ou AU",
+    "exemple_mairie": "place du Général Leclerc : niveau 1a, emprise non réglementée, implantation non réglementée, hauteur R+5+attique, secteur centre-ville, abords de monuments historiques"
+  },
+  "vigilance": [
+    "Zone U unique : aucune règle chiffrée d'emprise, de hauteur ou d'implantation n'est dans le texte. Tout dépend des plans thématiques (fonctions urbaines, implantations, emprise, hauteurs, qualité architecturale) : lecture parcelle par parcelle indispensable",
+    "Plan des hauteurs exprimé en niveaux (R+1, R+2, R+5+attique) alors que le texte mesure une hauteur de façade en mètres à l'égout ou à l'acrotère : aucune conversion niveaux / mètres dans le texte",
+    "Nom des plans incohérent : « Plan des alignements » (p.28) contre « plan d'implantation du bâti » (p.8). Le plan de qualité publié sur le Géoportail nomme le niveau 3 « Équipements » alors que le texte dit « Développement économique » (p.40)",
+    "Maison individuelle et extension d'habitation : possibles dans les secteurs centre-ville, cœurs de quartier, requalification urbaine, bourgs et hameaux, quartiers résidentiels. Logement interdit en secteurs d'activités économiques, d'activités commerciales, parc technologique et équipements. Nouveau logement interdit en zone inondable hors centre-ville ; restrictions sous le plan d'exposition au bruit de la base aérienne 118",
+    "Secteur Équipements : logement interdit « sauf ceux mentionnés à l'article 1.2 » (p.22) mais l'article 1.2 dit « non réglementé » pour ce secteur (p.25) : exception vide",
+    "Exceptions d'implantation « exceptionnellement autorisées ou imposées » : faculté du service instructeur (p.29, 30)",
+    "Centre-ville inondable : planchers au-dessus de la cote NGF 37 (p.23) ; secteurs inondables à vérifier au plan et au PPRI annexé",
+    "Abords de nombreux monuments historiques à Mont-de-Marsan (remparts, donjon Lacataye, Madeleine, préfecture, etc.) : avis de l'ABF ; un permis de démolir est exigé pour toute démolition à Mont-de-Marsan (p.14)",
+    "Aléa feu de forêt : recul de 12 m d'une zone d'aléa fort et obligations de débroussaillement de 50 m (p.12, 27)",
+    "Remontée de nappe : caves et sous-sols interdits, plancher à +30 cm (p.15)",
+    "Majoration logement social « fixée pour chaque secteur » (p.32) : valeurs non trouvées dans le texte",
+    "Mixité sociale à Mont-de-Marsan au-delà de 15 logements ou 1200 m² (p.26) ; secteurs L.151-15 au plan",
+    "Annexes p.77-83 non lues (pages image) : schémas, liste des essences régionales, règlement de voirie en lotissement",
+    "Sommaire décalé de plusieurs pages par rapport au document (p.2)",
+    "Droit de préemption urbain, ZAC du Peyrouat, zones de présomption archéologique (p.13, 14, 15)"
+  ]
+}
