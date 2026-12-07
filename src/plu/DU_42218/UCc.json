@@ -1,0 +1,32 @@
+{
+  "_doc": "Fiche zone PLU analysée à la main par Claude pour le dossier BP-5F5YWP (piscine). Pages = pages du PDF du règlement écrit. Non lus : titre II en entier (accès, réseaux), article 11 en entier (aspect, clôtures : hauteurs), article 12, lexique et annexes.",
+  "document": {
+    "nom": "PLU de Saint-Étienne, règlement écrit, modification n° 13",
+    "partition": "DU_42218",
+    "gpu_doc_id": "da5cb8265e85bd8e6a9f5dfc36ec6939",
+    "fichier": "42218_reglement_20241003.pdf",
+    "approbation": "2024-10-03",
+    "communes": ["Saint-Étienne"]
+  },
+  "zone": "UCc",
+  "commune": "Saint-Étienne",
+  "analyse": {"par": "Claude", "date": "2026-12-07", "statut": "brouillon"},
+  "vocation": {"texte": "Zone UC de densité moyenne ou faible, destinée principalement à l'habitat ; secteur UCc : habitat pavillonnaire traditionnel", "page": 53},
+  "interdits": {"texte": "Nuisances incompatibles avec le voisinage ; affouillements et exhaussements sauf moins de 100 m² et 2 m de hauteur ou de profondeur au plus ; constructions agricoles ; dépôts de ferraille ; camping, caravane plus de 3 mois par an ; industrie, artisanat, entrepôt de plus de 400 m² ; commerce de plus de 500 m² de vente", "pages": [54]},
+  "emprise": {"max_pct": 25, "base": "superficie totale de la propriété ; projection verticale du volume, débords et auvents reliés au sol, balcons et oriels compris", "exceptions": "ne s'applique pas aux constructions totalement enterrées ni aux piscines non couvertes (9.2)", "pages": [62, 63]},
+  "hauteur": {"max_m": 9, "mesure": "différence d'altitude entre tout point de la construction et le terrain naturel à l'aplomb, souches de cheminée et superstructures techniques exclues", "page": 63},
+  "recul_voie": {"min_m": 4, "mesure": "alignement des voies existantes, à modifier ou à créer ; voies privées ouvertes à la circulation comprises", "exceptions": "relief ou sous-sol ; opérations groupées ou lotissements ; trait de marge de recul au plan de zonage (6.9) ; prolongement des constructions existantes pouvant être imposé ; ne s'applique pas aux constructions totalement enterrées ni aux piscines non couvertes dont le bassin ne dépasse pas le terrain naturel (6.12)", "pages": [57, 58]},
+  "limites_separatives": {"regle": "4 m minimum et H ≤ 2D (7.5.1)", "min_m": 4, "annexes": "annexe non habitable possible en limite : 2,80 m de haut au plus dans la bande de 4 m, sur un quart au plus de la longueur de la limite, une seule par habitation (7.5.2)", "exceptions": "ne s'applique pas aux constructions totalement enterrées ni aux piscines non couvertes dont le bassin ne dépasse pas le terrain naturel (7.10) ; aménagement ou extension de l'existant sous conditions (7.8)", "pages": [61, 62]},
+  "entre_constructions": {"regle": "entre deux bâtiments non contigus : D ≥ H/2 et 4 m minimum ; peut ne pas être opposée aux annexes fonctionnelles absentes ou insuffisantes (8.1)", "page": 62},
+  "toiture": {"texte": "traitement soigné ; toitures terrasses avec traitement architectural et paysager", "page": 65, "a_verifier": "article 11 lu par extraits seulement"},
+  "clotures": {"types": "sur rue : minérales, végétales ou mixtes en UCc", "page": 66, "a_verifier": "hauteurs et détail non lus"},
+  "espaces_libres": {"texte": "arbres à haute tige conservés, remplacés par une essence à développement équivalent s'ils sont abattus (13.1.1) ; la pleine terre non construite ni aménagée en accès ou stationnement est plantée d'arbres à haute tige (13.1.3)", "pages": [69, 70]},
+  "eaux_pluviales": {"texte": "surface imperméabilisée créée ou modifiée : dispositif de réduction des débits rejetés au réseau (titre II, 4.2.2.4)", "page": 15, "a_verifier": "seuils et dimensionnement non lus"},
+  "piscine": {"texte": "non couverte et bassin au niveau du terrain naturel : articles 6, 7 et 9 non applicables ; aucune distance minimale aux limites ni à la voie dans le règlement écrit", "pages": [58, 62, 63]},
+  "vigilance": [
+    "Indices i et s : plan de prévention du risque inondation ; indice r : glissement de terrain au Crêt Coupé (p.53, 55). La zone UCc sans indice n'est pas concernée.",
+    "Sites patrimoniaux remarquables : règlement propre en annexe du PLU (p.54-55)",
+    "Risques miniers de Saint-Étienne : non vérifiés dans cette fiche",
+    "Certaines parties de la zone UC peuvent être soumises à un risque d'inondation par les eaux pluviales, indiqué au plan graphique (p.53)"
+  ]
+}
