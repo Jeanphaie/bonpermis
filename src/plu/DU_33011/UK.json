@@ -1,0 +1,182 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (207 pages environ). Lu en entier : sommaire (p.3), dispositions générales et définitions (p.7-11), toutes les zones U et AU (p.15-113), annexe 1 mixité sociale (p.141). Non lu : zones N et Nli, annexe 2 (cahier de prescriptions L151-19, p.143-202), annexes 3 à 5 (aires de retournement, locaux déchets, croquis, p.203-207), règlement graphique (2 planches), OAP, liste et plan des servitudes. Texte extrait propre, pas de perte de caractères gênante. Les reculs sur voie s'appliquent « en l'absence d'indications graphiques contraires » : le plan de zonage peut fixer d'autres reculs. Hauteur et emprise sont fixées par le texte.",
+  "document": {
+    "nom": "PLU d'Arès, règlement écrit (modification n°1)",
+    "partition": "DU_33011",
+    "gpu_doc_id": "24fe39c742e2a5da3e90d005751ca6fc",
+    "idurba": "33011_PLU_20251216",
+    "fichier": "33011_reglement_20251216.pdf",
+    "approbation": "2025-12-16",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 28/01/2026, statut en vigueur). La page de garde du règlement indique : PLU approuvé le 27 avril 2017, modification n°1 approuvée le 29 juin 2023, document daté de juin 2023. Le fichier procédure contient une délibération du 16/12/2025 (et une du 29/09/2025) en image, non lisible : nature de la procédure de 2025 inconnue (le règlement écrit ne semble pas avoir été réécrit)",
+    "communes": [
+      "Arès"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Arès",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Accueil touristique : campings et villages de vacances, en centre-ville et en périphérie. Secteur UKa : villages de vacances",
+    "page": 69
+  },
+  "interdits": {
+    "texte": "Bureaux, artisanat, industrie, exploitation agricole ou forestière, entrepôts, hôtels, et habitation hors cas de l'article 2 ; stationnement isolé de caravanes servant d'habitat permanent ; déchets non liés ; carrières",
+    "page": 69
+  },
+  "autorises_sous_conditions": {
+    "hebergement": {
+      "texte": "UK hors UKa : campings, stationnement de caravanes, parcs résidentiels de loisirs (tentes, caravanes, HLL, mobil-homes). UKa : villages de vacances classés en hébergement léger. Sous réserve de respecter les normes d'urbanisme, de paysage et d'équipement",
+      "page": 69
+    },
+    "lies_exploitation": {
+      "texte": "équipements communs, logement de gardiennage et de fonction, commerce et restauration, équipements sportifs et de loisirs, s'ils sont strictement liés à l'exploitation",
+      "page": 70
+    },
+    "icpe": {
+      "texte": "installations classées admises si elles n'engendrent pas de nuisances incompatibles avec l'habitat",
+      "page": 70
+    },
+    "affouillements": {
+      "texte": "affouillements et exhaussements admis s'ils sont liés aux constructions ou aux parkings souterrains, avec précautions pour les terrains voisins et l'écoulement des eaux",
+      "page": 70
+    },
+    "bruit": {
+      "texte": "isolement acoustique près des voies classées bruyantes",
+      "page": 70
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée, directement ou par passage aménagé sur fonds voisin (article 682 du Code civil)",
+    "largeur_acces": "3,5 m minimum pour un lot ; 4 m minimum pour deux lots et plus",
+    "porche": "passages sous porche de 3,50 m de haut au moins",
+    "voirie": "largeur de chaussée de 4 m au moins ; voies nouvelles adaptées aux secours, ordures ménagères et poids lourds ; impasses avec demi-tour en une seule marche arrière (règles SDIS en annexe)",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "emprise": {
+    "max_pct": 15,
+    "regle": "UK hors UKa : constructions 15 %, emplacements de camping, caravaning et hébergement 70 % au plus. UKa : 30 %",
+    "UKa_pct": 30,
+    "emplacements_max_pct": 70,
+    "page": 73
+  },
+  "hauteur": {
+    "max_m": 4.5,
+    "regle": "constructions nouvelles : 4,5 m au faîtage ; constructions à usage collectif : 8 m au faîtage, 6 m à l'acrotère",
+    "collectif_faitage_m": 8,
+    "collectif_acrotere_m": 6,
+    "mesure": "depuis le terrain naturel avant travaux, jusqu'au faîtage ou à l'acrotère",
+    "exceptions": "services publics",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "recul_voie": {
+    "regle": "25 m minimum de l'alignement de la RD 3 ; 15 m minimum des autres voies et emprises publiques ; « des règles différentes seront admises » pour les campings existants en zone urbaine dense",
+    "min_m": 15,
+    "RD3_m": 25,
+    "exceptions": "piscines non couvertes, services publics, déchets, vélos",
+    "nature_exception": "la dérogation pour les campings en zone dense n'est pas chiffrée, appréciation du service instructeur",
+    "page": 72
+  },
+  "limites_separatives": {
+    "regle": "retrait de 5 m des limites, en tout point ; fossé ou craste 1,50 m",
+    "min_m": 5,
+    "exceptions": "services publics, déchets, vélos (pas d'exception pour les piscines)",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au nu du mur",
+    "page": 73
+  },
+  "aspect_general": {
+    "texte": "Constructions principales : règles de constructions nouvelles (tuile, enduits). HLL : règles propres",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "toiture": {
+    "terrasse": "autorisées",
+    "materiau": "tuile de terre cuite",
+    "HLL": "si pas en terrasse : pente entre 30 et 45 %, couverture en tuiles",
+    "pente_deg": null,
+    "energies_renouvelables": "autres couvertures admises",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "facades": {
+    "enduits": "chaux et sable, teintes pierre, sable, crème, ivoire",
+    "HLL": "tons soutenus de préférence, bois traité en teintes sombres ou naturelles, maçonnerie en un seul matériau apparent",
+    "menuiseries": "peintes, laquées ou pré-teintées",
+    "page": 74
+  },
+  "ouvertures": {
+    "regle": "rythme harmonisé avec le parcellaire du bâti ancien",
+    "page": 74
+  },
+  "annexes": {
+    "aspect": "couvertes en harmonie avec la construction principale ; murs identiques ou bois ou imitation bois ; aspect métallique interdit",
+    "page": 75
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "sur_voie": "seules les haies vives d'essences locales de 2 m au plus, éventuellement doublées d'un treillage",
+    "hauteur_max_m": 2,
+    "page": 75
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "texte": "30 % de surfaces non imperméabilisées ; écrans paysagers pour que les caravanes, mobil-homes et HLL ne représentent pas plus d'un tiers de la vue depuis l'extérieur en été ; pas d'alignement excessif des hébergements ; 1 arbre pour 2 places ; espaces libres plantés d'arbres de haute tige",
+    "RD3": "arbres et arbustes de la bande de 25 m le long de la RD 3 conservés et renouvelés",
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement",
+    "hebergement_plein_air": "1 place par emplacement ou unité d'hébergement",
+    "velos": "1,5 % de la surface de plancher, 5 m² minimum",
+    "page": 76
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau public existe ; autorisation de rejet du SIBA ; rejet dans fossés, cours d'eau et réseau pluvial interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain ; ouvrage dimensionné pour 50 l/m² imperméabilisé ; surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite_telecom": "branchements souterrains obligatoires, y compris en restauration",
+    "pages": [
+      71,
+      72
+    ],
+    "dechets": "au-delà de deux logements, un emplacement de collecte en bord de voie peut être demandé"
+  },
+  "vigilance": [
+    "Maison individuelle impossible : habitation admise seulement pour le gardiennage ou le logement de fonction lié au camping ou au village de vacances",
+    "Hauteur de 4,5 m fixée au faîtage seulement pour les constructions non collectives, alors que les toits terrasses sont autorisés : pas de hauteur à l'acrotère écrite (p.74)",
+    "Recul de la RD 3 compté depuis l'alignement en UK (p.72) mais depuis l'axe en 1AU (p.95)",
+    "Pas de paragraphes « modalités de réalisation » ni « évolution du bâtiment » à l'article 12, contrairement aux autres zones",
+    "Commune littorale (bassin d'Arcachon) : loi Littoral applicable. Information issue de la fiche terrain bonpermis, non citée dans le règlement écrit",
+    "Risques relevés par la fiche terrain sur un point test de la commune (zone UKa) : inondation, remontée de nappe, risques côtiers (submersion marine), feu de forêt avec obligations légales de débroussaillement. À vérifier parcelle par parcelle (Géorisques, PPR éventuels), le règlement écrit n'en parle pas",
+    "Site inscrit ou classé « Parc du château d'Arès » (servitude AC2) relevé sur le point test : avis de l'architecte des Bâtiments de France possible selon la parcelle",
+    "Espaces boisés classés, éléments protégés L151-19, emplacements réservés, plans d'alignement et secteurs de bruit (RD 106, RD 3, avenue de Bordeaux) : voir règlement graphique et annexes (p.8-9)",
+    "Clôtures soumises à déclaration préalable (délibération du 24/10/2007, p.9)",
+    "Lotissement ou division : toutes les règles du PLU s'appliquent à chaque lot (p.9)",
+    "Reconstruction à l'identique admise après sinistre de moins de 10 ans (p.9)",
+    "Exceptions des articles 6, 7, 8 et 10 : elles jouent « à condition de ne pas constituer une gêne pour la sécurité publique et de présenter une bonne intégration », ce qui reste à l'appréciation du service instructeur",
+    "Date du document : nom GPU au 16/12/2025 mais page de garde « modification n°1, juin 2023 ». Vérifier en mairie que le règlement en vigueur est bien celui-ci"
+  ]
+}

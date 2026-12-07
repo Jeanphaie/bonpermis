@@ -1,0 +1,219 @@
+{
+  "_doc": "Fiche zone 1AU du PLU d'Urrugne (secteurs 1AUa, 1AUc) analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF. Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et glossaire (p.5-13), zone 1AU (p.102-116). Non lu : règlement graphique (trames espaces proches du rivage, aléas inondation, éléments L.151-19, linéaire commercial, emplacements réservés), OAP, annexes (PPR littoral Hendaye, servitudes, sursis à statuer), prescription surfacique 53. Zone soumise aux OAP (non lues) qui peuvent fixer d'autres règles, notamment de stationnement et de mixité sociale. Le texte extrait perd parfois des lettres (ligatures) : chiffres relus dans leur contexte.",
+  "document": {
+    "nom": "PLU d'Urrugne, règlement écrit (pièce D)",
+    "partition": "DU_64545",
+    "gpu_doc_id": "0f6138362feb5faa465995db7023f0e4",
+    "idurba": "64545_PLU_20251206",
+    "fichier": "64545_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "approbation_a_verifier": "date de la dernière procédure (modification simplifiée n°2 du 6 décembre 2025) lue en page de garde (p.1) ; révision générale du 9 novembre 2019, modifications des 18/12/2021, 15/02/2025 et 21/06/2025. Publié au Géoportail le 15/12/2025, statut en vigueur",
+    "communes": [
+      "Urrugne"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Urrugne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Terrains destinés au développement des agglomérations, constructibles dans le cadre d'une opération d'aménagement d'ensemble compatible avec les OAP. 1AUa : partie ouest du secteur à OAP « Iturluxea » ; 1AUc : restructuration de l'espace de commerce et d'hébergement hôtelier transfrontalier du Col d'Ibardin",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Industries nouvelles ; installations et bâtiments agricoles ; HLL ; campings et PRL ; sports ou loisirs motorisés ; parcs d'attractions ; golfs ; dépôts de véhicules et garages collectifs de caravanes ; caravanes et résidences mobiles ; affouillements et exhaussements sauf nécessaires à une autorisation et sauf piscines ; commerces nouveaux de plus de 300 m² de surface de vente",
+    "pages": [
+      102,
+      103
+    ]
+  },
+  "autorises_sous_conditions": {
+    "operation_ensemble": {
+      "texte": "Occupations compatibles avec les OAP ; ouverture à l'urbanisation conditionnée à des opérations d'aménagement d'ensemble, en une ou plusieurs phases définies par les OAP",
+      "page": 103
+    },
+    "inondation": {
+      "texte": "Trame hachurée bleue : constructions nouvelles interdites en aléas fort et moyen, aléa faible hors secteurs urbanisés et zones hydrogéomorphologiques ; en aléa faible des secteurs urbanisés, constructions nouvelles sous prescriptions (rehausse de plancher)",
+      "page": 103
+    },
+    "activites": {
+      "texte": "Activités, commerces, services et équipements d'intérêt collectif sans nuisances incompatibles avec l'habitat ; aires de jeux et de sports idem ; entrepôts liés à une activité existante sur le terrain, 200 m² de surface de plancher ou d'emprise au plus",
+      "page": 103
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre de la limite haute de la berge des cours d'eau, portée à 10 m pour l'Untxin et la Bidassoa (clôtures comprises)",
+      "pages": [
+        103,
+        104
+      ]
+    },
+    "mixite_sociale": {
+      "texte": "Chaque opération d'aménagement d'ensemble : au moins 40 % de locatif social (PLUS, PLAI) et 30 % en Bail Réel Solidaire, quel que soit le nombre de logements ; quota par phase ; arrondi à l'entier supérieur ; règles des OAP le cas échéant ; 1AUa : calcul à l'échelle de l'opération",
+      "page": 104
+    }
+  },
+  "acces": {
+    "regle": "Refus possible si desserte insuffisante ou accès dangereux ; nombre d'accès limitable",
+    "voies_nouvelles": "voies ouvertes à la circulation publique : plate-forme de 5 m au moins, chaussée à deux files et au moins un trottoir conforme PMR ; impasses avec retournement",
+    "interdits": "tout nouvel accès direct individuel sur la RD 810",
+    "page": 115
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Il n'est pas fixé de règle",
+    "definition": "Emprise au sol : projection verticale du volume, débords et surplombs inclus, hors modénature, marquises et débords de toiture non soutenus ; piscines (éléments ne formant pas un espace clos ou couvert) et ouvrages techniques de réseaux exclus (p.12)",
+    "pages": [
+      12,
+      106
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m au faîtage",
+    "secteurs": {
+      "1AUa": "18 m au faîtage ou 15 m à l'acrotère ; maisons individuelles 12 m au faîtage"
+    },
+    "mesure": "au niveau du sol naturel avant affouillements ou exhaussements ; maximum au faîtage",
+    "prospect_voie": "hors 1AUa : H ≤ D par rapport au point le plus proche de l'alignement opposé",
+    "prospect_limites": "hors 1AUa : H ≤ D + 3 m ; dépassement d'1 m pour un pignon sur la limite",
+    "extension": "extension d'un bâtiment plus haut : hauteur de l'existant à ne pas dépasser",
+    "lignes_electriques": "8 m au faîtage dans les couloirs des lignes électriques aériennes",
+    "annexes_max_m": 4,
+    "annexes": "4 m au faîtage ou 3,5 m à l'acrotère en toiture terrasse ; en limite, 3 m à l'égout au droit de la limite, pignons dans la limite de 4 m",
+    "exceptions": "pas de maximum pour les équipements d'intérêt collectif (contraintes techniques) et éléments techniques indispensables",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "recul_voie": {
+    "regle": "Au nu du mur de façade (balcon non compris) : à l'alignement ou à 5 m au moins des autres voies publiques et privées ouvertes à la circulation automobile",
+    "min_m": 5,
+    "RD810": "15 m au moins de l'axe de la RD 810",
+    "1AUc": "10 m de recul par rapport à la frontière (accord franco-espagnol du 8 février 1973)",
+    "exceptions": "Implantation différente « admise » (bonne insertion) : extension d'un bâtiment déjà plus proche, raisons techniques ou de sécurité, saillies, annexes de moins de 20 m², piscines non couvertes ou couverture de moins de 1,80 m, équipements d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      104,
+      105
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Au choix : ordre continu (sur les deux limites latérales) ; semi-continu (sur une limite, 2 m au moins de l'autre et du fond) ; discontinu (D = H - 3 m, minimum 2 m)",
+    "min_m": 2,
+    "exceptions": "saillies et éléments non clos ni couverts (piscines) ; annexes de moins de 20 m² séparées de l'habitation, en limite si 3 m à l'égout (pignons dans la limite de 4 m) ; piscines non couvertes ou couverture de moins de 1,80 m ; ouvrages techniques de réseaux. En 1AUa, règles non appliquées lot par lot",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au moins entre deux constructions sur une même propriété, sauf piscines ; pas de règle en 1AUa",
+    "page": 106
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux). Volumes simples sur plan rectangulaire plus long que large, volumes secondaires par addition",
+    "existant": "réhabilitation respectant volumétrie, composition et matériaux d'origine",
+    "pages": [
+      108,
+      109
+    ]
+  },
+  "toiture": {
+    "types": "au moins deux pentes pour les constructions principales",
+    "pente_min_pct": 37,
+    "pente": "compatible avec le matériau, 37 % minimum ; 1AUa : toitures à pentes obligatoirement à deux pentes, bâtiments collectifs entre 30 et 40 %",
+    "materiau": "périmètre MH : tuile canal ; hors périmètre : tuile canal ou aspect similaire, terre cuite tons brouillés ; exceptions techniques",
+    "terrasses": "toitures terrasses ou végétalisées seulement pour liaisons, balcons et terrasses avec façades décalées, extensions en RDC ou volumes secondaires, annexes avec intégration paysagère démontrée (le 15 m à l'acrotère de 1AUa suppose des toits plats pour les collectifs : point à croiser avec l'OAP)",
+    "solaire": "intégré ou en superstructure, 10 cm au plus au-dessus du galbe ; au sol seulement si impossibilité en toiture, avis ABF ou sol pollué",
+    "pages": [
+      109,
+      110,
+      112
+    ]
+  },
+  "facades": {
+    "materiaux": "pierre naturelle, enduits blancs, bardages et colombages bois naturels ou peints",
+    "couleurs": "rouge basque (RAL 3011) ou vert foncé en périmètre MH ; bleu Fontarabie ou luzien en plus hors périmètre ; boiseries non peintes possibles à titre exceptionnel sur avis favorable de l'ABF",
+    "interdits_perimetre_MH": "matériaux d'imitation, matériaux à enduire laissés nus",
+    "equipements": "climatiseurs et pompes à chaleur non visibles depuis le domaine public",
+    "pages": [
+      108,
+      109,
+      110,
+      112
+    ]
+  },
+  "ouvertures": {
+    "regle": "Périmètre MH : menuiseries de préférence bois à petits bois verticaux, blanc cassé ; contrevents bois à larges lames ; zinc",
+    "page": 110
+  },
+  "annexes": {
+    "hauteur_max_m": 4,
+    "hauteur_acrotere_m": 3.5,
+    "regle": "annexes séparées : toiture en tuiles, couleur de l'habitation ou terre cuite ; murs identiques ; une pente pour annexes isolées de moins de 20 m²",
+    "en_limite": "annexes de moins de 20 m² en limite si 3 m à l'égout, pignons dans la limite de 4 m",
+    "piscines": "non couvertes ou couverture de moins de 1,80 m : implantation différente admise sur voie, hors règles de limites ; exclues de l'emprise et de la distance entre constructions ; vidange interdite dans le réseau séparatif",
+    "pages": [
+      105,
+      106,
+      108,
+      110,
+      116
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.5,
+    "types_sur_voie": "mur bahut de 0,60 m au plus surmonté de claire-voie, total 1,50 m ; haies vives mélangées ou claires-voies, 1,50 m ; murs pleins ou pierres levées, 1,20 m",
+    "limites_separatives_max_m": 2,
+    "limites_mur_plein_max_m": 1.5,
+    "inondation": "trame bleue : murs et murs bahuts interdits",
+    "declaration_prealable": "clôtures soumises à déclaration préalable",
+    "pages": [
+      102,
+      111
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Respect de la végétation existante ; espaces libres aménagés ou plantés. Aucun pourcentage de pleine terre",
+    "stationnement": "aires de plus de 100 m² : 1 arbre de haute tige pour 4 places",
+    "espaces_verts_proteges_L151_23": "abattage soumis à déclaration préalable, replantation au moins équivalente",
+    "page": 112
+  },
+  "stationnement": {
+    "logement": "au moins 2 places par logement, sauf OAP ; 1 place pour logements locatifs aidés, intermédiaires, EHPAD, résidences universitaires",
+    "visiteurs": "lotissements avec espaces communs et groupes d'habitations : 0,5 place par lot ou logement",
+    "autres": "bureaux et commerces de plus de 50 m² : 50 % de la surface de plancher ; artisanat 1 pour 80 m² ; équipements 1 pour 40 m² ; enseignement 2 par classe ; santé 1 pour 2 lits ; hôtels et restaurants 1 par chambre et pour 10 m² de salle",
+    "dimensions": "5 m x 2,50 m (dégagement 6 m) ; épi 4 m x 2,50 m ; longitudinal 5 m x 2,30 m",
+    "velos": "0,75 m² par logement jusqu'au T2, 1,5 m² au-delà",
+    "pages": [
+      112,
+      113,
+      114
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "pas de rejet dans le réseau séparatif ; infiltration à la parcelle si pas de réseau ; rétention pour une pluie de 88 mm/m², débit de fuite 3 l/s/ha, dès 40 m² imperméabilisés",
+    "electricite_telecom": "branchements enterrés ou dissimulés en façade ; fibre à prévoir",
+    "page": 116
+  },
+  "vigilance": [
+    "Constructible seulement par opération d'aménagement d'ensemble compatible avec les OAP (non lues) : pas de maison isolée au coup par coup (p.103)",
+    "Mixité sociale : 40 % de locatif social et 30 % en BRS dans chaque opération, sans seuil de taille (p.104)",
+    "Erreur de rédaction en 1AU 1 : en zone inondable « sont uniquement autorisées : les caves, sous-sols et garages en sous-sol », placé dans la liste des interdictions ; à lire comme une interdiction (p.103)",
+    "Recul de 15 m depuis l'axe de la RD 810 ; accès individuels interdits sur la RD 810 (p.104, 115)",
+    "Secteur 1AUc (Col d'Ibardin) : recul de 10 m depuis la frontière espagnole (p.105)",
+    "1AUa : 18 m au faîtage ou 15 m à l'acrotère, maisons individuelles 12 m (p.107)",
+    "Couloirs de lignes électriques aériennes : 8 m au faîtage (p.107)",
+    "Bande inconstructible le long des cours d'eau : 6 m, 10 m pour l'Untxin et la Bidassoa (p.103-104)",
+    "Monuments historiques et sites inscrits : prescriptions ABF prioritaires (p.102)",
+    "Pas de règle espaces proches du rivage écrite en 1AU"
+  ]
+}

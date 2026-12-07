@@ -1,0 +1,177 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (207 pages environ). Lu en entier : sommaire (p.3), dispositions générales et définitions (p.7-11), toutes les zones U et AU (p.15-113), annexe 1 mixité sociale (p.141). Non lu : zones N et Nli, annexe 2 (cahier de prescriptions L151-19, p.143-202), annexes 3 à 5 (aires de retournement, locaux déchets, croquis, p.203-207), règlement graphique (2 planches), OAP, liste et plan des servitudes. Texte extrait propre, pas de perte de caractères gênante. Les reculs sur voie s'appliquent « en l'absence d'indications graphiques contraires » : le plan de zonage peut fixer d'autres reculs. Hauteur et emprise sont fixées par le texte.",
+  "document": {
+    "nom": "PLU d'Arès, règlement écrit (modification n°1)",
+    "partition": "DU_33011",
+    "gpu_doc_id": "24fe39c742e2a5da3e90d005751ca6fc",
+    "idurba": "33011_PLU_20251216",
+    "fichier": "33011_reglement_20251216.pdf",
+    "approbation": "2025-12-16",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 28/01/2026, statut en vigueur). La page de garde du règlement indique : PLU approuvé le 27 avril 2017, modification n°1 approuvée le 29 juin 2023, document daté de juin 2023. Le fichier procédure contient une délibération du 16/12/2025 (et une du 29/09/2025) en image, non lisible : nature de la procédure de 2025 inconnue (le règlement écrit ne semble pas avoir été réécrit)",
+    "communes": [
+      "Arès"
+    ]
+  },
+  "zone": "1AUY",
+  "commune": "Arès",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation d'activités économiques, extension de la zone artisanale et commerciale au nord de la RD 106, dans le respect des OAP",
+    "page": 101
+  },
+  "interdits": {
+    "texte": "Exploitation agricole ou forestière ; lotissements et groupes d'habitations ; camping, caravanes, HLL ; déchets non liés ; carrières",
+    "page": 101
+  },
+  "autorises_sous_conditions": {
+    "logement_gardiennage": {
+      "texte": "logement du personnel indispensable, 100 m² de surface de plancher au plus, intégré au bâtiment d'activité",
+      "page": 102
+    },
+    "icpe": {
+      "texte": "ICPE hors Seveso liées à un usage industriel, artisanal et de services",
+      "page": 102
+    },
+    "ferraille": {
+      "texte": "dépôts liés aux activités de la zone",
+      "page": 102
+    },
+    "affouillements": {
+      "texte": "affouillements et exhaussements admis s'ils sont liés aux constructions ou aux parkings souterrains, avec précautions pour les terrains voisins et l'écoulement des eaux",
+      "page": 102
+    },
+    "bruit": {
+      "texte": "isolement acoustique près des voies classées",
+      "page": 102
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée, directement ou par passage aménagé sur fonds voisin (article 682 du Code civil)",
+    "largeur_acces": "3,5 m minimum pour un lot ; 4 m minimum pour deux lots et plus",
+    "porche": "passages sous porche de 3,50 m de haut au moins",
+    "voirie": "voies primaires : emprise 20 m avec noue ou 16 m ; voies secondaires : emprise 14 m ; impasses avec demi-tour",
+    "pages": [
+      102,
+      103
+    ],
+    "RD106": "aucun nouvel accès sur la RD 106"
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % du terrain",
+    "page": 105
+  },
+  "hauteur": {
+    "max_m": 13,
+    "regle": "13 m « à la partie la plus haute du bandeau lorsque celui-ci est plus haut que le faîtage » ; annexes 4,50 m au faîtage, 3 m à l'acrotère",
+    "mesure": "depuis le terrain naturel avant travaux",
+    "exceptions": "superstructures techniques, services publics",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "recul_voie": {
+    "regle": "En l'absence d'indications graphiques contraires : 100 m de l'axe de la RD 106 ; 10 m des autres voies",
+    "min_m": 10,
+    "RD106_axe_m": 100,
+    "exceptions": "services publics, déchets, vélos, jamais dans la bande des 100 m",
+    "page": 104
+  },
+  "limites_separatives": {
+    "regle": "retrait de 5 m ; fossé ou craste 1,50 m",
+    "min_m": 5,
+    "pages": [
+      104,
+      105
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au nu du mur",
+    "page": 105
+  },
+  "aspect_general": {
+    "texte": "combinaison de volumes simples",
+    "page": 106
+  },
+  "toiture": {
+    "regle": "terrasses autorisées ; pentes libres selon le parti ; à deux pentes, acrotère sur les quatre façades préconisé ; tous matériaux sauf la tuile",
+    "pente_deg": null,
+    "page": 106
+  },
+  "facades": {
+    "regle": "pas de pastiche ; baies surtout sur les façades principales ; trois matériaux apparents et trois couleurs au plus ; menuiseries de tout matériau si peintes ou laquées",
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "ouvertures": {
+    "regle": "baies variées selon le parti, limitées sur les pignons",
+    "page": 106
+  },
+  "annexes": {
+    "aspect": "comme la construction principale",
+    "hauteur": "4,50 m au faîtage, 3 m à l'acrotère",
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "types": "panneaux soudés ou grillage simple torsion, doublés ou non de haies ; murs bahuts et clôtures pleines en béton interdits",
+    "portails": "barreaudage métallique simple, même hauteur que la clôture",
+    "page": 107
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "texte": "30 % de surfaces non imperméabilisées ; bande de 100 m le long de la RD 106 conservée et replantée ; plantations portées au plan obligatoires ; 1 arbre pour 2 places",
+    "page": 109
+  },
+  "stationnement": {
+    "logement": "2 places par logement",
+    "bureaux": "1 / 40 m²",
+    "entrepots": "1 / 100 m²",
+    "industrie_artisanat": "3 / 100 m²",
+    "commerces": "1 / 60 m²",
+    "restaurant": "1 / 10 m²",
+    "hotel": "1 par chambre",
+    "velos": "3 % ou 1,5 % de la surface de plancher, 5 m² minimum",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire au réseau public ; autorisation de rejet du SIBA ; rejet dans fossés, cours d'eau et réseau pluvial interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain ; ouvrage dimensionné pour 50 l/m² imperméabilisé ; surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite_telecom": "branchements souterrains obligatoires, y compris en restauration",
+    "pages": [
+      103,
+      104
+    ],
+    "fosses": "banquette de 3 m minimum le long des fossés"
+  },
+  "vigilance": [
+    "Maison individuelle impossible : seul un logement de gardiennage intégré de 100 m² au plus",
+    "Aucune condition d'opération d'ensemble écrite, mais urbanisation à faire « dans le respect des OAP » (non lues) (p.101)",
+    "Articles 15 et 16 absents du chapitre ; deux articles numérotés 2.3 (p.102, 109)",
+    "Point de mesure de la hauteur de 13 m ambigu, comme en UY (p.106)",
+    "Commune littorale (bassin d'Arcachon) : loi Littoral applicable. Information issue de la fiche terrain bonpermis, non citée dans le règlement écrit",
+    "Risques relevés par la fiche terrain sur un point test de la commune (zone UKa) : inondation, remontée de nappe, risques côtiers (submersion marine), feu de forêt avec obligations légales de débroussaillement. À vérifier parcelle par parcelle (Géorisques, PPR éventuels), le règlement écrit n'en parle pas",
+    "Site inscrit ou classé « Parc du château d'Arès » (servitude AC2) relevé sur le point test : avis de l'architecte des Bâtiments de France possible selon la parcelle",
+    "Espaces boisés classés, éléments protégés L151-19, emplacements réservés, plans d'alignement et secteurs de bruit (RD 106, RD 3, avenue de Bordeaux) : voir règlement graphique et annexes (p.8-9)",
+    "Clôtures soumises à déclaration préalable (délibération du 24/10/2007, p.9)",
+    "Lotissement ou division : toutes les règles du PLU s'appliquent à chaque lot (p.9)",
+    "Reconstruction à l'identique admise après sinistre de moins de 10 ans (p.9)",
+    "Exceptions des articles 6, 7, 8 et 10 : elles jouent « à condition de ne pas constituer une gêne pour la sécurité publique et de présenter une bonne intégration », ce qui reste à l'appréciation du service instructeur",
+    "Date du document : nom GPU au 16/12/2025 mais page de garde « modification n°1, juin 2023 ». Vérifier en mairie que le règlement en vigueur est bien celui-ci"
+  ]
+}

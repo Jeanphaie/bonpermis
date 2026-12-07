@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UI (p.87-91). Intertitres en couleur non extraits. Non lu : OAP de la zone UI (pièce 3, partie sud-est inconstructible), règlement graphique (secteurs inondables de la Leyre), annexes. Reculs fixés par le texte ; emprise et hauteur des activités non réglementées.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine destinée aux activités industrielles lourdes",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Habitation (sauf article 2) ; agricole et forestier ; hébergement hôtelier ; commerce non nécessaire à une activité industrielle ou artisanale de la zone ; camping, caravanes, HLL, PRL ; loisirs motorisés ; parcs d'attractions ; dépôts de véhicules et de matériaux non liés à une activité ; abris précaires ; carrières, affouillements non nécessaires ; constructions à moins de 10 m d'un cours d'eau ; piscines",
+    "OAP_sud_est": "toute construction, installation ou aménagement non réversible interdit dans la partie sud-est de la zone selon le schéma de l'OAP (pièce 3)",
+    "secteurs_inondables_Leyre": "caves, sous-sols, affouillements, exhaussements et clôtures pleines interdits",
+    "page": 87
+  },
+  "autorises_sous_conditions": {
+    "logement_gardien": {
+      "texte": "Habitation liée et strictement nécessaire au gardiennage, 80 m² de surface de plancher au plus, dans le volume du bâtiment d'activités",
+      "surface_max_m2": 80,
+      "page": 87
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 87
+    }
+  },
+  "acces": {
+    "regle": "Accès direct sur voie publique ou privée, 3,5 m au moins ; accès par la voie la moins risquée ; impasses permettant le demi-tour des poids lourds",
+    "page": 88
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "page": 90
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Aucune hauteur pour les activités. Logement de gardien : 3 m à l'égout ou à l'acrotère",
+    "logement_max_m": 3,
+    "page": 90
+  },
+  "recul_voie": {
+    "regle": "Constructions principales à 10 m minimum de la limite d'emprise des voies publiques et privées et des espaces publics",
+    "min_m": 10,
+    "voie_ferree": "20 m minimum de l'emprise ferroviaire pour toutes les constructions",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans empiéter sur l'espace libre en façade",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 89
+  },
+  "limites_separatives": {
+    "regle": "Retrait d'au moins 5 m ; implantation plus contraignante imposable au titre des ICPE",
+    "min_m": 5,
+    "exceptions": "« peut être admise » : extension dans le prolongement de l'existant sans empiéter sur l'espace libre",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 89
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 90
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-21) ; volet paysager ; clôtures en déclaration préalable ; démolitions soumises à autorisation",
+    "page": 90
+  },
+  "toiture": {
+    "regle": "Aucune règle de toiture",
+    "page": 90
+  },
+  "facades": {
+    "texte": "Trois matériaux apparents au plus (naturels, bois, béton apparent, verre, métal peint ou laqué) ; enduits talochés, brossés ou grattés ; menuiseries peintes ou laquées ; matériaux à enduire laissés nus interdits ; trois couleurs au plus, blanc en grande surface et teintes trop claires exclus, couleurs vives sur petits éléments ; coffrets et compteurs encastrés ; antennes relais non perçues depuis l'espace public",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "ouvertures": {
+    "texte": "Baies de préférence sur les façades principales, limitées sur les pignons",
+    "page": 90
+  },
+  "annexes": {
+    "texte": "Aucune règle propre ; piscines interdites",
+    "page": 87
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "types": "panneaux à mailles métalliques soudées sur poteaux métalliques ou grillage simple torsion sur fers T et U, doublés ou non de haies vives ; 2 m au plus ; murs bahuts et clôtures pleines en béton interdits ; portails à barreaudage métallique simple de même hauteur",
+    "page": 91
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces libres de toute construction et installation laissés en pleine terre et en espaces verts (sans pourcentage) ; parkings : 1 arbre de haute tige pour 2 places ; arbres existants conservés sauf impossibilité technique ; rideaux de végétation masquant stockages et dépôts",
+    "page": 91
+  },
+  "stationnement": {
+    "texte": "Sur le terrain, en nombre suffisant pour services, employés et usagers ; aucun ratio",
+    "page": 91
+  },
+  "reseaux": {
+    "eaux_usees": "collectif ; non domestiques après prétraitement et convention ; autonome possible en l'absence de réseau",
+    "eaux_pluviales": "infiltration sur le site, 50 l/m² imperméabilisé",
+    "pages": [
+      88,
+      89
+    ]
+  },
+  "vigilance": [
+    "Zone industrielle : aucune maison possible ; seul un logement de gardien de 80 m² au plus intégré au bâtiment d'activités (p.87)",
+    "Partie sud-est inconstructible selon l'OAP non lue (p.87)",
+    "Aucune hauteur ni emprise pour les bâtiments d'activités",
+    "Secteurs inondables de la Leyre ; risque feu de forêt ; voie ferrée (20 m)"
+  ]
+}

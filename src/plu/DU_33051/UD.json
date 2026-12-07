@@ -1,0 +1,194 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UD (p.69-76). Intertitres en couleur non extraits (sous-titres d'articles, 11.2, 11.3, 11.4) : rattachement déduit. Non lu : règlement graphique (limites UD, UDT, UDT0, secteurs inondables de la Leyre, espaces proches du rivage, EBC, aléa feu de forêt), annexes (zonage d'assainissement, PPRIF). Hauteur et reculs fixés par le texte ; emprise fixée seulement pour UDT et UDT0.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine à faible densité, quartiers résidentiels pavillonnaires en limite d'agglomération ou éloignés du centre ; conserver la typologie discontinue en limitant l'urbanisation (loi Littoral, paysage, réseaux). Partiellement desservie par l'assainissement collectif",
+    "secteurs": "UDT et UDT0 : quartier de Tagon ; UDT0 = espaces proches du rivage au titre de la loi Littoral, principe de constructibilité limitée",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôt et artisanat ; agricole et forestier ; bureaux, hébergement hôtelier et commerce ; camping et caravanes ; HLL, résidences mobiles, PRL ; loisirs motorisés ; parcs d'attractions ; dépôts ; abris précaires ; carrières, affouillements et exhaussements non nécessaires ; ICPE soumises à autorisation ; toute construction (sauf services publics) à moins de 10 m d'un cours d'eau",
+    "secteurs_inondables_Leyre": "secteurs UD de l'atlas des zones inondables de la Leyre reportés au règlement graphique : toute nouvelle construction et changement de destination augmentant l'exposition interdits, sauf piscines et annexes de moins de 50 m² de surface de plancher ; caves, sous-sols, affouillements, exhaussements et clôtures pleines interdits",
+    "page": 69
+  },
+  "autorises_sous_conditions": {
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 69
+    },
+    "mixite_sociale": {
+      "texte": "Aucune obligation de logement social à l'article UD-2",
+      "page": 69
+    },
+    "UDT0": {
+      "texte": "Aucune règle propre de constructibilité limitée dans le chapitre, hormis l'emprise de 20 %",
+      "pages": [
+        8,
+        72
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Accès direct obligatoire sur une voie publique ou privée existante au 5 juillet 2021 ; largeur d'au moins 3,5 m",
+    "bande_acces_servitude": "accès par bande d'accès ou servitude interdit pour une construction issue d'une division postérieure au 5 juillet 2021 ; terrain non bâti desservi par une bande ou servitude existante constructible si 4 m de large au moins et 50 m de long au plus ; deux terrains au plus",
+    "sas_portail": "sas d'entrée avec portail en recul d'au moins 5 m de l'alignement, pour conteneur à ordures",
+    "voies_nouvelles": "chaussée d'au moins 4 m ; impasses avec demi-tour",
+    "pages": [
+      69,
+      70
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "UDT": 25,
+    "UDT0": 20,
+    "regle": "20 % au maximum du terrain d'assiette en UDT0 et 25 % en UDT",
+    "UD_hors_secteurs": "aucun chiffre pour la zone UD hors secteurs UDT et UDT0 : le texte ne fixe pas d'emprise",
+    "page": 72
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "constructions principales : 6 m à l'égout du toit ou à l'acrotère et 9 m au faîtage",
+    "faitage_max_m": 9,
+    "annexes_max_m": 3.5,
+    "annexes": "3,50 m à l'égout ; en limite séparative 3,50 m en tout point",
+    "mesure": "depuis le terrain naturel existant avant travaux jusqu'à l'égout, au faîtage ou au sommet de l'acrotère (lexique)",
+    "surelevation": "hauteur de l'existant « peut être admise » en surélévation d'une construction plus haute",
+    "exceptions": "équipements publics et services publics",
+    "pages": [
+      72,
+      25
+    ]
+  },
+  "recul_voie": {
+    "regle": "Constructions principales à 6 m minimum de la limite d'emprise existante ou projetée des voies publiques et privées et des espaces publics",
+    "min_m": 6,
+    "RD1250_RD650_RD3": "15 m minimum de la limite d'emprise (et, hors agglomération, marges départementales de 35 m de l'axe pour l'habitation, art. 9 des dispositions générales)",
+    "voie_ferree": "constructions principales à 20 m, annexes à 5 m de l'emprise ferroviaire",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans empiéter sur l'espace libre en façade ; sauvegarde d'un élément protégé. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      71,
+      15
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait d'au moins 5 m des limites séparatives",
+    "min_m": 5,
+    "annexes": "annexes en limite si la hauteur sur limite n'excède 3,50 m en aucun point",
+    "lotissement": "règles appliquées y compris en lotissement ou division",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante, sans empiéter sur l'espace libre vers la limite et sans vue en limite ; sauvegarde d'un élément protégé",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 72
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "3 m minimum entre constructions d'une même unité foncière (hors piscines)",
+    "page": 72
+  },
+  "ebc": {
+    "texte": "Constructions à 3 m minimum d'un EBC",
+    "page": 75
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-21). Volet paysager dans toute demande de permis. Clôtures en déclaration préalable, démolitions soumises à autorisation",
+    "page": 73
+  },
+  "toiture": {
+    "regle": "en cas de toiture à pentes : tuile canal ou aspect similaire en terre cuite claire, tuile brouillée, pentes 35 à 45 % ; débords d'au moins 50 cm ; solaire intégré, de préférence dans la toiture",
+    "pente_pct_min": 35,
+    "pente_pct_max": 45,
+    "toiture_terrasse": "non interdite : la règle vise « le cas d'une toiture à pentes »",
+    "page": 73
+  },
+  "facades": {
+    "texte": "Pastiches interdits ; enduits chaux aérienne ou aspect équivalent sans ciment, teintes pierre, sable, crème ou ivoire ; enduits bruts peints ; menuiseries peintes, laquées ou pré-teintées, vernis et lasures ton bois interdits ; deux couleurs au plus par construction",
+    "page": 73
+  },
+  "ouvertures": {
+    "regle": "baies de proportions verticales (hauteur au moins égale à la largeur) ; coffres de volets roulants invisibles depuis l'espace public",
+    "page": 73
+  },
+  "annexes": {
+    "definition": "construction accessoire séparée sans communication avec le bâtiment principal ; piscine = construction à part entière (lexique)",
+    "hauteur_max_m": 3.5,
+    "toiture": "deux pentes obligatoires, couverture en tuiles",
+    "facades": "comme la construction principale ou bardage bois de teinte naturelle",
+    "implantation": "en limite possible si 3,50 m au plus en tout point",
+    "piscines": "hors règle de distance entre constructions ; admises en secteur inondable ; vidange neutralisée",
+    "pages": [
+      72,
+      73,
+      69,
+      19
+    ]
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "limite_separative": "seulement grillage ou treillage métallique et haies vives d'essences locales doublées ou non de treillage, 2 m au plus (mur interdit en limite séparative)",
+    "voie_max_m": 1.5,
+    "voie": "seulement : mur traditionnel de 1,20 m au plus éventuellement surmonté de lames de bois (total 1,50 m) ; mur bahut de 0,60 m au plus surmonté de bardage bois (total 1,50 m) ; clôture bois de type girondine de 1,20 m au plus ; haie vive avec treillage de 1,50 m au plus",
+    "inondable": "clôtures pleines interdites en secteur inondable",
+    "portail": "en recul d'au moins 5 m (sas)",
+    "pages": [
+      73,
+      74,
+      70
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 50,
+    "regle": "espaces libres laissés en pleine terre et plantés sur au moins 50 % de leur surface, y compris en lotissement ou division ; aucune construction même légère ou enterrée en pleine terre",
+    "stationnement": "1 arbre de haute tige pour 4 places, revêtements poreux",
+    "patrimoine_paysager": "éléments L.151-23 conservés, destruction partielle d'un ensemble limitée à 15 %",
+    "page": 75
+  },
+  "stationnement": {
+    "logement": "2 places minimum par logement ; 1 par logement locatif aidé ; plus de 1000 m² : 1 place visiteur par 500 m² et un emplacement de livraison",
+    "velos": "logements de plus de 1000 m² : 1,50 m² par 70 m²",
+    "recharge": "aucune obligation de recharge écrite en UD",
+    "pages": [
+      74
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement avec anti-retour ; défense incendie : consulter le gestionnaire DECI, réserves sur le terrain à défaut, sinon refus possible",
+    "eaux_usees": "raccordement au collectif ; à défaut assainissement autonome conforme si surface et sol le permettent ; étude hydrogéologique en secteur défavorable",
+    "eaux_pluviales": "infiltration obligatoire sur le site, 50 l/m² imperméabilisé ; fossés conservés",
+    "telecom": "en souterrain",
+    "pages": [
+      70,
+      71,
+      76
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension possibles en UD (habitat non interdit), hors secteur inondable, avec 6 m sur voie, 5 m des limites, 6 m à l'égout et 9 m au faîtage, 50 % des espaces libres en pleine terre",
+    "Emprise : le texte ne fixe un plafond que pour UDT (25 %) et UDT0 (20 %). Pour la zone UD hors Tagon, aucune emprise chiffrée : lacune ou oubli à vérifier auprès de la mairie (p.72)",
+    "UDT0 : espaces proches du rivage, constructibilité limitée au titre de la loi Littoral (extension limitée de l'urbanisation, L.121-13) annoncée p.8 sans règle chiffrée autre que l'emprise ; le service instructeur appliquera directement la loi Littoral",
+    "Division parcellaire : pas de bande d'accès ni de servitude pour un lot créé après le 5 juillet 2021 (p.70)",
+    "Assainissement : zone partiellement non desservie, autonome possible sous conditions (p.71)",
+    "Secteurs inondables de la Leyre au règlement graphique : nouvelles constructions interdites sauf piscines et annexes de moins de 50 m² (p.69)",
+    "Murs interdits en limite séparative (grillage et haies seulement) (p.73)",
+    "Exceptions des articles 6 et 7 : « peut être admise », faculté du service instructeur",
+    "Risques : PPRIF feu de forêt (zone en lisière, débroussaillement 50 m), remontées de nappe ; commune littorale (p.16, 17)"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UB (p.52-60). Intertitres en couleur non extraits (sous-titres 11.3, 11.4, 11.5, 11.6, 11.7 et paragraphes des articles 3, 4, 6, 7, 10) : rattachement déduit du contenu. Non lu : règlement graphique (EBC, éléments protégés, aléas feu de forêt, emplacements réservés), annexes (PPRIF, zonage d'assainissement). Hauteur, emprise et reculs sont fixés par le texte.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine de moyenne densité regroupant les quartiers résidentiels périphériques et en extension du centre ; comblement du tissu en respectant la morphologie et la trame paysagère. Entièrement desservie par l'assainissement collectif",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôt et artisanat ; constructions agricoles ou forestières ; commerce ; camping, caravanes (garages collectifs, stationnement isolé) ; HLL, résidences mobiles, parcs résidentiels de loisirs ; loisirs motorisés ; parcs d'attractions ; dépôts de véhicules, matériaux et déchets ; abris à caractère précaire ; carrières, affouillements et exhaussements non nécessaires ; ICPE soumises à autorisation ; toute construction (sauf services publics) dans une bande de 10 m de part et d'autre des cours d'eau",
+    "page": 52
+  },
+  "autorises_sous_conditions": {
+    "icpe_declaration": {
+      "texte": "ICPE soumises à déclaration admises sans nuisances sonores et olfactives",
+      "page": 52
+    },
+    "mixite_sociale": {
+      "texte": "Opération de plus de 10 logements : au moins 30 % de logements locatifs sociaux",
+      "page": 52
+    },
+    "affouillements_exhaussements": {
+      "texte": "Nécessaires à un permis ou une occupation autorisée : 2 m au plus et 100 m² au plus de superficie totale",
+      "page": 52
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 52
+    }
+  },
+  "acces": {
+    "regle": "Accès direct obligatoire sur voie publique ou privée, largeur d'au moins 3,5 m. Accès regroupés pour parkings, lotissements et groupes d'habitations s'ils gênent la circulation",
+    "sas_portail": "accès munis d'un sas d'entrée avec portail en recul d'au moins 5 m de l'alignement de la voie publique, conçu pour y placer un conteneur à ordures ménagères",
+    "voies_nouvelles": "chaussée d'au moins 4 m, structure poids lourds ; impasses avec demi-tour en une seule manœuvre en marche arrière au plus",
+    "routes_departementales": "dispositions générales art. 9 (accès interdits sur RD 1re et 2e catégories hors agglomération, et sur RD 802 et 804)",
+    "pages": [
+      52,
+      53,
+      15
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % du terrain d'assiette du projet",
+    "definition_lexique": "projection verticale ; débords et modénatures de 0,60 m au plus, terrasses non couvertes, balcons de moins de 0,60 m, rampes et parties enterrées exclus",
+    "pages": [
+      55,
+      24
+    ]
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "constructions principales : 6 m à l'égout du toit ou à l'acrotère et 9 m au faîtage",
+    "faitage_max_m": 9,
+    "annexes_max_m": 3.5,
+    "annexes": "annexes non intégrées : 3,50 m à l'égout du toit",
+    "en_limite_max_m": 3.5,
+    "en_limite": "construction sur limite séparative : 3,50 m au point le plus haut du bâtiment situé sur la limite (article 7)",
+    "mesure": "depuis le terrain naturel existant avant travaux jusqu'à l'égout, au faîtage (toiture en pente) ou au sommet de l'acrotère (toiture terrasse), lexique",
+    "surelevation": "surélévation d'une construction existante plus haute : hauteur de l'existant « peut être admise »",
+    "exceptions": "équipements publics et services publics ou d'intérêt collectif",
+    "pages": [
+      55,
+      54,
+      25
+    ]
+  },
+  "recul_voie": {
+    "regle": "Constructions principales en recul d'au moins 5 m de la limite d'emprise existante ou projetée des voies publiques et privées et des espaces publics",
+    "min_m": 5,
+    "RD3E13": "constructions principales à 50 m minimum de la limite d'emprise",
+    "voie_ferree": "constructions principales à 20 m minimum, annexes à 5 m minimum de l'emprise ferroviaire",
+    "routes_departementales_hors_agglomeration": "RD 3, RD 650, RD 1250 : 35 m de l'axe pour l'habitation, 25 m pour le reste ; RD 802 et 804 : 10 m de l'axe (disp. gén. art. 9)",
+    "annexes": "la règle vise les constructions principales ; pas de recul propre aux annexes sur voie hors voie ferrée",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans empiéter sur l'espace libre en façade ; sauvegarde d'un élément protégé. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      54,
+      15
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Soit sur l'une des deux limites latérales, soit en retrait des deux, avec 3 m minimum de la ou des limites latérales laissées libres. En limite, hauteur limitée à 3,50 m au point le plus haut",
+    "min_m": 3,
+    "fond_de_parcelle": "aucune règle explicite pour la limite de fond dans le texte extrait",
+    "fosse_craste": "en limite interdit si la limite est un fossé ou une craste : retrait d'au moins 1,50 m du fossé",
+    "lotissement": "règles appliquées y compris en lotissement ou division",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans empiéter sur l'espace libre vers la limite et sans vue en limite ; sauvegarde d'un élément protégé. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "mesure_lexique": "retrait mesuré perpendiculairement, débords et balcons non comptés dans la limite de 0,50 m",
+    "pages": [
+      54,
+      55,
+      28
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 55
+  },
+  "ebc": {
+    "texte": "Toutes constructions à 3 m minimum d'un EBC, sur le terrain ou une parcelle contiguë",
+    "page": 60
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-21). Volet paysager dans toute demande de permis. Clôtures en déclaration préalable, démolitions soumises à autorisation. Zone au contact du centre-bourg ancien : intégration par l'architecture, la hauteur, les proportions, la toiture, les façades, les ouvertures ; respect du caractère des constructions existantes",
+    "patrimoine": "éléments bâtis L.151-19 préservés, démolition pouvant être refusée",
+    "constructions_contemporaines": "prescriptions « constructions nouvelles » pouvant ne pas être appliquées aux constructions contemporaines ou de qualité environnementale bien intégrées ; respect du rythme parcellaire",
+    "pages": [
+      55,
+      56,
+      57
+    ]
+  },
+  "toiture": {
+    "bati_11_3": "tuile canal ou aspect similaire en terre cuite claire, tuile brouillée, pentes 35 à 45 % ; ouvertures dans la pente ; débords d'au moins 50 cm ; capteurs solaires non visibles depuis l'espace public (catégorie de bâti 11.3, intitulé non extrait, probablement bâti existant traditionnel)",
+    "bati_11_4": "tuile mécanique de Marseille en terre cuite claire ou ardoise (catégorie 11.4, intitulé non extrait)",
+    "constructions_nouvelles": "si toiture à pentes : tuile canal ou aspect similaire en terre cuite claire, tuile brouillée, pentes 28 à 35 % ; égouts et faîtages parallèles à la voie (croupe à l'angle, autres sens pour harmonisation) ; débords d'au moins 50 cm ; solaire intégré, de préférence dans la toiture",
+    "toiture_terrasse": "non interdite pour les constructions nouvelles : la règle de tuile vise « le cas d'une toiture à pentes »",
+    "pente_pct_min": 28,
+    "pente_pct_max": 35,
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "facades": {
+    "constructions_nouvelles": "pastiches interdits ; enduits chaux aérienne ou aspect équivalent sans ciment, finition talochée, brossée ou grattée, teintes pierre, sable, crème, ivoire ; enduits bruts peints ; menuiseries peintes, laquées ou pré-teintées, vernis et lasures ton bois interdits ; deux couleurs au plus par construction",
+    "bati_existant": "réfection partielle au même coloris ; pierre taillée nettoyée sans abrasif ; enduits à fleur des pierres ; matériaux apparents, ferronneries et ouvrages bois conservés (11.4) ; menuiseries peintes ou laquées, lasures ton bois déconseillées, deux couleurs",
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "ouvertures": {
+    "constructions_nouvelles": "baies de proportions verticales (hauteur au moins égale à la largeur)",
+    "bati_existant": "proportion verticale des baies anciennes (hauteur au moins 1,4 fois la largeur) ; menuiseries à une vingtaine de centimètres du nu (11.3) ou en fond de tableau (11.4)",
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "annexes": {
+    "definition": "construction accessoire séparée, sans communication avec le bâtiment principal (garage, abri de jardin, remise). Piscine = construction à part entière (lexique)",
+    "hauteur_max_m": 3.5,
+    "toiture": "toiture à deux pentes obligatoire, couverte en tuiles",
+    "facades": "comme la construction principale ou bardage bois de teinte naturelle",
+    "implantation": "règles générales : recul voie non imposé aux annexes, limites séparatives comme les autres constructions (en limite : 3,50 m au point le plus haut)",
+    "piscines": "aucune règle propre d'implantation ; en pleine terre interdites (lexique) ; vidange neutralisée vers le pluvial avec accord ou infiltration",
+    "pages": [
+      55,
+      57,
+      22,
+      24,
+      28,
+      19
+    ]
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "voie_max_m": 1.6,
+    "types": "Sur emprise publique seulement : mur traditionnel en pierre ou enduit de 1,20 m au plus, ou mur enduit surmonté de lames horizontales, le tout à 1,60 m au plus. Limite séparative : 2 m au plus. Harmonie avec les constructions",
+    "portail": "portail en recul d'au moins 5 m de l'alignement (sas d'entrée, article 3)",
+    "declaration": "clôtures soumises à déclaration préalable sur toute la commune",
+    "pages": [
+      58,
+      53,
+      18
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "regle": "espaces libres de toute construction laissés en pleine terre et plantés sur au moins 30 % de leur surface (pourcentage des espaces libres et non du terrain), y compris en lotissement ou division",
+    "pleine_terre": "aucune construction même légère ou enterrée ni aménagement limitant l'infiltration ; voiries, stationnement, piscines et assainissement individuel exclus de la pleine terre (lexique)",
+    "stationnement": "1 arbre de haute tige (de préférence persistant) pour 4 places, revêtements poreux ; parkings enterrés hors emprise sous 0,70 m de terre",
+    "patrimoine_paysager": "éléments L.151-23 conservés ; destruction partielle d'un ensemble admise dans la limite de 15 % si le projet est compromis",
+    "exception": "non applicable en réhabilitation ou travaux sur construction existante",
+    "pages": [
+      59,
+      24
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places minimum par logement ; 1 par logement locatif aidé ; plus de 1000 m² de SDP : 1 place visiteur par 500 m² et un emplacement de livraison",
+    "services_publics": "selon besoins",
+    "velos": "logements de plus de 1000 m² de SDP : 1,50 m² par 70 m²",
+    "recharge": "plus de 5 logements : 50 % ou 75 % des places pré-équipées",
+    "regles_calcul": "sur le terrain d'assiette, 25 m² par place à titre indicatif",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire au collectif ; non domestiques sur autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur le site, 50 l/m² imperméabilisé, débit de fuite 3 l/s/ha avec accord du SIBA ; fossés conservés",
+    "telecom": "en souterrain",
+    "energie": "énergies renouvelables recommandées",
+    "pages": [
+      53,
+      60
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation possibles en UB (habitat non interdit), dans la limite de 50 % d'emprise, 6 m à l'égout et 9 m au faîtage, recul de 5 m sur voie",
+    "En limite séparative, hauteur plafonnée à 3,50 m au point le plus haut : une maison à étage ne peut pas être en limite, seule une partie basse ou une annexe le peut (p.54)",
+    "Portail obligatoirement en recul de 5 m de l'alignement avec sas pour conteneur (p.53)",
+    "Pleine terre : 30 % des espaces libres et non du terrain, formulation à confirmer auprès du service instructeur (p.59)",
+    "Limite de fond de parcelle : pas de règle distincte dans le texte, la règle des limites latérales semble seule écrite (p.54)",
+    "Intertitres 11.3 et 11.4 non extraits : le champ d'application de ces prescriptions (bâti ancien, bâti de type villa en tuile de Marseille) est déduit (p.56, 57)",
+    "Exceptions des articles 6 et 7 : « peut être admise », faculté du service instructeur",
+    "RD3E13 : recul de 50 m (p.54) ; voie ferrée : 20 m et consultation SNCF ; bruit le long des RD3, RD650, RD1250 et de la voie ferrée (p.14, 16)",
+    "Bande inconstructible de 10 m autour des cours d'eau ; fossés et crastes : 1,50 m (p.52, 54)",
+    "Risques : PPRIF feu de forêt (zones d'aléa fort inconstructibles au règlement graphique, débroussaillement 50 m), inondation (nouvelles constructions interdites en zone U à risque), remontées de nappe (p.16, 17)",
+    "Commune littorale ; EBC, éléments protégés et emplacements réservés au règlement graphique non lu"
+  ]
+}

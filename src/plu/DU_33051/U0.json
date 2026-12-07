@@ -1,0 +1,178 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone U0 (p.81-86). Intertitres en couleur non extraits. Non lu : règlement graphique (limites U0, U0if, quartier des Argentières, zones N voisines, EBC), annexes (PPRIF, zonage d'assainissement). Emprise, hauteur et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "U0",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs bâtis de très faible densité hors agglomération au sens de la loi Littoral : quartiers de Vigneau, Tronc, Ninèche et quartier des Argentières. Aucune nouvelle construction hors gestion et extension mesurée de l'existant, annexes et piscines liées à l'existant. Partiellement desservie par l'assainissement collectif",
+    "secteur_U0if": "quartier de Ninèche, vulnérable au feu de forêt (lisière du massif)",
+    "pages": [
+      9,
+      81
+    ]
+  },
+  "interdits": {
+    "texte": "La loi Littoral interdit toute nouvelle construction dans ces zones d'urbanisation diffuse. Toutes constructions et installations non autorisées à l'article U0-2 sont interdites, sauf services publics",
+    "page": 81
+  },
+  "autorises_sous_conditions": {
+    "extension": {
+      "texte": "Extension et transformation des constructions existantes au 5 juillet 2021 dans la limite de 30 % de la surface de plancher initiale, sans que le total dépasse 250 m² de surface de plancher",
+      "extension_max_pct": 30,
+      "surface_totale_max_m2": 250,
+      "page": 81
+    },
+    "annexes": {
+      "texte": "Annexes liées à une construction principale existante au 5 juillet 2021, 50 m² au plus cumulés pour toutes les annexes isolées, en surface de plancher et en emprise au sol",
+      "cumul_max_m2": 50,
+      "page": 81
+    },
+    "piscines": {
+      "texte": "Admises si liées à une construction principale existante au 5 juillet 2021",
+      "page": 81
+    },
+    "affouillements_exhaussements": {
+      "texte": "2 m et 100 m² au plus, liés à une construction existante",
+      "page": 81
+    },
+    "U0if": {
+      "texte": "Extensions et annexes à 12 m minimum de toutes les limites jouxtant la zone N",
+      "page": 81
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 81
+    }
+  },
+  "acces": {
+    "regle": "Accès d'au moins 3,5 m adapté à la sécurité et à l'incendie ; accès imposable sur la voie la moins gênante",
+    "page": 81
+  },
+  "emprise": {
+    "max_pct": 15,
+    "regle": "15 % du terrain d'assiette, annexes et piscines comprises ; 30 % dans le quartier des Argentières",
+    "Argentieres": 30,
+    "page": 84
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "constructions principales : 6 m à l'égout ou à l'acrotère et 9 m au faîtage",
+    "faitage_max_m": 9,
+    "annexes_max_m": 3.5,
+    "annexes": "3,50 m à l'égout ; en limite 3,5 m en tout point",
+    "mesure": "depuis le terrain naturel avant travaux (lexique)",
+    "surelevation": "hauteur de l'existant « peut être admise »",
+    "page": 84
+  },
+  "recul_voie": {
+    "regle": "Extensions et réhabilitations à 6 m minimum de la limite d'emprise des voies publiques et privées et espaces publics",
+    "min_m": 6,
+    "RD3_RD1250": "35 m minimum de l'axe pour l'habitation, 25 m pour les autres constructions",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans empiéter sur l'espace libre en façade ; sauvegarde d'un élément protégé",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 83
+  },
+  "limites_separatives": {
+    "regle": "Extensions et réhabilitations à 5 m minimum de toutes les limites",
+    "min_m": 5,
+    "annexes": "en limite si la hauteur sur limite n'excède 3,5 m en aucun point",
+    "zone_N_voisine": "limite jouxtant une zone N : 12 m minimum pour toute construction et installation (hors piscines), bande libre de matériaux et végétaux facilement inflammables (s'applique à toute la zone U0 selon le texte, et pas seulement en U0if)",
+    "zone_N_min_m": 12,
+    "exceptions": "« peut être admise » : extension dans l'implantation existante sans empiéter sur l'espace libre et sans vue en limite ; élément protégé",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 83
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 84
+  },
+  "ebc": {
+    "texte": "Constructions à 3 m minimum d'un EBC",
+    "page": 86
+  },
+  "aspect_general": {
+    "texte": "Éléments bâtis L.151-19 préservés, démolition pouvant être refusée",
+    "page": 84
+  },
+  "toiture": {
+    "regle": "en cas de toiture à pentes : tuile canal ou aspect similaire en terre cuite claire, tuile brouillée, pentes 35 à 45 % ; débords d'au moins 50 cm ; solaire intégré",
+    "pente_pct_min": 35,
+    "pente_pct_max": 45,
+    "toiture_terrasse": "non interdite par le texte",
+    "page": 84
+  },
+  "facades": {
+    "texte": "Pastiches interdits ; enduits chaux aérienne sans ciment, teintes pierre, sable, crème ou ivoire ; enduits bruts peints ; menuiseries peintes, laquées ou pré-teintées, vernis et lasures ton bois interdits ; deux couleurs au plus",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "ouvertures": {
+    "regle": "baies verticales (hauteur au moins égale à la largeur) ; coffres de volets roulants invisibles depuis l'espace public",
+    "page": 84
+  },
+  "annexes": {
+    "surface": "50 m² cumulés au plus (SDP et emprise)",
+    "hauteur_max_m": 3.5,
+    "toiture": "deux pentes en tuiles obligatoires",
+    "facades": "comme la construction principale ou bardage bois naturel",
+    "piscines": "liées à une construction existante ; comprises dans l'emprise de 15 % ; dispensées du recul de 12 m vis-à-vis de la zone N",
+    "pages": [
+      81,
+      83,
+      84,
+      85
+    ]
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "limite_separative": "grillage ou treillage métallique et haies vives d'essences locales seulement, 2 m au plus",
+    "voie_max_m": 1.5,
+    "voie": "mur traditionnel de 1,20 m surmonté ou non de bardage bois (total 1,50 m) ; mur bahut de 0,60 m surmonté de bardage bois (total 1,50 m) ; clôture bois girondine de 1,20 m ; haie vive avec treillage de 1,50 m au plus",
+    "page": 85
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage. En U0if, bande tampon vers la zone N engazonnée et plantée ponctuellement de feuillus peu inflammables, résineux interdits à titre indicatif. Éléments L.151-23 conservés",
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "stationnement": {
+    "texte": "Article non réglementé",
+    "page": 85
+  },
+  "reseaux": {
+    "eau_potable": "raccordement avec anti-retour",
+    "eaux_usees": "collectif si existant, sinon autonome conforme ; étude hydrogéologique en secteur défavorable",
+    "eaux_pluviales": "infiltration obligatoire sur le site, 50 l/m² imperméabilisé",
+    "page": 82
+  },
+  "vigilance": [
+    "Aucune maison neuve possible en U0 (loi Littoral, urbanisation diffuse). Extension d'une habitation existante possible : 30 % de la surface de plancher initiale, total plafonné à 250 m², emprise totale de 15 % (30 % aux Argentières), annexes 50 m² cumulés (p.81, 84)",
+    "Recul de 12 m vis-à-vis de toute zone N voisine écrit à l'article 7 pour toute la zone, en plus du cas U0if de l'article 2 (p.81, 83). Les limites de la zone N sont au règlement graphique, non lu",
+    "Le quartier des Argentières n'a pas d'indice de secteur : sa délimitation dépend du plan de zonage",
+    "Risque feu de forêt fort (lisière du massif) : PPRIF, débroussaillement 50 m, bande de 12 m libre de végétaux inflammables (p.17, 83)",
+    "Exceptions des articles 6 et 7 : « peut être admise », faculté du service instructeur",
+    "Commune littorale : la loi Littoral prime sur toute lecture extensive du règlement"
+  ]
+}

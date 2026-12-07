@@ -1,0 +1,204 @@
+{
+  "_doc": "Fiche zone PLU de Lacanau analysée par Claude (agent) depuis le cloud via /api/terrain/reglement. Pages = pagination du fichier PDF (la page imprimée en pied de page vaut page PDF moins 1). Lu : sommaire (p.2-8), dispositions générales (p.9-10), zone UZ et secteurs UZd, UZe, UZi, UZs (UZs1, UZs2) (p.109-119), annexe 2 définitions (p.183-205). Non lu : règlement graphique (marges de recul éventuelles qui priment sur l'article UZ 6, espaces verts protégés, EBC, limites des sous-secteurs), PPRif, servitudes. Le tableau des clôtures (p.117) est sur deux colonnes mélangées à l'extraction, relu dans son contexte.",
+  "document": {
+    "nom": "PLU de Lacanau, règlement écrit (modification n°2)",
+    "partition": "DU_33214",
+    "gpu_doc_id": "54a7fe54437c0646a9ff169de7f27e3c",
+    "idurba": "33214_PLU_20261118",
+    "fichier": "33214_reglement_20261118.pdf",
+    "approbation": "2026-11-18",
+    "approbation_a_verifier": "page de garde : modification n°2 approuvée le 18/11/2026 (élaboration 11/05/2017, révision allégée n°1 31/12/2019, modification n°1 18/09/2024, DPMEC n°1 17/11/2025), reçue en préfecture le 23/11/2026. Publié sur le Géoportail le 01/12/2026, statut en vigueur",
+    "communes": [
+      "Lacanau"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Lacanau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Ancienne ZAC de l'Ardilouse (clôturée en octobre 2009). Secteurs : UZd habitat individuel ; UZe équipements, commerces, sports et loisirs (centre de loisirs de l'Ardilouse) ; UZi hébergements groupés près du golf ; UZs secteurs déjà urbanisés (SDU), sous-secteurs UZs1 et UZs2. Démolitions soumises à permis de démolir, clôtures à déclaration préalable",
+    "page": 109
+  },
+  "interdits": {
+    "texte": "Artisanat, industrie, agricole (sauf bâtiments forestiers), HLL, habitations mobiles, installations classées hors conditions, camping et caravanage, caravanes et camping-cars isolés, gravières et carrières, aires d'accueil des gens du voyage, affouillements hors article 2",
+    "UZe": "habitations autres qu'hôtels, résidences de tourisme et logements de gardiennage ; PRL",
+    "UZi": "commerces ; PRL",
+    "UZs": "toute construction nouvelle non admise à l'article 2",
+    "page": 109
+  },
+  "autorises_sous_conditions": {
+    "general": {
+      "texte": "Services publics et équipements d'intérêt collectif ; affouillements liés ; hors UZs, installations classées compatibles",
+      "page": 110
+    },
+    "UZd": {
+      "texte": "Constructions d'habitation",
+      "page": 110
+    },
+    "UZe": {
+      "texte": "Commerces, activités et loisirs, hôtels et résidences de tourisme, affouillements liés à la mise en état des sols",
+      "page": 110
+    },
+    "UZi": {
+      "texte": "Habitations, hôtels, résidences de tourisme ; équipements et services limités à 1 m² par logement créé",
+      "page": 110
+    },
+    "UZs": {
+      "texte": "Habitations ; annexes d'habitation dans un rayon de 15 m de la construction principale. UZs2 : annexes techniques des hôtels et résidences de tourisme à 15 m au plus, 20 m² chacune, 50 m² au total",
+      "page": 110
+    },
+    "espaces_verts_proteges": {
+      "texte": "Constructions interdites sauf accès sans autre possibilité, piscines non couvertes et annexes techniques, sports et loisirs non couverts, clôtures, réseaux, stationnements naturels, sous-sols sans abattre de masses d'arbres ni modifier le sol, reconstitution après démolition, extension mesurée de 10 % de la surface de plancher",
+      "page": 110
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés ; refus possible si dangereux. Nouveaux accès individuels directs interdits sur la RD106E4 (route de l'Atlantique), la route du Baganais, le chemin des Manchets et le chemin de Pipeyrous (seuls les accès groupés sécurisés). Visibilité de 50 m de part et d'autre pour les accès d'ensembles de constructions. UZi et UZs2 : circulations piétonnes reliant au moins 70 % des habitations aux espaces communs",
+    "routes_departementales": "nouveaux accès sur la RD6 interdits hors agglomération",
+    "page": 111
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "UZs1 : 50 % ; UZd : 60 % ; UZi et UZs2 : 80 % ; UZe : sans objet",
+    "par_secteur": {
+      "UZs1": 50,
+      "UZd": 60,
+      "UZi": 80,
+      "UZs2": 80,
+      "UZe": null
+    },
+    "definition_lexique": "Annexe 2, définition Emprise au sol (p.192) : projection verticale tous débords et surplombs inclus ; exclus les sous-sols, terrasses de moins de 0,60 m, isolation extérieure ajoutée de 0,50 m au plus ; annexes et piscines comptent dans l'emprise",
+    "page": 116
+  },
+  "hauteur": {
+    "regle": "UZd et UZs1 : 7,00 m au faîtage, 6,00 m à l'égout ou à l'acrotère. UZi et UZs2 : 7,00 m et 6,00 m. UZe : 12,70 m au faîtage, 9,00 m à l'égout ou à l'acrotère, sans règle pour les installations techniques nécessaires",
+    "par_secteur": {
+      "UZd_UZs1_UZi_UZs2": {
+        "faitage_m": 7,
+        "egout_acrotere_m": 6
+      },
+      "UZe": {
+        "faitage_m": 12.7,
+        "egout_acrotere_m": 9
+      }
+    },
+    "annexes": "annexes non accolées : 3,00 m à l'égout ou à l'acrotère, 4,70 m au faîtage",
+    "mesure": "à partir du sol naturel avant travaux. Annexe 2, définition Hauteur (p.195) : à l'alignement, référence = niveau de l'espace public au droit de la façade ; en recul, sol naturel avant travaux en tout point. Construction en limite séparative sans précision : mesurée depuis le fonds le plus élevé. Pignon face à la limite : le point le plus haut fait référence",
+    "page": 116
+  },
+  "recul_voie": {
+    "regle": "En l'absence de marge au plan. UZd et UZs1 : 5 m des voies et emprises publiques. UZe : alignement ou 5,00 m au moins. UZi et UZs2 : alignement ou 2,50 m au moins",
+    "par_secteur": {
+      "UZd_UZs1": 5,
+      "UZe": "0 ou 5 et plus",
+      "UZi_UZs2": "0 ou 2,5 et plus"
+    },
+    "a_verifier": "en UZd et UZs1 le texte dit « à une distance de 5 m », sans « minimum » : distance fixe ou minimale à confirmer",
+    "routes_departementales_hors_agglo": "RD6 : habitations 35 m de l'axe, autres 25 m ; RD6E4, RD104E4 : habitations 10 m, autres 8 m ; dérogations pour extensions et annexes déjà dans le recul",
+    "page": 113
+  },
+  "limites_separatives": {
+    "regle": "UZd et UZs1 : 4 m au moins d'une limite, 2,50 m minimum des autres ; extensions et annexes en limite possibles si la longueur cumulée sur chaque limite ne dépasse pas 10 m. UZi et UZs2 : en limite ou à 2,50 m au moins. UZe : 5 m au moins (sauf annexes)",
+    "min_m": 2.5,
+    "piscines": "3 m au moins des limites séparatives, toute la zone",
+    "fosses_crastes": "5 m minimum des berges des fossés, crastes et cours d'eau",
+    "existant": "extension d'une construction existante implantée autrement sans réduire le retrait",
+    "page": 114
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle (UZs : annexes à 15 m au plus de la construction principale, article 2)",
+    "pages": [
+      110,
+      115
+    ]
+  },
+  "aspect_general": {
+    "texte": "Murs de préférence dans des tons soutenus ; façade sur voie avec ouvertures réelles (sauf annexes et façades de moins de 4 m). Matériaux : UZd, UZi, UZs bois traité en teintes sombres ou naturelles à privilégier ; UZe matériaux naturels",
+    "page": 117
+  },
+  "toiture": {
+    "types": "constructions traditionnelles non en terrasse : tuile d'aspect terre cuite naturelle ; toitures terrasses possibles (le texte les exclut seulement de la règle de pente)",
+    "pente_pct": "entre 20 % et 45 %",
+    "pente_deg": null,
+    "verandas": "règle non applicable aux vérandas",
+    "page": 117
+  },
+  "facades": {
+    "texte": "Tons soutenus de préférence ; bois sombre ou naturel privilégié (UZd, UZi, UZs)",
+    "page": 117
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre hors ouvertures sur la façade sur voie",
+    "page": 117
+  },
+  "annexes": {
+    "definition": "Annexe 2 (p.184) : construction secondaire de dimensions réduites, accolée ou non, sans accès direct depuis la construction principale (sinon extension). Pergolas, carports, abris sont des annexes. La définition dit qu'une piscine n'en est pas une puis cite les piscines dans la liste des annexes : contradiction",
+    "hauteur": "3,00 m à l'égout ou à l'acrotère, 4,70 m au faîtage",
+    "limites": "UZd et UZs1 : en limite si 10 m cumulés au plus par limite ; UZe : règle des 5 m non applicable aux annexes",
+    "UZs": "dans un rayon de 15 m de la construction principale",
+    "piscines": "3 m des limites ; comptées dans l'emprise au sol (définition)",
+    "pages": [
+      110,
+      114,
+      116,
+      184,
+      192
+    ]
+  },
+  "clotures": {
+    "sur_voie": "soit haie d'essences locales variées de 1,80 m au plus doublée ou non d'un grillage derrière ; soit planches verticales ajourées ou jointes d'aspect naturel, neutre ou sombre de 1,50 m au plus ; soit claire-voie poteaux et lisses bois horizontales de 1,20 m au plus ; dépassement ponctuel pour prolonger les clôtures voisines",
+    "sur_voie_max_m": 1.8,
+    "limites_separatives": "1,80 m de hauteur totale, 2,50 m pour une haie ; parties latérales au contact de la voie harmonisées avec la clôture sur rue",
+    "limites_max_m": 1.8,
+    "interdits": "matériaux inflammables, murs pleins ou bahuts, panneaux béton ou PVC",
+    "existant": "clôtures d'intérêt architectural conservées",
+    "page": 117
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "UZd, UZe, UZi, UZs : 1 arbre de haute tige pour 50 m² de plancher ; espaces libres plantés de végétation locale ; marges de recul conservées en état forestier débroussaillé ou en jardin paysager. UZd et UZs1 : opérations de plus de 4 lots ou 4 logements, 30 % de la surface constructible en pleine terre accessible et plantée, dont la moitié d'un seul tenant (aires de repos et de jeux) ; annexes et locaux techniques masqués par la végétation. Espaces verts protégés : végétation arborée conservée",
+    "operations_plus_4_lots_pct": 30,
+    "pages": [
+      118,
+      119
+    ]
+  },
+  "stationnement": {
+    "logement": "UZd, UZi, UZs : 2 places par logement au minimum",
+    "hotels": "1 place par 50 m² de surface de plancher, au moins 1 par logement ; UZe : 1 place par unité d'hébergement, parcs verts de 40 m² par véhicule",
+    "hebergement_groupe": "places individuelles jouxtant les habitations interdites ; garages fermés intégrés ou regroupés ; parkings périphériques en espaces verts de 40 m² par véhicule ou parkings de 25 places au plus",
+    "impossibilite": "autre terrain avec preuve de réalisation",
+    "page": 118
+  },
+  "reseaux": {
+    "eau_potable": "raccordement",
+    "eaux_usees": "réseau collectif",
+    "eaux_pluviales": "excédent vers réseaux ou fossés",
+    "reseaux_divers": "obligatoirement souterrains, réseaux aériens enterrés lors des extensions ou renforcements ; transformateurs intégrés ou masqués",
+    "antennes": "antennes individuelles de réception interdites, antennes collectives possibles",
+    "fibre": "raccordement ou fourreau",
+    "pages": [
+      112,
+      119
+    ]
+  },
+  "vigilance": [
+    "Ancienne ZAC de l'Ardilouse. Maison individuelle et extension possibles en UZd, UZs (UZs1, UZs2) et UZi ; pas d'habitation ordinaire en UZe (p.109-110)",
+    "Plans de prévention des risques (PPR littoral, PPRif feu de forêt) : leurs dispositions prévalent sur le règlement (p.9)",
+    "Débroussaillement obligatoire : 50 m autour des constructions, 10 m de part et d'autre des voies d'accès privées, dans les zones à moins de 200 m de bois, forêts, landes (p.10)",
+    "Arrêté du 11/07/2005 protection de la forêt contre l'incendie en Gironde : bande inconstructible de 12 m minimum entre les constructions et l'espace forestier (p.10)",
+    "Espaces boisés classés et emplacements réservés : voir le document graphique (p.9)",
+    "Commune littorale (loi Littoral, bande des 100 m hors espaces urbanisés, définition p.185) ; site inscrit des Étangs girondins sur une partie de la commune (servitude AC2, avis de l'architecte des Bâtiments de France possible), à vérifier sur la liste et le plan des servitudes",
+    "Marges de recul éventuelles au plan de zonage priment sur l'article UZ 6 (p.113) ; plan non lu",
+    "Article UZ 1 renvoie à « l'article UZ.1 » pour les conditions des installations classées (renvoi circulaire, p.109)",
+    "Recul UZd et UZs1 : « à une distance de 5 m », fixe ou minimale (p.113)",
+    "Antennes individuelles interdites (p.112) : contrainte forte pour les paraboles",
+    "Pente de toiture exprimée en pourcentage (20 à 45 %), pas en degrés (p.117)",
+    "Secteur boisé : PPRif, débroussaillement 50 m et bande de 12 m (p.10)"
+  ]
+}

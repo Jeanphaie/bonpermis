@@ -1,0 +1,188 @@
+{
+  "_doc": "Fiche zone UK du PLU d'Urrugne (secteur UKi) analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF. Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et glossaire (p.5-13), zone UK (p.77-85). Non lu : règlement graphique (trames espaces proches du rivage, aléas inondation, éléments L.151-19, linéaire commercial, emplacements réservés), OAP, annexes (PPR littoral Hendaye, servitudes, sursis à statuer), prescription surfacique 53. Le texte extrait perd parfois des lettres (ligatures) : chiffres relus dans leur contexte.",
+  "document": {
+    "nom": "PLU d'Urrugne, règlement écrit (pièce D)",
+    "partition": "DU_64545",
+    "gpu_doc_id": "0f6138362feb5faa465995db7023f0e4",
+    "idurba": "64545_PLU_20251206",
+    "fichier": "64545_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "approbation_a_verifier": "date de la dernière procédure (modification simplifiée n°2 du 6 décembre 2025) lue en page de garde (p.1) ; révision générale du 9 novembre 2019, modifications des 18/12/2021, 15/02/2025 et 21/06/2025. Publié au Géoportail le 15/12/2025, statut en vigueur",
+    "communes": [
+      "Urrugne"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Urrugne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone réservée aux constructions de loisirs : parcs résidentiels de loisirs, campings et caravanage, résidences de tourisme, centres de vacances et colonies. Secteur UKi : risque d'inondation (carte des aléas du projet de PPRI)",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Logements (sauf ceux de UK 2) ; industries nouvelles ; bâtiments agricoles et forestiers nouveaux ; commerces de gros ; cinémas et salles de spectacles ; centres de congrès ; sports ou loisirs motorisés ; parcs d'attractions ; dépôts de véhicules non liés à une activité existante ; affouillements et exhaussements sauf nécessaires à une autorisation et sauf piscines ; en UKi, caves, sous-sols et garages en sous-sol",
+    "page": 77
+  },
+  "autorises_sous_conditions": {
+    "loisirs": {
+      "texte": "Campings et caravanage ; HLL et résidences mobiles de loisirs dans des PRL, villages vacances ou campings",
+      "pages": [
+        77,
+        78
+      ]
+    },
+    "logement": {
+      "texte": "Logements de fonction et de gardiennage liés aux campings et HLL",
+      "page": 78
+    },
+    "commerces_restauration": {
+      "texte": "Commerces et restauration liés aux campings et HLL, sur la même unité foncière ; aires de jeux et de sports idem",
+      "page": 78
+    },
+    "equipements": {
+      "texte": "Équipements d'intérêt collectif liés à la voirie et aux réseaux ne pouvant être implantés ailleurs",
+      "page": 78
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre des cours d'eau, 10 m pour l'Untxin et la Bidassoa (clôtures comprises). Le texte UK ne cite pas la limite haute de berge comme point de départ",
+      "page": 78
+    },
+    "inondation": {
+      "texte": "Trame hachurée bleue ou indice « i » : constructions nouvelles interdites en aléas fort et moyen, aléa faible hors secteurs urbanisés et zones hydrogéomorphologiques ; en aléa faible des secteurs urbanisés, constructions autorisées dans la zone possibles sous prescriptions (rehausse de plancher)",
+      "page": 78
+    },
+    "mixite_sociale": {
+      "texte": "Non réglementé",
+      "page": 78
+    }
+  },
+  "acces": {
+    "regle": "Refus possible si desserte insuffisante ou accès dangereux ; nombre d'accès limitable ; impasses avec retournement",
+    "a_verifier": "phrase finale de UK 13 contradictoire : « les dispositions ne sont pas applicables à toutes les opérations, y compris aux terrains issus des divisions »",
+    "page": 84
+  },
+  "emprise": {
+    "max_pct": 15,
+    "regle": "15 % de la superficie du terrain au plus",
+    "definition": "Emprise au sol : projection verticale du volume, débords et surplombs inclus, hors modénature, marquises et débords de toiture non soutenus ; piscines (éléments ne formant pas un espace clos ou couvert) et ouvrages techniques de réseaux exclus (p.12) ; piscines exclues",
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "hauteur": {
+    "max_m": 7,
+    "regle": "7 m au faîtage",
+    "mesure": "point de départ non précisé pour le plafond de 7 m ; les prospects sont mesurés à partir du sol naturel",
+    "prospect_voie": "H ≤ D par rapport au point le plus proche de l'alignement opposé",
+    "prospect_limites": "H ≤ D + 3 m ; dépassement d'1 m pour un pignon sur la limite (alors que l'implantation en limite est exclue par UK 5)",
+    "extension": "extension d'un bâtiment plus haut : hauteur de l'existant à ne pas dépasser",
+    "annexes": "annexes séparées implantées à 2 m d'une limite : 2,70 m à l'égout et 3,50 m au faîtage au plus",
+    "page": 80
+  },
+  "recul_voie": {
+    "regle": "Constructions (nu du mur de façade, balcon non compris), résidences mobiles, emplacements de tente et de caravane : recul d'au moins 10 m de l'alignement actuel ou projeté des voies publiques et privées ouvertes à la circulation",
+    "min_m": 10,
+    "exceptions_de_droit": "raisons techniques ou de sécurité (angle de voies), piscines couvertes ou non (plages comprises), ouvrages techniques de réseaux",
+    "page": 79
+  },
+  "limites_separatives": {
+    "regle": "Ordre discontinu obligatoire : distance au moins égale à la hauteur (D = H), minimum 8 m",
+    "min_m": 8,
+    "exceptions": "saillies ; piscines couvertes ou non (plages comprises) ; annexes séparées de l'habitation à 2 m d'une limite si 2,70 m à l'égout et 3,50 m au faîtage au plus, en respectant les autres limites ; ouvrages techniques de réseaux",
+    "page": 79
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle",
+    "page": 79
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux) ; bâtiments d'équipement et constructions légères avec matériaux de façade limitant l'impact visuel",
+    "page": 80
+  },
+  "toiture": {
+    "types": "au moins deux pentes pour les constructions principales",
+    "pente_min_pct": 37,
+    "pente": "compatible avec le matériau, 37 % minimum",
+    "materiau": "périmètre MH : tuile canal ; hors périmètre : tuile canal ou aspect similaire, terre cuite tons brouillés ; exceptions techniques",
+    "terrasses": "toitures terrasses ou végétalisées seulement pour liaisons, balcons et terrasses avec façades décalées, extensions en RDC ou volumes secondaires, annexes avec intégration paysagère démontrée",
+    "solaire": "intégré ou en superstructure, 10 cm au plus au-dessus du galbe ; au sol seulement si impossibilité en toiture, avis ABF ou sol pollué",
+    "pages": [
+      80,
+      81,
+      83
+    ]
+  },
+  "facades": {
+    "materiaux": "pierre naturelle, enduits blancs, bardages et colombages bois naturels ou peints en rouge basque (RAL 3011) ou vert foncé (bleu Fontarabie ou luzien hors périmètre MH)",
+    "interdits_perimetre_MH": "matériaux d'imitation, matériaux à enduire laissés nus",
+    "equipements": "climatiseurs et pompes à chaleur non visibles depuis le domaine public",
+    "pages": [
+      81,
+      83
+    ]
+  },
+  "ouvertures": {
+    "regle": "Périmètre MH : menuiseries de préférence bois à petits bois, blanc cassé ; contrevents bois à larges lames ; zinc",
+    "page": 81
+  },
+  "annexes": {
+    "hauteur_max_m": 3.5,
+    "regle": "annexes séparées : toiture en tuiles, couleur de l'habitation ou terre cuite ; murs identiques à la construction principale ; une pente pour annexes isolées de moins de 20 m². Implantation à 2 m d'une limite si 2,70 m à l'égout et 3,50 m au faîtage",
+    "piscines": "couvertes ou non (plages comprises) : hors recul de 10 m sur voie et hors règle de limites séparatives ; exclues de l'emprise ; vidange interdite dans le réseau séparatif",
+    "pages": [
+      79,
+      81,
+      82,
+      85
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.5,
+    "types_sur_voie": "mur bahut de 0,60 m au plus surmonté de claire-voie, total 1,50 m ; haies vives mélangées ou claires-voies, 1,50 m ; murs pleins ou pierres levées, 1,20 m",
+    "limites_separatives_max_m": 2,
+    "limites_mur_plein_max_m": 1.5,
+    "inondation": "trame bleue : murs et murs bahuts interdits",
+    "declaration_prealable": "clôtures soumises à déclaration préalable",
+    "pages": [
+      77,
+      82
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Intégration végétale des constructions ; arbres anciens maintenus autant que possible ; haies existantes en bordure et le long des voies conservées sauf desserte ; espaces libres liés aux hébergements : au moins 5 arbres de haute tige pour 1000 m² de terrain (arbres existants comptés) ; sols d'allées et stationnements à caractère naturel (herbe, stabilisé, empierrement)",
+    "stationnement": "parcs à l'air libre de plus de 200 m² : 1 arbre de haute tige pour 4 places",
+    "soutenements": "différences de niveau traitées en talus plantés, murs de soutènement de 1,50 m au plus",
+    "espaces_verts_proteges_L151_23": "abattage soumis à déclaration préalable, replantation au moins équivalente",
+    "page": 83
+  },
+  "stationnement": {
+    "regle": "Places correspondant aux besoins, hors voies publiques, sur le terrain même. Pas de ratio chiffré",
+    "page": 84
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "pas de rejet dans le réseau séparatif ; infiltration à la parcelle si pas de réseau ; rétention pour une pluie de 88 mm/m², débit de fuite 3 l/s/ha, dès 40 m² imperméabilisés supplémentaires ; noues paysagères possibles",
+    "electricite_telecom": "branchements enterrés ou dissimulés en façade ; fibre à prévoir",
+    "pages": [
+      83,
+      85
+    ]
+  },
+  "vigilance": [
+    "Zone de loisirs : aucune maison d'habitation libre ; seuls les logements de fonction et de gardiennage liés à l'activité sont admis (p.77-78)",
+    "Emprise 15 %, recul 10 m sur voie et 8 m minimum des limites (D = H) : zone très contrainte (p.79-80)",
+    "Secteur UKi et trame inondation (projet de PPRi) : caves et sous-sols interdits, constructions nouvelles interdites en aléas fort et moyen (p.77-78)",
+    "Bande inconstructible le long des cours d'eau : 6 m, 10 m pour l'Untxin et la Bidassoa (p.78)",
+    "Sites inscrits : prescriptions ABF prioritaires (p.77)",
+    "Phrase de UK 13 sur l'application aux divisions mal rédigée (p.84)",
+    "Pas de règle espaces proches du rivage écrite en UK, alors que des campings peuvent s'y trouver : vérifier au plan de zonage et au PPR littoral"
+  ]
+}

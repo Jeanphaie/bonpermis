@@ -1,0 +1,184 @@
+{
+  "_doc": "Fiche zone PLU de Lacanau analysée par Claude (agent) depuis le cloud via /api/terrain/reglement. Pages = pagination du fichier PDF (la page imprimée en pied de page vaut page PDF moins 1). Lu : sommaire (p.2-8), dispositions générales (p.9-10), zone UE et secteur UEm (p.84-93), annexe 2 définitions (p.183-205). Pages 86 et 90 très courtes à l'extraction (peut-être des schémas), contenu textuel cohérent. Non lu : OAP du pôle d'échanges (UEm), règlement graphique, servitudes. Hors UEm, emprise et hauteur ne sont pas réglementées par le texte.",
+  "document": {
+    "nom": "PLU de Lacanau, règlement écrit (modification n°2)",
+    "partition": "DU_33214",
+    "gpu_doc_id": "54a7fe54437c0646a9ff169de7f27e3c",
+    "idurba": "33214_PLU_20261118",
+    "fichier": "33214_reglement_20261118.pdf",
+    "approbation": "2026-11-18",
+    "approbation_a_verifier": "page de garde : modification n°2 approuvée le 18/11/2026 (élaboration 11/05/2017, révision allégée n°1 31/12/2019, modification n°1 18/09/2024, DPMEC n°1 17/11/2025), reçue en préfecture le 23/11/2026. Publié sur le Géoportail le 01/12/2026, statut en vigueur",
+    "communes": [
+      "Lacanau"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Lacanau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone affectée principalement aux équipements publics, services, commerces et destinations recevant du public. Secteur UEm : pôle d'échanges multimodal de Lacanau-Océan. Une OAP s'applique en complément. Démolitions soumises à permis de démolir, clôtures à déclaration préalable",
+    "page": 84
+  },
+  "interdits": {
+    "texte": "Toute construction nouvelle sauf services publics ou d'intérêt collectif et équipements sportifs, de loisirs, culturels. Interdits : habitat, commerce, bureaux et installations classées hors article 2 ; industrie, artisanat, agricole, forestier, entrepôt ; caravanes isolées, carrières, HLL, dépôts, parcs d'attractions, garages collectifs de caravanes, camping, PRL ; affouillements hors article 2 ; éoliennes de plus de 20 m. Constructions interdites dans les espaces verts protégés",
+    "page": 84
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "Installations classées liées et nécessaires aux équipements d'intérêt collectif",
+      "page": 85
+    },
+    "logement": {
+      "texte": "Logement de fonction nécessaire au fonctionnement, à la surveillance ou au gardiennage, dans le bâtiment d'exploitation ou sur son unité foncière ; logements d'hébergement saisonnier groupés dans un volume simple et collectif",
+      "page": 85
+    },
+    "affouillements_exhaussements": {
+      "texte": "Plus de 100 m² et plus de 2,00 m de haut s'ils sont nécessaires aux équipements (cimetières, cours d'école, stationnements) ; autres liés aux occupations admises",
+      "page": 85
+    },
+    "divers": {
+      "texte": "Aires de stationnement ; ouvrages techniques des services publics",
+      "page": 85
+    },
+    "secteur_UEm": {
+      "texte": "Installations et constructions commerciales liées aux mobilités du pôle d'échanges multimodal",
+      "page": 85
+    },
+    "boisements_proteges": {
+      "texte": "Seules les occupations sans abattage (sauf raison sanitaire)",
+      "page": 85
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par fonds voisin ; accès par la voie la moins dangereuse. Voies adaptées à l'importance et à la destination des constructions",
+    "routes_departementales": "nouveaux accès sur RD3, RD6, RD6E5 interdits hors agglomération ; consultation du Centre routier départemental",
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementée hors secteur UEm. UEm : 5 % de la surface du terrain, implantation compatible avec l'OAP",
+    "par_secteur": {
+      "UEm": 5
+    },
+    "definition_lexique": "Annexe 2, définition Emprise au sol (p.192) : projection verticale tous débords et surplombs inclus ; exclus les sous-sols, terrasses de moins de 0,60 m, isolation extérieure ajoutée de 0,50 m au plus ; annexes et piscines comptent dans l'emprise",
+    "page": 89
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Non réglementée hors secteur UEm. UEm : 5 m",
+    "par_secteur": {
+      "UEm": 5
+    },
+    "mesure": "point de mesure non précisé à l'article UE 10 : définition du lexique. Annexe 2, définition Hauteur (p.195) : à l'alignement, référence = niveau de l'espace public au droit de la façade ; en recul, sol naturel avant travaux en tout point. Construction en limite séparative sans précision : mesurée depuis le fonds le plus élevé. Pignon face à la limite : le point le plus haut fait référence",
+    "pages": [
+      89,
+      195
+    ]
+  },
+  "recul_voie": {
+    "regle": "Voies autres que départementales : à l'alignement, ou à 1 m minimum, ou en continuité de l'alignement ou du recul des constructions riveraines",
+    "min_m": 0,
+    "routes_departementales_hors_agglo": "RD6 : habitations 35 m de l'axe, autres 25 m ; RD3, RD6E5 : habitations 25 m, autres 20 m ; RD6E4, RD104E4 : habitations 10 m, autres 8 m ; dérogations pour extensions et annexes déjà dans le recul",
+    "page": 88
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 2 m au moins",
+    "min_m": 2,
+    "annexes": "annexes non accolées sur plusieurs limites possibles",
+    "existant": "extension d'une construction existante implantée autrement sans réduire le retrait",
+    "fosses_crastes": "5 m minimum des berges des fossés, crastes et cours d'eau, ou de l'axe s'ils sont busés",
+    "page": 88
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Sans objet",
+    "page": 89
+  },
+  "aspect_general": {
+    "texte": "Pas d'atteinte au caractère des lieux ; volume, aspect et matériaux en harmonie avec les constructions avoisinantes ; imitations de matériaux proscrites. Façades latérales, arrière et annexes traitées avec soin ; façade principale sur voie avec ouvertures réelles (sauf annexes et façades de moins de 4 m)",
+    "secteur_UEm": "inscription discrète dans l'ambiance forestière, lignes simples, teintes sombres ou neutres comme le bois",
+    "pages": [
+      89,
+      91
+    ]
+  },
+  "toiture": {
+    "types": "constructions traditionnelles : toiture terrasse interdite ; deux pentes ou plus en tuiles de teinte claire, sauf annexes accolées de moins de 3,10 m invisibles des emprises publiques et équipements publics",
+    "pente_deg": null,
+    "annexes": "annexes séparées : une pente en tuiles claires autorisée",
+    "hll": "HLL en bois avec toiture en tuiles de teinte claire (alors que les HLL sont interdites à l'article UE 1)",
+    "page": 89
+  },
+  "facades": {
+    "texte": "Façades peintes ou enduites à la chaux naturelle ou dans des tons soutenus, sauf couleurs agressives, ou matériau apparent de qualité (brique, pierre, bois, verre)",
+    "interdits": "matériaux à enduire laissés nus, imitations de matériaux",
+    "pages": [
+      89,
+      90
+    ]
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre hors obligation d'ouvertures sur la façade sur voie",
+    "page": 89
+  },
+  "annexes": {
+    "definition": "Annexe 2 (p.184) : construction secondaire de dimensions réduites, accolée ou non, sans accès direct depuis la construction principale (sinon extension). Pergolas, carports, abris sont des annexes. La définition dit qu'une piscine n'en est pas une puis cite les piscines dans la liste des annexes : contradiction",
+    "toiture": "une pente en tuiles claires pour les annexes séparées",
+    "limites": "sur plusieurs limites possibles",
+    "pages": [
+      88,
+      89,
+      184
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.5,
+    "mur_plein_max_m": 0.7,
+    "texte": "Clôtures sur voie limitées à 1,50 m ; murs bahuts pleins de 0,70 m au plus surmontés d'un ajouré ; 1,60 m possible le long d'une voie à fortes nuisances",
+    "limites_separatives": "pas de règle écrite",
+    "secteur_UEm": "dispositifs à claire-voie simples : bois naturel (paddock, ganivelle) ou treillis soudé à large maille verticale gris ou vert",
+    "page": 91
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage imposé. Essences locales recommandées ; EBC soumis à L.113-1 ; boisements à protéger conservés, abattage pour raison sanitaire compensé, bande de 5 m autour des troncs",
+    "page": 91
+  },
+  "stationnement": {
+    "texte": "Stationnement hors voies publiques selon les besoins, sans ratio chiffré ; PMR ; vélos L.151-30 à 37",
+    "page": 91
+  },
+  "reseaux": {
+    "eau_potable": "raccordement avec anti-retour",
+    "eaux_usees": "réseau collectif ; à défaut autonome agréé",
+    "eaux_pluviales": "excédent vers réseaux ou fossés ; rejet dans les eaux usées interdit",
+    "fibre": "raccordement ou fourreau",
+    "pages": [
+      87,
+      93
+    ]
+  },
+  "performances_energetiques": {
+    "texte": "Il n'est pas fixé de règle",
+    "page": 92
+  },
+  "vigilance": [
+    "Zone d'équipements : maison individuelle interdite ; seuls les logements de gardiennage et d'hébergement saisonnier collectif sont admis (p.84-85)",
+    "Plans de prévention des risques (PPR littoral, PPRif feu de forêt) : leurs dispositions prévalent sur le règlement (p.9)",
+    "Débroussaillement obligatoire : 50 m autour des constructions, 10 m de part et d'autre des voies d'accès privées, dans les zones à moins de 200 m de bois, forêts, landes (p.10)",
+    "Arrêté du 11/07/2005 protection de la forêt contre l'incendie en Gironde : bande inconstructible de 12 m minimum entre les constructions et l'espace forestier (p.10)",
+    "Espaces boisés classés et emplacements réservés : voir le document graphique (p.9)",
+    "Commune littorale (loi Littoral, bande des 100 m hors espaces urbanisés, définition p.185) ; site inscrit des Étangs girondins sur une partie de la commune (servitude AC2, avis de l'architecte des Bâtiments de France possible), à vérifier sur la liste et le plan des servitudes",
+    "OAP applicable à la zone et au secteur UEm (pôle d'échanges) : non lue (p.84, 89)",
+    "Hauteur et emprise non réglementées hors UEm (p.89)",
+    "Incohérence : HLL interdites à l'article UE 1 mais leur aspect est réglé à l'article UE 11 (p.84, 89)",
+    "Retrait de 5 m des fossés et crastes (p.88)"
+  ]
+}

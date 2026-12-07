@@ -1,0 +1,146 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UE (p.77-80). Intertitres en couleur non extraits. Non lu : règlement graphique (secteurs inondables de la Leyre, EBC, éléments protégés), annexes. Hauteur et reculs fixés par le texte ; emprise non réglementée.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine destinée aux équipements publics structurants (scolaires et sportifs notamment), entièrement desservie par l'assainissement collectif",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Industrie et entrepôt ; agricole et forestier ; hébergement hôtelier et commerce ; garages collectifs et stationnement de caravanes ; loisirs motorisés ; parcs d'attractions ; dépôts ; abris précaires ; carrières, affouillements et exhaussements non nécessaires ; ICPE soumises à autorisation ; toute construction (sauf services publics) à moins de 10 m d'un cours d'eau",
+    "secteurs_inondables_Leyre": "caves, sous-sols, affouillements, exhaussements et clôtures pleines interdits dans les secteurs UE inondables reportés au règlement graphique",
+    "page": 77
+  },
+  "autorises_sous_conditions": {
+    "icpe_declaration": {
+      "texte": "ICPE soumises à déclaration admises sans nuisances",
+      "page": 77
+    },
+    "logement_gardien": {
+      "texte": "Habitation seulement si directement liée et nécessaire au gardiennage des constructions et installations autorisées",
+      "page": 77
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 77
+    }
+  },
+  "acces": {
+    "regle": "Accès direct obligatoire sur une voie publique, adapté à la sécurité, à l'incendie et à l'opération ; accès imposable sur la voie la moins gênante",
+    "largeur": "non chiffrée",
+    "pages": [
+      77,
+      78
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "page": 79
+  },
+  "hauteur": {
+    "max_m": 16,
+    "regle": "constructions principales : 16 m mesurés à l'égout du toit, à l'acrotère ou au faîtage",
+    "mesure": "depuis le terrain naturel (lexique) ; le texte ne précise pas lequel des trois points s'applique",
+    "annexes": "aucune règle propre",
+    "page": 79
+  },
+  "recul_voie": {
+    "regle": "Nouvelles constructions à 5 m minimum de la limite d'emprise existante ou projetée des voies publiques et privées et des espaces publics",
+    "min_m": 5,
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "routes_departementales_hors_agglomeration": "marges de l'article 9 des dispositions générales",
+    "pages": [
+      78,
+      79,
+      15
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait de toutes les limites, 3 m minimum",
+    "min_m": 3,
+    "exceptions": "« peut être admise » pour extension ou réhabilitation dans l'implantation existante. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 79
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 79
+  },
+  "aspect_general": {
+    "texte": "Éléments L.151-19 préservés. Murs aveugles et pignons interdits sur les façades bordant les voies. Installations techniques intégrées aux constructions sauf impératif ; locaux déchets masqués (muret, claire-voie, haie). Matériaux bruts à enduire laissés nus interdits",
+    "page": 79
+  },
+  "toiture": {
+    "regle": "Aucune règle de toiture",
+    "pente_pct": null,
+    "page": 79
+  },
+  "facades": {
+    "texte": "Matériaux non conçus pour rester apparents interdits à nu ; pas de murs aveugles sur voie",
+    "page": 79
+  },
+  "ouvertures": {
+    "texte": "Aucune règle",
+    "page": 79
+  },
+  "annexes": {
+    "texte": "Aucune règle propre",
+    "page": 79
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas de hauteur ni de type imposés. Terrain jouxtant une zone N : haies et clôtures admises si elles ne sont pas en végétaux secs (brande, genêt, bruyère)",
+    "inondable": "clôtures pleines interdites en secteur inondable",
+    "declaration": "déclaration préalable sur toute la commune",
+    "pages": [
+      79,
+      77,
+      18
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage. Pleine terre inconstructible même en léger ou enterré ; parkings : 1 arbre pour 4 places, revêtements poreux ; parkings enterrés sous 0,70 m de terre",
+    "page": 80
+  },
+  "stationnement": {
+    "texte": "Article non réglementé",
+    "page": 80
+  },
+  "reseaux": {
+    "eau_potable": "raccordement avec anti-retour ; constructions à proximité du réseau incendie public suffisant",
+    "eaux_usees": "raccordement au collectif",
+    "eaux_pluviales": "infiltration obligatoire sur le site, 50 l/m² imperméabilisé",
+    "telecom": "en souterrain",
+    "pages": [
+      78,
+      80
+    ]
+  },
+  "vigilance": [
+    "Zone d'équipements : une maison individuelle n'y est pas possible, seul un logement de gardien lié et nécessaire aux équipements (p.77)",
+    "Hauteur de 16 m « à l'égout, à l'acrotère ou au faîtage » : point de mesure ambigu (p.79)",
+    "Secteurs inondables de la Leyre au règlement graphique (p.77)",
+    "Risques : PPRIF feu de forêt, remontées de nappe ; commune littorale (p.16, 17)"
+  ]
+}

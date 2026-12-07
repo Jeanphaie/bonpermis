@@ -1,0 +1,166 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone 2AUm (p.105-111). Pages 102-104 sans texte (intercalaires du titre des zones AU en image). Intertitres en couleur non extraits (dont un paragraphe sur les fossés à l'article 4, dont le début manque). Non lu : OAP du secteur de Marache (pièce 3), règlement graphique. Emprise, hauteur et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "2AUm",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation dominante d'habitat, secteur dit de Marache au nord du bourg. Le règlement présente toutes les zones AU comme des 2AU, mais la zone 2AUm dispose d'un règlement complet ouvrant l'urbanisation par opération d'ensemble",
+    "pages": [
+      9,
+      105
+    ]
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôt et artisanat ; agricole et forestier ; bureaux, hébergement hôtelier et commerce ; camping, caravanes, HLL, PRL ; loisirs motorisés ; parcs d'attractions ; dépôts ; abris précaires ; carrières, affouillements non nécessaires ; ICPE soumises à autorisation",
+    "page": 105
+  },
+  "autorises_sous_conditions": {
+    "operation_ensemble": {
+      "texte": "Urbanisation autorisée seulement par une opération d'ensemble publique ou privée valant aménagement de toute la zone, avec équipements internes de desserte par tous les réseaux",
+      "page": 105
+    },
+    "densite_mixite": {
+      "texte": "Densité minimale de 25 logements à l'hectare en individuel groupé et 40 logements à l'hectare en collectif ; au moins 30 % de logements sociaux",
+      "densite_individuel_groupe_lgt_ha": 25,
+      "densite_collectif_lgt_ha": 40,
+      "logements_sociaux_min_pct": 30,
+      "page": 105
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 105
+    }
+  },
+  "acces": {
+    "regle": "Selon le schéma de l'OAP : un accès depuis la rue Gambetta au nord et deux accès depuis la rue des Châtaigniers au sud. Accès d'au moins 3,5 m ; accès regroupés ; sas d'entrée avec portail en recul d'au moins 5 m pour conteneur à ordures",
+    "voies_nouvelles": "chaussée d'au moins 4 m ; cheminements piétons et cycles en site propre sur les voies primaires ; impasses avec demi-tour",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % du terrain d'assiette, annexes et piscines comprises",
+    "page": 107
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "6 m à l'égout ou à l'acrotère pour l'habitat individuel, 9 m pour l'habitat collectif",
+    "collectif_max_m": 9,
+    "faitage": "aucune hauteur au faîtage fixée",
+    "annexes": "aucune hauteur propre aux annexes ; 3,5 m en tout point pour une construction sur deux limites",
+    "mesure": "depuis le terrain naturel existant avant travaux (lexique)",
+    "exceptions": "équipements publics",
+    "page": 107
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de la limite d'emprise existante ou projetée des voies et espaces publics",
+    "min_m": 5,
+    "services_publics": "libres",
+    "page": 107
+  },
+  "limites_separatives": {
+    "regle": "Soit sur les deux limites latérales si 3,5 m au plus en tout point de la partie en limite ; soit sur une limite latérale avec 5 m de la limite libre ; soit en retrait de 5 m de toutes les limites",
+    "min_m": 5,
+    "en_limite_max_m": 3.5,
+    "page": 107
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 107
+  },
+  "ebc": {
+    "texte": "Constructions à 3 m minimum d'un EBC",
+    "page": 111
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-21) ; volet paysager ; clôtures en déclaration préalable ; démolitions soumises à autorisation ; pastiches interdits",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "toiture": {
+    "regle": "tuile canal ou aspect similaire en terre cuite claire, tuile brouillée, pentes 28 à 35 % ; toitures terrasses accessibles autorisées si non visibles depuis les voies et emprises publiques ; égouts et faîtages parallèles à la voie ; débords d'au moins 50 cm ; solaire intégré",
+    "pente_pct_min": 28,
+    "pente_pct_max": 35,
+    "page": 108
+  },
+  "facades": {
+    "texte": "Enduits chaux aérienne sans ciment, teintes pierre, sable, crème, ivoire ; enduits bruts peints ; menuiseries peintes, laquées ou pré-teintées, vernis et lasures ton bois interdits ; deux couleurs au plus ; vitrines sans bandeau continu entre immeubles",
+    "page": 108
+  },
+  "ouvertures": {
+    "regle": "baies verticales (hauteur au moins 1,4 fois la largeur) ; rythme des percements harmonisé avec le parcellaire ancien ; volets en bois peint ou aspect équivalent à deux battants, écharpes en Z interdites",
+    "page": 108
+  },
+  "annexes": {
+    "toiture": "deux pentes en tuiles obligatoires",
+    "facades": "comme la construction principale ou bardage bois naturel",
+    "piscines": "comprises dans l'emprise de 50 % ; interdites en pleine terre (lexique)",
+    "page": 108
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "voie_max_m": 1.5,
+    "voie": "seulement mur traditionnel en pierre ou enduit de 1,20 m au plus, ou mur bahut de 0,60 m au plus surmonté d'une grille sombre ou d'un bardage bois, éventuellement doublé de haie, total 1,50 m",
+    "pages": [
+      108,
+      109
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 40,
+    "regle": "espaces libres de toute construction en pleine terre plantée sur au moins 40 % de leur surface, y compris en lotissement ou division",
+    "stationnement": "1 arbre pour 4 places, revêtements poreux",
+    "fosses": "banquette d'au moins 3 m depuis le haut de berge des fossés, dans les espaces communs hors lots (début du paragraphe non extrait) ; fossés et crastes conservés",
+    "pages": [
+      110,
+      106
+    ]
+  },
+  "stationnement": {
+    "individuel": "géré à la parcelle, deux véhicules au moins par logement",
+    "collectif": "2 places minimum par logement ; 1 par logement aidé ; plus de 1000 m² : 1 visiteur par 500 m² et un emplacement de livraison",
+    "velos": "plus de 1000 m² : 1,50 m² par 70 m²",
+    "recharge": "plus de 5 logements : 50 % ou 75 % des places pré-équipées",
+    "pages": [
+      109,
+      110
+    ]
+  },
+  "reseaux": {
+    "eaux_usees": "collectif obligatoire",
+    "eaux_pluviales": "infiltration sur le site, 50 l/m² imperméabilisé",
+    "telecom": "souterrain",
+    "pages": [
+      106,
+      111
+    ]
+  },
+  "vigilance": [
+    "Pas de maison isolée hors opération : urbanisation seulement par une opération d'ensemble couvrant toute la zone, densité minimale de 25 logements à l'hectare en individuel groupé et 30 % de logements sociaux (p.105). Un particulier ne peut pas y construire seul",
+    "Statut ambigu : le titre des zones AU (p.9) classe toutes les zones en 2AU (ouverture différée), mais la zone 2AUm dispose de règles opérationnelles ; l'article 2AU-2 conditionne l'ouverture de 2AUh à l'aménagement de 70 % de 2AUm (p.112). Vérifier si une modification a ouvert la zone",
+    "Accès imposés par l'OAP de Marache non lue (rue Gambetta, rue des Châtaigniers)",
+    "Paragraphe de l'article 4 sur les fossés tronqué (intertitre non extrait) (p.106)",
+    "Risques : PPRIF feu de forêt (opérations groupées en aléa moyen : piste périphérique de 5 m, bande de 50 m débroussaillée en aléa faible), remontées de nappe ; commune littorale (p.16, 17)"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "_doc": "Fiche zone PLU de Lacanau analysée par Claude (agent) depuis le cloud via /api/terrain/reglement. Pages = pagination du fichier PDF (la page imprimée en pied de page vaut page PDF moins 1). Lu : sommaire (p.2-8), dispositions générales (p.9-10), zone UK (p.94-100), annexe 2 définitions (p.183-205). Non lu : PPRL et PPRif (prévalent sur le règlement), règlement graphique, servitudes. Hauteur, emprise et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU de Lacanau, règlement écrit (modification n°2)",
+    "partition": "DU_33214",
+    "gpu_doc_id": "54a7fe54437c0646a9ff169de7f27e3c",
+    "idurba": "33214_PLU_20261118",
+    "fichier": "33214_reglement_20261118.pdf",
+    "approbation": "2026-11-18",
+    "approbation_a_verifier": "page de garde : modification n°2 approuvée le 18/11/2026 (élaboration 11/05/2017, révision allégée n°1 31/12/2019, modification n°1 18/09/2024, DPMEC n°1 17/11/2025), reçue en préfecture le 23/11/2026. Publié sur le Géoportail le 01/12/2026, statut en vigueur",
+    "communes": [
+      "Lacanau"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Lacanau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine équipée d'hébergement touristique, principalement campings, dans ou en extension de Lacanau Ville, Lacanau-Océan, le Huga et le Moutchic : terrains de camping et caravanage avec équipements communs, commerce, loisirs et restauration liés. PPRL et PPRif applicables et prévalant. Démolitions soumises à permis de démolir, clôtures à déclaration préalable",
+    "page": 94
+  },
+  "interdits": {
+    "texte": "Constructions incompatibles avec la sécurité, la salubrité, le voisinage ou les équipements ; occupations créant ou subissant des nuisances ; bureaux, artisanat, industrie, entrepôts ; agricole, forestier ; caravanes isolées ; PRL ; carrières, gravières, décharges ; loisirs motorisés ; dépôts ; affouillements hors article 2",
+    "page": 94
+  },
+  "autorises_sous_conditions": {
+    "camping": {
+      "texte": "Terrains de camping et caravanage (camps de loisirs et de tourisme) ; mobil-homes et HLL dans les campings",
+      "page": 95
+    },
+    "lies_au_camping": {
+      "texte": "Strictement liés à l'exploitation du camping : équipements communs, logements de fonction pour le fonctionnement et le gardiennage, commerces et restauration, équipements sportifs et de loisirs",
+      "page": 95
+    },
+    "icpe": {
+      "texte": "Création, extension, transformation d'installations classées sans nuisance incompatible avec l'habitat",
+      "page": 95
+    },
+    "divers": {
+      "texte": "Ouvrages techniques des services publics ; affouillements liés aux occupations admises",
+      "page": 95
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; voie d'au moins 3,50 m de large, sans virage de rayon inférieur à 11 m ni porche de moins de 3,50 m de haut",
+    "routes_departementales": "nouveaux accès sur la RD6 interdits hors agglomération ; consultation du Centre routier départemental",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "emprise": {
+    "max_pct": 15,
+    "regle": "15 % de la surface du terrain ; pas de règle pour les équipements liés à la voirie et aux réseaux",
+    "definition_lexique": "Annexe 2, définition Emprise au sol (p.192) : projection verticale tous débords et surplombs inclus ; exclus les sous-sols, terrasses de moins de 0,60 m, isolation extérieure ajoutée de 0,50 m au plus ; annexes et piscines comptent dans l'emprise",
+    "page": 98
+  },
+  "hauteur": {
+    "faitage_max_m": 7,
+    "egout_max_m": 6,
+    "regle": "7,00 m au faîtage des toitures à pentes, 6,00 m à l'égout ; antennes, paratonnerres, souches de cheminée non compris",
+    "mesure": "à partir du sol naturel avant travaux",
+    "page": 98
+  },
+  "recul_voie": {
+    "regle": "15 m minimum de l'alignement des voies publiques",
+    "min_m": 15,
+    "exceptions": "implantations différentes « peuvent être admises » : reconstruction partielle, aménagement ou extension mesurée de bâtiments existants non conformes sans aggraver ; services publics à l'alignement ou à 1,9 m minimum",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "routes_departementales_hors_agglo": "RD6 : habitations 35 m de l'axe, autres 25 m ; RD6E4, RD104E4 : habitations 10 m, autres 8 m",
+    "page": 97
+  },
+  "limites_separatives": {
+    "regle": "5 m au moins des limites séparatives",
+    "min_m": 5,
+    "annexes": "annexes sur une ou plusieurs limites possibles",
+    "exceptions": "existant non conforme sans aggravation ; services publics en limite ou à 1,9 m",
+    "fosses_crastes": "5 m minimum des berges des fossés, crastes et cours d'eau",
+    "page": 97
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle",
+    "page": 98
+  },
+  "aspect_general": {
+    "texte": "Pas d'atteinte au caractère des lieux ; harmonie avec les constructions avoisinantes ; HLL en bois avec toiture en tuiles de teinte claire ; façades latérales, arrière et annexes soignées ; ouvertures réelles sur la façade sur voie ; imitations de matériaux proscrites",
+    "page": 98
+  },
+  "toiture": {
+    "types": "constructions traditionnelles : toiture terrasse interdite ; deux pentes ou plus en tuiles de teinte claire, sauf annexes accolées de moins de 3,10 m invisibles des emprises publiques et équipements publics ; annexes séparées : une pente en tuiles claires",
+    "pente_deg": null,
+    "page": 99
+  },
+  "facades": {
+    "texte": "Peintes ou enduites à la chaux naturelle ou tons soutenus sauf couleurs agressives, ou matériau apparent de qualité",
+    "interdits": "matériaux à enduire laissés nus, imitations",
+    "page": 99
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre",
+    "page": 98
+  },
+  "annexes": {
+    "definition": "Annexe 2 (p.184) : construction secondaire de dimensions réduites, accolée ou non, sans accès direct depuis la construction principale (sinon extension). Pergolas, carports, abris sont des annexes. La définition dit qu'une piscine n'en est pas une puis cite les piscines dans la liste des annexes : contradiction",
+    "limites": "en limite possible",
+    "toiture": "une pente en tuiles claires",
+    "page": 99
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.5,
+    "mur_plein_max_m": 0.7,
+    "texte": "Sur voie 1,50 m au plus ; murs bahuts pleins de moins de 0,70 m surmontés d'un ajouré ; mur porté à 1,60 m le long d'une voie à fortes nuisances",
+    "limites_separatives": "pas de règle écrite",
+    "page": 99
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Espaces de pleine terre, aires de jeux et de loisirs et plantations d'au moins 15 % de l'unité foncière ; délimitations d'emplacements plantées d'arbustes réfractaires aux incendies ; boisement existant maintenu au maximum, conservé ou reboisé ; essences locales ; parkings non couverts : 1 place sur 8 en pleine terre plantée d'un arbre",
+    "pages": [
+      99,
+      100
+    ]
+  },
+  "stationnement": {
+    "texte": "Hors voies publiques selon les besoins, sans ratio chiffré ; PMR",
+    "page": 99
+  },
+  "reseaux": {
+    "eaux_usees": "réseau collectif ; à défaut autonome agréé",
+    "eaux_pluviales": "excédent vers réseaux ou fossés",
+    "fibre": "raccordement ou fourreau",
+    "pages": [
+      96,
+      100
+    ]
+  },
+  "vigilance": [
+    "Zone de campings : maison individuelle interdite, seuls les logements de fonction liés au camping (p.95)",
+    "Plans de prévention des risques (PPR littoral, PPRif feu de forêt) : leurs dispositions prévalent sur le règlement (p.9)",
+    "Débroussaillement obligatoire : 50 m autour des constructions, 10 m de part et d'autre des voies d'accès privées, dans les zones à moins de 200 m de bois, forêts, landes (p.10)",
+    "Arrêté du 11/07/2005 protection de la forêt contre l'incendie en Gironde : bande inconstructible de 12 m minimum entre les constructions et l'espace forestier (p.10)",
+    "Espaces boisés classés et emplacements réservés : voir le document graphique (p.9)",
+    "Commune littorale (loi Littoral, bande des 100 m hors espaces urbanisés, définition p.185) ; site inscrit des Étangs girondins sur une partie de la commune (servitude AC2, avis de l'architecte des Bâtiments de France possible), à vérifier sur la liste et le plan des servitudes",
+    "PPRL et PPRif prévalent sur le règlement (p.94) ; non lus",
+    "« 15 % de pleine terre, aires de jeux et plantations » : mélange de surfaces, pas un pourcentage de pleine terre pur (p.100)",
+    "Exceptions de recul : faculté du service instructeur (p.97)"
+  ]
+}

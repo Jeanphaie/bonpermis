@@ -1,0 +1,182 @@
+{
+  "_doc": "Fiche zone UY du PLU d'Urrugne (secteurs UYa, UYb, UYc) analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF. Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et glossaire (p.5-13), zone UY (p.92-101). Non lu : règlement graphique (trames espaces proches du rivage, aléas inondation, éléments L.151-19, linéaire commercial, emplacements réservés), OAP, annexes (PPR littoral Hendaye, servitudes, sursis à statuer), prescription surfacique 53. Le texte extrait perd parfois des lettres (ligatures) : chiffres relus dans leur contexte.",
+  "document": {
+    "nom": "PLU d'Urrugne, règlement écrit (pièce D)",
+    "partition": "DU_64545",
+    "gpu_doc_id": "0f6138362feb5faa465995db7023f0e4",
+    "idurba": "64545_PLU_20251206",
+    "fichier": "64545_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "approbation_a_verifier": "date de la dernière procédure (modification simplifiée n°2 du 6 décembre 2025) lue en page de garde (p.1) ; révision générale du 9 novembre 2019, modifications des 18/12/2021, 15/02/2025 et 21/06/2025. Publié au Géoportail le 15/12/2025, statut en vigueur",
+    "communes": [
+      "Urrugne"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Urrugne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques, commerciales, artisanales ou de services susceptibles de générer des nuisances, avec équipements d'intérêt collectif (stockage et traitement des déchets, production d'énergie renouvelable). UYa : équipements, énergie renouvelable, seulement extensions et changements de destination de l'existant ; UYb : commerces de plus de 500 m² de vente interdits ; UYc : commerces de plus de 300 m² de vente interdits",
+    "pages": [
+      7,
+      8
+    ]
+  },
+  "interdits": {
+    "texte": "Toute la zone : constructions nouvelles d'habitation, d'exploitation agricole et forestière. UYa : nouvelles constructions de commerce, activités de service et autres activités secondaires ou tertiaires. UYb : commerces de plus de 500 m² de surface de vente. UYc : commerces de plus de 300 m². Trame inondation ou indice « i » : constructions nouvelles interdites en aléas fort et moyen, aléa faible hors secteurs urbanisés et zones hydrogéomorphologiques ; caves, sous-sols et garages en sous-sol interdits",
+    "page": 92
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Équipements d'intérêt collectif sans nuisances incompatibles avec l'habitat, dont parcs photovoltaïques et leurs ouvrages s'ils sont aménagés sur une ancienne décharge ou un site pollué",
+      "page": 92
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre de la limite haute de la berge des cours d'eau, portée à 10 m pour l'Untxin et la Bidassoa (clôtures comprises)",
+      "pages": [
+        92,
+        93
+      ]
+    },
+    "inondation": {
+      "texte": "Entretien, extensions limitées, reconstruction après sinistre autre qu'inondation, travaux réduisant le risque, infrastructures, parcs et jardins ; en aléa faible des secteurs urbanisés, constructions nouvelles des destinations autorisées sous prescriptions (rehausse de plancher)",
+      "page": 93
+    },
+    "UYa": {
+      "texte": "Aménagements, adaptations et changements de destination de l'existant ; extensions dans la limite de 20 % de l'emprise au sol existante à l'entrée en vigueur du PLU (hors équipements)",
+      "page": 93
+    },
+    "hors_UYa": {
+      "texte": "Entrepôts liés à une activité présente sur le terrain ; ICPE (hors SEVESO) liées aux activités industrielles et artisanales ; locaux de surveillance intégrés au volume des bâtiments ou en extension de 20 % au plus de l'emprise existante ; habitations existantes : modification d'aspect, extension de 25 % au plus de la surface de plancher existante à l'entrée en vigueur du PLU, et annexes",
+      "page": 93
+    },
+    "mixite_sociale": {
+      "texte": "Non réglementé",
+      "page": 93
+    }
+  },
+  "acces": {
+    "regle": "Refus possible si desserte insuffisante (incendie, déchets) ou accès dangereux ; impasses ouvertes au public avec demi-tour aisé",
+    "page": 100
+  },
+  "emprise": {
+    "max_pct": 65,
+    "regle": "65 % de la superficie du terrain au plus",
+    "definition": "Emprise au sol : projection verticale du volume, débords et surplombs inclus, hors modénature, marquises et débords de toiture non soutenus ; piscines (éléments ne formant pas un espace clos ou couvert) et ouvrages techniques de réseaux exclus (p.12)",
+    "page": 95
+  },
+  "hauteur": {
+    "max_m": 11.5,
+    "regle": "11,5 m hors tout ; 15 m pour les constructions de stockage ; applicable aussi aux extensions en UYa",
+    "stockage_max_m": 15,
+    "mesure": "« hors tout », point de départ non précisé",
+    "exceptions": "ouvrages techniques de réseaux et éléments techniques indispensables (cheminées, superstructures)",
+    "page": 95
+  },
+  "recul_voie": {
+    "regle": "Au nu de la façade : 10 m au moins de l'alignement actuel ou projeté le long des RD 810 et RD 913 ; 5 m au moins le long de la RD 4 et des autres voies. S'applique aux extensions, sauf bâtiment déjà plus proche (l'existant fixe le retrait minimal)",
+    "min_m": 5,
+    "RD810_RD913_m": 10,
+    "exceptions_de_droit": "raisons techniques ou de sécurité (angle de voies), ouvrages techniques de réseaux et d'énergie renouvelable",
+    "page": 94
+  },
+  "limites_separatives": {
+    "regle": "Au nu de la façade : en limite ou à 5 m au moins. Limite avec une autre zone : 5 m minimum",
+    "min_m": 5,
+    "exceptions": "extension d'un bâtiment déjà plus proche ; ouvrages techniques de réseaux et d'énergie renouvelable",
+    "a_verifier": "le texte dit que la distance est « portée à 5 m » en limite de zone alors qu'elle est déjà de 5 m : chiffre probablement non mis à jour ; en limite de zone, l'implantation en limite semble exclue",
+    "page": 94
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle",
+    "page": 94
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux) ; volumes et matériaux en accord avec les constructions avoisinantes",
+    "aires_exterieures": "en fond de parcelle, derrière le bâtiment ; pas de stockage de déchets en extérieur sans aménagement",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "toiture": {
+    "types": "tuile terre cuite naturelle ; bac acier prélaqué terre cuite ou vert ; fibrociment terre cuite ou vert ; plaques support avec tuiles de couvert ; matériaux translucides ; étanchéité élastomère autoprotégée (toiture terrasse)",
+    "pente": "aucune pente imposée",
+    "page": 96
+  },
+  "facades": {
+    "materiaux": "enduit teinté, verre, bardage bois, bardage métallique laqué ou plastique ; matériaux à recouvrir non laissés apparents",
+    "couleurs": "blanc et teintes de gris",
+    "soin": "façades latérales, arrière et annexes traitées comme les façades principales",
+    "equipements": "climatiseurs et pompes à chaleur non visibles depuis le domaine public",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "ouvertures": {
+    "regle": "aucune règle",
+    "page": 96
+  },
+  "annexes": {
+    "regle": "aucune règle propre ; annexes traitées avec le même soin que les façades principales ; annexes des habitations existantes autorisées hors UYa",
+    "piscines": "exclues de l'emprise ; vidange interdite dans le réseau séparatif",
+    "pages": [
+      93,
+      95,
+      96,
+      100
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 4,
+    "mur_plein_max_m": 2,
+    "types": "partie maçonnée enduite blanche de 2 m au plus, surmontée éventuellement d'un grillage, total 4 m au plus",
+    "portails": "acier galvanisé naturel, cadre aligné sur la clôture, barreaudage vertical",
+    "inondation": "trame bleue : murs et murs bahuts interdits",
+    "declaration_prealable": "clôtures soumises à déclaration préalable",
+    "pages": [
+      92,
+      96
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aménagements paysagers obligatoires (arbres et haies d'essences locales) ; espaces libres traités en espaces paysagers ; bandes de recul sur voie en espaces verts, sans dépôts ; dépôts, citernes et éléments techniques invisibles depuis l'espace public",
+    "stationnement": "aires de plus de 100 m² : 1 arbre de haute tige pour 4 places ; ombrage obligatoire (arbres ou ombrières photovoltaïques)",
+    "espaces_verts_proteges_L151_23": "abattage soumis à déclaration préalable, replantation au moins équivalente",
+    "page": 97
+  },
+  "stationnement": {
+    "regle": "bureaux et commerces de plus de 50 m² : 50 % de la surface de plancher ; artisanat 1 pour 80 m² ; entrepôts et usines 1 pour 100 m² (minimum 1), et au-delà de 200 m² d'entrepôt une aire de livraison de 10 % de la surface (minimum 25 m²)",
+    "dimensions": "5 m x 2,50 m (dégagement 6 m) ; épi 4 m x 2,50 m ; longitudinal 5 m x 2,30 m ; aires fractionnées par 1000 m²",
+    "velos": "bureaux 1,5 % de la surface de plancher ; services 15 % de l'effectif ; commerces selon la taille du parking",
+    "pages": [
+      98,
+      99
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire, sauf UYa : assainissement autonome si pas de réseau, branchement futur prévu",
+    "eaux_pluviales": "pas de rejet dans le réseau séparatif ; infiltration à la parcelle si pas de réseau ; rétention pour une pluie de 88 mm/m², débit de fuite 3 l/s/ha, dès 40 m² imperméabilisés ; séparateur d'hydrocarbures pour les aires de stationnement",
+    "electricite_telecom": "branchements enterrés ; fibre à prévoir",
+    "pages": [
+      100,
+      101
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison neuve interdite ; seules les habitations existantes peuvent être étendues de 25 % de leur surface de plancher et recevoir des annexes, hors UYa (p.92-93)",
+    "Secteur UYa : uniquement extensions de 20 % de l'emprise existante et changements de destination (p.93)",
+    "Trame inondation ou indice « i » : caves et sous-sols interdits partout, constructions nouvelles interdites en aléas fort et moyen (p.92)",
+    "Recul de 10 m le long des RD 810 et RD 913 (p.94)",
+    "Limite avec une autre zone : texte incohérent (« portée à 5 m » alors que la règle générale est déjà 5 m) (p.94)",
+    "Bande inconstructible le long des cours d'eau : 6 m, 10 m pour l'Untxin et la Bidassoa (p.92-93)"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UC (p.61-68). Intertitres en couleur non extraits (paragraphes de secteurs UCa*, UCb, UCc et secteurs inondables à l'article 1 et 2, sous-titres 11.2, 11.3, 11.4) : rattachement déduit du contenu. Non lu : règlement graphique (secteurs inondables de la Leyre, limites des secteurs UCa*, UCb, UCc, EBC, éléments protégés, aléa feu de forêt), OAP du secteur UCa* (pièce 3), annexes. Hauteur, emprise et reculs sont fixés par le texte.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine de moyenne densité exclusivement résidentielle à dominante pavillonnaire autour du centre ; maintien des proportions du tissu (maisons individuelles libres et groupées), densification raisonnable. Entièrement desservie par l'assainissement collectif",
+    "secteurs": "UCa* : site non construit de plus de 4 ha sous OAP ; UCb : opération d'habitat exclusivement social ou accueil de personnes handicapées ; UCc : habitat exclusivement destiné aux personnes âgées",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôt et artisanat ; constructions agricoles ou forestières ; hébergement hôtelier et commerce ; camping et caravanes ; HLL, résidences mobiles, parcs résidentiels de loisirs ; loisirs motorisés ; parcs d'attractions ; dépôts ; abris précaires ; carrières, affouillements et exhaussements non nécessaires ; ICPE soumises à autorisation ; toute construction (sauf services publics) dans une bande de 10 m de part et d'autre des cours d'eau",
+    "secteurs_inondables_Leyre": "dans les secteurs UC de l'atlas des zones inondables de la Leyre reportés au règlement graphique : toute nouvelle construction et tout changement de destination augmentant l'exposition interdits, sauf piscines et annexes de moins de 50 m² de surface de plancher ; caves, sous-sols, affouillements, exhaussements et clôtures pleines interdits",
+    "UCb_UCc": "bureaux interdits en secteurs UCb et UCc",
+    "pages": [
+      61
+    ]
+  },
+  "autorises_sous_conditions": {
+    "mixite_sociale": {
+      "texte": "Opération de plus de 15 logements : au moins 25 % de logements locatifs sociaux",
+      "page": 61
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 61
+    },
+    "secteur_UCa_probable": {
+      "texte": "Toute opération d'aménagement ou de construction dans le cadre d'une opération d'ensemble publique ou privée (intertitre non extrait, rattachement au secteur UCa* déduit)",
+      "page": 61
+    },
+    "UCb": {
+      "texte": "Habitat seulement en opération 100 % logements sociaux ou équipement public ou collectif pour personnes en situation de handicap (rattachement déduit)",
+      "page": 62
+    },
+    "UCc": {
+      "texte": "Habitat seulement en équipement public ou collectif destiné aux personnes âgées (rattachement déduit)",
+      "page": 62
+    }
+  },
+  "acces": {
+    "regle": "Accès direct obligatoire sur une voie publique ou privée existante au 5 juillet 2021. Largeur d'accès d'au moins 3,5 m",
+    "bande_acces_servitude": "création d'un accès par bande d'accès ou servitude de passage interdite pour une construction issue d'une division postérieure à l'approbation du PLU. Un terrain non bâti desservi par une bande ou servitude existante au 5 juillet 2021 est constructible si elle mesure au moins 4 m de large et au plus 50 m de long ; deux terrains desservis au maximum",
+    "sas_portail": "sas d'entrée avec portail en recul d'au moins 5 m de l'alignement, pour un conteneur à ordures",
+    "UCa": "desserte obligatoire par deux accès : rue de Taudin (nord) et allée Maurice Lafon (sud-ouest), selon l'OAP",
+    "voies_nouvelles": "chaussée d'au moins 4 m ; impasses avec demi-tour en une seule manœuvre en marche arrière au plus",
+    "pages": [
+      62
+    ]
+  },
+  "emprise": {
+    "max_pct": 35,
+    "regle": "35 % du terrain d'assiette du projet",
+    "pages": [
+      64,
+      24
+    ]
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "constructions principales : 6 m à l'égout du toit ou à l'acrotère et 9 m au faîtage",
+    "faitage_max_m": 9,
+    "annexes_max_m": 3.5,
+    "annexes": "annexes non intégrées : 3,50 m à l'égout ; en limite séparative 3,50 m en tout point",
+    "mesure": "depuis le terrain naturel existant avant travaux jusqu'à l'égout, au faîtage ou au sommet de l'acrotère (lexique)",
+    "surelevation": "surélévation d'une construction existante plus haute : hauteur de l'existant « peut être admise »",
+    "exceptions": "équipements publics et services publics",
+    "pages": [
+      65,
+      64,
+      25
+    ]
+  },
+  "recul_voie": {
+    "regle": "Constructions principales à 5 m minimum de la limite d'emprise existante ou projetée des voies publiques et privées et des espaces publics",
+    "min_m": 5,
+    "piste_cyclable_Lege_Biganos": "15 m minimum",
+    "voie_ferree": "constructions principales à 20 m minimum, annexes à 5 m minimum",
+    "routes_departementales_hors_agglomeration": "RD 3, RD 650, RD 1250 : 35 m de l'axe (habitation) ; RD 802 et 804 : 10 m de l'axe (disp. gén. art. 9)",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans empiéter sur l'espace libre en façade ; sauvegarde d'un élément protégé. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      63,
+      64,
+      15
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait d'au moins 4 m de toutes les limites séparatives",
+    "min_m": 4,
+    "annexes": "annexes en limite possibles si la hauteur sur limite n'excède 3,50 m en aucun point ; limite constituée d'un fossé mitoyen d'écoulement pluvial : annexes à 5 m minimum",
+    "lotissement": "règles appliquées y compris en lotissement ou division",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante sans vue en limite et sans empiéter sur l'espace libre vers la limite ; sauvegarde d'un élément protégé. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      64
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3,
+    "texte": "Constructions d'une même unité foncière (hors piscines) à 3 m au moins l'une de l'autre",
+    "page": 64
+  },
+  "ebc": {
+    "texte": "Constructions à 3 m minimum d'un EBC",
+    "page": 68
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-21). Volet paysager dans toute demande de permis. Clôtures en déclaration préalable, démolitions soumises à autorisation. Éléments L.151-19 préservés",
+    "pages": [
+      65
+    ]
+  },
+  "toiture": {
+    "regle": "couvertures en tuile canal ou d'aspect similaire en terre cuite claire, posées en tuile brouillée ; pentes 35 à 45 % ; débords d'au moins 50 cm ; solaire intégré à l'architecture, de préférence dans la toiture",
+    "pente_pct_min": 35,
+    "pente_pct_max": 45,
+    "toiture_terrasse": "non prévue par le texte : la règle de tuile s'applique aux « couvertures des constructions » sans exception écrite",
+    "pages": [
+      65
+    ]
+  },
+  "facades": {
+    "texte": "Pastiches interdits ; enduits chaux aérienne ou aspect équivalent sans ciment, teintes pierre, sable, crème ou ivoire ; enduits bruts peints ; menuiseries peintes, laquées ou pré-teintées, vernis et lasures ton bois interdits ; deux couleurs au plus par construction",
+    "pages": [
+      65,
+      66
+    ]
+  },
+  "ouvertures": {
+    "volets_roulants": "coffres de volets roulants invisibles depuis l'espace public",
+    "proportions": "aucune proportion de baie imposée",
+    "page": 65
+  },
+  "annexes": {
+    "definition": "construction accessoire séparée, sans communication avec le bâtiment principal ; piscine = construction à part entière (lexique)",
+    "hauteur_max_m": 3.5,
+    "toiture": "deux pentes obligatoires, couverture en tuiles",
+    "facades": "comme la construction principale ou bardage bois de teinte naturelle",
+    "implantation": "en limite si 3,50 m au plus en tout point ; 5 m d'un fossé mitoyen",
+    "piscines": "exclues de la règle de distance entre constructions ; admises en secteur inondable ; pas de règle d'implantation propre ; vidange neutralisée",
+    "pages": [
+      64,
+      66,
+      61,
+      19
+    ]
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "limite_separative": "murs traditionnels de 1,20 m au plus, grillage ou treillage métallique, haies vives d'essences locales doublées ou non de treillage ; 2 m au plus",
+    "voie_max_m": 1.5,
+    "voie": "seulement : mur traditionnel en pierre ou enduit de 1,20 m au plus, pouvant être surmonté de lames de bois (seul matériau admis), total 1,50 m ; mur bahut de 0,60 m au plus surmonté de bardage bois, éventuellement doublé de haie, total 1,50 m ; haie vive d'essences locales (noisetier, laurier sauce, charme) avec ou sans treillage de 1,50 m au plus",
+    "inondable": "clôtures pleines interdites en secteur inondable de la Leyre",
+    "portail": "portail en recul d'au moins 5 m (sas, article 3)",
+    "pages": [
+      66,
+      61,
+      62
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 50,
+    "regle": "espaces libres de toute construction laissés en pleine terre et plantés sur au moins 50 % de leur surface, y compris en lotissement ou division",
+    "pleine_terre": "aucune construction même légère ou enterrée, ni aménagement limitant l'infiltration",
+    "stationnement": "1 arbre de haute tige pour 4 places, revêtements poreux ; parkings enterrés sous 0,70 m de terre",
+    "patrimoine_paysager": "éléments L.151-23 conservés, destruction partielle d'un ensemble limitée à 15 %",
+    "exception": "non applicable en réhabilitation ou travaux sur l'existant",
+    "pages": [
+      67
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places minimum par logement (1 en UCc) ; 1 par logement locatif aidé ; plus de 1000 m² : 1 place visiteur par 500 m² et un emplacement de livraison",
+    "velos": "logements de plus de 1000 m² : 1,50 m² par 70 m² de SDP",
+    "recharge": "plus de 5 logements : 50 % ou 75 % des places pré-équipées",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement avec anti-retour ; si le réseau couvre la défense incendie, consulter le gestionnaire DECI ; à défaut réserves incendie sur le terrain, sinon refus possible",
+    "eaux_usees": "raccordement obligatoire au collectif",
+    "eaux_pluviales": "infiltration obligatoire sur le site, 50 l/m² imperméabilisé, débit de fuite 3 l/s/ha avec accord du SIBA ; fossés conservés",
+    "telecom": "en souterrain",
+    "pages": [
+      63,
+      68
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation possibles en UC hors secteurs UCa*, UCb, UCc et hors secteur inondable, avec 35 % d'emprise, 50 % des espaces libres en pleine terre, 4 m des limites, 5 m de la voie",
+    "Division parcellaire : un lot créé après le 5 juillet 2021 ne peut pas être desservi par une bande d'accès ou une servitude de passage (p.62). Frein majeur aux divisions en drapeau",
+    "En UCb et UCc l'habitat est réservé à des programmes spécifiques (social à 100 %, handicap, personnes âgées) : une maison individuelle n'y est pas possible. En UCa*, opération d'ensemble obligatoire selon l'OAP (rattachement des paragraphes déduit, intertitres illisibles)",
+    "Secteurs inondables de la Leyre reportés au règlement graphique : nouvelles constructions interdites sauf piscines et annexes de moins de 50 m² (p.61). Vérifier le plan",
+    "Toiture : la tuile canal à 35-45 % semble imposée à toutes les constructions ; les toitures terrasses ne sont pas prévues (p.65). À confirmer avec le service instructeur",
+    "Exceptions des articles 6 et 7 : « peut être admise », faculté du service instructeur",
+    "Piste cyclable Lège-Biganos : recul de 15 m (p.64) ; voie ferrée : 20 m",
+    "Risques : PPRIF feu de forêt (débroussaillement, aléa fort inconstructible), remontées de nappe ; commune littorale (p.16, 17)",
+    "Bande de 10 m autour des cours d'eau ; fossés mitoyens : annexes à 5 m"
+  ]
+}

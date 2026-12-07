@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone UR du PLU d'Urrugne analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF. Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et glossaire (p.5-13), zone UR (p.86-91). Non lu : règlement graphique (trames espaces proches du rivage, aléas inondation, éléments L.151-19, linéaire commercial, emplacements réservés), OAP, annexes (PPR littoral Hendaye, servitudes, sursis à statuer), prescription surfacique 53. Le texte extrait perd parfois des lettres (ligatures) : chiffres relus dans leur contexte.",
+  "document": {
+    "nom": "PLU d'Urrugne, règlement écrit (pièce D)",
+    "partition": "DU_64545",
+    "gpu_doc_id": "0f6138362feb5faa465995db7023f0e4",
+    "idurba": "64545_PLU_20251206",
+    "fichier": "64545_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "approbation_a_verifier": "date de la dernière procédure (modification simplifiée n°2 du 6 décembre 2025) lue en page de garde (p.1) ; révision générale du 9 novembre 2019, modifications des 18/12/2021, 15/02/2025 et 21/06/2025. Publié au Géoportail le 15/12/2025, statut en vigueur",
+    "communes": [
+      "Urrugne"
+    ]
+  },
+  "zone": "UR",
+  "commune": "Urrugne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Emprise de l'autoroute A63 et ses ouvrages annexes",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Constructions nouvelles industrielles, agricoles ou forestières ; campings, caravanes, autocaravanes, garages collectifs de caravanes, caravanes en habitat permanent ; HLL, mobil-homes et PRL ; ICPE incompatibles avec la zone ; occupations de UR 2 ne respectant pas leurs conditions",
+    "page": 86
+  },
+  "autorises_sous_conditions": {
+    "autoroute": {
+      "texte": "Constructions, installations et dépôts nécessaires au fonctionnement et à l'exploitation de l'autoroute, y compris par les sous-concessionnaires ; ICPE (création, extension, transformation) ; aménagements de protection de l'environnement (exhaussements, bassins, dispositifs anti-bruit) ; équipements d'intérêt collectif",
+      "pages": [
+        86,
+        87
+      ]
+    },
+    "logement": {
+      "texte": "Habitation seulement pour les personnes dont la présence permanente est nécessaire au fonctionnement ou à la surveillance des installations autoroutières",
+      "page": 86
+    },
+    "reconstruction": {
+      "texte": "Reconstruction après sinistre de bâtiments non conformes, dans la limite de la surface de plancher existante",
+      "page": 87
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre des cours d'eau, 10 m pour l'Untxin et la Bidassoa",
+      "page": 87
+    },
+    "inondation": {
+      "texte": "Trame hachurée bleue : constructions nouvelles interdites en aléas fort et moyen, aléa faible hors secteurs urbanisés et zones hydrogéomorphologiques",
+      "page": 87
+    },
+    "mixite_sociale": {
+      "texte": "Non réglementé",
+      "page": 87
+    }
+  },
+  "acces": {
+    "regle": "Accès automobile à une voie publique ou privée, directement ou par passage sur fonds voisin (article 682 du Code civil) ; accès sur la voie la plus dangereuse pouvant être interdit ; desserte incendie, protection civile, ordures ménagères",
+    "page": 90
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Il n'est pas fixé de règle",
+    "page": 88
+  },
+  "hauteur": {
+    "max_m": 9,
+    "regle": "accueil du public, bureaux, habitation : 6,50 m à l'égout et 9 m au faîtage ; installations et dépôts (entreposage, stockage) nécessaires aux équipements publics ou à l'autoroute : 13 m au faîtage (toiture apparente) ou 12 m à l'acrotère",
+    "egout_m": 6.5,
+    "mesure": "à partir du sol naturel",
+    "exceptions": "éléments techniques indispensables à l'exploitation de l'autoroute",
+    "page": 88
+  },
+  "recul_voie": {
+    "regle": "30 m au moins de l'axe de l'autoroute, sauf implantation commandée par les impératifs techniques d'exploitation",
+    "min_m": 30,
+    "page": 88
+  },
+  "limites_separatives": {
+    "regle": "Ordre discontinu : L = H - 3 m, minimum 2 m, sauf implantation commandée par l'exploitation de l'autoroute",
+    "min_m": 2,
+    "page": 88
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle",
+    "page": 88
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux) ; volume, aspect, couleurs et matériaux en accord avec les constructions avoisinantes",
+    "page": 88
+  },
+  "toiture": {
+    "types": null,
+    "pente": "aucune règle de toiture",
+    "page": 88
+  },
+  "facades": {
+    "regle": "aucune règle propre ; isolation extérieure du bâti ancien sans altérer la modénature ; climatiseurs et pompes à chaleur non visibles depuis le domaine public",
+    "page": 89
+  },
+  "ouvertures": {
+    "regle": "aucune règle",
+    "page": 88
+  },
+  "annexes": {
+    "regle": "aucune règle propre aux annexes ni aux piscines",
+    "page": 88
+  },
+  "clotures": {
+    "regle": "aucune règle de hauteur ou d'aspect ; clôtures soumises à déclaration préalable ; bande de 6 m (10 m Untxin et Bidassoa) le long des cours d'eau",
+    "pages": [
+      86,
+      87
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Respect de la végétation existante ; espaces libres aménagés ou plantés ; dépôts masqués par écran végétal",
+    "stationnement": "aires de plus de 100 m² : 1 arbre de haute tige pour 4 places",
+    "page": 89
+  },
+  "stationnement": {
+    "regle": "Places correspondant aux besoins, hors voies publiques, sur le terrain même",
+    "page": 89
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire ; assainissement autonome seulement en l'absence de réseau, avec branchement futur prévu",
+    "eaux_pluviales": "pas de rejet dans le réseau séparatif ; infiltration à la parcelle si pas de réseau ; rétention pour une pluie de 88 mm/m², débit de fuite 3 l/s/ha, dès 40 m² imperméabilisés",
+    "electricite_telecom": "branchements enterrés ou dissimulés en façade",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "vigilance": [
+    "Zone de l'autoroute A63 : aucune maison ni extension d'habitation privée, seul le logement de surveillance est admis (p.86)",
+    "Recul de 30 m depuis l'axe de l'autoroute (p.88)",
+    "Trame inondation possible (projet de PPRi) (p.87)"
+  ]
+}

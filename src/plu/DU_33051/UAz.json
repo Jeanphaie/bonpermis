@@ -1,0 +1,206 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), chapitre UAz (p.44-51). Intertitres en couleur non extraits (dont ceux des secteurs UAz, UAz1, UAz2 à l'article 10 et les sous-titres des articles 11 et 12) : rattachement déduit de l'ordre et du contenu. Non lu : OAP de la ZAC et OAP paysagères (pièce 3), plan de zonage (secteurs UAz1 et UAz2, îlots E1 à E3), dossier de ZAC. Hauteur et emprise sont fixées par le texte ; implantation sur voie et espaces verts renvoient aussi aux OAP.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UAz",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Périmètre opérationnel de la ZAC Centre-ville Facture-Biganos, couvert par une OAP. Trois secteurs ne différant que par la hauteur : UAz (tissu de centralité mixte près des espaces publics majeurs), UAz1 (îlots résidentiels en mitoyenneté de limites séparatives existantes), UAz2 (îlots des clairières dans la trame boisée près du stade)",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Occupations portant atteinte à la sécurité ou la salubrité ou créant des nuisances anormales ; maisons mobiles, HLL, terrains de camping ; carrières et gravières (sauf à titre provisoire avec accord de la collectivité) ; dépôts de ferraille, véhicules hors d'usage, matériaux et déchets ; constructions agricoles ou forestières nouvelles",
+    "page": 44
+  },
+  "autorises_sous_conditions": {
+    "changement_destination": {
+      "texte": "Admis sans nuisance anormale et avec le stationnement de la nouvelle destination",
+      "page": 44
+    },
+    "existant": {
+      "texte": "Aménagement et extension mesurée des bâtiments existants s'ils ne compromettent pas l'aménagement futur de la zone (extension mesurée non chiffrée)",
+      "page": 44
+    },
+    "operations_ensemble": {
+      "texte": "Admises si réalisées dans l'opération d'aménagement d'ensemble et compatibles avec l'OAP",
+      "page": 44
+    },
+    "equipements": {
+      "texte": "Infrastructures d'intérêt public et équipements collectifs de superstructure intégrés dans un schéma d'aménagement cohérent",
+      "page": 44
+    }
+  },
+  "acces": {
+    "regle": "Accès direct à une voie publique ou privée suffisante pour le programme. Accès des parkings, lotissements et groupes d'habitations regroupés s'ils gênent la circulation. Refus possible si l'accès présente un risque",
+    "voies_nouvelles": "adaptées aux piétons et PMR, aux secours et à la collecte ; impasses avec demi-tour ; largeur non chiffrée",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % du terrain d'assiette du projet",
+    "pages": [
+      47,
+      24
+    ]
+  },
+  "hauteur": {
+    "UAz": {
+      "facade_max_m": 12,
+      "faitage_max_m": 15,
+      "annexes_max_m": 3.5,
+      "texte": "12 m à l'acrotère ou à l'égout (hauteur de façade) et 15 m au faîtage, hors parking en silo ; annexes non intégrées 3,50 m à l'égout"
+    },
+    "UAz1": {
+      "facade_max_m": 6,
+      "faitage_max_m": 9,
+      "annexes_max_m": 2.5,
+      "texte": "6 m à l'acrotère ou à l'égout et 9 m au faîtage ; annexes non incorporées 2,5 m à l'égout"
+    },
+    "UAz2": {
+      "facade_max_m": 15,
+      "faitage_max_m": 18,
+      "annexes_max_m": 2.5,
+      "texte": "15 m à l'acrotère ou à l'égout et 18 m au faîtage pour les façades principales sur voie ou emprise publique ; façades secondaires sur cœur d'îlot ou limite séparative majorables de 10 %"
+    },
+    "max_m": 12,
+    "mesure": "entre le sol naturel avant exhaussement ou affouillement et le faîtage, ou l'acrotère pour un toit terrasse. Combles et attiques : un seul niveau habitable. Au-dessus : seulement ouvrages indispensables de faible emprise (souches, garde-corps, antennes)",
+    "exceptions": "équipements publics et d'intérêt collectif",
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "recul_voie": {
+    "regle": "Toutes constructions, annexes comprises, soit à l'alignement soit en retrait, en harmonie avec l'existant et selon les OAP paysagères. Même règle pour car-ports, garages, rampes, escaliers, abris de jardin, qui doivent être regroupés avec les constructions principales",
+    "min_m": null,
+    "voie_ferree": "habitat principal : 20 m minimum de l'emprise ferroviaire (aménagements paysagers, voirie, stationnement admis dans la bande) ; annexes d'habitat : 2 m minimum ; autres constructions : en limite d'emprise possible",
+    "libres": "installations techniques de réseaux (hors mâts d'antenne) ; extension de l'existant justifiée par sa nature ou le terrain sans empiéter dans la marge de recul de l'existant",
+    "pages": [
+      46
+    ]
+  },
+  "limites_separatives": {
+    "sans_baies": "façades ou parties sans baies (jours de souffrance admis) : en limite autorisée, sinon à 3 m au moins",
+    "avec_baies": "3 m minimum pour des vues secondaires (pièces de nuit, pièces humides), 6 m minimum pour des vues principales (pièces de jour)",
+    "min_m": 3,
+    "piscines": "peuvent être implantées en deçà de ces retraits",
+    "services_publics": "libres",
+    "page": 47
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 47
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles en cas d'atteinte aux lieux, sites, paysages ou perspectives. Prise en compte précise des éléments visuels dominants (constructions, arbres, topographie, noues, fossés). Vitrines traitées avec l'ensemble de la façade. Murs pignons traités comme façades (sauf mitoyenneté)",
+    "pages": [
+      48
+    ]
+  },
+  "toiture": {
+    "terrasse": "toiture terrasse obligatoirement plantée, acrotère de 80 cm au plus au-dessus de la dalle ; niveau le plus haut non accessible entièrement végétalisé",
+    "pente_pct_max": 35,
+    "pente": "toitures à pentes limitées à 35 % en UAz et UAz1 ; pas de pente fixée en UAz2",
+    "materiaux": "aucun matériau de couverture imposé",
+    "solaire": "éléments bioclimatiques et techniques (photovoltaïque, solaire thermique, récupération d'eau, ventilation) intégrés à l'architecture",
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "facades": {
+    "texte": "Pas de règle de matériaux ou de couleurs. Boîtes de raccordement intégrées à la clôture ou à la façade. Locaux poubelles, vélos, poussettes intégrés au bâti, couverts et fermés",
+    "pages": [
+      48
+    ]
+  },
+  "ouvertures": {
+    "texte": "Aucune règle propre aux ouvertures hors distances de vue à l'article 7",
+    "page": 47
+  },
+  "annexes": {
+    "aspect": "garages, abris de jardin traités comme la construction principale ou en bardage ou clin bois de teinte naturelle",
+    "hauteur": "3,50 m à l'égout en UAz, 2,5 m en UAz1 et UAz2",
+    "implantation": "même règle que les constructions principales, avec effort de regroupement",
+    "piscines": "en deçà du retrait de l'article 7 possible ; pas d'autre règle",
+    "pages": [
+      46,
+      47,
+      48
+    ]
+  },
+  "clotures": {
+    "interdits": "murs maçonnés, murs bahuts et claustras, quelle que soit la limite ; haies taillées monospécifiques",
+    "limite_separative_max_m": 1.8,
+    "limite_separative": "éléments fixes ajourés, de préférence en matériaux naturels, 1,80 m au plus",
+    "voie": "absence de clôture privilégiée avec traitement paysager (haies, talus) ; à défaut clôture légère basse type ganivelle en retrait d'au moins 1 m derrière le traitement paysager, doublée de haies épaisses, 1,50 m au plus",
+    "voie_max_m": 1.5,
+    "oap": "conformité aux OAP paysagères",
+    "page": 49
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "habitat": "opérations d'ensemble et constructions à la parcelle à vocation unique d'habitat : au moins 10 % du terrain en espaces verts collectifs plantés de pleine terre (répartition différente possible pour préserver des boisements ou un parti justifié)",
+    "activites_mixtes": "bureaux, activités, opérations mixtes et équipements : 30 % minimum de l'unité foncière en espaces verts (pleine terre, dalle ou toiture), 1 arbre de haute tige par 100 m² de pleine terre ; 60 cm de terre minimum sur dalle ; dalles ajourées non comptées",
+    "stationnement": "1 arbre de haute tige pour 3 places aériennes",
+    "abattage": "plantations conservées au maximum ; tout sujet abattu dans les secteurs de valorisation remplacé à raison de 2 pour 1",
+    "exception": "pourcentages non applicables au secteur des îlots E1, E2 et E3 de la ZAC délimité au plan de zonage",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place minimum par logement ; logement individuel : 2e place autorisée au-delà de 70 m² de SDP ; collectif : 1,5 place par logement au maximum en ratio global, mutualisation possible ; logement social conventionné : réductible à 1 place",
+    "velos": "opérations d'ensemble : 1 place pour 2 logements minimum ; autres programmes : local vélo dimensionné par le pétitionnaire",
+    "bureaux_commerces_artisanat": "selon besoins, 1 place par 50 m² de SDP au maximum",
+    "hotel": "1 place par 30 m² de SDP au maximum, 1 emplacement autocar par 75 chambres",
+    "residences_services": "1 place pour 5 chambres au maximum",
+    "livraisons": "programmes de plus de 250 m² de SDP générant des livraisons : aires sur le terrain",
+    "couverture": "au moins 50 % des places exigées dans un bâtiment, en silo, semi-enterrées ou en sous-sol, à défaut couvertes (pergola, carport)",
+    "recharge": "plus de 5 logements : 50 % ou 75 % des places pré-équipées",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au collectif, réseau interne séparatif ; non domestiques sur autorisation du SIBA",
+    "eaux_pluviales": "résorption et infiltration sur le terrain, 50 l/m² imperméabilisé, débit de fuite 3 l/s/ha avec accord du SIBA ; ouvrages à ciel ouvert et fossés conservés",
+    "reseaux_secs": "raccordements enterrés",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "vigilance": [
+    "Zone de ZAC : les constructions nouvelles relèvent des opérations d'ensemble compatibles avec l'OAP (p.44). Une maison individuelle isolée hors opération n'est pas prévue par l'article 2 ; l'extension mesurée d'un bâtiment existant est admise si elle ne compromet pas l'aménagement de la zone",
+    "Les limites des secteurs UAz, UAz1 et UAz2 et des îlots E1 à E3 sont au plan de zonage, non lu : la hauteur en dépend",
+    "Intertitres de secteurs non extraits à l'article 10 : rattachement des trois blocs de hauteur à UAz, UAz1 et UAz2 déduit du texte lui-même (qui cite chaque secteur)",
+    "Contradiction de mesure : l'article 10 mesure la hauteur maximale au faîtage ou à l'acrotère, puis fixe des hauteurs à l'égout et au faîtage (p.47)",
+    "Implantation sur voie et clôtures renvoient aux OAP paysagères non lues",
+    "Voie ferrée : bande de 20 m pour l'habitat, consultation SNCF, bruit sur 250 m (p.14, 16, 46)",
+    "Risques communs : PPRIF (feu de forêt), inondation et remontées de nappe, loi Littoral (p.16, 17)",
+    "Aucune pleine terre exigée sur les îlots E1, E2 et E3 (p.51)"
+  ]
+}

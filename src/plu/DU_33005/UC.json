@@ -1,0 +1,244 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (numéro imprimé = page PDF moins 4). Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et définitions (p.5-17), toutes les zones U et AU (p.21-80), annexes texte loi Littoral (p.117-118). Non lu (pages image, un nouvel essai sans succès) : p.100-102, p.103-116 (prescriptions techniques COBAN, schémas de retournement, plan de bornage des concessions du port, plans-types d'extension des cabanes et des bassins). Non lu : règlement graphique (secteurs de mixité sociale, EBC, emplacements réservés, éléments L.151-19, limite d'alignement en façade littorale, fuseau de la voie rétro-littorale), OAP, PPRISM, PPRIF, plan d'exposition au bruit, liste des SUP. La liste des secteurs de mixité sociale (p.10) est vide dans le texte extrait (tableau ou image). Les règles chiffrées (emprise, hauteur, reculs) sont fixées par le texte, pas par des plans, sauf la limite d'alignement en façade littorale et le fuseau rétro-littoral qui sont au document graphique.",
+  "document": {
+    "nom": "PLU d'Andernos-les-Bains, règlement écrit (pièce n°4)",
+    "partition": "DU_33005",
+    "gpu_doc_id": "d84fe1bbf803ed64e7f4614e79cb7f73",
+    "idurba": "33005_PLU_20240927",
+    "fichier": "33005_reglement_20240927.pdf",
+    "approbation": "2024-09-27",
+    "approbation_a_verifier": "date de la délibération du conseil municipal approuvant la modification simplifiée n°2 (page de garde, p.1). Le PLU d'origine date de 2017 (pièces 33005_*_20170713) et a été modifié en 2023 (pièces 33005_*_20230803) : dates tirées des noms de fichiers du Géoportail de l'urbanisme, publication du 09/10/2024, statut en vigueur",
+    "communes": [
+      "Andernos-les-Bains"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Andernos-les-Bains",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone résidentielle pavillonnaire : principalement habitat, équipements et activités compatibles. Secteurs UCb (densité moins importante) et UCs (vocation d'hébergement à préserver)",
+    "pages": [
+      9,
+      37
+    ]
+  },
+  "interdits": {
+    "texte": "Entrepôts, exploitations agricoles ou forestières, industrie, campings, villages vacances, PRL, garages collectifs de caravanes, loisirs motorisés, parcs d'attractions, golfs, aires d'accueil des gens du voyage, carrières. En UCs : habitation sauf cas de l'article 2",
+    "page": 37
+  },
+  "autorises_sous_conditions": {
+    "nappe": {
+      "texte": "plancher surélevé de 0,30 m en secteur de remontée de nappe à sensibilité très élevée ou forte",
+      "page": 37
+    },
+    "mixite_sociale": {
+      "texte": "dans les secteurs de mixité sociale du document graphique : 20 % de logements sociaux de 10 à 15 logements, 35 % au-delà de 15",
+      "page": 37
+    },
+    "commerce_artisanat": {
+      "texte": "admis si volume et aspect compatibles et sans nuisances de bruit ou de trafic",
+      "page": 37
+    },
+    "affouillements": {
+      "texte": "surface inférieure à 100 m² et dénivelé de moins de 2 m",
+      "page": 38
+    },
+    "UCs_habitat": {
+      "texte": "habitat admis seulement dans un projet d'ensemble affecté à l'hébergement temporaire ou saisonnier avec services ; logements ordinaires interdits",
+      "page": 38
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés à l'opération ; sur un terrain riverain de plusieurs voies, accès par la voie la moins dangereuse. Accès ou bande de desserte d'un terrain de second rang : 4 m d'emprise minimum, 6 m (dont 4 m de chaussée) s'il dessert plus d'un logement. Accès de plus de 60 m : dispositif de retournement. Voies nouvelles : 10 m d'emprise dont 5 m de chaussée (ou gabarit de la voie de raccordement)",
+    "un_seul_acces": "1 accès automobile (avec portail éventuel) et 1 accès piéton par parcelle constructible, sauf projet d'ensemble ou nécessité de sécurité ou de cohérence",
+    "pages": [
+      14,
+      38
+    ]
+  },
+  "emprise": {
+    "max_pct": 30,
+    "regle": "30 % de la superficie totale du terrain en UC et UCb",
+    "definition": "projection verticale du volume ; ne comptent pas : parties de moins de 60 cm au-dessus du sol naturel (terrasses de plain-pied non couvertes, emmarchements, rampes, constructions enterrées), débords sans appui au sol de 1 m au plus, piscines. Le maximum ne s'applique pas à l'aménagement interne, à la surélévation ou au changement de destination de constructions existantes dépassant déjà le maximum",
+    "pages": [
+      16,
+      41
+    ]
+  },
+  "hauteur": {
+    "max_egout_m": 6,
+    "max_faitage_m": 8.5,
+    "max_acrotere_m": 4.5,
+    "regle": "4,50 m au point haut de l'acrotère (toit plat) ; 6 m à l'égout et 8,50 m au faîtage (toit en pente) ; R+1 au plus",
+    "adaptation_arcachonnais": "1 m de plus au faîtage admissible pour toit de plus de 40 % de style arcachonnais, sans surface de plancher supplémentaire, adaptations PPRISM comprises (1 m cumulé au plus)",
+    "etage_50pct": "terrain de moins de 1 200 m² : l'étage (construction neuve ou extension) ne peut dépasser 50 % de la surface du rez-de-chaussée",
+    "annexes": "aucune hauteur propre aux annexes dans l'article UC 10 ; la hauteur de 3,5 m conditionne seulement l'implantation en limite postérieure",
+    "mesure": "depuis le sol avant travaux (terrain naturel ou seuil du trottoir existant ou à créer) ou depuis la cote de référence du PPRISM, le long de chaque façade ; terrain ou voie en pente : au point milieu de chaque façade, mais les façades sur voie (ou les plus visibles depuis la voie) ne peuvent dépasser le maximum. Toit à une pente : l'égout s'applique horizontalement sur tous les côtés. Hors cheminées, antennes, ventilations, locaux d'ascenseur, ouvrages techniques de réseaux, éoliennes individuelles",
+    "exceptions": "hauteurs supérieures ou inférieures « acceptées ou imposées » pour s'harmoniser avec les immeubles mitoyens ; adaptation pour la pente et les services publics",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      16,
+      17,
+      41,
+      42
+    ]
+  },
+  "recul_voie": {
+    "min_m": 5,
+    "regle": "5 m au moins des voies existantes, à modifier ou à créer ; 4 m au moins des autres emprises publiques",
+    "piste_cyclable": "10 m de l'axe de la piste cyclable départementale pour l'habitation, 8 m pour les autres constructions",
+    "facade_littorale": "à l'alignement ou en recul de la limite d'alignement figurée au document graphique",
+    "cours_eau": "6 m des berges, 2 m de l'axe des fossés",
+    "exceptions": "implantation différente « admise » si elle tient compte des voisins ; implantation identique aux voisins pouvant être imposée ; extension d'une construction non conforme dans le prolongement horizontal ; services publics",
+    "cloture_en_retrait": "en cas de retrait, une clôture correctement traitée doit marquer l'alignement",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "tolerances": "dans la marge de recul sur voie : isolation par l'extérieur, balcons, débords de toit, auvents sans appui jusqu'à 1 m (50 cm et hauteur compatible si construction à l'alignement), parties de moins de 60 cm (sauf piscines), clôtures, réseaux, locaux techniques (local poubelle, pool house) en opération d'ensemble",
+    "voies_privees": "les règles de recul s'appliquent aux voies privées ouvertes à la circulation générale ; une voie n'est pas concernée que si elle est signalée privée et contrôlée en entrée et en sortie ; chemins piétons et pistes cyclables exclus",
+    "pages": [
+      14,
+      15,
+      40
+    ]
+  },
+  "limites_separatives": {
+    "laterales": "UC : ordre semi-continu ou discontinu (continu admis sur terrain d'angle) ; UCb : ordre discontinu obligatoire. En recul : 4 m au moins",
+    "min_m": 4,
+    "posterieures": "4 m au moins",
+    "etage": "parties en étage interdites sur limite, à 4 m au moins de la limite séparative",
+    "annexes": "annexes non attenantes de 3,5 m de haut au plus : en limite postérieure ou en retrait jusqu'à 1 m",
+    "piscines": "en ordre discontinu (pas sur limite) ; margelles de moins de 60 cm jusqu'à 2 m de la limite",
+    "cours_eau": "6 m des berges, 2 m de l'axe des fossés",
+    "extensions": "extension d'une construction non conforme dans son prolongement horizontal ; construction légale à moins de 4 m d'une limite latérale : extension jusqu'à la limite seulement du côté le plus proche ; en UCb pas d'application si le bâtiment est déjà sur une limite",
+    "tolerances": "dans la marge de recul sur limites : isolation par l'extérieur, débords de toit jusqu'à 1 m, clôtures, parties de moins de 60 cm, margelles et terrasses de piscine de moins de 60 cm jusqu'à 2 m de la limite, réseaux",
+    "pages": [
+      15,
+      16,
+      40,
+      41
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m entre constructions non contiguës et pour les annexes non attenantes de plus de 12 m² ; 1 m pour les annexes de 12 m² au plus ; sans objet pour les piscines non couvertes",
+    "page": 41
+  },
+  "aspect_general": {
+    "texte": "cohérence d'aspect et de matériaux avec le site ; adaptations pour les services publics",
+    "page": 42
+  },
+  "toiture": {
+    "pente_min_pct": 20,
+    "pente_max_pct": 40,
+    "types": "toits en pente : tuiles obligatoires, deux pans minimum, sans décrochement excessif, pente de 20 % à 40 % (plus forte admise pour les petits éléments type tourelles ou chiens assis et pour le style arcachonnais) ; tuiles de couleur terre cuite ou brique",
+    "debords": "débords de toit de 50 cm minimum, sauf petites annexes de moins de 20 m² (abri de jardin)",
+    "annexes": "annexes non attenantes sur limite séparative : une seule pente admise",
+    "toit_plat": "toit plat ou à très faible pente autorisé si acrotère masquant la couverture, équipements techniques intégrés ou masqués, et s'il couvre uniquement un rez-de-chaussée ou le dernier étage d'un immeuble à attique",
+    "terrasses_accessibles": "toits terrasses accessibles et terrasses en étage interdits, sauf en proportions limitées dans le prolongement des pièces de vie à l'étage ou des attiques ; occultations contre les vues ; surface limitée à 15 % de l'emprise au sol du bâti en RDC",
+    "services_publics": "autres matériaux que la tuile admis",
+    "pages": [
+      42
+    ]
+  },
+  "facades": {
+    "pignons": "façades en simple mur pignon sur rue interdites ; façade sur rue traitée comme façade principale",
+    "materiaux": "enduit, aspect bois ou aspect brique",
+    "interdits": "matériaux destinés à être enduits laissés nus",
+    "largeur_min_m": 8,
+    "largeur": "terrains en premier rang : largeur de façade sur rue de 8 m au moins",
+    "page": 42
+  },
+  "ouvertures": {
+    "texte": "aucune règle propre aux ouvertures, menuiseries ou volets dans l'article UC 11",
+    "page": 42
+  },
+  "annexes": {
+    "definition": {
+      "texte": "Annexe : construction secondaire, dépendance liée à une occupation principale sur la même unité foncière, de dimension réduite et inférieure à la construction principale, ne pouvant constituer un logement (garage, abri de jardin, pool-house, débarras, réserve). Annexes non attenantes : 3 au maximum, 45 m² d'emprise au sol cumulée au maximum, une seule peut dépasser 12 m² et fera 30 m² au maximum (construite en une fois ou par additions successives), implantation obligatoire dans le dernier tiers du terrain compté depuis la voie de desserte (sur au moins une voie pour un terrain d'angle). Exception possible (« pourra être acceptée ») pour les petits locaux type local piscine de moins de 5 m² d'emprise et moins de 2,5 m de hauteur absolue",
+      "page": 13
+    },
+    "implantation_limite": "annexes non attenantes de 3,5 m de haut au plus : en limite séparative postérieure ou en retrait jusqu'à 1 m de cette limite",
+    "distance_entre_constructions": "4 m entre constructions non contiguës, 4 m pour une annexe non attenante de plus de 12 m², 1 m pour une annexe de 12 m² au plus, pas de distance pour une piscine non couverte",
+    "aspect": "annexes soumises aux mêmes règles d'aspect que la construction principale (sauf débords et pente unique ci-dessus)",
+    "piscines": {
+      "texte": "Les piscines sont des constructions et suivent les règles du PLU. Autorisation d'urbanisme si bassin de plus de 10 m² ou installation de plus de 3 mois. Jacuzzi, spa et assimilés : mêmes règles de recul que les piscines. Emprise des piscines non comptée dans l'emprise au sol (convention expresse). Piscines exclues de la tolérance des 60 cm dans les marges de recul sur voie. Margelles et terrasses de moins de 60 cm autour des piscines admises jusqu'à 2 m de la limite séparative",
+      "pages": [
+        13,
+        15,
+        16
+      ]
+    },
+    "pages_zone": [
+      40,
+      41,
+      42
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.8,
+    "premier_tiers_max_m": 1.6,
+    "types": "sur voie et en limite : mur bahut de 1 m au plus surmonté d'un dispositif à claire-voie, ou grillage, treillage, claire-voie ; 1,60 m au plus en premier rang des voies jusqu'au tiers de la profondeur du terrain, 1,80 m au-delà. En limite séparative : mur plein possible, 1,60 m au plus dans le premier tiers, 1,80 m au-delà",
+    "interdits": "grillage simple torsion ou soudé seul, sauf doublé de végétaux",
+    "pprism": "transparence hydraulique obligatoire en secteur PPRISM",
+    "berges": "retrait imposable pour préserver une berge de cours d'eau ou de fossé",
+    "portails": "1 accès automobile avec portail et 1 accès piéton par parcelle (définition 6.5, p.14)",
+    "pages": [
+      43
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 55,
+    "texte": "55 % d'espaces verts de pleine terre en UC et UCb ; dalles engazonnées et accès exclus ; taux non applicable aux terrains déjà bâtis avant l'approbation du PLU sauf démolition totale et reconstruction. Unité foncière de plus de 5 000 m² : 30 % d'espaces communs dont 10 % d'espaces verts d'un seul tenant. 1 arbre pour 50 m² de stationnement",
+    "pages": [
+      17,
+      44
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement de moins de 55 m² de surface de plancher ; 1 place par logement locatif aidé ; 2 places par logement dans les autres cas",
+    "operation_ensemble": "1 place banalisée par tranche de 5 lots ou logements en plus",
+    "hotel": "1 place pour 2 chambres",
+    "hebergement_autre": "1 place pour 2 logements ou chambres",
+    "velos": "logements groupés ou collectifs : 1 place sécurisée par logement ; commerces, artisanat, bureaux : local vélo de 1,5 % de la surface de plancher",
+    "dimension": "environ 25 m² par voiture (accès compris) et 1,5 m² par deux-roues, à titre indicatif",
+    "extension": "places exigées pour la surface ou les logements créés seulement",
+    "changement_destination": "places pour les besoins nouveaux seulement",
+    "deport": "sur le terrain ou à moins de 300 m en zone U ; à défaut concession, acquisition ou participation financière",
+    "commerce_bureaux": "1 place pour 60 m² de surface de plancher",
+    "artisanat": "1 place pour 80 m² de surface de plancher",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire de toute construction principale",
+    "eaux_usees": "raccordement obligatoire au réseau collectif ; rejets non domestiques soumis à autorisation du SIBA ; zonage d'assainissement SIBA du 18/04/2019",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain des eaux des surfaces imperméabilisées, ouvrages dimensionnés pour 50 l/m² imperméabilisé, surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite": "dessertes et raccordements enterrés en construction neuve ou aménagement",
+    "fosses": "fossés existants ou créés : banquette de 3 m de large au moins",
+    "pages": [
+      39
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation possibles en UC et UCb ; en UCs, habitation interdite sauf hébergement temporaire ou saisonnier avec services en projet d'ensemble (p.37-38)",
+    "Emprise 30 % et pleine terre 55 % : zone la plus contraignante pour une maison (p.41, 44)",
+    "Étage limité à 50 % du RDC si terrain de moins de 1 200 m² et R+1 maximum (p.41)",
+    "UCs n'apparaît pas dans le pied de page ni dans les règles chiffrées (emprise et pleine terre citent UC et UCb seulement) : application à UCs à confirmer",
+    "Pas de hauteur maximale propre aux annexes en UC, contrairement à UB (p.41)",
+    "Article UC 11.3 absent (numérotation 11.2 puis 11.4, p.42)",
+    "Hauteurs « acceptées ou imposées » : faculté du service instructeur (p.42)",
+    "Commune littorale (loi Littoral, rappel des articles en annexe p.117-118). Bande des 100 m et espaces proches du rivage à vérifier",
+    "PPRISM (submersion marine, approuvé le 19/04/2019) et PPRIF (feux de forêt) en annexe du PLU, s'imposent au règlement (p.12). La hauteur peut se mesurer depuis la cote de référence du PPRISM (p.16)",
+    "Remontée de nappe : plancher surélevé de 0,30 m au-dessus du terrain naturel en secteur de sensibilité très élevée ou forte (porter à connaissance de l'État, carte non lue)",
+    "Fuseau d'étude de la voie rétro-littorale : sursis à statuer possible (p.10, 12) ; limite d'alignement en façade littorale au document graphique (p.10)",
+    "Plan d'exposition au bruit de l'aérodrome et classement sonore des voies en annexe (p.11-12)",
+    "EBC, emplacements réservés, éléments de paysage L.151-19 et secteurs de mixité sociale : règlement graphique non lu (p.10-11)",
+    "Clôtures soumises à déclaration préalable sur toute la commune selon la définition 6.17 (p.17)",
+    "Transformation d'un garage en pièce habitable : une place de stationnement doit être recréée sur l'unité foncière (p.17)"
+  ]
+}

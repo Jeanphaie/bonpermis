@@ -1,0 +1,166 @@
+{
+  "_doc": "Fiche zone PLU de Lacanau analysée par Claude (agent) depuis le cloud via /api/terrain/reglement. Pages = pagination du fichier PDF (la page imprimée en pied de page vaut page PDF moins 1). Lu : sommaire (p.2-8), dispositions générales (p.9-10), zone UY et secteurs UYa, UYb (p.101-108), annexe 2 définitions (p.183-205). Non lu : règlement graphique, servitudes, PPR. Hauteur, emprise et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU de Lacanau, règlement écrit (modification n°2)",
+    "partition": "DU_33214",
+    "gpu_doc_id": "54a7fe54437c0646a9ff169de7f27e3c",
+    "idurba": "33214_PLU_20261118",
+    "fichier": "33214_reglement_20261118.pdf",
+    "approbation": "2026-11-18",
+    "approbation_a_verifier": "page de garde : modification n°2 approuvée le 18/11/2026 (élaboration 11/05/2017, révision allégée n°1 31/12/2019, modification n°1 18/09/2024, DPMEC n°1 17/11/2025), reçue en préfecture le 23/11/2026. Publié sur le Géoportail le 01/12/2026, statut en vigueur",
+    "communes": [
+      "Lacanau"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Lacanau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Terrains destinés aux activités économiques. Secteur UYa : zone de la Meule (artisanat et industrie, commerce sous condition). Secteur UYb : zone d'activités commerciales et artisanales du Huga. Démolitions soumises à permis de démolir, clôtures à déclaration préalable",
+    "page": 101
+  },
+  "interdits": {
+    "texte": "Toute la zone : constructions incompatibles ; habitation hors article 2 ; commerces le long de la RD6 de la rue du Général de Gaulle au cimetière ; occupations à nuisances ; agricole, forestier ; caravanes isolées, camping, PRL, HLL ; carrières, gravières ; loisirs motorisés ; garages collectifs de caravanes ; affouillements hors article 2",
+    "UY_UYb": "industrie, dépôts de ferraille, véhicules, déchets et dépôts de toute nature",
+    "UYa": "commerces hors article 2",
+    "page": 101
+  },
+  "autorises_sous_conditions": {
+    "logement_gardiennage": {
+      "texte": "Logement des personnes indispensables au fonctionnement et au gardiennage, 60 m² de surface de plancher au plus, intégré au bâtiment d'activité",
+      "page": 102
+    },
+    "hebergement_saisonnier": {
+      "texte": "Logements d'hébergement saisonnier groupés dans un volume simple et collectif",
+      "page": 102
+    },
+    "UYa": {
+      "texte": "Dépôts de ferrailles et véhicules liés aux activités ; commerces liés et dans le prolongement d'une activité autorisée ; extension et aménagement des services recevant une clientèle",
+      "page": 102
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux occupations admises",
+      "page": 102
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; plusieurs accès possibles sur la voie publique",
+    "voirie": "voies communes nouvelles : chaussée 6 m, emprise 8 m ; refus possible à moins de 25 m d'un carrefour ; impasses avec aire de manœuvre de 10 m de rayon minimum ou T",
+    "routes_departementales": "nouveaux accès sur RD3, RD6, RD6E5 interdits hors agglomération",
+    "pages": [
+      102,
+      103
+    ]
+  },
+  "emprise": {
+    "max_pct": 80,
+    "regle": "80 % de l'unité foncière ; pas de règle pour les équipements liés à la voirie et aux réseaux",
+    "definition_lexique": "Annexe 2, définition Emprise au sol (p.192) : projection verticale tous débords et surplombs inclus ; exclus les sous-sols, terrasses de moins de 0,60 m, isolation extérieure ajoutée de 0,50 m au plus ; annexes et piscines comptent dans l'emprise",
+    "page": 105
+  },
+  "hauteur": {
+    "max_m": 10,
+    "regle": "10 m",
+    "annexes": "annexes non accolées : 3,10 m à l'acrotère et 4,70 m au faîtage",
+    "mesure": "à partir du sol naturel avant travaux ; point haut non précisé (lexique : faîtage ou acrotère)",
+    "exceptions": "hauteur supérieure « peut être admise » pour les services publics",
+    "pages": [
+      106,
+      195
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement des voies",
+    "min_m": 5,
+    "services_publics": "alignement ou 1,9 m minimum",
+    "routes_departementales_hors_agglo": "RD6 : habitations 35 m de l'axe, autres 25 m ; RD3, RD6E5 : habitations 25 m, autres 20 m ; RD6E4, RD104E4 : habitations 10 m, autres 8 m ; dérogations pour extensions et annexes déjà dans le recul",
+    "page": 104
+  },
+  "limites_separatives": {
+    "regle": "4 m au moins d'une limite séparative et 2,50 m au moins de l'autre si non contiguë",
+    "min_m": 2.5,
+    "min_une_limite_m": 4,
+    "annexes": "annexes non accolées sur une ou plusieurs limites",
+    "exceptions": "existant sans réduire le retrait ; services publics en limite ou à 1,9 m",
+    "fosses_crastes": "5 m minimum des berges des fossés, crastes et cours d'eau",
+    "page": 105
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle",
+    "page": 105
+  },
+  "aspect_general": {
+    "texte": "Pas d'atteinte aux lieux et paysages naturels ; harmonie avec les constructions avoisinantes ; façades latérales, arrière et annexes soignées ; ouvertures réelles sur la façade sur voie",
+    "page": 106
+  },
+  "toiture": {
+    "types": "aucune règle de toiture",
+    "pente_deg": null,
+    "page": 106
+  },
+  "facades": {
+    "texte": "Coloration adaptée au paysage dominé par les espaces verts et boisements ; la couleur d'une marque sur toute une façade peut être interdite",
+    "page": 106
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre",
+    "page": 106
+  },
+  "annexes": {
+    "definition": "Annexe 2 (p.184) : construction secondaire de dimensions réduites, accolée ou non, sans accès direct depuis la construction principale (sinon extension). Pergolas, carports, abris sont des annexes. La définition dit qu'une piscine n'en est pas une puis cite les piscines dans la liste des annexes : contradiction",
+    "hauteur": "3,10 m à l'acrotère, 4,70 m au faîtage",
+    "limites": "en limite possible",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 2,
+    "limites_max_m": 2.5,
+    "texte": "Sur voie : 2 m au plus, grillage galvanisé sur poteaux béton doublé d'une haie vive ; murs pleins interdits sauf pour le portail et les soutènements. Limites séparatives : 2,50 m au plus, haie vive doublée ou non d'un grillage galvanisé",
+    "page": 106
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "texte": "Chaque lot : au moins 10 % de pleine terre plantée ; 1 arbre de haute tige non résineux pour 50 m² de surface de plancher ; dépôts masqués par une végétation épaisse persistante ; parkings non couverts : 1 arbre pour 8 véhicules ; EBC L.113-1",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "stationnement": {
+    "commerces": "surface de stationnement entre le tiers et les trois quarts de la surface de plancher commerciale ; L.111-19",
+    "bureaux_artisanat_industrie": "1 place pour 50 m² de surface de plancher",
+    "logement": "1 place par logement (gardiennage, saisonnier)",
+    "velos": "local vélos dimensionné pour habitation et bureaux ; L.151-30 à 37",
+    "impossibilite": "autre terrain à moins de 200 m",
+    "page": 107
+  },
+  "reseaux": {
+    "eaux_usees": "réseau collectif ; eaux industrielles sous convention de rejet ou traitement par entreprise agréée",
+    "eaux_pluviales": "excédent vers le réseau collectif sans perturber la nappe ni les cours d'eau ; ouvrages compensatoires possibles",
+    "fibre": "raccordement ou fourreau",
+    "pages": [
+      103,
+      104,
+      108
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison individuelle interdite ; seul un logement de gardiennage de 60 m² intégré au bâtiment d'activité ou de l'hébergement saisonnier collectif (p.102)",
+    "Plans de prévention des risques (PPR littoral, PPRif feu de forêt) : leurs dispositions prévalent sur le règlement (p.9)",
+    "Débroussaillement obligatoire : 50 m autour des constructions, 10 m de part et d'autre des voies d'accès privées, dans les zones à moins de 200 m de bois, forêts, landes (p.10)",
+    "Arrêté du 11/07/2005 protection de la forêt contre l'incendie en Gironde : bande inconstructible de 12 m minimum entre les constructions et l'espace forestier (p.10)",
+    "Espaces boisés classés et emplacements réservés : voir le document graphique (p.9)",
+    "Commune littorale (loi Littoral, bande des 100 m hors espaces urbanisés, définition p.185) ; site inscrit des Étangs girondins sur une partie de la commune (servitude AC2, avis de l'architecte des Bâtiments de France possible), à vérifier sur la liste et le plan des servitudes",
+    "Point haut de la hauteur de 10 m non précisé (p.106)",
+    "Secteurs UYa et UYb : limites au plan de zonage, non lu",
+    "Retrait de 5 m des fossés et crastes (p.105)"
+  ]
+}

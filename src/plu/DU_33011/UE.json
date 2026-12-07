@@ -1,0 +1,165 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (207 pages environ). Lu en entier : sommaire (p.3), dispositions générales et définitions (p.7-11), toutes les zones U et AU (p.15-113), annexe 1 mixité sociale (p.141). Non lu : zones N et Nli, annexe 2 (cahier de prescriptions L151-19, p.143-202), annexes 3 à 5 (aires de retournement, locaux déchets, croquis, p.203-207), règlement graphique (2 planches), OAP, liste et plan des servitudes. Texte extrait propre, pas de perte de caractères gênante. Les reculs sur voie s'appliquent « en l'absence d'indications graphiques contraires » : le plan de zonage peut fixer d'autres reculs. Hauteur et emprise sont fixées par le texte.",
+  "document": {
+    "nom": "PLU d'Arès, règlement écrit (modification n°1)",
+    "partition": "DU_33011",
+    "gpu_doc_id": "24fe39c742e2a5da3e90d005751ca6fc",
+    "idurba": "33011_PLU_20251216",
+    "fichier": "33011_reglement_20251216.pdf",
+    "approbation": "2025-12-16",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 28/01/2026, statut en vigueur). La page de garde du règlement indique : PLU approuvé le 27 avril 2017, modification n°1 approuvée le 29 juin 2023, document daté de juin 2023. Le fichier procédure contient une délibération du 16/12/2025 (et une du 29/09/2025) en image, non lisible : nature de la procédure de 2025 inconnue (le règlement écrit ne semble pas avoir été réécrit)",
+    "communes": [
+      "Arès"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Arès",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Équipements collectifs (scolaires, sportifs, loisirs) route du Temple, cimetière route du Port ostréicole",
+    "page": 61
+  },
+  "interdits": {
+    "texte": "Industrie, artisanat, exploitation agricole ou forestière, services commerciaux et hôteliers ; camping et caravanes habitat ; HLL et parcs résidentiels de loisirs ; dépôts de déchets non liés ; carrières",
+    "page": 61
+  },
+  "autorises_sous_conditions": {
+    "habitation": {
+      "texte": "seulement si elle permet la réalisation de logements locatifs sociaux (avec obligations COBAN à partir de 8 et 30 logements) ou si elle loge le personnel indispensable au gardiennage",
+      "pages": [
+        61,
+        62
+      ]
+    },
+    "icpe": {
+      "texte": "installations classées admises si elles n'engendrent pas de nuisances incompatibles avec l'habitat",
+      "page": 62
+    },
+    "affouillements": {
+      "texte": "affouillements et exhaussements admis s'ils sont liés aux constructions ou aux parkings souterrains, avec précautions pour les terrains voisins et l'écoulement des eaux",
+      "page": 62
+    }
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée, directement ou par passage aménagé sur fonds voisin (article 682 du Code civil)",
+    "largeur_acces": "3,5 m minimum pour un lot ; 4 m minimum pour deux lots et plus",
+    "porche": "passages sous porche de 3,50 m de haut au moins",
+    "voirie": "largeur de chaussée de 4 m au moins ; voies nouvelles adaptées aux secours, ordures ménagères et poids lourds ; impasses avec demi-tour en une seule marche arrière (règles SDIS en annexe)",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "habitat 50 % ; équipements collectifs 70 % ; ouvrages techniques non réglementés",
+    "habitat_pct": 50,
+    "page": 65
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "habitat : 8 m au faîtage, 6 m à l'acrotère, 3,50 m sur limite ; équipements : 12 m au faîtage, 9 m à l'acrotère",
+    "annexes": "4,50 m au faîtage, 3 m à l'acrotère, 3,50 m sur limite",
+    "mesure": "depuis le terrain naturel avant travaux, jusqu'au faîtage ou à l'acrotère",
+    "exceptions": "services publics, équipements collectifs d'infrastructure et de superstructure sauf mâts d'antenne",
+    "page": 66
+  },
+  "recul_voie": {
+    "regle": "En l'absence d'indications graphiques : 5 m au moins de la limite d'emprise des voies ; 17,50 m de l'axe de la piste cyclable RD 807",
+    "min_m": 5,
+    "existant": "extension ou reconstruction dans l'emprise ou le prolongement de l'existant autorisée",
+    "exceptions": "piscines non couvertes, locaux déchets, stationnement vélos, services publics, équipements collectifs (hors mâts d'antenne)",
+    "page": 64
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait H/2 avec 3 m minimum ; fossé ou craste 1,50 m",
+    "min_m": 3,
+    "exceptions": "piscines, déchets, vélos, services publics, équipements collectifs hors mâts d'antenne de plus de 20 m² de plancher (rédaction ambiguë)",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au nu du mur ; non appliqué aux piscines non couvertes",
+    "page": 65
+  },
+  "aspect_general": {
+    "texte": "Article 11 non réglementé",
+    "page": 66
+  },
+  "toiture": {
+    "regle": null,
+    "texte": "non réglementé",
+    "page": 66
+  },
+  "facades": {
+    "regle": null,
+    "texte": "non réglementé",
+    "page": 66
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "non réglementé",
+    "page": 66
+  },
+  "annexes": {
+    "hauteur": "4,50 m au faîtage, 3 m à l'acrotère (habitat)",
+    "aspect": "non réglementé",
+    "piscines": "dispensées des règles de recul",
+    "page": 66
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "aucune règle (article 11 non réglementé) ; clôtures soumises à déclaration (p.9)",
+    "pages": [
+      9,
+      66
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "texte": "30 % de surfaces non imperméabilisées ; 1 arbre pour 2 places de stationnement",
+    "page": 68
+  },
+  "stationnement": {
+    "logement": "1 place par studio et T1, 2 places à partir du T2, plus 5 % visiteurs et 5 % handicapés",
+    "equipements": "nombre estimé selon destination et fréquentation",
+    "velos": "habitat collectif 3 %, équipements 1,5 % de la surface de plancher, 5 m² minimum",
+    "pages": [
+      66,
+      67,
+      68
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau public existe ; autorisation de rejet du SIBA ; rejet dans fossés, cours d'eau et réseau pluvial interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain ; ouvrage dimensionné pour 50 l/m² imperméabilisé ; surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite_telecom": "branchements souterrains obligatoires, y compris en restauration",
+    "pages": [
+      63,
+      64
+    ],
+    "dechets": "au-delà de deux logements, un emplacement de collecte en bord de voie peut être demandé"
+  },
+  "vigilance": [
+    "Maison individuelle libre impossible : habitation admise seulement pour du logement locatif social ou du gardiennage",
+    "La condition « qu'elles permettent la réalisation de logements locatifs sociaux » ne fixe aucun pourcentage (p.61)",
+    "Aucune règle d'aspect ni de clôture dans la zone",
+    "Commune littorale (bassin d'Arcachon) : loi Littoral applicable. Information issue de la fiche terrain bonpermis, non citée dans le règlement écrit",
+    "Risques relevés par la fiche terrain sur un point test de la commune (zone UKa) : inondation, remontée de nappe, risques côtiers (submersion marine), feu de forêt avec obligations légales de débroussaillement. À vérifier parcelle par parcelle (Géorisques, PPR éventuels), le règlement écrit n'en parle pas",
+    "Site inscrit ou classé « Parc du château d'Arès » (servitude AC2) relevé sur le point test : avis de l'architecte des Bâtiments de France possible selon la parcelle",
+    "Espaces boisés classés, éléments protégés L151-19, emplacements réservés, plans d'alignement et secteurs de bruit (RD 106, RD 3, avenue de Bordeaux) : voir règlement graphique et annexes (p.8-9)",
+    "Clôtures soumises à déclaration préalable (délibération du 24/10/2007, p.9)",
+    "Lotissement ou division : toutes les règles du PLU s'appliquent à chaque lot (p.9)",
+    "Reconstruction à l'identique admise après sinistre de moins de 10 ans (p.9)",
+    "Exceptions des articles 6, 7, 8 et 10 : elles jouent « à condition de ne pas constituer une gêne pour la sécurité publique et de présenter une bonne intégration », ce qui reste à l'appréciation du service instructeur",
+    "Date du document : nom GPU au 16/12/2025 mais page de garde « modification n°1, juin 2023 ». Vérifier en mairie que le règlement en vigueur est bien celui-ci"
+  ]
+}

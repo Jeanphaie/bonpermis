@@ -1,0 +1,135 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UK (p.92-95). Non lu : règlement graphique, annexes. Emprise, hauteur et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine destinée au camping et au caravaning",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Toutes constructions et installations autres que celles de l'article UK-2",
+    "page": 92
+  },
+  "autorises_sous_conditions": {
+    "camping": {
+      "texte": "Terrains de camping et caravaning si les HLL ne dépassent pas 30 % des emplacements",
+      "hll_max_pct": 30,
+      "page": 92
+    },
+    "commerce": {
+      "texte": "Commerces liés au camping, sur la même unité foncière",
+      "page": 92
+    },
+    "icpe_declaration": {
+      "texte": "ICPE soumises à déclaration sans nuisances",
+      "page": 92
+    },
+    "logement": {
+      "texte": "Habitation seulement pour logement de fonction ou de gardiennage",
+      "page": 92
+    },
+    "reseaux_htb": {
+      "texte": "Installations techniques de réseaux et ouvrages HTB",
+      "page": 92
+    }
+  },
+  "acces": {
+    "regle": "Accès direct sur voie publique ou privée, 3,5 m au moins ; accès par la voie la moins risquée",
+    "page": 92
+  },
+  "emprise": {
+    "max_pct": 10,
+    "regle": "Emprise totale des constructions et installations : 10 % du terrain ; emplacements de camping, caravaning et hébergement : 70 % au plus du terrain",
+    "emplacements_max_pct": 70,
+    "page": 94
+  },
+  "hauteur": {
+    "max_m": 4.5,
+    "regle": "Constructions nouvelles : 4,5 m à l'égout ou à l'acrotère ; constructions à usage collectif jusqu'à 9 m ; logements de fonction : 3 m à l'égout ou à l'acrotère",
+    "collectif_max_m": 9,
+    "logement_max_m": 3,
+    "exceptions": "équipements publics",
+    "page": 94
+  },
+  "recul_voie": {
+    "regle": "Constructions principales à 10 m minimum de la limite d'emprise des voies et espaces publics",
+    "min_m": 10,
+    "page": 93
+  },
+  "limites_separatives": {
+    "regle": "Retrait de 5 m minimum",
+    "min_m": 5,
+    "page": 93
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m minimum entre constructions d'une même unité foncière",
+    "page": 93
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (R.111-21) ; volet paysager ; clôtures en déclaration préalable",
+    "page": 94
+  },
+  "toiture": {
+    "regle": "tuile canal ou aspect similaire, ou bardeaux de bois massif ; tout matériau de substitution exclu",
+    "pente_pct": null,
+    "page": 94
+  },
+  "facades": {
+    "texte": "HLL : bardage ou clin en bois massif de teinte naturelle obligatoire, matériaux de substitution exclus",
+    "page": 94
+  },
+  "ouvertures": {
+    "texte": "Aucune règle",
+    "page": 94
+  },
+  "annexes": {
+    "texte": "Aucune règle propre",
+    "page": 94
+  },
+  "clotures": {
+    "limite_separative": "grillage ou treillage métallique et haies vives doublées ou non de treillage, 2 m au plus",
+    "voie": "seulement haies vives (noisetier, laurier sauce, charme) de 2 m au plus, doublées ou non de treillage",
+    "hauteur_max_m": 2,
+    "page": 94
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces libres laissés en pleine terre et espaces verts ; parkings 1 arbre pour 4 places ; arbres existants conservés sauf impossibilité ; dépôts masqués par écran végétal",
+    "page": 95
+  },
+  "stationnement": {
+    "logement_fonction": "2 places par logement",
+    "camping": "1 place par emplacement ou unité d'hébergement + 1 place visiteur par tranche de 5",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "reseaux": {
+    "eaux_usees": "collectif obligatoire",
+    "eaux_pluviales": "infiltration sur le site, 50 l/m² imperméabilisé",
+    "page": 93
+  },
+  "vigilance": [
+    "Zone de camping : aucune maison possible, seul un logement de fonction ou de gardiennage (3 m à l'égout) (p.92, 94)",
+    "Risque feu de forêt (PPRIF) et commune littorale (p.16, 17)"
+  ]
+}

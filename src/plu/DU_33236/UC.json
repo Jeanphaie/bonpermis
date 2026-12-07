@@ -1,0 +1,341 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (numéro imprimé = page PDF moins 3). Lu en entier : sommaire (p.3), dispositions générales et lexique (p.6-19), zone UC (p.48-61). Non lu : annexes du règlement p.131-140 (pages image, schémas techniques cités aux articles 3, deux essais), règlement graphique (lignes de recul, EBC, espaces paysagers protégés, alignements d'arbres, bâtiments étoilés, emplacements réservés, ligne de contact feu de forêt, bande des 50 m du Mimbeau), PPR avancée dunaire, PPRSM, OAP. Règlement ancien format (articles 1 à 13). Les règles chiffrées d'emprise, hauteur et reculs sont dans le texte ; les lignes de recul portées au plan de zonage priment sur le recul écrit lorsqu'elles existent.",
+  "document": {
+    "nom": "PLU de Lège-Cap-Ferret, règlement écrit (pièce n°4, bureau d'études CREHAM)",
+    "partition": "DU_33236",
+    "gpu_doc_id": "8ba422315c1b42442ace2312126315f5",
+    "idurba": "33236_PLU_20190718",
+    "fichier": "33236_reglement_20190718.pdf",
+    "approbation": "2019-07-18",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 21/06/2022, statut en vigueur). La page de garde laisse la date de délibération en blanc. Vérifier auprès de la mairie qu'aucune modification ou annulation contentieuse n'est intervenue depuis",
+    "communes": [
+      "Lège-Cap-Ferret"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Lège-Cap-Ferret",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs un peu plus denses que UD : séquences structurantes, lotissements à règles propres, transition entre UA/UB et la zone pavillonnaire UD",
+    "secteurs": {
+      "UCh": "commerce nouveau interdit",
+      "UCh*": "commerce nouveau interdit, hauteurs limitées",
+      "UCa": "lotissements anciens de la presqu'île, règles d'implantation et de densité propres",
+      "UCa**": "lotissements anciens de Claouey, hauteurs limitées",
+      "UCal**": "Claouey en frange littorale visible du Bassin, hauteurs limitées",
+      "UCb": "ensemble résidentiel de Le Corbusier protégé au titre des monuments historiques ; toutes les règles adaptables au regard du périmètre délimité des abords"
+    },
+    "page": 48
+  },
+  "dispositions_generales": {
+    "emprise_definition": {
+      "texte": "Projection verticale du volume des constructions. Non comptés : parties de moins de 60 cm au-dessus du sol naturel (terrasses de plain-pied non couvertes, rampes, constructions enterrées), débords de moins de 1 m, rampes PMR, piscines enterrées. Les maximums ne s'appliquent pas à l'aménagement interne ou au changement de destination d'un existant qui les dépasse déjà",
+      "page": 17
+    },
+    "hauteur_mesure": {
+      "texte": "Mesurée verticalement en tout point depuis le sol naturel avant travaux, le long de chaque façade ; à l'alignement, la façade sur rue peut se mesurer depuis le trottoir. Toiture à une pente : égout au point bas, faîtage au point haut. Hors plafond : cheminées, antennes, ventilations, locaux d'ascenseur, ouvrages de réseaux, éoliennes individuelles, et « postiches architecturaux, clochetons, chien assis, tourelles et tout élément valorisant la qualité architecturale »",
+      "page": 18
+    },
+    "annexe_definition": {
+      "texte": "Dépendance non attenante à la construction principale sur la même unité foncière (garage, abri de jardin, pool-house, débarras). Les piscines sont des constructions et suivent les règles du PLU",
+      "page": 14
+    },
+    "debords_marges": {
+      "texte": "Admis dans les marges de recul (voies et limites) : isolation par l'extérieur, débords, avant-toits, balcons ouverts et escaliers non clos de moins de 1 m, auvents sans appui, clôtures, rampes PMR, ouvrages de réseaux",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    "voie_definition": {
+      "texte": "Les reculs de l'article 6 s'appliquent aux voies ouvertes à la circulation publique, publiques ou privées. Une voie privée signalée comme réservée ou contrôlée (barrière) n'est pas concernée. Chemins piétons et pistes cyclables exclus de la notion de voie, mais classés en emprises publiques (p.16)",
+      "pages": [
+        15,
+        16
+      ]
+    },
+    "stationnement_surface": {
+      "texte": "12,5 m² par place, environ 25 m² avec accès et dégagements ; places sur le terrain ou dans son environnement immédiat, hors voies",
+      "page": 19
+    },
+    "pleine_terre_definition": {
+      "texte": "Surfaces conservées ou aménagées en pleine terre et plantées. Essences à privilégier : pin maritime, pin parasol, chênes liège, vert et pédonculé, cyprès de Lambert, cyprès chauve, arbousier, houx, érable, figuier, tamaris, marronnier, cèdre",
+      "page": 19
+    },
+    "feu_de_foret": {
+      "texte": "Débroussaillement permanent sur 50 m autour des constructions et 10 m de part et d'autre des voies d'accès. En zone U, toute nouvelle construction (hors annexes et piscines) à plus de 10 m de la ligne de contact portée au document graphique ; en zone AU, bande tampon d'au moins 12 m",
+      "page": 13
+    },
+    "mimbeau": {
+      "texte": "Entre la racine du Mimbeau et la jetée de Bélisaire : toute nouvelle construction interdite dans la bande de 50 m depuis le rivage figurant au plan (sauf équipements publics, protection contre la mer, mise en sécurité de l'existant, activités de pêche et conchyliculture sans logement) ; R.111-2 invocable contre toute construction ou extension dans l'attente de la révision du PPRL",
+      "page": 13
+    },
+    "mixite_sociale": {
+      "texte": "20 % de logements locatifs sociaux conventionnés pour toute opération d'au moins 5 lots ou 5 logements (constructions neuves et lotissements ; extensions et réhabilitations exclues)",
+      "page": 11
+    },
+    "adaptations_mineures": {
+      "texte": "Seules les adaptations mineures (nature du sol, configuration des parcelles, caractère des constructions voisines). Sur un bâtiment non conforme, seuls les travaux qui améliorent la conformité ou sont sans effet sont autorisés",
+      "page": 7
+    }
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, campings, villages vacances, parcs résidentiels de loisirs, garages collectifs de caravanes, sports motorisés, parcs d'attractions et golfs, aires d'accueil des gens du voyage, carrières. Sous-sols habitables ou annexes en secteur de nappe forte ou de submersion (sauf stationnement)",
+    "page": [
+      48,
+      49
+    ]
+  },
+  "autorises_sous_conditions": {
+    "annexes": {
+      "texte": "40 m² d'emprise au sol au total sur l'unité foncière au maximum",
+      "page": 49
+    },
+    "commerce_artisanat_hotel_entrepot": {
+      "texte": "UC : admis si compatibles et sans nuisances. UCh, UCh*, UCa, UCa**, UCal**, UCb : seulement transformation ou extension d'une activité existante",
+      "pages": [
+        49,
+        50
+      ]
+    },
+    "icpe": {
+      "texte": "UC : admises si compatibles",
+      "page": 50
+    },
+    "mixite_sociale": {
+      "texte": "plus de 5 lots ou logements : au moins 20 % de logements locatifs conventionnés",
+      "page": 49
+    },
+    "affouillements_exhaussements": {
+      "texte": "moins de 100 m² et moins de 2 m",
+      "page": 49
+    },
+    "massif_forestier": {
+      "texte": "bande de roulement périmétrale de 4 m et accès à la forêt tous les 500 m",
+      "page": 49
+    },
+    "nappe_submersion": {
+      "texte": "sous-sols de stationnement étanches ; plancher surélevé de 30 cm en nappe forte",
+      "page": 49
+    },
+    "espaces_paysagers_proteges": {
+      "texte": "Dans les espaces paysagers protégés (plan de zonage) : seuls accès sans autre possibilité, réseaux, stationnement avec 1 arbre de haute tige pour 100 m² sans modifier la pente, reconstruction à l'identique. Arbres conservés ou régénérés, abattage seulement pour raison sanitaire avec replantation",
+      "pages": [
+        49,
+        59
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage aménagé sur fonds voisin. Accès d'au moins 4 m de large et 3,50 m de haut sous porche ; la largeur de 4 m ne s'applique pas aux portails des parcelles de maisons individuelles",
+    "voies_nouvelles": "voie destinée à être publique : chaussée 5 m, emprise 10 m ; voie privée commune : chaussée 4 m, emprise 6 m. Impasse avec retournement (schéma en annexe non lu). Débouché à moins de 25 m d'un carrefour : refus possible",
+    "cheminements": "1,50 m piétons ; 1,50 m bande cyclable simple ; 2,50 m bidirectionnelle ; 3 m espace partagé",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "emprise": {
+    "max_pct": 20,
+    "regle": "UC : habitation ou mixte 20 % annexes comprises, sans objet pour commerce, artisanat, hôtellerie",
+    "UCh_max_pct": 17,
+    "UCh*_UCa_UCal**_UCb_max_pct": 20,
+    "UCa**_max_pct": 25,
+    "note": "en UCh, UCh*, UCa, UCa**, UCal** et UCb le pourcentage vise toutes les constructions",
+    "definition": "piscines enterrées et terrasses de moins de 60 cm non comptées (p.17)",
+    "pages": [
+      53,
+      54,
+      17
+    ]
+  },
+  "hauteur": {
+    "max_egout_acrotere_m": 6.3,
+    "max_faitage_m": 8,
+    "niveaux": "R+1 en tout point du terrain",
+    "regle": "UC, UCh, UCa, UCb : 6,30 m à l'égout ou à l'acrotère, 8 m au faîtage depuis le terrain naturel avant travaux, R+1 ; pente de 10 % ou plus : 11 m depuis le point bas et 8 m depuis le point haut du sol naturel, superstructures comprises. Bureaux, commerce, artisanat, équipements de plus de 1000 m² : 8 m à l'acrotère",
+    "UCh*": "4 m à l'acrotère, 5 m au faîtage, rez-de-chaussée ; pente de 10 % ou plus : 8 m depuis le point bas et 6 m depuis le point haut",
+    "UCa**_UCal**": "4,5 m à l'acrotère, 6 m au faîtage, rez-de-chaussée ; pente de 10 % ou plus : 8 m et 6 m",
+    "annexes_contigues_max_m": 3.5,
+    "mesure": "sol naturel avant travaux, en tout point, le long de chaque façade (p.18)",
+    "exceptions": "extension d'un bâtiment plus haut ; harmonisation avec les mitoyens « acceptée ou imposée » ; submersion : relèvement plafonné à 6,30 m et 8 m",
+    "a_verifier": "deux articles numérotés 10.2 (UCh* puis UCa** et UCal**) ; UCa figure en 10.1 (R+1) alors que UCa** est limité au rez-de-chaussée",
+    "pages": [
+      54,
+      55,
+      18
+    ]
+  },
+  "recul_voie": {
+    "regle": "UC, UCh, UCh*, UCb : 4 m minimum en ordre semi-continu, 6 m minimum en ordre discontinu. UCa, UCa**, UCal** : 3 m minimum",
+    "min_m": 4,
+    "min_discontinu_m": 6,
+    "UCa_min_m": 3,
+    "UCb": "recul différent « admis ou imposé » pour s'aligner sur une construction riveraine, en fonction des monuments historiques",
+    "dpm": "10 m minimum",
+    "annexes": "au moins le recul de la construction principale, 4 m minimum",
+    "piscines": "4 m minimum",
+    "ligne_de_recul": "implantation à partir de la ligne de recul du plan",
+    "ebc_epp": "implantation au-delà de la limite intérieure de l'EBC ou de l'espace protégé bordant la voie",
+    "exceptions": "extension dans le prolongement, implantation identique aux voisins imposable, services publics",
+    "nature_exception": "faculté du service instructeur",
+    "note": "pas de bande des 25 m en UC ; l'implantation à l'alignement n'est pas prévue",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "limites_separatives": {
+    "laterales": "UC, UCb, UCh, UCh* : semi-continu ou discontinu, recul de 4 m minimum (2,5 m si le terrain ne contient pas un cercle de 15 m). UCa, UCa**, UCal** : recul de 3 m (2,5 m pour les petits terrains)",
+    "min_m": 4,
+    "fond": "4 m minimum (UCa, UCa**, UCal** : 3 m)",
+    "annexes": "en limite ou à 1 m",
+    "piscines": "4 m minimum",
+    "fosse_craste": "1,50 m du bord",
+    "note": "ordre continu non prévu : construction sur une seule limite latérale au plus",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "habitations_min_m": 10,
+    "texte": "au moins la hauteur de la plus haute, 4 m minimum ; 10 m minimum entre deux habitations non contiguës ; piscines non concernées",
+    "page": 53
+  },
+  "aspect_general": {
+    "texte": "Intégration dans le site en respectant le boisement existant et la topographie (profil naturel maintenu ou restitué). Refus possible si atteinte au caractère des lieux. Extensions en relation avec l'existant (mêmes éléments architecturaux). Pignons dans les matériaux des façades. Préfabriqués précaires interdits (aspect palplanches béton, parois métalliques, matériaux de récupération). Respect des données dominantes de la rue « pouvant être imposé »",
+    "batiments_etoiles": "bâtiments d'intérêt architectural repérés par une étoile (L.151-19) : techniques anciennes, démolition refusable, vérandas et surélévations pouvant être interdites, maçonnerie, charpente apparente, tuile et menuiseries d'origine à conserver",
+    "abords": "abords maintenus en espace naturel, surfaces minéralisées réduites",
+    "equipements_techniques": "citernes non visibles de la voie ; paraboles, climatiseurs et extracteurs interdits en façade, balcon ou appui de fenêtre visibles de l'espace public ; refus possible en toiture",
+    "pages": [
+      56,
+      57,
+      58,
+      59
+    ],
+    "UCal**": "effort d'intégration, frange littorale visible du Bassin (p.59)",
+    "UCb": "règles adaptables au regard des abords du monument historique (p.48)"
+  },
+  "toiture": {
+    "types": "au moins deux pentes, 25 à 100 % (14° à 45°) ; trois et quatre pentes autorisées ; pente supérieure seulement pour un fronton arcachonnais ; une pente admise pour les annexes indépendantes contiguës aux limites",
+    "pente_pct_min": 25,
+    "pente_pct_max": 100,
+    "avant_toit": "50 cm minimum sauf sur limite, moins pour les abris de 20 m² ou moins",
+    "materiaux_habitation": "tuile canal ou romane terre cuite teinte naturelle ; tuile de Marseille seulement en entretien ou extension de toits qui en sont couverts, ou entre constructions qui en sont couvertes ; tuile méridionale en extension ou si présente au voisinage",
+    "equipements": "bac acier teinté satiné gris sombre, vert ou brun possible pour équipements et grandes portées",
+    "interdits": "tuiles d'une autre teinte que terre cuite naturelle, bitumineux apparent (shingle vert, brun ou terre cuite toléré pour abris de 20 m² ou moins)",
+    "terrasse": "toiture terrasse « pourra être autorisée » : espace isolé des vues sur toits en pente, petite partie d'une composition en pente, composition architecturale spécifique, ou bâtiment de plus d'environ 500 m² sans rapport avec le bâti voisin. Faculté du service instructeur",
+    "solaire": "aucune règle sur les panneaux solaires",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "facades": {
+    "materiaux": "enduits tyroliens ou rustiques, fins ou grésés, teinte claire (blanc, blanc cassé, ocre clair, tons sable) ; brique apparente ; bois teinté, naturel ou peint en teintes claires (charpente apparente, lambris, voliges à couvre-joints)",
+    "page": 57
+  },
+  "ouvertures": {
+    "regle": "aucune règle générale sur les baies hors bâtiments étoilés (ordonnancement des baies plus hautes que larges, menuiseries d'origine)",
+    "page": 56
+  },
+  "annexes": {
+    "emprise_totale_max_m2": 40,
+    "hauteur_contigues_max_m": 3.5,
+    "recul_voie": "au moins le recul de la construction principale, 4 m minimum",
+    "limites": "en limite ou à 1 m",
+    "pages": [
+      49,
+      52,
+      53,
+      54
+    ]
+  },
+  "piscines": {
+    "recul_voie_m": 4,
+    "recul_limites_m": 4,
+    "emprise": "piscine enterrée non comptée (p.17)",
+    "pages": [
+      52,
+      53,
+      17
+    ]
+  },
+  "clotures": {
+    "sur_rue": {
+      "hauteur_max_m": 1.6,
+      "types": "grillage ou grille 1,60 m ; planches ajourées verticales (au moins 1/3 de vide) 1,60 m, 1,80 m le long de la RD106 ; mur bahut de 0,60 m maximum surmonté ou non d'un grillage, d'une grille ou de lisses ajourées, 1,60 m au total ; coupe-vent de terrasse commerciale en verre ou toile 1,50 m",
+      "interdits": "brande, palissades et planches pleines jointives, murs pleins de plus de 0,60 m, ferronneries fantaisie, bois tressé"
+    },
+    "limites_separatives": {
+      "hauteur_max_m": 1.8,
+      "types": "grillage ou grille, planches ajourées ou jointives, mur bahut surmonté ou non",
+      "interdits": "plaques de béton, brande, fantaisies, bois tressé",
+      "murs_pleins": "interdits en UCa** et UCal** ; ailleurs enduits teinte claire"
+    },
+    "haies": "toutes les clôtures peuvent être doublées de haies vives de même hauteur",
+    "mesure": "hauteur depuis le terrain naturel avant travaux (p.18)",
+    "existant": "disposition différente possible pour l'extension ou l'entretien de clôtures existantes",
+    "portails": "aucune règle propre aux portails",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 75,
+    "texte": "UC habitation : 75 % ; autres constructions : non requis ; mixte : 15 à 75 %",
+    "UCh_UCa_UCb_pct": 70,
+    "UCh*_UCal**_pct": 65,
+    "UCa**_pct": 60,
+    "general": "Plantations existantes maintenues ou remplacées (essences p.19) ; espaces non bâtis plantés d'arbustes ou de hautes tiges, notamment entre le domaine public maritime et les constructions ; implantation limitant la destruction du couvert végétal. Alignements d'arbres du plan à maintenir",
+    "pages": [
+      60,
+      61
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement",
+    "logement_places": 2,
+    "grands_programmes": "plus de 1000 m² de surface de plancher : 1 place visiteur par tranche de 500 m² et 1 emplacement de livraison",
+    "commerce": "aucune place sous 100 m² de surface de plancher ; au-delà, 1 place pour 50 m² accueillant du public",
+    "bureau": "1 place par tranche de 50 m²",
+    "hotel": "1 place par chambre",
+    "artisanat": "1 place par tranche de 50 m²",
+    "deux_roues": "renvoi au code de la construction",
+    "existant": "règles non applicables aux travaux sur l'existant (entretien, extension) sans changement de destination ni logement supplémentaire ; sinon seules les places supplémentaires sont exigées",
+    "calcul": "arrondi à l'entier supérieur ; 25 m² par place à titre indicatif ; places sur le terrain ou dans son environnement immédiat",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif ; rejets non domestiques soumis à autorisation du SIBA ; rejet dans fossés interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain ; ouvrages dimensionnés pour 50 l/m² imperméabilisé, surverse ou débit de fuite de 3 l/s/ha possible ; fossés existants conservés",
+    "autres": "réseaux et raccordements obligatoirement enterrés",
+    "pages": 51
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation possibles en UC et ses secteurs, sous réserve des PPR et risques",
+    "Densité très faible : 17 à 25 % d'emprise et 60 à 75 % de pleine terre selon le secteur ; 10 m entre deux habitations sur un même terrain (division ou second logement difficile)",
+    "UCb (ensemble Le Corbusier, monument historique) : avis de l'architecte des Bâtiments de France et règles adaptables, implantation imposable (p.48, 52)",
+    "Numérotation 10.2 en double ; en UCa le R+1 est permis alors que UCa** est limité au rez-de-chaussée : vérifier au plan le secteur exact",
+    "Commune littorale (loi Littoral) : le règlement ne cite la bande des 100 m et les espaces proches du rivage qu'en zone UK (p.90). Vérifier ces notions parcelle par parcelle",
+    "PPR d'avancée dunaire et de recul du trait de côte (approuvé le 31/12/2001) et PPR submersion marine (approuvé le 19/04/2019) : leurs prescriptions s'imposent au règlement de zone (p.12, 13 et caractère de chaque zone). Annexes du PLU non lues",
+    "Feu de forêt : recul de 10 m depuis la ligne de contact portée au document graphique pour toute nouvelle construction hors annexes et piscines, débroussaillement 50 m (p.13). Au contact du massif forestier : bande de roulement périmétrale de 4 m et accès à la forêt tous les 500 m (article 2.2). L'API terrain signale des obligations légales de débroussaillement sur la commune",
+    "Remontée de nappe (risque fort à très fort) et submersion : sous-sols habitables ou annexes interdits sauf stationnement étanche, plancher surélevé de 30 cm minimum au-dessus du terrain naturel (articles 1.3 et 2.1)",
+    "Secteur du Mimbeau à Bélisaire : bande de 50 m inconstructible et R.111-2 invocable contre toute construction ou extension (p.13)",
+    "Plan de zonage à consulter : lignes de recul (priment sur le recul écrit), EBC, espaces paysagers protégés (E.P.P.), alignements d'arbres, bâtiments d'intérêt repérés par une étoile, emplacements réservés, secteurs archéologiques",
+    "Permis de démolir étendu à tout le territoire communal (p.12) ; sites inscrits et abords de monuments historiques à vérifier (avis de l'architecte des Bâtiments de France)",
+    "Annexes du règlement p.131-140 (schémas techniques de voirie et de retournement) : pages image, non lues",
+    "Mixité sociale : « au moins 5 lots ou logements » dans les dispositions générales (p.11) mais « plus de 5 » à l'article 2 des zones : à faire trancher par le service instructeur"
+  ]
+}

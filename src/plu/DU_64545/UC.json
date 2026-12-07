@@ -1,0 +1,230 @@
+{
+  "_doc": "Fiche zone UC du PLU d'Urrugne (secteurs UCa, UCb, UCi) analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF. Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et glossaire (p.5-13), zone UC (p.44-58). Non lu : règlement graphique (trames espaces proches du rivage, aléas inondation, éléments L.151-19, linéaire commercial, emplacements réservés), OAP, annexes (PPR littoral Hendaye, servitudes, sursis à statuer), prescription surfacique 53. Emprise 30 % et hauteur au velum dans les espaces proches du rivage délimités au plan de zonage. Le texte extrait perd parfois des lettres (ligatures) : chiffres relus dans leur contexte.",
+  "document": {
+    "nom": "PLU d'Urrugne, règlement écrit (pièce D)",
+    "partition": "DU_64545",
+    "gpu_doc_id": "0f6138362feb5faa465995db7023f0e4",
+    "idurba": "64545_PLU_20251206",
+    "fichier": "64545_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "approbation_a_verifier": "date de la dernière procédure (modification simplifiée n°2 du 6 décembre 2025) lue en page de garde (p.1) ; révision générale du 9 novembre 2019, modifications des 18/12/2021, 15/02/2025 et 21/06/2025. Publié au Géoportail le 15/12/2025, statut en vigueur",
+    "communes": [
+      "Urrugne"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Urrugne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Urbanisation périphérique à dominante pavillonnaire susceptible de se densifier, majoritairement desservie par l'assainissement collectif. Secteurs : UCa (non desservi par l'assainissement collectif), UCb (site de Mendi Bichta, rue Notre Dame de Socorri, opération plus dense), UCi (risque d'inondation, carte des aléas du projet de PPRI)",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Industries nouvelles ; installations et bâtiments agricoles et forestiers nouveaux ; commerces de gros ; cinémas, salles d'art et de spectacles ; centres de congrès et d'exposition ; habitations légères de loisirs ; campings et PRL ; sports ou loisirs motorisés ; parcs d'attractions ; golfs ; dépôts de véhicules et garages collectifs de caravanes ; caravanes et résidences mobiles ; affouillements et exhaussements sauf nécessaires à une autorisation et sauf piscines ; commerces nouveaux de plus de 300 m² de surface de vente",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "autorises_sous_conditions": {
+    "inondation": {
+      "texte": "Trame hachurée bleue ou indice « i » : constructions nouvelles interdites en aléas fort et moyen, aléa faible hors secteurs urbanisés et zones hydrogéomorphologiques ; extensions limitées et entretien possibles sous obligations ; en aléa faible des secteurs urbanisés, constructions nouvelles possibles sous prescriptions (rehausse de plancher)",
+      "page": 45
+    },
+    "activites": {
+      "texte": "Activités, commerces, services et équipements d'intérêt collectif sans nuisances ou risques incompatibles avec l'habitat ; aires de jeux et de sports idem",
+      "page": 45
+    },
+    "entrepots": {
+      "texte": "Nouveaux entrepôts liés à une activité artisanale ou commerciale existante sur le terrain, 200 m² de surface de plancher ou d'emprise au sol au plus",
+      "page": 45
+    },
+    "agricole": {
+      "texte": "Extension des bâtiments agricoles si compatible avec le voisinage",
+      "page": 45
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre de la limite haute de la berge des cours d'eau, portée à 10 m pour l'Untxin et la Bidassoa (clôtures comprises)",
+      "page": 45
+    },
+    "mixite_sociale": {
+      "texte": "4 logements : au moins 1 aidé ; 5 logements : au moins 2 ; 6 à 10 : au moins 50 % aidés ; 11 et plus : au moins 40 % de locatif social (PLUS, PLAI) et 30 % en BRS. Quota par phase, arrondi à l'entier le plus proche. Lotissements : répartition par lot précisée par l'autorisation. UCb : application à l'échelle de l'opération",
+      "pages": [
+        46
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Refus possible si desserte insuffisante (incendie, déchets) ou accès dangereux ; nombre d'accès limitable ; accès sur la voie la moins gênante. Voies privées adaptées à la lutte incendie ; impasses temporaires ou issues d'un parti d'aménagement, avec retournement",
+    "voies_nouvelles": "pas de largeur minimale chiffrée en UC (contrairement à UB)",
+    "page": 57
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de la superficie du terrain au plus",
+    "espaces_proches_rivage_max_pct": 30,
+    "espaces_proches_rivage": "30 % dans les espaces proches du rivage (trame hachurée au document graphique)",
+    "definition": "Emprise au sol : projection verticale du volume, débords et surplombs inclus, hors modénature, marquises et débords de toiture non soutenus ; piscines (éléments ne formant pas un espace clos ou couvert) et ouvrages techniques de réseaux exclus (p.12) ; piscines exclues",
+    "page": 48
+  },
+  "hauteur": {
+    "max_m": 7,
+    "regle": "7 m au faîtage pour les constructions principales",
+    "secteurs": {
+      "UCb": 15
+    },
+    "mesure": "au niveau du sol naturel avant affouillements ou exhaussements, en tout point de la construction ; maximum au faîtage",
+    "espaces_proches_rivage": "pas de dépassement du velum des constructions avoisinantes si elles font moins de 7 m ; sinon 7 m au faîtage (pas de périmètre de 100 m précisé ici, contrairement à UA et UB)",
+    "prospect_voie": "hors UCb : H ≤ D par rapport au point le plus proche de l'alignement opposé ; saillies et piscines exclues",
+    "prospect_limites": "hors UCb : H ≤ D + 3 m par rapport à la limite ; dépassement d'1 m au plus pour un pignon sur la limite ; saillies et piscines exclues",
+    "extension": "extension d'un bâtiment plus haut que le seuil : hauteur de l'existant à ne pas dépasser",
+    "annexes_max_m": 4,
+    "annexes": "4 m au faîtage ; en limite séparative, 3 m à l'égout au droit de la limite, pignons dans la limite de 4 m",
+    "exceptions": "pas de maximum pour les équipements d'intérêt collectif (contraintes techniques) et les éléments techniques indispensables",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "recul_voie": {
+    "regle": "Au nu du mur de façade (balcon non compris) : à l'alignement ou en retrait d'au moins 5 m des voies publiques et privées ouvertes à la circulation automobile",
+    "min_m": 5,
+    "RD810": "recul de 15 m depuis l'axe de la RD 810",
+    "exceptions_de_droit": "piscines non couvertes ou couverture de moins de 1,80 m ; bâtiments dont la partie située dans la bande de 5 m présente un côté face à la voie de 3 m de long au plus ; saillies (débords de toit sans poteaux, contreforts) ; débords sur l'alignement pour isolation par l'extérieur",
+    "equipements_publics": "non soumis, sous réserve de bonne insertion",
+    "nature_exception": "exceptions écrites directement par le règlement (pas de formule « admises ou imposées »)",
+    "UCb": "les règles ne s'appliquent pas lot par lot en UCb (dérogation à R.151-21)",
+    "page": 47
+  },
+  "limites_separatives": {
+    "regle": "Au choix : ordre semi-continu (sur une seule limite, 2 m au moins de l'autre limite et du fond) ; ordre discontinu (D = H - 3 m, minimum 2 m). Pas d'ordre continu en UC",
+    "min_m": 2,
+    "retrait": "D = H - 3 m, 2 m minimum",
+    "exceptions": "saillies et éléments non clos ni couverts (piscines) ; annexes de moins de 20 m² séparées de l'habitation, en limite si 3 m à l'égout au plus (pignons dans la limite de 4 m) ; piscines non couvertes ou couverture de moins de 1,80 m ; ouvrages techniques de réseaux",
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au moins entre deux constructions sur une même propriété, sauf piscines",
+    "page": 48
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux). Volumes simples sur plan rectangulaire plus long que large, volumes secondaires par addition",
+    "existant": "réhabilitation respectant volumétrie, composition et matériaux d'origine (menuiserie bois, tuile canal, enduit chaux) ; ornements conservés ou refaits à l'identique",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "toiture": {
+    "types": "au moins deux pentes pour les constructions principales",
+    "pente_min_pct": 37,
+    "pente": "compatible avec le matériau, 37 % minimum ; bâtiments collectifs du secteur UCb : entre 30 et 40 %",
+    "materiau": "périmètre MH : tuile canal (couvert et courant), tons brouillés patinée ; hors périmètre : tuile canal ou aspect similaire, terre cuite tons brouillés ; exceptions pour raisons techniques ou couverture d'origine",
+    "existant": "restauration selon formes et pentes d'origine (mention confuse d'une exception pour les bacs acier)",
+    "terrasses": "toitures terrasses ou végétalisées seulement pour liaisons entre bâtiments couverts en tuile, balcons et terrasses avec façades décalées, extensions en RDC ou volumes secondaires (garage, véranda, appentis), annexes avec intégration paysagère démontrée",
+    "solaire": "intégré ou en superstructure dans la pente, 10 cm au plus au-dessus du galbe ; au sol seulement si impossibilité en toiture, avis motivé ABF ou sol pollué",
+    "pages": [
+      51,
+      52,
+      53
+    ]
+  },
+  "facades": {
+    "materiaux": "pierre naturelle, enduits blancs, bardages et colombages bois naturels ou peints",
+    "couleurs": "rouge basque (RAL 3011) ou vert foncé en périmètre MH ; bleu Fontarabie ou luzien en plus hors périmètre",
+    "existant": "maçonnerie enduite ; enduit chaux blanc ; murs blancs sauf pierre apparente ; bardages autorisés ; fausse pierre peinte interdite",
+    "interdits_perimetre_MH": "matériaux d'imitation, matériaux à enduire laissés nus",
+    "equipements": "climatiseurs et pompes à chaleur non visibles depuis le domaine public",
+    "pages": [
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  "ouvertures": {
+    "regle": "Existant : respect des travées. Périmètre MH : menuiseries de préférence bois à petits bois verticaux, peintes en blanc cassé ; contrevents bois à larges lames sans écharpe ; zinc pour gouttières et descentes",
+    "pages": [
+      50,
+      52
+    ]
+  },
+  "annexes": {
+    "hauteur_max_m": 4,
+    "regle": "annexes séparées : toiture en tuiles (ou plaques support et tuile de couvert), couleur de l'habitation ou terre cuite ; murs identiques à la construction principale ; une pente admise pour les annexes isolées de moins de 20 m²",
+    "en_limite": "annexes de moins de 20 m² en limite si 3 m à l'égout au plus, pignons dans la limite de 4 m",
+    "piscines": "non couvertes ou couverture de moins de 1,80 m : hors recul de 5 m sur voie et hors règles de limites ; exclues de l'emprise au sol, de la distance entre constructions et des prospects ; vidange interdite dans le réseau séparatif d'eaux usées",
+    "pages": [
+      47,
+      48,
+      49,
+      50,
+      52,
+      58
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.5,
+    "types_sur_voie": "mur bahut de 0,60 m au plus surmonté de claire-voie, total 1,50 m ; haies vives mélangées ou claires-voies, 1,50 m ; murs pleins ou pierres levées, 1,20 m",
+    "limites_separatives_max_m": 2,
+    "limites_mur_plein_max_m": 1.5,
+    "murs": "même aspect des deux côtés ; reconstruction à l'identique possible",
+    "inondation": "trame bleue : murs et murs bahuts interdits",
+    "declaration_prealable": "clôtures soumises à déclaration préalable",
+    "pages": [
+      44,
+      52,
+      53
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Respect de la végétation existante ; espaces libres aménagés ou plantés. Aucun pourcentage de pleine terre",
+    "stationnement": "aires de plus de 100 m² : 1 arbre de haute tige pour 4 places",
+    "espaces_proches_rivage": "arbres de haute tige existants maintenus sauf nécessité sanitaire",
+    "espaces_verts_proteges_L151_23": "abattage soumis à déclaration préalable, replantation au moins équivalente ; le long d'un cours d'eau, protection sur 6 m au plus depuis le haut de berge",
+    "page": 54
+  },
+  "stationnement": {
+    "logement": "au moins 2 places par logement hors voies publiques ; 1 place pour logements locatifs aidés, intermédiaires, EHPAD, résidences universitaires",
+    "visiteurs": "lotissements avec espaces communs et groupes d'habitations : 0,5 place par lot ou logement",
+    "autres": "bureaux : 50 % de la surface de plancher ; artisanat et commerce de détail 1 pour 80 m² ; hôtels et restaurants 1 par chambre et pour 10 m² de salle",
+    "dimensions": "5 m x 2,50 m (dégagement 6 m) ; épi 4 m x 2,50 m ; longitudinal 5 m x 2,30 m",
+    "velos": "0,75 m² par logement jusqu'au T2, 1,5 m² au-delà (2 logements et plus avec parking couvert ou sécurisé)",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire, sauf UCa : assainissement autonome autorisé en l'absence de réseau, avec possibilité de branchement futur",
+    "eaux_pluviales": "pas de rejet dans le réseau séparatif d'eaux usées ; infiltration à la parcelle si pas de réseau ; rétention pour une pluie de 88 mm/m², débit de fuite 3 l/s/ha, dès 40 m² imperméabilisés supplémentaires",
+    "electricite_telecom": "branchements enterrés ou dissimulés en façade ; fibre à prévoir",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "vigilance": [
+    "Hauteur limitée à 7 m au faîtage (15 m en UCb) : une maison R+1 classique est possible mais serrée avec une pente de toit de 37 % minimum (p.49)",
+    "Prospects cumulés hors UCb : H ≤ D sur l'alignement opposé et H ≤ D + 3 m sur les limites (p.49)",
+    "Pas d'ordre continu : implantation sur une seule limite au plus (p.47)",
+    "Recul de 15 m depuis l'axe de la RD 810 (p.47)",
+    "Espaces proches du rivage : emprise 30 % et hauteur au velum, trame au plan de zonage (p.48-49)",
+    "Secteur UCa : assainissement autonome, aptitude des sols à vérifier (annexe « synthèse aptitude des sols » non lue)",
+    "Secteur UCi et trame inondation (projet de PPRi) : constructions nouvelles interdites en aléas fort et moyen (p.45)",
+    "Bande inconstructible le long des cours d'eau : 6 m, 10 m pour l'Untxin et la Bidassoa (p.45)",
+    "Mixité sociale dès 4 logements (p.46)",
+    "Monuments historiques et sites inscrits : prescriptions ABF prioritaires (p.44)",
+    "Maison ou extension d'habitation : possible, c'est la zone pavillonnaire ; hors aléas fort et moyen d'inondation et bandes de berge"
+  ]
+}

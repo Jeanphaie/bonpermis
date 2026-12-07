@@ -1,0 +1,241 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (207 pages environ). Lu en entier : sommaire (p.3), dispositions générales et définitions (p.7-11), toutes les zones U et AU (p.15-113), annexe 1 mixité sociale (p.141). Non lu : zones N et Nli, annexe 2 (cahier de prescriptions L151-19, p.143-202), annexes 3 à 5 (aires de retournement, locaux déchets, croquis, p.203-207), règlement graphique (2 planches), OAP, liste et plan des servitudes. Texte extrait propre, pas de perte de caractères gênante. Les reculs sur voie s'appliquent « en l'absence d'indications graphiques contraires » : le plan de zonage peut fixer d'autres reculs. Hauteur et emprise sont fixées par le texte.",
+  "document": {
+    "nom": "PLU d'Arès, règlement écrit (modification n°1)",
+    "partition": "DU_33011",
+    "gpu_doc_id": "24fe39c742e2a5da3e90d005751ca6fc",
+    "idurba": "33011_PLU_20251216",
+    "fichier": "33011_reglement_20251216.pdf",
+    "approbation": "2025-12-16",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 28/01/2026, statut en vigueur). La page de garde du règlement indique : PLU approuvé le 27 avril 2017, modification n°1 approuvée le 29 juin 2023, document daté de juin 2023. Le fichier procédure contient une délibération du 16/12/2025 (et une du 29/09/2025) en image, non lisible : nature de la procédure de 2025 inconnue (le règlement écrit ne semble pas avoir été réécrit)",
+    "communes": [
+      "Arès"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Arès",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville autour de la place de l'Église, bâti continu ou semi-continu à l'alignement (rue du Général de Gaulle, avenue de la Libération)",
+    "page": 15
+  },
+  "interdits": {
+    "texte": "Constructions et extensions destinées à l'industrie et à l'exploitation agricole ou forestière ; camping, caravanes et stationnement de caravanes servant d'habitat permanent ; habitations légères de loisirs, résidences mobiles et parcs résidentiels de loisirs ; stockage ou traitement de déchets non liés à une activité autorisée ; carrières",
+    "page": 15
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "constructions nouvelles, extensions, surélévations et démolitions admises sous réserve : local conteneurs à partir de 8 logements si la voie n'est pas adaptée à la collecte ; conteneurs semi-enterrés ou locaux à partir de 30 logements (dispositions COBAN) ; opérations de plus de 15 logements sur terrains grevés d'une servitude de mixité sociale : annexe mixité sociale",
+      "pages": [
+        15,
+        16
+      ]
+    },
+    "icpe": {
+      "texte": "installations classées admises si elles n'engendrent pas de nuisances incompatibles avec l'habitat",
+      "page": 16
+    },
+    "affouillements": {
+      "texte": "affouillements et exhaussements admis s'ils sont liés aux constructions ou aux parkings souterrains, avec précautions pour les terrains voisins et l'écoulement des eaux",
+      "page": 16
+    }
+  },
+  "mixite_sociale": {
+    "texte": "Servitude de mixité sociale sur toute la zone : toute opération créant au moins 4 logements doit comporter 35 % de logements sociaux, arrondi à l'unité inférieure, sauf emplacement réservé de mixité sociale (annexe 1, p.141)",
+    "page": 141
+  },
+  "acces": {
+    "regle": "Terrain desservi par une voie publique ou privée, directement ou par passage aménagé sur fonds voisin (article 682 du Code civil)",
+    "largeur_acces": "3,5 m minimum pour un lot ; 4 m minimum pour deux lots et plus",
+    "porche": "passages sous porche de 3,50 m de haut au moins",
+    "voirie": "largeur de chaussée de 4 m au moins ; voies nouvelles adaptées aux secours, ordures ménagères et poids lourds ; impasses avec demi-tour en une seule marche arrière (règles SDIS en annexe)",
+    "pages": [
+      16,
+      17
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % maximum du terrain, soit 30 % laissé libre de toute construction et aménagement. Pas de limite dans la bande de 15 m depuis l'alignement ; au-delà : habitations 30 % de la surface restante, commerces, bureaux, artisanat, hôtels 60 %",
+    "bande_15m": "emprise non limitée",
+    "au_dela_15m_habitation_pct": 30,
+    "au_dela_15m_activites_pct": 60,
+    "non_reglemente": "équipements d'intérêt collectif et ouvrages techniques des services publics",
+    "definition": "projection verticale du volume ; exclus : piscines non couvertes, terrasses non couvertes de 0,40 m au plus, modénatures et marquises, débords de toit sans poteaux (p.10)",
+    "pages": [
+      10,
+      20
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "faitage_m": 12,
+    "acrotere_m": 9,
+    "regle": "constructions principales : 12 m au faîtage, 9 m à l'acrotère",
+    "annexes": "4,50 m au faîtage, 3 m à l'acrotère ; en limite séparative 3,50 m mesurés sur la limite depuis le sol voisin, ou hauteur de la construction voisine contre laquelle on s'adosse",
+    "mesure": "depuis le terrain naturel avant travaux, jusqu'au faîtage ou à l'acrotère",
+    "exceptions": "aménagement ou changement de destination d'un existant plus haut ; services publics avec contraintes techniques",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "recul_voie": {
+    "regle": "constructions nouvelles à l'alignement des voies et emprises publiques, au nu de la façade (balcons non compris). Espaces verts publics non destinés à une voie traités comme limites séparatives",
+    "min_m": 0,
+    "voies_etroites": "voie de 7 m de plateforme ou moins : construction ou surélévation dépassant 7 m au faîtage ou 6 m à l'acrotère en recul d'au moins la moitié de la hauteur (r >= H/2) ; avant-toits admis dans le retrait",
+    "saillies": "sur domaine public à plus de 5 m au-dessus du trottoir et 0,80 m de débord au plus",
+    "existant_en_retrait": "extensions et changements de destination d'un bâtiment en retrait « peuvent être autorisés » en retrait sans réduire le recul, dans l'alignement du bâtiment principal",
+    "exceptions": "règle non appliquée : continuité d'une construction voisine en retrait, façade sur rue de 25 m ou plus, bâti conservé empêchant l'alignement, terrains en second rang, piscines non couvertes, parcelles d'angle (visibilité), services publics, locaux déchets, stationnement vélos des programmes collectifs et ERP",
+    "nature_exception": "les exceptions jouent sous condition de sécurité et de bonne intégration, appréciées par le service instructeur ; le maintien en retrait de l'existant est une faculté",
+    "pages": [
+      18,
+      19
+    ]
+  },
+  "limites_separatives": {
+    "bande_15m": "dans les 15 m depuis l'alignement : ordre continu (sur les deux limites latérales) ou semi-continu (sur une limite, l'autre à H/2 avec 3 m minimum)",
+    "au_dela_15m": "en limite si la hauteur sur limite ne dépasse pas 3,50 m depuis le sol voisin ou la hauteur de la construction voisine adossée ; sinon retrait H/2 avec 3 m minimum",
+    "min_m": 3,
+    "fosse_craste": "1,50 m minimum si la limite est un fossé ou une craste",
+    "avant_toits": "admis dans le retrait",
+    "existant": "extensions dans le prolongement de l'existant « pourront être autorisées » sans réduire le recul",
+    "exceptions": "piscines non couvertes, services publics, locaux déchets, stationnement vélos",
+    "pages": [
+      19,
+      20
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au nu du mur entre deux bâtiments non contigus, avant-toits admis en deçà ; non appliqué aux piscines non couvertes",
+    "page": 20
+  },
+  "aspect_general": {
+    "texte": "Trois régimes : constructions anciennes de type rural, anciennes de type balnéaire (restauration à l'identique, prescriptions du cahier L151-19 pour le bâti protégé), constructions nouvelles. architecture contemporaine : formes et matériaux différents « pourront être acceptés » après examen du permis (faculté du service instructeur)",
+    "divers": "vérandas admises si elles complètent harmonieusement la maison ; citernes gaz ou fioul enterrées ou masquées par la végétation ; climatiseurs invisibles du domaine public, jamais sur une ouverture, à 5 m au moins des limites séparatives",
+    "pages": [
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "toiture": {
+    "terrasse": "toitures terrasses autorisées",
+    "materiau": "tuile de terre cuite (tuile brouillée conseillée)",
+    "pente_deg": null,
+    "pente": "conforme aux règles de l'art selon la tuile, aucune pente chiffrée",
+    "sens": "égouts et faîtages parallèles à la façade sur voie ; croupe possible en angle ; autres sens admis pour s'harmoniser avec l'existant",
+    "energies_renouvelables": "autres couvertures autorisées pour le solaire, les toitures végétalisées ou de rétention, ou pour respecter une couverture d'origine d'intérêt",
+    "pages": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "ancien_rural": "tuile canal ou d'aspect similaire en terre cuite (p.21)",
+    "ancien_balneaire": "tuile mécanique de Marseille en terre cuite ou ardoise (p.22)",
+    "extension_contemporaine": "prescriptions du bâti ancien non obligatoires si l'extension s'intègre"
+  },
+  "facades": {
+    "interdits": "pastiches et imitations de styles extérieurs à la région",
+    "enduits": "mortier de chaux et sable de carrière ou équivalent, finition talochée, brossée ou grattée, teintes pierre, sable, crème, ivoire ; enduits bruts peints dans les mêmes tons",
+    "menuiseries": "obligatoirement peintes, laquées ou pré-teintées ; vernis et lasures ton bois déconseillés",
+    "percements": "rythme harmonisé avec le parcellaire du bâti ancien",
+    "page": 22,
+    "ancien_rural": "proportions des baies anciennes respectées ; volets bois restaurés à l'identique ; enduit chaux sans ciment, teintes pierre, sable, crème, ivoire ; menuiseries deux couleurs maximum",
+    "ancien_balneaire": "matériaux apparents, modénatures, ferronneries et boiseries (lambrequins, balcons) conservés ou restaurés à l'identique ; menuiseries deux couleurs maximum",
+    "pages": [
+      21,
+      22,
+      23
+    ]
+  },
+  "ouvertures": {
+    "regle": "proportions des baies anciennes reprises sur l'ancien ; percements harmonisés avec le rythme parcellaire en neuf",
+    "pages": [
+      21,
+      22,
+      23
+    ]
+  },
+  "annexes": {
+    "definition": "construction non habitable, non contiguë au bâtiment principal (garage, abri de jardin, abri vélo, bûcher, local poubelle)",
+    "hauteur": "4,50 m au faîtage, 3 m à l'acrotère, 3,50 m sur limite",
+    "aspect": "traitées comme la construction principale ou en bardage bois",
+    "piscines": "piscines non couvertes exclues de l'emprise et dispensées des règles de recul voie, limites et distance entre bâtiments (sous condition d'intégration)",
+    "pages": [
+      10,
+      21,
+      23
+    ]
+  },
+  "clotures": {
+    "limite_separative_max_m": 2,
+    "sur_voie": "seules autorisées : haie vive d'essences locales de 2 m au plus, pouvant être doublée d'un treillage ; treillage métallique de 2 m au plus sans potelets béton ; mur bahut de 0,80 m au plus (depuis le niveau de la voie) surmonté d'une grille, d'un grillage ou d'un matériau laissant passer partiellement la vue, éventuellement doublé d'une haie, le tout à 2 m au plus",
+    "mur_bahut_max_m": 0.8,
+    "hauteur_max_m": 2,
+    "general": "harmonie avec les constructions de la propriété et du voisinage",
+    "portails": "aucune règle propre aux portails",
+    "page": 23,
+    "exception_1_80m": "murs bahuts jusqu'à 1,80 m pour les parcelles bordant : avenue de la Libération, avenue de Bordeaux et rue du Général de Gaulle"
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "texte": "Surfaces non imperméabilisées (pleine terre, sans construction même enterrée) : 20 % du terrain pour tout projet modifiant l'emprise au sol",
+    "stationnement": "1 arbre de haute tige pour 2 places",
+    "plantations": "conservées au maximum ; dépôts masqués par une haie d'essences locales",
+    "pages": [
+      11,
+      26
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place minimum par studio et T1 ; 2 places minimum à partir du T2 ; plus 5 % du total pour les visiteurs et 5 % pour les places handicapées",
+    "arrondi": "arrondi à l'unité inférieure sous 0,5, supérieure à partir de 0,5 ; 1 place minimum quelle que soit la surface",
+    "surface_place": "25 m² par place à titre indicatif, accès compris",
+    "bureaux": "1 place pour 40 m² de surface de plancher",
+    "entrepots": "1 place pour 100 m² de surface de plancher",
+    "artisanat": "3 places pour 100 m² de surface de plancher",
+    "commerces": "1 place pour 60 m² de surface de plancher accueillant le public",
+    "hotel": "1 place par chambre, plus 1 emplacement de car au-delà de 50 chambres",
+    "velos": "local ou aire couverte : 3 % de la surface de plancher (habitat collectif, bureaux, commerces, services), 1,5 % (hôtel, artisanat, entrepôts, équipements), 5 m² minimum avec arceaux",
+    "existant": "extension sans changement de destination : normes appliquées à la seule surface créée ; création de logements dans l'existant : normes exigées même hors permis",
+    "realisation": "sur le terrain ou dans son environnement immédiat",
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau public existe ; autorisation de rejet du SIBA ; rejet dans fossés, cours d'eau et réseau pluvial interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain ; ouvrage dimensionné pour 50 l/m² imperméabilisé ; surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite_telecom": "branchements souterrains obligatoires, y compris en restauration",
+    "pages": [
+      17,
+      18
+    ],
+    "dechets": "au-delà de deux logements, un emplacement de collecte en bord de voie peut être demandé"
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation possibles, à l'alignement sur rue et dans la bande de 15 m de préférence",
+    "Incohérence : l'article 9.1 dit « 30 % laissé libre de toute construction et aménagement » alors que l'article 13.2 n'impose que 20 % de surfaces non imperméabilisées (p.20, 26)",
+    "Mixité sociale : l'article 2.1 vise les opérations de plus de 15 logements, l'annexe 1 impose 35 % de logements sociaux dès 4 logements (p.16, 141)",
+    "Constructions de type rural ou balnéaire : vérifier au plan si le bâtiment est protégé L151-19 (cahier annexe p.143 et suivantes, non lu)",
+    "Commune littorale (bassin d'Arcachon) : loi Littoral applicable. Information issue de la fiche terrain bonpermis, non citée dans le règlement écrit",
+    "Risques relevés par la fiche terrain sur un point test de la commune (zone UKa) : inondation, remontée de nappe, risques côtiers (submersion marine), feu de forêt avec obligations légales de débroussaillement. À vérifier parcelle par parcelle (Géorisques, PPR éventuels), le règlement écrit n'en parle pas",
+    "Site inscrit ou classé « Parc du château d'Arès » (servitude AC2) relevé sur le point test : avis de l'architecte des Bâtiments de France possible selon la parcelle",
+    "Espaces boisés classés, éléments protégés L151-19, emplacements réservés, plans d'alignement et secteurs de bruit (RD 106, RD 3, avenue de Bordeaux) : voir règlement graphique et annexes (p.8-9)",
+    "Clôtures soumises à déclaration préalable (délibération du 24/10/2007, p.9)",
+    "Lotissement ou division : toutes les règles du PLU s'appliquent à chaque lot (p.9)",
+    "Reconstruction à l'identique admise après sinistre de moins de 10 ans (p.9)",
+    "Exceptions des articles 6, 7, 8 et 10 : elles jouent « à condition de ne pas constituer une gêne pour la sécurité publique et de présenter une bonne intégration », ce qui reste à l'appréciation du service instructeur",
+    "Date du document : nom GPU au 16/12/2025 mais page de garde « modification n°1, juin 2023 ». Vérifier en mairie que le règlement en vigueur est bien celui-ci"
+  ]
+}

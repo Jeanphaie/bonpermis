@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.7-10), dispositions générales (p.10-21), lexique (p.21-31), zone UY (p.96-101). Intertitres en couleur non extraits. Non lu : OAP de la zone UY (pièce 3, partie sud inconstructible), règlement graphique (limite du secteur UY*), annexes. Emprise, hauteur et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine destinée aux activités économiques et aux commerces de moyennes et grandes surfaces. Secteur UY* : ICPE admises sans distinction de régime",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Habitation (sauf article 2) ; agricole et forestier ; industrie ; camping, caravanes, HLL, PRL ; parcs d'attractions ; dépôts de véhicules et de matériaux non liés ; abris précaires ; carrières, affouillements non nécessaires ; ICPE soumises à autorisation (sauf en UY*) ; constructions à moins de 10 m d'un cours d'eau ; piscines",
+    "OAP_sud": "toute construction, installation ou aménagement non réversible interdit dans la partie sud de la zone selon le schéma de l'OAP (pièce 3)",
+    "page": 96
+  },
+  "autorises_sous_conditions": {
+    "icpe_declaration": {
+      "texte": "ICPE soumises à déclaration sans nuisances",
+      "page": 96
+    },
+    "logement_gardien": {
+      "texte": "Habitation liée et strictement nécessaire au gardiennage, 80 m² de surface de plancher au plus, dans le volume du bâtiment d'activités",
+      "surface_max_m2": 80,
+      "page": 96
+    },
+    "htb": {
+      "texte": "Ouvrages HTB admis",
+      "page": 96
+    }
+  },
+  "acces": {
+    "regle": "Accès direct sur voie publique ou privée, 3,5 m au moins ; accès par la voie la moins risquée ; impasses permettant le demi-tour des poids lourds",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % du terrain d'assiette du projet",
+    "page": 99
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "15 m au faîtage ou à l'acrotère pour toutes les constructions hors habitation ; logement de gardien 3 m à l'égout ou à l'acrotère",
+    "logement_max_m": 3,
+    "exceptions": "équipements ponctuels de superstructure si la technique l'impose, services publics",
+    "page": 99
+  },
+  "recul_voie": {
+    "regle": "Constructions principales à 8 m minimum de la limite d'emprise des autres voies et espaces publics",
+    "min_m": 8,
+    "RD1250_RD650": "15 m minimum",
+    "RD3E13": "50 m minimum",
+    "voie_ferree": "20 m minimum",
+    "exceptions": "« peut être admise » : extension, surélévation, réhabilitation dans l'implantation existante. Services publics libres",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 98
+  },
+  "limites_separatives": {
+    "regle": "Retrait d'au moins 5 m ; plus contraignant possible pour les ICPE ; extension dans le prolongement de l'existant « peut être admise »",
+    "min_m": 5,
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 98
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 98
+  },
+  "aspect_general": {
+    "texte": "Volumes simples (parallélépipède, prisme, cube). Refus ou prescriptions possibles (R.111-21) ; volet paysager ; clôtures en déclaration préalable",
+    "page": 99
+  },
+  "toiture": {
+    "regle": "toitures terrasses masquées par des acrotères, équipements techniques intégrés ou masqués ; pentes libres selon le parti ; toiture à deux pentes obligatoirement masquée par un acrotère sur les quatre façades ; tuile, panneaux imitation tuile et bacs métalliques non peints brillants interdits",
+    "pente_pct": null,
+    "page": 99
+  },
+  "facades": {
+    "texte": "Trois matériaux apparents au plus ; menuiseries peintes ou laquées ; matériaux à enduire laissés nus interdits ; trois couleurs au plus, blanc en grande surface et teintes trop claires exclus ; coffrets encastrés ; antennes relais non perçues depuis l'espace public",
+    "pages": [
+      99,
+      100
+    ]
+  },
+  "ouvertures": {
+    "texte": "Baies de préférence sur les façades principales",
+    "page": 99
+  },
+  "annexes": {
+    "texte": "Aucune règle propre ; piscines interdites",
+    "page": 96
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "types": "panneaux à mailles soudées ou grillage simple torsion, doublés ou non de haies vives, 2 m au plus ; murs bahuts et clôtures pleines en béton interdits ; portails à barreaudage métallique simple",
+    "page": 100
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces libres en pleine terre et espaces verts (sans pourcentage) ; parkings 1 arbre pour 2 places ; arbres existants conservés sauf impossibilité ; stockages masqués par des rideaux de végétation",
+    "page": 101
+  },
+  "stationnement": {
+    "entrepot_artisanat": "1 place par 300 m² de SDP jusqu'à 900 m², puis 1 par 500 m² supplémentaires",
+    "bureaux": "1 place par 50 m² + 1 place visiteur par 100 m²",
+    "commerce": "au-delà de 100 m² : 1 place par 40 m² de SDP",
+    "hotel": "1 place par chambre",
+    "pages": [
+      100,
+      101
+    ]
+  },
+  "reseaux": {
+    "eaux_usees": "collectif ; non domestiques après prétraitement ; autonome possible sans réseau",
+    "eaux_pluviales": "infiltration sur le site, 50 l/m² imperméabilisé",
+    "page": 97
+  },
+  "vigilance": [
+    "Zone d'activités : aucune maison possible ; seul un logement de gardien de 80 m² au plus intégré au bâtiment (p.96)",
+    "Contradiction apparente : l'article UY-1 interdit l'industrie alors que la vocation de la zone est économique ; l'artisanat et l'entrepôt sont admis (normes de stationnement)",
+    "Partie sud inconstructible selon l'OAP non lue (p.96) ; limite du secteur UY* au plan de zonage",
+    "RD3E13 : recul de 50 m (p.98)"
+  ]
+}

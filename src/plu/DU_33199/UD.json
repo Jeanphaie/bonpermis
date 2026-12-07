@@ -1,0 +1,273 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud, lecture du texte via /api/terrain/reglement. Pages = pagination du règlement écrit PDF (184 pages). Lu : sommaire et dispositions générales (p.1-22), toutes les zones U et AU (p.23-125), annexes (p.156-183 : patrimoine bâti et naturel remarquable p.157-172, nuancier p.173, emplacements réservés p.174-182 ; règlement de collecte p.183 non détaillé). Non lu : zones A et N (p.126-155), règlement graphique (plans 1 et 2, tableau d'assemblage), pièce des éléments de patrimoine protégés L.151-19, liste des servitudes, PPRSM, PPRIF, OAP. Texte extrait propre (pas de perte de ligatures constatée). La pagination annoncée au sommaire est décalée d'une page à partir du titre III. Les dispositions générales (p.9-22) fixent les règles communes d'accès, voirie, réseaux, stationnement et de mesure de la hauteur, auxquelles chaque article de zone renvoie.",
+  "document": {
+    "nom": "PLU de Gujan-Mestras, règlement écrit (modification n°7)",
+    "partition": "DU_33199",
+    "gpu_doc_id": "51739d88e91d2d37be6879fd815b5e7e",
+    "idurba": "33199_PLU_20220922",
+    "fichier": "33199_reglement_20220922.pdf",
+    "approbation": "2022-09-22",
+    "approbation_a_verifier": "date de la page de garde (modification n°7 approuvée en conseil municipal le 22 septembre 2022) et du nom du document sur le Géoportail de l'urbanisme (statut en vigueur, publié le 24/07/2023). Les pieds de page portent la date 31/03/2021 et la page 2 la version du 12 septembre 2022",
+    "communes": [
+      "Gujan-Mestras"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Gujan-Mestras",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers pavillonnaires récents formant la plus grande partie de l'agglomération entre le littoral et la voie rapide ; densité assez faible, ordre discontinu. Secteurs : UDa (résidence « La Berle », plus dense), UDL (pavillonnaire au nord de la voie ferrée, proche du littoral, constructibilité limitée), UDv (boisements à préserver, pleine terre portée à 40 %)",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "interdits": {
+    "texte": "Constructions industrielles et entrepôts ; bâtiments agricoles, sylvicoles, horticoles et d'élevage ; camping, caravanes, garages collectifs de caravanes, stationnement isolé de caravanes ou mobil-homes ; habitations légères de loisirs et PRL, hors Tiny House ; dépôts de déchets non liés à une activité de la zone ; dépôts de ferrailles et véhicules hors d'usage ; carrières ; affouillements et exhaussements de plus de 100 m² et de plus de 2 m (hors constructions et parkings souterrains) ; ICPE incompatibles avec la zone ; chenils ; dancings, discothèques, cabarets, night-clubs",
+    "page": 50
+  },
+  "autorises_sous_conditions": {
+    "habitat": {
+      "texte": "habitations ; dans les opérations d'aménagement et permis valant division, respect des règles d'implantation, de densité et d'emprise",
+      "page": 51
+    },
+    "activites": {
+      "texte": "commerce, artisanat, bureaux et services si surface de plancher de 500 m² au plus",
+      "page": 51
+    },
+    "icpe": {
+      "texte": "ICPE compatibles avec la zone, sans incommodité ni risque grave",
+      "page": 51
+    },
+    "bruit": {
+      "texte": "habitations et hôtels dans la zone de bruit de la RD 650 et de l'A660 sous réserve d'isolement acoustique",
+      "page": 51
+    },
+    "reconstruction": {
+      "texte": "reconstruction à l'identique après sinistre",
+      "page": 51
+    },
+    "antennes": {
+      "texte": "antennes et pylônes",
+      "page": 51
+    },
+    "mixite_sociale": {
+      "texte": "plus de 4 logements : au moins 40 % de logements locatifs aidés ; servitudes MS listées : 50 % à 70 %",
+      "pages": [
+        49,
+        51
+      ]
+    },
+    "majoration_L151_28": {
+      "texte": "logements locatifs sociaux : majoration au titre de l'emprise",
+      "page": 51
+    }
+  },
+  "acces": {
+    "largeur_voie_min_m": 3,
+    "regle": "Voie de desserte d'au moins 3 m de large. Accès sans risque pour la sécurité ; si le terrain est desservi par plusieurs voies, accès sur la voie la moins gênante, à 12 m au moins de l'alignement (formulation du texte, à interpréter). Porches : 3,50 m de hauteur libre minimum",
+    "division": "en cas de division ou de création de lot ou logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé",
+    "bande_acces": "bande d'accès ou servitude de passage : 3 lots ou logements au plus, bande de roulement de 3,50 m en tout point ; cul-de-sac de plus de 60 m pour un seul lot : 3,50 m et demi-tour sur la parcelle",
+    "voirie": "plus de 3 lots ou logements : voie engin obligatoire ; 4 à 7 lots : bande de roulement 5 m ; 8 lots et plus : 5 m plus 1,50 m pour les modes doux. Voie engin : largeur utilisable 3 m, hauteur libre 3,50 m, pente inférieure à 15 %, rayon de braquage 11 m ; cul-de-sac de plus de 60 m : largeur 5 m et aire de retournement",
+    "pages": [
+      10,
+      11,
+      12,
+      52
+    ],
+    "renvoi": "article UD 3 : renvoi aux dispositions générales"
+  },
+  "emprise": {
+    "max_pct": 30,
+    "secteur_UDa_max_pct": 40,
+    "regle": "30 % de la superficie du terrain ; 40 % en UDa ; applicable aux terrains issus de permis valant division",
+    "bonus_logement_social": "jusqu'à 50 % d'augmentation, proportionnel à la part de logements sociaux",
+    "definition": "projection verticale du volume, débords et surplombs inclus, sauf modénatures et débords de toiture de 50 cm au plus sans poteaux ; épaisseur des murs et isolation comprises ; piscines non couvertes et pergolas (y compris bioclimatiques) exclues (DG art. 9, p.16)",
+    "pages": [
+      53,
+      54,
+      16
+    ]
+  },
+  "hauteur": {
+    "max_m": 7.5,
+    "regle": "7,50 m pour les constructions principales. en ordre semi-continu, 3,50 m au plus sur la limite ; si la construction jouxte sur la limite une construction existante de 3,50 m à 7,50 m, hauteur égale à celle du voisin (7,50 m au plus), à condition de s'adosser à la façade aveugle d'un bâtiment en bon état",
+    "mesure": "mesurée en tous points depuis le sol existant avant travaux d'exhaussement ou d'affouillement jusqu'au point le plus élevé (égout, faîtage, sommet de l'acrotère), ouvrages techniques, cheminées et superstructures exclus. Sol existant = moyenne des points altimétriques mesurés aux extrémités de la construction. Seuil des habitations au-dessus du niveau de la voie la plus proche (DG art. 10, p.16)",
+    "annexes_max_m": 3.5,
+    "pages": [
+      54,
+      16
+    ]
+  },
+  "recul_voie": {
+    "min_m": 5,
+    "regle": "recul minimum de 5 m de l'alignement (façade, balcon non compris) ; terrain d'angle : 3 m sur l'une des deux voies",
+    "annexes": "en arrière de la construction principale, sauf locaux poubelles, garages à vélos et annexes d'une construction implantée à plus de 5 m de l'alignement actuel ou projeté",
+    "piscines": "3 m des voies et emprises publiques, 1,50 m d'une bande d'accès ou servitude",
+    "exceptions": "pouvant être admises : opérations groupées en second rang, terrain en retrait ou desservi par bande d'accès, extension d'un existant non conforme",
+    "nature_exception": "faculté du service instructeur, pas un droit",
+    "dispositions_generales": "hors agglomération (zones 1AUd, 1AUg, 2AU, 2AUx citées) : recul de 25 m de l'axe des RD256, RD260 et RD652 pour les habitations, 20 m pour les autres constructions ; 10 m de part et d'autre de l'axe de la RD804 (piste cyclable Vélodyssée), même en agglomération. Recul mesuré de l'alignement au nu du mur de façade ; emplacements réservés de voirie à prendre en compte (DG art. 6, p.14)",
+    "pages": [
+      52,
+      14
+    ]
+  },
+  "limites_separatives": {
+    "regle": "ordre discontinu (L = H) ou semi-continu (sur une seule limite, L = H de l'autre) ; L mesurée par niveau (RDC et R+1) au faîtage ou point le plus haut de la toiture du niveau, 3,50 m minimum",
+    "min_m": 3.5,
+    "element_remarquable_voisin": "parcelle jouxtant un élément remarquable du bâti L.151-19 : L = H par niveau, 5 m minimum ; extension d'un existant plus proche admise sans réduire le retrait",
+    "piscines_min_m": 2,
+    "annexes": "annexes détachées dispensées de ces reculs (donc possibles en limite) si leur hauteur ne dépasse pas 3,50 m au faîtage ou au point le plus haut",
+    "nature_exception": "rédigé « une implantation différente peut être admise » : faculté du service instructeur",
+    "dispositions_generales": "retrait mesuré jusqu'au nu du mur ou au point le plus proche (balcon, poteau de terrasse couverte), débord de toit exclu ; L=H ou L=H/2 apprécié par niveau (RDC et R+1) au faîtage ou point le plus haut de la toiture du niveau, jamais moins de 3,50 m. Le long d'un cours d'eau, d'une craste ou d'un fossé référencé : 1,50 m de la berge (construction, annexes, clôtures), 6 m le long du Ruisseau du Bourg, du Canal des usines, de la Crastote, de la Craste Baneyre, du fossé de Canteranne et de la Craste du Mestrasseau (DG art. 7, p.15)",
+    "pages": [
+      52,
+      53,
+      15
+    ]
+  },
+  "entre_constructions": {
+    "regle": "distance entre deux constructions non accolées appréciée par niveau : L = H au faîtage ou point le plus haut de la toiture du niveau",
+    "annexes_min_m": 2,
+    "exclus": "piscines non couvertes et éléments non clos ni couverts ; équipements techniques justifiés par note",
+    "pages": [
+      53
+    ]
+  },
+  "aspect_general": {
+    "texte": "Architecture traditionnelle à respecter (retours d'angle pierre et briquettes, lattis bois, menuiseries locales) ; éléments remarquables L.151-19 et L.151-23 à conserver",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "toiture": {
+    "pente_min_pct": 20,
+    "pente_max_pct": 40,
+    "pente": "pentes compatibles avec le matériau, 20 % minimum et 40 % maximum ; pente supérieure autorisée avec tuiles de Marseille",
+    "couverture": "tuiles de terre cuite naturelle (Marseille, Gironde, Canal, Romane), rouge, rose, paille ou teintes mélangées ; toute autre couleur interdite",
+    "terrasses": "toitures terrasses d'agrément autorisées, desservant obligatoirement un niveau habitable (toiture au niveau R accessible depuis le R+1) ; toitures terrasses simples interdites sauf élément de liaison entre deux bâtiments",
+    "debord_min_m": 0.5,
+    "debord": "débord de toit de 0,50 m minimum imposé, sauf toitures terrasses",
+    "exceptions": "pouvant être acceptées : capteurs solaires, zinc ou bac acier, toiture végétale, couverture d'origine du bâtiment, vérandas",
+    "pprsm": "toiture terrasse simple en rez-de-chaussée admissible dans les secteurs du PPR submersion marine où le plancher doit être rehaussé, si elle ne couvre pas la majorité de la toiture",
+    "pages": [
+      55
+    ]
+  },
+  "facades": {
+    "materiaux": "pierre naturelle, enduits de teintes claires, briquettes, bardage bois ou similaire",
+    "couleurs": "nuancier annexé (p.173)",
+    "interdits": "matériaux à enduire laissés nus",
+    "secteur_UDL": "bardage bois ou matériau similaire obligatoire, architecture d'inspiration balnéaire ou ostréicole, style étranger à la région proscrit",
+    "pages": [
+      55
+    ]
+  },
+  "ouvertures": {
+    "menuiseries": "couleurs interdites : violet, rose, ocre, mauve",
+    "page": 55
+  },
+  "annexes": {
+    "implantation": "en arrière de la construction principale (exceptions ci-dessus) ; dispensées des reculs sur limites si 3,50 m au plus ; 2 m d'une autre construction",
+    "hauteur_max_m": 3.5,
+    "aspect": "couvertes en harmonie ; murs identiques à la construction principale, ou bois ou similaire (pas d'interdiction de l'aspect métallique en UD)",
+    "piscines": "3 m des voies (1,50 m d'une bande d'accès), 2 m des limites séparatives ; non couvertes hors emprise et hors distance entre constructions",
+    "pages": [
+      52,
+      53,
+      54,
+      56,
+      16
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.6,
+    "sur_voie": "mur bahut de 1,10 m au plus surmonté de claire-voie, grillage, clôture bois ou PVC, ou grillage seul, ou clôture bois ajourée, ou mur plein ; 1,60 m au plus mesuré depuis la limite extérieure de la clôture ; 2 m le long des axes classés bruyants (arrêté du 2 juin 2016, y compris voie ferrée Bordeaux-Arcachon)",
+    "mur_bahut_max_m": 1.1,
+    "limites_separatives_max_m": 2,
+    "limites_separatives": "mur bahut avec claire-voie, grillage, clôture bois ou PVC, grillage, clôture bois ajourée ou mur plein (parpaing ou panneaux de ciment) ; 2 m au plus depuis le terrain naturel avant travaux",
+    "murs": "enduits ou teintés dans la masse, même aspect des deux côtés",
+    "autorisation": "déclaration préalable (p.8)",
+    "portails": "aucune règle propre aux portails dans l'article",
+    "pages": [
+      56
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "secteur_UDv_pleine_terre_min_pct": 40,
+    "texte": "pleine terre au moins 30 % de la parcelle (40 % en UDv) ; 1 arbre ou arbuste par 50 m² de terrain libre, feuillus et conifères ; dépôts masqués ; arbres remarquables conservés",
+    "operations": "plus de 4 lots ou logements sur une parcelle d'origine en moins de 10 ans : 20 % d'espaces verts communs",
+    "secteur_UDL": "préservation ou replantation en essences locales et maritimes : pins, cyprès de Lambert, arbousiers, genêts, mimosas, chênes liège, chênes verts",
+    "definition": "pleine terre : aucun ouvrage sur 3 m de profondeur sauf passage de réseaux, apte aux plantations ; aires de stationnement et leurs accès exclus (DG art. 13, p.20)",
+    "zones_humides": "zones humides du SAGE Etangs littoraux Born et Buch : travaux par principe interdits ; recul de 6 m minimum autour de la zone humide avec zone tampon naturelle (DG art. 13, p.20-21)",
+    "pages": [
+      56,
+      57,
+      20
+    ]
+  },
+  "stationnement": {
+    "logement": "studio ou T1 : 1 place par logement ; au-delà : 2 places par logement",
+    "hebergement": "foyers, résidences services, EHPAD : 1 place pour 4 chambres",
+    "commerce_artisanat": "jusqu'à 75 m² de surface de plancher : 1 place ; au-delà : 1 place par 25 m² supplémentaires",
+    "restauration": "jusqu'à 75 m² : 2 places ; au-delà : 1 place par tranche de 25 m² de salle supplémentaire",
+    "services_accueil_clientele": "jusqu'à 75 m² : 2 places ; au-delà : 1 place par 25 m² supplémentaires",
+    "hotel_gites_chambres_hotes": "1 place par chambre ; résidences hôtelières et meublés de tourisme : T1 à T3 : 1 place par unité, T4 et plus : 2 places",
+    "bureau": "jusqu'à 50 m² : 2 places ; au-delà : 1 place par 25 m² supplémentaires",
+    "visiteurs": "opérations de 4 à 10 lots ou logements : 3 places visiteurs, puis 2 places supplémentaires par tranche de 10 lots ou logements",
+    "derogations": "logements locatifs aidés (L.151-34) : 1 place par logement, 1 place pour 2 logements à moins de 500 m d'une gare ; autres logements à moins de 500 m d'une gare : 1 place par logement",
+    "dimensions": "2,30 m x 5 m minimum, places accessibles de manière indépendante ; surface indicative 25 m² par place avec dégagements ; arrondi à l'entier supérieur",
+    "division": "chaque lot issu d'une division dispose de ses places et des moyens de manoeuvre",
+    "extension_changement_destination": "normes applicables aux surfaces créées par agrandissement et en cas de changement de destination (norme la plus défavorable)",
+    "velos": "plus de 4 logements avec places couvertes ou sécurisées, ou bâtiment de bureaux ou industriel avec places salariés : stationnement vélo sécurisé",
+    "revetement": "revêtement perméable recommandé",
+    "pages": [
+      17,
+      18,
+      19,
+      20,
+      56
+    ],
+    "renvoi": "article UD 12 : renvoi aux dispositions générales"
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public",
+    "eaux_usees": "raccordement au réseau public s'il existe ; rejet non domestique soumis à autorisation du SIBA ; rejet dans fossés et réseaux pluviaux interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le site ; ouvrages dimensionnés pour stocker 50 l/m² imperméabilisé, surverse ou débit de fuite régulé à 3 l/s/ha possible vers un exutoire ; fossés existants conservés",
+    "divers": "transformateurs et postes intégrés aux bâtiments ou invisibles depuis l'espace public",
+    "ordures_menageres": "opération créant 2 lots ou logements et plus (y compris par division d'une propriété bâtie) : emplacement de collecte en bordure de voie sur le terrain",
+    "performances_communications": "articles 13 et 14 de la section IV (performances énergétiques, communications électroniques) : non réglementés",
+    "pages": [
+      13,
+      22
+    ],
+    "renvoi": "article UD 4 : renvoi aux dispositions générales"
+  },
+  "cos": {
+    "texte": "non réglementé",
+    "page": 57
+  },
+  "vigilance": [
+    "Secteur UDL : le caractère de zone annonce des possibilités de construction limitées (proximité du rivage, ancien L.146-4-II, espaces proches du rivage) mais aucune règle chiffrée propre hors aspect (bardage bois imposé) et végétation. Instruction au cas par cas au titre de la loi Littoral (p.49, 55, 57)",
+    "Servitudes de mixité sociale MS2 à MS23 sur des parcelles listées (50 % à 70 % de logements sociaux, MS19 en BRS) (p.49)",
+    "Habitations légères de loisirs interdites « hors Tiny House » : les tiny houses ne sont donc pas visées par l'interdiction, sans autre précision (p.50)",
+    "Hauteur 7,50 m : point de mesure non précisé dans l'article, s'applique au point le plus élevé selon les dispositions générales (p.54, 16)",
+    "Le secteur est écrit « Uda » et « Udv » dans certains passages, « UDv » dans d'autres : même secteur",
+    "Espaces remarquables naturels et paysagers à « aménagement cadré » : voir fiches des éléments remarquables (p.57)",
+    "Maison individuelle et extension d'habitation : possibles (habitat autorisé explicitement, p.51), emprise 30 % et pleine terre 30 % (40 % en UDv)",
+    "Commune littorale (loi Littoral, L.121-1 et suivants, p.5). Plan de prévention des risques submersion marine du Bassin d'Arcachon cité aux articles 11 (toitures) ; aléa fort à très fort : pas d'aggravation de l'exposition (DG art. 2, p.9). Vérifier la parcelle sur le PPRSM",
+    "Feu de forêt (obligations légales de débroussaillement signalées par l'API terrain au point de la mairie, à vérifier parcelle par parcelle) et remontée de nappe : sous-sols et caves déconseillés (p.16). PPRIF non cité dans le règlement, à vérifier dans les servitudes",
+    "Espaces boisés classés, éléments remarquables du bâti et du paysage (L.151-19 et L.151-23), espaces verts protégés, emplacements réservés, zones humides du SAGE, secteurs de majoration L.151-28 et zones de bruit (RD650, A660, voie ferrée) : localisés au règlement graphique, non lu (p.6-7)",
+    "Recul de 1,50 m de la berge des crastes et fossés référencés, porté à 6 m le long de six cours d'eau nommés (p.15)",
+    "Mixité sociale : en zone U, toute opération de plus de 4 logements d'habitation principale doit comporter 40 % de logements locatifs aidés ; en zone AU, 50 % (p.7)",
+    "Clôtures soumises à déclaration préalable (p.8). Lotissements : leurs règles cessent après 10 ans (p.5)",
+    "Implantations différentes « admises » : faculté du service instructeur, pas un droit",
+    "Éléments du patrimoine bâti et naturel remarquables (annexe 1, p.157-172) : selon la fiche, conservation (démolition complète interdite sauf péril), protection (travaux dans un projet global respectant volumes, pentes, matériaux et décors) ou aménagement cadré ; ensembles arborés : aucune construction ni imperméabilisation sous le houppier. Fiches individuelles et localisation non lues"
+  ]
+}

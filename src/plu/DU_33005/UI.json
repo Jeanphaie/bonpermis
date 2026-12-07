@@ -1,0 +1,193 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (numéro imprimé = page PDF moins 4). Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et définitions (p.5-17), toutes les zones U et AU (p.21-80), annexes texte loi Littoral (p.117-118). Non lu (pages image, un nouvel essai sans succès) : p.100-102, p.103-116 (prescriptions techniques COBAN, schémas de retournement, plan de bornage des concessions du port, plans-types d'extension des cabanes et des bassins). Non lu : règlement graphique (secteurs de mixité sociale, EBC, emplacements réservés, éléments L.151-19, limite d'alignement en façade littorale, fuseau de la voie rétro-littorale), OAP, PPRISM, PPRIF, plan d'exposition au bruit, liste des SUP. La liste des secteurs de mixité sociale (p.10) est vide dans le texte extrait (tableau ou image). Les règles chiffrées (emprise, hauteur, reculs) sont fixées par le texte, pas par des plans, sauf la limite d'alignement en façade littorale et le fuseau rétro-littoral qui sont au document graphique.",
+  "document": {
+    "nom": "PLU d'Andernos-les-Bains, règlement écrit (pièce n°4)",
+    "partition": "DU_33005",
+    "gpu_doc_id": "d84fe1bbf803ed64e7f4614e79cb7f73",
+    "idurba": "33005_PLU_20240927",
+    "fichier": "33005_reglement_20240927.pdf",
+    "approbation": "2024-09-27",
+    "approbation_a_verifier": "date de la délibération du conseil municipal approuvant la modification simplifiée n°2 (page de garde, p.1). Le PLU d'origine date de 2017 (pièces 33005_*_20170713) et a été modifié en 2023 (pièces 33005_*_20230803) : dates tirées des noms de fichiers du Géoportail de l'urbanisme, publication du 09/10/2024, statut en vigueur",
+    "communes": [
+      "Andernos-les-Bains"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Andernos-les-Bains",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques commerciales, industrielles, artisanales et de services du CAASI",
+    "pages": [
+      9,
+      55
+    ]
+  },
+  "interdits": {
+    "texte": "Campings, villages vacances, PRL, garages collectifs de caravanes, loisirs motorisés, parcs d'attractions, golfs, aires d'accueil des gens du voyage, carrières, habitations (même reconstruction après sinistre), entrepôts",
+    "page": 55
+  },
+  "autorises_sous_conditions": {
+    "nappe": {
+      "texte": "plancher surélevé de 0,30 m en secteur de remontée de nappe à sensibilité très élevée ou forte",
+      "page": 55
+    },
+    "entreposage_accessoire": {
+      "texte": "locaux d'entreposage admis seulement comme locaux accessoires d'une activité admise (artisanat, commerce)",
+      "page": 55
+    },
+    "affouillements": {
+      "texte": "surface inférieure à 100 m² et dénivelé de moins de 2 m",
+      "page": 55
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés ; terrain riverain de plusieurs voies : accès par la moins dangereuse ; terrain de second rang : 4 m d'emprise, 6 m (dont 4 m de chaussée) si plus d'un établissement ; accès de plus de 60 m : retournement. Voies nouvelles : 10 m d'emprise dont 5 m de chaussée",
+    "un_seul_acces": "1 accès automobile (avec portail éventuel) et 1 accès piéton par parcelle constructible, sauf projet d'ensemble ou nécessité de sécurité ou de cohérence",
+    "pages": [
+      14,
+      55,
+      56
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de la superficie totale du terrain",
+    "definition": "projection verticale du volume ; ne comptent pas : parties de moins de 60 cm au-dessus du sol naturel (terrasses de plain-pied non couvertes, emmarchements, rampes, constructions enterrées), débords sans appui au sol de 1 m au plus, piscines. Le maximum ne s'applique pas à l'aménagement interne, à la surélévation ou au changement de destination de constructions existantes dépassant déjà le maximum",
+    "pages": [
+      16,
+      58
+    ]
+  },
+  "hauteur": {
+    "max_m": 10.5,
+    "regle": "10,5 m au point le plus haut du faîtage ou de l'acrotère, R+2 au plus",
+    "mesure": "depuis le sol avant travaux (terrain naturel ou seuil du trottoir existant ou à créer) ou depuis la cote de référence du PPRISM, le long de chaque façade ; terrain ou voie en pente : au point milieu de chaque façade, mais les façades sur voie (ou les plus visibles depuis la voie) ne peuvent dépasser le maximum. Toit à une pente : l'égout s'applique horizontalement sur tous les côtés. Hors cheminées, antennes, ventilations, locaux d'ascenseur, ouvrages techniques de réseaux, éoliennes individuelles",
+    "exceptions": "hauteurs « acceptées ou imposées » pour s'harmoniser avec les mitoyens ; adaptation pour la pente et les services publics",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      16,
+      17,
+      58
+    ]
+  },
+  "recul_voie": {
+    "min_m": 8,
+    "regle": "8 m au moins des voies existantes, à modifier ou à créer (y compris voies privées ouvertes au public) ; 4 m au moins des autres emprises publiques",
+    "cours_eau": "6 m des berges, 2 m de l'axe des fossés",
+    "exceptions": "implantation différente « admise » si elle tient compte des voisins, identique aux voisins pouvant être imposée, services publics",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "tolerances": "dans la marge de recul sur voie : isolation par l'extérieur, balcons, débords de toit, auvents sans appui jusqu'à 1 m (50 cm et hauteur compatible si construction à l'alignement), parties de moins de 60 cm (sauf piscines), clôtures, réseaux, locaux techniques (local poubelle, pool house) en opération d'ensemble",
+    "pages": [
+      14,
+      15,
+      57
+    ]
+  },
+  "limites_separatives": {
+    "regle": "ordre continu, semi-continu ou discontinu ; en recul : 4 m au moins",
+    "min_m": 4,
+    "pprism": "secteurs PPRISM : H/2 de la hauteur maximale autorisée, 4 m au moins",
+    "cours_eau": "6 m des berges, 2 m de l'axe des fossés",
+    "tolerances": "dans la marge de recul sur limites : isolation par l'extérieur, débords de toit jusqu'à 1 m, clôtures, parties de moins de 60 cm, margelles et terrasses de piscine de moins de 60 cm jusqu'à 2 m de la limite, réseaux",
+    "pages": [
+      15,
+      16,
+      57
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "non réglementé",
+    "page": 57
+  },
+  "aspect_general": {
+    "texte": "cohérence d'aspect architectural et de matériaux avec le site ; aucune autre règle d'aspect",
+    "page": 58
+  },
+  "toiture": {
+    "texte": "aucune règle de toiture dans l'article UI 11",
+    "pente_min_pct": null,
+    "page": 58
+  },
+  "facades": {
+    "texte": "aucune règle de façade dans l'article UI 11",
+    "page": 58
+  },
+  "ouvertures": {
+    "texte": "aucune règle",
+    "page": 58
+  },
+  "annexes": {
+    "definition": {
+      "texte": "Annexe : construction secondaire, dépendance liée à une occupation principale sur la même unité foncière, de dimension réduite et inférieure à la construction principale, ne pouvant constituer un logement (garage, abri de jardin, pool-house, débarras, réserve). Annexes non attenantes : 3 au maximum, 45 m² d'emprise au sol cumulée au maximum, une seule peut dépasser 12 m² et fera 30 m² au maximum (construite en une fois ou par additions successives), implantation obligatoire dans le dernier tiers du terrain compté depuis la voie de desserte (sur au moins une voie pour un terrain d'angle). Exception possible (« pourra être acceptée ») pour les petits locaux type local piscine de moins de 5 m² d'emprise et moins de 2,5 m de hauteur absolue",
+      "page": 13
+    },
+    "texte": "aucune règle propre aux annexes dans le chapitre UI ; la définition générale (3 annexes, 45 m², dernier tiers du terrain) s'applique",
+    "piscines": {
+      "texte": "Les piscines sont des constructions et suivent les règles du PLU. Autorisation d'urbanisme si bassin de plus de 10 m² ou installation de plus de 3 mois. Jacuzzi, spa et assimilés : mêmes règles de recul que les piscines. Emprise des piscines non comptée dans l'emprise au sol (convention expresse). Piscines exclues de la tolérance des 60 cm dans les marges de recul sur voie. Margelles et terrasses de moins de 60 cm autour des piscines admises jusqu'à 2 m de la limite séparative",
+      "pages": [
+        13,
+        15,
+        16
+      ]
+    }
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "aucune règle de clôture dans l'article UI 11 ; déclaration préalable (définition 6.17)",
+    "portails": "1 accès automobile et 1 accès piéton par parcelle (p.14)",
+    "pages": [
+      14,
+      17,
+      58
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "15 % d'espaces verts de pleine terre ; dalles engazonnées et accès exclus ; taux non applicable aux terrains déjà bâtis sauf démolition totale. 1 arbre pour 50 m² de stationnement",
+    "page": 59
+  },
+  "stationnement": {
+    "dimension": "environ 25 m² par voiture (accès compris) et 1,5 m² par deux-roues, à titre indicatif",
+    "extension": "places exigées pour la surface ou les logements créés seulement",
+    "changement_destination": "places pour les besoins nouveaux seulement",
+    "deport": "sur le terrain ou à moins de 300 m en zone U ; à défaut concession, acquisition ou participation financière",
+    "commerce_bureaux": "1 place pour 30 m² de surface de plancher",
+    "artisanat_industrie": "1 place pour 80 m² de surface de plancher",
+    "hotel": "1 place pour 2 chambres",
+    "hebergement_autre": "1 place pour 2 logements ou chambres",
+    "velos": "local vélo de 1,5 % de la surface de plancher de commerce, artisanat ou bureaux",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire de toute construction principale",
+    "eaux_usees": "raccordement obligatoire au réseau collectif ; rejets non domestiques soumis à autorisation du SIBA ; zonage d'assainissement SIBA du 18/04/2019",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain des eaux des surfaces imperméabilisées, ouvrages dimensionnés pour 50 l/m² imperméabilisé, surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite": "dessertes et raccordements enterrés en construction neuve ou aménagement",
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation : impossible, toute habitation est interdite, même en reconstruction après sinistre (p.55)",
+    "Entrepôts interdits alors que le caractère de zone vise des activités industrielles (p.55)",
+    "Aucune règle d'aspect, de toiture ni de clôture : seul le principe général et R.111-27 s'appliquent (p.58)",
+    "Hauteurs « acceptées ou imposées » : faculté du service instructeur (p.58)",
+    "Commune littorale (loi Littoral, rappel des articles en annexe p.117-118). Bande des 100 m et espaces proches du rivage à vérifier",
+    "PPRISM (submersion marine, approuvé le 19/04/2019) et PPRIF (feux de forêt) en annexe du PLU, s'imposent au règlement (p.12). La hauteur peut se mesurer depuis la cote de référence du PPRISM (p.16)",
+    "Remontée de nappe : plancher surélevé de 0,30 m au-dessus du terrain naturel en secteur de sensibilité très élevée ou forte (porter à connaissance de l'État, carte non lue)",
+    "Fuseau d'étude de la voie rétro-littorale : sursis à statuer possible (p.10, 12) ; limite d'alignement en façade littorale au document graphique (p.10)",
+    "Plan d'exposition au bruit de l'aérodrome et classement sonore des voies en annexe (p.11-12)",
+    "EBC, emplacements réservés, éléments de paysage L.151-19 et secteurs de mixité sociale : règlement graphique non lu (p.10-11)",
+    "Clôtures soumises à déclaration préalable sur toute la commune selon la définition 6.17 (p.17)",
+    "Transformation d'un garage en pièce habitable : une place de stationnement doit être recréée sur l'unité foncière (p.17)"
+  ]
+}

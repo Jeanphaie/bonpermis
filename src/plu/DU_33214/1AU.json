@@ -1,0 +1,264 @@
+{
+  "_doc": "Fiche zone PLU de Lacanau analysée par Claude (agent) depuis le cloud via /api/terrain/reglement. Pages = pagination du fichier PDF (la page imprimée en pied de page vaut page PDF moins 1). Lu : sommaire (p.2-8), dispositions générales (p.9-10), zone 1AU et secteur 1AUy (p.121-141), annexe 2 définitions (p.183-205). Non lu : OAP (conditions d'ouverture à l'urbanisation, opposables), PPRif (prévaut sur le règlement), règlement graphique, servitudes. Les règles sont données zone par zone dans des tableaux à deux colonnes, mélangés à l'extraction : relus dans leur contexte, un doute subsiste sur l'article 6 de Garriga et Jeanton (voir vigilance).",
+  "document": {
+    "nom": "PLU de Lacanau, règlement écrit (modification n°2)",
+    "partition": "DU_33214",
+    "gpu_doc_id": "54a7fe54437c0646a9ff169de7f27e3c",
+    "idurba": "33214_PLU_20261118",
+    "fichier": "33214_reglement_20261118.pdf",
+    "approbation": "2026-11-18",
+    "approbation_a_verifier": "page de garde : modification n°2 approuvée le 18/11/2026 (élaboration 11/05/2017, révision allégée n°1 31/12/2019, modification n°1 18/09/2024, DPMEC n°1 17/11/2025), reçue en préfecture le 23/11/2026. Publié sur le Géoportail le 01/12/2026, statut en vigueur",
+    "communes": [
+      "Lacanau"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Lacanau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à vocation principale d'habitat : n°1 Montagnol, n°2 Garriga, n°3 Jeanton, n°4 La Cousteyre, n°7 Montagnol-est, 1AUy n°8 Garriga-est (Lacanau Ville) ; n°5 Le Moutchic ; n°6 Dune de Narsot (Lacanau-Océan). Urbanisation soumise au règlement et aux OAP, uniquement par opérations d'aménagement d'ensemble. PPRif applicable et prévalant. Démolitions soumises à permis de démolir, clôtures à déclaration préalable",
+    "operations_minimales": "permis d'aménager ou opérations groupées par tranches d'au moins : Montagnol 1 ha, Garriga 2 ha, Jeanton 1,5 ha, La Cousteyre 2 ha, Moutchic 1 ha, Montagnol-est 0,6 ha, Garriga-est 5,5 ha ; Dune de Narsot : opération groupée sur toute la zone",
+    "page": 121
+  },
+  "interdits": {
+    "texte": "Toutes zones : constructions incompatibles ; nuisances ; tout projet incompatible avec les conditions d'ouverture des OAP ; industrie ; nouvelles installations classées soumises à autorisation ; agricole, élevage, forestier ; PRL et HLL ; camping et caravanage ; dépôts ; carrières, gravières, décharges ; loisirs motorisés ; garages collectifs de caravanes ; affouillements hors article 2",
+    "par_zone": {
+      "Montagnol, Garriga, Jeanton, La Cousteyre": "commerces ; artisanat hors article 2",
+      "Moutchic n°5": "tout ce qui n'est pas lié aux équipements socio-médicaux ou culturels",
+      "Dune de Narsot n°6": "commerces et artisanat",
+      "Montagnol-est n°7": "rien de plus",
+      "Garriga-est 1AUy n°8": "habitations ; commerces hors article 2"
+    },
+    "page": 122
+  },
+  "autorises_sous_conditions": {
+    "ouverture": {
+      "texte": "Constructions admises si voies et réseaux en périphérie suffisants, et soit par une opération sur toute la zone, soit par une opération de 20 lots minimum ne compromettant pas l'aménagement cohérent et compatible avec les OAP ; reliquats après opération d'ensemble : nombre inférieur possible",
+      "page": 123
+    },
+    "Montagnol_Garriga_Jeanton_Cousteyre": {
+      "texte": "Artisanat et installations classées soumises à déclaration compatibles avec l'habitat ; affouillements pour bassins de rétention ou réserves incendie",
+      "page": 123
+    },
+    "Moutchic": {
+      "texte": "Hébergement lié à la structure socio-médicale et culturelle ; commerces (santé, équipement médical, restauration) et bureaux liés",
+      "page": 123
+    },
+    "Garriga_est_1AUy": {
+      "texte": "Un logement de gardiennage intégré à l'installation principale ; commerces liés et dans le prolongement d'une activité autorisée",
+      "page": 123
+    },
+    "espaces_verts_proteges": {
+      "texte": "Sans atteinte aux arbres de haute tige : petits édifices techniques de moins de 6 m² d'emprise, aménagements légers non bâtis, stationnements paysagers",
+      "page": 124
+    },
+    "crastes": {
+      "texte": "Constructions à 10 m minimum des berges des crastes ; clôtures laissant passer l'eau et la faune",
+      "page": 124
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; 1 accès par unité foncière et par voie pour une habitation (1 logement), 2 pour les opérations groupées ; un accès par tranche linéaire de façade",
+    "voirie": "refus possible à moins de 25 m d'un carrefour ; impasses à éviter, avec retournement",
+    "routes_departementales": "nouveaux accès sur RD3, RD6, RD6E5 interdits hors agglomération",
+    "pages": [
+      124,
+      125
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Montagnol 50 % ; Garriga 50 % ; Jeanton 15 % du terrain et 10 % au total sur l'opération (tableau de répartition par lot) ; La Cousteyre 50 % ; Moutchic 30 % ; Dune de Narsot 40 % hors piscines de 60 cm au plus au-dessus du sol après travaux ; Montagnol-est 75 % ; Garriga-est 75 %",
+    "par_zone": {
+      "1_Montagnol": 50,
+      "2_Garriga": 50,
+      "3_Jeanton": 15,
+      "4_Cousteyre": 50,
+      "5_Moutchic": 30,
+      "6_Narsot": 40,
+      "7_Montagnol_est": 75,
+      "8_Garriga_est": 75
+    },
+    "definition_lexique": "Annexe 2, définition Emprise au sol (p.192) : projection verticale tous débords et surplombs inclus ; exclus les sous-sols, terrasses de moins de 0,60 m, isolation extérieure ajoutée de 0,50 m au plus ; annexes et piscines comptent dans l'emprise",
+    "page": 131
+  },
+  "hauteur": {
+    "regle": "Montagnol et Garriga : 6 m à l'égout ou à l'acrotère, 7 m au faîtage. Jeanton : 5,4 m à l'égout ou à l'acrotère, 7 m au faîtage ; même hauteur de faîtage de part et d'autre d'une limite, différence admise si supérieure à 1,00 m. La Cousteyre : 6 m à l'acrotère, 7 m au faîtage. Moutchic : 7,00 m au faîtage, 6,00 m à l'égout ou à l'acrotère. Dune de Narsot : 6,30 m à l'égout ou à l'acrotère, 9,30 m au faîtage, mesurés depuis le terrain naturel après travaux, dispositifs techniques non compris. Montagnol-est et Garriga-est : 12,00 m hors tout (sauf antennes)",
+    "par_zone": {
+      "1_Montagnol": {
+        "egout_acrotere_m": 6,
+        "faitage_m": 7
+      },
+      "2_Garriga": {
+        "egout_acrotere_m": 6,
+        "faitage_m": 7
+      },
+      "3_Jeanton": {
+        "egout_acrotere_m": 5.4,
+        "faitage_m": 7
+      },
+      "4_Cousteyre": {
+        "acrotere_m": 6,
+        "faitage_m": 7
+      },
+      "5_Moutchic": {
+        "egout_acrotere_m": 6,
+        "faitage_m": 7
+      },
+      "6_Narsot": {
+        "egout_acrotere_m": 6.3,
+        "faitage_m": 9.3
+      },
+      "7_8": {
+        "hors_tout_m": 12
+      }
+    },
+    "annexes": "annexes non accolées : 3,10 m à l'égout ou à l'acrotère et 4,70 m au faîtage (Montagnol, Garriga, Cousteyre, Narsot) ; Jeanton 3,1 m et 3,7 m",
+    "mesure": "à partir du sol naturel avant travaux, sauf zone n°6 (terrain naturel après travaux)",
+    "exceptions": "services publics",
+    "page": 132
+  },
+  "recul_voie": {
+    "regle": "Montagnol, La Cousteyre, Moutchic : 5 m au moins de l'alignement des voies, 6 m de l'alignement des routes départementales. Garriga : 3,00 m minimum de l'alignement des voies et espaces publics. Dune de Narsot : 5,00 m minimum. Montagnol-est : 5 m au moins et 100 m de l'axe de la voie de contournement. Garriga-est : 10 m au moins et 100 m de l'axe de la voie de contournement",
+    "par_zone": {
+      "1_4_5": 5,
+      "2_Garriga": 3,
+      "6_Narsot": 5,
+      "7_Montagnol_est": 5,
+      "8_Garriga_est": 10
+    },
+    "jeanton": "la ligne Jeanton du tableau ne donne qu'une règle de limites latérales (2,50 m ou 4,00 m) : recul sur voie de Jeanton incertain, peut-être les 3,00 m de Garriga",
+    "annexes": "annexes indépendantes à 6 m au moins de l'alignement",
+    "piscines": "4 m minimum de l'alignement ou des emprises publiques",
+    "voies_privees": "limite de voie privée = alignement ; pistes cyclables et pare-feux non routiers ne sont pas des voies de desserte",
+    "routes_departementales_hors_agglo": "déviation de la RD6 : 100 m de l'axe ; RD6 : habitations 35 m, autres 25 m ; RD3, RD6E5 : habitations 25 m, autres 20 m ; RD6E4, RD104E4 : habitations 10 m, autres 8 m",
+    "pages": [
+      127,
+      128
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Montagnol, La Cousteyre, Moutchic : 4 m au moins d'une limite latérale, l'autre en limite ou à 2,5 m ; fond en limite ou à 2,5 m. Garriga : en limite ou à 2,50 m au moins ; piscines à 3 m. Jeanton : en limite ou à 2,50 m des latérales, en limite d'un côté impose 2,50 m de l'autre ; annexes non accolées obligatoirement en limite ; 2,00 m de l'axe d'un fossé en limite ; piscines enterrées à 2/3 de leur profondeur, 2,00 m au moins. Dune de Narsot : 5,00 m au moins. Montagnol-est et Garriga-est : en limite ou 4 m au moins",
+    "min_m": 2.5,
+    "fosses_crastes": "5 m minimum des berges des fossés, crastes et cours d'eau (et 10 m des berges des crastes à l'article 2)",
+    "voies_privees": "les voies privées ouvertes au public ne sont pas des limites séparatives",
+    "pages": [
+      128,
+      129,
+      124
+    ]
+  },
+  "entre_constructions": {
+    "texte": "Garriga et Jeanton : distance au moins égale à la plus grande hauteur, jamais moins de 3,00 m ; annexes et piscines à 2,00 m. Dune de Narsot : 5 m minimum (pas de règle pour annexes et piscines). Autres zones : pas de règle",
+    "page": 130
+  },
+  "aspect_general": {
+    "texte": "Aspect compatible avec les lieux ; parti architectural issu d'une étude de l'environnement ; volumétrie simple ; inspiration de l'architecture locale, architecture contemporaine possible si justifiée ; pas de références d'autres régions ; ordonnancement des ouvertures ; façade sur voie avec ouvertures réelles. Proscrits : matériaux précaires, matériaux à enduire laissés nus. Tout projet doit recevoir l'aval de la maîtrise d'œuvre et d'ouvrage de l'opération avant dépôt",
+    "Montagnol_est_Garriga_est": "harmonie avec les constructions voisines, façades latérales soignées, couleurs adaptées au paysage boisé",
+    "page": 133
+  },
+  "toiture": {
+    "types": "aucune règle de toiture sauf Jeanton : deux pentes (une troisième possible), pente de 30 à 33 %, tuiles canal ton vieilli, toitures terrasses interdites, faîtage principal perpendiculaire à une limite entre lots, gouttières blanc à beige, fenêtres de toit sur 2 % de la toiture (100 m²) et panneaux solaires autorisés",
+    "pente_deg": null,
+    "jeanton_pente_pct": "30 à 33 %",
+    "jeanton_interdits": "tôle ondulée, chaume, ardoises, tuiles grises ou noires",
+    "page": 136
+  },
+  "facades": {
+    "texte": "Jeanton : enduit gratté ou projeté fin de teinte claire blanc à beige ; enduit plus soutenu possible sur un volume (25 % de l'enduit au plus) ; mélange enduit et bardage bois ou composite possible ; construction bois avec bardage vertical incolore ou blanc à beige ; pignons nus interdits ; pastiches et imitations interdits",
+    "pages": [
+      133,
+      136
+    ]
+  },
+  "ouvertures": {
+    "texte": "Ordonnancement des ouvertures exigé (toutes zones)",
+    "page": 133
+  },
+  "annexes": {
+    "definition": "Annexe 2 (p.184) : construction secondaire de dimensions réduites, accolée ou non, sans accès direct depuis la construction principale (sinon extension). Pergolas, carports, abris sont des annexes. La définition dit qu'une piscine n'en est pas une puis cite les piscines dans la liste des annexes : contradiction",
+    "recul_voie": "annexes indépendantes à 6 m au moins de l'alignement",
+    "hauteur": "3,10 m à l'égout ou à l'acrotère, 4,70 m au faîtage (Jeanton 3,1 m et 3,7 m)",
+    "jeanton": "annexes en limite séparative obligatoire, matériaux identiques ou bois ou composite blanc à beige ; local poubelles obligatoire sans garage ; garages de fortune interdits",
+    "piscines": "4 m de l'alignement ; Garriga 3 m des limites ; Jeanton 2/3 de la profondeur et 2 m minimum ; Narsot hors emprise si 60 cm au plus au-dessus du sol",
+    "pages": [
+      127,
+      129,
+      132,
+      136,
+      137,
+      131
+    ]
+  },
+  "clotures": {
+    "par_zone": {
+      "Montagnol_Cousteyre_Moutchic": "sur espace public : 1,50 m au total, mur bahut de 0,50 à 1,00 m surmonté d'un ajouré, haie jusqu'à 2,50 m, grillage seulement doublé d'une haie ; séparatives : 1,50 m, haie jusqu'à 2 m ; matériaux inflammables et panneaux béton entre poteaux interdits",
+      "Garriga": "sur rue : grillage ou grille de 1,40 m au plus, ou mur bahut de 0,50 à 1,00 m surmonté ou non d'un ajouré, 1,50 m au total, haie de 2 m possible ; séparatives : 1,80 m au plus (grillage, planches ajourées avec 1/3 de vide), mur bahut 1,50 m au total ; interdits : brande, palissades pleines, murs pleins de plus de 0,60 m, fantaisies, bois tressé, plaques béton",
+      "Jeanton": "le long des voies nouvelles : ganivelle de 1,20 m doublée possible d'une haie de 1,50 m, portails et portillons de 1,50 m au plus blancs, noirs, beiges ou gris à barreaudage droit ; entre lots : grillage rigide vert de 1,80 m au plus, haie 1,80 m",
+      "Dune_de_Narsot": "limites séparatives inférieures à 2,50 m ; mur bahut de 0,70 m au plus",
+      "Garriga_est": "sur voie 2 m, grillage galvanisé sur poteaux béton doublé d'une haie ; limites 2 m, haie vive doublée ou non d'un grillage"
+    },
+    "crastes": "clôtures permettant l'écoulement et le passage de la faune",
+    "pages": [
+      124,
+      134,
+      135,
+      137,
+      138
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "par_zone": {
+      "1_Montagnol": 20,
+      "2_Garriga": 20,
+      "4_Cousteyre": 20,
+      "5_Moutchic": 60,
+      "6_Narsot": 30,
+      "7_Montagnol_est": "10 % par lot, plantés"
+    },
+    "jeanton": "un arbre de haute tige par tranche de 25 m² de plancher, déboisement limité au strict nécessaire",
+    "garriga_est": "dépôts masqués par une végétation épaisse persistante",
+    "texte": "EBC L.113-1 ; essences locales recommandées",
+    "page": 140
+  },
+  "stationnement": {
+    "logement": "2 places par logement, sauf Dune de Narsot : 1 place par logement et 1 place visiteurs pour 8 à 10 logements",
+    "bureaux_commerces": "3 places, plafond de 3/4 de la surface de plancher ; L.111-19",
+    "velos": "L.151-30 à 37",
+    "impossibilite": "autre terrain à moins de 200 m",
+    "page": 139
+  },
+  "reseaux": {
+    "eaux_usees": "réseau collectif ; à défaut autonome agréé",
+    "eaux_pluviales": "collecte, ouvrages compensant toute l'imperméabilisation de l'unité foncière, évacuation au réseau ou infiltration, régulation à 3 l/s/ha pour tout rejet au réseau public ; fossés à ciel ouvert",
+    "reseaux_divers": "souterrains, obligatoires en opération nouvelle",
+    "fibre": "raccordement ou fourreau",
+    "pages": [
+      125,
+      126,
+      141
+    ]
+  },
+  "vigilance": [
+    "Zones à urbaniser : pas de maison isolée, seulement dans une opération d'ensemble (toute la zone ou 20 lots minimum, tranches minimales par zone) compatible avec les OAP (p.121, 123). Garriga-est 1AUy : habitation interdite sauf logement de gardiennage ; Moutchic : équipements socio-médicaux et culturels",
+    "Plans de prévention des risques (PPR littoral, PPRif feu de forêt) : leurs dispositions prévalent sur le règlement (p.9)",
+    "Débroussaillement obligatoire : 50 m autour des constructions, 10 m de part et d'autre des voies d'accès privées, dans les zones à moins de 200 m de bois, forêts, landes (p.10)",
+    "Arrêté du 11/07/2005 protection de la forêt contre l'incendie en Gironde : bande inconstructible de 12 m minimum entre les constructions et l'espace forestier (p.10)",
+    "Espaces boisés classés et emplacements réservés : voir le document graphique (p.9)",
+    "Commune littorale (loi Littoral, bande des 100 m hors espaces urbanisés, définition p.185) ; site inscrit des Étangs girondins sur une partie de la commune (servitude AC2, avis de l'architecte des Bâtiments de France possible), à vérifier sur la liste et le plan des servitudes",
+    "OAP opposables (conditions d'ouverture) non lues (p.121-122)",
+    "PPRif couvrant la zone 1AU prévaut sur le règlement (p.121, 124) ; non lu",
+    "Article 1AU 6 : tableau mélangé, la ligne Jeanton ne contient qu'une règle de limites latérales ; recul sur voie de Jeanton à vérifier sur le PDF (p.127)",
+    "Les tableaux commencent par « Sans les zones 1AU suivantes », coquille probable pour « Dans les zones » (p.127-140)",
+    "Aucune règle de toiture hors Jeanton (p.133-138)",
+    "Constructions à 10 m des berges des crastes (art. 2) et 5 m des fossés (art. 7) : deux distances à combiner (p.124, 129)",
+    "Jeanton : emprise 15 % par terrain mais 10 % sur l'ensemble de l'opération (p.131)",
+    "Dune de Narsot : hauteur mesurée depuis le terrain naturel après travaux (p.132)",
+    "Aval préalable de la maîtrise d'œuvre et d'ouvrage de l'opération exigé avant dépôt (p.133)"
+  ]
+}

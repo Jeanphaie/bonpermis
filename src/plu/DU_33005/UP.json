@@ -1,0 +1,163 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (numéro imprimé = page PDF moins 4). Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et définitions (p.5-17), toutes les zones U et AU (p.21-80), annexes texte loi Littoral (p.117-118). Non lu (pages image, un nouvel essai sans succès) : p.100-102, p.103-116 (prescriptions techniques COBAN, schémas de retournement, plan de bornage des concessions du port, plans-types d'extension des cabanes et des bassins). Non lu : règlement graphique (secteurs de mixité sociale, EBC, emplacements réservés, éléments L.151-19, limite d'alignement en façade littorale, fuseau de la voie rétro-littorale), OAP, PPRISM, PPRIF, plan d'exposition au bruit, liste des SUP. La liste des secteurs de mixité sociale (p.10) est vide dans le texte extrait (tableau ou image). Les règles chiffrées (emprise, hauteur, reculs) sont fixées par le texte, pas par des plans, sauf la limite d'alignement en façade littorale et le fuseau rétro-littoral qui sont au document graphique. En UPo, emprise, implantation et hauteur des cabanes, ateliers et bassins sont fixées par le plan de bornage des concessions et les plans-types annexés au règlement (p.104-116), pages image non lues.",
+  "document": {
+    "nom": "PLU d'Andernos-les-Bains, règlement écrit (pièce n°4)",
+    "partition": "DU_33005",
+    "gpu_doc_id": "d84fe1bbf803ed64e7f4614e79cb7f73",
+    "idurba": "33005_PLU_20240927",
+    "fichier": "33005_reglement_20240927.pdf",
+    "approbation": "2024-09-27",
+    "approbation_a_verifier": "date de la délibération du conseil municipal approuvant la modification simplifiée n°2 (page de garde, p.1). Le PLU d'origine date de 2017 (pièces 33005_*_20170713) et a été modifié en 2023 (pièces 33005_*_20230803) : dates tirées des noms de fichiers du Géoportail de l'urbanisme, publication du 09/10/2024, statut en vigueur",
+    "communes": [
+      "Andernos-les-Bains"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Andernos-les-Bains",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Espaces portuaires et activités liées à la mer. Secteur UPo (port ostréicole, risque submersion marine) ; secteur UPb (port de plaisance du Bétey, nautisme). Un secteur UPq figure en pied de page sans être défini",
+    "pages": [
+      9,
+      61
+    ]
+  },
+  "interdits": {
+    "texte": "Habitation, hôtellerie, industrie, campings, villages vacances, PRL, garages collectifs de caravanes, loisirs motorisés, parcs d'attractions, golfs, aires d'accueil des gens du voyage, carrières",
+    "page": 61
+  },
+  "autorises_sous_conditions": {
+    "nappe": {
+      "texte": "plancher surélevé de 0,30 m en secteur de remontée de nappe à sensibilité très élevée ou forte",
+      "page": 61
+    },
+    "UPo": {
+      "texte": "constructions liées exclusivement aux activités maritimes, portuaires, de pêche, de conchyliculture ou de cultures marines ou à leur prolongement (vente, dégustation, restauration des seuls produits de l'exploitation) ; vente et restauration de produits de la mer seulement dans les constructions AT n°1, 3, 4bis, 6, 7 et 11bis du plan de bornage ; volume et aspect compatibles ; reconstruction ou extension conforme au plan de bornage et aux plans-types des cabanes et des bassins",
+      "page": 61
+    },
+    "UPb": {
+      "texte": "constructions directement liées aux installations et au caractère de la zone, volume et aspect compatibles",
+      "page": 61
+    }
+  },
+  "acces": {
+    "regle": "accès adaptés, moindre gêne à la circulation ; voies permettant le passage des engins d'incendie et de collecte des déchets",
+    "page": 62
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "UPo : ateliers et cabanes conformes au plan de bornage et aux plans-types d'extension ; bassins dégorgeoirs 32 m² au plus ; terrasses de dégustation 75 m² au plus par professionnel exploitant. UPb : aucune règle écrite",
+    "bassins_max_m2": 32,
+    "terrasses_degustation_max_m2": 75,
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "hauteur": {
+    "UPo_ateliers": "constructions AT : 5,25 m à l'égout et 7 m au faîtage",
+    "UPo_autres": "3,50 m au faîtage, sans dépasser les cabanes voisines, conformément aux plans-types",
+    "UPb": "aucune règle écrite",
+    "mesure": "depuis le sol avant travaux (terrain naturel ou seuil du trottoir existant ou à créer) ou depuis la cote de référence du PPRISM, le long de chaque façade ; terrain ou voie en pente : au point milieu de chaque façade, mais les façades sur voie (ou les plus visibles depuis la voie) ne peuvent dépasser le maximum. Toit à une pente : l'égout s'applique horizontalement sur tous les côtés. Hors cheminées, antennes, ventilations, locaux d'ascenseur, ouvrages techniques de réseaux, éoliennes individuelles",
+    "pages": [
+      16,
+      17,
+      64
+    ]
+  },
+  "recul_voie": {
+    "UPo": "reconstruction : implantation d'origine du plan de bornage ; constructions nouvelles à 4 m au moins des quais ; terrasses non couvertes et non closes à 1,5 m au moins des quais",
+    "UPb": "aucune règle écrite",
+    "exceptions": "services publics",
+    "page": 63
+  },
+  "limites_separatives": {
+    "UPo": "reconstruction : implantation d'origine du plan de bornage ; constructions nouvelles : au moins le même retrait que les constructions d'origine de la parcelle",
+    "UPb": "aucune règle écrite",
+    "page": 63
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "UPo : constructions non attenantes entre elles",
+    "page": 63
+  },
+  "aspect_general": {
+    "texte": "cohérence d'aspect et de matériaux avec le site",
+    "page": 64
+  },
+  "toiture": {
+    "UPo_ateliers": "tuiles terre cuite ou brique, tuiles bac acier et couleurs proches du noir interdites, pente de 15 %",
+    "UPo_cabanes": "tuiles romanes, teinte identique à l'existant",
+    "UPo_terrasses": "tuiles romanes, imitation tuile, polycarbonate plat, matériaux naturels (canisse, brande) ou toile blanche, écrue ou gris clair ; bac acier interdit ; pente de 40 % au plus",
+    "UPo_bassins": "identiques à l'existant (ossature bois, tuiles romanes)",
+    "pente_pct": 15,
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "facades": {
+    "UPo_ateliers": "plus de 4 m de haut : soubassement maçonné crépi avec ouvertures en bandes horizontales et bardage aspect bois au-dessus ; moins de 4 m : maçonnerie crépie ou aspect bois ; crépi rustique ton sable, bardage foncé dominante marron (bronze, moutarde, ardoise, graphite admis)",
+    "UPo_cabanes": "maçonnerie crépie blanche, bandeaux bleu clair",
+    "UPo_terrasses": "ossature type bois",
+    "reconstruction": "volume du bâtiment démoli conservé",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "ouvertures": {
+    "texte": "UPo : portes-fenêtres des ateliers en couleurs vives au choix ; portes et fenêtres des cabanes d'une même couleur vive (bleu, rouge, jaune, vert) retenue par l'autorité gestionnaire du port",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "annexes": {
+    "texte": "aucune règle propre aux annexes en UP ; habitation interdite",
+    "piscines": "sans objet en pratique"
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "aucune règle de clôture dans le chapitre UP",
+    "page": 65
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "non réglementé",
+    "page": 65
+  },
+  "stationnement": {
+    "texte": "stationnement assuré en dehors des voies ouvertes à la circulation publique, sans ratio chiffré",
+    "page": 65
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire de toute construction principale",
+    "eaux_usees": "raccordement obligatoire ; rejet interdit dans les fossés, cours d'eau et darses",
+    "eaux_pluviales": "infiltration obligatoire sur le terrain des eaux des surfaces imperméabilisées, ouvrages dimensionnés pour 50 l/m² imperméabilisé, surverse ou débit de fuite de 3 l/s/ha possible ; dérogation étudiée en cas de difficulté technique ; fossés existants conservés",
+    "electricite": "dessertes et raccordements enterrés en construction neuve ou aménagement",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation : impossible, habitation interdite (p.61)",
+    "UPo : emprise, implantation et hauteur renvoient au plan de bornage des concessions et aux plans-types des cabanes et des bassins (p.104-116), annexes graphiques illisibles dans le texte extrait",
+    "UPb : aucune règle d'implantation, d'emprise ni de hauteur écrite",
+    "Secteur UPq cité en pied de page (p.61-66) sans définition",
+    "Secteur UPo en PPRISM (p.61)",
+    "Commune littorale (loi Littoral, rappel des articles en annexe p.117-118). Bande des 100 m et espaces proches du rivage à vérifier",
+    "PPRISM (submersion marine, approuvé le 19/04/2019) et PPRIF (feux de forêt) en annexe du PLU, s'imposent au règlement (p.12). La hauteur peut se mesurer depuis la cote de référence du PPRISM (p.16)",
+    "Remontée de nappe : plancher surélevé de 0,30 m au-dessus du terrain naturel en secteur de sensibilité très élevée ou forte (porter à connaissance de l'État, carte non lue)",
+    "Fuseau d'étude de la voie rétro-littorale : sursis à statuer possible (p.10, 12) ; limite d'alignement en façade littorale au document graphique (p.10)",
+    "Plan d'exposition au bruit de l'aérodrome et classement sonore des voies en annexe (p.11-12)",
+    "EBC, emplacements réservés, éléments de paysage L.151-19 et secteurs de mixité sociale : règlement graphique non lu (p.10-11)",
+    "Clôtures soumises à déclaration préalable sur toute la commune selon la définition 6.17 (p.17)",
+    "Transformation d'un garage en pièce habitable : une place de stationnement doit être recréée sur l'unité foncière (p.17)"
+  ]
+}

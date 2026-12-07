@@ -1,0 +1,113 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF. Lu : présentation des zones (p.9), dispositions générales (p.10-21), zone 2AU (p.112-113). Fiche commune aux zones 2AUg (extension immédiate de l'agglomération) et 2AUh (secteur Victor Hugo) qui n'ont pas de chapitre propre. Non lu : règlement graphique, OAP. Zone fermée : la plupart des articles sont non réglementés.",
+  "document": {
+    "nom": "PLU de Biganos, règlement écrit",
+    "partition": "DU_33051",
+    "gpu_doc_id": "eda28abd489b902e0f8e16710a738d67",
+    "idurba": "33051_PLU_20210705",
+    "fichier": "33051_reglement_20210705.pdf",
+    "approbation": "2021-07-05",
+    "approbation_a_verifier": "date confirmée par le lexique du règlement (p.23). Publication Géoportail 04/05/2022, en vigueur. Modifications ou ouvertures à l'urbanisation postérieures non vérifiées",
+    "communes": [
+      "Biganos"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "Biganos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à long terme à vocation dominante d'habitat, ouverture conditionnée aux voies et réseaux et à une opération d'ensemble, selon un échéancier",
+    "secteurs": "2AUg : extension immédiate de l'agglomération de Biganos ; 2AUh : secteur Victor Hugo, à l'ouest du pôle d'équipements central",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Toute construction et installation est interdite dans l'attente de la réalisation des voies et réseaux publics internes assurant une desserte suffisante",
+    "page": 112
+  },
+  "autorises_sous_conditions": {
+    "2AUh": {
+      "texte": "Ouverture à l'urbanisation de 2AUh conditionnée à l'aménagement d'au moins 70 % de la surface de la zone 2AUm",
+      "page": 112
+    }
+  },
+  "acces": {
+    "texte": "Article non réglementé",
+    "page": 112
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "page": 113
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Article non réglementé",
+    "page": 113
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de la limite d'emprise existante ou projetée des voies publiques et privées et des espaces publics",
+    "min_m": 5,
+    "page": 113
+  },
+  "limites_separatives": {
+    "regle": "Sur limite ou en retrait d'au moins 3,5 m",
+    "min_m": 3.5,
+    "page": 113
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "aspect_general": {
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "toiture": {
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "facades": {
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "ouvertures": {
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "annexes": {
+    "texte": "Aucune règle",
+    "page": 113
+  },
+  "clotures": {
+    "texte": "Aucune règle de zone ; clôtures soumises à déclaration préalable sur toute la commune",
+    "pages": [
+      113,
+      18
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "stationnement": {
+    "texte": "Article non réglementé",
+    "page": 113
+  },
+  "reseaux": {
+    "eaux_usees": "raccordement au collectif",
+    "eaux_pluviales": "infiltration sur le site, 50 l/m² imperméabilisé",
+    "page": 112
+  },
+  "vigilance": [
+    "Zone fermée à l'urbanisation : aucune construction possible, ni maison ni extension, tant que la zone n'a pas été ouverte par une évolution du PLU (p.112)",
+    "2AUh ne pourra être ouverte qu'après l'aménagement de 70 % de 2AUm (p.112)",
+    "Une zone 2AU non ouverte dans les 6 ans suivant sa création ne peut en principe plus l'être que par révision (code de l'urbanisme) ; à vérifier au regard de la date d'approbation du 5 juillet 2021",
+    "Risques communs : feu de forêt (PPRIF), remontées de nappe ; commune littorale"
+  ]
+}

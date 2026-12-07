@@ -1,0 +1,136 @@
+{
+  "_doc": "Fiche zone UE du PLU d'Urrugne analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF. Lu en entier : page de garde et sommaire (p.1-3), dispositions générales et glossaire (p.5-13), zone UE (p.73-76). Non lu : règlement graphique (trames espaces proches du rivage, aléas inondation, éléments L.151-19, linéaire commercial, emplacements réservés), OAP, annexes (PPR littoral Hendaye, servitudes, sursis à statuer), prescription surfacique 53. Zone d'équipements : la plupart des articles sont non réglementés. Le texte extrait perd parfois des lettres (ligatures) : chiffres relus dans leur contexte.",
+  "document": {
+    "nom": "PLU d'Urrugne, règlement écrit (pièce D)",
+    "partition": "DU_64545",
+    "gpu_doc_id": "0f6138362feb5faa465995db7023f0e4",
+    "idurba": "64545_PLU_20251206",
+    "fichier": "64545_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "approbation_a_verifier": "date de la dernière procédure (modification simplifiée n°2 du 6 décembre 2025) lue en page de garde (p.1) ; révision générale du 9 novembre 2019, modifications des 18/12/2021, 15/02/2025 et 21/06/2025. Publié au Géoportail le 15/12/2025, statut en vigueur",
+    "communes": [
+      "Urrugne"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Urrugne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Terrains destinés aux équipements publics et/ou d'intérêt collectif",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Toutes occupations et utilisations du sol interdites, sauf constructions et installations nécessaires aux services publics et/ou d'intérêt collectif",
+    "page": 73
+  },
+  "autorises_sous_conditions": {
+    "equipements_activites": {
+      "texte": "Installations et bâtiments d'activités et équipements d'intérêt collectif admis sans nuisances ou risques incompatibles avec l'habitat et compatibles avec les infrastructures existantes",
+      "page": 73
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre de la limite haute de la berge des cours d'eau, portée à 10 m pour l'Untxin et la Bidassoa (clôtures comprises)",
+      "page": 73
+    },
+    "mixite_sociale": {
+      "texte": "Non réglementé",
+      "page": 73
+    }
+  },
+  "acces": {
+    "regle": "Refus possible si desserte insuffisante (incendie, déchets) ou accès dangereux",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Pas de règle, sauf espaces proches du rivage (trame hachurée au document graphique) : 30 % de la superficie du terrain",
+    "espaces_proches_rivage_max_pct": 30,
+    "definition": "Emprise au sol : projection verticale du volume, débords et surplombs inclus, hors modénature, marquises et débords de toiture non soutenus ; piscines (éléments ne formant pas un espace clos ou couvert) et ouvrages techniques de réseaux exclus (p.12)",
+    "pages": [
+      12,
+      74
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Non réglementé, sauf espaces proches du rivage : pas de dépassement du velum des constructions avoisinantes si elles font moins de 12 m, sinon 12 m au faîtage ; velum apprécié sur 100 m",
+    "mesure": "non précisée dans le chapitre",
+    "page": 74
+  },
+  "recul_voie": {
+    "regle": "Non réglementé",
+    "min_m": null,
+    "page": 73
+  },
+  "limites_separatives": {
+    "regle": "Non réglementé",
+    "min_m": null,
+    "page": 74
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non réglementé",
+    "page": 74
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux, sites, perspectives monumentales) ; volume, aspect, couleurs et matériaux en accord avec les constructions avoisinantes",
+    "page": 74
+  },
+  "toiture": {
+    "types": null,
+    "pente": "aucune règle de toiture dans le chapitre UE",
+    "page": 74
+  },
+  "facades": {
+    "regle": "aucune règle propre ; climatiseurs et pompes à chaleur non visibles depuis le domaine public",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "ouvertures": {
+    "regle": "aucune règle",
+    "page": 74
+  },
+  "annexes": {
+    "regle": "aucune règle propre aux annexes ni aux piscines",
+    "page": 74
+  },
+  "clotures": {
+    "regle": "aucune règle de hauteur ou d'aspect ; clôtures soumises à déclaration préalable ; bande de 6 m (10 m Untxin et Bidassoa) le long des berges",
+    "pages": [
+      73
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Non réglementé",
+    "espaces_verts_proteges_L151_23": "abattage soumis à déclaration préalable, replantation au moins équivalente ; protection sur 6 m au plus le long des cours d'eau",
+    "page": 75
+  },
+  "stationnement": {
+    "regle": "Places correspondant aux besoins, hors voies ouvertes à la circulation, réalisées sur le terrain même. Pas de ratio chiffré",
+    "page": 75
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire",
+    "eaux_pluviales": "infiltration à la parcelle si pas de réseau ; rétention pour une pluie de 88 mm/m², débit de fuite 3 l/s/ha, dès 40 m² imperméabilisés supplémentaires",
+    "electricite_telecom": "branchements enterrés",
+    "page": 76
+  },
+  "vigilance": [
+    "Zone réservée aux équipements d'intérêt collectif : aucune maison ni extension d'habitation privée possible (p.73)",
+    "Le texte de UE 2 cite aussi les « installations et bâtiments d'activités » alors que UE 1 n'admet que les équipements d'intérêt collectif : ambiguïté (p.73)",
+    "Espaces proches du rivage : emprise 30 % et hauteur au velum (12 m), trame au plan de zonage (p.74)",
+    "Pas de règle inondation écrite en UE, mais les aléas du projet de PPRi et le PPR littoral peuvent s'appliquer (annexes non lues)",
+    "Bande inconstructible le long des cours d'eau : 6 m, 10 m pour l'Untxin et la Bidassoa (p.73)"
+  ]
+}

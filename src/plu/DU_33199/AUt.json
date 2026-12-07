@@ -1,0 +1,221 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud, lecture du texte via /api/terrain/reglement. Pages = pagination du règlement écrit PDF (184 pages). Lu : sommaire et dispositions générales (p.1-22), toutes les zones U et AU (p.23-125), annexes (p.156-183 : patrimoine bâti et naturel remarquable p.157-172, nuancier p.173, emplacements réservés p.174-182 ; règlement de collecte p.183 non détaillé). Non lu : zones A et N (p.126-155), règlement graphique (plans 1 et 2, tableau d'assemblage), pièce des éléments de patrimoine protégés L.151-19, liste des servitudes, PPRSM, PPRIF, OAP. Texte extrait propre (pas de perte de ligatures constatée). La pagination annoncée au sommaire est décalée d'une page à partir du titre III. Les dispositions générales (p.9-22) fixent les règles communes d'accès, voirie, réseaux, stationnement et de mesure de la hauteur, auxquelles chaque article de zone renvoie.",
+  "document": {
+    "nom": "PLU de Gujan-Mestras, règlement écrit (modification n°7)",
+    "partition": "DU_33199",
+    "gpu_doc_id": "51739d88e91d2d37be6879fd815b5e7e",
+    "idurba": "33199_PLU_20220922",
+    "fichier": "33199_reglement_20220922.pdf",
+    "approbation": "2022-09-22",
+    "approbation_a_verifier": "date de la page de garde (modification n°7 approuvée en conseil municipal le 22 septembre 2022) et du nom du document sur le Géoportail de l'urbanisme (statut en vigueur, publié le 24/07/2023). Les pieds de page portent la date 31/03/2021 et la page 2 la version du 12 septembre 2022",
+    "communes": [
+      "Gujan-Mestras"
+    ]
+  },
+  "zone": "AUt",
+  "commune": "Gujan-Mestras",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone naturelle d'urbanisation future réservée aux opérations d'aménagement d'ensemble d'équipements et d'activités ludiques, sportives et touristiques et aux hébergements liés ; densité faible et insertion paysagère",
+    "page": 111
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas prévu à l'article AUT 2 (renvoi écrit « UT 2 »)",
+    "page": 111
+  },
+  "autorises_sous_conditions": {
+    "loisirs": {
+      "texte": "aires de loisirs et de sports, bâtiments sportifs, hébergement sportif, restauration, hébergement touristique",
+      "page": 111
+    },
+    "habitat": {
+      "texte": "hébergements touristiques, logements de fonction et de gardiennage liés et nécessaires",
+      "page": 111
+    },
+    "commerces": {
+      "texte": "commerces et restauration en cohérence avec les activités",
+      "page": 111
+    },
+    "affouillements": {
+      "texte": "pièces d'eau de plus de 100 m² et 2 m pour impératifs techniques, sans atteinte aux sols, aux écoulements ni au site",
+      "page": 111
+    },
+    "reseaux": {
+      "texte": "ouvrages techniques ; antennes et pylônes exclus sauf énergies nouvelles et loisirs",
+      "page": 112
+    },
+    "reconstruction": {
+      "texte": "reconstruction à l'identique après sinistre",
+      "page": 112
+    }
+  },
+  "acces": {
+    "largeur_voie_min_m": 3,
+    "regle": "Voie de desserte d'au moins 3 m de large. Accès sans risque pour la sécurité ; si le terrain est desservi par plusieurs voies, accès sur la voie la moins gênante, à 12 m au moins de l'alignement (formulation du texte, à interpréter). Porches : 3,50 m de hauteur libre minimum",
+    "division": "en cas de division ou de création de lot ou logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé",
+    "bande_acces": "bande d'accès ou servitude de passage : 3 lots ou logements au plus, bande de roulement de 3,50 m en tout point ; cul-de-sac de plus de 60 m pour un seul lot : 3,50 m et demi-tour sur la parcelle",
+    "voirie": "plus de 3 lots ou logements : voie engin obligatoire ; 4 à 7 lots : bande de roulement 5 m ; 8 lots et plus : 5 m plus 1,50 m pour les modes doux. Voie engin : largeur utilisable 3 m, hauteur libre 3,50 m, pente inférieure à 15 %, rayon de braquage 11 m ; cul-de-sac de plus de 60 m : largeur 5 m et aire de retournement",
+    "pages": [
+      10,
+      11,
+      12,
+      112
+    ],
+    "renvoi": "article AUT 3 : renvoi aux dispositions générales"
+  },
+  "emprise": {
+    "max_pct": 20,
+    "regle": "20 % de la surface totale du terrain",
+    "definition": "projection verticale du volume, débords et surplombs inclus, sauf modénatures et débords de toiture de 50 cm au plus sans poteaux ; épaisseur des murs et isolation comprises ; piscines non couvertes et pergolas (y compris bioclimatiques) exclues (DG art. 9, p.16)",
+    "pages": [
+      113,
+      16
+    ]
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "constructions sportives : 15 m ; hébergement : 7 m ; services annexes (bureaux, accueil, restauration) : 8,60 m au faîtage",
+    "hebergement_max_m": 7,
+    "services_max_m": 8.6,
+    "mesure": "mesurée en tous points depuis le sol existant avant travaux d'exhaussement ou d'affouillement jusqu'au point le plus élevé (égout, faîtage, sommet de l'acrotère), ouvrages techniques, cheminées et superstructures exclus. Sol existant = moyenne des points altimétriques mesurés aux extrémités de la construction. Seuil des habitations au-dessus du niveau de la voie la plus proche (DG art. 10, p.16)",
+    "pages": [
+      113,
+      16
+    ]
+  },
+  "recul_voie": {
+    "min_m": 10,
+    "A660_axe_min_m": 100,
+    "RD652_axe_min_m": 20,
+    "regle": "100 m de l'axe de l'A660 ; 20 m de l'axe de la RD652 ; 10 m de l'alignement des autres voies",
+    "exceptions": "non applicable si implantation différente justifiée (technique, sécurité, opération d'ensemble) et pour ouvrages techniques",
+    "nature_exception": "justification appréciée par le service instructeur",
+    "dispositions_generales": "hors agglomération (zones 1AUd, 1AUg, 2AU, 2AUx citées) : recul de 25 m de l'axe des RD256, RD260 et RD652 pour les habitations, 20 m pour les autres constructions ; 10 m de part et d'autre de l'axe de la RD804 (piste cyclable Vélodyssée), même en agglomération. Recul mesuré de l'alignement au nu du mur de façade ; emplacements réservés de voirie à prendre en compte (DG art. 6, p.14)",
+    "pages": [
+      112,
+      14
+    ]
+  },
+  "limites_separatives": {
+    "regle": "ordre discontinu, L = H/2 à l'égout du toit, 4 m minimum",
+    "min_m": 4,
+    "pages": [
+      113,
+      15
+    ]
+  },
+  "entre_constructions": {
+    "regle": "distance au moins égale à la hauteur à l'égout de la plus haute",
+    "annexes_min_m": 2,
+    "exclus": "piscines non couvertes, ouvrages techniques",
+    "page": 113
+  },
+  "aspect_general": {
+    "texte": "qualité architecturale ; bois ou matériaux similaires à privilégier ; extensions et annexes isolées traitées à l'identique",
+    "pages": [
+      113,
+      114
+    ]
+  },
+  "toiture": {
+    "pente_deg": null,
+    "texte": "tous matériaux de couverture selon le caractère du bâtiment",
+    "page": 114
+  },
+  "facades": {
+    "materiaux": "tous matériaux, bois à privilégier",
+    "interdits": "matériaux à enduire laissés nus",
+    "page": 114
+  },
+  "ouvertures": {
+    "texte": "aucune règle",
+    "page": 114
+  },
+  "annexes": {
+    "texte": "traitées à l'identique de la construction principale ; 2 m d'une autre construction",
+    "piscines": "aucune règle propre",
+    "pages": [
+      113,
+      114
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "sur_voie": "murs pleins, grillages, bois ou PVC, ou mur bahut de 0,60 m au plus avec claire-voie ; 2 m au plus",
+    "mur_bahut_max_m": 0.6,
+    "limites_separatives_max_m": 2,
+    "murs": "mêmes matériaux que les bâtiments, même aspect des deux côtés ; reconstruction à l'identique de murs non conformes possible",
+    "autorisation": "déclaration préalable (p.8)",
+    "page": 114
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "végétation existante respectée au maximum ; écran paysager le long de l'A660 et étude paysagère ; espaces libres plantés en essences locales et maritimes ; stationnement de plus de 100 m² : 1 arbre de haute tige pour 4 places ; dépôts masqués",
+    "zones_humides": "zones humides du SAGE Etangs littoraux Born et Buch : travaux par principe interdits ; recul de 6 m minimum autour de la zone humide avec zone tampon naturelle (DG art. 13, p.20-21)",
+    "pages": [
+      114,
+      20
+    ]
+  },
+  "stationnement": {
+    "logement": "studio ou T1 : 1 place par logement ; au-delà : 2 places par logement",
+    "hebergement": "foyers, résidences services, EHPAD : 1 place pour 4 chambres",
+    "commerce_artisanat": "jusqu'à 75 m² de surface de plancher : 1 place ; au-delà : 1 place par 25 m² supplémentaires",
+    "restauration": "jusqu'à 75 m² : 2 places ; au-delà : 1 place par tranche de 25 m² de salle supplémentaire",
+    "services_accueil_clientele": "jusqu'à 75 m² : 2 places ; au-delà : 1 place par 25 m² supplémentaires",
+    "hotel_gites_chambres_hotes": "1 place par chambre ; résidences hôtelières et meublés de tourisme : T1 à T3 : 1 place par unité, T4 et plus : 2 places",
+    "bureau": "jusqu'à 50 m² : 2 places ; au-delà : 1 place par 25 m² supplémentaires",
+    "visiteurs": "opérations de 4 à 10 lots ou logements : 3 places visiteurs, puis 2 places supplémentaires par tranche de 10 lots ou logements",
+    "derogations": "logements locatifs aidés (L.151-34) : 1 place par logement, 1 place pour 2 logements à moins de 500 m d'une gare ; autres logements à moins de 500 m d'une gare : 1 place par logement",
+    "dimensions": "2,30 m x 5 m minimum, places accessibles de manière indépendante ; surface indicative 25 m² par place avec dégagements ; arrondi à l'entier supérieur",
+    "division": "chaque lot issu d'une division dispose de ses places et des moyens de manoeuvre",
+    "extension_changement_destination": "normes applicables aux surfaces créées par agrandissement et en cas de changement de destination (norme la plus défavorable)",
+    "velos": "plus de 4 logements avec places couvertes ou sécurisées, ou bâtiment de bureaux ou industriel avec places salariés : stationnement vélo sécurisé",
+    "revetement": "revêtement perméable recommandé",
+    "pages": [
+      17,
+      18,
+      19,
+      20,
+      114
+    ],
+    "renvoi": "article AUT 12 : renvoi aux dispositions générales"
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public",
+    "eaux_usees": "raccordement au réseau public s'il existe ; rejet non domestique soumis à autorisation du SIBA ; rejet dans fossés et réseaux pluviaux interdit",
+    "eaux_pluviales": "infiltration obligatoire sur le site ; ouvrages dimensionnés pour stocker 50 l/m² imperméabilisé, surverse ou débit de fuite régulé à 3 l/s/ha possible vers un exutoire ; fossés existants conservés",
+    "divers": "transformateurs et postes intégrés aux bâtiments ou invisibles depuis l'espace public",
+    "ordures_menageres": "opération créant 2 lots ou logements et plus (y compris par division d'une propriété bâtie) : emplacement de collecte en bordure de voie sur le terrain",
+    "performances_communications": "articles 13 et 14 de la section IV (performances énergétiques, communications électroniques) : non réglementés",
+    "pages": [
+      13,
+      112
+    ],
+    "renvoi": "article AUT 4",
+    "zone": "fossés : banquette de 3 m minimum depuis la berge"
+  },
+  "cos": {
+    "texte": "non réglementé",
+    "page": 115
+  },
+  "vigilance": [
+    "Maison individuelle : non. Habitat limité aux hébergements touristiques et logements de fonction ou de gardiennage liés (p.111)",
+    "L'article AUT 1 renvoie par erreur à « l'article UT 2 » (p.111)",
+    "Étude paysagère obligatoire pour le traitement des abords de l'A660 (p.114)",
+    "Hauteur des constructions sportives (15 m) et d'hébergement (7 m) sans point de mesure précisé ; services annexes 8,60 m au faîtage (p.113)",
+    "Compatibilité avec les orientations d'aménagement (OAP non lues)",
+    "Commune littorale (loi Littoral, L.121-1 et suivants, p.5). Plan de prévention des risques submersion marine du Bassin d'Arcachon cité aux articles 11 (toitures) ; aléa fort à très fort : pas d'aggravation de l'exposition (DG art. 2, p.9). Vérifier la parcelle sur le PPRSM",
+    "Feu de forêt (obligations légales de débroussaillement signalées par l'API terrain au point de la mairie, à vérifier parcelle par parcelle) et remontée de nappe : sous-sols et caves déconseillés (p.16). PPRIF non cité dans le règlement, à vérifier dans les servitudes",
+    "Espaces boisés classés, éléments remarquables du bâti et du paysage (L.151-19 et L.151-23), espaces verts protégés, emplacements réservés, zones humides du SAGE, secteurs de majoration L.151-28 et zones de bruit (RD650, A660, voie ferrée) : localisés au règlement graphique, non lu (p.6-7)",
+    "Recul de 1,50 m de la berge des crastes et fossés référencés, porté à 6 m le long de six cours d'eau nommés (p.15)",
+    "Mixité sociale : en zone U, toute opération de plus de 4 logements d'habitation principale doit comporter 40 % de logements locatifs aidés ; en zone AU, 50 % (p.7)",
+    "Clôtures soumises à déclaration préalable (p.8). Lotissements : leurs règles cessent après 10 ans (p.5)",
+    "Implantations différentes « admises » : faculté du service instructeur, pas un droit",
+    "Éléments du patrimoine bâti et naturel remarquables (annexe 1, p.157-172) : selon la fiche, conservation (démolition complète interdite sauf péril), protection (travaux dans un projet global respectant volumes, pentes, matériaux et décors) ou aménagement cadré ; ensembles arborés : aucune construction ni imperméabilisation sous le houppier. Fiches individuelles et localisation non lues"
+  ]
+}
