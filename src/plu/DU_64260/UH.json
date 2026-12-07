@@ -1,0 +1,210 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. Lu en entier : sommaire (p.2), définitions (p.3-14), dispositions générales (p.15-18), zone UH (p.92-100). Non lu : règlement graphique (marges de reculement de certaines voies calculées depuis l'axe, espaces verts protégés, patrimoine L.151-19, limites des secteurs UHp1 et UHp2), PPR littoral, servitudes, OAP du secteur UHp1. Le recul sur voie est fixé par le plan pour certaines voies, sinon par le texte. Hauteur fixée par le texte (OAP prioritaire en UHp1), emprise non réglementée. Texte extrait correct.",
+  "document": {
+    "nom": "PLU d'Hendaye, règlement écrit (pièce 3.1), modification simplifiée n°3",
+    "partition": "DU_64260",
+    "gpu_doc_id": "a163dce2c5fb4efa472dbab742064ff2",
+    "idurba": "64260_PLU_20250329",
+    "fichier": "64260_reglement_20250329.pdf",
+    "approbation": "2025-03-29",
+    "approbation_a_verifier": "date de la modification simplifiée n°3 approuvée en Conseil communautaire le 29 mars 2025 (page de garde). Le Géoportail donne une date de validité du zonage au 22/02/2020, probablement l'approbation initiale du PLU",
+    "communes": [
+      "Hendaye"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Hendaye",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hôpital Marin, Nid Marin et foncier destiné à des équipements ou hébergements à vocation sanitaire et sociale ; équipements hospitaliers, logements de fonction, équipements sociaux et de santé. Secteurs : UHp1 soumis à OAP ; UHp2 destiné à un programme de logements, notamment pour les agents de l'hôpital. Clôtures soumises à déclaration préalable ; démolitions soumises à permis de démolir",
+    "pages": [
+      16,
+      92
+    ]
+  },
+  "interdits": {
+    "texte": "Habitation, sauf liée à l'activité hospitalière, de maison de retraite ou sanitaire et sociale (résidents du Nid Marin et leur parcours résidentiel, familles en visite, direction, personnel, gardiennage) ; activités autres qu'hospitalières ; agriculture et forêt ; industrie ; entrepôts exclusifs ; sports motorisés ; caravanes isolées ; camping et caravanage ; carrières ; dépôts de véhicules usagés, garages collectifs de caravanes ; parcs résidentiels de loisirs",
+    "espaces_verts_proteges": "Constructions interdites sauf celles de l'article 2 ; affouillements et exhaussements de plus de 2 m sur 100 m² ou plus interdits sauf permis de construire",
+    "secteur_p": "Opérations créant une rupture de proportion importante avec le tissu urbain interdites",
+    "pages": [
+      92,
+      93
+    ]
+  },
+  "autorises_sous_conditions": {
+    "ppr": {
+      "texte": "Occupations admises sous réserve du Plan de prévention des risques littoraux (PPRL) annexé",
+      "page": 93
+    },
+    "icpe": {
+      "texte": "Installations classées si nuisances compatibles ; agrandissement ou transformation si diminution sensible des dangers",
+      "page": 93
+    },
+    "habitat": {
+      "texte": "Habitat admis s'il est lié à l'activité hospitalière ou à l'accueil sanitaire et social (résidents, familles, direction, personnel, gardiennage). En UHp2 seulement : jusqu'à 40 % des logements produits en marché libre",
+      "marche_libre_max_pct_UHp2": 40,
+      "page": 93
+    },
+    "secteur_p": {
+      "texte": "Secteurs UHp : constructions nouvelles admises si elles respectent la définition d'une extension limitée de l'urbanisation et la morphologie environnante. Aucun chiffre",
+      "page": 93
+    },
+    "espaces_verts_proteges": {
+      "texte": "Seuls admis : stationnement en surface non imperméabilisé, extension mesurée hors de l'espace entre façade et clôture sur rue, sous-sol sans abattage d'arbres, annexes",
+      "page": 93
+    },
+    "patrimoine": {
+      "texte": "Éléments de patrimoine bâti à protéger : modifications soumises à conditions",
+      "page": 93
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique après sinistre d'un bâtiment régulièrement édifié",
+      "page": 93
+    },
+    "cours_eau": {
+      "texte": "En bordure des cours d'eau, passage des engins d'entretien",
+      "page": 93
+    }
+  },
+  "acces": {
+    "regle": "Desserte adaptée à l'importance du projet et à la lutte incendie ; refus possible si accès dangereux. Servitude pouvant valoir accès. Impasses admises si parti d'aménagement délibéré, avec retournement",
+    "nombre": "pas de limite du nombre ni de la largeur des accès en UH",
+    "page": 94
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Pas de règle, sauf dans la trame « espace vert à protéger » : 25 m² d'emprise totale au plus par unité foncière (unité foncière à la date d'approbation, 2020)",
+    "evp_max_m2": 25,
+    "pages": [
+      8,
+      97
+    ]
+  },
+  "hauteur": {
+    "prospect_rue": "Hauteur de tout point au plus égale à la distance horizontale au point le plus proche de l'alignement opposé (H ≤ L), mesurée depuis le terrain naturel",
+    "hors_habitat": {
+      "egout_m": 12
+    },
+    "habitat": {
+      "faitage_m": 10.5,
+      "egout_m": 7.5,
+      "acrotere_m": 8.5,
+      "niveaux": "R+1+comble, 3 niveaux"
+    },
+    "UHp1": "hauteurs de l'OAP respectées quand elles sont indiquées",
+    "exceptions": "Hauteurs supérieures « acceptées » pour les équipements publics justifiés techniquement",
+    "pages": [
+      10,
+      97,
+      98
+    ]
+  },
+  "recul_voie": {
+    "regle": "Marges de reculement portées au plan pour certaines voies, calculées depuis l'axe. Autres voies : 5 m depuis l'alignement si la voie a plus de 10 m, sinon 10 m depuis l'axe",
+    "min_m": 5,
+    "min_axe_m": 10,
+    "admises": "« Pourront être admises » : équipements d'intérêt général, reculs ou ruptures de façade pour motifs architecturaux",
+    "imposees": "« Pourront être imposées » : ordonnance architecturale, espaces publics, arbres, patrimoine, sécurité, angle de deux rues, services publics, façade sur voie de plus de 70 m",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H - 3 m ; en limite ou à 2 m au moins",
+    "min_m": 2,
+    "saillies": "débords de toit, contreforts, murets dans la bande de 2 m",
+    "exceptions": "« Peut être acceptée » : services publics, patrimoine protégé, ruptures ponctuelles si façade de plus de 50 m",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "Baies des pièces principales et bureaux non masquées sous un angle de plus de 45° ; quart de la somme des hauteurs, 2 m au moins",
+    "page": 97
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles au titre de l'atteinte aux lieux (R.111-27). Aucune règle de matériaux, couleurs ou toitures en UH",
+    "page": 98
+  },
+  "toiture": {
+    "types": "non réglementée",
+    "pente": null,
+    "page": 98
+  },
+  "facades": {
+    "regle": "non réglementées",
+    "page": 98
+  },
+  "ouvertures": {
+    "regle": "non réglementées",
+    "page": 98
+  },
+  "annexes": {
+    "regle": "pas de règle propre ; annexes admises dans les espaces verts protégés (25 m² d'emprise totale au plus)",
+    "piscines": "pas de règle d'implantation propre ; eaux de vidange neutralisées vers le pluvial, filtres vers l'assainissement",
+    "pages": [
+      93,
+      95,
+      97
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "regle": "Aucune hauteur fixée ; prescriptions possibles pour l'insertion et la sécurité publique",
+    "formalite": "déclaration préalable obligatoire",
+    "pages": [
+      92,
+      98
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "texte": "10 % au moins du terrain d'assiette en pleine terre traitée en espace vert. Un arbre de haute tige d'essence locale peut être exigé par 600 m² constructibles. Haies mono-spécifiques à éviter. Espaces verts à protéger : seuls ouvrages hydrauliques, aires de sport, ouvrages publics, voiries prévues",
+    "pages": [
+      99,
+      100
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement ; 1 place par logement social",
+    "hopitaux": "1 place pour 5 lits",
+    "erp": "1 place pour 10 personnes, au moins 1 place pour 40 m² (surface hors œuvre brute), modulable ; aires pour bus pouvant être imposées",
+    "dimensions": "5,00 x 2,30 m (PMR 3,30 m), dégagement 6 m ; en épi dégagement 4 m ; longitudinales 5,50 x 2 m",
+    "pmr": "au moins 1 place PMR par aire liée à un ERP ; 20 % des places banalisées pour les visiteurs",
+    "fractionnement": "aires à l'air libre en unités de 1000 m² au plus",
+    "refus": "autorisation pouvant être refusée pour manque de stationnement",
+    "pages": [
+      98,
+      99
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau public en séparatif obligatoire",
+    "eaux_pluviales": "dispositifs à la charge du constructeur ; stockage pour une pluie cinquantennale",
+    "reseaux_divers": "en souterrain ou dissimulés",
+    "dechets": "emplacement ordures ménagères sur le terrain",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle libre impossible en UH : habitat admis seulement s'il est lié à l'activité hospitalière ou sanitaire et sociale ; en UHp2, jusqu'à 40 % de logements en marché libre au sein d'un programme (p.92, 93)",
+    "Marges de reculement portées au plan pour certaines voies, comptées depuis l'axe (p.95). Vérifier le plan de zonage",
+    "Plan de prévention des risques littoraux (PPRL) : article 2 soumis au PPRL (p.93). Commune littorale (loi Littoral)",
+    "Secteur UHp1 soumis à OAP (non lue) : hauteurs de l'OAP prioritaires (p.98)",
+    "Hauteur hors habitat fixée à 12 m à l'égout sans plafond au faîtage (p.97)",
+    "Le texte cite l'article « L.153-19 » au lieu de L.151-19 pour le patrimoine (p.96, 97)",
+    "Exceptions d'implantation « admises » ou « imposées » : faculté du service instructeur"
+  ]
+}

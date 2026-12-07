@@ -1,0 +1,218 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone Uy : p.69-82. Une hauteur graphique (périmètre au document graphique, pièce 5) et des reculs « sauf indication contraire portée au plan de zonage » peuvent primer sur le texte : vérifier le plan.",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "Uy",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités. Uy : activités industrielles, artisanales ou commerciales. Uya (bord de RD 810) : exclusivement commerce et artisanat, logements et industrie interdits. Uyb et Uyc (bord de RD 810) : secteurs mixtes activités et habitat, industrie interdite",
+    "incoherence": "le préambule du titre I (p.10) dit au contraire qu'en Uya l'habitation est possible avec activités en rez-de-chaussée, et numérote Uy en chapitre VI alors que le chapitre est le V",
+    "pages": [
+      10,
+      69
+    ]
+  },
+  "interdits": {
+    "texte": "Habitation (sauf Uyb et Uyc), hôtels et résidences hôtelières (sauf Uyb et Uyc), exploitation agricole ou forestière, aires de jeux et de sports (sauf Uya, Uyb, Uyc), affouillements et exhaussements non liés, décharges, camping et parcs résidentiels de loisirs, stationnement de caravanes, habitations légères et résidences mobiles de loisirs",
+    "Uya_Uyb_Uyc": "industrie et dépôts de véhicules interdits en plus",
+    "secteurs_i": "interdictions du PPRI",
+    "page": 69
+  },
+  "autorises_sous_conditions": {
+    "icpe_Uy": {
+      "texte": "en secteur Uy, installations classées soumises à autorisation si leurs nuisances sont compatibles avec le voisinage et le caractère de la zone",
+      "page": 69
+    },
+    "habitat_existant": {
+      "texte": "rénovation ou reconstruction des habitations existantes à l'approbation du PLU, si compatibles avec le développement de la zone et l'article Uy 6",
+      "page": 69
+    },
+    "Uyb_Uyc_logements": {
+      "texte": "logements autorisés sauf au rez-de-chaussée donnant sur la RD 810, réservé aux bureaux, services, artisanat ou commerces (hors accès aux étages et sous-sols)",
+      "page": 69
+    },
+    "Uyc_commerce": {
+      "texte": "surface de vente de chaque cellule de commerce de détail limitée à 150 m²",
+      "page": 70
+    },
+    "mixite_sociale": {
+      "texte": "en Uyb et Uyc, dès 3 logements : 1 logement social pour 3, 2 pour 4 ou 5, 50 % de 6 à 9, 60 % à partir de 10",
+      "page": 70
+    },
+    "cours_eau": {
+      "texte": "mise hors d'eau, bande inconstructible de 5 m depuis le haut de talus",
+      "page": 70
+    }
+  },
+  "acces": {
+    "regle": "terrain enclavé inconstructible ; voies accessibles aux secours ; impasses avec retournement ; entrée et sortie des plus gros véhicules en marche avant sans manœuvre sur la voie publique",
+    "largeur_voies": "3 m en sens unique, 5 m en double sens pour 3 logements et plus ou parking de plus de 5 places hors habitat",
+    "division": "terrains issus d'une division : accès de l'unité foncière existante",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "emprise": {
+    "max_pct": 60,
+    "Uya_max_pct": 70,
+    "regle": "70 % en Uya ; 60 % en Uy, Uyb et Uyc",
+    "definition_lexique": "lexique : projection verticale de la surface bâtie, hors débords de toiture de 1,50 m au plus, hors terrasse sur parking enterré ne dépassant pas 0,60 m au-dessus du terrain naturel, hors piscine extérieure (p.5)",
+    "pages": [
+      74,
+      5
+    ]
+  },
+  "hauteur": {
+    "Uy_Uya": {
+      "hors_tout_m": 10
+    },
+    "Uyb_Uyc": {
+      "max_niveaux": "R+2",
+      "egout_m": 10
+    },
+    "hauteur_graphique": "dans le périmètre délimité au document graphique (pièce 5) : 10 m au plus au-dessus de l'altitude de la RD 810 au droit de la parcelle",
+    "mesure": "à partir du sol naturel, conformément au schéma joint au règlement (non trouvé), hors rampe de parking souterrain",
+    "exceptions": "hauteurs supérieures « acceptées » si justifiées par les conditions techniques de l'exploitation",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 74
+  },
+  "recul_voie": {
+    "regle": "sauf indication contraire au plan de zonage, recul de 5 m minimum de l'alignement existant ou à créer, en tout point du bâtiment, débords de toit exclus",
+    "min_m": 5,
+    "voies_privees": "5 m depuis la façade si la voie a plus de 10 m de plate-forme, sinon 10 m depuis l'axe (écrit à l'article 7)",
+    "exceptions": "implantations autres possibles : opération d'ensemble, continuité d'alignements, restauration ou extension de l'existant, projet d'îlot",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 73
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 2 m au moins",
+    "min_m": 2,
+    "prospect": "D au moins égale à h moins 5 m, ou h moins 3 m si la limite est une limite de zone",
+    "pignons": "dépassement de 1 m admis pour les pignons en limite",
+    "Uyb_Uyc": "implantation sur une seule limite séparative au plus",
+    "saillies": "débords, contreforts, murets admis dans le recul, balcons exclus",
+    "division": "nouvelles limites latérales parallèles, sans limite de fond",
+    "page": 73
+  },
+  "entre_constructions": {
+    "regle": "baies non masquées sous plus de 45° ; demi-hauteur de la plus haute, 2 m minimum",
+    "min_m": 2,
+    "page": 73
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles si atteinte au caractère des lieux, aux sites, aux paysages ou aux perspectives monumentales. Respect de l'identité architecturale et paysagère, de la topographie, simplicité de volume, unité d'aspect et de matériaux. Interventions sur l'existant : préserver ou retrouver les caractéristiques d'origine ; extensions harmonisées avec l'existant (ouvertures, pente et forme du toit, matériaux). Éléments repérés au titre du L.151-19 : préservation et mise en valeur, y compris pour les projets à proximité immédiate",
+    "energies": "techniques et matériaux du développement durable autorisés ; dispositifs solaires intégrés à la construction",
+    "pages": [
+      74,
+      75
+    ],
+    "complement": "façades latérales, postérieures et annexes traitées comme la façade principale"
+  },
+  "toiture": {
+    "Uy_Uya": "pas de règle de forme ni de couverture : matériaux cohérents avec la destination, coloration traditionnelle de la commune sauf parti architectural",
+    "Uyb_Uyc": "mêmes règles que les zones d'habitat : 2 pans à privilégier, pente voisine de 35 %, débords de 50 cm, tuiles terre cuite canal ou paysage à dominante rouge, toiture terrasse limitée à 25 % de l'emprise, terrasses tropéziennes interdites, lucarnes, châssis et verrières encadrés",
+    "solaire": "panneaux solaires : inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme, une seule zone rectangulaire par pan (deuxième zone à 1,50 m au moins si obstacle), pas sur lucarnes ni chiens-assis ; sur toit plat, châssis surélevés seulement derrière un acrotère (toute la zone)",
+    "pages": [
+      75,
+      76,
+      77
+    ]
+  },
+  "facades": {
+    "Uy_Uya": "matériaux cohérents avec la destination, mise en œuvre soignée, toutes façades traitées avec soin, coloration traditionnelle",
+    "Uyb_Uyc": "maçonnerie enduite blanche, pierre locale ponctuelle, bois enduit blanc seulement pour raisons techniques, placages et plastiques interdits, équipements techniques non visibles du domaine public ; boiseries et menuiseries du nuancier de Bidart",
+    "pages": [
+      75,
+      77
+    ]
+  },
+  "ouvertures": {
+    "regle": "toute la zone : ouvertures verticales à privilégier, baies vitrées au rez-de-chaussée en quantité limitée, appuis non saillants ; menuiseries et volets selon le nuancier en Uyb et Uyc",
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "annexes": {
+    "texte": "abris de jardin et piscines réglementés seulement en Uyb et Uyc (mêmes règles que les zones d'habitat : piscines intégrées, pas hors sol, pas de bleu ; abris de moins de 10 m² peints en blanc)",
+    "definition": "lexique : construction secondaire, de dimensions réduites et inférieures à la construction principale, accolée ou non, à faible distance, sans accès direct depuis la construction principale ; l'abri de jardin est une annexe sans habitation ni activité (p.4)",
+    "pages": [
+      77,
+      4
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.8,
+    "mur_bahut_max_m": 1.2,
+    "mur_bahut_seul_max_m": 1.4,
+    "sur_limite_max_m": 2,
+    "portail_max_m": 1.6,
+    "types": "sur voie : clôture simple, soubassement plein enduit blanc de 1,20 m au plus, total 1,80 m au plus mesuré depuis le sol de la voie ; complément en grillage ou lisses non jointives (autant de plein que de vide) en bois, aluminium ou PVC, rouge, vert, bleu (RAL du nuancier) ou blanc ; mur bahut seul 1,40 m au plus ; doublement par haie possible",
+    "interdits": "tout dispositif occultant ajouté (bois, brande, canisse, plastique)",
+    "portails": "portails et portillons 1,60 m au plus, bois, aluminium ou PVC, couleur des boiseries ou blanc",
+    "limites_separatives": "2 m au plus mesurés depuis le sol sur la limite",
+    "depassement": "hauteurs supérieures « admises » pour raisons techniques ou protection phonique en secteur de nuisance sonore, avec mesures d'intégration",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "declaration_prealable": "clôtures soumises à déclaration préalable (délibération du 23 octobre 2007)",
+    "pages": [
+      78
+    ],
+    "portee": "règles écrites pour toute la zone Uy, y compris les secteurs d'activités"
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "20 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté (p.81). Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus",
+    "plantations": "voies de desserte plantées d'arbres d'alignement ; dépôts de matériaux non visibles des voies ; conservation ou replantation des arbres imposée ; alignements du règlement graphique protégés",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place pour 50 m² de surface de plancher, sans descendre sous 2 places par logement ; collectifs : 1 place visiteur par tranche de 3 logements",
+    "arrondi": "calcul par tranche entière entamée, arrondi à l'entier supérieur",
+    "autres": "hébergement 1 place pour 2 chambres ; services avec clientèle et bureaux 1 place pour 30 m² ; commerce 1 place pour 20 m² de surface de vente ; industrie et entrepôt 1 place pour 100 m² ; hôtels 1 place par chambre ; restauration 1 place pour 10 m² de salle ; salles de spectacle 1 place pour 10 spectateurs ; autres selon besoins",
+    "dimensions": "perpendiculaire 5 x 2,50 m, dégagement 6 m ; épi 4 x 2,50 m, dégagement 6 m ; longitudinale 5 x 2,30 m",
+    "collectif": "habitat collectif : places en rez-de-chaussée dans le bâtiment, en sous-sol, ou en surface pour 50 % au plus des besoins dont la moitié perméable et engazonnée",
+    "velos": "collectifs uniquement : 1 place par logement de 50 m² au plus, 2 au-delà, surface vélo au moins 3 % de la surface de plancher ; place de 1,5 m², local de 3 m² au moins, borne de recharge en collectif",
+    "pages": [
+      78,
+      79,
+      80
+    ]
+  },
+  "reseaux": {
+    "eau": "raccordement obligatoire",
+    "eaux_usees": "eaux sanitaires et d'habitation au réseau collectif ; eaux industrielles sous convention et prétraitement éventuel",
+    "eaux_pluviales": "Eaux pluviales : rétention de la pluie de 88 mm avec débit de fuite de 3 l/s/ha (0,05 l/s sous 160 m² imperméabilisés) dès 40 m² d'imperméabilisation supplémentaire ; volume = surface imperméabilisée x 0,088 ; amélioration pouvant être exigée au-delà de 1 500 m² d'unité foncière ; seuils d'entrée à 20 cm au moins au-dessus de la voirie et 30 cm au-dessus de la crue centennale ; recul de 6 m du pied de berge des cours d'eau et de 3 m des ouvrages enterrés d'eaux pluviales ; infiltration possible après essais ; secteurs « au cas par cas » du zonage pluvial avec assouplissement possible",
+    "electricite_telecom": "réseaux enterrés dans les opérations d'aménagement",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle nouvelle interdite en Uy et Uya ; logements possibles en Uyb et Uyc (sauf rez-de-chaussée sur RD 810) ; habitations existantes : rénovation ou reconstruction seulement, l'extension n'est pas citée",
+    "Contradiction sur Uya : interdiction des logements dans le chapitre (p.69) contre habitation possible avec activités en rez-de-chaussée dans le préambule du titre I (p.10)",
+    "Hauteur graphique et reculs portés au plan de zonage (révision simplifiée n°1) : le plan peut primer sur le texte",
+    "Secteurs indicés « i » : PPRI",
+    "Recul de 6 m du pied de berge des cours d'eau (article 4) en plus de la bande de 5 m (article 2)",
+    "Commune littorale (loi Littoral)"
+  ]
+}

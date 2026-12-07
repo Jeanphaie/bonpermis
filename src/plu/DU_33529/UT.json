@@ -1,0 +1,210 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.162-170), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Zone sans bandes A et B ; emprise définie par rapport à l'existant.",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "UT",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine au nord du centre-ville de La Teste, dans le prolongement de la façade maritime du port central, dédiée à l'accueil touristique, aux activités sportives et de loisirs",
+    "pages": [
+      8
+    ]
+  },
+  "interdits": {
+    "texte": "Logement, hébergement, exploitations agricoles et forestières, commerce de gros, activités de services, cinéma, hôtels, autres hébergements touristiques, enseignement et santé, salles de spectacles, lieux de culte, industrie, entrepôt, bureau, centre des congrès, cuisine dédiée à la vente en ligne. Campings, PRL, résidences mobiles et démontables, dépôts, carrières, parcs d'attractions, golfs, sports motorisés",
+    "pages": [
+      162,
+      163
+    ]
+  },
+  "autorises_sous_conditions": {
+    "activites": {
+      "texte": "Artisanat et commerce de détail, restauration, bureaux et locaux techniques des administrations, équipements sportifs, autres ERP, installations et terrains de sport et de loisirs autorisés",
+      "pages": [
+        162,
+        163
+      ]
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis sous conditions",
+      "page": 163
+    },
+    "oap": {
+      "texte": "Les règles s'appliquent sauf si le texte de l'OAP définit une règle plus spécifique",
+      "pages": [
+        163,
+        165
+      ]
+    }
+  },
+  "mixite": {
+    "texte": "Non réglementé",
+    "page": 163
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude ou bande d'accès (art. 682 Code civil). Un accès par unité foncière avec une seule dépression charretière de 5 m maximum (sauf opération groupée ou zone d'activités)",
+    "largeur": "3,50 m minimum pour 1 lot ou logement ; 5 m minimum pour 2 lots ou logements ; voie nouvelle à partir de 3 lots ou logements (sauf extensions limitées à 20 % de l'emprise initiale, piscines et annexes)",
+    "voies_nouvelles": "emprise 5,50 m en sens unique, 7 m à double sens (dont 1,50 m piéton) ; impasse 60 m maximum hors aire de retournement, 100 m au plus à titre exceptionnel",
+    "division": "à partir de deux lots, accès commun avec entrées jumelées à privilégier",
+    "pages": [
+      11
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Emprise des bâtiments existants plus une extension de 20 % de l'emprise initiale",
+    "extension_max_pct": 20,
+    "definition_lexique": "projection verticale de toutes les constructions ; exclus : constructions de moins de 0,60 m de haut, piscines enterrées dont le bassin fait jusqu'à 32 m², balcons et avant-toits jusqu'à 1,20 m, rampes PMR, ombrières photovoltaïques sur parkings (p.312)",
+    "pages": [
+      166,
+      312
+    ]
+  },
+  "hauteur": {
+    "max_m": 8.5,
+    "regle": "8,5 m au faîtage",
+    "existant": "extension ou travaux sur une construction plus haute : hauteur de l'existant possible",
+    "mesure": "au faîtage, depuis le terrain avant travaux ; en zone PPRSM, depuis la cote de seuil imposée (sauf annexes non accolées)",
+    "definition_lexique": "différence entre le point le plus haut (faîtage ou sommet de l'acrotère) et le terrain existant avant travaux, mesurée en tout point ; exclus : antennes, cheminées, garde-corps, machineries, panneaux photovoltaïques (p.315)",
+    "pages": [
+      166,
+      315
+    ]
+  },
+  "recul_voie": {
+    "regle": "À l'alignement ou en recul de 1 m minimum (en et hors agglomération ; routes départementales hors agglomération selon dispositions générales). Extensions : idem",
+    "min_m": 1,
+    "marges": "Dans les marges de recul sont admis balcons, décors, débords de toiture et auvents en rez-de-chaussée, emmarchements, clôtures et parties de construction ne dépassant pas 60 cm au-dessus du sol naturel (p.14)",
+    "pages": [
+      14,
+      16,
+      165
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Ordre continu (4 m du fond), semi-continu (4 m de l'autre limite et du fond) ou discontinu (4 m)",
+    "min_m": 4,
+    "fosses": "clôtures interdites dans le lit des fossés",
+    "page": 165
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Non réglementé",
+    "page": 166
+  },
+  "aspect_general": {
+    "texte": "Refus possible (R.111-27). Interdits : ossature béton avec remplissage béton, matériaux de récupération, pastiches, constructions traditionnelles étrangères à la région. Pas de paragraphe sur l'architecture contemporaine dans cette zone",
+    "pages": [
+      164,
+      166
+    ]
+  },
+  "toiture": {
+    "pente_pct": "25 à 40 %",
+    "pente_min_pct": 25,
+    "pente_max_pct": 40,
+    "regle": "Constructions traditionnelles : tuiles de type régional rouges ou roses (ocre et brun en mélange), tuiles creuses sur fibrociment tolérées, pente de 25 à 40 % (plus en cas de pignon), débords de toit de 0,50 m minimum ; tuiles vernissées ou de couleur vive interdites",
+    "contemporain": "pas de disposition sur l'architecture contemporaine dans le chapitre UT",
+    "solaire": "panneaux solaires intégrés comme élément architectural (dans le prolongement, l'épaisseur ou sur la toiture)",
+    "pages": [
+      14,
+      166
+    ]
+  },
+  "facades": {
+    "texte": "Couleurs dominantes de l'environnement, teintes claires, couleurs agressives proscrites, pignons apparents enduits ou peints. Climatiseurs et pompes à chaleur visibles du domaine public habillés ou coffrés (charte architecturale)",
+    "patrimoine": "bâti protégé L.151-19 : permis de démolir, conservation des façades et de la toiture",
+    "pages": [
+      166,
+      167
+    ]
+  },
+  "ouvertures": {
+    "texte": "Pas de règle",
+    "pages": []
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites (garage, carport, abri, pool-house, pergola accolée...), accolée sur 50 % au moins ou non, sans accès direct depuis la construction principale ; annexes accolées soumises aux règles de la construction principale ; piscines non couvertes non annexes ; annexes habitables interdites (p.310)",
+    "texte": "Pas de règle propre aux annexes et piscines dans le chapitre",
+    "pages": [
+      310
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.8,
+    "sur_voie": "mur plein enduit, mur bahut surmonté d'une claire-voie doublé de haie vive, ou clôture bois à planches verticales avec couvre-joints, 1,80 m maximum",
+    "interdits": "brande, ossature béton avec remplissage béton ; clôtures dans le lit des fossés",
+    "fosses": "à plus de 1 m du haut de berge des fossés (p.12)",
+    "pages": [
+      12,
+      165,
+      166
+    ],
+    "limites_separatives": "grillage rigide de 1,80 m maximum"
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 50,
+    "texte": "Au moins 50 % de l'unité foncière en pleine terre (texte « située dans cette bande » sans bande définie), sauf règle plus spécifique de l'OAP",
+    "plantations": "abattages limités aux emprises des constructions et accès ; relevé de la végétation ; 2 arbres de haute tige replantés pour 1 abattu ; 1 arbre pour 4 places de stationnement collectif ; essences locales ; éléments L.151-19 et L.151-23 maintenus",
+    "definition_lexique": "espaces non bâtis, non minéralisés ; parkings (y compris evergreen), bandes d'accès imperméabilisées, piscines exclus (p.313-314)",
+    "pages": [
+      166,
+      313
+    ]
+  },
+  "stationnement": {
+    "logement": "sans objet",
+    "autres": "selon tableau (non détaillé ici)",
+    "dimensions": "5 m x 2,40 m",
+    "pages": [
+      166,
+      167
+    ]
+  },
+  "reseaux": {
+    "renvoi": "Le chapitre de zone renvoie aux dispositions générales",
+    "eau_potable": "raccordement obligatoire (règlement COBAS)",
+    "eaux_usees": "raccordement au réseau public si desservi ; à défaut assainissement autonome si la parcelle le permet",
+    "eaux_pluviales": "infiltration obligatoire sur le site, ouvrages dimensionnés pour 50 l/m² imperméabilisé ; fossés et crastes conservés à ciel ouvert ; en zone U, recul de 1,50 m de part et d'autre de l'axe d'un fossé, d'une craste ou d'une canalisation pluviale ; clôtures à plus de 1 m du haut de berge",
+    "seuil": "seuil du bâti à +30 cm minimum au-dessus du terrain naturel et au-dessus de la voirie, sauf dérogation du SIBA",
+    "incendie": "secteur suffisamment pourvu en réseau incendie ; OAP au contact du massif forestier : bande de 50 m non bâtie",
+    "reseaux_divers": "en souterrain ou câbles torsadés",
+    "dechets": "opérations de plus de 2 lots ou logements : emplacement de collecte en bordure de voie pouvant être demandé, plus un par tranche de 5",
+    "pages": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Façade maritime du port central : PPRSM probable, hauteur depuis la cote de seuil (p.166)",
+    "Emprise limitée à l'existant + 20 % : pas de construction nouvelle importante sur terrain nu (p.166)",
+    "OAP à vérifier (p.163, 165)",
+    "Maison individuelle : non, logement interdit (p.162)"
+  ]
+}

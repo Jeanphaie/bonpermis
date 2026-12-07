@@ -1,0 +1,178 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page PDF = numéro imprimé + 1). Le règlement écrit couvre deux parties : 4.1.1 Cœur de Pays (p.2 à 291, dont Pau) et 4.1.2 Communes périurbaines (p.292 à 533, non lue car ne s'applique pas à Pau). Lu : sommaire (p.4), lexique (p.5-26), dispositions générales (p.27-34), zones U et AU Cœur de Pays (p.35-197), annexes couverture, couleurs, végétation (p.275-291, surtout des images). Non lu : pages image sans texte (tableaux des destinations p.11-13, p.31, nuanciers p.277-280, végétation p.282-290), règlement des zones inondables (p.239-273), règlement graphique, plan des hauteurs (pièce 4.2.3), plan de mixité sociale, OAP, SPR-AVAP et PSMV de Pau. Zone 2AU lue en entier (p.190-197). Zone fermée : urbanisation après modification (2AUmod, 2AUymod) ou révision (2AUrev) du PLUi.",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (règlement Cœur de Pays)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.1). Version publiée sur le Géoportail le 30/04/2025, statut en vigueur",
+    "communes": [
+      "Billère",
+      "Bizanos",
+      "Gan",
+      "Gelos",
+      "Idron",
+      "Jurançon",
+      "Lescar",
+      "Lons",
+      "Pau"
+    ],
+    "communes_perurbaines_autre_reglement": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "Pau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Urbanisation future à dominante d'habitat, d'équipements ou d'activité, opérationnelle après une procédure d'ouverture. Secteurs : 2AUmod (après modification du PLUi), 2AUrev (pas avant 2030, après révision), 2AUymod (filière d'intérêt communautaire et friches industrielles, après modification)",
+    "page": 190
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas mentionné à l'article 2AU 2",
+    "page": 191
+  },
+  "autorises_sous_conditions": {
+    "general": {
+      "texte": "Sans compromettre l'évolution de la zone : ouvrages techniques et équipements d'infrastructure ; extensions des habitations existantes limitées à 30 % de l'emprise de la construction principale (sans plafond en m²) ; annexes non accolées de moins de 39 m² ; extension des bâtiments d'activités et agricoles nécessaire à l'activité, 30 % de l'emprise au plus",
+      "page": 191
+    },
+    "2AUymod": {
+      "texte": "Extension des activités économiques existantes en 2020 sans logement supplémentaire, bonne intégration, 40 % de l'emprise au plus ; installations d'énergies renouvelables",
+      "page": 191
+    }
+  },
+  "acces": {
+    "regle": "Article non réglementé",
+    "page": 196
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "page": 193
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Pas plus haut que la construction principale existante, sauf considérations techniques liées à l'activité existante",
+    "rehausse_plancher": "rehausse de plancher pouvant être demandée",
+    "pages": [
+      193,
+      194
+    ]
+  },
+  "recul_voie": {
+    "regle": "Indications graphiques d'abord. À défaut : alignement, recul d'au moins 3 m, ou implantation dominante",
+    "min_m": 3,
+    "exceptions": "« peuvent être autorisées » : équipements, extensions dans la marge, emplacement réservé, voies non ouvertes, éléments protégés, sécurité, piscines, motifs bioclimatiques",
+    "page": 192
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; D = H - 3 ; 1 m de plus « peut être accepté » pour les pignons ; saillies non closes dans la bande de 3 m",
+    "min_m": 3,
+    "pages": [
+      192,
+      193
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 193
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte aux lieux avoisinants ; intégration ; harmonie des volumes, formes et couleurs avec l'existant ; expression contemporaine admise",
+    "page": 194
+  },
+  "toiture": {
+    "pente_deg": null,
+    "materiaux": "ardoise naturelle (ou équivalent) ou tuiles plates de teinte uniforme : rouge terre cuite, brun, brun vieilli, ardoise naturelle ; zinc, cuivre, aluminium pour extensions et raccords de toitures à faible pente",
+    "toit_terrasse": "autorisé sous réserve d'une bonne insertion",
+    "pente": "aucune pente chiffrée",
+    "pages": [
+      194,
+      195
+    ]
+  },
+  "facades": {
+    "texte": "Pas de règle propre ; solaire inséré avec soin",
+    "pages": [
+      194,
+      195
+    ]
+  },
+  "ouvertures": {
+    "texte": "Non réglementé"
+  },
+  "annexes": {
+    "texte": "Annexes non accolées de moins de 39 m² d'emprise ; piscines : recul voie non applicable",
+    "pages": [
+      191,
+      192
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas de règle chiffrée ; même attention d'intégration que les constructions",
+    "page": 194
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Article non réglementé",
+    "page": 195
+  },
+  "performance_energetique": {
+    "texte": "Objectif de 60 % d'énergies renouvelables en 2AUrev et 40 % en 2AUmod",
+    "page": 195
+  },
+  "stationnement": {
+    "texte": "Article non réglementé",
+    "page": 197
+  },
+  "reseaux": {
+    "texte": "Eau potable raccordée ; séparatif ; eaux pluviales selon zonage pluvial ; télécom non réglementé",
+    "pages": [
+      195,
+      196,
+      197
+    ]
+  },
+  "vigilance": [
+    "Zone fermée : aucune maison neuve avant modification ou révision du PLUi (p.190, 191)",
+    "Habitation existante : extension limitée à 30 % de l'emprise, sans plafond en m² ; annexes non accolées de moins de 39 m² (p.191)",
+    "2AUrev : pas d'urbanisation avant 2030 (p.190)",
+    "Pau : secteurs dans le Site Patrimonial Remarquable (SPR-AVAP, plan 5.1.1 des annexes) soumis au règlement du SPR ; dans le périmètre du PSMV, les documents du PSMV remplacent le PLUi et le SPR-AVAP. Vérifier la parcelle avant d'appliquer cette fiche",
+    "Risque inondation : PPRi (Arbus à Gelos, Idron à Uzos) ou annexe zones inondables hors PPRi (règlement p.239-273) s'imposent au règlement de zone",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.34, p.35). OAP thématique « Qualité des locaux à usage d'habitation » obligatoire pour les opérations d'habitat",
+    "Mixité sociale : secteurs de renforcement et servitude de taille de logements (pièce 4.2.4 du règlement graphique) pour tout nouveau projet immobilier",
+    "Espaces verts protégés (trame de ronds évidés), éléments de patrimoine L.151-19, EBC, implantations obligatoires et reculs graphiques : voir le plan de zonage",
+    "Servitudes : monuments historiques (SUP patrimoniales), aéroport Pau-Pyrénées (SUP T5, PEB zone C : maisons individuelles non groupées seulement, 8 logements/ha, p.23), captages AS1, canalisations gaz I3 : annexes du PLUi",
+    "Retrait-gonflement des argiles et séisme modéré signalés par l'API sur Pau (hors règlement)"
+  ]
+}

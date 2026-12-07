@@ -1,0 +1,199 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF. Lu : sommaire (p.1-8), dispositions générales (p.7-17), zone UI (p.83-93), lexique (p.244-256). Non lu : règlement graphique (6 planches : limites des secteurs, marges de recul portées au plan, EBC, éléments L.151-19, alignements commerciaux, aléa feu de forêt), PPRL, OAP, cahier des éléments protégés L.151-19 (p.165-243). Schémas des pages 14-15 et 252 en image, non lus.",
+  "document": {
+    "nom": "PLU de Mimizan, règlement écrit (pièce 4.1), modification simplifiée n°2",
+    "partition": "DU_40184",
+    "gpu_doc_id": "cffc557c86dc5fa9729e08dea43cd7c8",
+    "idurba": "40184_PLU_20260219",
+    "fichier": "40184_reglement_20260219.pdf",
+    "approbation": "2026-02-19",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 13/04/2026, en vigueur). La page de garde indique une révision approuvée le 15 décembre 2018 et un visa du 12 mars 2024 ; la date de la modification simplifiée n°2 n'y est pas lisible",
+    "communes": [
+      "Mimizan"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Mimizan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'accueil et de développement des activités économiques (industrielles, artisanales ou commerciales)",
+    "secteurs": {
+      "UIa": "site de la papeterie, activités industrielles uniquement"
+    },
+    "page": 83
+  },
+  "interdits": {
+    "texte": "Toutes destinations et usages non mentionnés au I-1-3 ; établissements SEVESO",
+    "pages": [
+      84
+    ]
+  },
+  "autorises_sous_conditions": {
+    "UI_hors_UIa": {
+      "texte": "Industrie ; bureau ; activités de services avec accueil de clientèle ; commerce de gros ; locaux techniques et industriels des administrations ; ICPE (hors SEVESO) liées à un usage industriel, artisanal ou de services ; dépôts de ferraille liés aux activités",
+      "page": 84
+    },
+    "UIa": {
+      "texte": "Industrie ; locaux techniques et industriels des administrations",
+      "page": 85
+    },
+    "logement_gardien": {
+      "texte": "Habitation seulement pour le gardiennage ou le fonctionnement, 100 m² de surface de plancher au plus, intégrée au volume du bâtiment sauf réglementation d'hygiène et de sécurité",
+      "pages": [
+        84,
+        86
+      ]
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions autorisées, avec justification des précautions (stabilité des terrains contigus, écoulement des eaux, site)",
+      "page": 84
+    },
+    "feu_de_foret": {
+      "texte": "En zone d'aléa fort ou d'interface (atlas départemental du risque incendie de forêt) : prescriptions spéciales possibles (R.111-2). Opérations d'ensemble : piste périphérique de 6 m reliée à la voie publique, accès au massif tous les 500 m, recul de 12 m des constructions par rapport à l'aléa fort. Hors opération : constructions nouvelles ou changements de destination ajoutant des enjeux à 12 m au moins de l'aléa fort ou de l'interface matérialisé au document graphique. Bâtiments industriels à 20 m au moins de tout peuplement résineux (30 m pour ICPE à risque d'incendie ou d'explosion)",
+      "pages": [
+        85,
+        86,
+        87
+      ]
+    }
+  },
+  "regle_par_parcelle": {
+    "texte": "Par dérogation à R.151-21, les règles s'appliquent à chaque parcelle issue d'un lotissement ou d'une division (permis valant division), et non à l'ensemble du projet",
+    "page": 87
+  },
+  "acces": {
+    "regle": "Accès d'au moins 3,50 m de large sur une voie ouverte à la circulation, ou servitude de passage d'au moins 3,50 m. Voies permettant l'accès permanent des secours et la collecte des déchets",
+    "division": "En cas de division ou de création de logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé (dispositions générales)",
+    "defense_incendie": "Engins de secours à moins de 60 m des constructions ; voie de 3 m utilisables, hauteur libre 3,50 m, pente inférieure à 15 % (dispositions générales)",
+    "pages": [
+      13,
+      14,
+      92
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de la superficie de l'unité foncière",
+    "page": 88
+  },
+  "hauteur": {
+    "max_m": 13,
+    "regle": "UI hors UIa : 13 m pour les constructions principales, à la partie la plus haute du bandeau lorsque celui-ci est plus haut que le faîtage",
+    "UIa": "aucune hauteur fixée pour UIa",
+    "exceptions": "hauteurs supérieures possibles pour superstructures et éléments techniques indispensables, et équipements publics",
+    "mesure": "Lexique : depuis le sol naturel ; hauteur maximale au point le plus élevé (acrotère pour les toits terrasses), hors souches de cheminées et ouvrages techniques ; égout et acrotère mesurés au nu de la façade ; terrain en pente : mesure en tout point par rapport au terrain naturel, au milieu de la façade si elle fait moins de 30 m",
+    "pages": [
+      88,
+      250,
+      253
+    ]
+  },
+  "recul_voie": {
+    "regle": "25 m de l'axe de la RD 44 hors agglomération ; 10 m de l'alignement des autres voies",
+    "min_m": 10,
+    "RD44_axe_m": 25,
+    "exceptions": "« peuvent être requises » : équipements publics ; continuité des façades voisines ; restauration ou réhabilitation d'existants",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 87
+  },
+  "limites_separatives": {
+    "regle": "Distance au moins égale à la moitié de la hauteur, 3 m minimum",
+    "min_m": 3,
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins entre deux bâtiments non contigus",
+    "page": 88
+  },
+  "aspect_general": {
+    "texte": "Constructions conçues pour s'insérer dans la structure existante et s'harmoniser avec l'environnement",
+    "page": 88
+  },
+  "toiture": {
+    "pente_pct": null,
+    "regle": "Aucune règle de toiture ; capteurs en toiture terrasse en retrait de 2 fois leur hauteur",
+    "pages": [
+      88,
+      89
+    ]
+  },
+  "facades": {
+    "couleurs": "seules les couleurs bois naturel, gris ou taupe sont admises",
+    "page": 88
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Non réglementé"
+  },
+  "annexes": {
+    "regle": null,
+    "texte": "Pas de règle propre"
+  },
+  "clotures": {
+    "types": "grillage à maille rigide de 2 m au plus sur soubassement maçonné de 0,20 m",
+    "hauteur_max_m": 2,
+    "mur_plein_max_m": 0.2,
+    "murs_pleins": "exceptionnellement autorisés pour raisons dûment justifiées",
+    "procedure": "Clôtures soumises à déclaration préalable (p.10)",
+    "pages": [
+      10,
+      88
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "texte": "Plantations existantes préservées ; arbres de haute tige maintenus ou remplacés par des essences locales de valeur équivalente. Au moins 1 arbre ou arbuste par tranche de 50 m² de terrain libre (feuillus et conifères mélangés)",
+    "stationnement": "aires de plus de 4 places : 1 arbre de moyenne tige pour 100 m²",
+    "pleine_terre_definition": "pleine terre : 3 m de profondeur sans autre chose que des réseaux, plantable, stationnement et accès exclus (p.17)",
+    "pages": [
+      17,
+      89
+    ]
+  },
+  "stationnement": {
+    "logement": "jusqu'à 60 m² : 1,3 place ; plus de 60 m² : 1,5 place",
+    "services_bureau": "1 place par tranche complète de 25 m²",
+    "entrepot": "1 place par tranche complète de 25 m²",
+    "artisanat_commerce": "moins de 50 m² : 1 place ; 50 à 100 m² : 2 places ; plus de 100 m² : 1 place pour 25 m²",
+    "locaux_techniques": "1 place pour 50 m²",
+    "industrie": "selon les besoins",
+    "dimensions": "place de 5 m x 2,50 m, dégagement 5 ou 6 m ; environ 25 m² par place",
+    "declencheurs": "construction neuve, travaux créant plus de 70 m² de surface de plancher, changement de destination, division de logements, reconstruction après démolition (sauf sinistre)",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif obligatoire",
+    "eaux_pluviales": "récupération et évacuation sur le terrain par tout système approprié",
+    "electricite_telecom": "lignes nouvelles sur façades ou enterrées",
+    "numerique": "fourreaux et chambres pour la fibre jusqu'au domaine public",
+    "dechets": "sans objet",
+    "pages": [
+      92,
+      93
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : pas de maison ni d'extension d'habitation, sauf logement de gardien de 100 m² intégré au bâtiment (p.84, 86)",
+    "Incohérence : le caractère de la zone parle d'activités artisanales et commerciales et la grille de stationnement cite artisanat, commerce de détail et entrepôt, mais ces destinations ne figurent pas dans la liste des constructions autorisées (p.83-84, 91)",
+    "Secteur UIa (papeterie) : industrie seulement, aucune hauteur fixée (p.85, 88)",
+    "Recul de 25 m de l'axe de la RD 44 hors agglomération (p.87)",
+    "Distances feu de forêt : bâtiments industriels à 20 m de tout peuplement résineux, 30 m pour ICPE à risque (p.85)",
+    "Risque feu de forêt : recul de 12 m de l'aléa fort ou de l'interface reporté au document graphique pour toute construction nouvelle ajoutant des enjeux (chapitre I-1-3)",
+    "Exceptions d'implantation « peuvent être requises » : faculté du service instructeur, pas un droit",
+    "Zone tampon UNESCO du clocher-porche, zonage archéologique (arrêté du 24 avril 2014), classement sonore des voies (arrêté du 24 mai 2005) : annexes du PLU, à vérifier selon la parcelle (p.11-12)",
+    "Commune littorale (loi Littoral) et PPRL approuvé le 01/12/2017 : vérifier la carte du PPRL (p.12)",
+    "Droit de préemption urbain sur toutes les zones U et AU (p.12)"
+  ]
+}

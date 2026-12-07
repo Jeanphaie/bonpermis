@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UB lue en entier (p.19-23). Dans le secteur UBo, implantations et hauteurs renvoient au document graphique « zone d'implantation du POA », non lu.",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Port de pêche et de plaisance et partie des plages qui le bordent (domaine public maritime). Secteur UBo : Pôle Océanographique Aquitain sur le Petit Port de Plaisance",
+    "page": 19
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas admis à l'article UB 2",
+    "page": 19
+  },
+  "autorises_sous_conditions": {
+    "admis": {
+      "texte": "Services publics et intérêt collectif ; parcs de stationnement liés à ces équipements ou à la fonction portuaire ; constructions nécessaires à la fonction portuaire ; activités liées à l'eau (pêche, cultures marines, transports maritimes, construction et réparation navales) ; loisirs nautiques, sportifs, de plage, culturels et touristiques, animation du port ; commerces, artisanat et services en rapport avec le port, la pêche ou la plaisance",
+      "page": 19
+    },
+    "secteur_UBo": {
+      "texte": "Toutes constructions et installations, ICPE comprises, nécessaires au Pôle Océanographique Aquitain",
+      "page": 19
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés à l'incendie, à la protection civile et à l'usage ; moindre gêne pour la circulation",
+    "page": 20
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Sans prescriptions particulières",
+    "page": 22
+  },
+  "hauteur": {
+    "max_m": 8.5,
+    "regle": "Hors UBo : 8,50 m au faîtage. Équipements portuaires et services publics : jusqu'à 15 m, mais 2,60 m sur les limites séparatives",
+    "secteur_UBo": "mesurée depuis la cote 4,60 m NGF à l'angle boulevard de la Plage / rue des Marins : volume principal 16,50 m (15,50 m en façade sur le boulevard de la Plage), attique jusqu'à 19,50 m au faîtage, partie nord sur 30 m de profondeur jusqu'à 25 m (belvédère)",
+    "mesure": "sol naturel avant travaux (annexe p.124-125), sauf UBo",
+    "pages": [
+      22,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "regle": "Hors UBo : constructions à la limite des voies publiques (zone entièrement emprise publique)",
+    "secteur_UBo": "bande de 0 à 5 m de l'alignement du boulevard de la Plage (jusqu'à 9 m au droit des accès) ; 0 à 7 m de la rue des Marins et de l'emprise portuaire ; 20 m au moins du passage public Sud-Est ; au-dessus de 16,50 m, dernier niveau en retrait d'au moins 2,50 m",
+    "page": 21
+  },
+  "limites_separatives": {
+    "regle": "Hors UBo : limites entendues comme celles entre la zone portuaire et les zones urbaines voisines ; retrait de 2 m au moins",
+    "min_m": 2,
+    "exceptions": "services publics et installations techniques du port : implantation différente « pourra être admise », jusqu'en limite si 2,60 m de haut au plus sur la limite, sinon 2 m de retrait",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "secteur_UBo": "non réglementé (parcelle bordée uniquement de voies et emprises publiques)",
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Implantation libre",
+    "page": 22
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter la charte architecturale et le schéma directeur de coloration et l'Architecte Conseil. Constructions d'aspect précaire interdites ; couleurs vives prohibées pour la mise en lumière",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "toiture": {
+    "pente_deg": null,
+    "interdits": "fibrociment, tôle ondulée, équipements techniques apparents en toiture",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "facades": {
+    "texte": "Matériaux et couleurs sans atteinte au caractère des lieux ; pas d'autre règle chiffrée",
+    "page": 23
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Non réglementé",
+    "page": 23
+  },
+  "annexes": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 23
+  },
+  "clotures": {
+    "regle": null,
+    "texte": "Pas d'article clôture dans la zone UB",
+    "page": 23
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Sans objet",
+    "page": 23
+  },
+  "stationnement": {
+    "regle": null,
+    "texte": "Sans prescriptions particulières",
+    "page": 23
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "ordures": "local à conteneurs pour les activités neuves",
+    "pages": [
+      20
+    ]
+  },
+  "vigilance": [
+    "Domaine public maritime : aucune maison ni extension d'habitation possible en UB (p.19)",
+    "Secteur UBo : implantations et hauteurs à lire avec le document graphique « zone d'implantation du POA », non lu (p.21-22)",
+    "Commune littorale, risque de submersion marine (annexe 6 du PLU citée p.125)",
+    "Exceptions en limites séparatives : « pourra être admise », faculté du service instructeur (p.21)"
+  ]
+}

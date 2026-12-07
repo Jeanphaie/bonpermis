@@ -1,0 +1,267 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone UC : p.41-54.",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Parties urbanisées peu denses et moins équipées, habitat en maisons généralement en ordre discontinu, services et activités complémentaires. Secteur UCr (riverain de l'autoroute, habitation nouvelle et extension interdites). Secteur UCa (projet Aldaketa : accès sur chacune des voies et dispositions de stationnement particulières annoncés)",
+    "pages": [
+      10,
+      41
+    ]
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, installations classées autres que celles de l'article 2, entrepôts, affouillements et exhaussements non liés à une construction autorisée, décharges et dépôts de véhicules, camping et parcs résidentiels de loisirs, stationnement de caravanes (sauf habitat permanent de l'utilisateur), habitations légères et résidences mobiles de loisirs, pylônes hertziens",
+    "UCr": "constructions nouvelles et extensions à destination d'habitation interdites",
+    "secteurs_i": "interdictions du PPRI",
+    "page": 41
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "installations classées, installations et travaux divers, ouvrages soumis à déclaration, si compatibles avec le voisinage et intégrés au paysage",
+      "page": 41
+    },
+    "demolitions": {
+      "texte": "si nécessaires à la sécurité publique ou sans atteinte à la cohérence architecturale",
+      "page": 41
+    },
+    "elements_L151_19": {
+      "texte": "immeubles repérés (cercle croisé orange) : modifications et extensions dans le respect de l'architecture, démolition soumise à permis. Espaces libres protégés (trame étoilée verte) : seulement abris de jardin et garages de 3,50 m de haut et 25 m² d'emprise cumulée au plus, ouvrages publics, aires de sport et loisirs, piscines non couvertes, stationnement",
+      "page": 42
+    },
+    "mixite_sociale": {
+      "texte": "dès 3 logements sur une unité foncière : 1 logement social pour 3, 2 pour 4 ou 5, 50 % de 6 à 9, 60 % à partir de 10 (dont 70 % en PLAI/PLUS, le reste pour moitié en accession sociale ou BRS) ; typologie conforme au PLH ; non applicable aux opérations 100 % sociales et aux zones d'aménagement publiques",
+      "pages": [
+        42
+      ]
+    },
+    "cours_eau": {
+      "texte": "prescriptions de mise hors d'eau en bordure des cours d'eau, clôtures laissant passer les engins d'entretien, bande inconstructible de 5 m depuis le haut de talus",
+      "page": 42
+    },
+    "existant_non_conforme": {
+      "texte": "seuls les travaux améliorant la conformité ou sans effet sur elle",
+      "page": 42
+    },
+    "pylones": {
+      "texte": "pylônes hertziens admis sur site peu sensible avec dispositions limitant l'impact paysager",
+      "page": 42
+    },
+    "canalisations": {
+      "texte": "zone de danger des canalisations de matières dangereuses : consultation obligatoire du gestionnaire ; ERP de 1re à 3e catégorie et IGH interdits en zone des premiers effets létaux, ERP de plus de 100 personnes en zone des effets létaux significatifs",
+      "page": 43
+    }
+  },
+  "acces": {
+    "regle": "terrain enclavé inconstructible sans passage aménagé ; voies adaptées et accessibles aux secours ; impasses admises si parti d'aménagement cohérent, avec retournement ; cheminements piétons et cycles directs vers le bourg à privilégier",
+    "largeur_voies": "3 m en sens unique, 5 m en double sens pour 3 logements et plus ou parking de plus de 5 places hors habitat",
+    "division": "terrains issus d'une division : utilisation obligatoire de l'accès de l'unité foncière existante",
+    "page": 43
+  },
+  "emprise": {
+    "max_pct": 25,
+    "UCa_max_pct": 30,
+    "regle": "25 % de la superficie du terrain ; 30 % en UCa",
+    "definition_lexique": "lexique : projection verticale de la surface bâtie, hors débords de toiture de 1,50 m au plus, hors terrasse sur parking enterré ne dépassant pas 0,60 m au-dessus du terrain naturel, hors piscine extérieure (p.5)",
+    "pages": [
+      46,
+      5
+    ]
+  },
+  "hauteur": {
+    "egout_m": 7,
+    "faitage_m": 9,
+    "mesure": "à partir du sol naturel, conformément au schéma joint au règlement (non trouvé), hors rampe d'accès au parking souterrain. lexique : différence de niveau entre tout point de la construction et sa projection sur le sol naturel de référence ou le sol fini s'il est plus bas, ouvrages techniques et cheminées exclus (p.6)",
+    "exceptions": "non applicable aux bâtiments publics ou d'intérêt collectif ; en aménagement, extension, restauration ou reconstruction à l'identique, hauteur supérieure possible dans la limite de l'existant",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      46,
+      6
+    ]
+  },
+  "recul_voie": {
+    "regle": "recul de 5 m minimum de l'alignement existant ou à créer, débords de toit exclus",
+    "min_m": 5,
+    "exceptions": "implantations autres possibles : opération d'ensemble avec plan de composition, continuité d'alignements de façades, restauration ou extension dans le respect des alignements existants, projet couvrant un îlot",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "piscines": "pas de règle de recul propre aux piscines (seule la zone UA en fixe une)",
+    "page": 45
+  },
+  "limites_separatives": {
+    "regle": "sur limite ou à 3 m au moins",
+    "min_m": 3,
+    "prospect": "D au moins égale à h moins 3 m (h ≤ D+3)",
+    "pignons": "dépassement de 1 m au plus de la hauteur de prospect admis pour les pignons en limite",
+    "saillies": "débords de toit, contreforts, murets admis dans la bande de recul, balcons exclus",
+    "piscines": "piscines non couvertes à 2 m au moins",
+    "division": "nouvelles limites latérales parallèles à une limite latérale existante, sans nouvelle limite de fond",
+    "definition_lexique": "lexique : limites latérales (aboutissant à une voie ou emprise publique) et limites de fond de terrain (p.6)",
+    "pages": [
+      45,
+      6
+    ]
+  },
+  "entre_constructions": {
+    "regle": "baies des pièces principales non masquées sous un angle de plus de 45° ; distance entre constructions non contiguës au moins égale à la demi-hauteur de la plus haute, 2 m minimum ; saillies, balcons et piscines non couvertes admis dans ce recul",
+    "min_m": 2,
+    "pages": [
+      46
+    ]
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles si atteinte au caractère des lieux, aux sites, aux paysages ou aux perspectives monumentales. Respect de l'identité architecturale et paysagère, de la topographie, simplicité de volume, unité d'aspect et de matériaux. Interventions sur l'existant : préserver ou retrouver les caractéristiques d'origine ; extensions harmonisées avec l'existant (ouvertures, pente et forme du toit, matériaux). Éléments repérés au titre du L.151-19 : préservation et mise en valeur, y compris pour les projets à proximité immédiate",
+    "energies": "techniques et matériaux du développement durable autorisés ; dispositifs solaires intégrés à la construction",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "toiture": {
+    "forme": "toitures à 2 pans à privilégier",
+    "pente": "voisine de 35 % ; autre disposition « admise » sous réserve d'insertion au paysage bâti proche ou pour raisons architecturales",
+    "pente_pct": 35,
+    "debords": "au moins 50 cm, sauf parties implantées sur limite séparative",
+    "faitage": "orientation parallèle ou perpendiculaire à la voie pouvant être imposée dans un ensemble bâti homogène",
+    "couverture": "tuiles en terre cuite type canal ou paysage ou assimilées, à dominante rouge",
+    "toiture_terrasse": "autorisée uniquement si elle ne dépasse pas 25 % de l'emprise de la construction, et soit accessible avec garde-corps, soit végétalisée et inaccessible ; interdite dans les autres cas",
+    "toiture_terrasse_max_pct_emprise": 25,
+    "terrasses_tropeziennes": "interdites",
+    "ouvertures_de_toit": "lucarnes, châssis et verrières seuls admis, composés avec la façade et axés sur les ouvertures ; lucarnes espacées d'au moins 1 m, plus hautes que larges, couvertes de tuiles ; châssis plus hauts que larges, encastrés, en nombre réduit ; verrières 30 % du pan au plus",
+    "solaire": "inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme (monocristallin conseillé), une seule zone rectangulaire par pan (deuxième zone admise si obstacle, à 1,50 m au moins), pas sur lucarnes ni chiens-assis ; sur toit plat : châssis surélevés seulement si masqués par un acrotère, sinon parallèles et 10 cm de saillie au plus",
+    "pages": [
+      48,
+      48
+    ]
+  },
+  "facades": {
+    "materiaux": "maçonnerie enduite, enduit plat de couleur blanche ; pierres locales possibles pour encadrements, chaînages, bandeaux, corniches, soubassements",
+    "bois": "admis pour surélévations et agrandissements seulement pour raisons techniques, et obligatoirement recouvert d'un enduit blanc",
+    "interdits": "placages rapportés (carreaux vernissés ou de grès, pierres étrangères à la région), imitations de matériaux, matériaux plastiques",
+    "toutes_faces": "toutes les façades traitées avec le même soin que la façade principale",
+    "equipements": "paraboles, climatiseurs, extracteurs en façade ou toiture seulement s'ils ne sont pas visibles du domaine public",
+    "locaux_activites": "devantures et ouvertures commerciales respectant formes et proportions du bâtiment",
+    "pages": [
+      47
+    ]
+  },
+  "ouvertures": {
+    "regle": "ouvertures verticales (plus hautes que larges) à privilégier ; baies vitrées autorisées au rez-de-chaussée et en quantité limitée ; appuis non saillants",
+    "boiseries": "volets, portes d'entrée, de service et de garage, colombages peints en rouge (RAL 3003 / 3011), vert (RAL 6009 / 6012) ou bleu (RAL 5011 / 5013), nuancier de Bidart",
+    "garde_corps": "barreaudage traditionnel en bois, de la couleur de la charpente ; occultation seulement par végétaux intérieurs ou claustra ajouré de même hauteur",
+    "menuiseries": "bois ou métal à privilégier, PVC admis en quantité limitée ; blanc, blanc cassé, gris-bleu, gris anthracite (sauf RAL 7016) possibles sous réserve d'insertion",
+    "volets": "volets roulants admis seulement au rez-de-chaussée pour les baies vitrées ; autres fenêtres avec volets bois (sauf lucarnes et petites ouvertures de pièces secondaires)",
+    "pages": [
+      47,
+      48,
+      48,
+      49
+    ]
+  },
+  "annexes": {
+    "abris_moins_10m2": "bois admis mais peint en blanc ; portes, volets, colombages rouge, vert ou bleu du nuancier",
+    "soutenements": "maçonnerie enduite blanche, bois ou gabions",
+    "definition": "lexique : construction secondaire, de dimensions réduites et inférieures à la construction principale, accolée ou non, à faible distance, sans accès direct depuis la construction principale ; l'abri de jardin est une annexe sans habitation ni activité (p.4)",
+    "pages": [
+      49,
+      4
+    ],
+    "regle_specifique": "pas de règle d'implantation propre aux annexes : règles générales des articles 6 à 8"
+  },
+  "piscines": {
+    "aspect": "intégrées à la topographie, piscines hors sol interdites, plage et bassin de couleur neutre (pierre, sable, bois), bleu interdit",
+    "limites": "piscines non couvertes à 2 m au moins des limites séparatives",
+    "emprise": "surface de piscine extérieure exclue de l'emprise au sol (lexique)",
+    "pages": [
+      49,
+      45,
+      5
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.8,
+    "mur_bahut_max_m": 1.2,
+    "mur_bahut_seul_max_m": 1.4,
+    "sur_limite_max_m": 2,
+    "portail_max_m": 1.6,
+    "types": "sur voie : clôture simple, soubassement plein enduit blanc de 1,20 m au plus, total 1,80 m au plus mesuré depuis le sol de la voie ; complément en grillage ou lisses non jointives (autant de plein que de vide) en bois, aluminium ou PVC, rouge, vert, bleu (RAL du nuancier) ou blanc ; mur bahut seul 1,40 m au plus ; doublement par haie possible",
+    "interdits": "tout dispositif occultant ajouté (bois, brande, canisse, plastique)",
+    "portails": "portails et portillons 1,60 m au plus, bois, aluminium ou PVC, couleur des boiseries ou blanc",
+    "limites_separatives": "2 m au plus mesurés depuis le sol sur la limite",
+    "depassement": "hauteurs supérieures « admises » pour raisons techniques ou protection phonique en secteur de nuisance sonore, avec mesures d'intégration",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "declaration_prealable": "clôtures soumises à déclaration préalable (délibération du 23 octobre 2007)",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 35,
+    "arbres": "1 arbre d'essence locale pour 4 places de stationnement ; conservation ou replantation des arbres abattus imposée ; à défaut, 1 arbre de haute tige par tranche de 100 m² d'espace libre",
+    "plantations": "essences locales, espèces non locales interdites, invasives proscrites (herbe de la pampa, baccharis, buddleia, jussie, renouée du Japon, robinier) ; haies libres d'essences variées",
+    "alignements": "alignements d'arbres et haies du règlement graphique à maintenir, interruptions possibles pour accès",
+    "pages": [
+      52,
+      53,
+      54
+    ],
+    "pleine_terre": "35 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté. Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus (page 53)"
+  },
+  "stationnement": {
+    "logement": "1 place pour 50 m² de surface de plancher, sans descendre sous 2 places par logement ; collectifs : 1 place visiteur par tranche de 3 logements",
+    "arrondi": "calcul par tranche entière entamée, arrondi à l'entier supérieur",
+    "autres": "hébergement 1 place pour 2 chambres ; services avec clientèle et bureaux 1 place pour 30 m² ; commerce 1 place pour 20 m² de surface de vente ; industrie et entrepôt 1 place pour 100 m² ; hôtels 1 place par chambre ; restauration 1 place pour 10 m² de salle ; salles de spectacle 1 place pour 10 spectateurs ; autres selon besoins",
+    "dimensions": "perpendiculaire 5 x 2,50 m, dégagement 6 m ; épi 4 x 2,50 m, dégagement 6 m ; longitudinale 5 x 2,30 m",
+    "collectif": "habitat collectif : places en rez-de-chaussée dans le bâtiment, en sous-sol, ou en surface pour 50 % au plus des besoins dont la moitié perméable et engazonnée",
+    "velos": "collectifs uniquement : 1 place par logement de 50 m² au plus, 2 au-delà, surface vélo au moins 3 % de la surface de plancher ; place de 1,5 m², local de 3 m² au moins, borne de recharge en collectif",
+    "pages": [
+      50,
+      51,
+      52
+    ]
+  },
+  "reseaux": {
+    "eau": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau public obligatoire",
+    "eaux_pluviales": "Eaux pluviales : rétention de la pluie de 88 mm avec débit de fuite de 3 l/s/ha (0,05 l/s sous 160 m² imperméabilisés) dès 40 m² d'imperméabilisation supplémentaire ; volume = surface imperméabilisée x 0,088 ; amélioration pouvant être exigée au-delà de 1 500 m² d'unité foncière ; seuils d'entrée à 20 cm au moins au-dessus de la voirie et 30 cm au-dessus de la crue centennale ; recul de 6 m du pied de berge des cours d'eau et de 3 m des ouvrages enterrés d'eaux pluviales ; infiltration possible après essais ; secteurs « au cas par cas » du zonage pluvial avec assouplissement possible",
+    "electricite_telecom": "réseaux obligatoirement enterrés",
+    "dechets": "point de regroupement des conteneurs sur la parcelle près de l'espace public",
+    "pages": [
+      43,
+      44,
+      45
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation possibles en UC et UCa ; interdites en UCr (habitation nouvelle et extension)",
+    "Commune littorale (loi Littoral) : vérifier au plan de zonage la situation en espace proche du rivage ou en bande des 100 m, non traitée dans le texte de la zone",
+    "Secteurs indicés « i » : Plan de prévention des risques d'inondation annexé au PLU applicable (interdictions et prescriptions), à vérifier au plan de zonage",
+    "Cours d'eau : bande inconstructible de 5 m depuis le haut de talus de berge (article 2) et recul de 6 m du pied de berge (article 4, eaux pluviales) : deux règles et deux points de mesure différents, retenir la plus contraignante. Recul de 3 m de part et d'autre des ouvrages enterrés d'eaux pluviales",
+    "Mixité sociale dès 3 logements créés ou portés sur une unité foncière : 1 logement social pour 3, 2 pour 4 ou 5, 50 % de 6 à 9, 60 % à partir de 10 (organisme HLM)",
+    "Divisions : les nouvelles limites doivent être latérales et parallèles à une limite latérale existante, sans créer de limite de fond ; les terrains issus d'une division doivent utiliser l'accès de l'unité foncière existante. Contrainte forte pour les détachements de lots en drapeau",
+    "Hauteur mesurée « conformément au schéma joint au présent règlement » : schéma non trouvé dans les pages lues",
+    "Éléments de patrimoine (cercle croisé orange), espaces libres protégés (trame étoilée verte) et alignements d'arbres au règlement graphique : dans les espaces libres protégés, seulement abris de jardin et garages de 3,50 m de haut et 25 m² d'emprise cumulée au plus, piscines non couvertes, aires de sport et de stationnement",
+    "Secteurs de nuisance sonore : isolement acoustique imposé (arrêté du 28/10/1994)",
+    "Recul sur voie et exceptions : « des implantations autres sont possibles », faculté du service instructeur, pas un droit",
+    "UCa : le chapeau annonce un accès sur chacune des voies et un stationnement particulier, mais aucun article de la zone ne le traduit ; voir l'OAP ou la déclaration de projet Aldaketa",
+    "Pylônes hertziens interdits à l'article UC 1 et admis sous conditions à l'article UC 2 : incohérence",
+    "Canalisations de transport de matières dangereuses : zones de danger à vérifier aux servitudes",
+    "Pleine terre de 35 % cumulée avec 25 % d'emprise : vérifier le bilan des surfaces (accès, terrasses, piscine ne sont pas de la pleine terre)"
+  ]
+}

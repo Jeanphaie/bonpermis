@@ -1,0 +1,74 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.256-257), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Chapitre d'une page : zone fermée.",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Réserves foncières inconstructibles à la date d'approbation ; ouverture à l'urbanisation subordonnée à une révision du PLU",
+    "pages": [
+      9
+    ]
+  },
+  "interdits": {
+    "texte": "Tout usage, affectation des sols, constructions et activités, sauf ouvrages techniques d'intérêt collectif ou nécessaires aux services publics",
+    "page": 256
+  },
+  "autorises_sous_conditions": {
+    "services_publics": {
+      "texte": "Constructions et installations nécessaires aux services publics ou d'intérêt collectif, et leur maintenance ; atterrage des réseaux électriques (L.121-17, L.121-25)",
+      "page": 256
+    }
+  },
+  "acces": null,
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé (zone inconstructible)",
+    "page": 256
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Non réglementé",
+    "page": 256
+  },
+  "recul_voie": null,
+  "limites_separatives": null,
+  "entre_constructions": null,
+  "aspect_general": null,
+  "toiture": null,
+  "facades": null,
+  "ouvertures": null,
+  "annexes": null,
+  "clotures": null,
+  "espaces_libres": null,
+  "stationnement": null,
+  "reseaux": null,
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Zone inconstructible : ouverture par révision du PLU uniquement (p.9, 256)",
+    "Maison individuelle et extension : non"
+  ]
+}

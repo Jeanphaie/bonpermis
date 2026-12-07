@@ -1,0 +1,280 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (le pied de page imprimé est décalé de 1 à partir de la p.243 environ). Lu : sommaire (p.1-8), dispositions générales (p.7-17), zone UA (p.21-34), lexique (p.244-256). Non lu : règlement graphique (6 planches : limites des secteurs et sous-secteurs, alignements commerciaux, EBC, éléments L.151-19, aléa feu de forêt), PPRL, OAP, cahier des éléments protégés L.151-19 (p.165-243), annexe servitude de mixité sociale (p.161). Les hauteurs de la zone UA sont fixées en cotes NGF (altitude), pas en mètres au-dessus du sol : il faut un relevé altimétrique du terrain pour connaître la hauteur réelle disponible. Pages 14-15 (dispositifs de retournement) et croquis de hauteur du lexique (p.252) : schémas en image, non lus.",
+  "document": {
+    "nom": "PLU de Mimizan, règlement écrit (pièce 4.1), modification simplifiée n°2",
+    "partition": "DU_40184",
+    "gpu_doc_id": "cffc557c86dc5fa9729e08dea43cd7c8",
+    "idurba": "40184_PLU_20260219",
+    "fichier": "40184_reglement_20260219.pdf",
+    "approbation": "2026-02-19",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 13/04/2026, en vigueur). La page de garde indique une révision approuvée le 15 décembre 2018 et un visa du 12 mars 2024 ; la date de la modification simplifiée n°2 n'y est pas lisible",
+    "communes": [
+      "Mimizan"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Mimizan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone dense de la plage Nord de la ville balnéaire (corniche et front d'océan), destinée à l'habitat, aux services et activités complémentaires. Partie de la zone impactée par les risques littoraux et d'inondation",
+    "secteurs": {
+      "UAa": "crête de dune, ordre continu, cote 21 m NGF",
+      "UAa-Re": "front de mer exposé au recul du trait de côte ou choc de vague",
+      "UAb": "hauteur intermédiaire, ordre continu ou semi-continu, cote 18,5 m NGF",
+      "UAb-Re": "front de mer exposé au recul du trait de côte ou choc de vague",
+      "UAc": "partie basse du centre-ville, ordre continu, semi-continu ou discontinu, cote 16 m NGF",
+      "UAc-Re": "front de mer exposé au recul du trait de côte ou choc de vague",
+      "UAc-Rs1": "exposé aux chocs mécaniques des vagues et à l'instabilité des berges",
+      "UAd": "secteur central, « triangle » commercial, ordre continu, cote 16 m NGF"
+    },
+    "page": 21
+  },
+  "interdits": {
+    "texte": "Toutes les destinations, sous-destinations, usages et affectations non mentionnés au I-1-3 sont interdits (donc notamment commerce de gros, industrie, entrepôt, exploitation agricole et forestière)",
+    "page": 22
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Constructions liées à : habitation ; commerce et activités de service hors commerce de gros ; équipements d'intérêt collectif et services publics ; bureau ; centre de congrès et d'exposition",
+      "page": 22
+    },
+    "icpe": {
+      "texte": "ICPE liées aux destinations autorisées et sans atteinte à la salubrité, la sécurité, ni gêne excédant les inconvénients normaux du voisinage",
+      "page": 22
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique d'un bâtiment sinistré régulièrement édifié",
+      "page": 22
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions autorisées, avec justification des précautions (stabilité des terrains contigus, écoulement des eaux, site)",
+      "page": 22
+    },
+    "feu_de_foret": {
+      "texte": "En zone d'aléa fort ou d'interface (atlas départemental du risque incendie de forêt) : prescriptions spéciales possibles (R.111-2). Opérations d'ensemble : piste périphérique de 6 m reliée à la voie publique, accès au massif tous les 500 m, recul de 12 m des constructions par rapport à l'aléa fort. Hors opération : constructions nouvelles ou changements de destination ajoutant des enjeux à 12 m au moins de l'aléa fort ou de l'interface matérialisé au document graphique. Bâtiments industriels à 20 m au moins de tout peuplement résineux (30 m pour ICPE à risque d'incendie ou d'explosion)",
+      "pages": [
+        22,
+        23
+      ]
+    },
+    "risques_littoraux": {
+      "texte": "Sous-secteurs concernés par le PPRL approuvé le 01/12/2017 : prescriptions du règlement du PPRL annexé au PLU",
+      "page": 23
+    },
+    "alignements_commerciaux": {
+      "texte": "Rez-de-chaussée le long des axes identifiés au plan de zonage (L.151-16) obligatoirement affectés à l'activité commerciale, sauf locaux d'accès, stockage cycles et déchets, garages existants, équipements publics",
+      "page": 24
+    },
+    "mixite_sociale": {
+      "texte": "Hors secteurs affectés par les risques littoraux et d'inondation : 10 à 19 logements, au moins 20 % de locatifs conventionnés et accession aidée ; plus de 20 logements, au moins 25 %",
+      "page": 24
+    }
+  },
+  "regle_par_parcelle": {
+    "texte": "Par dérogation à R.151-21, les règles s'appliquent à chaque parcelle issue d'un lotissement ou d'une division (permis valant division), et non à l'ensemble du projet",
+    "page": 24
+  },
+  "acces": {
+    "regle": "Accès d'au moins 3,50 m de large sur une voie ouverte à la circulation, ou servitude de passage d'au moins 3,50 m. Portail en recul de 5 m depuis la limite du domaine public. Porches : hauteur libre d'au moins 3,50 m",
+    "bandes_acces": "3 lots ou logements au plus par bande d'accès ou servitude, bande de roulement de 3,50 m. Cul-de-sac de plus de 60 m : demi-tour sur la parcelle (1 lot) ou dispositif de retournement de l'article 13 des dispositions générales (3 lots)",
+    "voies_nouvelles": "3 à 7 lots : bande de roulement de 5 m ; à partir de 8 lots : 5 m plus 1,50 m de circulation douce ; impasse de plus de 60 m avec demi-tour",
+    "division": "En cas de division ou de création de logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé (dispositions générales)",
+    "defense_incendie": "Engins de secours à moins de 60 m des constructions ; voie de 3 m utilisables, hauteur libre 3,50 m, pente inférieure à 15 % ; cul-de-sac de plus de 60 m : largeur 5 m et demi-tour",
+    "pages": [
+      13,
+      14,
+      33
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de la superficie de l'unité foncière dans les secteurs UAa, UAb, UAc et UAd",
+    "definition_lexique": "Addition de tous les éléments bâtis et des ouvrages soumis à autorisation (terrasses et émergences de parkings de plus de 0,60 m, piscines), hors saillies et débords. Bassin, parois et margelles des piscines comptent dans l'emprise",
+    "pages": [
+      26,
+      250,
+      255
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Hauteurs exprimées en cotes NGF (altitude), pas en mètres au-dessus du sol",
+    "UAa": "21 m NGF à l'égout du toit ; 22 m NGF à l'acrotère des toitures terrasses ; faîtage des toits en pente jusqu'à 2,50 m au-dessus de l'égout",
+    "UAb": "18,5 m NGF à l'égout ; 19,5 m NGF à l'acrotère ; faîtage +2,50 m",
+    "UAc_UAd": "16 m NGF à l'égout ; 17 m NGF à l'acrotère ; faîtage +2,50 m",
+    "annexes_en_limite": "en UAa, UAb, UAc, annexes sur limite au-delà de 13 m de profondeur ou en fond de parcelle : 3,50 m au faîtage, 3,00 m à l'égout ou 4,00 m à l'acrotère sur ces limites",
+    "mesure": "Lexique : depuis le sol naturel ; terrain en pente : mesure en tout point par rapport au terrain naturel, au milieu de la façade si elle fait moins de 30 m. Souches de cheminées et ouvrages techniques exclus",
+    "pages": [
+      21,
+      26,
+      250,
+      253
+    ]
+  },
+  "recul_voie": {
+    "regle": "Implantation à l'alignement actuel ou projeté des voies et emprises publiques et des voies privées ouvertes à la circulation",
+    "min_m": 0,
+    "voies_remontant_vers_l_ocean": "rues Assolant, Lefèvre et Lotti, rue de la Douane, avenue Maurice Martin, liaison piétonne vers la place de la Corniche : étages au-dessus de 18,5 m NGF (tolérance plus ou moins 0,70 m) en retrait de 3 m de l'alignement",
+    "extremite_ouest_rue_Assolant": "retrait de 1,50 m de l'alignement de cette voie et recul de 5,60 m de l'alignement de l'avenue de la Côte d'Argent",
+    "exceptions": "Implantations autres « peuvent être requises » : débords de toit sur domaine public de 0,40 m au plus si l'égout est à 3 m ou moins ; continuité des façades voisines ; piscines à 1 m au moins de l'alignement ; annexes (garages compris) à 5 m au moins de l'alignement ; équipements publics sans distance",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UAa : ordre continu. UAb, UAc, UAd : ordre continu ou semi-continu",
+    "bande_13m": "En UAa, UAb et UAc, constructions sur une profondeur de 13 m au plus depuis l'alignement ou le retrait autorisé. Au-delà de 13 m, ou si la construction ne jouxte pas la limite : 3 m minimum",
+    "min_m": 3,
+    "exceptions": "« peuvent être requises » : prolongement d'une construction existante (marge réduite jusqu'à l'alignement de la façade existante) ; au-delà de 13 m, implantation en limite si respect de la hauteur limitée des annexes (3,50 m faîtage) ; équipements publics",
+    "piscines": "1 m au moins des limites latérales, 3 m au moins des limites de fond (mesuré depuis la margelle)",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "a_verifier": "UAd : la règle des 13 m ne vise pas UAd ; aucune profondeur maximale ni distance n'est écrite pour ce secteur en dehors de l'ordre continu ou semi-continu",
+    "pages": [
+      25,
+      255
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Sans objet (non réglementé)",
+    "page": 26
+  },
+  "aspect_general": {
+    "texte": "Constructions, restaurations, agrandissements conçus pour s'insérer dans la structure existante et s'harmoniser avec l'environnement. Simplicité des formes et unité des matériaux. Extensions respectant la conception et la volumétrie d'origine (faîtage, pentes, alignement, matériaux)",
+    "patrimoine": "Constructions identifiées L.151-19 : prescriptions du cahier de préconisations architecturales (p.165 et suivantes)",
+    "terrain": "Constructions adaptées au terrain naturel ; modelages importants interdits ; tolérance de plus ou moins 0,60 m",
+    "facade_aveugle": "Pas de façade aveugle côté espace public",
+    "equipements_publics": "Les règles d'aspect (II-2-1 et II-2-2) ne s'appliquent pas aux équipements d'intérêt collectif et services publics",
+    "pages": [
+      26,
+      27,
+      28
+    ]
+  },
+  "toiture": {
+    "types": "Toitures en tuiles ou toitures terrasses (autorisées)",
+    "pente_pct": "35 % à 45 % pour les toitures en tuiles",
+    "tuiles": "Toitures neuves : tuiles à emboîtement d'aspect tuile canal, couleur uniforme rouge ou rouge vieilli, panachage interdit",
+    "volume": "La toiture contient le volume habitable : chiens assis et petits volumes habitables en toiture interdits",
+    "chassis": "Châssis vitrés de toit admis seulement s'ils résultent d'une conception d'ensemble justifiée",
+    "debords": "0,50 m au plus (0,40 m sur domaine public si égout à 3 m ou moins)",
+    "solaire": "Capteurs en toiture terrasse en retrait de la façade de 2 fois leur hauteur",
+    "vegetalisation": "Toits végétalisés à intégrer ; toiture des extensions traitée comme la construction principale",
+    "pages": [
+      26,
+      27,
+      28
+    ]
+  },
+  "facades": {
+    "enduits": "Finition talochée, lissée fin ou grattée ; enduits rustiques interdits. Bâti ancien : chaux naturelle. Couleur blanche, teinte claire, ocre jaune, ocre ou beige",
+    "bardage": "Bardage bois de teinte naturelle ou claire autorisé",
+    "menuiseries": "Couleur des menuiseries et boiseries respectant l'environnement proche",
+    "energie": "Niveau « bâtiment basse consommation » (BBC) recherché pour les constructions nouvelles",
+    "pages": [
+      27,
+      28
+    ]
+  },
+  "ouvertures": {
+    "regle": "Châssis de toit à justifier par une conception d'ensemble ; pas de façade aveugle côté espace public. Aucune autre règle sur les ouvertures",
+    "pages": [
+      27
+    ]
+  },
+  "annexes": {
+    "definition": "Construction secondaire, de dimensions réduites et inférieures à la construction principale, à faible distance, accolée ou non, sans accès direct depuis la construction principale (lexique national)",
+    "recul_voie": "5 m au moins de l'alignement (garages compris)",
+    "en_limite": "au-delà de 13 m de profondeur ou en fond de parcelle : hauteur sur limite 3,50 m au faîtage, 3,00 m à l'égout, 4,00 m à l'acrotère",
+    "surface_max_m2": null,
+    "pages": [
+      25,
+      26,
+      247
+    ]
+  },
+  "piscines": {
+    "recul_voie_m": 1,
+    "limites_laterales_m": 1,
+    "limites_fond_m": 3,
+    "emprise": "comptent dans l'emprise au sol (bassin, parois, margelles) ; distances mesurées depuis la margelle incluse",
+    "pages": [
+      25,
+      255
+    ]
+  },
+  "clotures": {
+    "sur_voie": "1,50 m au plus, partie pleine (mur, lisses) 0,90 m au plus ; piliers jusqu'à +0,20 m",
+    "limites_separatives": "1,80 m au plus, partie pleine 0,90 m au plus",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 0.9,
+    "complement": "lisses bois horizontales ou verticales non jointives, grillage, ferronnerie, haie végétale ou brande (brande interdite en limite de zone N)",
+    "coffrets": "coffrets EDF, gaz, télécom et boîte aux lettres encastrés dans les murs bahuts ou piliers, sauf impossibilité technique",
+    "procedure": "Clôtures soumises à déclaration préalable",
+    "pages": [
+      10,
+      27
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage de pleine terre imposé. Plantations existantes préservées ; arbres de haute tige maintenus ou remplacés par des essences locales de valeur équivalente. Au moins 1 arbre ou arbuste par tranche de 50 m² de terrain libre (feuillus et conifères mélangés)",
+    "stationnement": "aires de plus de 4 places : 1 arbre de moyenne tige pour 100 m²",
+    "operations": "plus de 10 lots ou logements : 20 % d'espaces verts communs",
+    "pleine_terre_definition": "3 m de profondeur sans autre chose que des réseaux, plantable, stationnement et accès exclus",
+    "pages": [
+      17,
+      28,
+      29
+    ]
+  },
+  "stationnement": {
+    "logement": "jusqu'à 60 m² de surface de plancher : 1,3 place par logement ; plus de 60 m² : 1,5 place ; logement locatif aidé : 1 place",
+    "dimensions": "place de 5 m x 2,50 m, dégagement 5 ou 6 m ; environ 25 m² par place",
+    "declencheurs": "construction neuve, travaux créant plus de 70 m² de surface de plancher, changement de destination, division de logements, reconstruction après démolition (sauf sinistre)",
+    "commerce_restauration": "moins de 50 m² : 1 place en UAc ; 50 à 100 m² : 2 places en UAc ; 100 à 300 m² : 1 place pour 50 m² en UAa, UAb, UAd et 1 pour 25 m² en UAc ; plus de 300 m² : 1 pour 25 m²",
+    "hotel": "1 place par chambre ou logement",
+    "services_bureau": "UAa et UAd : 1 place par tranche complète de 50 m² ; UAb et UAc : 1 par tranche de 25 m²",
+    "velos": "habitat collectif à partir de 2 logements : 1,5 m² par logement, 3 m² minimum, local couvert, éclairé, fermé ; bureau 1,5 m² pour 100 m²",
+    "impossibilite": "places sur un terrain à moins de 300 m, ou acquisition ou concession dans un parc à moins de 200 m",
+    "arrondi": "arrondi à l'unité supérieure si la décimale est de 0,5 ou plus",
+    "pages": [
+      16,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif obligatoire",
+    "eaux_pluviales": "récupération et évacuation sur le terrain par tout système approprié",
+    "electricite_telecom": "lignes nouvelles sur façades ou enterrées",
+    "numerique": "fourreaux et chambres pour la fibre jusqu'au domaine public",
+    "dechets": "emplacement pour conteneurs dans les lotissements et groupes d'habitations ; local dans l'habitat collectif",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "vigilance": [
+    "Hauteurs en cotes NGF (21, 18,5 ou 16 m NGF à l'égout selon secteur) : la hauteur réelle dépend de l'altitude du terrain, relevé topographique NGF indispensable (p.26)",
+    "Secteur et sous-secteur (UAa, UAb, UAc, UAd, -Re, -Rs1) à lire sur le plan de zonage : règles de hauteur et d'implantation différentes",
+    "Sous-secteurs -Re et -Rs1 : Plan de Prévention des Risques Littoraux (recul du trait de côte, choc de vague, instabilité des berges) qui prime et peut interdire ou limiter les constructions (p.23)",
+    "Risque feu de forêt : recul de 12 m de l'aléa fort ou de l'interface reporté au document graphique pour toute construction nouvelle (p.23)",
+    "Alignements commerciaux du plan de zonage : rez-de-chaussée commercial obligatoire, pas de logement en RDC sur rue (p.24, 247)",
+    "Exceptions d'implantation (piscines, annexes, débords) « peuvent être requises » : faculté du service instructeur (p.25)",
+    "Une maison ou une extension d'habitation est possible (habitation autorisée), dans la limite de 50 % d'emprise et de l'ordre continu ou semi-continu imposé",
+    "Chiens assis interdits ; tuiles rouges d'aspect canal pour les toitures neuves en tuiles (p.26, 27)",
+    "Zone tampon UNESCO du clocher-porche (Chemins de Saint-Jacques) et zonage archéologique en annexe du PLU : à vérifier selon la parcelle (p.11)",
+    "Classement sonore des voies (arrêté du 24 mai 2005) et droit de préemption urbain sur toutes les zones U et AU (p.12)",
+    "Mode de mesure de la hauteur sur terrain en pente : le lexique parle d'une façade « inférieure à 30 m » mesurée en son milieu, rédaction ambiguë (p.253)"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UC et sous-secteur UCev lus en entier (p.24-34). Règles fixées par le texte.",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Noyaux d'activités (services, commerces, artisanat, bureaux) dans les secteurs pavillonnaires. Sous-secteur UCev : polarité urbaine, habitat collectif et activités (commerce de détail, services, artisanat, restauration) ; rappel d'au moins 30 % de logements locatifs sociaux (hors PLS)",
+    "page": 24
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation ; affouillements et exhaussements non liés ; camping, caravaning, PRL ; stationnement de caravanes et camping-cars ; installations précaires ou mobiles ; entrepôts ; dépôts de ferrailles et déchets. En UCev en plus : établissements d'enseignement, hôtels et résidences de tourisme, salles de spectacles",
+    "page": 24
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Constructions de toute destination sauf celles interdites à l'article UC 1 (habitation comprise)",
+      "page": 25
+    },
+    "rappels": {
+      "texte": "Périmètre de sauvegarde du commerce et de l'artisanat de proximité (délibération du 01.12.2008) ; éléments remarquables du bâti : fiches de la charte architecturale ; risque d'avancée dunaire et de recul du trait de côte au Moulleau (PPR du 31.12.2001, annexe 6.16)",
+      "pages": [
+        24,
+        25
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; passage sur fonds voisin de 3 m au moins ; nouveaux accès interdits sur les RD 218, 650, 217E1 et 218E1 hors agglomération ; avis du Centre Routier Départemental",
+    "voirie": "voie destinée au domaine public : chaussée 6 m, plate-forme 7 m ; voie privée commune : 5 m ; impasse : demi-tour de 8 m de rayon. UCev : chaussée 3 m minimum, voie privée commune à sens unique",
+    "portails": "un seul portail et une seule entrée charretière par unité foncière, un second possible pour raisons techniques, terrain d'angle ou traversant (annexe p.127)",
+    "pages": [
+      25,
+      26,
+      127
+    ]
+  },
+  "emprise": {
+    "max_pct": 80,
+    "regle": "UC : 80 % au total, dont 60 % pour les activités économiques et 20 % pour l'habitat, cumulables dans la limite de 80 % pour un projet mixte. Services publics : différent sans dépasser 80 %. UCev : 65 % quelle que soit la destination, avec au moins 20 % d'emprise pour les activités économiques",
+    "habitat_max_pct": 20,
+    "UCev_max_pct": 65,
+    "definition_lexique": "projection verticale tous débords inclus, mais hors modénature, marquises, balcons, oriels et galeries jusqu'à 0,80 m, avant-toits jusqu'à 1 m, pergolas, constructions totalement enterrées, piscines dont l'emmarchement fait moins de 0,60 m, terrasses de 0,60 m au plus",
+    "pages": [
+      29,
+      124
+    ]
+  },
+  "hauteur": {
+    "max_m": 8.5,
+    "egout_max_m": 6.5,
+    "regle": "UC : 8,50 m au faîtage et 6,50 m à l'égout",
+    "derogation_toiture": "transformation d'une toiture-terrasse existante en toiture à pentes sans surface habitable : 11 m au faîtage et 9 m à l'égout",
+    "annexes": "annexes commerciales, garages et annexes : 3,50 m au faîtage et 2,60 m à l'égout",
+    "sur_limite": "2,60 m sur les limites séparatives (services publics : jusqu'à 8,50 m ; en retrait : 11,50 m au faîtage et 9 m à l'égout)",
+    "secteur_UCev": "façades sur voie : 10 m à l'égout et R+2 au plus ; côté ouest vers les équipements sportifs, opposé au boulevard Mestrezat : 4e niveau inférieur semi-enterré possible, réservé au stationnement et aux locaux techniques. Pas de hauteur au faîtage écrite pour UCev",
+    "mesure": "à partir de tout point du sol naturel avant terrassement et exhaussement ; en zone exposée à la submersion marine, la cote de plancher imposée remplace le sol naturel (sauf annexes et stationnement). Hors calcul : antennes, paratonnerres, cheminées, garde-corps, locaux techniques. Toiture-terrasse : seule la hauteur au faîtage s'applique, égout et nombre de niveaux inopérants",
+    "pages": [
+      29,
+      30,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "regle": "UC : constructions en limite des voies publiques (à l'alignement). Annexes commerciales, garages et annexes hors volume principal : dans le tiers arrière de l'unité foncière. Piscines et locaux techniques : tiers arrière et 2 m au moins des emprises publiques. Implantation libre par rapport aux emprises publiques",
+    "min_m": 0,
+    "exceptions": "annexes et garages : implantation différente « pourra être » autorisée si topographie, configuration ou préservation d'arbres l'imposent, à justifier dans le dossier ; elles se placent alors en limite de voie",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "secteur_UCev": "implantation libre, mais façade d'entrée des commerces et services à 4 m au moins de la limite des voies et emprises publiques prévues",
+    "saillies": "non comptés dans l'enveloppe des articles 6 et 7 : modénature, balcons et oriels jusqu'à 0,80 m, avant-toits et auvents jusqu'à 1 m, pergolas, constructions enterrées ou semi-enterrées de 0,60 m au plus (annexe p.124)",
+    "pages": [
+      27,
+      28,
+      124
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Soit sur une seule limite séparative touchant une voie et à 2 m au moins des autres, soit à 2 m au moins de toutes les limites",
+    "min_m": 2,
+    "annexes_tiers_arriere": "annexes et garages en tiers arrière : sur deux limites au plus ou à 2 m ; hauteur 2,60 m sur limite",
+    "piscines": "2 m au moins des limites séparatives (tiers arrière)",
+    "services_publics": "bande de 0 à 2 m des limites « pourra être admise »",
+    "secteur_UCev": "mêmes règles qu'en UC",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "UC : 2 m. UCev : 4 m, moins possible entre éléments de modénature (balcons, oriels) de façades opposées",
+    "page": 29
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter les chartes architecturales et paysagères et l'Architecte Conseil. Extensions, surélévations, annexes et garages d'aspect semblable à la construction principale et dans ses proportions",
+    "page": 30
+  },
+  "toiture": {
+    "types": "toitures à pentes recommandées ; toits-terrasses autorisés à végétaliser",
+    "pente_deg": null,
+    "pente": "UC : aucune pente chiffrée. UCev : 40° au plus (hors lucarnes et chiens assis)",
+    "UCev_pente_max_deg": 40,
+    "interdits": "équipements techniques apparents en toiture ; fibrociment, tôle ondulée ; matériaux réfléchissants ou brillants",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus, matériaux réfléchissants, murs aveugles ou pignons sans traitement, antennes et paraboles en saillie sur le domaine public ou sur les façades principale et latérales",
+    "saillies_domaine_public": "balcons de plus de 0,80 m de profondeur interdits en saillie sur le domaine public ; pissettes, trop-pleins et descentes d'eaux pluviales apparentes en saillie sur le domaine public interdits",
+    "couleurs": "charte architecturale et schéma directeur de coloration ; couleurs vives prohibées pour la mise en lumière",
+    "pages": [
+      31
+    ]
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre ; oriels et avant-toits recommandés",
+    "page": 31
+  },
+  "annexes": {
+    "definition": "bâtiment ne touchant pas la construction principale, sans pièce d'habitation (abri de jardin, local vélos ou bateaux, hangar, pool-house, terrasse couverte non close...) (p.126)",
+    "hauteur_max_m": 3.5,
+    "egout_max_m": 2.6,
+    "implantation": "tiers arrière de l'unité foncière, sur deux limites au plus ou à 2 m",
+    "piscines": "piscine et local technique dans le tiers arrière, à 2 m au moins des limites séparatives et des emprises publiques ; hors emprise au sol si emmarchement inférieur à 0,60 m",
+    "pages": [
+      27,
+      28,
+      30,
+      124,
+      126
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "types": "Clôtures ajourées seulement (référence au Schéma de Mise en Valeur de la Mer) : haies vives ; soubassement maçonné de hauteur moyenne de 0,80 m au plus (piliers exclus) ; éléments bois, métal, grillage ajourés à 50 % au moins ; béton ajouré à 50 % au moins et 1,20 m au plus. Éléments combinables",
+    "portails": "au-delà de 1,50 m de haut, élément ajouré sur 50 % au moins",
+    "a_verifier": "pas de hauteur totale maximale de clôture écrite",
+    "page": 32
+  },
+  "espaces_libres": {
+    "espaces_verts_min_pct": 10,
+    "pleine_terre_min_pct": null,
+    "texte": "10 % de l'unité foncière en espaces verts plantés d'arbres de haute tige (accès et stationnements imperméabilisés exclus) ; services publics : 5 % minimum ; UCev : même règle",
+    "ebc_evp": "dans les espaces verts à protéger et espaces plantés à préserver (plan) : seuls les arbres dans l'emprise du projet peuvent être abattus, chacun compensé par un arbre de haute tige de 2 m minimum",
+    "debroussaillement": "obligatoire à moins de 200 m de bois, forêts et landes, sur 50 m autour des constructions et 10 m de part et d'autre des accès privés ; en zone urbaine, toute la parcelle",
+    "page": 34
+  },
+  "stationnement": {
+    "logement": "maison individuelle : 1 place et 2 vélos par logement ; collectif libre : 1,5 place et 1,5 vélo par logement ; collectif social : 1 place et 1,5 vélo ; mixte : 1,5 place par logement libre et 1 par logement social",
+    "bureaux": "1 à 100 m² : 1 place et 5 vélos ; 100 à 150 m² : 2 places et 7 vélos ; au-delà : 1 place et 2 vélos par 50 m²",
+    "commerces": "1 à 80 m² de vente : 1 place ; 80 à 160 m² : 2 places ; au-delà : 1 place par 50 m²",
+    "hotels_restaurants": "1 place par chambre à partir de la 9e ; 1 place par 10 m² de salle de restaurant au-delà de 100 m²",
+    "autres": "personnes âgées : 1 place pour 3 chambres ; salles de spectacle : 1 place par 10 m² au-delà de 100 m² ; écoles : 1 place par classe (1er degré), 2 (2nd degré)",
+    "impossibilite": "à défaut, concession à long terme ou acquisition de places dans un parc à moins de 300 m ; arrondi à l'unité supérieure au-delà de 0,50",
+    "pages": [
+      32,
+      33
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "electricite_telecom": "en souterrain pour les voies nouvelles",
+    "ordures": "local à conteneurs pour l'habitat collectif, les activités et les opérations groupées",
+    "pages": [
+      26,
+      27
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation possible en UC, mais l'emprise propre à l'habitat est limitée à 20 % de l'unité foncière (p.29)",
+    "UCev : hauteur fixée seulement à l'égout (10 m, R+2), pas de faîtage écrit ; ancrage géographique au boulevard Mestrezat (p.30)",
+    "UCev : rappel d'au moins 30 % de logements locatifs sociaux (p.24)",
+    "Le Moulleau : risque d'avancée dunaire et de recul du trait de côte, PPR annexe 6.16 (p.25)",
+    "Exceptions d'implantation des annexes : « pourra être différente », faculté du service instructeur (p.27, 28)",
+    "Le titre « II - Forme des constructions » est répété (p.30-31), sans contradiction de fond",
+    "Permis de démolir, déclaration préalable pour clôture et ravalement sur toute la commune",
+    "Submersion marine : cote de plancher imposée selon l'annexe n°6 du PLU, qui devient la référence de hauteur (p.125)",
+    "Débroussaillement obligatoire (risque feu de forêt)",
+    "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
+    "Commune littorale (loi Littoral citée p.6)",
+    "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
+  ]
+}

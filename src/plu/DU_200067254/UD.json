@@ -1,0 +1,314 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page PDF = numéro imprimé + 1). Le règlement écrit couvre deux parties : 4.1.1 Cœur de Pays (p.2 à 291, dont Pau) et 4.1.2 Communes périurbaines (p.292 à 533, non lue car ne s'applique pas à Pau). Lu : sommaire (p.4), lexique (p.5-26), dispositions générales (p.27-34), zones U et AU Cœur de Pays (p.35-197), annexes couverture, couleurs, végétation (p.275-291, surtout des images). Non lu : pages image sans texte (tableaux des destinations p.11-13, p.31, nuanciers p.277-280, végétation p.282-290), règlement des zones inondables (p.239-273), règlement graphique, plan des hauteurs (pièce 4.2.3), plan de mixité sociale, OAP, SPR-AVAP et PSMV de Pau. Zone UD lue (p.94-113) ; article 8 (aspect) comparé mot à mot à celui de UBc : texte identique. Hauteur fixée par le plan réglementaire des hauteurs (pièce 4.2.3, non lu) ; à défaut R+4+c.",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (règlement Cœur de Pays)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.1). Version publiée sur le Géoportail le 30/04/2025, statut en vigueur",
+    "communes": [
+      "Billère",
+      "Bizanos",
+      "Gan",
+      "Gelos",
+      "Idron",
+      "Jurançon",
+      "Lescar",
+      "Lons",
+      "Pau"
+    ],
+    "communes_perurbaines_autre_reglement": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Pau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Construction en ordre continu ou discontinu à prédominance d'habitat collectif, de commerces et de services",
+    "page": 94
+  },
+  "interdits": {
+    "texte": "Constructions incompatibles avec le voisinage ; carrières ; entrepôts de transport, stockage, garages collectifs de caravanes, dépôts de véhicules et ferraille ; agricole et forestier ; nouvelles constructions d'industrie, artisanat de détail, commerce de détail, restauration, centres de congrès et d'exposition ; villages de tourisme, campings, PRL, HLL ; commerces de gros ; stationnement isolé des caravanes. Les bureaux ne sont pas interdits",
+    "page": 95
+  },
+  "autorises_sous_conditions": {
+    "icpe": {
+      "texte": "ICPE liées à la vie quotidienne et compatibles ; extension des ICPE existantes sans aggravation",
+      "page": 95
+    },
+    "industrie_entrepots_existants": {
+      "texte": "Extension des constructions industrielles et d'entrepôts existantes sans aggravation (pas de plafond de 30 % dans cette zone)",
+      "page": 95
+    },
+    "agricole_existant": {
+      "texte": "Extension des constructions agricoles existantes sans aggravation",
+      "page": 95
+    },
+    "demolition": {
+      "texte": "Démolition admise si la construction n'a pas de valeur architecturale, n'est pas repérée pour son intérêt et si cela ne compromet pas le caractère de la zone",
+      "pages": [
+        95,
+        96
+      ]
+    },
+    "entrepots": {
+      "texte": "Entrepôts liés à une occupation admise et intégrés architecturalement",
+      "page": 96
+    },
+    "reprise_activite": {
+      "texte": "En cas de reprise d'activité, destination conservée même non autorisée",
+      "page": 96
+    },
+    "mixite_sociale": {
+      "texte": "Obligations de mixité sociale (pièce 4.2.4) ou OAP ; OAP « Qualité des locaux à usage d'habitation »",
+      "page": 96
+    },
+    "evp": {
+      "texte": "EVP libres sur l'essentiel de leur étendue ; piscines, extensions en continuité dans la limite de 15 % de l'EVP, annexes de jardin, constructions en fond de parcelle admises ; bandes jardinées en bord de rue inconstructibles",
+      "pages": [
+        96,
+        97
+      ]
+    },
+    "papag": {
+      "texte": "PAPAG : adaptation, annexes, changement de destination, réfection, extension limitée à 20 % de l'emprise de la construction principale existante, dans la limite de 50 m²",
+      "page": 97
+    },
+    "services_clientele": {
+      "texte": "Activités de services avec accueil de clientèle si surface dédiée inférieure à 100 m² et hors entrées d'agglomération (plan p.7 de l'OAP « Entrées d'agglomération »)",
+      "page": 96
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude de passage (art. 682 du Code civil). Accès sur routes départementales limités au strict minimum",
+    "largeur_acces_m": 3,
+    "largeur_acces_3_logements_m": 5,
+    "voies": "Voies ouvertes au public : chaussée de 5 m minimum à double sens, 3,5 m à sens unique. Voies privées : 5 m minimum d'emprise à partir de 3 logements desservis. Impasses : seulement si parti d'aménagement délibéré ou impossibilité technique, avec retournement",
+    "lexique_terrain_enclave": "sans accès suffisant le terrain demeure inconstructible tant qu'une servitude de passage conforme n'est pas obtenue",
+    "pages": [
+      5,
+      108,
+      109
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Non réglementé",
+    "definition_lexique": "Projection verticale du volume hors sous-sols enterrés, débords et surplombs inclus ; exclus : modénature, marquises, débords de toiture non soutenus, dalles, terrasses, bassins de piscine et sous-sols semi-enterrés de 0,60 m de haut au plus, balcons sans appui au sol",
+    "pages": [
+      15,
+      99
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "max_niveaux": "hauteurs spécifiques du plan réglementaire des hauteurs ; à défaut 5 niveaux superposés (R+4+combles)",
+    "mesure": "Lexique : hauteur totale = différence d'altitude entre terrain naturel et point le plus élevé (faîtage, ou point le plus haut pour un toit terrasse), hors souches, machineries, panneaux photovoltaïques, garde-corps. Terrain en pente : sections cohérentes de façade, point médian. Niveau dont tous les points sont à plus de 1,50 m au-dessus du sol naturel = deuxième niveau ; niveau à moins de 1 m sous la sablière non compté",
+    "depassement": "Dépassement « peut être autorisé » : meilleure architecture près de constructions plus hautes sur parcelles contiguës, équipements. Faculté du service instructeur",
+    "isolation": "surélévation pour isolation de toiture admise jusqu'à 30 cm au-dessus du maximum (p.25)",
+    "existant_non_conforme": "travaux admis s'ils n'aggravent pas la non-conformité",
+    "rehausse_plancher": "rehausse du plancher pouvant être demandée contre le ruissellement ou les remontées de nappe",
+    "pages": [
+      18,
+      25,
+      99,
+      100
+    ]
+  },
+  "recul_voie": {
+    "regle": "Indications graphiques d'abord. À défaut : à l'alignement (continuité visuelle bâtie) ou à 3 m au moins. Si un ensemble de bâtiments en bon état est édifié à moins de 3 m, extension ou construction contiguë alignée sur eux ou en recul",
+    "min_m": 3,
+    "exceptions": "Ne s'appliquent pas : équipements d'intérêt général, extensions de constructions existantes dans la marge sans avancer, voies touchées par un emplacement réservé, voies non ouvertes à la circulation, préservation d'un élément végétal ou patrimonial, sécurité, locaux déchets, piscines, motifs bioclimatiques ou véranda",
+    "alignement_lexique": "saillies sur l'alignement limitées (balcons 0,80 m sur voies de plus de 8 m de large, à plus de 4,30 m de haut ; débords de toit inférieurs à 0,16 m sous 4,30 m, 0,80 m au-dessus ; isolation en saillie 0,30 m)",
+    "pages": [
+      5,
+      97,
+      98
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Sauf indication graphique : en limite séparative ou à 3 m au moins",
+    "min_m": 3,
+    "prospect": "Tout point à une distance horizontale au moins égale à la différence d'altitude diminuée de 3 m (D = H - 3)",
+    "pignon_en_limite": "dépassement de 1 m au plus de la hauteur issue du prospect « peut être accepté » pour les pignons en limite",
+    "hauteur_en_limite_lexique": "Lexique : en limite séparative la construction ne doit pas dépasser 3 m, mesurés depuis le terrain naturel du fond voisin jusqu'au haut du chéneau encaissé ou de l'acrotère (p.19)",
+    "saillies": "débords de toit, balcons, contreforts, murets et éléments non clos, ainsi que les piscines, peuvent être autorisés dans la bande de 3 m",
+    "exceptions": "Implantations différentes « peuvent être autorisées » : élément végétal ou patrimonial, sécurité, extension d'un existant mal implanté sans réduire son retrait, extension en limite adossée à une construction existante plus haute, motifs bioclimatiques, équipements",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "pages": [
+      18,
+      19,
+      98,
+      99
+    ]
+  },
+  "entre_constructions": {
+    "texte": "Baies des pièces principales non masquées sous un angle de plus de 45° au-dessus de l'horizontale. Distance entre deux constructions non contiguës au moins égale au quart de la somme de leurs hauteurs, sans être inférieure à 2 m (sauf bassins et piscines non couverts)",
+    "min_m": 2,
+    "page": 99
+  },
+  "aspect_general": {
+    "texte": "Refus possible au titre de l'atteinte aux lieux avoisinants (reprise du R.111-27). Modifications respectant la composition architecturale initiale. Équipements publics : bonne insertion seulement",
+    "batiments_remarquables_L151_19": "Bâtiments repérés au plan : simplicité de volume, techniques anciennes, démolition pouvant être refusée ; maçonnerie de pierre ou galets préservée ; enduits exclusivement à la chaux naturelle, peinture sur enduit interdite ; menuiseries à l'identique, aspect bois naturel ou vernis proscrit ; volets roulants extérieurs interdits ; lucarnes et souches anciennes conservées ; gouttières en zinc ; paraboles, panneaux solaires, climatiseurs en façade seulement à titre exceptionnel",
+    "autres_constructions": "Aspect inspiré des constructions traditionnelles des centres anciens ; architecture contemporaine admise si insertion harmonieuse. Volumes simples sur plan rectangulaire plus long que large, volumes secondaires additionnés",
+    "pages": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ]
+  },
+  "toiture": {
+    "types": "2 à 4 pans reliés par le faîtage ; annexes accolées ou non : 1 pan possible",
+    "habitation": "toiture à pentes sur au moins 70 % de l'emprise au sol, pente d'au moins 60 % (hors coyaux). 70 % des toitures de l'ensemble des bâtiments de l'unité foncière à 60 % au moins",
+    "pente_min_pct": 60,
+    "toit_terrasse": "sur les 30 % restants (parties secondaires, garages, annexes) : pente moindre ou toiture terrasse, éventuellement végétalisée",
+    "materiaux": "ardoise naturelle (ou équivalent) ou tuiles plates de teinte uniforme : rouge terre cuite, brun, brun vieilli, ardoise naturelle. Zinc, cuivre, aluminium pour extensions, réfections et raccords de toitures à faible pente (couleurs de zinc : annexe 1 p.276, image non lue)",
+    "exceptions": "Autres pentes et matériaux « de façon exceptionnelle » : vérandas, pergolas, serres, annexes de moins de 20 m² d'emprise ; projets démontrant l'utilité dans le parti architectural ; toitures végétalisées à rôle d'isolation ou de récupération d'eau",
+    "nature_exception": "Faculté du service instructeur",
+    "bati_remarquable": "pentes et matériaux d'origine ; terre cuite ton vieilli ; châssis de toit intégrés à la pente et dans l'axe des baies",
+    "pages": [
+      102,
+      105,
+      106
+    ]
+  },
+  "facades": {
+    "materiaux": "Matériaux à enduire jamais laissés nus (enduit chaux et sable ou équivalent, ou bardage). Bardages autorisés",
+    "couleurs": "teintes naturelles traditionnelles du nuancier annexé (p.277-280, images non lues), sauf communes ayant un cahier coloristique ; bardage bois au nuancier ou bois naturel ; couleurs hors nuancier admises par dérogation si le parti architectural le justifie",
+    "solaire": "insertion soignée en façade ou toiture",
+    "pages": [
+      104,
+      105,
+      107
+    ]
+  },
+  "ouvertures": {
+    "texte": "Bâti remarquable : baies nouvelles dans l'ordonnancement existant, larges ouvertures pouvant être interdites, menuiseries à l'identique, aspect mat ou satiné, volets roulants extérieurs interdits. Autres constructions : menuiseries aux teintes du nuancier (complété anthracite et blanc pour les menuiseries, p.279)",
+    "pages": [
+      101,
+      102,
+      105,
+      279
+    ]
+  },
+  "annexes": {
+    "definition": "Constructions secondaires (réserves, remises, garages, piscines, abris de jardin), de faibles dimensions, inhabitables (lexique)",
+    "toiture": "1 pan possible ; toit terrasse ou autre matériau admis pour annexes de moins de 20 m²",
+    "papag": "annexes admises dans les PAPAG",
+    "piscines": "Recul voie non applicable aux piscines ; piscines admises dans la bande de 3 m des limites ; pas de distance minimale pour les bassins non couverts ; admises en EVP ; bassins de 0,60 m au plus hors emprise",
+    "pages": [
+      7,
+      15,
+      96,
+      97,
+      98,
+      99,
+      105
+    ]
+  },
+  "clotures": {
+    "mesure": "depuis le niveau à l'alignement sur voie ; depuis le sol naturel du fonds le plus élevé entre voisins",
+    "sur_voie": "mur maçonné enduit chaux et sable de 0,60 m à 1,50 m, éventuellement surmonté d'une grille droite, d'un grillage ou d'une lisse à claire-voie, total 1,80 m, haie mélangée possible",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "mur_plein_min_m": 0.6,
+    "interdits_sur_voie": "palissades pleines, ferronneries baroques, bois tressé, brandes, brise-vues synthétiques, canisses",
+    "limites_separatives": "grillage, palissade pleine ou à claire-voie, mur bahut ou mur, 1,80 m au plus",
+    "limite_zones_A_N": "non bâties, soubassement de 30 cm au plus, piquets bois ou métal noir ou vert foncé avec grillage ou lattes, 1,80 m au plus",
+    "enduit": "parties maçonnées enduites sur les deux faces",
+    "exceptions": "hauteurs différentes « acceptées ou imposées » (continuité, sécurité, transparence) : faculté du service instructeur",
+    "bati_remarquable": "murs anciens préservés sur toute leur hauteur ; en limites séparatives aussi, dispositifs occultants exclus ; portails anciens maintenus, nouveaux portails en métal peint de hauteur proche du mur",
+    "pages": [
+      102,
+      103,
+      106
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Coefficient de pleine terre d'au moins 0,15 du terrain d'assiette du projet",
+    "operations_ensemble": "pleine terre au moins 0,5 des espaces libres ; espaces libres au moins 10 % de l'unité foncière constructible",
+    "existant": "préserver la pleine terre existante",
+    "arbres": "zone de protection racinaire et houppier des arbres en EVP voisins ou publics à prendre en compte",
+    "page": 107
+  },
+  "stationnement": {
+    "regles_generales": "hors voies publiques ; 25 m² par place accès compris ; recul de manœuvre 5 m",
+    "habitation_hors_TCSP": "1,5 place par logement (arrondi à l'unité supérieure)",
+    "habitation_aire_TCSP_500m": "1 place par logement",
+    "visiteurs": "collectif : 1 place visiteur par 5 logements hors TCSP, par 7 logements en aire TCSP ; opération d'ensemble : 1 place visiteur par tranche de 5 logements hors espace public",
+    "autres": "restaurants, commerces, services, bureaux : 1 place/35 m² SP hors TCSP, non réglementé en aire TCSP ; activités 1/100 m² (1/150 m² en TCSP) ; hôtels 1 pour 5 chambres (1 pour 10) ; résidences tourisme, étudiants, seniors 1 par logement (1 pour 3)",
+    "pau_collectif": "À Pau, immeubles collectifs d'au moins 10 logements : 30 % au moins des places (hors visiteurs) en sous-sol et/ou couvertes",
+    "pmr": "3 % au moins des places",
+    "existant": "démolition-reconstruction à l'identique : seules les places supplémentaires générées sont exigées",
+    "majoration": "un nombre supérieur « pourra être exigé » selon le contexte",
+    "velos": "arrêté du 30 juin 2022 : 1 emplacement par logement jusqu'à 2 pièces, 2 à partir de 3 pièces, 1,5 m² par emplacement",
+    "recharge": "pré-équipement recharge électrique des parcs de bâtiments collectifs neufs",
+    "pages": [
+      110,
+      111,
+      112,
+      113
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire ; captage ou forage seulement si raccordement irréalisable",
+    "eaux_usees": "réseau séparatif obligatoire en assainissement collectif ; dispositif autonome en zone non collective",
+    "eaux_pluviales": "limiter l'imperméabilisation et maîtriser l'écoulement selon le zonage pluvial",
+    "energie": "étude de raccordement au réseau de chaleur dans les périmètres desservis",
+    "telecom": "non réglementé",
+    "pages": [
+      107,
+      108,
+      109,
+      110,
+      113
+    ]
+  },
+  "vigilance": [
+    "Hauteur fixée d'abord par le plan réglementaire des hauteurs (pièce 4.2.3), non lu ; à défaut R+4+c, sans valeur en mètres (p.99)",
+    "Contradiction possible : le lexique (p.19) limite à 3 m la hauteur d'une construction en limite séparative, l'article UD 4 autorise l'implantation en limite avec D = H - 3 et 1 m de plus pour les pignons",
+    "Aire d'influence des TCSP (500 m) non cartographiée dans le règlement (p.111)",
+    "Maison ou extension d'habitation : possible, sans emprise maximale ; pleine terre 15 % du terrain (p.107)",
+    "Toiture à 60 % de pente minimum sur 70 % de l'emprise pour l'habitation (p.105)",
+    "Commerce de détail et restauration neufs interdits malgré la vocation affichée « commerces et services » (p.94, 95)",
+    "PAPAG : périmètres à vérifier au plan de zonage (p.97)",
+    "Pau : secteurs dans le Site Patrimonial Remarquable (SPR-AVAP, plan 5.1.1 des annexes) soumis au règlement du SPR ; dans le périmètre du PSMV, les documents du PSMV remplacent le PLUi et le SPR-AVAP. Vérifier la parcelle avant d'appliquer cette fiche",
+    "Risque inondation : PPRi (Arbus à Gelos, Idron à Uzos) ou annexe zones inondables hors PPRi (règlement p.239-273) s'imposent au règlement de zone",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.34, p.35). OAP thématique « Qualité des locaux à usage d'habitation » obligatoire pour les opérations d'habitat",
+    "Mixité sociale : secteurs de renforcement et servitude de taille de logements (pièce 4.2.4 du règlement graphique) pour tout nouveau projet immobilier",
+    "Espaces verts protégés (trame de ronds évidés), éléments de patrimoine L.151-19, EBC, implantations obligatoires et reculs graphiques : voir le plan de zonage",
+    "Servitudes : monuments historiques (SUP patrimoniales), aéroport Pau-Pyrénées (SUP T5, PEB zone C : maisons individuelles non groupées seulement, 8 logements/ha, p.23), captages AS1, canalisations gaz I3 : annexes du PLUi",
+    "Retrait-gonflement des argiles et séisme modéré signalés par l'API sur Pau (hors règlement)"
+  ]
+}

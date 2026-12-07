@@ -1,0 +1,198 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.171-180), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Zone portuaire sans bandes A et B ; secteurs UMo, UMn, UMb dans la même fiche. Implantation des cabanes rapportée aux limites des AOT (domaine public maritime).",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "UM",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine des activités portuaires de pêche, ostréicoles, de plaisance et nautiques. UMo : port ostréicole central et port de Rocher ; UMn : activité nautique au nord des Prés salés Ouest et zone économique marine plaisance avenue des Huttiers (zone rouge PPRSM) ; UMb : cabanes de l'Aiguillon et du Lapin Blanc",
+    "pages": [
+      8
+    ]
+  },
+  "interdits": {
+    "texte": "Logement, hébergement, exploitation forestière, commerce de gros, cinéma, hôtels, autres hébergements touristiques, enseignement et santé (sauf UM), salles de spectacles, équipements sportifs, lieux de culte, centre des congrès, cuisine dédiée à la vente en ligne. Campings, résidences mobiles et démontables, dépôts, carrières, parcs d'attractions. Annexes et piscines interdites",
+    "pages": [
+      171,
+      172,
+      174
+    ]
+  },
+  "autorises_sous_conditions": {
+    "exploitation_conchylicole": {
+      "texte": "Exploitation agricole autorisée seulement si liée aux activités maritimes, portuaires, de pêche, de conchyliculture ou de cultures marines, ou dans le prolongement de l'acte de production (vente, dégustation, restauration de produits issus uniquement de la production)",
+      "page": 171
+    },
+    "commerce": {
+      "texte": "Artisanat et commerce de détail liés exclusivement aux activités maritimes, portuaires, de pêche, de conchyliculture ou de nautisme",
+      "page": 171
+    },
+    "restauration": {
+      "texte": "Interdite sauf en UM et UMn, sous réserve du règlement du PPRSM",
+      "page": 171
+    },
+    "autres": {
+      "texte": "Services, bureaux et locaux des administrations, autres ERP, industrie, entrepôt, bureau autorisés",
+      "pages": [
+        171,
+        172
+      ]
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis sous conditions",
+      "page": 172
+    }
+  },
+  "mixite": {
+    "texte": "Non réglementé",
+    "page": 172
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude ou bande d'accès (art. 682 Code civil). Un accès par unité foncière avec une seule dépression charretière de 5 m maximum (sauf opération groupée ou zone d'activités)",
+    "largeur": "3,50 m minimum pour 1 lot ou logement ; 5 m minimum pour 2 lots ou logements ; voie nouvelle à partir de 3 lots ou logements (sauf extensions limitées à 20 % de l'emprise initiale, piscines et annexes)",
+    "voies_nouvelles": "emprise 5,50 m en sens unique, 7 m à double sens (dont 1,50 m piéton) ; impasse 60 m maximum hors aire de retournement, 100 m au plus à titre exceptionnel",
+    "division": "à partir de deux lots, accès commun avec entrées jumelées à privilégier",
+    "pages": [
+      11
+    ]
+  },
+  "emprise": {
+    "regle": "UM et UMn : sans prescription. UMb : cabane traditionnelle de 72 m² au plus à l'Aiguillon / Lapin Blanc ; 30 % de l'unité foncière sur les bassins dégorgeoirs du Canalot. UMo : 144 m² pour les cabanes ostréicoles du Port Central, couverture des bassins dégorgeoirs limitée à leur emprise, 200 m² pour la vente d'équipements maritimes, vente et dégustation limitées à 50 % de la surface close de la cabane et de l'AOT ; complexe Rocher sans prescription",
+    "UMb_cabane_max_m2": 72,
+    "UMo_cabane_max_m2": 144,
+    "definition_lexique": "projection verticale de toutes les constructions ; exclus : constructions de moins de 0,60 m de haut, piscines enterrées dont le bassin fait jusqu'à 32 m², balcons et avant-toits jusqu'à 1,20 m, rampes PMR, ombrières photovoltaïques sur parkings (p.312)",
+    "pages": [
+      175,
+      312
+    ]
+  },
+  "hauteur": {
+    "UM_max_m": 8,
+    "regle": "UM : 8 m au faîtage, dépassement possible pour impératifs techniques du port. UMb et UMo : cabanes et couvertures de bassins 5,50 m ; levage et manutention 4,50 m ; autres 8 m. UMn : 10 m pour les équipements techniques, 8 m pour les autres",
+    "UMb_UMo_cabanes_max_m": 5.5,
+    "UMn_technique_max_m": 10,
+    "existant": "extension d'une construction plus haute : hauteur de l'existant possible",
+    "mesure": "différence entre le point le plus haut (faîtage ou sommet de l'acrotère) et le terrain existant avant travaux, mesurée en tout point ; exclus : antennes, cheminées, garde-corps, machineries, panneaux photovoltaïques (p.315)",
+    "pages": [
+      175,
+      176,
+      315
+    ]
+  },
+  "recul_voie": {
+    "regle": "En agglomération : sans prescription. Hors agglomération : dispositions générales",
+    "min_m": null,
+    "terrasses": "terrasses à 4 m minimum du bord du quai",
+    "pages": [
+      173,
+      174,
+      178
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UM, UMb, UMn : sans prescription. UMo : continu (sur les deux limites latérales de l'AOT), semi-continu ou discontinu avec 2 m minimum",
+    "UMo_min_m": 2,
+    "bassins": "bassins dégorgeoirs à 1 m",
+    "page": 174
+  },
+  "entre_constructions": {
+    "texte": "UM : sécurité et ensoleillement ; UMb et UMn : aucune distance ; UMo : 2 m entre cabanes",
+    "UMo_min_m": 2,
+    "pages": [
+      174,
+      175
+    ]
+  },
+  "aspect_general": {
+    "texte": "Patrimoine L.151-19 : caractéristiques et matériaux d'origine respectés. UM et UMn : constructions étrangères à la région, ossature béton, matériaux de récupération, aspect précaire, couvertures en fibrociment ou tôle ondulée interdits ; volumes simples. UMb et UMo : cabanes traditionnelles obligatoires, plusieurs volumes au-delà de 48 m² (4 cas de jonction des toitures)",
+    "pages": [
+      176,
+      177
+    ]
+  },
+  "toiture": {
+    "pente_pct": "25 à 40 %",
+    "regle": "UMb et UMo : tuiles de type Gironde ou Marseille, teinte claire, sable ou rouge brique, pente de 25 à 40 % ; tuiles creuses sur fibrociment tolérées ; photovoltaïque intégré privilégié. UM et UMn : fibrociment et tôle ondulée interdits",
+    "pages": [
+      176,
+      177
+    ]
+  },
+  "facades": {
+    "texte": "UMb et UMo : ossature bois ou maçonnerie à parement bois ; parements et menuiseries en bois ; bardage à lames verticales avec couvre-joints ; soubassement béton de 0,40 m toléré ; bois peint ou lasuré de couleur sombre, menuiseries de couleurs vives traditionnelles",
+    "page": 177
+  },
+  "ouvertures": {
+    "texte": "UMb et UMo : volets rabattables en tableau ou coulissants ; volets roulants et persiennes exclus",
+    "page": 177
+  },
+  "annexes": {
+    "texte": "Annexes et piscines interdites",
+    "pages": [
+      174
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "regle": "AOT non clôturables ; clôture des bassins dégorgeoirs admise en grillage ou faisceaux de bois non jointifs. Bâches décoratives et brise-vent interdits",
+    "page": 177
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pleine terre non réglementée ; UMb, UMn, UMo : espaces hors emprises aménagés avec plantations",
+    "page": 178
+  },
+  "stationnement": {
+    "texte": "Tableau non détaillé ici",
+    "pages": [
+      178,
+      179
+    ]
+  },
+  "reseaux": {
+    "renvoi": "Le chapitre de zone renvoie aux dispositions générales",
+    "eau_potable": "raccordement obligatoire (règlement COBAS)",
+    "eaux_usees": "raccordement au réseau public si desservi ; à défaut assainissement autonome si la parcelle le permet",
+    "eaux_pluviales": "infiltration obligatoire sur le site, ouvrages dimensionnés pour 50 l/m² imperméabilisé ; fossés et crastes conservés à ciel ouvert ; en zone U, recul de 1,50 m de part et d'autre de l'axe d'un fossé, d'une craste ou d'une canalisation pluviale ; clôtures à plus de 1 m du haut de berge",
+    "seuil": "seuil du bâti à +30 cm minimum au-dessus du terrain naturel et au-dessus de la voirie, sauf dérogation du SIBA",
+    "incendie": "secteur suffisamment pourvu en réseau incendie ; OAP au contact du massif forestier : bande de 50 m non bâtie",
+    "reseaux_divers": "en souterrain ou câbles torsadés",
+    "dechets": "opérations de plus de 2 lots ou logements : emplacement de collecte en bordure de voie pouvant être demandé, plus un par tranche de 5",
+    "pages": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Domaine public maritime et AOT : implantation rapportée aux limites de l'AOT (p.174)",
+    "PPRSM : UMn en zone rouge selon la présentation (p.8) ; restauration soumise au PPRSM (p.171)",
+    "Annexe « Prescriptions relatives au patrimoine local » citée, non lue (p.176)",
+    "Maison individuelle : non, logement interdit (p.171)"
+  ]
+}

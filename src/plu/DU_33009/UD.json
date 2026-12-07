@@ -1,0 +1,173 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UD lue en entier (p.35-42). ATTENTION : implantations (voies et limites), emprise, hauteur et espaces verts sont fixés par le plan masse annexé aux documents graphiques, non lu. Le texte ne donne aucun chiffre pour ces règles.",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine en devenir soumise à un schéma d'implantation : programme d'habitat, d'hôtellerie, d'équipements collectifs et d'activités économiques. Réglementée par un plan masse annexé aux documents graphiques",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation ; affouillements et exhaussements non liés ; camping, caravaning, PRL ; stationnement de caravanes et camping-cars ; installations précaires ou mobiles ; entrepôts ; dépôts de ferrailles et déchets",
+    "page": 35
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Constructions de toute destination sauf celles interdites à l'article UD 1",
+      "page": 36
+    },
+    "rappels": {
+      "texte": "Éléments remarquables du bâti : fiches de la charte architecturale ; EBC et espaces verts à protéger",
+      "pages": [
+        35,
+        36
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; passage sur fonds voisin de 3 m au moins ; nouveaux accès interdits sur les RD 218, 650, 217E1 et 218E1 hors agglomération ; avis du Centre Routier Départemental pour tout accès sur RD",
+    "voirie": "voie destinée au domaine public : chaussée 6 m, plate-forme 7 m ; voie privée commune : 5 m ; impasse : demi-tour de 8 m de rayon ; réduction d'1 m possible pour préserver des arbres",
+    "portails": "un seul portail et une seule entrée charretière par unité foncière, un second possible pour raisons techniques, terrain d'angle ou traversant (annexe p.127)",
+    "pages": [
+      36,
+      37,
+      127
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Emprise prévue au plan masse annexé aux documents graphiques (non lu)",
+    "definition_lexique": "projection verticale tous débords inclus, mais hors modénature, marquises, balcons, oriels et galeries jusqu'à 0,80 m, avant-toits jusqu'à 1 m, pergolas, constructions totalement enterrées, piscines dont l'emmarchement fait moins de 0,60 m, terrasses de 0,60 m au plus",
+    "pages": [
+      38,
+      124
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Hauteur indiquée au plan masse annexé aux documents graphiques (non lu)",
+    "mesure": "à partir de tout point du sol naturel avant terrassement et exhaussement ; en zone exposée à la submersion marine, la cote de plancher imposée remplace le sol naturel (sauf annexes et stationnement). Hors calcul : antennes, paratonnerres, cheminées, garde-corps, locaux techniques. Toiture-terrasse : seule la hauteur au faîtage s'applique, égout et nombre de niveaux inopérants",
+    "pages": [
+      38,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "min_m": null,
+    "regle": "Implantation figurant au plan masse annexé aux documents graphiques (non lu)",
+    "page": 38
+  },
+  "limites_separatives": {
+    "min_m": null,
+    "regle": "Implantation figurant au plan masse annexé aux documents graphiques (non lu)",
+    "page": 38
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Implantation libre",
+    "page": 38
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter les chartes architecturales et paysagères et l'Architecte Conseil. Extensions, surélévations, garages et annexes d'aspect semblable à la construction principale et dans ses proportions",
+    "page": 39
+  },
+  "toiture": {
+    "types": "toitures à pentes recommandées ; parties en toit-terrasse : végétalisées",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "interdits": "équipements techniques apparents en toiture (locaux techniques clos et couverts) ; fibrociment, tôle ondulée ; matériaux réfléchissants ou brillants",
+    "page": 39
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus, matériaux réfléchissants ou brillants, murs aveugles ou pignons sans traitement (aspect semblable aux façades principales), antennes et paraboles en saillie sur le domaine public ou sur les façades principale et latérales",
+    "saillies_domaine_public": "balcons de plus de 0,80 m de profondeur en saillie sur le domaine public interdits ; pissettes, trop-pleins et descentes d'eaux pluviales apparentes en saillie sur le domaine public interdites ; oriels et avant-toits recommandés",
+    "couleurs": "charte architecturale et schéma directeur de coloration ; couleurs vives prohibées pour la mise en lumière",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 39
+  },
+  "annexes": {
+    "definition": "bâtiment ne touchant pas la construction principale, sans pièce d'habitation (abri de jardin, local vélos ou bateaux, hangar, pool-house, terrasse couverte non close...) (p.126)",
+    "regle": "aspect semblable à la construction principale ; pas de règle chiffrée",
+    "piscines": "pas de règle propre ; hors emprise au sol si emmarchement inférieur à 0,60 m (annexe)",
+    "pages": [
+      39,
+      124,
+      126
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "types": "Clôtures ajourées seulement (référence au Schéma de Mise en Valeur de la Mer) : haies vives ; soubassement maçonné de hauteur moyenne de 0,80 m au plus (piliers exclus) ; éléments bois, métal, grillage ajourés à 50 % au moins ; béton ajouré à 50 % au moins et 1,20 m au plus. Éléments combinables",
+    "portails": "au-delà de 1,50 m de haut, élément ajouré sur 50 % au moins",
+    "a_verifier": "pas de hauteur totale maximale de clôture écrite",
+    "page": 40
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pourcentage d'espaces libres de pleine terre ou d'espaces verts déterminé par le plan masse (non lu)",
+    "ebc_evp": "dans les espaces verts à protéger et espaces plantés à préserver (plan) : seuls les arbres dans l'emprise du projet peuvent être abattus, chacun compensé par un arbre de haute tige de 2 m minimum",
+    "debroussaillement": "obligatoire à moins de 200 m de bois, forêts et landes, sur 50 m autour des constructions et 10 m de part et d'autre des accès privés ; en zone urbaine, toute la parcelle",
+    "pages": [
+      41,
+      42
+    ]
+  },
+  "stationnement": {
+    "logement": "logements collectifs (proximité de la gare) : 1 place et 1,5 vélo par logement. Aucune norme écrite pour les maisons individuelles",
+    "bureaux": "1 à 100 m² : 1 place et 5 vélos ; 100 à 150 m² : 2 places et 7 vélos ; au-delà : 1 place et 2 vélos par 50 m²",
+    "commerces": "1 à 80 m² de vente : 1 place ; 80 à 160 m² : 2 places ; au-delà : 1 place par 50 m²",
+    "hotels_restaurants": "1 place par chambre à partir de la 9e ; 1 place par 10 m² de salle de restaurant au-delà de 100 m²",
+    "autres": "personnes âgées : 1 place pour 3 chambres ; salles de spectacle ou réunion : 1 place par 10 m² au-delà de 100 m²",
+    "impossibilite": "à défaut, concession à long terme ou acquisition de places dans un parc à moins de 300 m ; arrondi à l'unité supérieure au-delà de 0,50",
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "electricite_telecom": "en souterrain pour les voies nouvelles",
+    "ordures": "local à conteneurs pour l'habitat collectif, les activités et les opérations groupées",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "vigilance": [
+    "Emprise, hauteur, reculs et espaces verts renvoient au plan masse annexé aux documents graphiques : rien n'est chiffré dans le texte (p.38, 42)",
+    "Habitat admis (programme d'ensemble), mais une maison isolée dépend entièrement du plan masse ; la norme de stationnement ne vise que le logement collectif (p.40)",
+    "Zone proche de la gare (stationnement réduit) (p.40)",
+    "Permis de démolir, déclaration préalable pour clôture et ravalement sur toute la commune",
+    "Submersion marine : cote de plancher imposée selon l'annexe n°6 du PLU, qui devient la référence de hauteur (p.125)",
+    "Débroussaillement obligatoire (risque feu de forêt)",
+    "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
+    "Commune littorale (loi Littoral citée p.6)",
+    "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
+  ]
+}

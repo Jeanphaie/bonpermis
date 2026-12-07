@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone 1AUge : p.135-140.",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "1AUge",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur naturel peu ou pas équipé destiné à l'extension du groupe scolaire",
+    "page": 135
+  },
+  "interdits": {
+    "texte": "Habitation et installations autres que celles des établissements scolaires et équipements d'accompagnement ; hôtels ; industrie, artisanat, commerce ; bureaux ; entrepôts ; agriculture ; dépôts de véhicules ; décharges ; camping ; caravanes ; habitations légères de loisirs",
+    "page": 135
+  },
+  "autorises_sous_conditions": {
+    "texte": "constructions nécessaires aux services publics ou d'intérêt collectif intégrées au site ; bande inconstructible de 5 m le long des cours d'eau",
+    "page": 135
+  },
+  "acces": {
+    "regle": "voies adaptées et accessibles aux secours",
+    "page": 135
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Sans objet",
+    "page": 138
+  },
+  "hauteur": {
+    "hors_tout_m": 9,
+    "voie_m": 7,
+    "regle": "9 m hors tout ; en tout cas 7 m au plus (pignon compris) au-dessus du niveau fini de la voie ou emprise publique la plus haute, prise à la projection perpendiculaire ; hauteur au plus égale à la distance à l'alignement opposé",
+    "mesure": "depuis le sol naturel de référence ou le sol fini s'il est plus bas",
+    "page": 138
+  },
+  "recul_voie": {
+    "regle": "5 m depuis l'alignement si la voie a plus de 10 m de plate-forme, sinon 10 m depuis l'axe, débords exclus",
+    "min_m": 5,
+    "exceptions": "réduction jusqu'à 0 m « peut être acceptée » : extension de l'existant, meilleure architecture, sauvegarde d'arbres, sécurité, installations d'intérêt collectif",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      137,
+      138
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 2 m au moins ; D au moins égale à h moins 3 m ; dépassement de 1 m pour les pignons ; saillies admises",
+    "min_m": 2,
+    "page": 138
+  },
+  "entre_constructions": {
+    "regle": "Sans objet",
+    "page": 138
+  },
+  "aspect_general": {
+    "texte": "insertion et harmonie avec l'environnement",
+    "solaire": "panneaux solaires : inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme, une seule zone rectangulaire par pan (deuxième zone à 1,50 m au moins si obstacle), pas sur lucarnes ni chiens-assis ; sur toit plat, châssis surélevés seulement derrière un acrotère",
+    "pages": [
+      138,
+      139
+    ]
+  },
+  "toiture": {
+    "texte": "aucune règle hors panneaux solaires",
+    "page": 138
+  },
+  "facades": {
+    "texte": "non réglementé",
+    "page": 138
+  },
+  "ouvertures": {
+    "texte": "non réglementé",
+    "page": 138
+  },
+  "annexes": {
+    "texte": "non réglementé",
+    "page": 138
+  },
+  "clotures": {
+    "texte": "non réglementé",
+    "hauteur_max_m": null,
+    "page": 138
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "20 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté (p.139). Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus",
+    "ebc": "espaces boisés classés et alignements d'arbres du règlement graphique",
+    "pages": [
+      139,
+      140
+    ]
+  },
+  "stationnement": {
+    "regle": "Sans objet",
+    "page": 139
+  },
+  "reseaux": {
+    "eau": "raccordement obligatoire",
+    "eaux_usees": "réseau public",
+    "eaux_pluviales": "Eaux pluviales : rétention de la pluie de 88 mm avec débit de fuite de 3 l/s/ha (0,05 l/s sous 160 m² imperméabilisés) dès 40 m² d'imperméabilisation supplémentaire ; volume = surface imperméabilisée x 0,088 ; amélioration pouvant être exigée au-delà de 1 500 m² d'unité foncière ; seuils d'entrée à 20 cm au moins au-dessus de la voirie et 30 cm au-dessus de la crue centennale ; recul de 6 m du pied de berge des cours d'eau et de 3 m des ouvrages enterrés d'eaux pluviales ; infiltration possible après essais ; secteurs « au cas par cas » du zonage pluvial avec assouplissement possible",
+    "electricite": "réseaux enterrés",
+    "pages": [
+      135,
+      136,
+      137
+    ]
+  },
+  "vigilance": [
+    "Aucune maison individuelle : zone réservée à l'extension du groupe scolaire",
+    "Le titre II (p.99) écrit « 1Auge »",
+    "Commune littorale (loi Littoral)"
+  ]
+}

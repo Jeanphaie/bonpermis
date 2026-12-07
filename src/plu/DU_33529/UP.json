@@ -1,0 +1,283 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.181-197), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Zone sans bandes A et B ; secteurs UP1, UP2 et UPac dans la même fiche. Reculs sur voie portés au plan par une trame d'espaces verts protégés (L.151-19) : le plan de zonage complète le texte. Page 189 : liste des RAL en partie en image (seuls RAL 8015 et 8014 lus).",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "UP",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine des quartiers du Pyla-sur-Mer. UP1 : quartiers anciens à forte identité le long de la frange littorale ; UP2 : lotissements identitaires plus récents sur le premier flanc de dune et le Domaine de la Forêt ; UPac : activités commerciales du Pyla",
+    "pages": [
+      8
+    ]
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, hébergement, commerce de gros, cinéma, autres hébergements touristiques, enseignement et santé, salles de spectacles, équipements sportifs, lieux de culte, autres ERP, industrie, entrepôt, centre des congrès, cuisine dédiée à la vente en ligne ; commerce, restauration, services, hôtels et bureaux interdits hors UPac. Campings, résidences démontables, dépôts, carrières, parcs d'attractions. Espaces L.151-19 et L.151-23 : toute construction nouvelle interdite sauf exceptions",
+    "pages": [
+      181,
+      182,
+      183
+    ]
+  },
+  "autorises_sous_conditions": {
+    "logement": {
+      "texte": "Logement autorisé ; en UPac, seulement s'il est lié et nécessaire à l'activité",
+      "page": 181
+    },
+    "UPac": {
+      "texte": "Commerce de détail, restauration, services, hôtels autorisés en UPac ; bureau en UPac s'il est lié à l'activité",
+      "pages": [
+        181,
+        182
+      ]
+    },
+    "espaces_proteges_L151_19_L151_23": {
+      "texte": "Seuls admis : allées hors enrobé pour le stationnement, terrassements pour réseaux, un garage de 25 m² par unité foncière sur terrain à forte pente, une gloriette de 12 m² sur le perré, en UPac aires de stationnement liées aux activités. Démolition des éléments L.151-19 interdite sauf contraintes techniques",
+      "page": 183
+    },
+    "rez_de_chaussee_UPac": {
+      "texte": "En UPac, changement de destination des rez-de-chaussée le long des voies identifiées (L.151-16) seulement vers commerce, restauration, services, bureau ; vitrines selon la charte des devantures",
+      "page": 183
+    },
+    "mixite_sociale": {
+      "texte": "Plus de 4 lots ou logements : 35 % au moins de logements locatifs aidés (en surface de plancher), hors résidences spécifiques",
+      "page": 183
+    },
+    "affouillements_exhaussements": {
+      "texte": "Admis sous conditions, y compris pour le stationnement lié à la construction",
+      "pages": [
+        182,
+        183
+      ]
+    }
+  },
+  "division_terrain": {
+    "texte": "Division (R.151-21) : règles appréciées lot par lot sauf habitat collectif ou social ; phrase contradictoire sur les opérations de plus de 800 m²",
+    "page": 184
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude ou bande d'accès (art. 682 Code civil). Un accès par unité foncière avec une seule dépression charretière de 5 m maximum (sauf opération groupée ou zone d'activités)",
+    "largeur": "3,50 m minimum pour 1 lot ou logement ; 5 m minimum pour 2 lots ou logements ; voie nouvelle à partir de 3 lots ou logements (sauf extensions limitées à 20 % de l'emprise initiale, piscines et annexes)",
+    "voies_nouvelles": "emprise 5,50 m en sens unique, 7 m à double sens (dont 1,50 m piéton) ; impasse 60 m maximum hors aire de retournement, 100 m au plus à titre exceptionnel",
+    "division": "à partir de deux lots, accès commun avec entrées jumelées à privilégier",
+    "pages": [
+      11,
+      196
+    ],
+    "bande_acces": "« profondeur de l'accès limitée à 0 m » (coquille probable) : au-delà l'accès est une voie privée de 7 m de large minimum"
+  },
+  "emprise": {
+    "UP1_UP2_pct": 20,
+    "UP1_UP2_nouvelle_parcelle_moins_1000m2_pct": 10,
+    "UPac_pct": 35,
+    "regle": "UP1 et UP2 : 20 % de l'unité foncière ; nouvelle parcelle créée après l'approbation et de moins de 1000 m² : 10 % (hors remembrement). UPac : 35 %",
+    "annexes": "UP1 et UP2 : une seule annexe de 25 m² au plus et une gloriette de 12 m² au plus par unité foncière",
+    "longueur_max": "plus grande longueur du bâtiment : 30 m en UP1, 25 m en UP2, sans objet en UPac",
+    "definition_lexique": "projection verticale de toutes les constructions ; exclus : constructions de moins de 0,60 m de haut, piscines enterrées dont le bassin fait jusqu'à 32 m², balcons et avant-toits jusqu'à 1,20 m, rampes PMR, ombrières photovoltaïques sur parkings (p.312)",
+    "pages": [
+      187,
+      188,
+      312
+    ]
+  },
+  "hauteur": {
+    "max_m": 8.5,
+    "regle": "8,50 m au faîtage en UP1, UP2 et UPac (extensions comprises). Construction en R+1 : emprise de l'étage limitée à 50 % de l'emprise du rez-de-chaussée",
+    "annexes_max_m": 3.5,
+    "annexes_en_limite_max_m": 2.5,
+    "gloriette_max_m": 4,
+    "annexes": "annexes non accolées : 3,50 m au faîtage, 2,50 m sur les limites (3,50 m pour projets jumelés) ; gloriettes 4 m",
+    "existant": "extension d'une construction plus haute : hauteur de l'existant possible",
+    "mesure": "différence entre le point le plus haut (faîtage ou sommet de l'acrotère) et le terrain existant avant travaux, mesurée en tout point ; exclus : antennes, cheminées, garde-corps, machineries, panneaux photovoltaïques (p.315)",
+    "pages": [
+      188,
+      315
+    ]
+  },
+  "recul_voie": {
+    "regle": "UP1 et UP2 : 25 m minimum du domaine public maritime ; 15 m minimum de l'alignement sur le boulevard Louis Lignon, le boulevard de l'Océan (place Meller au rond-point Louis Gaume), l'avenue Louis Gaume (jusqu'à l'avenue de l'Observatoire) et l'avenue de Biscarrosse ; 10 m minimum sur les autres voies. UPac : parcelles de 1000 m² ou moins entre 0 et 3 m de l'alignement ; plus de 1000 m² : 10 m ; hôtels sur les boulevards de l'Océan et Louis Gaume : 15 m. Extensions : mêmes règles. Hors agglomération : dispositions générales",
+    "UP1_UP2_min_m": 10,
+    "axes_principaux_m": 15,
+    "DPM_m": 25,
+    "espaces_verts_proteges": "implantation compatible avec les espaces verts intérieurs et bandes arborées protégés (L.151-19) délimités au plan ; reculs portés au plan par une trame ; à défaut, retrait pouvant être imposé",
+    "existant_non_conforme": "extension horizontale en conservant le recul, 50 % de l'emprise existante au plus ; surélévation au recul de la zone",
+    "annexes": "annexes non accolées au-delà de la première façade ; terrain à forte pente : annexes non habitables admises entre 0 et 3 m de l'alignement, sol au niveau de la chaussée à 30 cm près ; plusieurs voies : au-delà de la bande verte et à 10 m des autres voies ; gloriette entre 0 et 2 m du perré en bordure de Bassin",
+    "piscines": "UP1 : piscine interdite entre la construction et l'alignement ; UP2 : interdite à cet endroit sur terrain à forte pente ; admise (« pourront être admises ») si la maison est en fond de parcelle ou si la parcelle a plusieurs voies, au-delà de la bande verte ou à 10 m",
+    "nature_exception": "Les cas « pourront être admises » et le retrait « peut être imposé » sont des facultés du service instructeur",
+    "pages": [
+      184,
+      185,
+      186
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UP1 et UP2 : discontinu, 4 m minimum de toutes les limites ; façade sur voie de 15 m ou moins : 2 m minimum. UPac : continu, semi-continu ou discontinu (4 m) ; parcelles de 1500 à 2500 m² : semi-continu ou discontinu ; plus de 2500 m² : discontinu seulement",
+    "min_m": 4,
+    "parcelle_etroite_min_m": 2,
+    "existant_non_conforme": "extension en conservant le recul, 50 % au plus ; surélévation au recul de la zone",
+    "annexes": "annexes non accolées : en limite ou à 2 m",
+    "piscines": "4 m minimum",
+    "terrassements": "dans la bande de 0 à 4 m des limites, déblais et remblais au niveau du terrain voisin seulement",
+    "fosses": "clôtures interdites dans le lit des fossés",
+    "pages": [
+      186,
+      187,
+      192
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 15,
+    "texte": "15 m minimum entre deux constructions non contiguës ; annexes non accolées à 4 m de la construction principale ; piscines sans prescription",
+    "page": 187
+  },
+  "aspect_general": {
+    "texte": "Patrimoine L.151-19 : matériaux et composition d'origine respectés (annexe Prescriptions relatives au patrimoine local). Villas arcachonnaises et maisons « Gaume » : remplacement ou construction à leurs abords avec une architecture en relation avec l'existant. Terrassements limités à 0,80 m d'adaptation (sauf accès au sous-sol) ; terrasses et piscines adaptées au terrain",
+    "pages": [
+      188,
+      191,
+      192
+    ]
+  },
+  "toiture": {
+    "pente_pct": "25 à 40 %",
+    "pente_min_pct": 25,
+    "pente_max_pct": 40,
+    "regle": "Constructions neuves : tuile creuse ou tuile canal uniquement, couleur terre cuite (rouge vif, bruns sombres, jaunes interdits) ; extensions et annexes : même couverture que la construction principale ; existant : matériaux identiques ; pente 25 à 40 % ; débords de 0,50 m minimum",
+    "toit_terrasse": "aucune mention : la règle impose la tuile pour les constructions neuves",
+    "solaire": "panneaux solaires intégrés comme élément architectural",
+    "page": 190
+  },
+  "facades": {
+    "UP1": "façades maçonnées, constructions bardées de bois interdites (bardage admis pour annexes, extensions limitées sur voie et bâtiments hors du commun)",
+    "UP2": "bardage bois admis, aspect chalet alpin (madriers, rondins) interdit",
+    "maconneries": "enduites et peintes en blanc ou blanc cassé",
+    "bardages": "planches verticales avec couvre-joints, bois naturel non vernis (bois rouges interdits), peint blanc ou blanc cassé, ou grisé",
+    "menuiseries": "bandeaux, avant-toits, boiseries, menuiseries, portails : RAL listés (8015 marron, 8014 brun sépia lus, liste possiblement incomplète)",
+    "commerces": "local intégré à l'immeuble, façades fantaisistes interdites, vitrines et distributeurs en façade interdits",
+    "pages": [
+      188,
+      189,
+      190,
+      191
+    ]
+  },
+  "ouvertures": {
+    "texte": "Menuiseries peintes selon les RAL de la zone ; pas d'autre règle",
+    "pages": [
+      189,
+      190
+    ]
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites (garage, carport, abri, pool-house, pergola accolée...), accolée sur 50 % au moins ou non, sans accès direct depuis la construction principale ; annexes accolées soumises aux règles de la construction principale ; piscines non couvertes non annexes ; annexes habitables interdites (p.310)",
+    "nombre": "une seule annexe par unité foncière en UP1 et UP2, 25 m² d'emprise au plus, plus une gloriette de 12 m²",
+    "hauteur_max_m": 3.5,
+    "implantation": "au-delà de la première façade ; en limite ou à 2 m ; 4 m de la construction principale",
+    "couverture": "même matériau que la construction principale",
+    "piscines": "4 m des limites ; restrictions devant la maison en UP1 et UP2 ; bassin jusqu'à 32 m² hors emprise ; piscine exclue de la pleine terre",
+    "pages": [
+      185,
+      186,
+      187,
+      188,
+      190,
+      310,
+      312
+    ]
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.2,
+    "limites_max_m": 1.8,
+    "sur_voie": "clôture maçonnée basse enduite et peinte ou chaulée en blanc, ou planches de bois verticales non jointives ; 1,20 m maximum ; mur bahut de 0,60 m au plus si surmonté d'un grillage ou d'une lisse doublé d'une haie ; portails en bois peint ou aluminium aspect bois, pas plus hauts que la clôture ; PVC interdit",
+    "limites_separatives": "maçonnerie proscrite (sauf prolongement de l'existant) ; 1,80 m maximum ; grillage doublé d'une haie vive, ou muret de 0,80 m au plus surmonté d'un grillage doublé d'une haie ; murs et clôtures pleines en bois interdits",
+    "interieures": "clôtures intérieures, pare-vues et pare-vent interdits",
+    "perres": "garde-corps sur perré de 1 m au plus, couleur claire",
+    "pages": [
+      12,
+      190,
+      191
+    ]
+  },
+  "espaces_libres": {
+    "UP1_UP2_pleine_terre_pct": 70,
+    "UPac_pleine_terre_pct": 40,
+    "texte": "UP1 et UP2 : 70 % de pleine terre, ou maintien de la pleine terre existante si elle est déjà inférieure. UPac : 40 %",
+    "plantations": "2 arbres replantés pour 1 abattu, obligatoirement des pins maritimes ; espaces L.151-19/L.151-23 sans arbres à planter ; 1 arbre pour 4 places ; essences locales",
+    "definition_lexique": "espaces non bâtis, non minéralisés ; parkings (y compris evergreen), bandes d'accès imperméabilisées, piscines exclus (p.313-314)",
+    "pages": [
+      192,
+      193,
+      313
+    ]
+  },
+  "stationnement": {
+    "logement": "habitation individuelle : 2 places par logement ; collectif : 1 place par logement aidé, 1 place jusqu'au T2, 2 à partir du T3",
+    "commerce": "2 places jusqu'à 50 m² de surface de vente puis 1 place par tranche au-delà",
+    "espaces_proteges": "dans les espaces L.151-19 et L.151-23, seules des allées hors enrobé",
+    "perimetre_moderation": "normes non applicables dans un « périmètre de modération » non défini dans le texte lu",
+    "dimensions": "5 m x 2,40 m",
+    "pages": [
+      193,
+      194
+    ]
+  },
+  "terrain_forte_pente": {
+    "texte": "Pente moyenne de plus de 10 % et pente de 20 % ou plus dans les 10 m depuis la voie ; rampes de garage de 15 % au plus si pente de 20 % ou plus. Ouvre droit à un garage de 25 m² dans les espaces protégés et à des annexes en bordure de voie",
+    "pages": [
+      183,
+      185,
+      318
+    ]
+  },
+  "reseaux": {
+    "renvoi": "Le chapitre de zone renvoie aux dispositions générales",
+    "eau_potable": "raccordement obligatoire (règlement COBAS)",
+    "eaux_usees": "raccordement au réseau public si desservi ; à défaut assainissement autonome si la parcelle le permet",
+    "eaux_pluviales": "infiltration obligatoire sur le site, ouvrages dimensionnés pour 50 l/m² imperméabilisé ; fossés et crastes conservés à ciel ouvert ; en zone U, recul de 1,50 m de part et d'autre de l'axe d'un fossé, d'une craste ou d'une canalisation pluviale ; clôtures à plus de 1 m du haut de berge",
+    "seuil": "seuil du bâti à +30 cm minimum au-dessus du terrain naturel et au-dessus de la voirie, sauf dérogation du SIBA",
+    "incendie": "secteur suffisamment pourvu en réseau incendie ; OAP au contact du massif forestier : bande de 50 m non bâtie",
+    "reseaux_divers": "en souterrain ou câbles torsadés",
+    "dechets": "opérations de plus de 2 lots ou logements : emplacement de collecte en bordure de voie pouvant être demandé, plus un par tranche de 5",
+    "pages": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Espaces verts intérieurs protégés et bandes arborées L.151-19 / L.151-23 : quasi inconstructibles, reportés au plan de zonage ; ils fixent en pratique les reculs (p.183, 185)",
+    "Site classé ou inscrit et abords de la dune du Pyla possibles : avis ABF à vérifier (servitudes non lues)",
+    "Bande littorale et espaces proches du rivage (loi Littoral) : recul de 25 m du domaine public maritime en UP1 et UP2 (p.184)",
+    "Nouvelle parcelle de moins de 1000 m² après approbation : emprise réduite à 10 % (p.187)",
+    "Accès : « profondeur limitée à 0 m », coquille probable (p.196)",
+    "Stationnement : « périmètre de modération » cité sans définition (p.193)",
+    "Liste des RAL autorisés en partie illisible (image p.189)",
+    "Risque feu de forêt (couvert de pins) : débroussaillement (p.17)",
+    "Division (R.151-21) : règles appréciées lot par lot sauf habitat collectif ou social ; phrase contradictoire sur les opérations de plus de 800 m² (p.184)",
+    "Maison individuelle et extension : possibles (logement autorisé en UP1 et UP2 ; en UPac seulement lié à l'activité), sous fortes contraintes (emprise 20 %, pleine terre 70 %, 15 m entre constructions)"
+  ]
+}

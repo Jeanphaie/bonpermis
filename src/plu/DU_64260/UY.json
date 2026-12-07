@@ -1,0 +1,198 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. Lu en entier : sommaire (p.2), définitions (p.3-14), dispositions générales (p.15-18), zone UY (p.101-108). Non lu : règlement graphique (marges de reculement de certaines voies calculées depuis l'axe, espaces verts protégés, couloirs de lignes électriques, limites des secteurs UYp, UYc, UYh et de la zone des Joncaux), plan des servitudes aéronautiques, PPR littoral, OAP. Le recul sur voie est fixé par le plan pour certaines voies, sinon par le texte. Hauteur et emprise fixées par le texte. Texte extrait correct.",
+  "document": {
+    "nom": "PLU d'Hendaye, règlement écrit (pièce 3.1), modification simplifiée n°3",
+    "partition": "DU_64260",
+    "gpu_doc_id": "a163dce2c5fb4efa472dbab742064ff2",
+    "idurba": "64260_PLU_20250329",
+    "fichier": "64260_reglement_20250329.pdf",
+    "approbation": "2025-03-29",
+    "approbation_a_verifier": "date de la modification simplifiée n°3 approuvée en Conseil communautaire le 29 mars 2025 (page de garde). Le Géoportail donne une date de validité du zonage au 22/02/2020, probablement l'approbation initiale du PLU",
+    "communes": [
+      "Hendaye"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Hendaye",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone principalement destinée aux établissements commerciaux, industriels, artisanaux, tertiaires et de loisirs. Secteurs : UYp (port), UYc (commerces de plus de 300 m² de surface de vente, interdits ailleurs dans la zone), UYh (hébergement de publics spécifiques : étudiants, foyers de travailleurs, EHPAD, maisons de retraite, hébergement d'urgence, CHRS, CADA). Clôtures soumises à déclaration préalable ; démolitions soumises à permis de démolir",
+    "pages": [
+      16,
+      101
+    ]
+  },
+  "interdits": {
+    "texte": "Agriculture et forêt ; habitation sauf en UYh ; sports motorisés ; caravanes isolées ; camping et caravanage ; carrières ; garages collectifs de caravanes ; parcs résidentiels de loisirs ; commerces de plus de 300 m² de surface de vente hors UYc",
+    "espaces_verts_proteges": "Constructions interdites sauf celles de l'article 2 ; affouillements et exhaussements de plus de 2 m sur 100 m² ou plus interdits sauf permis de construire",
+    "secteur_p": "Opérations créant une rupture de proportion importante avec le tissu avoisinant interdites",
+    "page": 101
+  },
+  "autorises_sous_conditions": {
+    "ppr": {
+      "texte": "Occupations admises sous réserve du Plan de prévention des risques littoraux (PPRL) annexé",
+      "page": 101
+    },
+    "joncaux": {
+      "texte": "Constructions d'activité dans la zone des Joncaux si la cote minimale des constructions est de 4,00 m NGF",
+      "cote_min_ngf_m": 4,
+      "page": 101
+    },
+    "icpe": {
+      "texte": "Installations classées si nuisances compatibles ; agrandissement ou transformation si diminution sensible des dangers",
+      "page": 101
+    },
+    "commerce": {
+      "texte": "Commerces de plus de 300 m² de surface de vente seulement en UYc",
+      "page": 102
+    },
+    "habitat": {
+      "texte": "Habitation seulement s'il s'agit d'hébergement de publics spécifiques en secteur UYh",
+      "page": 102
+    },
+    "secteur_p": {
+      "texte": "Secteurs indicés « p » : constructions nouvelles admises si elles respectent la définition d'une extension limitée de l'urbanisation et la morphologie environnante. Aucun chiffre",
+      "page": 102
+    },
+    "espaces_verts_proteges": {
+      "texte": "Seuls admis : stationnement en surface non imperméabilisé, extension mesurée hors de l'espace entre façade et clôture sur rue, sous-sol sans abattage d'arbres, annexes",
+      "page": 102
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique après sinistre d'un bâtiment régulièrement édifié",
+      "page": 102
+    },
+    "cours_eau": {
+      "texte": "En bordure des cours d'eau, passage des engins d'entretien",
+      "page": 102
+    }
+  },
+  "acces": {
+    "regle": "Desserte adaptée à l'importance du projet et à la lutte incendie ; refus possible si accès dangereux. Servitude pouvant valoir accès. Impasses admises si parti d'aménagement délibéré, avec retournement",
+    "nombre": "pas de limite du nombre ni de la largeur des accès en UY",
+    "page": 102
+  },
+  "emprise": {
+    "max_pct": 75,
+    "regle": "Coefficient d'emprise au sol de 75 % au plus du terrain d'assiette du projet",
+    "evp": "phrase inachevée pour les espaces verts protégés : « la surface totale d'emprise au sol des constructions autorisées à l'intérieur de la trame E.V.P. portée au plan. » sans plafond chiffré",
+    "evp_max_m2": null,
+    "cours_eau": "Bande inconstructible et accessible de 4 m au moins le long des rivières et ruisseaux, portée au plan",
+    "pages": [
+      8,
+      105
+    ]
+  },
+  "hauteur": {
+    "prospect_rue": "Hauteur de tout point au plus égale à la distance horizontale au point le plus proche de l'alignement opposé (H ≤ L), mesurée depuis le sol extérieur fini",
+    "max_m": 12,
+    "UYp_max_m": 10,
+    "lignes_electriques_max_m": 8,
+    "regle": "12 m en tout point. UYp : 10 m en tout point, installations techniques sans surface de plancher au-delà si elles respectent le plan de servitudes aéronautiques. Couloirs de lignes électriques : 8 m hors tout",
+    "exceptions": "Hauteurs différentes « peuvent être autorisées » : constructions des alinéas c à h de l'ancien article R.422-2 si justifiées techniquement, équipements collectifs, équipements de sport, loisirs et culture",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "recul_voie": {
+    "regle": "Marges de reculement portées au plan pour certaines voies, calculées depuis l'axe. Autres voies : 5 m depuis l'alignement si la voie a plus de 10 m, sinon 10 m depuis l'axe",
+    "min_m": 5,
+    "min_axe_m": 10,
+    "admises": "« Pourront être admises » : équipements d'intérêt général",
+    "imposees": "« Pourront être imposées » : ordonnance architecturale, espaces publics, arbres, sécurité, angle de deux rues, services publics",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 104
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 2 m au moins. En limite de zone UY avec une zone UB, UC ou UD : L ≥ H - 5 m",
+    "min_m": 2,
+    "saillies": "débords de toit, contreforts, murets dans la bande de recul",
+    "exceptions": "« Peut être accordée » pour les services publics justifiés techniquement",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 105
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "Baies des pièces principales et bureaux non masquées sous un angle de plus de 45° ; 2 m au moins entre deux constructions non contiguës",
+    "page": 105
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (constructions, clôtures, lotissements) en cas d'atteinte aux lieux. Recherche de qualité des volumes, façades, peintures et toitures ; façades latérales, postérieures et annexes traitées avec le même soin que la façade principale",
+    "page": 106
+  },
+  "toiture": {
+    "types": "non réglementée au-delà de la recherche de qualité",
+    "pente": null,
+    "page": 106
+  },
+  "facades": {
+    "regle": "toutes façades et annexes traitées avec le même soin que la façade principale",
+    "page": 106
+  },
+  "ouvertures": {
+    "regle": "non réglementées",
+    "page": 106
+  },
+  "annexes": {
+    "regle": "traitées avec le même soin que la façade principale ; pas de règle d'implantation propre",
+    "piscines": "pas de règle propre ; eaux de vidange neutralisées vers le pluvial, filtres vers l'assainissement",
+    "pages": [
+      103,
+      106
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "regle": "Aucune hauteur fixée ; refus ou prescriptions possibles",
+    "formalite": "déclaration préalable obligatoire",
+    "pages": [
+      101,
+      106
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "texte": "10 % au moins du terrain d'assiette en pleine terre traitée en espace vert. Un arbre de haute tige d'essence locale peut être exigé par 600 m² constructibles. Haies mono-spécifiques à éviter. Espaces verts à protéger : seuls ouvrages hydrauliques, aires de sport, ouvrages publics, voiries prévues",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement",
+    "hotel": "1 place par chambre",
+    "commerce_bureaux": "1 place pour 60 m² (surface hors œuvre nette, notion abrogée)",
+    "entrepots_usines": "1 place pour 100 m²",
+    "dimensions": "5,00 x 2,50 m (PMR 3,30 m), dégagement 5 m ; en épi dégagement 4 m ; longitudinales 5 x 2 m",
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau public en séparatif obligatoire ; eaux industrielles sous convention et prétraitement",
+    "eaux_pluviales": "dispositifs à la charge du constructeur ; stockage pour une pluie cinquantennale",
+    "reseaux_divers": "en souterrain ou dissimulés",
+    "dechets": "emplacement ordures ménagères sur le terrain",
+    "pages": [
+      103,
+      104
+    ]
+  },
+  "vigilance": [
+    "Habitation interdite en UY sauf hébergement de publics spécifiques en UYh : pas de maison individuelle ni d'extension d'habitation (p.101, 102)",
+    "Zone des Joncaux : plancher des constructions d'activité à 4,00 m NGF au moins (p.101) ; PPRL applicable à toute la zone. Limite de la zone des Joncaux non définie dans le texte",
+    "Secteur UYp (port) : 10 m de hauteur et plan de servitudes aéronautiques à respecter (p.105, 106)",
+    "Couloirs de lignes électriques : 8 m hors tout (p.106), voir plan",
+    "Marges de reculement portées au plan pour certaines voies, comptées depuis l'axe (p.104)",
+    "Espaces verts protégés : plafond d'emprise manquant dans le texte (phrase inachevée, p.105)",
+    "Limite avec UB, UC ou UD : retrait L ≥ H - 5 m (p.105)",
+    "Les dispositions générales listent un secteur UYp et le chapitre parle aussi de secteurs indicés « p » (extension limitée de l'urbanisation) : UYp port et UYp « loi Littoral » peuvent se confondre (p.16, 101, 102)"
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (identique à la pagination imprimée). Lu en entier : sommaire (p.1-8), dispositions communes du Titre I (p.9-94), zones U et AU (p.95-182), lexique (p.240-262). Non lu : zones A et N (p.183-239), listes d'espèces végétales (p.262-295), fiches typologiques (p.296-305), bâtiments pouvant changer de destination (p.306-308), fiches patrimoniales (p.309 et suivantes), règlement graphique (24 planches), OAP, annexes (PPRI de Tarnos 2011, PPRT LBC, SPR de la Cité des Forges, SUP, obligations légales de débroussaillement, zonage pluvial). Le texte extrait est lisible, pas de perte de lettres gênante relevée. Présence de la zone à Tarnos établie par requête WFS du zonage (data.geopf.fr) croisée avec un contour communal simplifié, le 2026-12-07 ; zones en limite de commune à confirmer. Hauteur et emprise fixées par le texte à partir des indices de la zone (40 % et 9 m), pas par un plan.",
+  "document": {
+    "nom": "PLUi du Seignanx, 3.1 règlement écrit",
+    "partition": "DU_244000659",
+    "gpu_doc_id": "51d09b5e91053e9415f674770a5bb599",
+    "idurba": "244000659_PLUi_20251218",
+    "fichier": "244000659_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date de la délibération du conseil communautaire citée en page de garde (p.1, « Version Approbation ») et dans le nom du document ; publié sur le Géoportail de l'urbanisme le 27/01/2026, statut en vigueur",
+    "communes": [
+      "Biarrotte",
+      "Biaudos",
+      "Ondres",
+      "Saint-André-de-Seignanx",
+      "Saint-Barthélemy",
+      "Saint-Laurent-de-Gosse",
+      "Saint-Martin-de-Seignanx",
+      "Tarnos"
+    ]
+  },
+  "zone": "U40.9sdu",
+  "commune": "Tarnos",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte à dominante d'habitat, accueillant des fonctions économiques de centralité (commerces de moins de 300 m² de surface de vente). Indices : 40 = emprise au sol maximale en %, 9 = hauteur maximale en mètres",
+    "page": 118
+  },
+  "destinations_autorisees": {
+    "texte": "logement, hébergement, accueil de clientèle, cinéma, hôtels, bureaux et locaux des administrations, établissements d'enseignement, de santé et d'action sociale, salles de spectacle, équipements sportifs, lieux de culte, autres ERP, bureau, centre de congrès, cuisine dédiée à la vente en ligne ; artisanat et commerce de détail et restauration sous condition. Non autorisés : exploitation agricole et forestière, commerce de gros, autres hébergements touristiques, locaux techniques des administrations, industrie, entrepôt",
+    "page": 119
+  },
+  "interdits": {
+    "texte": "carrières ; remblais et exhaussements non nécessaires aux constructions, voies, accès, gestion des eaux pluviales ou défense incendie (aucun remblai en zone d'aléa inondation par débordement ou remontée de nappe) ; affouillements non nécessaires ; décharges ; dépôts de véhicules ; caravanes ; résidences démontables ; résidences mobiles de loisirs ; habitations légères de loisirs ; parcs résidentiels de loisirs",
+    "pages": [
+      119,
+      120
+    ]
+  },
+  "autorises_sous_conditions": {
+    "commerce_restauration": {
+      "texte": "artisanat, commerce de détail et restauration seulement s'ils créent moins de 300 m² de surface de vente ; implantation groupée dans les centralités, les implantations isolées pouvant être refusées",
+      "page": 120
+    },
+    "mixite_fonctionnelle": {
+      "texte": "activités, commerces et services intégrés de préférence aux constructions résidentielles mixtes et groupés dans les centralités ; implantations isolées et constructions monofonctionnelles sur un seul niveau pouvant être refusées",
+      "page": 121
+    },
+    "risque_feu": {
+      "texte": "Projets en contact avec l'aléa fort incendie de forêt ou dedans : conditions du paragraphe 2.5 du Titre I ; tout projet exposé à un risque peut être refusé ou assorti de prescriptions (R.111-2)",
+      "page": 120
+    }
+  },
+  "mixite_sociale": {
+    "texte": "Dans les secteurs de mixité sociale du plan (toutes les zones U et AU), opération aboutissant à 3 logements ou plus dans les 15 ans suivant l'autorisation : 3 logements 1 social ; 4 et 5 logements 2 ; 6 et 7 logements 3 ; 8 et 9 logements 4 (LLS ou BRS) ; 10 à 19 logements 50 % (dont 40 % mini de l'opération en LLS, solde en BRS) ; 20 et plus 60 % (dont 40 % mini en LLS, solde en BRS). À Tarnos, les LLS visent les PLAI et PLUS",
+    "exclusions": "reconstruction à l'identique ou après sinistre, logements d'urgence, maisons de retraite et foyers",
+    "pages": [
+      31,
+      32,
+      33
+    ]
+  },
+  "acces": {
+    "regle": "permission de voirie avant tout dépôt en agglomération ; nouveaux accès individuels interdits sur routes départementales hors agglomération ; nombre d'accès limité, mutualisation recherchée",
+    "largeur_min": "3 m jusqu'à 2 logements ou 2 lots ; 5 m au-delà (logements existants et créés comptés)",
+    "recul_portail": "recul de 5 m non clôturé, hors chaussée, à proposer sur l'opération comme espace de manoeuvre, sauf contrainte technique",
+    "revetement": "accès privés des projets de moins de 400 m² de surface de plancher en revêtement perméable, sauf pente de plus de 15 %",
+    "impasses": "à éviter, aires de retournement exigées au besoin",
+    "pages": [
+      84,
+      86
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "40 % de la superficie de l'unité foncière du projet située dans la zone (exemple du texte : U40.9, 1 000 m² donnent 400 m²)",
+    "definition_lexique": "projection verticale de la construction, débords et surplombs inclus ; comptés : balcons et débords soutenus, dépendances, piscines couvertes ou non ; exclus : modénatures, débords non soutenus, sous-sols enterrés, murs de clôture, terrasses non couvertes de plain-pied",
+    "pages": [
+      121,
+      122,
+      248
+    ]
+  },
+  "hauteur": {
+    "max_m": 9,
+    "regle": "9 m (second indice de la zone)",
+    "mesure": "depuis le terrain naturel avant travaux, au pied de la façade donnant sur la voie ouverte à la circulation publique qui dessert le projet (la plus élevée si plusieurs voies), jusqu'à l'égout du toit ou au sommet de l'acrotère (toiture-terrasse ou attique). Antennes, cheminées, machineries et garde-corps ajourés exclus. Terrain en pente : point médian de chaque face ou section de 20 m au plus",
+    "bonus_exemplarite": "non applicable (hauteur maximale de 9 m ou moins)",
+    "alternatives": "Hauteurs et implantations adaptées « pourront être autorisées ou prescrites » pour préserver des vues d'intérêt collectif, s'harmoniser avec la hauteur des constructions voisines ou s'adosser à un bâtiment existant ; règles différenciées admissibles pour des projets innovants ou artistiques. Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      122,
+      125,
+      50,
+      250,
+      252
+    ]
+  },
+  "recul_voie": {
+    "en_agglomeration": "Voies communales, intercommunales et départementales en agglomération : recul d'au moins 5 m par rapport à l'alignement, « avant-toits inclus ». Le recul s'applique à la façade, balcons et terrasses compris, sans compter les avant-toits jusqu'à 50 cm de débord. Même retrait par rapport aux parcs, places publiques et voies douces non associées à une chaussée",
+    "min_m": 5,
+    "hors_agglomeration": "Après avis du gestionnaire, recul par rapport aux routes départementales selon leur catégorie : catégorie 1 (RD 85, RD 810, RD 817) 50 m de l'axe ; catégorie 2 (RD 12) 35 m ; catégorie 3 (RD 26, RD 54, RD 81 et RD 154 selon les secteurs, RD 254, RD 362, RD 384) 25 m ; catégorie 4 (RD 81, RD 154, RD 181, RD 393, RD 427) 15 m. Reculs moindres possibles à titre exceptionnel sur accord du gestionnaire",
+    "loi_barnier": "Hors espaces urbanisés : bande inconstructible de 100 m de l'axe des autoroutes, routes express et déviations et de 75 m des autres routes à grande circulation (L.111-6), sauf exceptions dont l'extension et le changement de destination de l'existant",
+    "exceptions": "Implantations autres « autorisées ou prescrites » pour poursuivre un alignement de façades existant ou créer un front bâti (commerces, services). Les services publics et équipements d'intérêt collectif sont hors de la règle des 5 m. Dispositions contraires possibles au plan de zonage",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "voie_publique_lexique": "voie ouverte à la circulation publique, de statut public ou privé ; la limite d'un emplacement réservé de voirie tient lieu d'alignement",
+    "pages": [
+      34,
+      35,
+      36,
+      261
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Non réglementé : implantation libre, en limite ou en retrait",
+    "min_m": null,
+    "page": 122
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "non réglementé",
+    "page": 122
+  },
+  "aspect_general": {
+    "texte": "Intégration harmonieuse ; refus ou prescriptions possibles au titre de R.111-27. Conception bioclimatique, adaptation au terrain naturel avec terrassements limités au pourtour direct de la construction (1,5 m), recherche d'alignements de façades, faîtages et reculs, sobriété foncière (développement en étages plutôt que de plain-pied)",
+    "espaces_exterieurs_prives": "opérations collectives à partir de 3 logements : espaces extérieurs privatifs (rez-de-jardin, loggia, balcon, terrasse) d'au moins 20 % de la surface de plancher de chaque logement ou de l'opération",
+    "faune": "constructions de plus de 100 m² de surface de plancher : espaces d'accueil pour la faune (nichoirs, gîtes, abris)",
+    "extensions_annexes": "en harmonie avec le bâtiment principal",
+    "style": "inspiration possible des fiches typologiques du Seignanx (ferme du Séqué, ferme des Barthes, maison de bourg, maison ouvrière, maison basco-landaise, villa des années 50 et 60) ou traitement contemporain en harmonie avec le paysage local",
+    "volumetrie": "volumes simples et compacts, appréciés au regard des constructions environnantes (faîtages, nombre de pans, niveaux, façades, accès)",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "toiture": {
+    "debord": "constructions en limite séparative : aucun débord de toit sur le fonds voisin, chéneau possible sur le mur séparatif",
+    "pentes": "nombre de pentes limité (volumes simples) sauf cas particuliers justifiés ; inclinaison « entre 30 à 45 % »",
+    "tuiles": "tuiles canal, romanes (à emboîtement) ou mécaniques dites de Marseille, choisies selon le modèle originel et la pente ; tuiles de teinte foncée (noir, gris, brun foncé) interdites",
+    "toiture_terrasse": "habitation : toitures-terrasses autorisées à Ondres et Tarnos, de préférence végétalisées (30 cm de terre au moins pour être comptées végétalisées)",
+    "pages": [
+      123
+    ],
+    "pente_pct": {
+      "min": 30,
+      "max": 45
+    },
+    "a_verifier": "les autres zones écrivent 30°/58 % à 45°/100 % ; ici « 30 à 45 % » (environ 17° à 24°), probable erreur de plume"
+  },
+  "facades": {
+    "habitation": "Teintes sobres et limitées, contraste entre murs et menuiseries. Recommandé : murs du blanc au sable clair ; boiseries, volets et menuiseries en teintes vives basco-landaises (rouge, vert, bleu) ou pastel (vert, bleu, gris clair), blanc possible. Gouttières de la teinte des façades ou des menuiseries, ou aspect zinc",
+    "materiaux": "matériaux destinés à être recouverts (parpaing, brique creuse, béton cellulaire) obligatoirement enduits ou couverts ; bardage bois admis en pose verticale, aspect naturel possible ; éléments décoratifs d'origine conservés ; enduit à la chaux pour le bâti ancien (exemple donné)",
+    "interdits": "matériaux de couleur vive ou d'aspect brillant, sauf petits éléments accessoires (stores, menuiseries, auvents)",
+    "equipements_techniques": "climatiseurs, pompes à chaleur, pompes de piscine, citernes, etc. : non visibles depuis le domaine public, intégrés aux volumes ou dans une annexe ; nuisances sonores limitées. Aires de stockage masquées",
+    "batiments_economiques": "tonalité claire privilégiée ; éléments de couleur verticaux sur moins de 20 % des surfaces ; menuiseries d'une couleur différente de la façade",
+    "nature": "pour l'habitat, teintes « recommandées » et non imposées (hors éléments et secteurs patrimoniaux, où elles sont prescriptives)",
+    "pages": [
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "ouvertures": {
+    "regle": "ouvertures intégrées harmonieusement dans la composition des façades (proportions, alignements, symétries des ouvertures existantes)",
+    "page": 44
+  },
+  "performances_energetiques": {
+    "photovoltaique": "à favoriser ; panneaux épousant la pente, posés de préférence en bas de pente (près de l'égout), en composition avec les ouvertures ; pose en escalier interdite sauf sur toiture-terrasse ; panneaux sans cadre apparent à privilégier sur le bâti patrimonial",
+    "grandes_toitures": "bâtiments commerciaux, industriels, artisanaux, administratifs, bureaux, entrepôts, équipements, parcs couverts créant plus de 500 m² d'emprise au sol : énergie renouvelable ou végétalisation sur au moins 50 % de la toiture et des ombrières",
+    "bonus_hauteur": "constructions certifiées exemplaires (énergie ou environnement) : dépassement de hauteur jusqu'à 30 %, dans la limite d'un étage, seulement dans les zones U et AU dont la hauteur maximale dépasse 9 m",
+    "eau_de_pluie": "opérations de 3 logements et plus et constructions de plus de 500 m² de surface de plancher : système de valorisation des eaux pluviales",
+    "pages": [
+      48,
+      49,
+      50
+    ]
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites, sur la même unité foncière, à faible distance, accolée ou non, sans accès direct à la construction principale (garage, abri de jardin, local technique, local de piscine, piscine)",
+    "piscines": "pas de règle propre d'implantation : la piscine est une annexe et une construction ; elle compte dans l'emprise au sol (couverte ou non) et dans les surfaces imperméabilisées à compenser ; local technique et pompe non visibles depuis le domaine public ; en contact avec l'aléa fort feu de forêt, piscine à 6 m de la limite (ou dans la bande de 12 m selon le paragraphe suivant)",
+    "pages": [
+      22,
+      44,
+      48,
+      88,
+      241,
+      248
+    ],
+    "hauteur_max_m": null,
+    "implantation": "pas de règle propre ; limites séparatives non réglementées, recul de 5 m sur voie",
+    "stationnement": "pas de place exigée pour une annexe"
+  },
+  "clotures": {
+    "obligatoire": "non, les clôtures ne sont pas obligatoires",
+    "types": "1) haie d'essences locales (label « végétal local ») ; 2) dispositif à claire-voie (grille, grillage, barreaudage, lisses) à vides majoritaires, identique sur tout le linéaire ; 3) mur plein, autorisé seulement à Ondres, Saint-André-de-Seignanx et Saint-Laurent-de-Gosse et dans les règles alternatives. Types 2 et 3 idéalement doublés d'une haie",
+    "mur_plein_tarnos": "non autorisé à Tarnos hors règles alternatives",
+    "hauteur_voie_max_m": 1.6,
+    "hauteur_limites_max_m_tarnos": 1.6,
+    "hauteur_limites_autres_communes_m": 1.8,
+    "mesure": "hauteur totale mesurée à partir du terrain naturel ; la clôture suit la pente, avec ou sans paliers",
+    "portails": "hauteur cohérente avec la clôture ; piliers pouvant dépasser de 30 cm au plus la hauteur maximale",
+    "interdits": "végétaux artificiels, matériaux occultants (type bâche), matériaux non recouverts sur les deux faces, essences envahissantes",
+    "operations_ensemble": "à partir de 3 logements ou 3 lots : un seul type de clôture, réalisé par l'aménageur",
+    "inondation": "transparence hydraulique en zone inondable (PPRI, atlas) et dispositif laissant circuler l'eau en zone de remontée de nappe",
+    "continuites_ecologiques": "dans les trames vertes et bleues et en limite des zones A et N : libre circulation de la faune, hauteur limitée, non vulnérantes",
+    "alternatives": "hauteur supérieure ou autre type, mur plein compris, « peuvent être admis » : clôtures patrimoniales, poursuite d'une clôture existante (mur plein existant conservé et rehaussé d'une claire-voie dans les hauteurs autorisées), coffrets techniques (2 m linéaires), sécurité d'équipements publics ou d'activités, bruit en bord de route de catégorie 1 hors agglomération",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "intimite_en_limite": "dispositif plein de 1,8 m de haut sur 5 m de long dans le prolongement d'une construction en limite : exclu à Tarnos",
+    "berges_reseaux": "clôtures non démontables à 5 m au moins du haut de berge ; clôtures à 3 m de part et d'autre des canalisations et ouvrages pluviaux",
+    "pages": [
+      51,
+      52,
+      54,
+      55,
+      56,
+      92
+    ]
+  },
+  "espaces_libres": {
+    "abords": "aménagés et plantés en essences locales (label « végétal local ») ; essences envahissantes interdites ; arbres majeurs (plus de 5 m) conservés, sinon 2 arbres replantés pour 1 supprimé",
+    "operations_ensemble": "à partir de 3 logements ou 3 lots : 10 % au moins du terrain en espaces libres communs (hors stationnement et voies, jardins privatifs exclus), dont la moitié au moins d'un seul tenant",
+    "sea_coefficients": "pleine terre 1 ; espace vert sur dalle ou toiture avec au moins 30 cm de terre 0,7 ; surface semi-perméable 0,5 ; végétalisation verticale 0,5 ; surface imperméable 0",
+    "sea_regle": "part minimale de surfaces éco-aménageables = 100 % moins le CES autorisé moins 10 %, appliquée à l'unité foncière pour toute construction nouvelle ou extension (à chaque lot dans les opérations d'aménagement)",
+    "sea_alternatives": "non applicable à la réhabilitation ou au changement de destination dans le volume existant ni aux équipements de sécurité ou d'accessibilité ; compensation d'imperméabilisation possible pour les extensions",
+    "pleine_terre_lexique": "sol majoritairement en terre végétale ; stationnements et accès exclus sauf s'ils ne sont pas artificialisés",
+    "trames_vertes_bleues": "dans les continuités écologiques de niveau 1 et 2 du plan : aménagements et constructions interdits, constructions à 10 m au moins des berges de plans d'eau et zones humides, revêtements imperméables interdits ; extension de l'existant limitée à 20 % de la surface de plancher une fois tous les 10 ans en niveau 2 ; déclaration préalable à moins de 5 m",
+    "patrimoine_paysager_L151_19": "éléments conservés, constructions interdites dans les secteurs identifiés, recul des constructions au-delà de la projection du houppier plus 2 m",
+    "pages": [
+      60,
+      62,
+      63,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      75,
+      256
+    ],
+    "sea_min_pct": 50,
+    "pleine_terre_min_pct": null,
+    "texte": "Part minimale de surfaces éco-aménageables : 100 - 40 - 10 = 50 % de l'unité foncière (calcul pondéré, pleine terre à 1). Pas de pourcentage de pleine terre distinct"
+  },
+  "stationnement": {
+    "logement": "1 place par logement de 1 à 2 pièces, 2 places par logement de 3 pièces ou plus, plus 1 place visiteur par tranche de 4 logements",
+    "bonne_desserte_tc": "dans le périmètre de bonne desserte en transport en commun (plan) : 1 place par logement plus 1 place visiteur par tranche de 4 logements",
+    "logement_social": "pas plus d'1 place par logement conventionné",
+    "autres_destinations": "proportionné aux besoins, sur justifications (hébergement, commerces, équipements, activités)",
+    "extension_annexe": "pas de place nouvelle pour une extension d'habitation sans nouveau logement ni pour une annexe ; réhabilitation dans le volume existant : rien, sauf logements créés",
+    "arrondi": "décimale supérieure à 5 arrondie au-dessus, sinon en dessous",
+    "impossibilite": "concession ou acquisition dans un parc proche, à défaut exonération possible",
+    "amenagement": "places (hors circulations) en revêtement perméable ; 1 arbre pour 4 places extérieures ; parkings en rez-de-chaussée réversibles (2,7 m entre dalles au moins) ; précâblage recharge électrique",
+    "reduction": "jusqu'à 25 % en cas de mutualisation ; 3 places en moins par véhicule électrique ou en autopartage mis à disposition",
+    "velos": "au moins 2 emplacements ; 1 par logement jusqu'à 2 pièces, 2 par logement à partir de 3 pièces (ensembles d'au moins 2 logements) ; 1,5 m² par emplacement",
+    "pages": [
+      76,
+      77,
+      79,
+      80,
+      81,
+      82
+    ]
+  },
+  "reseaux": {
+    "eaux_usees": "raccordement au réseau collectif là où il existe, réseau séparatif ; sinon assainissement non collectif conforme ; contrôle au dépôt du permis",
+    "eaux_pluviales": "infiltration à la parcelle privilégiée ; compensation et étude de sol avec tests d'infiltration (Porchet, 2 tests si parcelle de moins de 1 500 m²) dès 20 m² nouvellement imperméabilisés en zone U et AU ; stockage de 60 l par m² imperméabilisé (1 m³ minimum) ; débit de fuite 3 l/s/ha (1 l/s minimum) ; vidange en 24 h environ, 48 h maximum ; trop-plein vers la voirie ou le réseau interdit ; bassins non étanches à 3 m des constructions et des limites ; infiltration proscrite sur pente de 10 % et plus. Piscines, terrasses et annexes comptées comme surfaces imperméabilisées",
+    "protection": "constructions en contrebas de la voirie protégées des entrées d'eau ; en zone inondable ou de remontée de nappe, seuil à +30 cm au-dessus des plus hautes eaux connues, caves et sous-sols interdits",
+    "berges": "constructions à 10 m au moins du haut de berge ; constructions et clôtures à 3 m des canalisations pluviales ; fossés conservés à ciel ouvert",
+    "autres_reseaux": "réseaux en souterrain dans la mesure du possible ; fourreaux très haut débit ; précâblage recharge électrique",
+    "dechets": "opérations à partir de 3 logements ou 3 lots : aire de stockage des déchets et compost collectif",
+    "pages": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ]
+  },
+  "secteur_SDU": {
+    "texte": "Secteur déjà urbanisé au sens de la loi Littoral (L.121-8), quartier dit « Forêt » à Tarnos (chemin de la Forêt). Projets limités à l'amélioration de l'offre de logement ou d'hébergement et à l'implantation de services publics, sans étendre le périmètre bâti existant ni modifier de manière significative les caractéristiques du bâti, avec une bonne intégration paysagère. Autorisation soumise pour avis à la commission départementale de la nature, des paysages et des sites (CDNPS), refusée en cas d'atteinte à l'environnement ou aux paysages",
+    "pages": [
+      15,
+      118
+    ]
+  },
+  "vigilance": [
+    "Maison neuve possible seulement en densification à l'intérieur du périmètre bâti existant, après avis de la CDNPS, refus possible ; extension d'habitation possible si elle ne modifie pas significativement le bâti. Plafonds : 40 % d'emprise et 9 m",
+    "Le secteur U40.9sdu figure dans le titre du chapitre (p.118) mais pas au sommaire ni dans la liste de mixité fonctionnelle (p.121)",
+    "Quartier Forêt : secteur boisé, vérifier l'aléa feu de forêt (recul de 12 m), les EBC et la bande des 100 m sur le plan",
+    "Pente de toit « 30 à 45 % » (p.123), différente des autres zones (30° à 45°) : à faire confirmer",
+    "Implantations isolées de commerces et constructions monofonctionnelles de plain-pied pouvant être refusées (p.120-121)",
+    "Loi Littoral (Tarnos commune littorale) : bande des 100 m, zones exposées au recul du trait de côte, espaces proches du rivage, espaces remarquables (trames vertes de niveau 1), espaces boisés classés significatifs, coupures d'urbanisation, à vérifier sur le règlement graphique (p.14-21)",
+    "Feu de forêt : unités foncières en contact avec l'aléa fort ou dedans : constructions à 12 m au moins des limites séparatives jouxtant l'aléa fort ; piscines à 6 m (p.22), puis « dans la zone de recul de 12 m » au paragraphe suivant (incohérence) ; bande tampon de 6 m dans les opérations d'aménagement. Obligations légales de débroussaillement en annexe (p.22-23)",
+    "PPRI de Tarnos approuvé en 2011 (Adour et Aygas) en annexe : zone rouge inconstructible, zone bleue sous conditions (p.24)",
+    "Remontées de nappe (fréquentes à Tarnos) : étude hydromorphologique pour tout projet de plus de 20 m² d'emprise ou créant un logement, caves et sous-sols interdits, remblais interdits, plancher à +30 cm au moins du terrain naturel, inconstructible au-delà de 50 cm d'eau (p.24-25)",
+    "Retrait-gonflement des argiles (étude géotechnique), sismicité modérée niveau 3 (attestation au PC), rupture de la digue de l'Adour, PPRT LBC Bayonne approuvé le 5 avril 2013, canalisation de gaz TEREGA (SUP I1) : à vérifier en annexes (p.25-28)",
+    "Site patrimonial remarquable de la Cité des Forges à Tarnos : règle la plus stricte entre PLUi et SPR (p.30, 39)",
+    "Archéologie préventive, sites inscrits et classés : voir plan et annexes (p.29-30)",
+    "Secteur soumis à OAP : l'OAP s'applique en compatibilité, le règlement écrit en conformité en cas de silence de l'OAP (p.10-11). Vérifier le plan",
+    "Prescriptions du plan à vérifier : secteurs de mixité sociale, emplacements réservés, éléments patrimoniaux L.151-19, continuités écologiques L.151-23, EBC, périmètre de bonne desserte en transport en commun, dispositions contraires de recul",
+    "Renvois du règlement écrit vers « 0.2.5 Gestion des risques » et « E. Gestion des risques » : numérotation incohérente, il s'agit du paragraphe 2.5 du chapitre 1 du Titre I (p.22)",
+    "Recul de 5 m sur voie : le texte dit « avant-toits inclus » puis exclut les débords jusqu'à 50 cm ; RD 81 et RD 154 citées en catégories 3 et 4 ; catégorie 1 mesurée à l'axe, catégories 2 à 4 « par rapport à la voie » (p.34-35)"
+  ]
+}

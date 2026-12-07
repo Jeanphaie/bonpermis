@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone Ug : p.93-98.",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "Ug",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Équipements et services pour la population. Ugs : équipements sportifs ; Ugm : établissements de soins ; Ugr : autoroute ; Uga : station d'épuration",
+    "page": 93
+  },
+  "interdits": {
+    "texte": "Habitation et installations autres que celles liées au sport (Ugs), aux soins (Ugm), à l'autoroute (Ugr) ou à la station d'épuration (Uga) ; hôtels ; industrie, artisanat, commerce ; entrepôts ; agriculture ; aires de jeux et de sports ; affouillements non liés ; dépôts de véhicules ; décharges ; camping ; caravanes ; habitations légères de loisirs",
+    "secteurs_i": "interdictions du PPRI",
+    "page": 93
+  },
+  "autorises_sous_conditions": {
+    "texte": "constructions nécessaires aux services publics ou d'intérêt collectif intégrées au site ; pylônes hertziens sur site peu sensible ; existant non conforme : travaux améliorant la conformité ; canalisations de matières dangereuses : consultation du gestionnaire et limites pour les ERP ; bande inconstructible de 5 m le long des cours d'eau (sauf Uga)",
+    "pages": [
+      93,
+      94
+    ]
+  },
+  "acces": {
+    "regle": "voies adaptées et accessibles aux secours",
+    "page": 94
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Sans objet",
+    "page": 96
+  },
+  "hauteur": {
+    "max_m": 9,
+    "regle": "9 m en tout point",
+    "mesure": "depuis le sol naturel de référence ou le sol fini s'il est plus bas, hors rampe de parking",
+    "exceptions": "non applicable aux bâtiments publics ou d'intérêt collectif (soit l'essentiel de la zone) ; hauteur existante conservable",
+    "page": 96
+  },
+  "recul_voie": {
+    "regle": "Il n'est pas fixé de règle",
+    "min_m": null,
+    "page": 96
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 2 m au moins ; D au moins égale à h moins 5 m ; dépassement de 1 m pour les pignons ; saillies admises",
+    "min_m": 2,
+    "page": 96
+  },
+  "entre_constructions": {
+    "regle": "Sans objet",
+    "page": 96
+  },
+  "aspect_general": {
+    "texte": "insertion dans la structure existante et harmonie avec l'environnement",
+    "solaire": "panneaux solaires : inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme, une seule zone rectangulaire par pan (deuxième zone à 1,50 m au moins si obstacle), pas sur lucarnes ni chiens-assis ; sur toit plat, châssis surélevés seulement derrière un acrotère",
+    "page": 97
+  },
+  "toiture": {
+    "texte": "aucune règle hors panneaux solaires",
+    "page": 97
+  },
+  "facades": {
+    "texte": "non réglementé",
+    "page": 97
+  },
+  "ouvertures": {
+    "texte": "non réglementé",
+    "page": 97
+  },
+  "annexes": {
+    "texte": "non réglementé",
+    "page": 97
+  },
+  "clotures": {
+    "texte": "non réglementé",
+    "hauteur_max_m": null,
+    "page": 97
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "20 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté (p.97). Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus",
+    "alignements": "alignements d'arbres du règlement graphique protégés",
+    "pages": [
+      97,
+      98
+    ]
+  },
+  "stationnement": {
+    "texte": "places correspondant aux besoins, hors voies publiques ; aucune norme chiffrée",
+    "page": 97
+  },
+  "reseaux": {
+    "eau": "raccordement obligatoire",
+    "eaux_usees": "réseau public obligatoire",
+    "eaux_pluviales": "Eaux pluviales : rétention de la pluie de 88 mm avec débit de fuite de 3 l/s/ha (0,05 l/s sous 160 m² imperméabilisés) dès 40 m² d'imperméabilisation supplémentaire ; volume = surface imperméabilisée x 0,088 ; amélioration pouvant être exigée au-delà de 1 500 m² d'unité foncière ; seuils d'entrée à 20 cm au moins au-dessus de la voirie et 30 cm au-dessus de la crue centennale ; recul de 6 m du pied de berge des cours d'eau et de 3 m des ouvrages enterrés d'eaux pluviales ; infiltration possible après essais ; secteurs « au cas par cas » du zonage pluvial avec assouplissement possible",
+    "dechets": "point de regroupement des conteneurs",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle et extension d'habitation interdites",
+    "Aires de jeux et de sports interdites dans toute la zone alors que Ugs est dédié aux équipements sportifs : contradiction (les équipements publics restent admis à l'article 2)",
+    "Hauteur de 9 m non applicable aux bâtiments publics ou d'intérêt collectif",
+    "Canalisations de matières dangereuses et secteurs « i » (PPRI)",
+    "Commune littorale (loi Littoral)"
+  ]
+}

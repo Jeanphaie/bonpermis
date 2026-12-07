@@ -1,0 +1,374 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UP et secteurs UP1 à UP9 lus en entier (p.85-108). Règles fixées par le texte et différenciées par secteur (voir la clé secteurs) ; la délimitation des secteurs et le tronçon du boulevard de la Plage sont au plan de zonage (non lu).",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat à dominante de maisons individuelles, ponctué de collectifs isolés ; zones pavillonnaires au caractère à préserver, très largement couvertes d'espaces verts à préserver. Neuf secteurs UP1 à UP9",
+    "page": 85
+  },
+  "secteurs": {
+    "UP1": {
+      "nom": "Moulleau et Abatilles, maisons individuelles sur jardins",
+      "emprise_max_pct": 25,
+      "hauteur": "8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+      "recul_voie": "4 m ; annexes et garages en tiers arrière (sinon 2 m ou 4 m des voies, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier)) ; piscines à 4 m des voies (depuis la limite en eau)",
+      "limites": "retrait de 4 m au moins de toutes les limites ; piscines 4 m ; annexes en tiers arrière : sur deux limites au plus ou à 2 m",
+      "espaces_verts_min_pct": 35
+    },
+    "UP2": {
+      "nom": "Parc Pereire (site inscrit) et partie sous le parc des Abatilles, habitat individuel peu dense",
+      "emprise_max_pct": 25,
+      "hauteur": "8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+      "recul_voie": "6 m ; annexes et garages en tiers arrière (pas d'exception écrite) ; piscines à 4 m des voies",
+      "limites": "4 m au moins ; piscines 4 m ; annexes en tiers arrière à 4 m au moins des limites",
+      "espaces_verts_min_pct": 35
+    },
+    "UP3": {
+      "nom": "Résidence de l'Étoile, maisons de ville accolées et immeubles moyens",
+      "emprise_max_pct": 50,
+      "hauteur": "8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+      "recul_voie": "4 m pour toutes constructions, annexes, garages et piscines (pas de tiers arrière)",
+      "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes ; piscines 4 m ; annexes sur une limite touchant une voie au plus ou à 2 m",
+      "espaces_verts_min_pct": 25
+    },
+    "UP4": {
+      "nom": "Ville d'Hiver (site inscrit), villas de caractère dans de grands jardins arborés",
+      "emprise_max_pct": 25,
+      "hauteur": "11,50 m au faîtage, 9 m à l'égout, R+2+C",
+      "recul_voie": "4 m ; annexes, garages et piscines en tiers arrière (annexes sinon à 2 m ou 4 m, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier))",
+      "limites": "retrait au moins égal à la demi-hauteur, minimum 4 m ; piscines 4 m ; annexes en tiers arrière : sur deux limites au plus ou à 2 m",
+      "espaces_verts_min_pct": 35,
+      "surface_plancher_article5": "terrain de 500 m² ou moins : aucune surface de plancher nouvelle, sauf annexe ou garage de 20 m² au plus ; plus de 500 m² et moins de 1 000 m² : seulement extension, surélévation ou rénovation de l'existant, surface de plancher totale après travaux limitée à 20 % du terrain, plus annexe ou garage de 25 m² au plus ; 1 000 m² et plus : surface de plancher totale (existant conservé compris) limitée à 25 % du terrain, plus annexe ou garage de 30 m² au plus"
+    },
+    "UP5": {
+      "nom": "La Chapelle, avenue Nelly Deganne et boulevard Deganne, villas de caractère sur parcellaire aéré",
+      "emprise_max_pct": 35,
+      "hauteur": "8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+      "recul_voie": "6 m ; annexes, garages et piscines en tiers arrière (annexes sinon à 4 m ou 6 m, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier))",
+      "limites": "4 m au moins ; piscines 4 m ; annexes en tiers arrière : sur deux limites au plus ou à 2 m",
+      "espaces_verts_min_pct": 35
+    },
+    "UP6": {
+      "nom": "Saint-Ferdinand et Aiguillon, habitat individuel dense",
+      "emprise_max_pct": 40,
+      "hauteur": "8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+      "recul_voie": "2 m ; 4 m le long du boulevard de la Plage, de l'avenue de Mendivil et de la rue des Mérics ; 4 m du Bassin (limite de zone UB) ; annexes et garages en tiers arrière (sinon en limite de voie ou à 2 m, 4 m sur ces trois voies, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier)) ; piscines à 4 m des voies",
+      "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes ; piscines 2 m ; annexes en tiers arrière : sur deux limites au plus ou à 2 m",
+      "espaces_verts_min_pct": 35,
+      "bonus_social": "emprise jusqu'à 60 % et hauteur jusqu'à 11,50 m / 9 m au prorata des logements sociaux ; espaces verts alors 15 % minimum"
+    },
+    "UP7": {
+      "nom": "Aiguillon, habitat individuel dense sur très petites parcelles",
+      "emprise_max_pct": 50,
+      "hauteur": "6,50 m au faîtage, 4,50 m à l'égout, R+C",
+      "recul_voie": "2 m, mais une partie de la construction principale peut être en limite de voie sur un tiers au plus de la façade ; annexes et garages en tiers arrière (sinon en limite ou à 2 m, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier)) ; piscines à 4 m des voies",
+      "limites": "sur les limites séparatives ou à 2 m au moins ; piscines 2 m ; annexes en tiers arrière : sur deux limites au plus ou à 2 m ; hauteur de 2,60 m sur la limite (règle générale UP 10 VI)",
+      "espaces_verts_min_pct": 25,
+      "bonus_social": "emprise jusqu'à 70 % et hauteur jusqu'à 8,50 m / 6,50 m au prorata des logements sociaux ; espaces verts alors 10 % minimum"
+    },
+    "UP8": {
+      "nom": "Autour de la rue Émile Doussy, habitat mixte individuel et collectif",
+      "emprise_max_pct": 50,
+      "hauteur": "8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+      "recul_voie": "2 m ; annexes et garages en tiers arrière (sinon en limite ou à 2 m, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier)) ; piscines à 4 m des voies",
+      "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes ; piscines 2 m ; annexes en tiers arrière : sur deux limites au plus ou à 2 m",
+      "espaces_verts_min_pct": 25,
+      "bonus_social": "emprise jusqu'à 70 % et hauteur jusqu'à 11,50 m / 9 m au prorata des logements sociaux ; espaces verts alors 10 % minimum"
+    },
+    "UP9": {
+      "nom": "Résidence des Grands Chênes",
+      "emprise_max_pct": 40,
+      "hauteur": "14,50 m au faîtage, 12 m à l'égout, R+3",
+      "recul_voie": "6 m ; annexes et garages en tiers arrière (sinon 4 m ou 6 m, implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification au dossier)) ; aucune règle écrite pour les piscines par rapport aux voies",
+      "limites": "4 m au moins ; annexes en tiers arrière : sur deux limites au plus ou à 2 m ; aucune règle écrite pour les piscines",
+      "espaces_verts_min_pct": 35
+    }
+  },
+  "interdits": {
+    "texte": "Nouvelles constructions de service, industrie, commerce et artisanat (sauf hôtels en UP4) ; ICPE soumises à autorisation ; affouillements et exhaussements non liés ; camping, caravaning, PRL ; caravanes et camping-cars ; installations précaires ; entrepôts ; dépôts",
+    "page": 86
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Toute destination sauf UP 1 (habitation comprise) ; extension ou changement de destination des activités en exploitation à la date d'approbation de la révision du PLU. UP6 et UP4 : ouvrages HTB. UP4 : équipements hôteliers",
+      "page": 87
+    },
+    "regles_par_parcelle": {
+      "texte": "Par dérogation à R.151-21, toutes les règles s'appliquent à chaque parcelle issue d'un lotissement ou d'un permis valant division, et non à l'ensemble du projet",
+      "page": 86
+    },
+    "divisions": {
+      "texte": "Divisions soumises à déclaration préalable dans les espaces verts à protéger, la zone littorale du Parc des Abatilles (site classé 1936), la Ville d'Hiver (sites inscrits 1943 et 1985) et le Parc Pereire (site inscrit 1943)",
+      "pages": [
+        86,
+        87
+      ]
+    },
+    "eco_lotissement": {
+      "texte": "Lotissement au sud du Camping Club (allées Jean Balde et Elisée Reclus, en UP1) : éco-lotissement soumis à l'article UP 14",
+      "page": 87
+    },
+    "rappels": {
+      "texte": "Le Moulleau : risque d'avancée dunaire et de recul du trait de côte, PPR du 31.12.2001 (annexe 6.16), constructible sous conditions en aléa faible ; bonus L.151-28 en UP6, UP7, UP8",
+      "page": 87
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; passage sur fonds voisin de 3 m au moins ; nouveaux accès interdits sur les RD 218, 650, 217E1 et 218E1 hors agglomération ; avis du Centre Routier Départemental pour tout accès sur RD",
+    "voirie": "voie destinée au domaine public : chaussée 6 m, plate-forme 7 m ; voie privée commune : 5 m ; impasse : demi-tour de 8 m de rayon ; réduction d'1 m possible pour préserver des arbres",
+    "portails": "DEUX portails avec entrées charretières autorisés par unité foncière en zone UP (annexe p.127)",
+    "pages": [
+      87,
+      88,
+      89,
+      127
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "UP1, UP2, UP4 : 25 % ; UP5 : 35 % ; UP6, UP9 : 40 % ; UP3, UP7, UP8 : 50 %",
+    "par_secteur_pct": {
+      "UP1": 25,
+      "UP2": 25,
+      "UP3": 50,
+      "UP4": 25,
+      "UP5": 35,
+      "UP6": 40,
+      "UP7": 50,
+      "UP8": 50,
+      "UP9": 40
+    },
+    "services_publics": "UP1 80 % ; UP2, UP4 60 % ; UP5, UP6, UP9 70 % ; UP3, UP7, UP8 80 %",
+    "bonus_social": "UP6 jusqu'à 60 % ; UP7 et UP8 jusqu'à 70 %, au prorata des logements sociaux",
+    "activites_existantes": "40 % au plus pour les constructions strictement nécessaires aux activités existantes",
+    "UP4_surface_plancher": "plafond de surface de plancher selon la taille du terrain (article UP 5, voir secteurs.UP4)",
+    "definition_lexique": "projection verticale tous débords inclus, mais hors modénature, marquises, balcons, oriels et galeries jusqu'à 0,80 m, avant-toits jusqu'à 1 m, pergolas, constructions totalement enterrées, piscines dont l'emmarchement fait moins de 0,60 m, terrasses de 0,60 m au plus",
+    "pages": [
+      89,
+      90,
+      99,
+      100,
+      124
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "UP1, UP2, UP3, UP5, UP6, UP8 : 8,50 m au faîtage, 6,50 m à l'égout, R+1+C ; UP4 : 11,50 m, 9 m, R+2+C ; UP7 : 6,50 m, 4,50 m, R+C ; UP9 : 14,50 m, 12 m, R+3",
+    "boulevard_de_la_Plage": "dans les secteurs UP1, UP2, UP3, UP5, UP6, UP8, le long du boulevard de la Plage entre la rue des Marins et l'avenue Victoria, sur 25 m de profondeur : 11,50 m au faîtage, 9 m à l'égout, R+2+C",
+    "annexes": "annexes et garages : 3,50 m au faîtage et 2,60 m à l'égout (tous secteurs)",
+    "sur_limite": "2,60 m au plus sur les limites séparatives (tous secteurs)",
+    "derogation_toiture": "toiture-terrasse existante transformée en toiture à pentes sans surface de plancher créée : hauteur maximale « pourra être dépassée », sans plafond chiffré dans le texte",
+    "services_publics": "UP1-2-3-5-6-8 : 11,50 m / 9 m ; UP4, UP9 : 15 m / 12,50 m ; UP7 : 8,50 m / 6,50 m",
+    "mesure": "à partir de tout point du sol naturel avant terrassement et exhaussement ; en zone exposée à la submersion marine, la cote de plancher imposée remplace le sol naturel (sauf annexes et stationnement). Hors calcul : antennes, paratonnerres, cheminées, garde-corps, locaux techniques. Toiture-terrasse : seule la hauteur au faîtage s'applique, égout et nombre de niveaux inopérants",
+    "pages": [
+      100,
+      101,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "regle": "UP1, UP3, UP4 : 4 m ; UP2, UP5, UP9 : 6 m ; UP6, UP7, UP8 : 2 m (UP6 : 4 m sur le boulevard de la Plage, l'avenue de Mendivil et la rue des Mérics ; UP7 : un tiers de façade peut être à l'alignement). Annexes et garages en tiers arrière (sauf UP3). Emprises publiques : libre ; piscines à 2 m des emprises publiques",
+    "min_m": 2,
+    "par_secteur_m": {
+      "UP1": 4,
+      "UP2": 6,
+      "UP3": 4,
+      "UP4": 4,
+      "UP5": 6,
+      "UP6": 2,
+      "UP7": 2,
+      "UP8": 2,
+      "UP9": 6
+    },
+    "bassin_UP6": "4 m du Bassin, soit de la limite de zone UB",
+    "services_publics": "« pourra être admise » : bandes de 0 à 1 m (UP6, UP7, UP8), 0 à 3 m (UP1, UP3, UP4), 0 à 4 m (UP2, UP5, UP9)",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "saillies": "non comptés dans l'enveloppe des articles 6 et 7 : modénature, balcons et oriels jusqu'à 0,80 m, avant-toits et auvents jusqu'à 1 m, pergolas, constructions enterrées ou semi-enterrées de 0,60 m au plus (annexe p.124)",
+    "pages": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      124
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UP1, UP2, UP5, UP9 : 4 m au moins ; UP4 : demi-hauteur, minimum 4 m ; UP3, UP6, UP8 : sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes ; UP7 : sur les limites ou à 2 m. Hauteur sur limite : 2,60 m au plus",
+    "min_m": 2,
+    "par_secteur_m": {
+      "UP1": 4,
+      "UP2": 4,
+      "UP3": 2,
+      "UP4": 4,
+      "UP5": 4,
+      "UP6": 2,
+      "UP7": 2,
+      "UP8": 2,
+      "UP9": 4
+    },
+    "piscines": "4 m en UP1 à UP5 ; 2 m en UP6, UP7, UP8 ; rien d'écrit pour UP9",
+    "annexes": "en tiers arrière : sur deux limites au plus ou à 2 m (UP1, UP4, UP5, UP6, UP7, UP8, UP9) ; UP2 : 4 m ; UP3 : une limite touchant une voie au plus ou 2 m",
+    "services_publics": "en limite si 8,50 m au plus (UP1, UP2, UP5, UP9, UP3, UP6, UP8), 11,50 m (UP4), 6,50 m (UP7)",
+    "pages": [
+      96,
+      97,
+      98,
+      101
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au minimum dans tous les secteurs",
+    "page": 98
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter les chartes architecturales et paysagères et l'Architecte Conseil. Extensions, surélévations, annexes et garages d'aspect semblable à la construction principale",
+    "page": 101
+  },
+  "toiture": {
+    "types": "toitures à pentes recommandées ; parties en toit-terrasse : végétalisées",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "interdits": "équipements techniques apparents en toiture (locaux techniques clos et couverts) ; fibrociment, tôle ondulée ; matériaux réfléchissants ou brillants",
+    "page": 102
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus, matériaux réfléchissants ou brillants, murs aveugles ou pignons sans traitement (aspect semblable aux façades principales), antennes et paraboles en saillie sur le domaine public ou sur les façades principale et latérales",
+    "saillies_domaine_public": "balcons de plus de 0,80 m de profondeur en saillie sur le domaine public interdits ; pissettes, trop-pleins et descentes d'eaux pluviales apparentes en saillie sur le domaine public interdites ; oriels et avant-toits recommandés",
+    "couleurs": "charte architecturale et schéma directeur de coloration ; couleurs vives prohibées pour la mise en lumière",
+    "page": 102
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre ; oriels et avant-toits recommandés",
+    "page": 102
+  },
+  "annexes": {
+    "definition": "bâtiment ne touchant pas la construction principale, sans pièce d'habitation (abri de jardin, local vélos ou bateaux, hangar, pool-house, terrasse couverte non close...) (p.126)",
+    "hauteur_max_m": 3.5,
+    "egout_max_m": 2.6,
+    "implantation": "tiers arrière de l'unité foncière (sauf UP3), sur deux limites au plus ou à 2 m (4 m en UP2)",
+    "UP4_surface": "annexe ou garage plafonné à 20, 25 ou 30 m² de surface de plancher selon la taille du terrain",
+    "piscines": "voies : 4 m (UP1, UP2, UP3, UP6, UP7, UP8, mesuré depuis la limite en eau), tiers arrière (UP4, UP5), rien pour UP9 ; limites : 4 m (UP1 à UP5), 2 m (UP6 à UP8) ; emprises publiques : 2 m ; hors emprise au sol si emmarchement inférieur à 0,60 m",
+    "pages": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      101,
+      124,
+      126
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "types": "Clôtures ajourées seulement (référence au Schéma de Mise en Valeur de la Mer) : haies vives ; soubassement maçonné de hauteur moyenne de 0,80 m au plus (piliers exclus) ; éléments bois, métal, grillage ajourés à 50 % au moins ; béton ajouré à 50 % au moins et 1,20 m au plus. Éléments combinables. Sur toutes les limites, y compris séparatives (pas de mur de 1,80 m en UP)",
+    "portails": "au-delà de 1,50 m de haut, élément ajouré sur 50 % au moins ; deux portails autorisés par unité foncière en UP (annexe p.127)",
+    "a_verifier": "pas de hauteur totale maximale de clôture écrite",
+    "pages": [
+      102,
+      103,
+      127
+    ]
+  },
+  "espaces_libres": {
+    "espaces_verts_min_pct": null,
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces verts plantés d'arbres de haute tige : 35 % en UP1, UP2, UP4, UP5, UP6, UP9 ; 25 % en UP3, UP7, UP8 (accès et stationnements imperméabilisés exclus ; cheminements et places non imperméabilisées comptés, annexe p.126-127)",
+    "par_secteur_pct": {
+      "UP1": 35,
+      "UP2": 35,
+      "UP3": 25,
+      "UP4": 35,
+      "UP5": 35,
+      "UP6": 35,
+      "UP7": 25,
+      "UP8": 25,
+      "UP9": 35
+    },
+    "derogations": "bonus L.151-28 : 15 % (UP5, UP6, UP9) ou 10 % (UP3, UP7, UP8) ; services publics : 5 à 15 % selon secteur",
+    "ebc_evp": "dans les espaces verts à protéger et espaces plantés à préserver (plan) : seuls les arbres dans l'emprise du projet peuvent être abattus, chacun compensé par un arbre de haute tige de 2 m minimum",
+    "debroussaillement": "obligatoire à moins de 200 m de bois, forêts et landes, sur 50 m autour des constructions et 10 m de part et d'autre des accès privés ; en zone urbaine, toute la parcelle",
+    "pages": [
+      104,
+      105,
+      106,
+      126,
+      127
+    ]
+  },
+  "stationnement": {
+    "logement": "maison individuelle : 1 place et 2 vélos par logement ; collectif libre : 1,5 place et 1,5 vélo ; collectif social : 1 place et 1,5 vélo ; mixte : 1,5 par logement libre et 1 par logement social",
+    "enseignement": "1 place par classe (1er degré), 2 (2nd degré)",
+    "bureaux": "1 à 100 m² : 1 place et 5 vélos ; 100 à 150 m² : 2 places et 7 vélos ; au-delà : 1 place et 2 vélos par 50 m²",
+    "commerces": "1 à 80 m² de vente : 1 place ; 80 à 160 m² : 2 places ; au-delà : 1 place par 50 m²",
+    "hotels_restaurants": "1 place par chambre à partir de la 9e ; 1 place par 10 m² de salle de restaurant au-delà de 100 m²",
+    "autres": "personnes âgées : 1 place pour 3 chambres ; salles de spectacle ou réunion : 1 place par 10 m² au-delà de 100 m²",
+    "impossibilite": "à défaut, concession à long terme ou acquisition de places dans un parc à moins de 300 m ; arrondi à l'unité supérieure au-delà de 0,50",
+    "pages": [
+      103,
+      104
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "electricite_telecom": "en souterrain pour les voies nouvelles",
+    "ordures": "local à conteneurs pour l'habitat collectif, les activités et les opérations groupées",
+    "pages": [
+      88,
+      89
+    ]
+  },
+  "eco_lotissement_UP14": {
+    "texte": "Lotissement au sud du Camping Club (UP1) : conservation des arbres remarquables, 100 arbres au total, stationnement collectif à l'entrée du site, voirie et cheminements en matériaux écologiques, citernes de récupération par maison, label BBC Effinergie ou Habitat et Environnement, panneaux solaires thermiques intégrés à la toiture seulement, photovoltaïque de revente interdit",
+    "pages": [
+      106,
+      107,
+      108
+    ]
+  },
+  "vigilance": [
+    "Maison et extension d'habitation possibles dans tous les secteurs, avec emprise de 25 à 50 % selon le secteur ; vérifier le secteur au plan de zonage",
+    "UP4 (Ville d'Hiver) : sur un terrain de 500 m² ou moins, aucune surface de plancher nouvelle (sauf annexe de 20 m²) ; entre 500 et 1 000 m², pas de construction neuve, seulement extension ou surélévation dans la limite de 20 % du terrain en surface de plancher (p.89-90)",
+    "Règles appliquées parcelle par parcelle en cas de lotissement ou de permis valant division (p.86)",
+    "Sites classé et inscrits (Abatilles, Ville d'Hiver, Parc Pereire) : avis de l'architecte des Bâtiments de France probable, à vérifier dans les servitudes (p.85-86)",
+    "Le Moulleau (UP1) : PPR avancée dunaire et recul du trait de côte, annexe 6.16 (p.87)",
+    "Dérogation de hauteur pour transformation de toiture-terrasse : aucun plafond chiffré en UP, contrairement aux autres zones (p.101)",
+    "UP9 : aucune règle de recul écrite pour les piscines (p.95-96)",
+    "Exceptions d'implantation des annexes et des services publics : « pourra être », faculté du service instructeur",
+    "Éco-lotissement (UP 14) : la référence au label BBC Effinergie est datée (p.107)",
+    "Permis de démolir, déclaration préalable pour clôture et ravalement sur toute la commune",
+    "Submersion marine : cote de plancher imposée selon l'annexe n°6 du PLU, qui devient la référence de hauteur (p.125)",
+    "Débroussaillement obligatoire (risque feu de forêt)",
+    "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
+    "Commune littorale (loi Littoral citée p.6)",
+    "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
+  ]
+}

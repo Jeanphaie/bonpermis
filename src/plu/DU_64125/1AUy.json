@@ -1,0 +1,199 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone 1AUy : p.117-130. Urbanisation par opération d'aménagement compatible avec les OAP (non lues).",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "1AUy",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs naturels destinés aux activités industrielles, artisanales ou commerciales, urbanisables à court ou moyen terme par opération d'aménagement. Secteur 1AUya : industrie interdite, habitation possible (avec activités en rez-de-chaussée selon le préambule)",
+    "pages": [
+      99,
+      117
+    ]
+  },
+  "interdits": {
+    "texte": "Activités de l'article 2 hors conditions ; habitation (sauf 1AUya) ; hôtels ; agriculture ; aires de jeux et de sports ; affouillements non liés ; décharges ; camping ; caravanes ; habitations légères de loisirs",
+    "1AUya": "industrie ; entrepôts hors article 2",
+    "page": 117
+  },
+  "autorises_sous_conditions": {
+    "activites": {
+      "texte": "industrie, artisanat, commerce en 1AUy ; artisanat et commerce en 1AUya ; dans une opération d'aménagement globale sur toute la zone ou le secteur, compatible avec les OAP",
+      "page": 117
+    },
+    "icpe": {
+      "texte": "installations classées soumises à autorisation si nuisances compatibles",
+      "page": 117
+    },
+    "pylones": {
+      "texte": "pylônes hertziens sur site peu sensible",
+      "page": 117
+    },
+    "1AUya": {
+      "texte": "équipements publics, artisanat et entrepôts liés, si compatibles avec le voisinage",
+      "page": 117
+    },
+    "mixite_sociale": {
+      "texte": "en 1AUya dès 3 logements : 1 social pour 3, 2 pour 4 ou 5, 50 % de 6 à 9, 60 % à partir de 10",
+      "pages": [
+        117,
+        118
+      ]
+    },
+    "cours_eau": {
+      "texte": "bande inconstructible de 5 m depuis le haut de talus",
+      "page": 118
+    }
+  },
+  "acces": {
+    "regle": "terrain enclavé inconstructible ; respect des OAP (réseau viaire) ; voies accessibles aux secours, impasses avec retournement ; entrée et sortie des plus gros véhicules en marche avant",
+    "largeur_voies": "3 m en sens unique, 5 m en double sens pour 3 logements et plus",
+    "page": 118
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % de la superficie du terrain",
+    "page": 121
+  },
+  "hauteur": {
+    "1AUy_hors_tout_m": 10,
+    "1AUya_hors_tout_m": 12,
+    "prospect_voie": "hauteur en tout point au plus égale à la distance horizontale au point le plus proche de l'alignement opposé",
+    "mesure": "depuis le sol naturel de référence ou le sol fini s'il est plus bas",
+    "exceptions": "hauteurs supérieures « acceptées » si justifiées par l'exploitation",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      121,
+      122
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum depuis l'alignement si la voie a plus de 10 m de plate-forme, sinon 10 m depuis l'axe, débords exclus",
+    "min_m": 5,
+    "exceptions": "réduction jusqu'à 0 m « peut être acceptée » pour les installations d'intérêt collectif et locaux techniques",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      120,
+      121
+    ]
+  },
+  "limites_separatives": {
+    "1AUy": "en limite ou à 2 m au moins ; D au moins égale à h moins 5 m, ou moins 3 m en limite de zone",
+    "1AUya": "en limite ou à 3 m au moins ; D au moins égale à h moins 5 m ; autre implantation admise pour les équipements publics",
+    "pignons": "dépassement de 1 m admis",
+    "voies_privees": "5 m depuis la façade si plus de 10 m de plate-forme, sinon 10 m depuis l'axe",
+    "page": 121
+  },
+  "entre_constructions": {
+    "regle": "baies non masquées sous plus de 45° ; demi-hauteur de la plus haute, 2 m minimum",
+    "min_m": 2,
+    "page": 121
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles si atteinte au caractère des lieux, aux sites, aux paysages ou aux perspectives monumentales. Respect de l'identité architecturale et paysagère, de la topographie, simplicité de volume, unité d'aspect et de matériaux. Interventions sur l'existant : préserver ou retrouver les caractéristiques d'origine ; extensions harmonisées avec l'existant (ouvertures, pente et forme du toit, matériaux). Éléments repérés au titre du L.151-19 : préservation et mise en valeur, y compris pour les projets à proximité immédiate",
+    "energies": "techniques et matériaux du développement durable autorisés ; dispositifs solaires intégrés à la construction",
+    "pages": [
+      122,
+      123
+    ]
+  },
+  "toiture": {
+    "activites": "pas de règle de forme : matériaux cohérents avec la destination, coloration traditionnelle",
+    "habitation": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm, tuiles terre cuite canal ou paysage à dominante rouge, toiture terrasse limitée à 25 % de l'emprise, terrasses tropéziennes interdites ; lucarnes, châssis et verrières encadrés",
+    "solaire": "panneaux solaires : inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme, une seule zone rectangulaire par pan (deuxième zone à 1,50 m au moins si obstacle), pas sur lucarnes ni chiens-assis ; sur toit plat, châssis surélevés seulement derrière un acrotère",
+    "pages": [
+      122,
+      123,
+      124
+    ]
+  },
+  "facades": {
+    "activites": "matériaux cohérents avec la destination, coloration traditionnelle",
+    "habitation": "maçonnerie enduite blanche, bois enduit blanc pour raisons techniques seulement, placages et plastiques interdits ; boiseries et menuiseries du nuancier de Bidart",
+    "pages": [
+      123,
+      124,
+      125
+    ]
+  },
+  "ouvertures": {
+    "regle": "ouvertures verticales à privilégier, baies vitrées au rez-de-chaussée en quantité limitée",
+    "page": 123
+  },
+  "annexes": {
+    "texte": "piscines et abris de jardin de moins de 10 m² : mêmes règles que les zones d'habitat (piscine non hors sol, pas de bleu ; abri peint en blanc)",
+    "page": 125
+  },
+  "clotures": {
+    "sur_voie_max_m": 1.8,
+    "mur_bahut_max_m": 1.2,
+    "mur_bahut_seul_max_m": 1.4,
+    "sur_limite_max_m": 2,
+    "portail_max_m": 1.6,
+    "types": "sur voie : clôture simple, soubassement plein enduit blanc de 1,20 m au plus, total 1,80 m au plus mesuré depuis le sol de la voie ; complément en grillage ou lisses non jointives (autant de plein que de vide) en bois, aluminium ou PVC, rouge, vert, bleu (RAL du nuancier) ou blanc ; mur bahut seul 1,40 m au plus ; doublement par haie possible",
+    "interdits": "tout dispositif occultant ajouté (bois, brande, canisse, plastique)",
+    "portails": "portails et portillons 1,60 m au plus, bois, aluminium ou PVC, couleur des boiseries ou blanc",
+    "limites_separatives": "2 m au plus mesurés depuis le sol sur la limite",
+    "depassement": "hauteurs supérieures « admises » pour raisons techniques ou protection phonique en secteur de nuisance sonore, avec mesures d'intégration",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "declaration_prealable": "clôtures soumises à déclaration préalable (délibération du 23 octobre 2007)",
+    "pages": [
+      125,
+      126
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "20 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté (p.129). Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus",
+    "plantations": "voies plantées d'arbres d'alignement, dépôts masqués, 1 arbre pour 4 places, conservation ou replantation imposée, 1 arbre par 100 m² d'espace libre ; 1AUya : plan de masse des espaces verts joint à toute demande",
+    "pages": [
+      128,
+      129,
+      130
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place pour 50 m² de surface de plancher, sans descendre sous 2 places par logement ; collectifs : 1 place visiteur par tranche de 3 logements",
+    "arrondi": "calcul par tranche entière entamée, arrondi à l'entier supérieur",
+    "autres": "hébergement 1 place pour 2 chambres ; services avec clientèle et bureaux 1 place pour 30 m² ; commerce 1 place pour 20 m² de surface de vente ; industrie et entrepôt 1 place pour 100 m² ; hôtels 1 place par chambre ; restauration 1 place pour 10 m² de salle ; salles de spectacle 1 place pour 10 spectateurs ; autres selon besoins",
+    "dimensions": "perpendiculaire 5 x 2,50 m, dégagement 6 m ; épi 4 x 2,50 m, dégagement 6 m ; longitudinale 5 x 2,30 m",
+    "collectif": "habitat collectif : places en rez-de-chaussée dans le bâtiment, en sous-sol, ou en surface pour 50 % au plus des besoins dont la moitié perméable et engazonnée",
+    "velos": "collectifs uniquement : 1 place par logement de 50 m² au plus, 2 au-delà, surface vélo au moins 3 % de la surface de plancher ; place de 1,5 m², local de 3 m² au moins, borne de recharge en collectif",
+    "pages": [
+      126,
+      127,
+      128
+    ]
+  },
+  "reseaux": {
+    "eaux_usees": "réseau collectif ; eaux industrielles sous convention",
+    "eaux_pluviales": "Eaux pluviales : rétention de la pluie de 88 mm avec débit de fuite de 3 l/s/ha (0,05 l/s sous 160 m² imperméabilisés) dès 40 m² d'imperméabilisation supplémentaire ; volume = surface imperméabilisée x 0,088 ; amélioration pouvant être exigée au-delà de 1 500 m² d'unité foncière ; seuils d'entrée à 20 cm au moins au-dessus de la voirie et 30 cm au-dessus de la crue centennale ; recul de 6 m du pied de berge des cours d'eau et de 3 m des ouvrages enterrés d'eaux pluviales ; infiltration possible après essais ; secteurs « au cas par cas » du zonage pluvial avec assouplissement possible",
+    "electricite": "réseaux enterrés dans les opérations d'aménagement",
+    "ouvrages": "emplacements pour ordures, transformateurs, relèvement",
+    "pages": [
+      119,
+      120
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle interdite en 1AUy ; habitation possible en 1AUya mais sans condition écrite à l'article 2 (seul le préambule évoque des activités en rez-de-chaussée)",
+    "Constructions seulement dans une opération d'aménagement globale compatible avec les OAP",
+    "Prospect sur voie (hauteur au plus égale à la distance à l'alignement opposé)",
+    "Commune littorale (loi Littoral)"
+  ]
+}

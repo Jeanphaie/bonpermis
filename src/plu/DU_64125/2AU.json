@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone 2AU : p.113-116. Zone fermée : ouverture par modification ou révision du PLU.",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs naturels destinés à l'habitat, aux services et activités complémentaires, dont l'urbanisation est différée ; ouverture soumise à modification ou révision du PLU",
+    "page": 113
+  },
+  "interdits": {
+    "texte": "Habitat, services et activités hors article 2 ; hôtels ; industrie ; agriculture ; aires de jeux et de sports ; entrepôts ; installations classées ; affouillements non liés ; décharges et dépôts de véhicules ; camping ; caravanes ; habitations légères de loisirs ; pylônes hertziens",
+    "page": 113
+  },
+  "autorises_sous_conditions": {
+    "habitat": {
+      "texte": "seulement dans une opération d'aménagement, après modification ou révision du PLU",
+      "page": 113
+    },
+    "infrastructures": {
+      "texte": "postes de relèvement, transformateurs, pylônes, réservoirs, sans compromettre l'aménagement futur",
+      "page": 113
+    },
+    "espaces_libres_proteges": {
+      "texte": "abris de jardin et garages de 3,50 m de haut et 25 m² cumulés au plus, piscines non couvertes, aires de sport et de stationnement",
+      "page": 113
+    },
+    "mixite_sociale": {
+      "texte": "barème propre à 2AU dès 4 logements : 1 aidé pour 4, 2 pour 5, 50 % de 6 à 10, 60 % de 11 à 30 dont 40 % PLAI/PLUS, 70 % au-delà de 30 dont 50 % PLAI/PLUS",
+      "page": 114
+    }
+  },
+  "acces": {
+    "regle": "Sans objet",
+    "page": 114
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Sans objet",
+    "page": 115
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Sans objet",
+    "page": 115
+  },
+  "recul_voie": {
+    "regle": "5 m minimum en retrait de l'alignement existant ou à créer, en tout point, débords exclus",
+    "min_m": 5,
+    "exceptions": "implantations autres « demandées ou imposées » : opération d'ensemble, îlot, continuité d'alignements, équipements publics",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      114,
+      115
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 2 m au moins ; D au moins égale à h moins 3 m",
+    "min_m": 2,
+    "page": 115
+  },
+  "entre_constructions": {
+    "regle": "Sans objet",
+    "page": 115
+  },
+  "aspect_general": {
+    "texte": "insertion et harmonie avec l'environnement",
+    "solaire": "panneaux solaires : inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme, une seule zone rectangulaire par pan (deuxième zone à 1,50 m au moins si obstacle), pas sur lucarnes ni chiens-assis ; sur toit plat, châssis surélevés seulement derrière un acrotère",
+    "pages": [
+      115,
+      116
+    ]
+  },
+  "toiture": {
+    "texte": "aucune règle hors panneaux solaires",
+    "page": 115
+  },
+  "facades": {
+    "texte": "non réglementé",
+    "page": 115
+  },
+  "ouvertures": {
+    "texte": "non réglementé",
+    "page": 115
+  },
+  "annexes": {
+    "texte": "seulement dans les espaces libres protégés : abris et garages de 3,50 m et 25 m² cumulés au plus",
+    "page": 113
+  },
+  "clotures": {
+    "texte": "non réglementé",
+    "hauteur_max_m": null,
+    "page": 115
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 35,
+    "pleine_terre": "35 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté (p.116). Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus",
+    "ebc": "espaces boisés classés",
+    "proteges": "espaces libres protégés et alignements d'arbres du règlement graphique",
+    "page": 116
+  },
+  "stationnement": {
+    "regle": "Sans objet",
+    "page": 116
+  },
+  "reseaux": {
+    "regle": "Sans objet",
+    "page": 114
+  },
+  "vigilance": [
+    "Aucune maison individuelle ni extension possible avant modification ou révision du PLU ouvrant la zone",
+    "Barème de mixité sociale différent des autres zones (dès 4 logements)",
+    "Article 2 cite encore l'article L.123-1-5 (référence ancienne)",
+    "Commune littorale (loi Littoral)"
+  ]
+}

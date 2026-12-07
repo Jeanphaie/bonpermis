@@ -1,0 +1,272 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. Lu en entier : sommaire (p.2), définitions (p.3-14), dispositions générales (p.15-18), zone UC (p.53-67). Non lu : règlement graphique (espaces verts protégés L.151-23 dont ceux qui fixent le recul sur voie, éléments de patrimoine L.151-19, bande inconstructible de 4 m le long des cours d'eau, emplacements réservés, limites des secteurs UCa, UCc, UC1, UC2, UC3a, UC3b, UC4, UCp1), PPR littoral, servitudes, OAP des secteurs UC1 à UC4 et UCp1. Emprise, hauteur et reculs sont fixés par le texte ; dans les secteurs à OAP, hauteurs et implantations des OAP priment. Texte extrait correct.",
+  "document": {
+    "nom": "PLU d'Hendaye, règlement écrit (pièce 3.1), modification simplifiée n°3",
+    "partition": "DU_64260",
+    "gpu_doc_id": "a163dce2c5fb4efa472dbab742064ff2",
+    "idurba": "64260_PLU_20250329",
+    "fichier": "64260_reglement_20250329.pdf",
+    "approbation": "2025-03-29",
+    "approbation_a_verifier": "date de la modification simplifiée n°3 approuvée en Conseil communautaire le 29 mars 2025 (page de garde). Le Géoportail donne une date de validité du zonage au 22/02/2020, probablement l'approbation initiale du PLU",
+    "communes": [
+      "Hendaye"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Hendaye",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu urbain diversifié et aéré, destiné à la construction en ordre discontinu d'habitations, commerces et bureaux, susceptible de renouvellement vers de l'habitat collectif dense en ordre discontinu. Secteurs : UCa (limité à R+2+combles), UCc (implantation à l'alignement à Caneta), UC1, UC2, UC3a, UC3b, UC4 et UCp1 soumis à OAP. Clôtures soumises à déclaration préalable ; démolitions soumises à permis de démolir (délibération du 15 juillet 2009)",
+    "pages": [
+      16,
+      53
+    ]
+  },
+  "interdits": {
+    "texte": "Constructions agricoles et forestières, industrie, entrepôts exclusifs, terrains de sports motorisés, caravanes isolées, parcs résidentiels de loisirs, carrières, dépôts de véhicules usagés, garages collectifs de caravanes. Les terrains de camping ne figurent pas dans la liste UC (contrairement à UA et UB)",
+    "espaces_verts_proteges": "Constructions interdites sauf celles de l'article 2 ; affouillements et exhaussements de plus de 2 m portant sur 100 m² ou plus interdits sauf nécessité d'un permis de construire",
+    "secteur_p": "Opérations créant une rupture de proportion importante avec le tissu avoisinant interdites",
+    "page": 53
+  },
+  "autorises_sous_conditions": {
+    "ppr": {
+      "texte": "Occupations admises sous réserve du Plan de prévention des risques littoraux (PPRL) annexé",
+      "page": 54
+    },
+    "icpe": {
+      "texte": "Installations classées si nuisances compatibles ; agrandissement ou transformation si diminution sensible des dangers",
+      "page": 54
+    },
+    "logement_social": {
+      "texte": "Programmes de 8 logements ou plus sur une même unité foncière (à la date d'approbation du PLU) : au moins 60 % de logements sociaux (locatif social ou accession sociale)",
+      "page": 54
+    },
+    "oap": {
+      "texte": "Secteurs UC1, UC2, UC3a/b, UC4 et UCp1 : constructions compatibles avec les OAP (pièce n°3)",
+      "page": 54
+    },
+    "secteur_p": {
+      "texte": "Constructions nouvelles admises si elles respectent la définition d'une extension limitée de l'urbanisation et la morphologie environnante du secteur (emprise, végétalisation, hauteur, implantations). Aucun chiffre",
+      "page": 54
+    },
+    "espaces_verts_proteges": {
+      "texte": "Seuls admis : stationnement en surface nécessaire à l'unité foncière (la condition de non-imperméabilisation présente en UA et UB n'y figure pas), extension mesurée hors de l'espace entre façade sur rue et clôture sur rue, sous-sol sans abattage d'arbres de haute tige avec restitution de terre, annexes",
+      "page": 54
+    },
+    "patrimoine": {
+      "texte": "Éléments de patrimoine bâti à protéger : modifications soumises aux conditions de l'article 11",
+      "page": 54
+    },
+    "cours_eau": {
+      "texte": "En bordure des cours d'eau, occupations et clôtures permettant le passage des engins d'entretien",
+      "page": 54
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique après sinistre d'un bâtiment régulièrement édifié",
+      "page": 54
+    }
+  },
+  "acces": {
+    "regle": "Desserte adaptée à l'importance du projet et à la lutte incendie ; refus possible si l'accès présente un risque. Une servitude peut valoir accès. Impasses admises si parti d'aménagement délibéré, avec retournement des véhicules (ordures ménagères)",
+    "nombre": "Une seule entrée charretière par unité foncière ; exceptionnellement 2 en cas de division d'un même immeuble (terrain sur plusieurs rues ou voie en sens unique)",
+    "largeur_max_m": 3,
+    "largeur": "3 m au plus ; plus large admis selon le nombre de logements desservis (plus d'un)",
+    "page": 55
+  },
+  "emprise": {
+    "max_pct": 35,
+    "regle": "35 % de la superficie du terrain d'assiette du projet, hors secteurs à OAP",
+    "secteurs_oap_max_pct": 50,
+    "secteurs_oap": "UC1, UC2, UC3a, UC3b, UC4, UCp1 : emprise supérieure à 35 % « pour être acceptée » (sic) sans dépasser 50 %, en respectant la pleine terre de l'article 13",
+    "exclusions": "piscines non couvertes non comptées ; en UCc, parkings publics ou privés à usage public non comptés",
+    "evp_max_m2": 25,
+    "evp": "Dans la trame « espace vert à protéger » : 25 m² d'emprise totale au plus par unité foncière (unité foncière à la date d'approbation, 2020)",
+    "cours_eau": "Bande inconstructible et accessible de 4 m au moins le long des rivières et ruisseaux, portée au plan",
+    "definition_lexique": "projection verticale de la construction ; balcons, modénature et débords de toit exclus dans la limite de 0,80 m ; prise à 0,60 m du sol naturel ; une terrasse à plus de 0,60 m du sol crée de l'emprise",
+    "pages": [
+      8,
+      14,
+      59,
+      60
+    ]
+  },
+  "hauteur": {
+    "prospect_rue": "Hauteur de tout point au plus égale à la distance horizontale au point le plus proche de l'alignement opposé (H ≤ L)",
+    "UC": {
+      "faitage_m": 10.5,
+      "egout_m": 7.5,
+      "acrotere_m": 8.5,
+      "niveaux": "R+1+comble, 3 niveaux"
+    },
+    "UCa": {
+      "faitage_m": 13.5,
+      "egout_m": 10.5,
+      "acrotere_m": 11.5,
+      "niveaux": "R+2+comble, 4 niveaux",
+      "note": "le texte écrit « 10,50 m à l'acrotère ou l'égout du toit » puis « 11,50 m au sommet de l'acrotère » pour la terrasse"
+    },
+    "secteurs_oap": "hauteurs des OAP respectées quand elles sont indiquées (pas de renvoi explicite à la règle générale à défaut)",
+    "mesure": "Prise par rapport au sol naturel avant travaux et « mesurée à partir du sol extérieur fini » (double référence dans le même article). Égout à l'intersection de la façade et de la sous-face de toiture. Comble : plancher à moins de 1,20 m sous l'égout. Lexique : installations techniques exclues",
+    "exceptions": "Hauteurs supérieures « acceptées » pour les équipements publics justifiés techniquement",
+    "pages": [
+      10,
+      60
+    ]
+  },
+  "recul_voie": {
+    "regle": "Hors UCc : recul de 5 m de l'alignement, et construction dans une bande de 25 m depuis l'alignement. Si la parcelle ou l'unité foncière dépasse 60 m, un bâtiment peut s'implanter au-delà de 40 m de l'alignement. Espace vert protégé au plan au droit de l'alignement : le recul est l'épaisseur de cet espace vert. UCc : à l'alignement",
+    "min_m": 5,
+    "bande_constructible_m": 25,
+    "cas_particuliers": "Implantation différente « peut être acceptée » : alignement de fait d'un bâtiment voisin, reconstitution d'une disposition originelle, sécurité (recul de 5 m au plus à l'angle de deux voies), services publics et abris à conteneurs, sous-sol (alignement ou recul), annexes au-delà de la bande de 25 m, équipements de sport de plein air dont piscines non couvertes (alignement ou recul), opérations d'ensemble conformes aux OAP (implantation libre)",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "a_verifier": "« en recul de 5,00 m » : le texte ne dit pas « au moins », lecture stricte possible (recul imposé de 5 m exactement)",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Tout point à une distance au moins égale à la différence d'altitude moins 3 m (L ≥ H - 3). Implantation sur la limite ou à 2 m au moins",
+    "min_m": 2,
+    "saillies": "débords de toit, contreforts, murets admis dans la bande de 2 m",
+    "exceptions": "Implantation différente « peut être acceptée » : services publics, patrimoine protégé, ruptures ponctuelles si façade de l'unité foncière de plus de 50 m et construction sur les limites, opérations d'ensemble conformes aux OAP",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "a_verifier": "en limite, la règle L ≥ H - 3 conduit à limiter à 3 m la hauteur au droit de la limite, puis à un gabarit à 45° ; le texte ne le formule pas ainsi",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "Quart de la somme des hauteurs, 2 m au moins, entre deux constructions non contiguës. Autres implantations « imposées ou acceptées » (trame bâtie, patrimoine, extension en continuité, services publics, OAP)",
+    "page": 59
+  },
+  "aspect_general": {
+    "texte": "Refus possible au titre de R.111-27. Opérations groupées : aspect « pavillon » ou « villa », constructions de dimensions mesurées et distantes, forme diversifiée. Architecture contemporaine acceptée si bonne insertion. Palette : murs blancs, tuile rouge, boiseries d'une seule couleur (rouge basque, vert foncé, parfois marron, bleu ou gris). Constructions neuves et extensions : volumes parallélépipédiques blancs, couleurs traditionnelles, toits à au moins deux pentes sur tout ou partie",
+    "patrimoine": "Démolition des éléments L.151-19 pouvant être refusée ; façades, menuiseries, balcons et loggias des constructions repérées encadrés",
+    "lotissement": "autorisation de lotir pouvant être refusée ou assortie de prescriptions",
+    "pages": [
+      61,
+      62,
+      63,
+      64
+    ]
+  },
+  "toiture": {
+    "types": "toits de tuiles rouges à au moins deux pentes sur tout ou partie ; toiture terrasse non interdite (hauteur à l'acrotère prévue)",
+    "pente_min_pct": 30,
+    "pente_max_pct": 40,
+    "pente": "couvertures obliques entre 30 % et 40 % ; autre disposition admise pour la création contemporaine bien insérée",
+    "interdits": "toitures à la Mansard",
+    "solaire": "au sol ou en toiture, 0,70 m au moins du faîtage, de la gouttière et des rives, intégrés ou en superstructure dans la pente, 10 cm au plus au-dessus de la tuile, couleur uniforme, forme rectangulaire ; refus possible sur immeubles protégés",
+    "equipements_techniques": "paraboles, climatiseurs, extracteurs interdits en façade, sur balcon, en appui de fenêtre ; refus possible en toiture. Citernes non visibles de la voie",
+    "pages": [
+      61,
+      63,
+      64
+    ]
+  },
+  "facades": {
+    "regle": "murs blancs (lait de chaux), boiseries peintes d'une seule couleur ; composition des façades des constructions repérées respectée ; vitrines de rez-de-chaussée respectant l'ordonnancement",
+    "interdits": "pas de liste d'interdits de matériaux en UC (contrairement à UA et UB)",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "ouvertures": {
+    "regle": "agrandissement excessif d'ouvertures pouvant être interdit ; constructions repérées : menuiseries cohérentes, modification de baies isolées dans un programme d'ensemble, stores d'un modèle unique, fermeture de balcons et loggias encadrée",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites, hauteur sous plafond 1,80 m au moins, emprise supérieure à 5 m² ; abri de jardin : 2,50 m de haut et 5 m² au plus (lexique)",
+    "implantation": "annexes admises au-delà de la bande de 25 m (faculté) ; limites séparatives : en limite ou à 2 m, avec L ≥ H - 3",
+    "piscines": "Piscines non couvertes : hors emprise au sol ; implantation à l'alignement ou en recul (équipements de sport de plein air, faculté). Eaux de vidange neutralisées vers le pluvial, lavage des filtres vers l'assainissement",
+    "evp": "annexes admises dans les espaces verts protégés, 25 m² d'emprise totale au plus",
+    "pages": [
+      3,
+      4,
+      54,
+      56,
+      58,
+      59,
+      60
+    ]
+  },
+  "clotures": {
+    "limites_separatives_max_m": 1.8,
+    "espace_public_max_m": 1.5,
+    "soubassement_max_m": 0.6,
+    "types": "Sur rue : en règle générale mur bahut de moins de 0,60 m surmonté d'une grille, d'un grillage ou de lisses ; en paysage à dominante naturelle, haie doublant un grillage pouvant être imposée",
+    "interdits": "grillage non doublé d'une haie, panneaux béton, plastique (polycarbonate) ou clins de bois ; occultation des clôtures à claire-voie existantes",
+    "depassement": "hauteur supérieure « peut être acceptée » (mur de soutènement, continuité d'une clôture de plus de 2 m) ; mur plein toute hauteur autorisable en continuité ou en face d'un mur existant ou pour raisons techniques",
+    "formalite": "déclaration préalable obligatoire",
+    "pages": [
+      53,
+      62,
+      63
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 10,
+    "texte": "Opérations à vocation d'habitat : 10 % au moins du terrain en pleine terre. Un arbre de haute tige d'essence locale peut être exigé par 600 m² constructibles. Haies mono-spécifiques à éviter. Conservation d'arbres pouvant être imposée. Espèces peu allergènes",
+    "evp": "Dans les espaces verts à protéger : seuls ouvrages hydrauliques, aires de sport et loisirs, ouvrages publics, voiries prévues au plan (liste plus restrictive que l'article 2)",
+    "a_verifier": "le 10 % s'applique aux « opérations à vocation d'habitat » ; une maison seule peut être considérée comme telle, à confirmer avec le service instructeur",
+    "pages": [
+      14,
+      66,
+      67
+    ]
+  },
+  "stationnement": {
+    "seuil": "exigé dès qu'une construction neuve ou une extension dépasse 30 m² de surface de plancher",
+    "logement": "1 place par 80 m² de surface de plancher, au moins 2 places par logement, dont 50 % au moins dans le volume du bâtiment, en sous-sol ou couvertes. Logement social : 1 place par logement",
+    "hotel_restaurant": "2 places pour 3 chambres ; restaurant 1 place par 30 m², 1 au moins",
+    "commerce": "1 place pour 60 m² de surface de vente",
+    "bureaux": "1 place pour 60 m² de surface hors œuvre nette (notion abrogée, cité tel quel)",
+    "artisanat": "1 place par 200 m²",
+    "dimensions": "5,00 x 2,50 m (PMR 3,30 m), dégagement 5 m ; en épi dégagement 4 m ; longitudinales 5 x 2 m",
+    "rehabilitation": "pas de place exigée sauf hausse de surface, de logements ou changement de destination ; stationnement antérieur maintenu",
+    "velos": "plus d'un logement : 1 m² par 40 m² d'habitation, 4 m² au moins",
+    "pages": [
+      3,
+      64,
+      65,
+      66
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire au réseau public en séparatif",
+    "eaux_pluviales": "en présence de réseaux insuffisants, dispositifs à la charge du constructeur ; stockage pour une pluie cinquantennale ; en extension seule la surface imperméabilisée supplémentaire compte",
+    "piscines": "vidange neutralisée vers le pluvial ou le milieu naturel ; filtres vers l'assainissement",
+    "reseaux_divers": "en souterrain ou dissimulés en façade",
+    "dechets": "emplacement ordures ménagères et tri sur le terrain",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "vigilance": [
+    "Recul sur voie de 5 m et bande constructible de 25 m (exception au-delà de 40 m pour les unités foncières de plus de 60 m) ; recul porté à l'épaisseur de l'espace vert protégé s'il en existe un au plan le long de la voie (p.57). Vérifier le plan de zonage",
+    "Secteur UCc (Caneta) : implantation à l'alignement (p.57)",
+    "Secteurs UC1, UC2, UC3a, UC3b, UC4, UCp1 : OAP prioritaires pour hauteurs et implantations, emprise jusqu'à 50 % (p.59, 60). OAP non lues",
+    "Plan de prévention des risques littoraux (PPRL) : article 2 soumis au PPRL (p.54). Commune littorale (loi Littoral)",
+    "Secteurs indicés « p » : seul UCp1 est défini (p.16, 53) ; règle d'extension limitée de l'urbanisation non chiffrée (p.54)",
+    "Espaces verts protégés L.151-23 : 25 m² d'emprise totale au plus (p.60) ; listes d'occupations admises différentes entre articles 2 et 13 (p.54, 67)",
+    "Bande inconstructible de 4 m le long des cours d'eau portée au plan (p.60)",
+    "Camping et caravanage non interdits en UC alors qu'ils le sont en UA et UB (p.53) : probable oubli",
+    "Article 10.4 renvoie à des paragraphes 1 à 3 ; UCa : égout et acrotère confondus à 10,50 m puis acrotère à 11,50 m (p.60)",
+    "Stationnement habitation : 2 places par logement au minimum, plus exigeant qu'en UA et UB (p.65)",
+    "Exceptions d'implantation « acceptées » ou « imposées » : faculté du service instructeur",
+    "Maison individuelle et extension d'habitation possibles en UC (zone d'habitat aéré), avec emprise 35 %, recul 5 m, hauteur 10,50 m au faîtage hors UCa, sous réserve du PPRL"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF (la pagination imprimée vaut page PDF moins 1). Lu : page de garde et sommaire (p.1-2), lexique (p.3-9), titre I zones U et titre II zones AU en entier (p.10-140). Ce règlement n'a pas de chapitre de dispositions générales : seul le lexique précède les zones. Non lu : règlement graphique (secteurs, EBC, éléments L.151-19, zones de falaise, secteurs indicés « i », emplacements réservés, périmètres de hauteur graphique), schéma de mesure de la hauteur cité à l'article 10 (absent des pages lues), annexes (PPRI, zonage pluvial, servitudes), OAP. Le texte extrait est propre (peu de pertes de ligatures). Zone Uy1Z (ZAC Technopole Izarbel) : p.83-92. Hauteur exprimée en niveaux, sans valeur métrique en Uy1ZT ; îlots A à K définis par les documents de la ZAC (non lus).",
+  "document": {
+    "nom": "PLU de Bidart, pièce n°3 règlement (modification n°4)",
+    "partition": "DU_64125",
+    "gpu_doc_id": "33821b2d92bd1a7d97116e2479618084",
+    "idurba": "64125_PLU_20250621",
+    "fichier": "64125_reglement_20250621.pdf",
+    "approbation": "2025-06-21",
+    "approbation_a_verifier": "page de garde : révision générale approuvée le 16/12/2011, modification n°4 approuvée le 21 juin 2025 (dernière procédure). Le Géoportail de l'urbanisme publie ce document en vigueur depuis le 03/07/2025. Les pages 26 à 99 portent encore l'en-tête « Modification n°3 / Pièce n°2 », les pages 100 à 140 « Modification n°4 » : compilation de pièces d'époques différentes, à confirmer auprès de la mairie",
+    "communes": [
+      "Bidart"
+    ]
+  },
+  "zone": "Uy1Z",
+  "commune": "Bidart",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC d'activités de la Technopole Izarbel. Uy1ZT : activités innovantes, recherche, haute technologie, enseignement supérieur ; sous-secteurs Uy1ZTa (îlots I et K) et Uy1ZTb (îlots A, B, C, D, G, H, J). Uy1ZE : maintien des usages existants, notamment agricoles",
+    "page": 83
+  },
+  "interdits": {
+    "texte": "Dans les deux secteurs : hôtels et résidences hôtelières, aires de jeux et de sports, industrie, entrepôts, affouillements non liés, décharges et dépôts de véhicules, camping, stationnement de caravanes (sauf habitat permanent), habitations légères de loisirs",
+    "Uy1ZT": "habitation hors article 2, installations classées soumises à autorisation hors article 2, exploitation agricole ou forestière, clôtures sauf nécessité de sécurité des biens",
+    "Uy1ZE": "constructions nouvelles principales et annexes hors article 2, carrières",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "autorises_sous_conditions": {
+    "Uy1ZT": {
+      "texte": "logements de direction ou de surveillance ; installations classées nécessaires aux activités de technologie avancée sans nuisance majeure ; équipements collectifs et ouvrages d'art intégrés ; installations de chantier",
+      "page": 84
+    },
+    "Uy1ZE": {
+      "texte": "activités agricoles sans nuisance majeure, clôtures intégrées, ouvrages d'intérêt général publics, reconstruction surface pour surface au même endroit sans changement de destination, restauration, aménagement et extension des constructions existantes, annexe sans surface hors œuvre nette à moins de 15 m de l'habitation du pétitionnaire",
+      "pages": [
+        84,
+        85
+      ]
+    },
+    "cours_eau": {
+      "texte": "bande inconstructible de 5 m depuis le haut de talus",
+      "page": 84
+    }
+  },
+  "acces": {
+    "Uy1ZT": "accès sur voie publique ou privée ; accès des îlots I, J et H interdit sur la voie principale ; impasses aménagées pour les secours ; éclairage public sur toute voie publique",
+    "Uy1ZE": "desserte suffisante pour incendie, protection civile, ordures ménagères",
+    "page": 85
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Sans objet",
+    "page": 89
+  },
+  "hauteur": {
+    "Uy1ZTa": "R+2",
+    "Uy1ZTb": "R+3",
+    "Uy1ZE_hors_tout_m": 10,
+    "mesure": "depuis le sol naturel",
+    "exceptions": "Uy1ZT : un niveau de plus « exceptionnellement autorisé » pour diversité du volume, intégration ou raisons techniques ; Uy1ZE : plus de 10 m possible pour bâtiments agricoles justifiés",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "incoherence": "la présentation de la zone (p.83) indique R+1 pour Uy1ZTa et R+2 pour Uy1ZTb, l'article 10 (p.89) R+2 et R+3",
+    "page": 89
+  },
+  "recul_voie": {
+    "Uy1ZT": "marge de 5 m depuis l'alignement, débords exclus ; aucun édifice dans la marge hors enseignes ; stationnement du personnel et des visiteurs admis s'il est végétalisé ; seuls les postes publics de transformation ou de gaz à l'entrée du lot",
+    "Uy1ZE": "5 m depuis l'alignement si la voie a plus de 10 m de plate-forme, sinon 10 m depuis l'axe ; réduction ou suppression « peut être autorisée » selon la configuration",
+    "min_m": 5,
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 88
+  },
+  "limites_separatives": {
+    "Uy1ZT": "D au moins égale à h moins 3 m ; en limite seulement en jumelage avec convention notariée et homogénéité architecturale",
+    "Uy1ZE": "en limite ou à 2 m au moins ; D au moins égale à h moins 3 m ; dépassement de 1 m pour les pignons",
+    "min_m": 2,
+    "page": 88
+  },
+  "entre_constructions": {
+    "Uy1ZT": "baies non masquées sous plus de 45°",
+    "Uy1ZE": "baies non masquées sous plus de 45° ; demi-hauteur de la plus haute, 2 m minimum",
+    "page": 89
+  },
+  "aspect_general": {
+    "Uy1ZT": "architecture promouvant l'image des activités technologiques, caractère de parc urbain ; refus ou prescriptions possibles",
+    "Uy1ZE": "sauvegarde des éléments topographiques et végétaux dans les divisions ; refus ou prescriptions possibles",
+    "solaire": "panneaux solaires : inclinaison identique au toit, saillie 10 cm au plus, couleur uniforme, une seule zone rectangulaire par pan (deuxième zone à 1,50 m au moins si obstacle), pas sur lucarnes ni chiens-assis ; sur toit plat, châssis surélevés seulement derrière un acrotère",
+    "page": 90
+  },
+  "toiture": {
+    "texte": "aucune règle de forme ni de couverture ; seules les règles sur panneaux solaires",
+    "page": 90
+  },
+  "facades": {
+    "texte": "pas de règle de matériaux ; seulement l'objectif d'image et d'intégration",
+    "page": 90
+  },
+  "ouvertures": {
+    "texte": "non réglementé",
+    "page": 90
+  },
+  "annexes": {
+    "texte": "Uy1ZE : annexe sans surface hors œuvre nette admise à moins de 15 m de l'habitation du pétitionnaire ; pas de règle en Uy1ZT",
+    "page": 85
+  },
+  "clotures": {
+    "Uy1ZT": "interdites sauf nécessité de sécurité des biens ; harmonisées avec les constructions, dissimulées par des haies, à faire figurer au permis de construire",
+    "Uy1ZE": "admises sous réserve d'intégration",
+    "hauteur_max_m": null,
+    "pages": [
+      83,
+      84,
+      90
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "20 % de pleine terre sur l'assiette du projet (hors secteurs au cas par cas du zonage pluvial) ; si le terrain est déjà en dessous à l'approbation du PLU, le coefficient existant doit être maintenu ou augmenté (p.92). Définition : sans construction ni aménagement autre que jardin sur 10 m de profondeur ; graviers, dalles alvéolaires et terrasses ajourées exclus",
+    "Uy1ZT": "espaces libres et stationnement plantés ou engazonnés, plan de végétalisation joint au permis",
+    "Uy1ZE": "plantations et sauvegarde de la végétation pouvant être imposées",
+    "ebc": "espaces boisés classés du règlement graphique",
+    "pages": [
+      91,
+      92
+    ]
+  },
+  "stationnement": {
+    "Uy1ZT": "bureaux 1 place pour 30 m² ; locaux d'activités 1 place pour 80 m² ; enseignement 1 place pour 10 personnes ; normes assouplissables ; places manquantes possibles sur un terrain à moins de 300 m ou participation ; 1 place handicapé par tranche de 50 ; utilitaires interdits dans les marges de recul ; vélos : 2 places pour 100 m² au-delà de 100 m² (1,5 m² par place)",
+    "Uy1ZE": "sans objet",
+    "page": 91
+  },
+  "reseaux": {
+    "Uy1ZT": "eau potable et assainissement collectifs obligatoires, rejet en fossé interdit, prétraitement des eaux industrielles ; réseaux enterrés ou dissimulés (sauf moyenne et haute tension) ; Eaux pluviales : rétention de la pluie de 88 mm avec débit de fuite de 3 l/s/ha (0,05 l/s sous 160 m² imperméabilisés) dès 40 m² d'imperméabilisation supplémentaire ; volume = surface imperméabilisée x 0,088 ; amélioration pouvant être exigée au-delà de 1 500 m² d'unité foncière ; seuils d'entrée à 20 cm au moins au-dessus de la voirie et 30 cm au-dessus de la crue centennale ; recul de 6 m du pied de berge des cours d'eau et de 3 m des ouvrages enterrés d'eaux pluviales ; infiltration possible après essais ; secteurs « au cas par cas » du zonage pluvial avec assouplissement possible",
+    "Uy1ZE": "eau et assainissement selon la réglementation en vigueur",
+    "pages": [
+      85,
+      86,
+      87
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle interdite (seuls logements de direction ou de surveillance en Uy1ZT) ; en Uy1ZE, extension des constructions existantes admise",
+    "Hauteur en niveaux contradictoire entre la présentation (R+1 / R+2) et l'article 10 (R+2 / R+3)",
+    "Îlots A à K et surfaces de plancher par îlot : documents de la ZAC Izarbel à consulter",
+    "Article 2 cite encore l'article 130 et L 430-2 du code de l'urbanisme (références anciennes) et la surface hors œuvre nette (notion supprimée)",
+    "Commune littorale (loi Littoral)"
+  ]
+}

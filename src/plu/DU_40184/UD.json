@@ -1,0 +1,247 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF. Lu : sommaire (p.1-8), dispositions générales (p.7-17), zone UD (p.63-72), lexique (p.244-256). Non lu : règlement graphique (6 planches : limites des secteurs, marges de recul portées au plan, EBC, éléments L.151-19, alignements commerciaux, aléa feu de forêt), PPRL, OAP, cahier des éléments protégés L.151-19 (p.165-243). Schémas des pages 14-15 et 252 en image, non lus.",
+  "document": {
+    "nom": "PLU de Mimizan, règlement écrit (pièce 4.1), modification simplifiée n°2",
+    "partition": "DU_40184",
+    "gpu_doc_id": "cffc557c86dc5fa9729e08dea43cd7c8",
+    "idurba": "40184_PLU_20260219",
+    "fichier": "40184_reglement_20260219.pdf",
+    "approbation": "2026-02-19",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 13/04/2026, en vigueur). La page de garde indique une révision approuvée le 15 décembre 2018 et un visa du 12 mars 2024 ; la date de la modification simplifiée n°2 n'y est pas lisible",
+    "communes": [
+      "Mimizan"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Mimizan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone gérant l'urbanisation des Secteurs Déjà Urbanisés (SDU) identifiés par le SCoT du Born au titre de l'article L.121-8 (loi Littoral, loi ELAN) : densification à seule fin d'améliorer l'offre de logement ou d'hébergement et d'implanter des services publics, sans extension du périmètre bâti. Cinq SDU : Robichon, Chéou, Bourroc, Esting, Archus Nord",
+    "cdnps": "Toute demande d'autorisation d'urbanisme en UD est soumise à l'avis de la Commission départementale de la nature, des paysages et des sites (CDNPS)",
+    "page": 63
+  },
+  "interdits": {
+    "texte": "Toutes destinations et usages non mentionnés au I-1-3 : notamment commerces, activités de service, bureaux, hébergement, industrie, entrepôts",
+    "page": 64
+  },
+  "autorises_sous_conditions": {
+    "conditions_generales": {
+      "texte": "À condition de ne pas altérer la valeur écologique et paysagère du site, de respecter les qualités architecturales et patrimoniales, de ne pas créer de nuisance, et de n'entraîner aucun renforcement de la voirie, de la défense incendie, de l'eau potable, de l'énergie ou de l'assainissement",
+      "page": 64
+    },
+    "constructions": {
+      "texte": "Constructions d'habitation, sous-destination logement uniquement ; changements de destination vers le logement ; annexes attenantes ou isolées ; équipements d'intérêt collectif et services publics",
+      "page": 64
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique d'un bâtiment sinistré régulièrement édifié",
+      "page": 64
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions autorisées, avec justification des précautions (stabilité des terrains contigus, écoulement des eaux, site)",
+      "page": 64
+    },
+    "feu_de_foret": {
+      "texte": "En zone d'aléa fort ou d'interface (atlas départemental du risque incendie de forêt) : prescriptions spéciales possibles (R.111-2). Opérations d'ensemble : piste périphérique de 6 m reliée à la voie publique, accès au massif tous les 500 m, recul de 12 m des constructions par rapport à l'aléa fort. Hors opération : constructions nouvelles ou changements de destination ajoutant des enjeux à 12 m au moins de l'aléa fort ou de l'interface matérialisé au document graphique",
+      "pages": [
+        64,
+        65
+      ]
+    }
+  },
+  "regle_par_parcelle": {
+    "texte": "Par dérogation à R.151-21, les règles s'appliquent à chaque parcelle issue d'un lotissement ou d'une division (permis valant division), et non à l'ensemble du projet",
+    "page": 65
+  },
+  "acces": {
+    "regle": "Accès d'au moins 3,50 m de large sur une voie ouverte à la circulation, ou servitude de passage d'au moins 3,50 m. Voies permettant l'accès permanent des secours et la collecte des déchets",
+    "division": "En cas de division ou de création de logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé (dispositions générales)",
+    "defense_incendie": "Engins de secours à moins de 60 m des constructions ; voie de 3 m utilisables, hauteur libre 3,50 m, pente inférieure à 15 % (dispositions générales)",
+    "pages": [
+      13,
+      14,
+      71
+    ],
+    "impasses": "voies en impasse interdites"
+  },
+  "emprise": {
+    "max_pct": 25,
+    "regle": "25 % de la superficie de l'unité foncière",
+    "definition_lexique": "Addition de tous les éléments bâtis et des ouvrages soumis à autorisation (terrasses et émergences de plus de 0,60 m, piscines), hors saillies et débords. Bassin, parois et margelles des piscines comptent",
+    "pages": [
+      66,
+      250,
+      255
+    ]
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "6 m au faîtage (toits en pente) ou à l'acrotère (toits terrasses), R+1 sous combles",
+    "annexes_en_limite": "3,50 m au faîtage, 3,00 m à l'égout ou 3,50 m à l'acrotère sur la limite",
+    "mesure": "Lexique : depuis le sol naturel ; hauteur maximale au point le plus élevé (acrotère pour les toits terrasses), hors souches de cheminées et ouvrages techniques ; égout et acrotère mesurés au nu de la façade ; terrain en pente : mesure en tout point par rapport au terrain naturel, au milieu de la façade si elle fait moins de 30 m",
+    "pages": [
+      67,
+      250,
+      253
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait de l'alignement actuel ou projeté, recul de 5 m au moins ; 20 m de l'axe de la RD 652",
+    "min_m": 5,
+    "RD652_axe_m": 20,
+    "exceptions": "« peuvent être requises » : continuité des façades voisines ; restauration ou réhabilitation de bâtiments édifiés avec un autre retrait ; piscines à 5 m au moins de l'alignement ; équipements publics sans distance",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      65,
+      66
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Distance au moins égale à la moitié de la hauteur, 5 m minimum",
+    "min_m": 5,
+    "exceptions": "« peuvent être requises » : prolongement d'une construction existante ; annexes non habitables en limite latérale et de fond (hauteur limitée) ; équipements publics",
+    "piscines": "3 m au moins des limites latérales et de fond (depuis la margelle)",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      66,
+      255
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 10,
+    "texte": "10 m au moins entre deux constructions non contiguës ; piscines : 5 m au moins",
+    "page": 66
+  },
+  "aspect_general": {
+    "texte": "Aspect compatible avec le caractère des lieux, du site et des paysages. Principes architecturaux, de volumétrie, d'implantation, de hauteur et de toiture pouvant être imposés. Simplicité des volumes, qualité des matériaux, harmonie des couleurs. Unité d'aspect ; pignons traités comme les façades ; extensions respectant la volumétrie d'origine",
+    "terrain": "Constructions adaptées au terrain naturel ; modelages importants interdits ; tolérance de plus ou moins 0,60 m",
+    "facade_aveugle": "Pas de façade aveugle côté espace public",
+    "bioclimatique": "architecture bioclimatique et écoconstruction à privilégier",
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "toiture": {
+    "types": "Toitures en tuiles ; toiture terrasse limitée à 30 % du volume bâti (calculé sur l'emprise au sol du bâtiment)",
+    "pente_pct": "35 % à 45 % pour les toitures en tuiles",
+    "tuiles": "Toitures neuves : tuiles à emboîtement d'aspect tuile canal, couleur uniforme rouge ou rouge vieilli, panachage interdit",
+    "volume": "La toiture contient le volume habitable : chiens assis et petits volumes habitables en toiture interdits",
+    "chassis": "Châssis vitrés de toit admis seulement s'ils résultent d'une conception d'ensemble justifiée",
+    "debords": "0,50 m au plus",
+    "solaire": "Capteurs en toiture terrasse en retrait de la façade de 2 fois leur hauteur",
+    "vegetalisation": "Toits végétalisés à intégrer ; toiture des extensions traitée comme la construction principale",
+    "terrasse_max_pct": 30,
+    "pages": [
+      67,
+      68,
+      69
+    ]
+  },
+  "facades": {
+    "enduits": "Finition talochée, lissée fin ou grattée ; enduits rustiques interdits. Bâti ancien : chaux naturelle. Couleur blanche, teinte claire, ocre jaune, ocre ou beige",
+    "bardage": "Bardage d'aspect bois de teinte naturelle ou claire autorisé",
+    "menuiseries": "Couleur respectant l'environnement",
+    "equipements": "Climatiseurs, pompes à chaleur et blocs techniques interdits en saillie sur la façade ; dispositifs d'énergie renouvelable et paraboles discrets depuis l'espace public ou intégrés",
+    "energie": "Niveau BBC recherché",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "ouvertures": {
+    "regle": "Châssis de toit à justifier par une conception d'ensemble ; pas de façade aveugle côté espace public",
+    "pages": [
+      67
+    ]
+  },
+  "annexes": {
+    "definition": "Construction secondaire, de dimensions réduites, accolée ou non (lexique national)",
+    "autorisees": "annexes attenantes ou isolées autorisées",
+    "en_limite": "annexes non habitables en limite latérale et de fond, 3,50 m au faîtage, 3,00 m à l'égout, 3,50 m à l'acrotère sur la limite",
+    "surface_max_m2": null,
+    "pages": [
+      64,
+      66,
+      67,
+      247
+    ]
+  },
+  "piscines": {
+    "recul_voie_m": 5,
+    "limites_m": 3,
+    "entre_constructions_m": 5,
+    "emprise": "comptent dans l'emprise au sol (25 %) ; distances mesurées depuis la margelle incluse",
+    "pages": [
+      66,
+      255
+    ]
+  },
+  "clotures": {
+    "sur_voie": "1,50 m au plus",
+    "limites_separatives": "1,80 m au plus",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "types": "obligatoirement grillage souple simple torsion sur piquets bois ou métalliques, éventuellement doublé d'une haie arbustive d'essences locales variées (troène, charmille, noisetier, buis, arbousier)",
+    "portails": "portails et portillons intégrés, avec transparence et fluidité visuelle",
+    "coffrets": "encastrés dans les murs bahuts ou piliers d'entrée sauf impossibilité",
+    "a_verifier": "Le texte impose le grillage mais parle de murs bahuts pour les coffrets : un muret semble seulement toléré pour les coffrets",
+    "procedure": "Clôtures soumises à déclaration préalable (p.10)",
+    "pages": [
+      10,
+      68
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 70,
+    "texte": "Végétation existante respectée ; arbres anciens de haute tige abattus seulement pour motifs impératifs justifiés par une étude phytosanitaire, remplacés de préférence par des baliveaux de 2 m minimum. Au moins 1 arbre ou arbuste par tranche de 50 m² de terrain libre",
+    "pleine_terre_definition": "pleine terre : 3 m de profondeur sans autre chose que des réseaux, plantable, stationnement et accès exclus (p.17)",
+    "pages": [
+      17,
+      69
+    ]
+  },
+  "stationnement": {
+    "logement": "2 places par logement",
+    "services": "1 place par tranche complète de 25 m² de surface de plancher (activités de service, pourtant non autorisées dans la zone)",
+    "dimensions": "place de 5 m x 2,50 m, dégagement 5 ou 6 m ; environ 25 m² par place",
+    "declencheurs": "construction neuve, travaux créant plus de 70 m² de surface de plancher, changement de destination, division de logements, reconstruction après démolition (sauf sinistre)",
+    "velos": "non réglementé",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif ; à défaut, assainissement non collectif agréé (SPANC, schéma directeur) si la taille et la nature du terrain le permettent, raccordable ultérieurement",
+    "eaux_pluviales": "récupération et évacuation sur le terrain par tout système approprié",
+    "electricite_telecom": "lignes nouvelles sur façades ou enterrées",
+    "numerique": "fourreaux et chambres pour la fibre jusqu'au domaine public",
+    "telediffusion": "gaines souterraines dans les lotissements et groupes d'habitations",
+    "dechets": "emplacement pour conteneurs dans les lotissements et groupes d'habitations ; local dans l'habitat collectif",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "vigilance": [
+    "Secteurs Déjà Urbanisés de la loi Littoral : densification seulement, sans extension du périmètre bâti ; avis de la CDNPS sur toute demande (p.63)",
+    "Aucun renforcement des réseaux, de la voirie ou de la défense incendie ne doit être nécessaire : un projet qui en exige peut être refusé (p.64)",
+    "Une maison (logement) ou une extension d'habitation est possible, avec 25 % d'emprise au plus, 6 m au faîtage, 5 m des limites, 10 m entre constructions et 70 % de pleine terre",
+    "Toiture terrasse limitée à 30 % (p.68)",
+    "Clôtures en grillage souple obligatoire (p.68)",
+    "Recul de 20 m de l'axe de la RD 652 (p.66)",
+    "Assainissement non collectif admis en l'absence de réseau (p.72)",
+    "Grille de stationnement citant des activités de service non autorisées dans la zone (p.70)",
+    "Risque feu de forêt : recul de 12 m de l'aléa fort ou de l'interface reporté au document graphique pour toute construction nouvelle ajoutant des enjeux (chapitre I-1-3)",
+    "Exceptions d'implantation « peuvent être requises » : faculté du service instructeur, pas un droit",
+    "Zone tampon UNESCO du clocher-porche, zonage archéologique (arrêté du 24 avril 2014), classement sonore des voies (arrêté du 24 mai 2005) : annexes du PLU, à vérifier selon la parcelle (p.11-12)",
+    "Commune littorale (loi Littoral) et PPRL approuvé le 01/12/2017 : vérifier la carte du PPRL (p.12)",
+    "Droit de préemption urbain sur toutes les zones U et AU (p.12)"
+  ]
+}

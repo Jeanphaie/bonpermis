@@ -1,0 +1,222 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UM et secteurs UM1 à UM4 lus en entier (p.70-84). Règles fixées par le texte, différenciées par secteur ; la délimitation des secteurs est au plan de zonage (non lu).",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UM",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs centraux à mixité de fonctions (logements, commerces, services, bureaux, équipements). UM1 : hyper centre (avenue Gambetta, boulevard de la Plage, rue François Legallais, cours Tartas) ; UM2 : franges Est, Ouest et Sud de l'hyper centre ; UM3 : frange Sud-Est (rue Méran, cours Desbiey, entre avenue Jean Farges et avenue Gambetta) ; UM4 : secteur de la gare",
+    "page": 70
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation ; affouillements et exhaussements non liés ; camping, caravaning, PRL ; caravanes et camping-cars ; installations précaires ; entrepôts ; dépôts de ferrailles et déchets",
+    "page": 70
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Toute destination sauf UM 1 (habitation comprise). UM3 : en plus, ouvrages de transport d'électricité HTB",
+      "pages": [
+        71,
+        72
+      ]
+    },
+    "mixite_sociale": {
+      "texte": "Servitude L.151-15 sur toute la zone, logements locatifs sociaux exigés pour les opérations de logements collectifs : UM1 35 % (8 à 14 logements), 50 % (15 et plus) ; UM2 et UM3 30 % et 40 % ; UM4 25 % et 30 %",
+      "page": 71
+    },
+    "typologie": {
+      "texte": "Programmes de logements : 5 % de T1 au plus et 25 % de T2 au plus ; le reste pouvant être réparti en 60 % de T3 et 10 % de T4 et plus",
+      "page": 71
+    },
+    "rappels": {
+      "texte": "Périmètre de sauvegarde du commerce et de l'artisanat de proximité (01.12.2008) ; éléments remarquables du bâti : fiches de la charte architecturale ; bonus L.151-28 (emprise et hauteur) en UM2, UM3, UM4 pour les programmes avec logements sociaux",
+      "page": 71
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; passage sur fonds voisin de 3 m au moins ; nouveaux accès interdits sur les RD 218, 650, 217E1 et 218E1 hors agglomération ; avis du Centre Routier Départemental pour tout accès sur RD",
+    "voirie": "voie destinée au domaine public : chaussée 6 m, plate-forme 7 m ; voie privée commune : 5 m ; impasse : demi-tour de 8 m de rayon ; réduction d'1 m possible pour préserver des arbres",
+    "portails": "un seul portail et une seule entrée charretière par unité foncière, un second possible pour raisons techniques, terrain d'angle ou traversant (annexe p.127)",
+    "pages": [
+      72,
+      73,
+      127
+    ]
+  },
+  "emprise": {
+    "max_pct": 85,
+    "regle": "UM1 : constructions neuves entre 80 % (minimum) et 85 % (maximum) ; travaux sur existant conservé, annexes et garages : 80 % maximum ; services publics : 90 % au plus. UM2, UM3, UM4 : constructions neuves entre 60 % (minimum) et 70 % (maximum) ; existant, annexes et garages : 60 % maximum ; services publics : 80 % (UM2, UM3) ou 90 % (UM4)",
+    "emprise_minimale": "emprise minimale imposée pour les constructions neuves (80 % en UM1, 60 % en UM2 à UM4)",
+    "bonus_social": "UM2 à UM4 : majoration égale au rapport logements sociaux / total, sans dépasser 80 %",
+    "definition_lexique": "projection verticale tous débords inclus, mais hors modénature, marquises, balcons, oriels et galeries jusqu'à 0,80 m, avant-toits jusqu'à 1 m, pergolas, constructions totalement enterrées, piscines dont l'emmarchement fait moins de 0,60 m, terrasses de 0,60 m au plus",
+    "pages": [
+      71,
+      78,
+      124
+    ]
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "UM1 : 15 m au faîtage, 12,50 m à l'égout, R+3+C. UM2 et UM3 : 11,50 m au faîtage, 9 m à l'égout, R+2+C. UM4 : 8,50 m au faîtage, 6,50 m à l'égout, R+1+C",
+    "derogation_toiture": "toiture-terrasse existante transformée en toiture à pentes sans surface habitable : UM1 17,50 m / 15 m ; UM2-UM3 14 m / 11,50 m ; UM4 11 m / 9 m",
+    "annexes": "annexes et garages : 3,50 m au faîtage et 2,60 m à l'égout",
+    "services_publics": "UM2, UM3, UM4 : jusqu'à 15 m au faîtage et 12,50 m à l'égout (rien d'écrit pour UM1)",
+    "bonus_social": "majoration au prorata des logements sociaux, plafonnée à 15 m / 12,50 m en UM2-UM3 et 11,50 m / 9 m en UM4",
+    "HTB": "ouvrages HTB en UM3 : hauteur supérieure possible",
+    "mesure": "à partir de tout point du sol naturel avant terrassement et exhaussement ; en zone exposée à la submersion marine, la cote de plancher imposée remplace le sol naturel (sauf annexes et stationnement). Hors calcul : antennes, paratonnerres, cheminées, garde-corps, locaux techniques. Toiture-terrasse : seule la hauteur au faîtage s'applique, égout et nombre de niveaux inopérants",
+    "pages": [
+      78,
+      79,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "regle": "UM1 : à la limite des voies publiques (retraits admis au dernier étage et pour un pan coupé d'angle). UM2 et UM3 : 2 m au moins ; boulevard de la Plage entre la rue Léo Neveu et l'allée de la Chapelle : 4 m au moins. UM4 : 2 m au moins. Emprises publiques : libre",
+    "min_m": 0,
+    "UM2_UM3_UM4_min_m": 2,
+    "annexes": "annexes et garages hors volume principal : tiers arrière de l'unité foncière ; implantation différente « pourra être » admise si topographie, configuration ou arbres l'imposent (justification) : alors en limite de voie ou à 2 m (ou 4 m sur le boulevard de la Plage)",
+    "piscines": "tiers arrière et 2 m au moins des emprises publiques (UM1, UM2, UM3) ; pas de règle propre aux piscines en UM4",
+    "services_publics": "« pourra être admise » : en limite ou dans une bande de 0 à 2 m (2 m minimum sur le boulevard de la Plage)",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "saillies": "non comptés dans l'enveloppe des articles 6 et 7 : modénature, balcons et oriels jusqu'à 0,80 m, avant-toits et auvents jusqu'à 1 m, pergolas, constructions enterrées ou semi-enterrées de 0,60 m au plus (annexe p.124)",
+    "pages": [
+      74,
+      75,
+      76,
+      124
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UM1 : implantation obligatoire sur les limites séparatives sur 16 m de profondeur depuis l'alignement, retraits admis à partir du R+1 ; aucune règle écrite au-delà des 16 m pour la construction principale. UM2, UM3, UM4 : soit sur une seule limite touchant une voie et à 2 m des autres, soit à 2 m de toutes ; boulevard de la Plage entre la rue Léo Neveu et l'allée de la Chapelle (UM2, UM3) : 4 m au moins",
+    "min_m": 2,
+    "UM1_bande_m": 16,
+    "annexes": "annexes et garages en tiers arrière : sur deux limites au plus ou à 2 m",
+    "piscines": "2 m au moins des limites (UM1, UM2, UM3)",
+    "services_publics": "« pourra être admise » : bande de 0 à 2 m (2 m minimum sur le boulevard de la Plage)",
+    "a_verifier": "UM1 : pas de règle pour la partie au-delà de 16 m ; pas de hauteur maximale sur limite pour les annexes (seulement 3,50 m / 2,60 m)",
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "UM1 et UM4 : pas de prescription ; UM2 et UM3 : 2 m au minimum",
+    "page": 77
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter les chartes architecturales et paysagères et l'Architecte Conseil. Extensions, surélévations, garages et annexes d'aspect semblable à la construction principale et dans ses proportions",
+    "page": 79
+  },
+  "toiture": {
+    "types": "toitures à pentes recommandées ; parties en toit-terrasse : végétalisées",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "interdits": "équipements techniques apparents en toiture (locaux techniques clos et couverts) ; fibrociment, tôle ondulée ; matériaux réfléchissants ou brillants",
+    "page": 80
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus, matériaux réfléchissants ou brillants, murs aveugles ou pignons sans traitement (aspect semblable aux façades principales), antennes et paraboles en saillie sur le domaine public ou sur les façades principale et latérales",
+    "saillies_domaine_public": "balcons de plus de 0,80 m de profondeur en saillie sur le domaine public interdits ; pissettes, trop-pleins et descentes d'eaux pluviales apparentes en saillie sur le domaine public interdites ; oriels et avant-toits recommandés",
+    "couleurs": "charte architecturale et schéma directeur de coloration ; couleurs vives prohibées pour la mise en lumière",
+    "page": 80
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 80
+  },
+  "annexes": {
+    "definition": "bâtiment ne touchant pas la construction principale, sans pièce d'habitation (abri de jardin, local vélos ou bateaux, hangar, pool-house, terrasse couverte non close...) (p.126)",
+    "hauteur_max_m": 3.5,
+    "egout_max_m": 2.6,
+    "implantation": "tiers arrière, sur deux limites au plus ou à 2 m",
+    "emprise": "80 % (UM1) ou 60 % (UM2 à UM4) maximum",
+    "piscines": "tiers arrière, 2 m des limites et des emprises publiques ; hors emprise au sol si emmarchement inférieur à 0,60 m",
+    "pages": [
+      74,
+      76,
+      78,
+      124,
+      126
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "sur_rue": "Clôtures ajourées seulement (référence au Schéma de Mise en Valeur de la Mer) : haies vives ; soubassement maçonné de hauteur moyenne de 0,80 m au plus (piliers exclus) ; éléments bois, métal, grillage ajourés à 50 % au moins ; béton ajouré à 50 % au moins et 1,20 m au plus. Éléments combinables",
+    "limites_separatives": "en plus : murs maçonnés de 1,80 m au plus, peints ou enduits des deux côtés dans les teintes de la construction principale ou une teinte claire type pierre",
+    "mur_limite_max_m": 1.8,
+    "portails": "au-delà de 1,50 m de haut, élément ajouré sur 50 % au moins",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "espaces_libres": {
+    "espaces_verts_min_pct": 10,
+    "pleine_terre_min_pct": null,
+    "texte": "UM1 : 10 % en espaces verts plantés d'arbres de haute tige (services publics : 5 %). UM2, UM3, UM4 : 15 % (10 % avec bonus L.151-28 ; services publics : 5 %). Accès et stationnements imperméabilisés exclus",
+    "libre_sol_et_sous_sol": "si stationnement en sous-sol obligatoire : 5 % (UM1) ou 7 % (UM2 à UM4) de l'unité foncière libres de toute occupation au sol et en sous-sol, pour l'infiltration",
+    "ebc_evp": "dans les espaces verts à protéger et espaces plantés à préserver (plan) : seuls les arbres dans l'emprise du projet peuvent être abattus, chacun compensé par un arbre de haute tige de 2 m minimum",
+    "debroussaillement": "obligatoire à moins de 200 m de bois, forêts et landes, sur 50 m autour des constructions et 10 m de part et d'autre des accès privés ; en zone urbaine, toute la parcelle",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "stationnement": {
+    "sous_sol": "places en sous-sol obligatoires sauf maisons individuelles (neuves ou existantes) et contrainte technique justifiée",
+    "logement": "maison individuelle : 1 place et 2 vélos ; collectif libre (proximité de la gare) : 1 place et 1,5 vélo ; collectif social : 0,5 place ; mixte : 1 par logement libre et 0,5 par logement social",
+    "enseignement": "1 place par classe (1er degré), 2 (2nd degré)",
+    "bureaux": "1 à 100 m² : 1 place et 5 vélos ; 100 à 150 m² : 2 places et 7 vélos ; au-delà : 1 place et 2 vélos par 50 m²",
+    "commerces": "1 à 80 m² de vente : 1 place ; 80 à 160 m² : 2 places ; au-delà : 1 place par 50 m²",
+    "hotels_restaurants": "1 place par chambre à partir de la 9e ; 1 place par 10 m² de salle de restaurant au-delà de 100 m²",
+    "autres": "personnes âgées : 1 place pour 3 chambres ; salles de spectacle ou réunion : 1 place par 10 m² au-delà de 100 m²",
+    "impossibilite": "à défaut, concession à long terme ou acquisition de places dans un parc à moins de 300 m ; arrondi à l'unité supérieure au-delà de 0,50",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "electricite_telecom": "en souterrain pour les voies nouvelles",
+    "ordures": "local à conteneurs pour l'habitat collectif, les activités et les opérations groupées",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "vigilance": [
+    "Maison et extension d'habitation possibles, mais une construction neuve doit atteindre une emprise MINIMALE de 80 % (UM1) ou 60 % (UM2 à UM4) : une petite maison neuve sur un grand terrain peut être refusée ; les travaux sur existant ne sont soumis qu'à un maximum (p.78)",
+    "UM1 : implantation obligatoire sur les limites séparatives sur 16 m depuis l'alignement (ordre continu) (p.76)",
+    "Servitude de mixité sociale et quotas de typologie (T1, T2) sur toute la zone dès 8 logements (p.71)",
+    "Délimitation des secteurs UM1 à UM4 et du tronçon du boulevard de la Plage à vérifier au plan de zonage",
+    "UM1 : pas de hauteur dérogatoire écrite pour les services publics (p.78)",
+    "Exceptions d'implantation : « pourra être », faculté du service instructeur (p.74-77)",
+    "Permis de démolir, déclaration préalable pour clôture et ravalement sur toute la commune",
+    "Submersion marine : cote de plancher imposée selon l'annexe n°6 du PLU, qui devient la référence de hauteur (p.125)",
+    "Débroussaillement obligatoire (risque feu de forêt)",
+    "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
+    "Commune littorale (loi Littoral citée p.6)",
+    "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
+  ]
+}

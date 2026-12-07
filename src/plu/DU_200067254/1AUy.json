@@ -1,0 +1,204 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page PDF = numéro imprimé + 1). Le règlement écrit couvre deux parties : 4.1.1 Cœur de Pays (p.2 à 291, dont Pau) et 4.1.2 Communes périurbaines (p.292 à 533, non lue car ne s'applique pas à Pau). Lu : sommaire (p.4), lexique (p.5-26), dispositions générales (p.27-34), zones U et AU Cœur de Pays (p.35-197), annexes couverture, couleurs, végétation (p.275-291, surtout des images). Non lu : pages image sans texte (tableaux des destinations p.11-13, p.31, nuanciers p.277-280, végétation p.282-290), règlement des zones inondables (p.239-273), règlement graphique, plan des hauteurs (pièce 4.2.3), plan de mixité sociale, OAP, SPR-AVAP et PSMV de Pau. Zone 1AUy lue (p.176-189) ; articles 8 à 11 comparés à ceux de UY : texte quasi identique. Les OAP s'imposent ; la plupart des articles ne s'appliquent que si l'OAP ne traite pas le point (OAP non lues).",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (règlement Cœur de Pays)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.1). Version publiée sur le Géoportail le 30/04/2025, statut en vigueur",
+    "communes": [
+      "Billère",
+      "Bizanos",
+      "Gan",
+      "Gelos",
+      "Idron",
+      "Jurançon",
+      "Lescar",
+      "Lons",
+      "Pau"
+    ],
+    "communes_perurbaines_autre_reglement": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "1AUy",
+  "commune": "Pau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser pour activités économiques (industrie, artisanat, commerce, bureaux, services), par opérations d'ensemble ou au fur et à mesure des équipements. Habitation limitée au gardiennage. Secteurs : 1AUya (activités liées à l'agriculture et à l'agroalimentaire), 1AUye (filières aéronautique et aérospatiale)",
+    "page": 176
+  },
+  "interdits": {
+    "texte": "Villages de tourisme, campings, PRL, HLL, caravane plus de 3 mois ; habitation nouvelle (sauf 1AUy 2) ; services avec accueil de clientèle, cinémas, centres de congrès ; bureaux. Hors 1AUya : artisanat et commerce de détail, agricole et forestier. En 1AUya : commerce de gros",
+    "page": 177
+  },
+  "autorises_sous_conditions": {
+    "gardiennage": {
+      "texte": "Habitation exclusivement pour le gardiennage, présence nécessaire, intégrée au volume d'activité (pas de plafond de surface ici, contrairement à UY)",
+      "page": 177
+    },
+    "extensions_activites": {
+      "texte": "Extension des constructions industrielles, artisanales, commerciales et d'entrepôts existantes sans aggravation",
+      "page": 177
+    },
+    "extensions_habitation": {
+      "texte": "Extension des habitations existantes : au plus 30 % de l'emprise de la construction principale, dans la limite de 50 m²",
+      "page": 177
+    },
+    "equipements": {
+      "texte": "Équipements publics ou d'intérêt collectif compatibles ; leurs extensions",
+      "pages": [
+        177,
+        178
+      ]
+    },
+    "1AUya": {
+      "texte": "Artisanat, commerce de détail et restauration en lien direct avec la valorisation des productions agroalimentaires ; constructions agricoles (serres) et forestières conformes à l'OAP",
+      "page": 178
+    }
+  },
+  "acces": {
+    "regle": "Si l'OAP ne traite pas le point : accès direct ou par servitude de passage (art. 682 du Code civil), adapté à la sécurité et à l'incendie ; impasse longue : retournement ; fourreaux numériques",
+    "page": 184
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé (renvoi aux OAP)",
+    "pages": [
+      15,
+      180
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "max_niveaux": "R+3, sauf prescription du plan de zonage, si l'OAP ne fixe rien",
+    "depassement": "Extension ou construction contiguë à un bâtiment existant en 2020 plus haut : hauteur supérieure « peut être autorisée » dans la limite de ce bâtiment ; installations de grand élancement hors plafond ; dépassement pour meilleure architecture",
+    "rehausse_plancher": "rehausse de plancher pouvant être demandée",
+    "mesure": "lexique p.18",
+    "pages": [
+      18,
+      180,
+      181
+    ]
+  },
+  "recul_voie": {
+    "regle": "Si l'OAP ne traite pas le point : indications graphiques, sinon alignement, recul d'au moins 3 m, ou implantation dominante",
+    "min_m": 3,
+    "marge_recul": "constructions de 20 m² au plus (accueil, kiosque) admises dans la marge si sans gêne",
+    "exceptions": "« peuvent être autorisées » : éléments protégés, sécurité ; pour les existants : extension dans la continuité, bioclimatique ou véranda",
+    "pages": [
+      178,
+      179
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Si l'OAP ne traite pas le point : en limite ou à 3 m au moins ; prospect D = H - 3 sur toute la zone ; 1 m de plus « peut être accepté » pour les pignons en limite ; saillies non closes dans la bande de 3 m",
+    "min_m": 3,
+    "exceptions": "« peuvent être autorisées » (éléments protégés, sécurité, extension, bioclimatique, équipements)",
+    "pages": [
+      179,
+      180
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Selon les règles de sécurité en vigueur",
+    "page": 180
+  },
+  "aspect_general": {
+    "texte": "Si l'OAP ne traite pas le point : refus possible pour atteinte aux lieux avoisinants ; mêmes dispositions que UY (intégration, stockage masqué, grands volumes rythmés, façades soignées, couleurs vives non dominantes)",
+    "pages": [
+      181,
+      182,
+      183
+    ]
+  },
+  "toiture": {
+    "pente_deg": null,
+    "texte": "Aucune règle de pente ou de matériau",
+    "page": 181
+  },
+  "facades": {
+    "texte": "Rythme des formes et des ouvertures pour les grands volumes ; façade commerciale dans l'enveloppe ; couleurs vives non dominantes",
+    "pages": [
+      182,
+      183
+    ]
+  },
+  "ouvertures": {
+    "texte": "Recherche de rythme des ouvertures pour les grands volumes",
+    "page": 183
+  },
+  "annexes": {
+    "texte": "Pas de règle propre aux annexes ni aux piscines"
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas de hauteur chiffrée. Intégration au paysage ; haies vives possibles en bordure de voie ; plaques type fibro-ciment et matériaux à enduire laissés nus interdits ; haie d'au moins trois essences locales ; dispositions différentes « autorisées ou imposées » pour parcelles d'angle, topographie, sécurité, acoustique",
+    "page": 183
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Si l'OAP ne traite pas le point : coefficient de pleine terre d'au moins 0,15 du terrain d'assiette ; opérations d'ensemble : 0,5 des espaces libres, espaces libres 10 %",
+    "page": 184
+  },
+  "stationnement": {
+    "habitation_hors_TCSP": "2 places par logement",
+    "habitation_aire_TCSP_500m": "1 place par logement",
+    "autres": "commerces, services, bureaux 1/35 m² SP ; activités 1/100 m² (1/150 m² en TCSP) ; hôtels 1 pour 5 chambres",
+    "regles_generales": "25 m² par place, recul de manœuvre 5 m",
+    "pages": [
+      187,
+      188
+    ]
+  },
+  "reseaux": {
+    "texte": "Raccordement eau potable ; séparatif ; eaux pluviales selon zonage pluvial",
+    "pages": [
+      185,
+      186,
+      187
+    ]
+  },
+  "vigilance": [
+    "OAP prioritaires sur le règlement : lire l'OAP du secteur (p.176)",
+    "Zone d'activités : maison individuelle impossible, logement de gardiennage intégré seulement (p.177)",
+    "Bureaux et services avec clientèle interdits malgré la vocation affichée « bureaux et services » (p.176, 177)",
+    "Hauteur en niveaux (R+3) sans valeur en mètres (p.180)",
+    "Secteur 1AUye (aéronautique) : défini sans règle propre ; proximité de l'aéroport Pau-Pyrénées (PEB, servitudes T5)",
+    "Pau : secteurs dans le Site Patrimonial Remarquable (SPR-AVAP, plan 5.1.1 des annexes) soumis au règlement du SPR ; dans le périmètre du PSMV, les documents du PSMV remplacent le PLUi et le SPR-AVAP. Vérifier la parcelle avant d'appliquer cette fiche",
+    "Risque inondation : PPRi (Arbus à Gelos, Idron à Uzos) ou annexe zones inondables hors PPRi (règlement p.239-273) s'imposent au règlement de zone",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.34, p.35). OAP thématique « Qualité des locaux à usage d'habitation » obligatoire pour les opérations d'habitat",
+    "Mixité sociale : secteurs de renforcement et servitude de taille de logements (pièce 4.2.4 du règlement graphique) pour tout nouveau projet immobilier",
+    "Espaces verts protégés (trame de ronds évidés), éléments de patrimoine L.151-19, EBC, implantations obligatoires et reculs graphiques : voir le plan de zonage",
+    "Servitudes : monuments historiques (SUP patrimoniales), aéroport Pau-Pyrénées (SUP T5, PEB zone C : maisons individuelles non groupées seulement, 8 logements/ha, p.23), captages AS1, canalisations gaz I3 : annexes du PLUi",
+    "Retrait-gonflement des argiles et séisme modéré signalés par l'API sur Pau (hors règlement)"
+  ]
+}

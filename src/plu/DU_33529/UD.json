@@ -1,0 +1,261 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.70-85), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Règles organisées en bande A (22 m depuis l'alignement) et bande B (au-delà) ; secteurs UD1, UD2, UD3 dans la même fiche.",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "UD",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine de développement contemporain à vocation résidentielle, sous forme pavillonnaire, à La Teste centre et Cazaux. Secteurs : UD1 Pinède de Conteau, UD2 Le Coum (nord du centre-ville), UD3 avenue des Ostréiculteurs",
+    "pages": [
+      7
+    ]
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, hébergement, artisanat et commerce de détail (mention « Interdite Sauf en zone UD », sens à vérifier), commerce de gros, cinéma, hôtels, autres hébergements touristiques, salles d'art et de spectacles, lieux de culte, industrie, entrepôt, centre des congrès. Campings, PRL, résidences mobiles et démontables, dépôts, carrières, parcs d'attractions, golfs, sports motorisés",
+    "pages": [
+      70,
+      71,
+      72
+    ]
+  },
+  "autorises_sous_conditions": {
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux constructions autorisées ou à des ouvrages publics, ou de moins de 100 m² et 2 m de dénivelé, ou justifiés techniquement, ou liés aux parkings souterrains, avec remise en état paysagère",
+      "page": 71
+    },
+    "mixite_sociale": {
+      "texte": "Plus de 4 lots ou logements ou au moins 800 m² de surface de plancher : 35 % minimum de surface de plancher en logement locatif aidé. OAP en UD : L'enclos du Cap Lande 50 %, Cazaux Ouest / Canal 50 %",
+      "page": 72
+    },
+    "locaux_techniques_publics": {
+      "texte": "Locaux techniques et industriels des administrations publiques : autorisés sous conditions (conditions non lisibles dans le tableau extrait)",
+      "page": 70
+    },
+    "oap": {
+      "texte": "Les règles s'appliquent sauf si le texte de l'OAP définit une règle plus spécifique",
+      "page": 72
+    }
+  },
+  "division_terrain": {
+    "texte": "Division (R.151-21) : règles appréciées lot par lot, sauf opérations d'habitat collectif ou à vocation sociale ; phrase contradictoire : « les règles du PLU s'appliquent aux limites extérieures du lotissement pour les opérations de plus de 800 m² de surface de plancher »",
+    "page": 72
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude ou bande d'accès (art. 682 Code civil). Un accès par unité foncière avec une seule dépression charretière de 5 m maximum (sauf opération groupée ou zone d'activités)",
+    "largeur": "3,50 m minimum pour 1 lot ou logement ; 5 m minimum pour 2 lots ou logements ; voie nouvelle à partir de 3 lots ou logements (sauf extensions limitées à 20 % de l'emprise initiale, piscines et annexes)",
+    "voies_nouvelles": "emprise 5,50 m en sens unique, 7 m à double sens (dont 1,50 m piéton) ; impasse 60 m maximum hors aire de retournement, 100 m au plus à titre exceptionnel",
+    "division": "à partir de deux lots, accès commun avec entrées jumelées à privilégier",
+    "pages": [
+      11,
+      83
+    ],
+    "bande_acces": "bande d'accès ou servitude de passage limitée à 10 m de profondeur ; au-delà, elle est une voie et doit respecter les prescriptions des voies nouvelles (7 m de largeur minimum)"
+  },
+  "emprise": {
+    "bande_A_UD_pct": 25,
+    "bande_A_UD1_UD2_UD3_pct": 30,
+    "bande_B_pct": 10,
+    "annexes_max_m2": 50,
+    "regle": "Bande A : 25 % de la partie de l'unité foncière en bande A en UD, 30 % en UD1, UD2 et UD3. Bande B : 10 % dans tous les secteurs. Emprise totale des annexes limitée à 50 m² dans le maximum autorisé",
+    "bandes": "Bande A = 22 m depuis l'alignement ; parcelles d'angle : bande B au-delà des deux bandes de 22 m",
+    "definition_lexique": "projection verticale de toutes les constructions ; exclus : constructions de moins de 0,60 m de haut, piscines enterrées dont le bassin fait jusqu'à 32 m², balcons et avant-toits jusqu'à 1,20 m, rampes PMR, ombrières photovoltaïques sur parkings (p.312)",
+    "pages": [
+      73,
+      77,
+      312
+    ]
+  },
+  "hauteur": {
+    "bande_A_max_m": 8.5,
+    "bande_B_max_m": 7,
+    "UD3_max_m": 6.5,
+    "regle": "UD, UD1, UD2 : 8,5 m au faîtage en bande A, 7 m en bande B. UD3 : 6,50 m au faîtage en bandes A et B",
+    "mesure_UD3": "en UD3, sur l'avenue des Ostréiculteurs, hauteur mesurée depuis le niveau de l'axe de la digue est ; ailleurs depuis le sol naturel avant travaux",
+    "annexes_max_m": 3.5,
+    "annexes_en_limite_max_m": 2.5,
+    "annexes": "annexes non accolées : 3,50 m au faîtage, 2,50 m sur les limites (3,50 m pour projets jumelés déposés conjointement)",
+    "existant": "extension d'une construction plus haute : hauteur de l'existant possible",
+    "mesure": "au faîtage ou à l'acrotère, depuis le terrain existant avant travaux, en tout point ; en zone PPRSM, depuis la cote de seuil imposée (sauf annexes non accolées)",
+    "definition_lexique": "différence entre le point le plus haut (faîtage ou sommet de l'acrotère) et le terrain existant avant travaux, mesurée en tout point ; exclus : antennes, cheminées, garde-corps, machineries, panneaux photovoltaïques (p.315)",
+    "pages": [
+      77,
+      78,
+      315
+    ]
+  },
+  "recul_voie": {
+    "bande_A": "UD et UD1 : recul de 6 m minimum. UD2 : recul entre 3 et 6 m. UD3 : recul entre 0 et 3 m et 10 m de la berge du Canelot. Plusieurs voies : les reculs peuvent ne s'appliquer que sur une voie, 4 m minimum sur les autres. Extensions : mêmes reculs. Hors agglomération : dispositions générales (p.16)",
+    "UD_UD1_min_m": 6,
+    "UD2_m": "3 à 6",
+    "UD3_m": "0 à 3",
+    "UD3_canelot_m": 10,
+    "implantation_imposee": "Implantation différente pouvant être exigée près d'un élément protégé L.151-19, d'une construction voisine en retrait, ou pour une opération groupée",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "existant_non_conforme": "extension horizontale dans le prolongement des murs, 50 % de l'emprise existante au plus ; surélévation au recul existant",
+    "annexes": "annexes non accolées au-delà de la première façade ; UD, UD1, UD2 avec plusieurs voies : 6 m des autres voies ; UD3 de part et d'autre du Canalot : annexes possibles en bande B à 3 m minimum du canal ; abris vélos et locaux poubelles à l'alignement ou à 1 m",
+    "piscines": "sans prescription",
+    "bande_B": "sans prescription",
+    "marges": "Dans les marges de recul sont admis balcons, décors, débords de toiture et auvents en rez-de-chaussée, emmarchements, clôtures et parties de construction ne dépassant pas 60 cm au-dessus du sol naturel (p.14)",
+    "pages": [
+      14,
+      16,
+      73,
+      74
+    ]
+  },
+  "limites_separatives": {
+    "bande_A": "UD : discontinu, 4 m de toutes les limites. UD1 : semi-continu (4 m de l'autre limite et du fond) ou discontinu (4 m). UD2 : continu (4 m du fond) ou semi-continu (4 m). UD3 : continu, semi-continu ou discontinu avec 3 m. Mêmes règles pour les extensions",
+    "bande_B": "UD, UD1, UD2 : discontinu, 4 m de toutes les limites ; UD3 : 3 m",
+    "min_m": 4,
+    "UD3_min_m": 3,
+    "existant_non_conforme": "extension horizontale en conservant le recul, 50 % de l'emprise existante au plus ; surélévation au recul de la zone",
+    "annexes": "annexes non accolées : en limite ou à 2 m minimum",
+    "piscines": "piscines non couvertes : 4 m minimum en UD et UD1, 2 m en UD2, 1 m en UD3",
+    "fosses": "clôtures interdites dans le lit des fossés",
+    "pages": [
+      74,
+      75,
+      76
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m entre deux constructions non contiguës ; annexes non accolées à 2 m de la construction principale ; piscines sans prescription",
+    "pages": [
+      76
+    ]
+  },
+  "aspect_general": {
+    "texte": "Refus possible (R.111-27). Interdits : ossature béton avec remplissage béton, matériaux de récupération, pastiches, constructions traditionnelles étrangères à la région. Architecture contemporaine ou écologique (toitures végétalisées, photovoltaïque, ITE, pentes de plus de 40 %) soumise à étude particulière d'intégration. Vérandas autorisées",
+    "pages": [
+      72,
+      78
+    ]
+  },
+  "toiture": {
+    "pente_pct": "25 à 40 %",
+    "pente_min_pct": 25,
+    "pente_max_pct": 40,
+    "regle": "Constructions traditionnelles : tuiles de type régional rouges ou roses (ocre et brun en mélange), tuiles creuses sur fibrociment tolérées, pente de 25 à 40 % (plus en cas de pignon), débords de toit de 0,50 m minimum ; tuiles vernissées ou de couleur vive interdites",
+    "contemporain": "toitures terrasses, végétalisées ou de forte pente non interdites mais soumises à étude d'intégration",
+    "solaire": "panneaux solaires intégrés comme élément architectural (dans le prolongement, l'épaisseur ou sur la toiture)",
+    "pages": [
+      14,
+      78
+    ]
+  },
+  "facades": {
+    "texte": "Couleurs dominantes de l'environnement, teintes claires, couleurs agressives proscrites, pignons apparents enduits ou peints. Climatiseurs et pompes à chaleur visibles du domaine public habillés ou coffrés (charte architecturale)",
+    "patrimoine": "bâti protégé L.151-19 : permis de démolir, conservation des façades et de la toiture",
+    "pages": [
+      78,
+      79
+    ]
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre aux ouvertures",
+    "pages": []
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites (garage, carport, abri, pool-house, pergola accolée...), accolée sur 50 % au moins ou non, sans accès direct depuis la construction principale ; annexes accolées soumises aux règles de la construction principale ; piscines non couvertes non annexes ; annexes habitables interdites (p.310)",
+    "emprise_max_m2": 50,
+    "hauteur_max_m": 3.5,
+    "implantation": "au-delà de la première façade ; en limite ou à 2 m ; 2 m de la construction principale",
+    "gloriette": "limitée à 12 m² d'emprise au sol (p.315)",
+    "piscines": "sans prescription par rapport aux voies ; 4 m des limites en UD et UD1, 2 m en UD2, 1 m en UD3 ; bassin jusqu'à 32 m² hors emprise",
+    "pages": [
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      310,
+      312
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.4,
+    "sur_voie": "mur plein enduit, mur bahut surmonté d'une claire-voie doublé de haie vive, ou clôture bois à planches verticales avec couvre-joints, 1,40 m maximum",
+    "limites_separatives": "1,80 m maximum",
+    "limites_max_m": 1.8,
+    "interdits": "brande, ossature béton avec remplissage béton ; clôtures dans le lit des fossés",
+    "fosses": "à plus de 1 m du haut de berge des fossés (p.12)",
+    "pages": [
+      12,
+      76,
+      78
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_bande_A_pct": 40,
+    "pleine_terre_bande_B_pct": 60,
+    "texte": "Pleine terre : 40 % de la partie en bande A, 60 % de la partie en bande B",
+    "plantations": "abattages limités aux emprises ; relevé de la végétation ; 2 arbres replantés pour 1 abattu ; 1 arbre pour 4 places ; essences locales",
+    "definition_lexique": "espaces non bâtis, non minéralisés ; parkings (y compris evergreen), bandes d'accès imperméabilisées, piscines exclus (p.313-314)",
+    "pages": [
+      79,
+      313
+    ]
+  },
+  "stationnement": {
+    "logement": "habitation individuelle : 2 places par logement ; collectif : 1 place par logement aidé, 1 place jusqu'au T2, 2 places à partir du T3",
+    "commerce": "2 places par tranche entamée de 50 m² de surface de vente",
+    "velos": "opérations de 2 logements et plus : 1 emplacement jusqu'au T2, 2 à partir du T3",
+    "dimensions": "5 m x 2,40 m",
+    "permeabilite": "stationnements non couverts perméables",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "reseaux": {
+    "renvoi": "Le chapitre de zone renvoie aux dispositions générales",
+    "eau_potable": "raccordement obligatoire (règlement COBAS)",
+    "eaux_usees": "raccordement au réseau public si desservi ; à défaut assainissement autonome si la parcelle le permet",
+    "eaux_pluviales": "infiltration obligatoire sur le site, ouvrages dimensionnés pour 50 l/m² imperméabilisé ; fossés et crastes conservés à ciel ouvert ; en zone U, recul de 1,50 m de part et d'autre de l'axe d'un fossé, d'une craste ou d'une canalisation pluviale ; clôtures à plus de 1 m du haut de berge",
+    "seuil": "seuil du bâti à +30 cm minimum au-dessus du terrain naturel et au-dessus de la voirie, sauf dérogation du SIBA",
+    "incendie": "secteur suffisamment pourvu en réseau incendie ; OAP au contact du massif forestier : bande de 50 m non bâtie",
+    "reseaux_divers": "en souterrain ou câbles torsadés",
+    "dechets": "opérations de plus de 2 lots ou logements : emplacement de collecte en bordure de voie pouvant être demandé, plus un par tranche de 5",
+    "pages": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Bandes A et B : au-delà de 22 m de l'alignement, emprise limitée à 10 % et 60 % de pleine terre : très restrictif pour les fonds de parcelle (p.77, 79)",
+    "Secteurs UD1, UD2, UD3 : reculs, limites et hauteurs différents ; vérifier le secteur au plan de zonage (p.73-77)",
+    "UD3 (avenue des Ostréiculteurs) : hauteur mesurée depuis l'axe de la digue est, recul de 10 m de la berge du Canelot ; secteur probablement exposé au PPRSM (p.73, 77)",
+    "Tableau des destinations : « Artisanat et commerce de détail Interdite Sauf en zone UD », sens incertain (probablement autorisé en UD stricte et interdit dans les secteurs) (p.70)",
+    "OAP L'enclos du Cap Lande et Cazaux Ouest / Canal : règles de l'OAP prioritaires (p.72)",
+    "Division (R.151-21) : règles appréciées lot par lot sauf habitat collectif ou social (p.72)",
+    "Maison individuelle et extension : possibles (logement autorisé), zone pavillonnaire principale"
+  ]
+}

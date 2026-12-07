@@ -1,0 +1,226 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page PDF = numéro imprimé + 1). Le règlement écrit couvre deux parties : 4.1.1 Cœur de Pays (p.2 à 291, dont Pau) et 4.1.2 Communes périurbaines (p.292 à 533, non lue car ne s'applique pas à Pau). Lu : sommaire (p.4), lexique (p.5-26), dispositions générales (p.27-34), zones U et AU Cœur de Pays (p.35-197), annexes couverture, couleurs, végétation (p.275-291, surtout des images). Non lu : pages image sans texte (tableaux des destinations p.11-13, p.31, nuanciers p.277-280, végétation p.282-290), règlement des zones inondables (p.239-273), règlement graphique, plan des hauteurs (pièce 4.2.3), plan de mixité sociale, OAP, SPR-AVAP et PSMV de Pau. Zone UY lue (p.142-155, fin de l'article 13 survolée). Hauteur exprimée en niveaux (R+3) sauf prescription du plan de zonage.",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (règlement Cœur de Pays)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.1). Version publiée sur le Géoportail le 30/04/2025, statut en vigueur",
+    "communes": [
+      "Billère",
+      "Bizanos",
+      "Gan",
+      "Gelos",
+      "Idron",
+      "Jurançon",
+      "Lescar",
+      "Lons",
+      "Pau"
+    ],
+    "communes_perurbaines_autre_reglement": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Pau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques : industrie, artisanat, commerce, bureaux et services (dont restauration). Habitation limitée au gardiennage. Secteurs : UYzacom (zones d'aménagement commercial), UYa (activités liées à l'agroalimentaire), UYb (bureaux et services)",
+    "page": 142
+  },
+  "interdits": {
+    "texte": "Agricole et forestier ; villages de tourisme, campings, PRL, HLL, stationnement de caravane de plus de 3 mois ; habitation nouvelle (sauf UY 2) ; cinémas ; centres de congrès. Hors UYzacom et UYa : artisanat et commerce de détail. Hors UYb : bureaux et services avec clientèle (sauf location de véhicules et contrôle technique). En UYa : hébergement hôtelier. Hors UYzacom « Pau Auchan » et « Lescar Lons » : sports et loisirs privés",
+    "page": 143
+  },
+  "autorises_sous_conditions": {
+    "gardiennage": {
+      "texte": "Habitation de 100 m² d'emprise au plus, exclusivement pour le gardiennage, présence nécessaire, logement intégré au volume d'activité",
+      "page": 143
+    },
+    "extensions_activites": {
+      "texte": "Extension des constructions industrielles, artisanales, commerciales et d'entrepôts existantes sans aggravation des nuisances",
+      "pages": [
+        143,
+        144
+      ]
+    },
+    "extensions_habitation": {
+      "texte": "Extension des habitations existantes : au plus 30 % de l'emprise de la construction principale, dans la limite de 50 m²",
+      "page": 144
+    },
+    "destination_non_autorisee": {
+      "texte": "Extension de locaux dont la destination n'est pas autorisée : bonne intégration, au plus 40 % de l'emprise de la construction principale existante",
+      "page": 144
+    },
+    "reprise": {
+      "texte": "Reprise : destination conservée ; passage possible entre commerce de détail et services avec clientèle",
+      "page": 144
+    },
+    "comptoir_vente": {
+      "texte": "Comptoir de vente accessoire à la production, 50 m² de surface de vente au plus, production sur plus des deux tiers de la surface ; activités de bouche exclues",
+      "page": 144
+    },
+    "loisirs_friches": {
+      "texte": "Sports et loisirs privés seulement en reprise de friches le long des routes de Bayonne, de Bordeaux, de Tarbes et de Gan",
+      "page": 144
+    },
+    "UYzacom_habitations_existantes": {
+      "texte": "Annexes de moins de 39 m² ; annexes non accolées (piscines) à moins de 30 m de l'habitation, 39 m² au plus extensions comprises",
+      "pages": [
+        144,
+        145
+      ]
+    },
+    "evp": {
+      "texte": "EVP libres sur l'essentiel de leur étendue",
+      "page": 145
+    }
+  },
+  "acces": {
+    "regle": "Accès adapté à l'importance du projet, directement ou par passage sur fonds voisin ; impasse de plus de 100 m : aire de retournement (sauf bouclage de service) ; voies douces jamais en impasse ; fourreaux numériques",
+    "page": 151
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "pages": [
+      15,
+      147
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "max_niveaux": "R+3, sauf prescription spécifique au plan de zonage",
+    "depassement": "Construction contiguë ou extension d'un bâtiment existant en 2020 plus haut : hauteur « peut être autorisée » dans la limite de ce bâtiment ; dépassement possible pour meilleure architecture. Hors plafond : pylônes, antennes, frontons, murs d'escalade, cheminées",
+    "mesure": "lexique p.18",
+    "rehausse_plancher": "rehausse de plancher pouvant être demandée",
+    "pages": [
+      18,
+      147,
+      148
+    ]
+  },
+  "recul_voie": {
+    "regle": "Indications graphiques d'abord. À défaut : alignement, recul d'au moins 3 m, ou implantation dominante",
+    "min_m": 3,
+    "marge_recul": "constructions de 20 m² au plus (accueil, kiosque) admises dans la marge si sans gêne pour la visibilité",
+    "exceptions": "« peuvent être autorisées » : éléments protégés, sécurité ; pour les existants seulement : extension dans la continuité, motifs bioclimatiques ou véranda",
+    "nature_exception": "Faculté du service instructeur",
+    "pages": [
+      145,
+      146
+    ]
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins. En limite des zones UBc : prospect D = H - 3",
+    "min_m": 3,
+    "exceptions": "« peuvent être autorisées » (éléments protégés, sécurité, extension, bioclimatique, équipements)",
+    "pages": [
+      146,
+      147
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Selon les règles de sécurité en vigueur",
+    "page": 147
+  },
+  "aspect_general": {
+    "texte": "Intégration au paysage ; expression contemporaine et HQE admises ; dispositifs techniques discrets ; aires de stockage masquées ; quais et stationnements intégrés dans les marges de recul des grands axes ; grands volumes rythmés ; façades latérales et arrière soignées ; couleurs vives non dominantes",
+    "pages": [
+      148,
+      149
+    ]
+  },
+  "toiture": {
+    "pente_deg": null,
+    "texte": "Aucune règle de pente ou de matériau ; solaire inséré avec soin",
+    "page": 148
+  },
+  "facades": {
+    "texte": "Rythme des formes et des ouvertures pour les grands volumes ; façade commerciale dans l'enveloppe ; couleurs vives non dominantes",
+    "pages": [
+      148,
+      149
+    ]
+  },
+  "ouvertures": {
+    "texte": "Recherche de rythme des ouvertures pour les grands volumes",
+    "page": 149
+  },
+  "annexes": {
+    "texte": "Seulement pour les habitations existantes en UYzacom : moins de 39 m², piscines à moins de 30 m de l'habitation",
+    "pages": [
+      144,
+      145
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Pas de hauteur chiffrée. Intégration au paysage ; haies vives possibles en bordure de voie ; plaques type fibro-ciment et matériaux à enduire laissés nus interdits ; haie d'au moins trois essences locales ; dispositions différentes « autorisées ou imposées » pour parcelles d'angle, topographie, sécurité, acoustique",
+    "page": 149
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Coefficient de pleine terre d'au moins 0,15 du terrain d'assiette. Opérations d'ensemble : pleine terre 0,5 des espaces libres, espaces libres 10 % de l'unité foncière",
+    "page": 150
+  },
+  "stationnement": {
+    "habitation_hors_TCSP": "2 places par logement",
+    "habitation_aire_TCSP_500m": "1 place par logement",
+    "autres": "commerces, services, bureaux 1 place/35 m² SP (non réglementé en TCSP) ; activités 1/100 m² (1/150 m² en TCSP) ; hôtels 1 pour 5 chambres (1 pour 10)",
+    "regles_generales": "25 m² par place, recul de manœuvre 5 m, PMR 3 %, majoration possible",
+    "pages": [
+      153,
+      154
+    ]
+  },
+  "reseaux": {
+    "texte": "Raccordement eau potable ; séparatif ; gestion des eaux pluviales selon le zonage pluvial",
+    "pages": [
+      151,
+      152,
+      153
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison individuelle neuve interdite ; logement de gardiennage de 100 m² au plus intégré au bâtiment ; extension d'une habitation existante limitée à 30 % et 50 m² (p.143-144)",
+    "Hauteur en niveaux (R+3) sans valeur en mètres ; prescriptions graphiques possibles (p.147)",
+    "Secteurs UYzacom, UYa, UYb : règles de destination différentes, vérifier le secteur au plan de zonage (p.143)",
+    "Marges de recul des grands axes (autoroutes, routes express, routes à grande circulation) portées au plan de zonage (p.148)",
+    "Pau : secteurs dans le Site Patrimonial Remarquable (SPR-AVAP, plan 5.1.1 des annexes) soumis au règlement du SPR ; dans le périmètre du PSMV, les documents du PSMV remplacent le PLUi et le SPR-AVAP. Vérifier la parcelle avant d'appliquer cette fiche",
+    "Risque inondation : PPRi (Arbus à Gelos, Idron à Uzos) ou annexe zones inondables hors PPRi (règlement p.239-273) s'imposent au règlement de zone",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.34, p.35). OAP thématique « Qualité des locaux à usage d'habitation » obligatoire pour les opérations d'habitat",
+    "Mixité sociale : secteurs de renforcement et servitude de taille de logements (pièce 4.2.4 du règlement graphique) pour tout nouveau projet immobilier",
+    "Espaces verts protégés (trame de ronds évidés), éléments de patrimoine L.151-19, EBC, implantations obligatoires et reculs graphiques : voir le plan de zonage",
+    "Servitudes : monuments historiques (SUP patrimoniales), aéroport Pau-Pyrénées (SUP T5, PEB zone C : maisons individuelles non groupées seulement, 8 logements/ha, p.23), captages AS1, canalisations gaz I3 : annexes du PLUi",
+    "Retrait-gonflement des argiles et séisme modéré signalés par l'API sur Pau (hors règlement)"
+  ]
+}

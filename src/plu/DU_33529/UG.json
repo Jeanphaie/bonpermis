@@ -1,0 +1,232 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.108-117), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Secteurs UG1 et UG2 cités dans le chapitre, non définis dans la présentation des zones (p.8).",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "UG",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine dédiée aux équipements golfiques (parcours du golf d'Arcachon) et aux équipements d'accueil (club house, hôtel, restaurant). Secteurs UG1 et UG2 cités dans le chapitre",
+    "pages": [
+      8,
+      108
+    ]
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, hébergement, commerce de gros, cinéma, hôtels en UG2, autres hébergements touristiques, bureaux des administrations, enseignement et santé, salles de spectacles, lieux de culte, autres ERP, industrie, centre des congrès, cuisine dédiée à la vente en ligne. Campings, PRL, résidences mobiles et démontables, dépôts, carrières",
+    "pages": [
+      108,
+      109
+    ]
+  },
+  "autorises_sous_conditions": {
+    "logement": {
+      "texte": "Logement autorisé seulement s'il est lié au gardiennage ou à l'emploi de saisonniers",
+      "page": 108
+    },
+    "activites_golf": {
+      "texte": "Artisanat et commerce de détail, activités de services, entrepôt, bureau : seulement s'ils sont nécessaires au fonctionnement et au développement des activités du golf. Restauration autorisée. Hôtels autorisés en UG1. Équipements sportifs autorisés en UG2",
+      "pages": [
+        108,
+        109
+      ]
+    },
+    "golf": {
+      "texte": "Golfs autorisés",
+      "page": 109
+    },
+    "affouillements_exhaussements": {
+      "texte": "Autorisés sous conditions, en application des articles R.421-1 et suivants",
+      "page": 109
+    }
+  },
+  "mixite": {
+    "texte": "Non réglementé",
+    "page": 109
+  },
+  "division_terrain": {
+    "texte": "Division (R.151-21) : règles appréciées lot par lot, sauf habitat collectif ou social ; phrase contradictoire sur les opérations de plus de 800 m²",
+    "page": 110
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude ou bande d'accès (art. 682 Code civil). Un accès par unité foncière avec une seule dépression charretière de 5 m maximum (sauf opération groupée ou zone d'activités)",
+    "largeur": "3,50 m minimum pour 1 lot ou logement ; 5 m minimum pour 2 lots ou logements ; voie nouvelle à partir de 3 lots ou logements (sauf extensions limitées à 20 % de l'emprise initiale, piscines et annexes)",
+    "voies_nouvelles": "emprise 5,50 m en sens unique, 7 m à double sens (dont 1,50 m piéton) ; impasse 60 m maximum hors aire de retournement, 100 m au plus à titre exceptionnel",
+    "division": "à partir de deux lots, accès commun avec entrées jumelées à privilégier",
+    "pages": [
+      11
+    ]
+  },
+  "emprise": {
+    "UG1_pct": 40,
+    "UG2_pct": 25,
+    "regle": "UG1 : 40 % de l'unité foncière ; UG2 : 25 %",
+    "definition_lexique": "projection verticale de toutes les constructions ; exclus : constructions de moins de 0,60 m de haut, piscines enterrées dont le bassin fait jusqu'à 32 m², balcons et avant-toits jusqu'à 1,20 m, rampes PMR, ombrières photovoltaïques sur parkings (p.312)",
+    "pages": [
+      112,
+      312
+    ]
+  },
+  "hauteur": {
+    "UG1_max_m": 12.5,
+    "UG2_max_m": 8.5,
+    "regle": "UG1 : 12,5 m au faîtage ; UG2 : 8,5 m au faîtage",
+    "annexes_max_m": 3.5,
+    "annexes_en_limite_max_m": 2.5,
+    "annexes": "annexes non accolées : 3,50 m au faîtage, 2,50 m sur les limites",
+    "existant": "extension d'une construction plus haute : hauteur de l'existant possible",
+    "mesure": "différence entre le point le plus haut (faîtage ou sommet de l'acrotère) et le terrain existant avant travaux, mesurée en tout point ; exclus : antennes, cheminées, garde-corps, machineries, panneaux photovoltaïques (p.315)",
+    "pages": [
+      112,
+      315
+    ]
+  },
+  "recul_voie": {
+    "regle": "Recul de 3 m minimum depuis l'alignement ; extensions au même recul que l'existant ou à 3 m",
+    "min_m": 3,
+    "implantation_imposee": "implantation différente pouvant être exigée près d'un élément protégé L.151-19 ou d'une construction voisine en retrait",
+    "nature_exception": "Faculté du service instructeur, pas un droit",
+    "annexes": "annexes non accolées au-delà de la première façade ; plusieurs voies : 6 m des autres voies ; abris vélos et locaux poubelles à l'alignement ou à 1 m",
+    "piscines": "sans prescription",
+    "marges": "Dans les marges de recul sont admis balcons, décors, débords de toiture et auvents en rez-de-chaussée, emmarchements, clôtures et parties de construction ne dépassant pas 60 cm au-dessus du sol naturel (p.14)",
+    "pages": [
+      14,
+      110,
+      111
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Ordre discontinu : 4 m de toutes les limites en UG1, 6 m en UG2 (constructions et extensions)",
+    "UG1_min_m": 4,
+    "UG2_min_m": 6,
+    "annexes": "annexes non accolées : en limite ou à 4 m minimum",
+    "piscines": "4 m minimum",
+    "fosses": "clôtures interdites dans le lit des fossés",
+    "page": 111
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m entre constructions non contiguës ; annexes non accolées à 4 m de la construction principale",
+    "page": 111
+  },
+  "aspect_general": {
+    "texte": "Refus possible (R.111-27). Interdits : ossature béton avec remplissage béton, matériaux de récupération, pastiches, constructions traditionnelles étrangères à la région. Architecture contemporaine ou écologique (toitures végétalisées, photovoltaïque, ITE, pentes de plus de 40 %) soumise à étude particulière d'intégration. Vérandas autorisées",
+    "pages": [
+      110,
+      112
+    ]
+  },
+  "toiture": {
+    "pente_pct": "25 à 40 %",
+    "pente_min_pct": 25,
+    "pente_max_pct": 40,
+    "regle": "Constructions traditionnelles : tuiles de type régional rouges ou roses (ocre et brun en mélange), tuiles creuses sur fibrociment tolérées, pente de 25 à 40 % (plus en cas de pignon), débords de toit de 0,50 m minimum ; tuiles vernissées ou de couleur vive interdites",
+    "contemporain": "toitures terrasses, végétalisées ou de forte pente non interdites mais soumises à étude d'intégration",
+    "solaire": "panneaux solaires intégrés comme élément architectural (dans le prolongement, l'épaisseur ou sur la toiture)",
+    "pages": [
+      14,
+      112
+    ]
+  },
+  "facades": {
+    "texte": "Couleurs dominantes de l'environnement, teintes claires, couleurs agressives proscrites, pignons apparents enduits ou peints. Climatiseurs et pompes à chaleur visibles du domaine public habillés ou coffrés (charte architecturale)",
+    "patrimoine": "bâti protégé L.151-19 : permis de démolir, conservation des façades et de la toiture",
+    "pages": [
+      113
+    ]
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre aux ouvertures",
+    "pages": []
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites (garage, carport, abri, pool-house, pergola accolée...), accolée sur 50 % au moins ou non, sans accès direct depuis la construction principale ; annexes accolées soumises aux règles de la construction principale ; piscines non couvertes non annexes ; annexes habitables interdites (p.310)",
+    "hauteur_max_m": 3.5,
+    "implantation": "au-delà de la première façade ; en limite ou à 4 m",
+    "piscines": "sans prescription sur voie, 4 m des limites",
+    "pages": [
+      110,
+      111,
+      112,
+      310
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.4,
+    "sur_voie": "mur plein enduit, mur bahut surmonté d'une claire-voie doublé de haie vive, ou clôture bois à planches verticales avec couvre-joints, 1,40 m maximum",
+    "interdits": "brande, ossature béton avec remplissage béton ; clôtures dans le lit des fossés",
+    "fosses": "à plus de 1 m du haut de berge des fossés (p.12)",
+    "pages": [
+      12,
+      111,
+      113
+    ],
+    "limites_separatives": "mur plein enduit de 1,80 m maximum autorisé",
+    "limites_max_m": 1.8
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 25,
+    "texte": "Au moins 25 % de l'unité foncière en pleine terre",
+    "plantations": "abattages limités aux emprises des constructions et accès ; relevé de la végétation ; 2 arbres de haute tige replantés pour 1 abattu ; 1 arbre pour 4 places de stationnement collectif ; essences locales ; éléments L.151-19 et L.151-23 maintenus",
+    "definition_lexique": "espaces non bâtis, non minéralisés ; parkings (y compris evergreen), bandes d'accès imperméabilisées, piscines exclus (p.313-314)",
+    "pages": [
+      113,
+      313
+    ]
+  },
+  "stationnement": {
+    "logement": "logement de gardien ou saisonnier : 1 place",
+    "commerce": "2 places par tranche entamée de 50 m² de surface de vente",
+    "restauration": "1 place par tranche de 30 m² de salle",
+    "hotels": "1 place par chambre",
+    "dimensions": "5 m x 2,40 m",
+    "pages": [
+      114,
+      115
+    ]
+  },
+  "reseaux": {
+    "renvoi": "Le chapitre de zone renvoie aux dispositions générales",
+    "eau_potable": "raccordement obligatoire (règlement COBAS)",
+    "eaux_usees": "raccordement au réseau public si desservi ; à défaut assainissement autonome si la parcelle le permet",
+    "eaux_pluviales": "infiltration obligatoire sur le site, ouvrages dimensionnés pour 50 l/m² imperméabilisé ; fossés et crastes conservés à ciel ouvert ; en zone U, recul de 1,50 m de part et d'autre de l'axe d'un fossé, d'une craste ou d'une canalisation pluviale ; clôtures à plus de 1 m du haut de berge",
+    "seuil": "seuil du bâti à +30 cm minimum au-dessus du terrain naturel et au-dessus de la voirie, sauf dérogation du SIBA",
+    "incendie": "secteur suffisamment pourvu en réseau incendie ; OAP au contact du massif forestier : bande de 50 m non bâtie",
+    "reseaux_divers": "en souterrain ou câbles torsadés",
+    "dechets": "opérations de plus de 2 lots ou logements : emplacement de collecte en bordure de voie pouvant être demandé, plus un par tranche de 5",
+    "pages": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Secteurs UG1 et UG2 : non définis dans la présentation générale des zones (p.8) ; vérifier au plan de zonage",
+    "Risque feu de forêt probable (secteur boisé du golf) : obligations de débroussaillement (p.17)",
+    "Maison individuelle : non. Seul un logement de gardiennage ou pour saisonniers est admis (p.108)"
+  ]
+}

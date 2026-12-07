@@ -1,0 +1,194 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF. Lu : sommaire (p.1-8), dispositions générales (p.7-17), zone UT (p.95-104), lexique (p.244-256). Non lu : règlement graphique (6 planches : limites des secteurs, marges de recul portées au plan, EBC, éléments L.151-19, alignements commerciaux, aléa feu de forêt), PPRL, OAP, cahier des éléments protégés L.151-19 (p.165-243). Schémas des pages 14-15 et 252 en image, non lus.",
+  "document": {
+    "nom": "PLU de Mimizan, règlement écrit (pièce 4.1), modification simplifiée n°2",
+    "partition": "DU_40184",
+    "gpu_doc_id": "cffc557c86dc5fa9729e08dea43cd7c8",
+    "idurba": "40184_PLU_20260219",
+    "fichier": "40184_reglement_20260219.pdf",
+    "approbation": "2026-02-19",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 13/04/2026, en vigueur). La page de garde indique une révision approuvée le 15 décembre 2018 et un visa du 12 mars 2024 ; la date de la modification simplifiée n°2 n'y est pas lisible",
+    "communes": [
+      "Mimizan"
+    ]
+  },
+  "zone": "UT",
+  "commune": "Mimizan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone destinée aux activités touristiques et de loisirs",
+    "secteurs": {
+      "UTa": "campings urbains, villages de vacances, parcs résidentiels de loisirs",
+      "UTb": "centres de vacances et de loisirs",
+      "UTa-B1": "faible aléa de submersion"
+    },
+    "page": 95
+  },
+  "interdits": {
+    "texte": "Toutes destinations et usages non mentionnés au I-1-3",
+    "page": 96
+  },
+  "autorises_sous_conditions": {
+    "zone": {
+      "texte": "Équipements d'intérêt collectif et services publics ne portant pas atteinte au site ; affouillements et exhaussements liés",
+      "page": 96
+    },
+    "UTa": {
+      "texte": "Terrains de camping et de stationnement de caravanes, parcs résidentiels de loisirs (tentes, caravanes, HLL, résidences mobiles), villages de vacances classés en hébergement léger. Liés à leur exploitation : équipements communs, logement de gardiennage ou de fonction, commerce et restauration, équipements sportifs et de loisirs",
+      "page": 97
+    },
+    "UTb": {
+      "texte": "Centres de vacances et de loisirs. Liés à leur exploitation : équipements communs, logement de gardiennage ou de fonction, commerce et restauration, équipements sportifs et de loisirs",
+      "pages": [
+        97,
+        98
+      ]
+    },
+    "feu_de_foret": {
+      "texte": "En zone d'aléa fort ou d'interface (atlas départemental du risque incendie de forêt) : prescriptions spéciales possibles (R.111-2). Opérations d'ensemble : piste périphérique de 6 m reliée à la voie publique, accès au massif tous les 500 m, recul de 12 m des constructions par rapport à l'aléa fort. Hors opération : constructions nouvelles ou changements de destination ajoutant des enjeux à 12 m au moins de l'aléa fort ou de l'interface matérialisé au document graphique. Bâtiments industriels à 20 m au moins de tout peuplement résineux (30 m pour ICPE à risque d'incendie ou d'explosion)",
+      "pages": [
+        96,
+        97
+      ]
+    },
+    "risques_littoraux": {
+      "texte": "Sous-secteur UTa-B1 : prescriptions du PPRL",
+      "page": 98
+    }
+  },
+  "regle_par_parcelle": {
+    "texte": "Par dérogation à R.151-21, les règles s'appliquent à chaque parcelle issue d'un lotissement ou d'une division (permis valant division), et non à l'ensemble du projet",
+    "page": 98
+  },
+  "acces": {
+    "regle": "Accès d'au moins 3,50 m de large sur une voie ouverte à la circulation, ou servitude de passage d'au moins 3,50 m. Voies permettant l'accès permanent des secours et la collecte des déchets",
+    "division": "En cas de division ou de création de logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé (dispositions générales)",
+    "defense_incendie": "Engins de secours à moins de 60 m des constructions ; voie de 3 m utilisables, hauteur libre 3,50 m, pente inférieure à 15 % (dispositions générales)",
+    "pages": [
+      13,
+      14,
+      104
+    ]
+  },
+  "emprise": {
+    "max_pct": 25,
+    "regle": "UTa : 15 % de la surface du terrain pour les constructions, emplacements de camping, caravanage et hébergement limités à 70 % du terrain. UTb : 25 %",
+    "UTa_pct": 15,
+    "UTa_emplacements_pct": 70,
+    "UTb_pct": 25,
+    "page": 99
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "Constructions nouvelles : 4,50 m à l'acrotère et 6 m au faîtage ; constructions à usage collectif : 6 m à l'acrotère et 8 m au faîtage",
+    "acrotere_m": 4.5,
+    "faitage_m": 6,
+    "collectif_acrotere_m": 6,
+    "collectif_faitage_m": 8,
+    "mesure": "Lexique : depuis le sol naturel ; hauteur maximale au point le plus élevé (acrotère pour les toits terrasses), hors souches de cheminées et ouvrages techniques ; égout et acrotère mesurés au nu de la façade ; terrain en pente : mesure en tout point par rapport au terrain naturel, au milieu de la façade si elle fait moins de 30 m",
+    "pages": [
+      99,
+      250,
+      253
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait de 10 m au moins de l'alignement, sauf marge de recul portée au plan",
+    "min_m": 10,
+    "exceptions": "« peuvent être requises » : équipements publics ; continuité des façades voisines ; restauration ou réhabilitation d'existants",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      98,
+      99
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait de 5 m des limites séparatives",
+    "min_m": 5,
+    "page": 99
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m au moins entre deux bâtiments non contigus",
+    "page": 99
+  },
+  "aspect_general": {
+    "texte": "Constructions conçues pour s'insérer dans la structure existante et s'harmoniser avec l'environnement",
+    "page": 99
+  },
+  "toiture": {
+    "pente_pct": "30 % à 45 % hors toiture terrasse, couverture en tuiles",
+    "types": "toits en tuiles ou toits terrasses",
+    "solaire": "capteurs en toiture terrasse en retrait de 2 fois leur hauteur",
+    "pages": [
+      100
+    ]
+  },
+  "facades": {
+    "murs": "tons soutenus de préférence ; bois traité en teintes sombres ou naturelles au maximum ; parties maçonnées en un matériau unique apparent",
+    "energie": "niveau BBC recherché",
+    "page": 100
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Non réglementé"
+  },
+  "annexes": {
+    "regle": "Annexes séparées : couverture en harmonie avec la construction principale ; murs dans les matériaux de la construction principale ou en bois ou imitation bois ; aspect métallique interdit",
+    "surface_max_m2": null,
+    "page": 100
+  },
+  "clotures": {
+    "regle": null,
+    "texte": "Aucune règle de clôture dans la zone ; déclaration préalable (p.10)",
+    "pages": [
+      10
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Plantations existantes préservées ; arbres de haute tige maintenus ou remplacés par des essences locales de valeur équivalente. Au moins 1 arbre ou arbuste par tranche de 50 m² de terrain libre (feuillus et conifères mélangés). Aires de plus de 2 places : 1 arbre de moyenne tige pour 100 m². Dépôts masqués par une végétation épaisse",
+    "UTa": "aménagements paysagers pour que les façades des caravanes, mobil-homes et HLL ne représentent pas plus d'un tiers de ce qui est visible depuis l'extérieur en été ; emplacements répartis dans une trame paysagère, sans alignement excessif en périphérie",
+    "page": 101
+  },
+  "stationnement": {
+    "logement": "jusqu'à 60 m² : 1,3 place ; plus de 60 m² : 1,5 place",
+    "plein_air": "1 place par tranche complète de 25 m² ou 1 place par emplacement",
+    "hotel": "1 place par chambre ou logement ; résidence hôtelière 1 place par appartement",
+    "commerce": "moins de 50 m² : 1 place ; 50 à 100 m² : 2 places ; plus de 100 m² : 1 place pour 25 m²",
+    "equipements": "1 place pour 50 m²",
+    "dimensions": "place de 5 m x 2,50 m, dégagement 5 ou 6 m ; environ 25 m² par place",
+    "declencheurs": "construction neuve, travaux créant plus de 70 m² de surface de plancher, changement de destination, division de logements, reconstruction après démolition (sauf sinistre)",
+    "pages": [
+      101,
+      102,
+      103
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif obligatoire",
+    "eaux_pluviales": "récupération et évacuation sur le terrain par tout système approprié",
+    "electricite_telecom": "lignes nouvelles sur façades ou enterrées",
+    "numerique": "fourreaux et chambres pour la fibre jusqu'au domaine public",
+    "dechets": "sans objet",
+    "pages": [
+      104
+    ]
+  },
+  "vigilance": [
+    "Zone touristique : pas de maison ni d'extension d'habitation libre, seulement logement de gardiennage ou de fonction lié au camping ou au centre de vacances (p.97-98)",
+    "Sous-secteur UTa-B1 : PPRL (submersion) à vérifier (p.98)",
+    "Point de mesure de la hauteur non précisé dans l'article, se reporter au lexique (p.99, 250)",
+    "Article des limites séparatives numéroté par erreur « I-1-2 » (p.99)",
+    "Risque feu de forêt : recul de 12 m de l'aléa fort ou de l'interface reporté au document graphique pour toute construction nouvelle ajoutant des enjeux (chapitre I-1-3)",
+    "Exceptions d'implantation « peuvent être requises » : faculté du service instructeur, pas un droit",
+    "Zone tampon UNESCO du clocher-porche, zonage archéologique (arrêté du 24 avril 2014), classement sonore des voies (arrêté du 24 mai 2005) : annexes du PLU, à vérifier selon la parcelle (p.11-12)",
+    "Commune littorale (loi Littoral) et PPRL approuvé le 01/12/2017 : vérifier la carte du PPRL (p.12)",
+    "Droit de préemption urbain sur toutes les zones U et AU (p.12)"
+  ]
+}

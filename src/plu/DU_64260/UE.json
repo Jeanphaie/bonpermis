@@ -1,0 +1,199 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. Lu en entier : sommaire (p.2), définitions (p.3-14), dispositions générales (p.15-18), zone UE (p.83-91). Non lu : règlement graphique (marges de reculement de certaines voies calculées depuis l'axe, espaces verts protégés, patrimoine L.151-19, limites des secteurs UEp1 et UEp), PPR littoral, servitudes, OAP du secteur UEp1. Le recul sur voie est fixé par le plan pour certaines voies, sinon par le texte. Hauteur fixée par le texte, emprise non réglementée. Texte extrait correct.",
+  "document": {
+    "nom": "PLU d'Hendaye, règlement écrit (pièce 3.1), modification simplifiée n°3",
+    "partition": "DU_64260",
+    "gpu_doc_id": "a163dce2c5fb4efa472dbab742064ff2",
+    "idurba": "64260_PLU_20250329",
+    "fichier": "64260_reglement_20250329.pdf",
+    "approbation": "2025-03-29",
+    "approbation_a_verifier": "date de la modification simplifiée n°3 approuvée en Conseil communautaire le 29 mars 2025 (page de garde). Le Géoportail donne une date de validité du zonage au 22/02/2020, probablement l'approbation initiale du PLU",
+    "communes": [
+      "Hendaye"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Hendaye",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs dévolus aux équipements et installations d'intérêt collectif : amélioration de l'existant et accueil de nouveaux équipements collectifs d'intérêt général. Secteur UEp1 soumis à OAP ; secteur UEp cité à l'article 2. Clôtures soumises à déclaration préalable ; démolitions soumises à permis de démolir",
+    "pages": [
+      16,
+      83
+    ]
+  },
+  "interdits": {
+    "texte": "Constructions à usage d'habitation ; constructions et lotissements d'activités (hébergement hôtelier, bureau, commerce, artisanat, industrie, agriculture et forêt) ; entrepôts ; caravanes isolées ; camping et caravanage ; carrières ; dépôts de véhicules usagés, garages collectifs de caravanes ; parcs résidentiels de loisirs",
+    "espaces_verts_proteges": "Constructions interdites sauf celles de l'article 2 ; affouillements et exhaussements de plus de 2 m portant sur 100 m² ou plus interdits sauf nécessité d'un permis de construire",
+    "secteur_p": "Opérations créant une rupture de proportion importante avec le tissu avoisinant interdites",
+    "page": 83
+  },
+  "autorises_sous_conditions": {
+    "ppr": {
+      "texte": "Occupations admises sous réserve du Plan de prévention des risques littoraux (PPRL) annexé",
+      "page": 84
+    },
+    "icpe": {
+      "texte": "Installations classées si nuisances compatibles ; agrandissement ou transformation si diminution sensible des dangers",
+      "page": 84
+    },
+    "oap": {
+      "texte": "Secteur UEp1 : constructions compatibles avec l'OAP (pièce n°3)",
+      "page": 84
+    },
+    "secteur_p": {
+      "texte": "Secteur UEp : constructions nouvelles admises si elles respectent la définition d'une extension limitée de l'urbanisation et la morphologie environnante. Aucun chiffre",
+      "page": 84
+    },
+    "espaces_verts_proteges": {
+      "texte": "Seuls admis : stationnement en surface non imperméabilisé, extension mesurée hors de l'espace entre façade et clôture sur rue, sous-sol sans abattage d'arbres, annexes",
+      "page": 84
+    },
+    "patrimoine": {
+      "texte": "Éléments de patrimoine bâti à protéger : modifications soumises à conditions",
+      "page": 84
+    },
+    "reconstruction": {
+      "texte": "Reconstruction à l'identique après sinistre d'un bâtiment régulièrement édifié",
+      "page": 84
+    },
+    "cours_eau": {
+      "texte": "En bordure des cours d'eau, passage des engins d'entretien",
+      "page": 84
+    }
+  },
+  "acces": {
+    "regle": "Desserte adaptée à l'importance du projet et à la lutte incendie ; refus possible si accès dangereux. Servitude pouvant valoir accès. Impasses admises si parti d'aménagement délibéré, avec retournement",
+    "nombre": "pas de limite du nombre ni de la largeur des accès en UE",
+    "page": 85
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Pas de règle, sauf dans la trame « espace vert à protéger » : 50 m² d'emprise totale au plus par unité foncière (unité foncière à la date d'approbation, 2020)",
+    "evp_max_m2": 50,
+    "pages": [
+      8,
+      88
+    ]
+  },
+  "hauteur": {
+    "prospect_rue": "Hauteur de tout point au plus égale à la distance horizontale au point le plus proche de l'alignement opposé (H ≤ L), mesurée depuis le sol extérieur fini",
+    "faitage_m": 14,
+    "egout_m": 8.5,
+    "acrotere_m": 9.5,
+    "niveaux": "R+2+comble, 4 niveaux",
+    "regle": "Toitures en pente : 14 m au faîtage, 8,50 m à l'égout ou à l'acrotère. Terrasse : 9,50 m à l'acrotère",
+    "niveaux_calcul": "niveau dont le plancher bas est à plus de 1 m au-dessus du sol fini (point le plus bas) compté comme deuxième niveau ; niveau à moins de 1,20 m sous l'égout non compté ; accès au parking souterrain non compté",
+    "exceptions": "aucune exception de hauteur écrite en UE",
+    "a_verifier": "la toiture en pente donne 8,50 m « à l'acrotère ou l'égout » et la terrasse 9,50 m à l'acrotère : deux valeurs d'acrotère",
+    "pages": [
+      10,
+      89
+    ]
+  },
+  "recul_voie": {
+    "regle": "Marges de reculement portées au plan pour certaines voies, calculées depuis l'axe. Autres voies : 5 m depuis l'alignement si la voie a plus de 10 m, sinon 10 m depuis l'axe",
+    "min_m": 5,
+    "min_axe_m": 10,
+    "admises": "Autres implantations « pourront être admises » : équipements d'intérêt général, reculs ou ruptures de façade pour motifs architecturaux, reconstruction après démolition",
+    "imposees": "« Pourront être imposées » : aménagements de sécurité, façade sur voie de plus de 70 m",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 87
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H - 3 m ; en limite ou à 2 m au moins",
+    "min_m": 2,
+    "saillies": "débords de toit, contreforts, murets dans la bande de 2 m",
+    "exceptions": "« Peut être acceptée » : services publics, patrimoine protégé, ruptures ponctuelles si façade de plus de 50 m, opérations d'ensemble selon OAP",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "Baies des pièces principales et bureaux non masquées sous un angle de plus de 45° ; distance au moins égale au quart de la somme des hauteurs, 2 m au moins",
+    "page": 88
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles au titre de l'atteinte aux lieux (R.111-27). Architecture contemporaine acceptée si bonne insertion. Aucune règle de matériaux ou de couleur en UE",
+    "page": 89
+  },
+  "toiture": {
+    "types": "non réglementée (hauteurs distinctes pour toiture en pente et terrasse)",
+    "pente": null,
+    "page": 89
+  },
+  "facades": {
+    "regle": "non réglementées au-delà de l'insertion générale",
+    "page": 89
+  },
+  "ouvertures": {
+    "regle": "non réglementées",
+    "page": 89
+  },
+  "annexes": {
+    "regle": "pas de règle propre ; annexes admises dans les espaces verts protégés (50 m² d'emprise totale au plus)",
+    "piscines": "pas de règle d'implantation propre ; eaux de vidange neutralisées vers le pluvial, filtres vers l'assainissement",
+    "pages": [
+      84,
+      86,
+      88
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "regle": "Aucune hauteur fixée ; prescriptions possibles pour l'insertion et la sécurité publique",
+    "formalite": "déclaration préalable obligatoire",
+    "pages": [
+      83,
+      89
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Pas de pourcentage de pleine terre. Implantation préservant le plus grand nombre d'arbres. Permis de construire avec relevé de la végétation et note d'intention paysagère. Un arbre de haute tige d'essence locale peut être exigé par 600 m² constructibles. Haies mono-spécifiques à éviter. Espaces verts à protéger (trame à petits triangles selon le texte) : seuls ouvrages hydrauliques, aires de sport, ouvrages publics, voiries prévues",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "stationnement": {
+    "regle": "Équipements publics exemptés des obligations pour les constructions nouvelles",
+    "logement": "1,5 place par logement (alors que l'habitation est interdite)",
+    "commerce_bureaux": "1 place par 60 m² (surface hors œuvre nette, notion abrogée)",
+    "entrepots": "1 place par 100 m²",
+    "erp": "1 place pour 10 personnes, au moins 1 place pour 40 m² (surface hors œuvre brute), modulable ; aires pour bus pouvant être imposées",
+    "dimensions": "5,00 x 2,30 m (PMR 3,30 m), dégagement 6 m ; en épi dégagement 4 m ; longitudinales 5,50 x 2 m",
+    "fractionnement": "aires à l'air libre fractionnées en unités de 1000 m² au plus",
+    "pages": [
+      89,
+      90
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "réseau public en séparatif obligatoire",
+    "eaux_pluviales": "dispositifs à la charge du constructeur ; stockage pour une pluie cinquantennale",
+    "reseaux_divers": "en souterrain ou dissimulés",
+    "dechets": "emplacement ordures ménagères sur le terrain",
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "vigilance": [
+    "Habitation interdite en UE (p.83) : ni maison ni extension d'habitation possible, hors reconstruction à l'identique après sinistre",
+    "Marges de reculement portées au plan pour certaines voies, comptées depuis l'axe (p.87). Vérifier le plan de zonage",
+    "Plan de prévention des risques littoraux (PPRL) : article 2 soumis au PPRL (p.84). Commune littorale (loi Littoral)",
+    "Secteur UEp1 soumis à OAP (non lue) ; secteur UEp cité à l'article 2 sans être listé dans les dispositions générales (p.16, 84)",
+    "Espaces verts protégés : 50 m² d'emprise totale en UE (25 m² dans les autres zones U) ; l'article 13 parle d'une trame « à petits triangles » alors que le lexique parle de petits ronds verts (p.9, 88, 91)",
+    "Stationnement exprimé en surface hors œuvre nette ou brute, notions abrogées depuis 2012 (p.90)",
+    "Exceptions d'implantation « admises » ou « imposées » : faculté du service instructeur"
+  ]
+}

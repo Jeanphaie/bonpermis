@@ -1,0 +1,234 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du règlement écrit PDF (330 pages environ). Lu : sommaire (p.3-4), dispositions générales (p.5-19), chapitre de la zone (p.96-107), lexique (p.309-319), liste des emplacements réservés (p.321-323). Non lu : règlement graphique (zonage, PPRSM reporté, éléments protégés L.151-19 et L.151-23, linéaires commerciaux L.151-16), OAP, PPRSM, charte architecturale, annexes. Pages 20 et 22 vides ou images (non lues). Le texte extrait perd parfois des lettres et les tableaux sont aplatis : chiffres relus dans leur contexte. Zone sans bandes A et B ; secteurs UF1 à UF8 dans la même fiche (emprise et hauteur différentes par secteur).",
+  "document": {
+    "nom": "PLU de La Teste-de-Buch (révision), règlement écrit",
+    "partition": "DU_33529",
+    "gpu_doc_id": "8427ffb1e4b327388f74e4c5e8466f73",
+    "idurba": "33529_PLU_20251218",
+    "fichier": "33529_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "date lue en page de garde (p.1 : révision approuvée par DCM du 18/12/2025), concorde avec le nom du document sur le Géoportail de l'urbanisme (publié le 02/01/2026, statut en vigueur)",
+    "communes": [
+      "La Teste-de-Buch"
+    ]
+  },
+  "zone": "UF",
+  "commune": "La Teste-de-Buch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Ensemble de 8 zones du quartier des Miquelots réalisées dans les années 1970 en ZAC, principalement pavillonnaires et groupes d'habitation. UF1 : la Fagotière, SCIC SO ; UF2 : Captal de Buch, Genêts d'Or, Sternes-Courlis, SCI La Matelle, Cant l'Aouset ; UF3 : route de Cazaux ; UF4 : Marjolaine, Pastourelle, Chamade, Océanes, Marbella ; UF5 : SCIC 2e tranche, Collines du Soleil ; UF6 : Aigue Marine ; UF7 : La Pignada ; UF8 : La Matelle",
+    "pages": [
+      7,
+      8
+    ]
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, hébergement, artisanat et commerce de détail, restauration, commerce de gros, cinéma, hôtels, autres hébergements touristiques, salles d'art et de spectacles, lieux de culte, industrie, entrepôt, bureau, centre des congrès, cuisine dédiée à la vente en ligne. Campings, PRL, résidences mobiles et démontables, dépôts, carrières",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "autorises_sous_conditions": {
+    "affouillements_exhaussements": {
+      "texte": "Admis s'ils sont nécessaires aux constructions autorisées ou à des ouvrages publics, ou de moins de 100 m² et 2 m de dénivelé, ou justifiés techniquement, avec remise en état",
+      "page": 97
+    },
+    "mixite_sociale": {
+      "texte": "Plus de 4 lots ou logements ou au moins 800 m² de surface de plancher : 35 % minimum de surface de plancher en logement locatif aidé",
+      "page": 98
+    }
+  },
+  "division_terrain": {
+    "texte": "Division (R.151-21) : règles appréciées lot par lot, sauf opérations d'habitat collectif ou à vocation sociale ; phrase contradictoire sur les opérations de plus de 800 m² de surface de plancher (règles aux limites extérieures du lotissement)",
+    "page": 98
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par servitude ou bande d'accès (art. 682 Code civil). Un accès par unité foncière avec une seule dépression charretière de 5 m maximum (sauf opération groupée ou zone d'activités)",
+    "largeur": "3,50 m minimum pour 1 lot ou logement ; 5 m minimum pour 2 lots ou logements ; voie nouvelle à partir de 3 lots ou logements (sauf extensions limitées à 20 % de l'emprise initiale, piscines et annexes)",
+    "voies_nouvelles": "emprise 5,50 m en sens unique, 7 m à double sens (dont 1,50 m piéton) ; impasse 60 m maximum hors aire de retournement, 100 m au plus à titre exceptionnel",
+    "division": "à partir de deux lots, accès commun avec entrées jumelées à privilégier",
+    "pages": [
+      11
+    ]
+  },
+  "emprise": {
+    "UF1_pct": 15,
+    "UF2_UF5_pct": 20,
+    "UF3_UF6_pct": 17,
+    "UF4_pct": 30,
+    "UF7_pct": 22,
+    "UF8_pct": 25,
+    "annexes_max_m2": 50,
+    "regle": "Emprise cumulée en % de l'unité foncière : UF1 15 %, UF2 et UF5 20 %, UF3 et UF6 17 %, UF4 30 %, UF7 22 %, UF8 25 %. Emprise totale des annexes 50 m² au plus dans le maximum autorisé",
+    "definition_lexique": "projection verticale de toutes les constructions ; exclus : constructions de moins de 0,60 m de haut, piscines enterrées dont le bassin fait jusqu'à 32 m², balcons et avant-toits jusqu'à 1,20 m, rampes PMR, ombrières photovoltaïques sur parkings (p.312)",
+    "pages": [
+      100,
+      312
+    ]
+  },
+  "hauteur": {
+    "UF1_UF6_max_m": 5,
+    "UF2_UF3_max_m": 6.5,
+    "UF4_UF5_UF8_max_m": 7.5,
+    "UF7_max_m": 7.5,
+    "regle": "Au faîtage : UF1 et UF6 5 m ; UF2 et UF3 6,50 m ; UF4, UF5, UF8 et UF7 7,50 m",
+    "annexes_max_m": 3.5,
+    "annexes_en_limite_max_m": 2.5,
+    "annexes": "annexes non accolées : 3,50 m au faîtage, 2,50 m sur les limites (3,50 m pour projets jumelés déposés conjointement)",
+    "existant": "extension d'une construction plus haute : hauteur de l'existant possible",
+    "mesure": "au faîtage ou à l'acrotère, depuis le terrain existant avant travaux, en tout point (lexique)",
+    "definition_lexique": "différence entre le point le plus haut (faîtage ou sommet de l'acrotère) et le terrain existant avant travaux, mesurée en tout point ; exclus : antennes, cheminées, garde-corps, machineries, panneaux photovoltaïques (p.315)",
+    "pages": [
+      101,
+      315
+    ]
+  },
+  "recul_voie": {
+    "regle": "Démolition-reconstruction : implantation de la construction démolie. Autres cas : recul de 6 m minimum depuis l'alignement. Plusieurs voies : recul applicable sur une seule voie, 4 m minimum sur les autres. Hors agglomération : dispositions générales (p.16)",
+    "min_m": 6,
+    "extensions": "même recul que la construction principale ou 6 m minimum",
+    "existant_non_conforme": "extension horizontale dans le prolongement des murs, 50 % de l'emprise existante au plus ; surélévation au recul existant",
+    "annexes": "annexes non accolées au-delà de la première façade ; plusieurs voies : 4 m des autres voies ; recul sur emprises publiques non réglementé",
+    "piscines": "sans prescription",
+    "marges": "Dans les marges de recul sont admis balcons, décors, débords de toiture et auvents en rez-de-chaussée, emmarchements, clôtures et parties de construction ne dépassant pas 60 cm au-dessus du sol naturel (p.14)",
+    "pages": [
+      14,
+      16,
+      98,
+      99
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Démolition-reconstruction : implantation existante. Sinon ordre semi-continu (une limite latérale, 4 m de l'autre et du fond) ou discontinu (4 m de toutes les limites). Même règle pour les extensions",
+    "min_m": 4,
+    "existant_non_conforme": "extension horizontale en conservant le recul, 50 % de l'emprise existante au plus ; surélévation au recul de la zone",
+    "annexes": "annexes non accolées : en limite ou à 2 m minimum",
+    "piscines": "2 m minimum",
+    "fosses": "clôtures interdites dans le lit des fossés",
+    "pages": [
+      99,
+      100
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 4,
+    "texte": "4 m entre deux constructions non contiguës ; annexes non accolées à 2 m de la construction principale ; piscines sans prescription",
+    "page": 100
+  },
+  "aspect_general": {
+    "texte": "Refus possible (R.111-27). Interdits : ossature béton avec remplissage béton, matériaux de récupération, pastiches, constructions traditionnelles étrangères à la région. Architecture contemporaine ou écologique (toitures végétalisées, photovoltaïque, ITE, pentes de plus de 40 %) soumise à étude particulière d'intégration. Vérandas autorisées",
+    "pages": [
+      98,
+      101
+    ]
+  },
+  "toiture": {
+    "pente_pct": "25 à 40 %",
+    "pente_min_pct": 25,
+    "pente_max_pct": 40,
+    "regle": "Constructions traditionnelles : tuiles de type régional rouges ou roses (ocre et brun en mélange), tuiles creuses sur fibrociment tolérées, pente de 25 à 40 % (plus en cas de pignon), débords de toit de 0,50 m minimum ; tuiles vernissées ou de couleur vive interdites",
+    "contemporain": "toitures terrasses, végétalisées ou de forte pente non interdites mais soumises à étude d'intégration",
+    "solaire": "panneaux solaires intégrés comme élément architectural (dans le prolongement, l'épaisseur ou sur la toiture)",
+    "pages": [
+      14,
+      101
+    ]
+  },
+  "facades": {
+    "texte": "Couleurs dominantes de l'environnement, teintes claires, couleurs agressives proscrites, pignons apparents enduits ou peints. Climatiseurs et pompes à chaleur visibles du domaine public habillés ou coffrés (charte architecturale)",
+    "patrimoine": "bâti protégé L.151-19 : permis de démolir, conservation des façades et de la toiture",
+    "pages": [
+      102
+    ]
+  },
+  "ouvertures": {
+    "texte": "Pas de règle propre aux ouvertures",
+    "pages": []
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites (garage, carport, abri, pool-house, pergola accolée...), accolée sur 50 % au moins ou non, sans accès direct depuis la construction principale ; annexes accolées soumises aux règles de la construction principale ; piscines non couvertes non annexes ; annexes habitables interdites (p.310)",
+    "emprise_max_m2": 50,
+    "hauteur_max_m": 3.5,
+    "implantation": "au-delà de la première façade ; en limite ou à 2 m ; 2 m de la construction principale",
+    "gloriette": "limitée à 12 m² d'emprise au sol (p.315)",
+    "piscines": "sans prescription par rapport aux voies, 2 m des limites ; bassin jusqu'à 32 m² hors emprise",
+    "pages": [
+      99,
+      100,
+      101,
+      310,
+      312
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.4,
+    "sur_voie": "mur plein enduit, mur bahut surmonté d'une claire-voie doublé de haie vive, ou clôture bois à planches verticales avec couvre-joints, 1,40 m maximum",
+    "interdits": "brande, ossature béton avec remplissage béton ; clôtures dans le lit des fossés",
+    "fosses": "à plus de 1 m du haut de berge des fossés (p.12)",
+    "pages": [
+      12,
+      100,
+      101,
+      102
+    ],
+    "limites_separatives": "mur plein enduit de 1,80 m maximum autorisé",
+    "limites_max_m": 1.8
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 30,
+    "texte": "Au moins 30 % de l'unité foncière en pleine terre",
+    "plantations": "abattages limités aux emprises des constructions et accès ; relevé de la végétation ; 2 arbres de haute tige replantés pour 1 abattu ; 1 arbre pour 4 places de stationnement collectif ; essences locales ; éléments L.151-19 et L.151-23 maintenus",
+    "definition_lexique": "espaces non bâtis, non minéralisés ; parkings (y compris evergreen), bandes d'accès imperméabilisées, piscines exclus (p.313-314)",
+    "pages": [
+      102,
+      313
+    ]
+  },
+  "stationnement": {
+    "logement": "1 place par logement",
+    "services": "1 place par tranche entamée de 30 m² de surface de plancher",
+    "dimensions": "5 m x 2,40 m",
+    "permeabilite": "stationnements non couverts perméables",
+    "pages": [
+      103,
+      104
+    ]
+  },
+  "reseaux": {
+    "renvoi": "Le chapitre de zone renvoie aux dispositions générales",
+    "eau_potable": "raccordement obligatoire (règlement COBAS)",
+    "eaux_usees": "raccordement au réseau public si desservi ; à défaut assainissement autonome si la parcelle le permet",
+    "eaux_pluviales": "infiltration obligatoire sur le site, ouvrages dimensionnés pour 50 l/m² imperméabilisé ; fossés et crastes conservés à ciel ouvert ; en zone U, recul de 1,50 m de part et d'autre de l'axe d'un fossé, d'une craste ou d'une canalisation pluviale ; clôtures à plus de 1 m du haut de berge",
+    "seuil": "seuil du bâti à +30 cm minimum au-dessus du terrain naturel et au-dessus de la voirie, sauf dérogation du SIBA",
+    "incendie": "secteur suffisamment pourvu en réseau incendie ; OAP au contact du massif forestier : bande de 50 m non bâtie",
+    "reseaux_divers": "en souterrain ou câbles torsadés",
+    "dechets": "opérations de plus de 2 lots ou logements : emplacement de collecte en bordure de voie pouvant être demandé, plus un par tranche de 5",
+    "pages": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "vigilance": [
+    "Commune littorale (loi Littoral) : espaces proches du rivage et bande littorale à vérifier au plan de zonage",
+    "PPRSM (submersion marine) reporté au plan de zonage par une trame : règlement du PPRSM annexé à respecter ; hauteurs calculées depuis la cote de seuil imposée (p.10)",
+    "Risque feu de forêt : obligations légales de débroussaillement sur la totalité des parcelles en zone U à moins de 200 m des bois (p.17)",
+    "Retrait-gonflement des argiles et remontées de nappe cités à titre d'information (p.10-11)",
+    "Monuments historiques : avis de l'ABF dans les abords (p.14-15), à vérifier parcelle par parcelle",
+    "Recul hors agglomération le long des RD et RN : tableau des dispositions générales (p.16)",
+    "Droit de préemption urbain renforcé sur les zones U et AU (p.15)",
+    "Emplacements réservés et servitudes de mixité sociale : liste p.321-323, localisation au plan de zonage",
+    "Règlements de lotissement : continuent de s'appliquer 5 ans, voire 10 ans s'ils sont plus restrictifs (p.5)",
+    "Secteur UF1 à UF8 à identifier au plan de zonage : emprise de 15 à 30 % et hauteur de 5 à 7,50 m selon le secteur (p.100-101)",
+    "Ancienne ZAC des Miquelots : cahiers des charges ou règlements de lotissement éventuels à vérifier (p.5)",
+    "Démolition-reconstruction : obligation de reprendre l'implantation existante (p.99)",
+    "Division (R.151-21) : règles appréciées lot par lot, sauf opérations d'habitat collectif ou à vocation sociale ; phrase contradictoire sur les opérations de plus de 800 m² de surface de plancher (règles aux limites extérieures du lotissement) (p.98)",
+    "Maison individuelle et extension : possibles (logement autorisé) dans les limites d'emprise du secteur"
+  ]
+}

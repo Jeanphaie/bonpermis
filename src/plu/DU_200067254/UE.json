@@ -1,0 +1,209 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF du règlement écrit (page PDF = numéro imprimé + 1). Le règlement écrit couvre deux parties : 4.1.1 Cœur de Pays (p.2 à 291, dont Pau) et 4.1.2 Communes périurbaines (p.292 à 533, non lue car ne s'applique pas à Pau). Lu : sommaire (p.4), lexique (p.5-26), dispositions générales (p.27-34), zones U et AU Cœur de Pays (p.35-197), annexes couverture, couleurs, végétation (p.275-291, surtout des images). Non lu : pages image sans texte (tableaux des destinations p.11-13, p.31, nuanciers p.277-280, végétation p.282-290), règlement des zones inondables (p.239-273), règlement graphique, plan des hauteurs (pièce 4.2.3), plan de mixité sociale, OAP, SPR-AVAP et PSMV de Pau. Zone UE lue en entier (p.130-141).",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (règlement Cœur de Pays)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.1). Version publiée sur le Géoportail le 30/04/2025, statut en vigueur",
+    "communes": [
+      "Billère",
+      "Bizanos",
+      "Gan",
+      "Gelos",
+      "Idron",
+      "Jurançon",
+      "Lescar",
+      "Lons",
+      "Pau"
+    ],
+    "communes_perurbaines_autre_reglement": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Pau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Sites des équipements collectifs structurants et activités associées. Secteurs : UEh (dégagement de l'hélistation), UEq (activités équestres), UEl (activités culturelles, sportives et de loisirs publiques et privées)",
+    "page": 130
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas mentionné à l'article UE 2",
+    "page": 131
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Équipements publics ou privés d'intérêt collectif et services publics, y compris production d'énergie et valorisation des déchets compatibles ; extensions des équipements existants",
+      "page": 131
+    },
+    "activites_complementaires": {
+      "texte": "Services avec accueil de clientèle, artisanat, entrepôts, commerces de détail, restauration, bureaux : seulement nécessaires ou complémentaires aux équipements existants",
+      "page": 131
+    },
+    "habitation": {
+      "texte": "Habitation exclusivement pour le gardiennage, logement intégré dans le même volume (sauf impossibilité de sécurité)",
+      "page": 131
+    },
+    "divers": {
+      "texte": "Aires de stationnement des camping-cars ; ouvrages publics d'accueil des gens du voyage",
+      "page": 131
+    },
+    "UEq": {
+      "texte": "Écuries, manèges et fonctions liées ; logements de direction, surveillance, gardiennage et logements d'accompagnement des activités équestres",
+      "pages": [
+        131,
+        132
+      ]
+    },
+    "UEl": {
+      "texte": "Tout ce qui est admis en UE, plus sport et loisirs privés (trampoline, bowling, salles de sport), hébergement hôtelier nécessaire et complémentaire, salles d'art et de spectacles",
+      "page": 132
+    },
+    "evp": {
+      "texte": "EVP libres sur l'essentiel de leur étendue ; équipements collectifs pouvant s'y implanter partiellement avec compensation écologique",
+      "page": 132
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage sur fonds voisin, adapté à l'importance du projet ; voies suffisamment dimensionnées ; fourreaux numériques dans les nouvelles voies. Pas de largeur chiffrée",
+    "page": 137
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Article non réglementé",
+    "pages": [
+      15,
+      134
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Non réglementée, sauf secteur UEh où la hauteur « pourra être limitée » selon la zone de dégagement de l'hélistation",
+    "rehausse_plancher": "rehausse de plancher pouvant être demandée (ruissellement, nappe)",
+    "mesure": "lexique p.18 (terrain naturel au point le plus élevé)",
+    "pages": [
+      18,
+      135
+    ]
+  },
+  "recul_voie": {
+    "regle": "Indications graphiques d'abord. À défaut : alignement, recul d'au moins 3 m, ou implantation dominante du même côté de la voie",
+    "min_m": 3,
+    "exceptions": "Implantations différentes « seront autorisées » : équipements, extensions dans la marge, emplacements réservés, voies non ouvertes, éléments protégés, sécurité, piscines, extension d'un existant, motifs bioclimatiques",
+    "page": 133
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à 3 m au moins ; prospect D = H - 3 ; 1 m de plus « peut être accepté » pour les pignons en limite ; saillies non closes admises dans la bande de 3 m",
+    "min_m": 3,
+    "exceptions": "Implantations différentes « peuvent être autorisées » (élément protégé, sécurité, extension, bioclimatique, équipements)",
+    "nature_exception": "Faculté du service instructeur",
+    "pages": [
+      19,
+      133,
+      134
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Article non réglementé",
+    "page": 134
+  },
+  "aspect_general": {
+    "texte": "Refus possible pour atteinte aux lieux avoisinants ; intégration au paysage, harmonie des volumes, formes, couleurs, matériaux et pentes de toit avec l'existant ; expression contemporaine admise si insertion harmonieuse",
+    "page": 135
+  },
+  "toiture": {
+    "pente_deg": null,
+    "texte": "Pas de règle chiffrée : pentes en accord avec les constructions existantes",
+    "page": 135
+  },
+  "facades": {
+    "texte": "Pas de règle propre ; harmonie des matériaux et couleurs ; solaire inséré avec soin",
+    "page": 135
+  },
+  "ouvertures": {
+    "texte": "Non réglementé",
+    "page": 135
+  },
+  "annexes": {
+    "texte": "Pas de règle propre ; annexes soumises à la même exigence d'intégration. Piscines : recul voie non applicable",
+    "pages": [
+      133,
+      135
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "Aucune règle chiffrée ; les clôtures doivent faire l'objet de la même attention d'intégration",
+    "page": 135
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Coefficient de pleine terre d'au moins 0,15 du terrain d'assiette. Opérations d'ensemble : pleine terre 0,5 des espaces libres, espaces libres 10 % de l'unité foncière",
+    "page": 136
+  },
+  "stationnement": {
+    "habitation_hors_TCSP": "2 places par logement",
+    "habitation_aire_TCSP_500m": "1 place par logement",
+    "autres": "hôtels 1 pour 5 chambres (1 pour 10 en TCSP) ; hôpitaux 1 pour 2 lits ; ERP 1re catégorie 1/10 de l'effectif ; autres catégories 1/5",
+    "regles_generales": "25 m² par place, recul de manœuvre 5 m, PMR 3 %, foisonnement limité au quart",
+    "velos": "arrêté du 30 juin 2022",
+    "pages": [
+      139,
+      140,
+      141
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "séparatif obligatoire en collectif ; autonome en non collectif",
+    "eaux_pluviales": "limiter l'imperméabilisation selon le zonage pluvial",
+    "telecom": "non réglementé",
+    "pages": [
+      137,
+      138,
+      139,
+      141
+    ]
+  },
+  "vigilance": [
+    "Zone d'équipements : maison individuelle impossible, logement de gardiennage seulement, intégré au volume (p.131)",
+    "Hauteur non réglementée sauf UEh (hélistation) : vérifier au plan de zonage le secteur et les servitudes aéronautiques (p.135)",
+    "Clôtures et toitures sans règle chiffrée : appréciation au cas par cas (p.135)",
+    "Pau : secteurs dans le Site Patrimonial Remarquable (SPR-AVAP, plan 5.1.1 des annexes) soumis au règlement du SPR ; dans le périmètre du PSMV, les documents du PSMV remplacent le PLUi et le SPR-AVAP. Vérifier la parcelle avant d'appliquer cette fiche",
+    "Risque inondation : PPRi (Arbus à Gelos, Idron à Uzos) ou annexe zones inondables hors PPRi (règlement p.239-273) s'imposent au règlement de zone",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.34, p.35). OAP thématique « Qualité des locaux à usage d'habitation » obligatoire pour les opérations d'habitat",
+    "Mixité sociale : secteurs de renforcement et servitude de taille de logements (pièce 4.2.4 du règlement graphique) pour tout nouveau projet immobilier",
+    "Espaces verts protégés (trame de ronds évidés), éléments de patrimoine L.151-19, EBC, implantations obligatoires et reculs graphiques : voir le plan de zonage",
+    "Servitudes : monuments historiques (SUP patrimoniales), aéroport Pau-Pyrénées (SUP T5, PEB zone C : maisons individuelles non groupées seulement, 8 logements/ha, p.23), captages AS1, canalisations gaz I3 : annexes du PLUi",
+    "Retrait-gonflement des argiles et séisme modéré signalés par l'API sur Pau (hors règlement)"
+  ]
+}

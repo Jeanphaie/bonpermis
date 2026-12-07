@@ -1,0 +1,191 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UE et secteur UEs lus en entier (p.43-51). Règles fixées par le texte.",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Équipements collectifs publics et privés. Secteur UEs : équipements sportifs (Tennis Club et Pilotaris, stades Matéo Petit et Jean Brousse, l'Étrier, stade Vélodrome)",
+    "page": 43
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation ; affouillements et exhaussements non liés ; camping et caravaning ; stationnement de caravanes et camping-cars ; installations précaires ou mobiles ; entrepôts ; dépôts de ferrailles et déchets",
+    "page": 43
+  },
+  "autorises_sous_conditions": {
+    "zone_UE": {
+      "texte": "Constructions de toute destination sauf celles interdites à l'article UE 1",
+      "page": 44
+    },
+    "secteur_UEs": {
+      "texte": "Seulement les constructions et installations nécessaires au fonctionnement et à l'exploitation des équipements sportifs",
+      "page": 44
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée ; passage sur fonds voisin de 3 m au moins ; nouveaux accès interdits sur les RD 218, 650, 217E1 et 218E1 hors agglomération ; avis du Centre Routier Départemental pour tout accès sur RD",
+    "voirie": "voie destinée au domaine public : chaussée 6 m, plate-forme 7 m ; voie privée commune : 5 m ; impasse : demi-tour de 8 m de rayon ; réduction d'1 m possible pour préserver des arbres",
+    "portails": "un seul portail et une seule entrée charretière par unité foncière, un second possible pour raisons techniques, terrain d'angle ou traversant (annexe p.127)",
+    "pages": [
+      44,
+      45,
+      127
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "40 % de l'unité foncière ; services publics : différent sans dépasser 60 %",
+    "definition_lexique": "projection verticale tous débords inclus, mais hors modénature, marquises, balcons, oriels et galeries jusqu'à 0,80 m, avant-toits jusqu'à 1 m, pergolas, constructions totalement enterrées, piscines dont l'emmarchement fait moins de 0,60 m, terrasses de 0,60 m au plus",
+    "pages": [
+      47,
+      124
+    ]
+  },
+  "hauteur": {
+    "max_m": 11.5,
+    "regle": "11,50 m au faîtage (pas d'égout écrit)",
+    "derogation_toiture": "toiture-terrasse existante transformée en toiture à pentes sans surface habitable : 14 m au faîtage",
+    "sur_limite": "2,60 m sur les limites séparatives, services publics compris",
+    "services_publics": "en retrait : jusqu'à 15 m au faîtage",
+    "mesure": "à partir de tout point du sol naturel avant terrassement et exhaussement ; en zone exposée à la submersion marine, la cote de plancher imposée remplace le sol naturel (sauf annexes et stationnement). Hors calcul : antennes, paratonnerres, cheminées, garde-corps, locaux techniques. Toiture-terrasse : seule la hauteur au faîtage s'applique, égout et nombre de niveaux inopérants",
+    "pages": [
+      47,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "regle": "À la limite des voies publiques ou en retrait d'au moins 2 m. Boulevard Deganne : 6 m au moins. Implantation libre par rapport aux emprises publiques",
+    "min_m": 2,
+    "boulevard_Deganne_m": 6,
+    "a_verifier": "la formule « à la limite ou en retrait à une distance minimale de 2 m » exclut un retrait compris entre 0 et 2 m",
+    "saillies": "non comptés dans l'enveloppe des articles 6 et 7 : modénature, balcons et oriels jusqu'à 0,80 m, avant-toits et auvents jusqu'à 1 m, pergolas, constructions enterrées ou semi-enterrées de 0,60 m au plus (annexe p.124)",
+    "pages": [
+      46,
+      124
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Sur les limites ou en retrait de 2 m au moins. Constructions de plus de 3,50 m au faîtage et 2,60 m à l'égout : retrait au moins égal à la demi-hauteur, minimum 2 m",
+    "min_m": 2,
+    "services_publics": "implantation différente « pourra être admise » : jusqu'en limite si 2,60 m de haut au plus sur la limite, sinon 2 m de retrait",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au minimum",
+    "page": 47
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter les chartes architecturales et paysagères et l'Architecte Conseil. Extensions, surélévations, garages et annexes d'aspect semblable à la construction principale",
+    "page": 47
+  },
+  "toiture": {
+    "types": "toitures à pentes recommandées ; parties en toit-terrasse : végétalisées",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "interdits": "équipements techniques apparents en toiture (locaux techniques clos et couverts) ; fibrociment, tôle ondulée ; matériaux réfléchissants ou brillants",
+    "page": 48
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus, matériaux réfléchissants ou brillants, murs aveugles ou pignons sans traitement (aspect semblable aux façades principales), antennes et paraboles en saillie sur le domaine public ou sur les façades principale et latérales",
+    "saillies_domaine_public": "balcons de plus de 0,80 m de profondeur en saillie sur le domaine public interdits ; pissettes, trop-pleins et descentes d'eaux pluviales apparentes en saillie sur le domaine public interdites ; oriels et avant-toits recommandés",
+    "couleurs": "charte architecturale et schéma directeur de coloration ; couleurs vives prohibées pour la mise en lumière",
+    "a_verifier": "en UE, l'interdiction des matériaux réfléchissants ne vise que les toitures (pas les façades)",
+    "pages": [
+      48
+    ]
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Pas de règle propre",
+    "page": 48
+  },
+  "annexes": {
+    "definition": "bâtiment ne touchant pas la construction principale, sans pièce d'habitation (abri de jardin, local vélos ou bateaux, hangar, pool-house, terrasse couverte non close...) (p.126)",
+    "regle": "aspect semblable à la construction principale ; en limite séparative : 3,50 m au faîtage et 2,60 m à l'égout (sinon recul H/2)",
+    "piscines": "pas de règle propre ; hors emprise au sol si emmarchement inférieur à 0,60 m",
+    "pages": [
+      46,
+      47,
+      124,
+      126
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "types": "Clôtures ajourées seulement (référence au Schéma de Mise en Valeur de la Mer) : haies vives ; soubassement maçonné de hauteur moyenne de 0,80 m au plus (piliers exclus) ; éléments bois, métal, grillage ajourés à 50 % au moins ; béton ajouré à 50 % au moins et 1,20 m au plus. Éléments combinables",
+    "portails": "au-delà de 1,50 m de haut, élément ajouré sur 50 % au moins",
+    "a_verifier": "pas de hauteur totale maximale de clôture écrite",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "espaces_libres": {
+    "espaces_verts_min_pct": 20,
+    "pleine_terre_min_pct": null,
+    "texte": "20 % de l'unité foncière en espaces verts plantés d'arbres de haute tige (accès et stationnements imperméabilisés exclus) ; services publics : 10 % minimum",
+    "ebc_evp": "dans les espaces verts à protéger et espaces plantés à préserver (plan) : seuls les arbres dans l'emprise du projet peuvent être abattus, chacun compensé par un arbre de haute tige de 2 m minimum",
+    "debroussaillement": "obligatoire à moins de 200 m de bois, forêts et landes, sur 50 m autour des constructions et 10 m de part et d'autre des accès privés ; en zone urbaine, toute la parcelle",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "stationnement": {
+    "logement": "maison individuelle : 1 place et 2 vélos ; collectif libre : 1,5 place et 1,5 vélo ; collectif social : 1 place et 1,5 vélo ; mixte : 1,5 par logement libre et 1 par logement social",
+    "sante": "hôpitaux et cliniques : 1 place pour 2 lits",
+    "enseignement": "1 place par classe (1er degré), 2 (2nd degré), plus une aire deux-roues",
+    "bureaux": "1 à 100 m² : 1 place et 5 vélos ; 100 à 150 m² : 2 places et 7 vélos ; au-delà : 1 place et 2 vélos par 50 m²",
+    "commerces": "1 à 80 m² de vente : 1 place ; 80 à 160 m² : 2 places ; au-delà : 1 place par 50 m²",
+    "hotels_restaurants": "1 place par chambre à partir de la 9e ; 1 place par 10 m² de salle de restaurant au-delà de 100 m²",
+    "autres": "personnes âgées : 1 place pour 3 chambres ; salles de spectacle ou réunion : 1 place par 10 m² au-delà de 100 m²",
+    "impossibilite": "à défaut, concession à long terme ou acquisition de places dans un parc à moins de 300 m ; arrondi à l'unité supérieure au-delà de 0,50",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "electricite_telecom": "en souterrain pour les voies nouvelles",
+    "ordures": "local à conteneurs pour l'habitat collectif, les activités et les opérations groupées",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "vigilance": [
+    "Zone d'équipements : le règlement n'y interdit pas l'habitation (toute destination admise hors UE 1), donc une maison ou une extension est juridiquement possible en UE hors UEs, mais la vocation est l'équipement ; en UEs, seulement ce qui sert aux équipements sportifs (p.43-44)",
+    "Boulevard Deganne : recul de 6 m (p.46)",
+    "Exceptions pour les services publics : « pourra être admise », faculté du service instructeur (p.47)",
+    "Permis de démolir, déclaration préalable pour clôture et ravalement sur toute la commune",
+    "Submersion marine : cote de plancher imposée selon l'annexe n°6 du PLU, qui devient la référence de hauteur (p.125)",
+    "Débroussaillement obligatoire (risque feu de forêt)",
+    "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
+    "Commune littorale (loi Littoral citée p.6)",
+    "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
+  ]
+}

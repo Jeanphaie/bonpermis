@@ -1,0 +1,246 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. Lu : sommaire et dispositions générales (p.1-10), zones U et AU (p.11-96), glossaire (p.124-129). Non lu : zones A et N (p.97-123, hors mission), règlement graphique, règlement du SPR (annexe 4), PPRI (annexe 5), porter à connaissance érosion littorale (annexe 6), schéma directeur des eaux pluviales (annexe 7), OAP. Le tableau du porter à connaissance érosion littorale p.5 est une image non lue. Zone UC lue p.45-60. Emprise renvoyée au schéma directeur des eaux pluviales, sauf formule dans les espaces proches du rivage (plan). Plusieurs secteurs cités dans les articles (UCb-2a, UCc-3a) n'existent pas dans la liste p.7 : vérifier au plan.",
+  "document": {
+    "nom": "PLU de Ciboure, règlement écrit (pièce 3)",
+    "partition": "DU_64189",
+    "gpu_doc_id": "9c8cd27a9469bafe79aacee0dfe37d49",
+    "idurba": "64189_PLU_20231128",
+    "fichier": "64189_reglement_20231128.pdf",
+    "approbation": "2022-12-10",
+    "approbation_a_verifier": "la page de garde vise la délibération du Conseil communautaire de la Communauté d'Agglomération Pays Basque du 10 décembre 2022 approuvant le PLU. Le document en vigueur sur le Géoportail de l'urbanisme porte la date du 28/11/2023 (idurba 64189_PLU_20231128, publié le 07/07/2024) : sans doute une procédure d'évolution (le glossaire cite une « modification simplifiée n°3 », p.129), date et nature à confirmer",
+    "communes": [
+      "Ciboure"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Ciboure",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat collectif en extension des centres historiques. Secteurs : UC-2a (Bords de la Nivelle, SPR 2a), UC-3a (SPR 3a), UC-3c (SPR 3c), UC-4 (sud de l'A63, SPR 4), UCa (collectifs les plus denses et hauts, hors SPR), UCa-2a (Bords de la Nivelle, SPR 2a), UCa-3a (SPR 3a), UCb (collectifs les moins hauts), UCb-3a (espaces proches du rivage, colline de Bordagain, SPR 3a)",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Installations industrielles nouvelles, constructions agricoles et forestières nouvelles, commerces de gros, entrepôts (sauf article 2), habitations légères de loisirs, camping et parcs résidentiels de loisirs, terrains de sports motorisés, parcs d'attractions, golfs, dépôts de véhicules non liés à une activité existante, garages collectifs de caravanes, caravanes et résidences mobiles (y compris habitat permanent des gens du voyage), résidences démontables constituant l'habitat permanent, affouillements et exhaussements non nécessaires à une autorisation d'urbanisme (piscines exceptées), carrières",
+    "page": 45
+  },
+  "autorises_sous_conditions": {
+    "activites_equipements": {
+      "texte": "Installations et bâtiments d'activités, équipements publics : sans nuisances ni risques incompatibles avec l'habitat ni avec les infrastructures",
+      "page": 45
+    },
+    "entrepots": {
+      "texte": "Liés à une activité artisanale ou commerciale présente sur le terrain",
+      "page": 45
+    },
+    "aires_jeux_sports": {
+      "texte": "Sans nuisances incompatibles avec l'habitat",
+      "page": 45
+    },
+    "spr": {
+      "texte": "En UC-2a, UC-3a, UC-3c, UC-4, UCa-2a et UCb-3a : conformité au règlement du SPR",
+      "page": 45
+    },
+    "cours_eau": {
+      "texte": "Bande inconstructible de 6 m de part et d'autre des cours d'eau permanents (clôtures comprises), portée à 10 m depuis le haut des berges de l'Untxin et de la Nivelle",
+      "page": 45
+    },
+    "papag": {
+      "texte": "Dans le périmètre d'attente de projet d'aménagement global (quartier de l'Encan, 5 ans à compter de l'approbation) : constructions limitées à 20 m² de surface de plancher ou d'emprise au sol",
+      "page": 46
+    },
+    "inondation": {
+      "texte": "Conditions du PPRI dans les secteurs inondables",
+      "page": 46
+    }
+  },
+  "mixite": {
+    "fonctionnelle": "Changement de destination en logement ou annexe des rez-de-chaussée commerciaux sur rue interdit ; linéaires de diversité commerciale stricte ou ouverte au document graphique",
+    "sociale": "Logements sociaux (PLUS, PLAI, PLS ou BRS) : 4 logements ou 300 à 399 m² de surface de plancher = 1 logement social ; 5 logements = 2 ; 6 à 10 logements ou 400 à 699 m² = 50 % ; 11 à 30 logements ou au moins 700 m² = 60 % ; plus de 31 logements = 75 %. Typologie compatible avec le PLH",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "acces": {
+    "regle": "Refus possible si la desserte ne répond pas à l'importance ou à la destination du projet (lutte incendie, collecte des déchets) ou si les accès présentent un risque pour la sécurité. Nombre d'accès limitable ; accès imposable sur la voie la moins gênante",
+    "rd810": "Le long de la RD 810, accès interdits s'ils peuvent être réalisés depuis une voie moins fréquentée",
+    "definition_lexique": "accès = passage privé non ouvert à la circulation publique reliant le terrain à la voie de desserte (p.124)",
+    "page": 59
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "L'emprise au sol n'est pas chiffrée par le règlement écrit : elle doit être conforme au Schéma directeur des eaux pluviales applicable au terrain (annexe 7, non lue). Secteurs UC-2a, UC-3a, UC-3c, UC-4, UCa-2a, UCb-2a et UCc-3a : conformité aussi au règlement du SPR",
+    "espaces_proches_rivage": "Dans les espaces proches du rivage (trame hachurée du document graphique), emprise maximale E selon la surface S de l'unité foncière : S jusqu'à 400 m² : E = S x 0,25 ; 400 à 700 m² : E = 100 + (S - 400) x 0,15 ; 700 à 1000 m² : E = 145 + (S - 700) x 0,10 ; au-delà : E = 175 + (S - 1000) x 0,05",
+    "definition_lexique": "projection verticale du volume, débords et surplombs inclus, sauf modénature et débords de toiture sans encorbellement ni poteaux. Inclut balcons, loggias, coursives, murs et isolants, niveaux semi-enterrés, garages clos, auvents et abris sur poteaux. Exclut terrasses de plain-pied, sous-sols et dalles ne dépassant pas le sol (p.126)",
+    "pages": [
+      50,
+      126
+    ]
+  },
+  "hauteur": {
+    "max_m": 17,
+    "regle": "17 m au faîtage hors UCa, UCa-2a et UCb-3a",
+    "UCa_UCa-2a": "24 m au faîtage",
+    "UCb-2a": "15 m (secteur cité mais absent de la liste des secteurs)",
+    "UCb-3a": "aucune hauteur chiffrée par le PLU : renvoi au SPR",
+    "spr": "UC-2a, UC-3a, UC-3c, UC-4, UCa-2a et UCb-3a : conformité aussi au règlement du SPR",
+    "mesure": "perpendiculaire entre le point le plus bas au pourtour de la construction et le faîtage, avant affouillements ou exhaussements",
+    "espaces_proches_rivage": "Espaces proches du rivage (trame hachurée) : constructions nouvelles limitées au velum des constructions avoisinantes, apprécié dans un rayon de 100 m à l'intérieur des espaces proches du rivage",
+    "surelevation": "bâtiments anciens surélevables jusqu'à l'altitude moyenne à l'égout des immeubles mitoyens édifiés avant l'approbation du PLU dans le même secteur",
+    "extension": "extension d'un bâtiment plus haut que le seuil : plafonnée à la hauteur initiale",
+    "equipements_publics": "non limités, sous réserve de l'ensoleillement des voisins",
+    "pages": [
+      50,
+      51,
+      127
+    ]
+  },
+  "recul_voie": {
+    "regle": "Hors UCa et UCa-2a : nu de façade en recul de 5 m minimum de l'alignement si la plateforme de la voie dépasse 10 m, et de 10 m minimum de l'axe, sauf indication graphique",
+    "min_m": 5,
+    "UCa_UCa-2a": "à 0 ou 5 m de l'alignement",
+    "decompte": "balcons, saillies d'avant-toits, emmarchements, acrotères non compris",
+    "exceptions": "équipements publics techniques et locaux à ordures, sous réserve de justification d'intégration",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "limites_separatives": {
+    "regle": "D supérieure ou égale à H/2 (H = hauteur de la façade la plus proche), minimum 3 m. Pas d'implantation en limite prévue",
+    "min_m": 3,
+    "exceptions": "élément paysager protégé ou à créer, sauvegarde d'arbres, équipements publics techniques, locaux à ordures",
+    "page": 49
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au moins de façade à façade ; non applicable aux annexes, piscines, équipements techniques et locaux à ordures",
+    "page": 50
+  },
+  "aspect_general": {
+    "texte": "Refus ou prescriptions possibles (atteinte au caractère des lieux, aux sites, paysages, perspectives monumentales). Volume, aspect, couleurs et matériaux ne doivent pas porter atteinte aux constructions avoisinantes. Secteurs SPR : conformité au règlement du SPR",
+    "volumetrie": "volumes simples sur plan rectangulaire plus long que large",
+    "existant": {
+      "generalites": "réhabilitation respectant la nature du bâtiment et ses caractéristiques (volumétrie, composition, matériaux)",
+      "facades": "composition (travées, baies) respectée sur la façade principale",
+      "toitures": "restaurées selon formes et pentes d'origine ; matériaux et couleurs identiques à l'origine, ou tuile canal, romane ou assimilée de couleur traditionnelle, tons brouillés à dominante rouge ; bacs acier exclus"
+    },
+    "equipements_publics": "règles d'aspect non applicables",
+    "pages": [
+      52,
+      53,
+      54
+    ]
+  },
+  "toiture": {
+    "types": "toitures à deux pentes minimum pour les constructions principales neuves (habitation, commerces, bureaux, hébergement hôtelier)",
+    "pente_max_pct": 37,
+    "pente": "compatible avec le matériau, 37 % maximum",
+    "couverture": "tuiles canal terre cuite, tonalité des tuiles anciennes, pose brouillée",
+    "exceptions": "admises pour raisons techniques ou pour respecter la couverture d'origine (faculté du service instructeur)",
+    "toiture_terrasse": "non prévue pour les constructions principales neuves (deux pentes minimum) ; interdite pour les annexes",
+    "solaire": "panneaux solaires et citernes intégrés à la composition, impact visuel réduit",
+    "antennes": "disposées pour limiter l'impact depuis l'espace public",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "facades": {
+    "materiaux": "pierre naturelle, enduits blancs, bardages et colombages bois peints en rouge basque, vert ou gris",
+    "boiseries": "balcons, avant-toits, contrevents, portes et portails, boiseries : rouge basque, vert foncé, bleu foncé, marron, gris",
+    "page": 53
+  },
+  "ouvertures": {
+    "menuiseries": "de préférence en bois, carreaux de proportion verticale (petits-bois), peintes en blanc, gris ou couleur des boiseries",
+    "page": 53
+  },
+  "annexes": {
+    "aspect": "Annexes séparées : couverture tuiles (ou plaques support avec tuiles de couvert), couleur de l'habitation ou terre cuite à tons brouillés ; une pente admise si moins de 20 m² ; murs en matériaux identiques à la construction principale. Toitures terrasses non admises",
+    "limites": "aucune dérogation au retrait H/2 minimum 3 m pour les annexes",
+    "definition": "construction indépendante du bâtiment principal, sans continuité avec lui (p.124)",
+    "piscines": "dispensées de la distance entre constructions ; affouillements non interdits ; pas de règle d'implantation propre",
+    "pages": [
+      49,
+      50,
+      53
+    ]
+  },
+  "clotures": {
+    "mur_plein_max_m": 1.2,
+    "hauteur_max_limites_separatives_m": 2,
+    "types": "murs de 1,20 m au plus, pouvant être surmontés de grilles ornementales ou grillages. Clôture en limites séparatives : 2 m au plus. Murs traités comme les bâtiments, même aspect des deux côtés",
+    "hauteur_sur_voie": "le texte ne fixe pas de hauteur totale sur voie, seulement celle du mur (1,20 m)",
+    "reconstruction": "murs existants non conformes reconstructibles à l'identique pour raisons techniques ou esthétiques",
+    "inondation": "secteurs inondables : clôtures transparentes à l'écoulement, murs et murs bahuts interdits",
+    "cours_eau": "clôtures soumises à la bande inconstructible de 6 m (10 m Untxin et Nivelle)",
+    "page": 54
+  },
+  "performance_energetique": {
+    "ite": "isolation par l'extérieur sur bâti ancien en matériaux traditionnels sans remettre en cause composition, décor et modénature",
+    "pac_clim": "climatiseurs et pompes à chaleur non visibles depuis l'espace public, avec insertion paysagère ou intégration architecturale",
+    "page": 54
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Aucun pourcentage d'espace libre ou de pleine terre fixé par le règlement écrit : espaces libres et plantations dimensionnés selon le schéma directeur de gestion des eaux pluviales (non lu). Remodelages sans aggravation de l'écoulement. Règle appliquée à chaque lot en cas de division",
+    "stationnement": "aires à l'air libre de plus de 200 m² : 1 arbre de haute tige pour 4 places. Aires enherbées ou en dalles ajourées comptées pour 50 % de leur surface au titre du schéma pluvial",
+    "evp": "espaces verts protégés (document graphique) préservés et autant que possible en pleine terre ; constructions légères admises si moins de 15 m² d'emprise au sol",
+    "ebc": "espaces boisés classés : tout changement d'affectation compromettant le boisement interdit, défrichement refusé de plein droit",
+    "pages": [
+      55,
+      56,
+      126
+    ],
+    "depots": "dépôts masqués par un écran végétal épais, persistant et mélangé"
+  },
+  "stationnement": {
+    "logement": "au moins 2 places par logement (création par construction neuve ou dans le bâti existant), plus 1 place pour 4 logements",
+    "bureaux": "1 place pour 50 m² de surface de plancher",
+    "artisanat": "au moins 1 place pour 80 m² de surface de plancher",
+    "commerces": "jusqu'à 50 m² de surface de plancher : sans objet ; au-delà, surface de stationnement au moins égale à 50 % de la surface de plancher",
+    "equipements": "culturels, sociaux, sportifs : 1 place pour 40 m² ; enseignement : 2 places par classe ; santé : 1 place pour 2 lits",
+    "hotels": "1 place par chambre et pour 10 m² de salle de restaurant",
+    "logement_aide": "1 place par lot ou logement (logements locatifs aidés, intermédiaires, EHPA, résidences universitaires) en lotissement ou groupe d'habitations ; une demi-place dans un rayon de 500 m de la gare de Saint-Jean-de-Luz ; aucune place exigée pour la transformation de logements aidés dans la limite de 50 % de surface de plancher en plus",
+    "arrondi": "arrondi à l'entier supérieur, toute tranche commencée est due",
+    "realisation": "sur le terrain d'assiette ou dans son environnement immédiat, hors voies publiques. Une OAP peut prévoir d'autres normes",
+    "recharge": "parcs des bâtiments collectifs neufs (habitation, bureaux, commerces) : pré-équipement pour la recharge des véhicules électriques",
+    "velos": "habitat neuf d'au moins 2 logements avec parc couvert ou sécurisé : 0,75 m² par logement jusqu'au T2, 1,5 m² au-delà. Bureaux : 1,5 % de la surface de plancher. Services publics et activités de service : 15 % de l'effectif. Ensembles commerciaux : 10 %, 5 % ou 2 % de la capacité selon la taille du parc. En extérieur : clos, couverts, sur la même unité foncière",
+    "pages": [
+      56,
+      57,
+      58
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement au réseau public obligatoire",
+    "eaux_usees": "raccordement au réseau public obligatoire ; rejets non domestiques soumis à autorisation",
+    "eaux_pluviales": "interdit de rejeter eaux pluviales, vidanges de piscine et trop-pleins de récupérateurs dans le réseau d'eaux usées séparatif. Sans réseau pluvial suffisant : infiltration sur le terrain sauf impossibilité technique démontrée. Rétention dimensionnée pour une pluie de 88 mm/m² avec débit de fuite de 3 l/s/ha au plus, bassins enterrés visitables et hydrocurables, pour toute surface imperméabilisée supplémentaire de 40 m² (bâtiments, stationnement, voirie). Conformité au schéma directeur des eaux pluviales",
+    "electricite_telecom": "branchements enterrés ou dissimulés en façade pour les constructions à l'alignement",
+    "fibre": "nouvelles opérations d'aménagement : desserte par la fibre optique à prévoir",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "vigilance": [
+    "Secteurs UC-2a, UC-3a, UC-3c, UC-4, UCa-2a, UCa-3a, UCb-3a dans le SPR : règlement du SPR (non lu) à appliquer en plus",
+    "Règlement du SPR : servitude qui s'impose au PLU sur toute la commune (p.6) ; non lu. Pour les secteurs suffixés, emprise, hauteur et aspect y renvoient",
+    "Emprise au sol renvoyée au schéma directeur des eaux pluviales (annexe 7, non lue) : aucun coefficient dans le règlement écrit hors espaces proches du rivage",
+    "Porter à connaissance de l'État du 17/04/2019 sur l'érosion littorale et le recul du trait de côte à l'horizon 2043 applicable en toute zone, zones d'aléa au document graphique ; tableau p.5 non lisible (image)",
+    "PPRI (annexe 5) dans les secteurs inondables ; risques côtiers, retrait-gonflement des argiles (niveau important) et séisme modéré signalés par l'API terrain sur le centre",
+    "Commune littorale : espaces proches du rivage (trame pointillée bleue p.10, citée « trame hachurée » dans les articles 7 et 8, incohérence à vérifier au plan), bande littorale de 100 m hors agglomération, espaces boisés significatifs",
+    "Emplacements réservés 1 à 13 (cheminements doux, voies) et périmètre d'attente PAPAG du quartier de l'Encan (p.9)",
+    "Les exceptions « admises ou imposées » relèvent de la faculté du service instructeur, pas d'un droit",
+    "Abords de monuments historiques (AC1) présents, avis de l'architecte des Bâtiments de France à prévoir (doublé du SPR)",
+    "Secteurs UCb-2a et UCc-3a cités aux articles 7 et 8 (p.50) mais absents de la liste p.7 ; UCa-3a listé p.7 mais absent des articles : incohérences à vérifier au plan de zonage",
+    "UCb-3a : aucune hauteur PLU (exclu de la règle de 17 m), renvoi au SPR",
+    "Retrait H/2 minimum 3 m sur toutes les limites, annexes comprises : pas d'abri de jardin en limite",
+    "Le point de mesure du centre-ville (API terrain) tombe en UC, avec abords de monuments historiques (Fontaine monumentale, Croix Blanche)",
+    "Maison individuelle et extension d'habitation possibles (habitation non interdite), zone pensée pour le collectif"
+  ]
+}

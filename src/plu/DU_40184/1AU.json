@@ -1,0 +1,274 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Pages = pagination du PDF. Lu : sommaire (p.1-8), dispositions générales (p.7-17), zone 1AU (p.107-119), lexique (p.244-256). Non lu : règlement graphique (6 planches : limites des secteurs, marges de recul portées au plan, EBC, éléments L.151-19, alignements commerciaux, aléa feu de forêt), PPRL, OAP, cahier des éléments protégés L.151-19 (p.165-243). Schémas des pages 14-15 et 252 en image, non lus.",
+  "document": {
+    "nom": "PLU de Mimizan, règlement écrit (pièce 4.1), modification simplifiée n°2",
+    "partition": "DU_40184",
+    "gpu_doc_id": "cffc557c86dc5fa9729e08dea43cd7c8",
+    "idurba": "40184_PLU_20260219",
+    "fichier": "40184_reglement_20260219.pdf",
+    "approbation": "2026-02-19",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (publié le 13/04/2026, en vigueur). La page de garde indique une révision approuvée le 15 décembre 2018 et un visa du 12 mars 2024 ; la date de la modification simplifiée n°2 n'y est pas lisible",
+    "communes": [
+      "Mimizan"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Mimizan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone naturelle destinée à être ouverte à l'urbanisation, réseaux suffisants en périphérie ; urbanisation immédiate possible dans le respect des OAP et du règlement. 1AU proprement dite : vocation principale de logement",
+    "secteurs": {
+      "1AUp": "future ZAC du Parc d'Hiver : habitat, hébergement touristique, activités de tourisme et loisirs, commerce",
+      "1AUpa": "sous-secteur de 1AUp pour les constructions les plus importantes"
+    },
+    "sites_OAP": [
+      "Gombaud",
+      "Parc d'Hiver",
+      "Dune de Bourg-Sud",
+      "Bestave"
+    ],
+    "pages": [
+      107,
+      110
+    ]
+  },
+  "interdits": {
+    "texte": "Toutes destinations et usages non mentionnés au I-1-3 (hors 1AUpa : commerces, services, bureaux, hébergement touristique, industrie, entrepôts)",
+    "page": 108
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Habitation ; équipements d'intérêt collectif et services publics",
+      "page": 108
+    },
+    "1AUpa": {
+      "texte": "S'ajoutent : artisanat et commerce de détail, restauration, activités de services avec accueil de clientèle, bureau, hébergement hôtelier et touristique",
+      "page": 109
+    },
+    "icpe": {
+      "texte": "ICPE liées aux destinations autorisées, sans atteinte à la salubrité ni à la sécurité",
+      "page": 108
+    },
+    "tranches": {
+      "texte": "Urbanisation par tranches seulement si compatible avec un aménagement cohérent de toute la zone et conforme aux OAP",
+      "page": 108
+    },
+    "affouillements_exhaussements": {
+      "texte": "Liés aux constructions autorisées, avec justification des précautions (stabilité des terrains contigus, écoulement des eaux, site)",
+      "page": 108
+    },
+    "feu_de_foret": {
+      "texte": "En zone d'aléa fort ou d'interface (atlas départemental du risque incendie de forêt) : prescriptions spéciales possibles (R.111-2). Opérations d'ensemble : piste périphérique de 6 m reliée à la voie publique, accès au massif tous les 500 m, recul de 12 m des constructions par rapport à l'aléa fort. Hors opération : constructions nouvelles ou changements de destination ajoutant des enjeux à 12 m au moins de l'aléa fort ou de l'interface matérialisé au document graphique. Bâtiments industriels à 20 m au moins de tout peuplement résineux (30 m pour ICPE à risque d'incendie ou d'explosion)",
+      "pages": [
+        108,
+        109
+      ]
+    },
+    "mixite_sociale": {
+      "texte": "Logements locatifs conventionnés : Gombaud 20 % (au moins 7 logements) ; Parc d'Hiver 10 % (au moins 35) ; Dune de Bourg-Sud 30 % (au moins 12) ; Bestave 30 % (au moins 56)",
+      "pages": [
+        109,
+        110
+      ]
+    }
+  },
+  "regle_par_parcelle": {
+    "texte": "Par dérogation à R.151-21, les règles s'appliquent à chaque parcelle issue d'un lotissement ou d'une division (permis valant division), et non à l'ensemble du projet",
+    "page": 110
+  },
+  "acces": {
+    "regle": "Accès d'au moins 3,50 m de large sur une voie ouverte à la circulation, ou servitude de passage d'au moins 3,50 m. Portail en recul de 5 m depuis la limite du domaine public. Porches : hauteur libre d'au moins 3,50 m",
+    "bandes_acces": "3 lots ou logements au plus par bande d'accès ou servitude, bande de roulement de 3,50 m. Cul-de-sac de plus de 60 m : demi-tour sur la parcelle (1 lot) ou dispositif de retournement de l'article 13 des dispositions générales (3 lots)",
+    "voies_nouvelles": "3 à 7 lots : bande de roulement de 5 m ; à partir de 8 lots : 5 m plus 1,50 m de circulation douce ; impasse de plus de 60 m avec demi-tour",
+    "division": "En cas de division ou de création de logement supplémentaire, utilisation obligatoire de l'accès existant ou d'un accès mutualisé (dispositions générales)",
+    "defense_incendie": "Engins de secours à moins de 60 m des constructions ; voie de 3 m utilisables, hauteur libre 3,50 m, pente inférieure à 15 % ; cul-de-sac de plus de 60 m : largeur 5 m et demi-tour",
+    "pages": [
+      13,
+      14,
+      117,
+      118
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "40 % de la superficie de l'unité foncière",
+    "definition_lexique": "Addition de tous les éléments bâtis et des ouvrages soumis à autorisation (terrasses et émergences de plus de 0,60 m, piscines). Bassin, parois et margelles comptent",
+    "pages": [
+      111,
+      250,
+      255
+    ]
+  },
+  "hauteur": {
+    "max_m": 6,
+    "regle": "1AU proprement dite : 6 m à l'égout ; 7 m à l'acrotère ; faîtage jusqu'à 2,50 m au-dessus de l'égout. 1AUpa : 11,50 m au faîtage, 9,00 m à l'égout, 10,00 m à l'acrotère",
+    "egout_m": 6,
+    "acrotere_m": 7,
+    "faitage_depassement_m": 2.5,
+    "1AUpa": {
+      "faitage_m": 11.5,
+      "egout_m": 9,
+      "acrotere_m": 10
+    },
+    "annexes_non_accolees": "3,50 m au faîtage, 3,00 m à l'égout, 3,50 m à l'acrotère",
+    "principales_en_limite": "sur la limite : 3,50 m au faîtage, 3,00 m à l'égout, 3,50 m à l'acrotère",
+    "mesure": "Lexique : depuis le sol naturel ; hauteur maximale au point le plus élevé (acrotère pour les toits terrasses), hors souches de cheminées et ouvrages techniques ; égout et acrotère mesurés au nu de la façade ; terrain en pente : mesure en tout point par rapport au terrain naturel, au milieu de la façade si elle fait moins de 30 m",
+    "a_verifier": "Le secteur 1AUp hors 1AUpa n'est cité ni en A (« 1AU proprement dite ») ni en B (1AUpa)",
+    "pages": [
+      111,
+      250,
+      253
+    ]
+  },
+  "recul_voie": {
+    "regle": "En retrait de 5 m au moins de l'alignement, sauf marge de recul portée au plan. En 1AUp : à l'alignement ou en retrait",
+    "min_m": 5,
+    "exceptions": "« peuvent être requises » : équipements publics sans distance",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "page": 110
+  },
+  "limites_separatives": {
+    "regle": "Distance au moins égale à la moitié de la hauteur, 3 m minimum (L = H/2). En limite possible si respect de l'article II-1-5 « 3e alinéa » (constructions principales sur limite : 3,50 m au faîtage, 3,00 m à l'égout, 3,50 m à l'acrotère)",
+    "min_m": 3,
+    "piscines": "1 m au moins des limites latérales, 3 m des limites de fond (depuis la margelle)",
+    "nature_exception": "Exceptions « peuvent être requises » : faculté du service instructeur",
+    "pages": [
+      110,
+      111,
+      255
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Sans objet",
+    "page": 111
+  },
+  "aspect_general": {
+    "texte": "Constructions, restaurations, agrandissements conçus pour s'insérer dans la structure existante et s'harmoniser avec l'environnement. Simplicité des formes et unité des matériaux. Extensions respectant la conception et la volumétrie d'origine (faîtage, pentes, alignement, matériaux)",
+    "terrain": "Constructions adaptées au terrain naturel ; tolérance de plus ou moins 0,60 m",
+    "facade_aveugle": "Pas de façade aveugle côté espace public",
+    "pages": [
+      111,
+      112
+    ]
+  },
+  "toiture": {
+    "types": "toitures terrasses autorisées ; toitures à pans : deux pans au minimum",
+    "pente_pct": "35 % à 45 %",
+    "tuiles": "tuiles à emboîtement d'aspect tuile canal, couleur uniforme rouge, rouge vieilli ou terre cuite, panachage interdit",
+    "volume": "chiens assis et petits volumes habitables en toiture interdits",
+    "chassis": "à justifier par une conception d'ensemble",
+    "debords": "0,50 m au plus",
+    "solaire": "capteurs en toiture terrasse en retrait de 2 fois leur hauteur",
+    "page": 112
+  },
+  "facades": {
+    "enduits": "Finition talochée, lissée fin ou grattée ; enduits rustiques interdits. Bâti ancien : chaux naturelle. Couleur blanche, teinte claire, ocre jaune, ocre ou beige",
+    "bardage": "Bardage bois de teinte naturelle ou claire autorisé",
+    "menuiseries": "Couleur des menuiseries et boiseries respectant l'environnement proche",
+    "energie": "Niveau « bâtiment basse consommation » (BBC) recherché pour les constructions nouvelles",
+    "pages": [
+      112,
+      113
+    ]
+  },
+  "ouvertures": {
+    "regle": "Châssis de toit à justifier ; pas de façade aveugle côté espace public",
+    "page": 112
+  },
+  "annexes": {
+    "definition": "Construction secondaire, de dimensions réduites, accolée ou non (lexique national)",
+    "hauteur": "annexes non accolées : 3,50 m au faîtage, 3,00 m à l'égout, 3,50 m à l'acrotère",
+    "recul_voie": "pas d'exception propre : 5 m",
+    "surface_max_m2": null,
+    "pages": [
+      111,
+      247
+    ]
+  },
+  "piscines": {
+    "recul_voie_m": null,
+    "recul_voie": "pas de règle propre : recul de 5 m des constructions par défaut (piscines = constructions au lexique)",
+    "limites_laterales_m": 1,
+    "limites_fond_m": 3,
+    "pages": [
+      111,
+      255
+    ]
+  },
+  "clotures": {
+    "sur_voie": "1,50 m au plus, partie pleine (mur, lisses) 0,90 m au plus ; piliers jusqu'à +0,20 m",
+    "limites_separatives": "1,80 m au plus, partie pleine 0,90 m au plus",
+    "hauteur_max_m": 1.8,
+    "mur_plein_max_m": 0.9,
+    "complement": "lisses bois horizontales ou verticales non jointives, grillage, ferronnerie, haie végétale ou brande (brande interdite en limite de zone N)",
+    "coffrets": "coffrets EDF, gaz, télécom et boîte aux lettres encastrés dans les murs bahuts ou piliers, sauf impossibilité technique",
+    "procedure": "Clôtures soumises à déclaration préalable (p.10)",
+    "pages": [
+      10,
+      112
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "20 % au moins en 1AU proprement dite et en 1AUpa ; 1AUp hors 1AUpa non cité",
+    "texte": "Plantations existantes préservées ; arbres de haute tige maintenus ou remplacés par des essences locales de valeur équivalente. Au moins 1 arbre ou arbuste par tranche de 50 m² de terrain libre (feuillus et conifères mélangés)",
+    "stationnement": "aires de plus de 4 places : 1 arbre de moyenne tige pour 100 m²",
+    "operations": "plus de 10 lots ou logements : 20 % d'espaces verts communs",
+    "pleine_terre_definition": "pleine terre : 3 m de profondeur sans autre chose que des réseaux, plantable, stationnement et accès exclus (p.17)",
+    "pages": [
+      17,
+      113,
+      114
+    ]
+  },
+  "stationnement": {
+    "logement": "jusqu'à 60 m² de surface de plancher : 1,3 place par logement ; plus de 60 m² : 1,5 place ; logement locatif aidé : 1 place",
+    "visiteurs": "habitat collectif et secteur 1AUp : places visiteurs jusqu'à 10 % du nombre de places requis ; en 1AUp, le long des voies internes ou regroupées en matériaux perméables",
+    "commerce_restauration": "moins de 50 m² : 1 place ; 50 à 100 m² : 2 places ; plus de 100 m² : 1 place pour 25 m²",
+    "hotel": "1 place par chambre ou logement",
+    "services_bureau": "1 place par tranche complète de 25 m²",
+    "equipements": "1 place pour 50 m²",
+    "velos": "habitat collectif à partir de 2 logements : 1,5 m² par logement, 3 m² minimum, local couvert, éclairé, fermé, 50 % au moins en rez-de-chaussée",
+    "dimensions": "place de 5 m x 2,50 m, dégagement 5 ou 6 m ; environ 25 m² par place",
+    "declencheurs": "construction neuve, travaux créant plus de 70 m² de surface de plancher, changement de destination, division de logements, reconstruction après démolition (sauf sinistre)",
+    "impossibilite": "places sur un terrain à moins de 300 m, ou acquisition ou concession dans un parc à moins de 200 m",
+    "pages": [
+      114,
+      115,
+      116,
+      117
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement au réseau collectif obligatoire",
+    "eaux_pluviales": "récupération et évacuation sur le terrain par tout système approprié",
+    "electricite_telecom": "lignes nouvelles sur façades ou enterrées",
+    "numerique": "fourreaux et chambres pour la fibre jusqu'au domaine public",
+    "telediffusion": "gaines souterraines dans les lotissements et groupes d'habitations",
+    "dechets": "emplacement pour conteneurs dans les lotissements, groupes d'habitations et habitat collectif ; en 1AUp, 2 emplacements de conteneurs semi-enterrés pour l'ensemble",
+    "pages": [
+      118,
+      119
+    ],
+    "renforcement": "toute construction nouvelle conditionnée au renforcement des réseaux (eau, électricité, assainissement) à la charge de l'aménageur"
+  },
+  "vigilance": [
+    "Zone à urbaniser : projets à rendre compatibles avec les OAP (sites de Gombaud, Parc d'Hiver, Dune de Bourg-Sud, Bestave), non lues ici ; urbanisation par tranches sous condition (p.108)",
+    "Renforcement des réseaux à la charge de l'aménageur (p.118)",
+    "Une maison est possible (habitation autorisée), dans une opération compatible avec les OAP : 40 % d'emprise, 6 m à l'égout, 20 % de pleine terre",
+    "Secteur 1AUp (ZAC du Parc d'Hiver) hors 1AUpa : ni hauteur ni pleine terre explicitement fixées, et commerce ou hébergement touristique autorisés seulement en 1AUpa malgré le caractère de la zone (p.107, 109, 111, 114)",
+    "Le texte vise l'article R.111-3 pour le risque feu de forêt, au lieu de R.111-2 dans les autres zones (p.108)",
+    "Logements locatifs conventionnés imposés par site (p.110)",
+    "Risque feu de forêt : recul de 12 m de l'aléa fort ou de l'interface reporté au document graphique pour toute construction nouvelle ajoutant des enjeux (chapitre I-1-3)",
+    "Exceptions d'implantation « peuvent être requises » : faculté du service instructeur, pas un droit",
+    "Zone tampon UNESCO du clocher-porche, zonage archéologique (arrêté du 24 avril 2014), classement sonore des voies (arrêté du 24 mai 2005) : annexes du PLU, à vérifier selon la parcelle (p.11-12)",
+    "Commune littorale (loi Littoral) et PPRL approuvé le 01/12/2017 : vérifier la carte du PPRL (p.12)",
+    "Droit de préemption urbain sur toutes les zones U et AU (p.12)"
+  ]
+}

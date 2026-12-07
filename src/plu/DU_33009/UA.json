@@ -1,0 +1,177 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du PDF (la numérotation imprimée en pied de page vaut page PDF moins 2). Lu : sommaire (p.2), dispositions générales (p.3-11), chapitre de la zone, annexe Définitions et recommandations (p.121-128). Non lu : règlement graphique (EBC, espaces verts à protéger, éléments bâtis remarquables, emplacements réservés, marge de recul littorale), annexes du PLU (chartes architecturales, schéma directeur de coloration, annexe 6 submersion, servitudes), OAP. Zone UA lue en entier (p.12-18). Hauteur, emprise et reculs fixés par le texte.",
+  "document": {
+    "nom": "PLU d'Arcachon, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_33009",
+    "gpu_doc_id": "ad9d99774d0eb5f771591761a610560a",
+    "idurba": "33009_PLU_20250917",
+    "fichier": "33009_reglement_20250917.pdf",
+    "approbation": "2025-09-17",
+    "approbation_a_verifier": "page de garde : PLU révisé approuvé le 26 janvier 2017, modification simplifiée n°1 approuvée par délibération du 17 septembre 2025 (publiée sur le Géoportail de l'urbanisme le 22/12/2025, statut en vigueur)",
+    "communes": [
+      "Arcachon"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Arcachon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques de caractère industriel liées à l'exploitation de l'eau minérale des Abatilles",
+    "page": 12
+  },
+  "interdits": {
+    "texte": "Habitat nouveau autre que logements de fonction et de gardiennage nécessaires à la Source des Abatilles ; installations classées sans lien avec l'exploitation de l'eau minérale ; affouillements et exhaussements non liés à une occupation autorisée ; camping, caravaning, parcs résidentiels de loisirs ; stationnement de caravanes et camping-cars ; installations précaires ou mobiles, anciens véhicules ; dépôts de ferrailles, déchets, matériaux de démolition",
+    "page": 12
+  },
+  "autorises_sous_conditions": {
+    "constructions": {
+      "texte": "Constructions de toute destination sauf celles interdites à l'article UA 1",
+      "page": 13
+    },
+    "logements_fonction": {
+      "texte": "Logements de fonction et de gardiennage nécessaires au fonctionnement de la Source des Abatilles ou liés à son exploitation",
+      "page": 13
+    },
+    "rappels": {
+      "texte": "Permis de démolir obligatoire sur toute la commune ; clôtures et ravalements soumis à déclaration préalable ; coupes et abattages en EBC soumis à déclaration préalable ; division en espace vert à protéger soumise à déclaration préalable",
+      "pages": [
+        12,
+        13
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage sur fonds voisin. Passage sur fonds voisin ou servitude : 3 m de large au minimum. Nouveaux accès interdits sur les RD 218, 650, 217E1 et 218E1 hors agglomération ; avis du Centre Routier Départemental pour tout accès sur RD",
+    "voirie": "voie destinée au domaine public : chaussée 6 m, plate-forme 7 m ; voie privée commune : 5 m plate-forme incluse ; impasse : demi-tour de 8 m de rayon ; réduction possible d'1 m pour éviter l'abattage d'arbres (sauf demi-tour)",
+    "portails": "un seul portail et une seule entrée charretière par unité foncière, un second possible pour raisons techniques ou de sécurité, terrain d'angle ou traversant (annexe, p.127)",
+    "pages": [
+      13,
+      14,
+      127
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "40 % de la superficie de l'unité foncière",
+    "definition_lexique": "projection verticale tous débords inclus, mais hors modénature, balcons, oriels et galeries jusqu'à 0,80 m, avant-toits jusqu'à 1 m, pergolas, constructions totalement enterrées, piscines dont l'emmarchement fait moins de 0,60 m, terrasses de 0,60 m au plus",
+    "pages": [
+      15,
+      124
+    ]
+  },
+  "hauteur": {
+    "max_m": 8.5,
+    "egout_max_m": 6,
+    "regle": "8,50 m au faîtage et 6 m à l'égout du toit",
+    "derogation_toiture": "transformation d'une toiture-terrasse existante en toiture à pentes sans surface habitable créée : jusqu'à 11 m au faîtage et 8,50 m à l'égout",
+    "mesure": "à partir de tout point du sol naturel avant terrassement et exhaussement ; en zone exposée à la submersion marine, la cote de plancher imposée remplace le sol naturel (sauf annexes et stationnement). Hors calcul : antennes, cheminées, garde-corps, locaux techniques. Toiture-terrasse : seule la hauteur au faîtage s'applique",
+    "pages": [
+      16,
+      124,
+      125
+    ]
+  },
+  "recul_voie": {
+    "regle": "6 m au moins des voies publiques. Implantation libre par rapport aux emprises publiques",
+    "min_m": 6,
+    "saillies_non_comptees": "modénature, balcons et oriels jusqu'à 0,80 m, avant-toits et auvents jusqu'à 1 m, pergolas, constructions enterrées ou semi-enterrées de 0,60 m au plus (annexe, p.124)",
+    "pages": [
+      15,
+      124
+    ]
+  },
+  "limites_separatives": {
+    "regle": "retrait au moins égal à la demi-hauteur, minimum 4 m (L = H/2, min. 4 m)",
+    "min_m": 4,
+    "page": 15
+  },
+  "entre_constructions": {
+    "min_m": 2,
+    "texte": "2 m au minimum entre constructions sur une même propriété",
+    "page": 15
+  },
+  "aspect_general": {
+    "texte": "Recommandation de consulter les chartes architecturales et paysagères annexées au PLU et de soumettre un avant-projet à l'Architecte Conseil de la Ville. Extensions, surélévations, annexes et garages d'aspect semblable à la construction principale et dans ses proportions. Constructions d'aspect précaire interdites",
+    "page": 16
+  },
+  "toiture": {
+    "types": "toitures à pentes recommandées ; parties en toit-terrasse : végétalisées",
+    "pente_deg": null,
+    "pente": "aucune pente chiffrée",
+    "interdits": "équipements techniques apparents en toiture (à intégrer dans des locaux clos et couverts) ; couvertures en fibrociment ou tôle ondulée ; matériaux réfléchissants ou brillants",
+    "page": 16
+  },
+  "facades": {
+    "interdits": "matériaux à enduire laissés nus, matériaux réfléchissants ou brillants, murs aveugles ou pignons sans traitement architectural, antennes et paraboles en saillie sur le domaine public ou sur les façades principale et latérales",
+    "couleurs": "se référer à la charte architecturale et au schéma directeur de coloration ; couleurs vives prohibées pour la mise en lumière",
+    "saillies": "oriels et avant-toits recommandés",
+    "pages": [
+      16,
+      17
+    ]
+  },
+  "ouvertures": {
+    "regle": null,
+    "texte": "Aucune règle propre aux ouvertures",
+    "page": 16
+  },
+  "annexes": {
+    "definition": "bâtiment ne touchant pas la construction principale, sans pièce d'habitation (abri de jardin, local vélos ou bateaux, pool-house, terrasse couverte non close...)",
+    "regle": "aspect semblable à la construction principale",
+    "piscines": "pas de règle propre ; hors emprise au sol si l'emmarchement fait moins de 0,60 m",
+    "pages": [
+      16,
+      124,
+      126
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "types": "Clôtures ajourées seulement (référence au Schéma de Mise en Valeur de la Mer) : haies vives ; soubassement maçonné de 0,80 m au plus (piliers exclus) ; éléments bois, métal, grillage ajourés à 50 % au moins ; béton ajouré à 50 % au moins et 1,20 m au plus. Éléments combinables",
+    "portails": "au-delà de 1,50 m de haut, élément ajouré sur 50 % au moins de la surface",
+    "a_verifier": "pas de hauteur totale maximale de clôture écrite ; clôture soumise à déclaration préalable",
+    "page": 17
+  },
+  "espaces_libres": {
+    "espaces_verts_min_pct": 30,
+    "pleine_terre_min_pct": null,
+    "texte": "30 % de l'unité foncière en espaces verts plantés d'arbres de haute tige ; accès et stationnements imperméabilisés exclus",
+    "ebc_evp": "dans les espaces verts à protéger : seuls les arbres dans l'emprise du projet peuvent être abattus, chacun compensé par un arbre de haute tige de 2 m minimum",
+    "debroussaillement": "obligatoire à moins de 200 m de bois, forêts et landes, sur 50 m autour des constructions et 10 m de part et d'autre des accès privés ; en zone urbaine, toute la parcelle",
+    "page": 18
+  },
+  "stationnement": {
+    "logement": "1 place par logement et 1 aire ou local vélos de 2 vélos par logement",
+    "bureaux": "1 à 100 m² : 1 place et 5 vélos ; 100 à 150 m² : 2 places et 7 vélos ; au-delà : 1 place et 2 vélos par tranche de 50 m²",
+    "dimensions": "place perpendiculaire 5 m x 2,30 m, dégagement 5 m (annexe p.127)",
+    "impossibilite": "concession ou acquisition dans un parc à moins de 300 m",
+    "pages": [
+      17,
+      18,
+      127
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire au réseau public, avec dispositif anti-retour",
+    "eaux_usees": "raccordement obligatoire là où le réseau existe ; sinon assainissement autonome si la parcelle le permet ; rejet non domestique soumis à autorisation du SIBA",
+    "eaux_pluviales": "infiltration obligatoire sur la parcelle ; ouvrages dimensionnés pour stocker 50 litres par m² imperméabilisé ; note explicative obligatoire ; surverse ou débit de fuite de 3 l/s/ha seulement avec accord des Services Techniques ; descentes d'eaux pluviales interdites à travers le domaine public",
+    "electricite_telecom": "en souterrain pour les voies nouvelles",
+    "ordures": "local à conteneurs pour l'habitat collectif, les activités et les opérations groupées",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "vigilance": [
+    "Zone dédiée à l'eau minérale des Abatilles : une maison ou une extension d'habitation n'y est pas possible, sauf logement de fonction ou de gardiennage lié à la Source (p.12-13)",
+    "Espaces boisés classés et espaces verts à protéger : voir le règlement graphique (p.18)",
+    "Débroussaillement obligatoire (risque feu de forêt) (p.18)",
+    "Submersion marine : cote de plancher imposée selon l'annexe n°6 du PLU, qui devient la référence de hauteur (p.125)",
+    "Permis de démolir, déclaration préalable pour clôture et ravalement sur toute la commune (p.12-13)",
+    "Commune littorale (loi Littoral citée p.6)"
+  ]
+}

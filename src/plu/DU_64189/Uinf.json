@@ -1,0 +1,170 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. Lu : sommaire et dispositions générales (p.1-10), zones U et AU (p.11-96), glossaire (p.124-129). Non lu : zones A et N (p.97-123, hors mission), règlement graphique, règlement du SPR (annexe 4), PPRI (annexe 5), porter à connaissance érosion littorale (annexe 6), schéma directeur des eaux pluviales (annexe 7), OAP. Le tableau du porter à connaissance érosion littorale p.5 est une image non lue. Zone Uinf lue p.61-67. Zone réservée aux infrastructures : pas de construction privée d'habitation.",
+  "document": {
+    "nom": "PLU de Ciboure, règlement écrit (pièce 3)",
+    "partition": "DU_64189",
+    "gpu_doc_id": "9c8cd27a9469bafe79aacee0dfe37d49",
+    "idurba": "64189_PLU_20231128",
+    "fichier": "64189_reglement_20231128.pdf",
+    "approbation": "2022-12-10",
+    "approbation_a_verifier": "la page de garde vise la délibération du Conseil communautaire de la Communauté d'Agglomération Pays Basque du 10 décembre 2022 approuvant le PLU. Le document en vigueur sur le Géoportail de l'urbanisme porte la date du 28/11/2023 (idurba 64189_PLU_20231128, publié le 07/07/2024) : sans doute une procédure d'évolution (le glossaire cite une « modification simplifiée n°3 », p.129), date et nature à confirmer",
+    "communes": [
+      "Ciboure"
+    ]
+  },
+  "zone": "Uinf",
+  "commune": "Ciboure",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-07",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités spécialisées réservées aux services publics ferroviaires et autoroutiers. Secteurs Uinf-2a, Uinf-3c, Uinf-3d, Uinf-4 (infrastructures autoroutières dans les secteurs correspondants du SPR)",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas mentionné à l'article Uinf 2",
+    "page": 61
+  },
+  "autorises_sous_conditions": {
+    "service_public": {
+      "texte": "Constructions, installations, dépôts nécessaires au service public ferroviaire et autoroutier réalisés par l'exploitant, ou par les clients du chemin de fer et sous-concessionnaires autoroutiers sur les emplacements mis à disposition",
+      "page": 61
+    },
+    "affouillements": {
+      "texte": "Affouillements et exhaussements de plus de 100 m² et plus de 2 m s'ils sont liés aux constructions admises, sans compromettre la stabilité des terrains voisins ni le régime hydraulique",
+      "page": 61
+    },
+    "icpe": {
+      "texte": "ICPE liées aux destinations admises, sans atteinte à la salubrité ni gêne excessive",
+      "page": 61
+    },
+    "environnement": {
+      "texte": "Aménagements nécessaires à la protection de l'environnement (exhaussements, bassins, dispositifs anti-bruit)",
+      "page": 61
+    },
+    "equipements": {
+      "texte": "Équipements publics techniques et ouvrages de traversée sécurisée de l'infrastructure",
+      "page": 61
+    },
+    "spr": {
+      "texte": "Secteurs Uinf-2a, Uinf-3c, Uinf-3d, Uinf-4 : conformité au règlement du SPR",
+      "page": 61
+    },
+    "papag": {
+      "texte": "Dans le périmètre d'attente de projet d'aménagement global (quartier de l'Encan, 5 ans à compter de l'approbation) : constructions limitées à 20 m² de surface de plancher ou d'emprise au sol",
+      "page": 62
+    },
+    "risques": {
+      "texte": "Conformité au Plan de prévention des risques naturels",
+      "page": 62
+    }
+  },
+  "mixite": {
+    "texte": "sans objet",
+    "page": 62
+  },
+  "acces": {
+    "regle": "Refus possible si la desserte ne répond pas à l'importance ou à la destination du projet (lutte incendie, collecte des déchets) ou si les accès présentent un risque pour la sécurité. Nombre d'accès limitable ; accès imposable sur la voie la moins gênante",
+    "page": 66
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "L'emprise au sol n'est pas chiffrée par le règlement écrit : elle doit être conforme au Schéma directeur des eaux pluviales applicable au terrain (annexe 7, non lue). Secteurs SPR : conformité au règlement du SPR",
+    "page": 63
+  },
+  "hauteur": {
+    "max_m": 14,
+    "regle": "14 m au faîtage",
+    "mesure": "entre le sol naturel et le faîtage, avant affouillements ou exhaussements",
+    "exceptions": "hauteurs autres « peuvent être requises » : reconstruction ou extension d'existants plus hauts (sans dépasser l'initial), éléments techniques indispensables, équipements publics techniques (aucune hauteur, sous réserve d'intégration)",
+    "spr": "secteurs SPR : conformité au règlement du SPR",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "recul_voie": {
+    "regle": "À l'alignement ou en retrait, sans distance minimale",
+    "min_m": null,
+    "page": 63
+  },
+  "limites_separatives": {
+    "regle": "En limite ou en retrait, sans distance minimale",
+    "min_m": null,
+    "page": 63
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "non réglementé",
+    "page": 63
+  },
+  "aspect_general": {
+    "texte": "Constructions conçues pour s'insérer dans la structure existante et s'harmoniser avec l'environnement. Secteurs SPR : conformité au règlement du SPR",
+    "page": 64
+  },
+  "toiture": {
+    "texte": null,
+    "note": "aucune règle de toiture propre à la zone",
+    "page": 64
+  },
+  "facades": {
+    "texte": null,
+    "note": "aucune règle de façade propre à la zone",
+    "page": 64
+  },
+  "ouvertures": {
+    "texte": null,
+    "note": "non réglementé",
+    "page": 64
+  },
+  "annexes": {
+    "texte": null,
+    "note": "pas de règle propre aux annexes ni aux piscines",
+    "page": 64
+  },
+  "clotures": {
+    "hauteur_max_m": null,
+    "texte": "près des accès et carrefours, clôtures sans gêne pour la visibilité ; pas de hauteur fixée",
+    "page": 64
+  },
+  "performance_energetique": {
+    "ite": "isolation par l'extérieur sur bâti ancien en matériaux traditionnels sans remettre en cause composition, décor et modénature",
+    "pac_clim": "climatiseurs et pompes à chaleur non visibles depuis l'espace public, avec insertion paysagère ou intégration architecturale",
+    "page": 64
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Préservation des plantations existantes privilégiée ; espaces libres aménagés ou plantés d'essences locales en proportion de l'opération",
+    "stationnement": "aires de plus de 4 places : 1 arbre de moyenne tige pour 100 m²",
+    "depots": "masqués par un écran végétal épais et persistant",
+    "spr": "secteurs SPR : conformité au SPR",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "stationnement": {
+    "texte": "Places correspondant aux besoins, hors voies ouvertes à la circulation ; pas de norme chiffrée",
+    "page": 65
+  },
+  "reseaux": {
+    "eau_potable": "raccordement au réseau public obligatoire",
+    "eaux_usees": "raccordement au réseau public obligatoire ; rejets non domestiques soumis à autorisation",
+    "eaux_pluviales": "interdit de rejeter eaux pluviales, vidanges de piscine et trop-pleins de récupérateurs dans le réseau d'eaux usées séparatif. Sans réseau pluvial suffisant : infiltration sur le terrain sauf impossibilité technique démontrée. Rétention dimensionnée pour une pluie de 88 mm/m² avec débit de fuite de 3 l/s/ha au plus, bassins enterrés visitables et hydrocurables, pour toute surface imperméabilisée supplémentaire de 40 m² (bâtiments, stationnement, voirie). Conformité au schéma directeur des eaux pluviales",
+    "electricite_telecom": "branchements enterrés ou dissimulés en façade pour les constructions à l'alignement",
+    "fibre": "nouvelles opérations d'aménagement : desserte par la fibre optique à prévoir",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "vigilance": [
+    "Zone réservée aux services publics ferroviaires et autoroutiers : aucune maison ni extension d'habitation privée possible",
+    "Secteurs Uinf-2a, Uinf-3c, Uinf-3d, Uinf-4 dans le SPR (règlement non lu)",
+    "Le libellé de zone Uinf ne vise que l'autoroute pour ses secteurs, alors que l'article 2 couvre aussi le ferroviaire",
+    "Emprise au sol renvoyée au schéma directeur des eaux pluviales (annexe 7, non lue) : aucun coefficient dans le règlement écrit hors espaces proches du rivage",
+    "Porter à connaissance de l'État du 17/04/2019 sur l'érosion littorale et le recul du trait de côte à l'horizon 2043 applicable en toute zone, zones d'aléa au document graphique ; tableau p.5 non lisible (image)"
+  ]
+}
