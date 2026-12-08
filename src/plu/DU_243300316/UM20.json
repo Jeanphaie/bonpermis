@@ -337,5 +337,68 @@
     "Tableaux de stationnement de ce chapitre en image : valeurs reprises de la zone UM 1",
     "Maison et extension d'habitation possibles ; terrain large nécessaire (6 m de chaque côté en cas général, 8 m en fond)",
     "Emprise du neuf (25 %) plus stricte que celle de l'existant (30 %) et pleine terre 50 % contre 35 % : cohérence à vérifier"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": 4.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "adaptée à la séquence ; à défaut 5 m minimum",
+    "limites_retrait_min_m": 6,
+    "limites": "L1 6 m min ; L2 8 m min ; cas d'opérations groupées et de second rang",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente ni type de toiture imposé",
+    "stationnement_logement": "selon l'indice porté au plan : secteur 1 : 0,2 place/logt ; 2 : 1 place/logt ; 3, 4, 5 : 1 place pour 65, 55 ou 50 m² de SP, entre 1 et 2 places/logt",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "hauteur_niveaux",
+      "emprise_max_pct",
+      "pleine_terre_min_pct",
+      "recul_voie_min_m",
+      "stationnement_logement"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        834,
+        835
+      ],
+      "hauteur_max_m": [
+        834,
+        835
+      ],
+      "pleine_terre_min_pct": [
+        834,
+        835
+      ],
+      "limites_retrait_min_m": [
+        834,
+        835
+      ],
+      "annexe_hauteur_max_m": [
+        835
+      ],
+      "cloture_voie_max_m": [
+        841
+      ],
+      "cloture_limite_max_m": [
+        842
+      ],
+      "mur_plein_max_m": [
+        841
+      ]
+    },
+    "secteurs": {}
+  }
 }

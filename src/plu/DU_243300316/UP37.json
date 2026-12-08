@@ -1,0 +1,325 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). IMPORTANT : zone UP (règles propres à un site de projet ou d'intérêt patrimonial) : zone patrimoniale à plusieurs sites (Le Bouscat, Talence), règles par bandes A (18 m) et B comme les zones UM d'échoppes ; règles spécifiques aux opérations de plus de 800 m² de surface de plancher. Toute règle portée au plan de zonage au 1/5000e et à sa légende se substitue à la règle écrite (p.3977). Chapitre UP37 lu pages 3953 à 3999 (pages 3953 et 3954, couverture en image, non lues) ; articles propres à la zone (1.2, 1.3, normes de stationnement, 2.2, 2.3, 2.4) lus dans le texte de la zone, le reste (définitions, stationnement, accès, réseaux) comparé par programme au chapitre UP 23 (pages 3473 à 3504, chapitres 1 et 2 lus, chapitre 3 survolé) et présumé identique. Non lus : plan de zonage et schémas graphiques de la zone (images), document « dispositions relatives à l'environnement et aux continuités écologiques, aux paysages et au patrimoine », OAP, annexes (PEB, PPRI, périmètres divers). Le chapitre ne comporte pas de « caractère de la zone » : la vocation vient du libellé long du Géoportail et des destinations admises. Commune repérée par le centroïde de la zone sur le Géoportail, pas par le règlement.",
+  "document": {
+    "nom": "PLU 3.1 de Bordeaux Métropole (PLUi), règlement, pièces écrites par zones (pied de page : 11e modification du PLU)",
+    "partition": "DU_243300316",
+    "gpu_doc_id": "0b6c6621184959caf3fa5b684f929657",
+    "idurba": "243300316_PLUI_20260505",
+    "fichier": "243300316_reglement_20260505.pdf",
+    "approbation": "2026-05-05",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (243300316_PLUi_20260505, publié le 12/05/2026, statut en vigueur). Le pied de page indique « 11e modification du PLU » ; la date de délibération n'a pas été lue",
+    "communes": [
+      "Ambarès-et-Lagrave",
+      "Ambès",
+      "Artigues-près-Bordeaux",
+      "Bassens",
+      "Bègles",
+      "Blanquefort",
+      "Bordeaux",
+      "Bouliac",
+      "Le Bouscat",
+      "Bruges",
+      "Carbon-Blanc",
+      "Cenon",
+      "Eysines",
+      "Floirac",
+      "Gradignan",
+      "Le Haillan",
+      "Lormont",
+      "Martignas-sur-Jalle",
+      "Mérignac",
+      "Parempuyre",
+      "Pessac",
+      "Saint-Aubin-de-Médoc",
+      "Saint-Louis-de-Montferrand",
+      "Saint-Médard-en-Jalles",
+      "Saint-Vincent-de-Paul",
+      "Le Taillan-Médoc",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "communes_note": "liste des 28 communes de Bordeaux Métropole donnée de connaissance générale, non relue dans le règlement écrit (le règlement cite seulement certaines communes, par exemple Saint-Vincent-de-Paul, Ambarès-et-Lagrave, Bassens)",
+    "structure": "PDF unique de plus de 6 000 pages : un chapitre complet (environ 40 pages) par zone, zones UM 1 à UM 22 et plus, US, UPZ, UP 1 à UP 88, AU 1 à AU 10 et plus, A, N. Pagination citée = numéro de page du PDF"
+  },
+  "zone": "UP37",
+  "commune": "Le Bouscat et Talence (plusieurs sites) (règlement commun aux 28 communes de Bordeaux Métropole)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-08",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'intérêt patrimonial bâti et/ou paysager (plusieurs sites, notamment au Bouscat et à Talence) : « quartiers, îlots, immeubles et secteurs à protéger, à mettre en valeur ou à requalifier » ; tissu d'échoppes et maisons de ville",
+    "libelle_long_geoportail": "Zones d'intérêt patrimonial bâti et/ou paysager",
+    "source": "libellé long du Géoportail, destinations admises et règles du chapitre ; pas de chapeau de zone dans le règlement"
+  },
+  "interdits": {
+    "texte": "artisanat, entrepôt et industrie (sauf 1.3) ; ICPE et affouillements sauf 1.3 ; camping, caravanes, terrains familiaux, résidences démontables, dépôts, atteintes aux éléments repérés",
+    "pages": [
+      3959,
+      3960
+    ]
+  },
+  "autorises_sous_conditions": {
+    "artisanat": {
+      "texte": "artisanat admis s'il est compatible avec la vocation de la zone ; entrepôt et industrie existants : extensions limitées",
+      "page": 3960
+    },
+    "diversite_sociale": {
+      "texte": "SMS selon la liste dédiée ; secteur de diversité sociale : opération d'au moins 1 000 m² de surface de plancher d'habitation, 20 % minimum d'accession sociale et part de locatif social portée au plan ; secteurs de taille de logement",
+      "pages": [
+        3961,
+        3962
+      ]
+    },
+    "patrimoine": {
+      "texte": "démolition admise si elle ne porte pas atteinte à la qualité de l'espace ou si la construction ne présente pas d'intérêt ; extensions avant ou arrière et surélévations admises si elles ne portent pas atteinte à la façade, aux espaces plantés et à la séquence de hauteur",
+      "pages": [
+        3963,
+        3964
+      ]
+    },
+    "aqueducs": {
+      "texte": "bandes de 70 m centrées sur les aqueducs et périmètres de captage : interdictions ou prescriptions possibles",
+      "page": 3963
+    },
+    "reconstruction": {
+      "texte": "reconstruction à l'identique d'un bâtiment régulièrement édifié détruit ou démoli depuis moins de 10 ans ; si démolition volontaire, seulement si une construction équivalente est impossible avec le règlement",
+      "page": 3960
+    },
+    "risques_nuisances": {
+      "texte": "risques (R.111-2), ICPE compatibles avec la vocation, cote des accès 15 cm au-dessus du fil d'eau ou du terrain aménagé, affouillements liés au projet, bruit des infrastructures, et selon le cas captages/aqueducs (bande de 70 m) et PEB de l'aéroport de Bordeaux-Mérignac",
+      "page": 3962
+    }
+  },
+  "acces": {
+    "regle": "règles communes du chapitre 3 (desserte, accès, bande d'accès ou servitude de passage) identiques aux autres zones du PLU 3.1 ; non détaillées ici",
+    "pages": [
+      3995,
+      3995
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "bande A (18 m depuis l'alignement ou le recul) : non réglementée ; bande B : EB ≤ 30 % de la bande ; existant : si l'EB existante dépasse 30 % de la bande B, extension de 30 m² de surface de plancher au plus",
+    "operations_800m2": "lotissement ou plusieurs bâtiments à diviser : EB ≤ 65 % (75 % si 50 % de SPIC), bandes facultatives",
+    "pages": [
+      3978,
+      3979,
+      3983
+    ],
+    "definition": "emprise bâtie = projection au sol des volumes bâtis (différente de l'emprise au sol du Code). Non comptés : constructions à 60 cm au plus du sol (piscines non couvertes), par logement une construction de 10 m² au plus et moins de 2,50 m de haut, débords jusqu'à 1 m, balcons jusqu'à 1,50 m, abris vélos ouverts, dispositifs EnR, composteurs, murs de clôture",
+    "definition_page": 3971
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "bande A : gabarit HF 8,50 m puis pente 35 %, R+1 + combles maximum (si HF au plan, gabarit depuis cette HF) ; bande B : HT 3,50 m ; opérations de plus de 800 m² hors bande de 18 m : HF 6 m et HT 9 m",
+    "HF_bande_A_m": 8.5,
+    "HT_bande_B_m": 3.5,
+    "surelevation": "surélévation d'un rez-de-chaussée : hauteur du rez-de-chaussée au moins égale à celle de la surélévation (p.3982)",
+    "pages": [
+      3978,
+      3982,
+      3983
+    ],
+    "mesure": "différence d'altitude entre le sol avant travaux (ou le niveau de la voie) et : pour HF, la corniche ou l'égout du toit en pente ou l'acrotère ; pour HT, le point le plus élevé. Non comptés : cheminées, dispositifs EnR, garde-corps ajourés, toitures végétalisées, sur-hauteur d'acrotère de sécurité de 1,10 m maximum. Terrain en pente : mesure par séquences de 20 m",
+    "mesure_pages": [
+      3973,
+      3981
+    ]
+  },
+  "recul_voie": {
+    "min_m": 0,
+    "regle": "bande A : R adapté à la séquence ; en l'absence de séquence R = 0 (alignement)",
+    "page": 3978,
+    "dans_la_marge": "seuls admis : débords et dispositifs jusqu'à 1 m, balcons jusqu'à 1,50 m, clôtures, auvents, emmarchements, constructions à 60 cm au plus du sol SAUF piscines, locaux poubelles, une place de stationnement dans la bande de 5 m",
+    "dans_la_marge_page": 3972,
+    "nature_exception": "cas particuliers du 2.3 « autorisés ou imposés selon le cas » : faculté laissée au service instructeur, pas un droit"
+  },
+  "limites_separatives": {
+    "min_m": 4,
+    "regle": "bande A : L1 = 0 sur une limite et ≥ 0 sur l'autre, L2 ≥ 4 m ; bande B : L1 ≥ 0 (≥ 4 m si façade avec baies), L2 ≥ 4 m ; opérations de plus de 800 m² hors bande de 18 m : L1 ≥ HF (limite possible si HF ≤ 3,50 m), L2 ≥ HF et 4 m minimum",
+    "terrains_faible_profondeur": "terrain de 18 m de profondeur ou moins : L1 et L2 = 0 sans baies ou 4 m avec baies, emprise et pleine terre non réglementées (p.3980)",
+    "pages": [
+      3978,
+      3983
+    ],
+    "baie": "ne constitue pas une baie : ouverture à plus de 2,60 m du plancher en rez-de-chaussée ou 1,90 m à l'étage, châssis de toit sans vue directe, porte non vitrée, châssis fixe translucide",
+    "pages_definitions": [
+      3972
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "pas de distance minimale chiffrée entre deux constructions sur un même terrain dans le chapitre",
+    "page": 3978
+  },
+  "regles_communes_2_2": {
+    "texte": "implantation selon le site (constructions voisines, topographie, rien sous le houppier des arbres conservés ou projetés) ; lotissement ou division : règles appliquées à chaque terrain sauf opération de plus de 800 m² de surface de plancher (règles à l'ensemble) ; construction existante : si l'extension double au moins l'emprise ou crée un logement, règles du neuf ; projet mêlant neuf et extension : règles de l'existant pour emprise et pleine terre",
+    "pages": [
+      3976,
+      3977
+    ]
+  },
+  "existant": {
+    "texte": "existant : bandes identiques ; bande B : pleine terre 10 %, extension de 30 m² si l'EB dépasse déjà 30 % ; mêmes hauteurs",
+    "page": 3979
+  },
+  "aspect_general": {
+    "texte": "règles patrimoniales détaillées : architecture d'imitation imposable, raccordements et coffrets intégrés, climatiseurs intérieurs, antennes interdites en façade visible, façades en pierre ou brique sans peinture ni hydrofuge, placage de pierre interdit",
+    "pages": [
+      3983,
+      3984,
+      3985,
+      3986
+    ]
+  },
+  "toiture": {
+    "types": "toiture adaptée à l'architecture et aux toitures environnantes",
+    "pente_deg": null,
+    "regles": "pentes adaptées au matériau ; brisis et terrassons seulement à partir de deux niveaux ; croupe imposable aux angles ; édicules intégrés ; terrasses en surcroît (altanes) invisibles des places publiques ; bande B : toitures terrasses accessibles interdites à moins de 2 m d'une limite",
+    "page": 3985
+  },
+  "facades": {
+    "regles": "façades d'angle et pignons de qualité équivalente ; protections solaires externes sur les baies exposées est-sud-ouest ; branchements enterrés ou discrets ; climatiseurs et pompes à chaleur non visibles de l'espace public",
+    "couleurs": "pas de nuancier",
+    "page": 3983
+  },
+  "ouvertures": {
+    "regles": "baie générant une vue droite : peut déclencher des retraits majorés (voir limites séparatives)",
+    "pages": [
+      3972
+    ]
+  },
+  "annexes": {
+    "petite_construction": "abri de jardin ou réserve à bois : une par logement, 10 m² et 2,50 m au plus, sans tenir compte des retraits ni de l'emprise, recul minimum 3 m",
+    "emprise_max_m2": 10,
+    "hauteur_totale_max_m": 2.5,
+    "annexe_habitation": "pas de règle propre aux garages et dépendances dans ce chapitre : bande B (HT 3,50 m, 30 %)",
+    "page": 3979
+  },
+  "piscines": {
+    "regle": "construction principale existante avant le PLU 3.1 : une piscine par logement de 60 cm de haut au plus, recul minimum 3 m, pourcentage de pleine terre respecté (cercle non exigé)",
+    "recul_min_m": 3,
+    "emprise": "piscine non couverte à 60 cm au plus non comptée dans l'emprise",
+    "pleine_terre": "bassins étanches interdits en pleine terre",
+    "a_verifier": "piscine d'une maison neuve : pas de règle propre, règles générales",
+    "pages": [
+      3979
+    ]
+  },
+  "clotures": {
+    "sur_voie": "claire-voie sur mur bahut de 1 m au plus, total 1,60 m, de préférence doublée d'une haie ; hauteur adaptable au caractère des constructions ou en cas de passage cocher ; clôture imposable dans une séquence ou perspective",
+    "hauteur_max_voie_m": 1.6,
+    "mur_bahut_max_m": 1,
+    "limites_separatives": "pas de hauteur fixée en limite séparative dans le chapitre",
+    "existantes": "clôtures existantes à conserver et restaurer ; placage de pierre interdit",
+    "pages": [
+      3990,
+      3991
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "bande A : non réglementé ; bande B : EPT ≥ 20 % de la bande (10 % pour l'existant) ; CV 5 % en plus ; opérations de plus de 800 m² : 20 %",
+    "pages": [
+      3978,
+      3979,
+      3983
+    ],
+    "definition": "pleine terre : sol non artificialisé, sans construction même enterrée ; interdits : voiries, bandes d'accès, stationnement, bassins étanches (piscines), fosses ; la moitié au moins d'un seul tenant",
+    "definition_pages": [
+      3975
+    ],
+    "plantations": "neuf ou extension de plus de 25 m² d'emprise : 1 arbre de petit développement pour 40 m² de pleine terre et/ou 1 arbre de moyen développement pour 80 m² ; arbres à 2 m au moins des constructions ; arbres de 1,60 m de circonférence et plus conservés ; aires de 3 places et plus ombragées (ombrières ou arbres)",
+    "plantations_page": 3964
+  },
+  "stationnement": {
+    "logement": "tableau des normes en image (p.3968), non lu après un nouvel essai",
+    "a_verifier": "normes de stationnement à lire sur le PDF",
+    "pages": [
+      3967,
+      3968
+    ],
+    "existant": "normes non applicables si la surface de plancher créée est de 40 m² au plus ; habitation existante de 130 m² au plus sans nouveau logement : non applicables jusqu'à 170 m² après travaux ; tout nouveau logement déclenche la norme (sauf logement social aidé)",
+    "velos": "normes vélos pour 2 logements et plus (local couvert et sécurisé)"
+  },
+  "reseaux": {
+    "texte": "règles communes du chapitre 3 : raccordement eau potable ; eaux pluviales infiltrées ou rejetées au milieu naturel en priorité, sinon réseau avec débit plafonné à 3 l/s/ha au-delà de 100 m² imperméabilisés ; assainissement collectif obligatoire en secteur desservi",
+    "pages": [
+      3997
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation : possible (habitation autorisée), règles d'échoppes : bande A de 18 m R+1 + combles en mitoyenneté, bande B 30 % d'emprise et 3,50 m de haut ; extensions et surélévations soumises à l'appréciation patrimoniale.",
+    "Normes de stationnement non lues (tableau en image p.3968).",
+    "Zone sur plusieurs communes (Le Bouscat, Talence) : vérifier le site au plan de zonage.",
+    "Toute règle portée au plan de zonage (hauteur, emprise, pleine terre, recul, implantation) se substitue à la règle écrite ; schémas de la zone en image non lus.",
+    "Cas particuliers 2.3 « autorisés ou imposés selon le cas » : faculté du service instructeur, pas un droit.",
+    "Éléments repérés au plan (EBC, continuités écologiques, patrimoine, zones humides) : règles dans un document séparé non lu."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "bande A : adapté à la séquence ; à défaut alignement (R = 0)",
+    "limites_retrait_min_m": 4,
+    "limites": "bande A : sur une limite, L2 4 m min ; bande B : 0 ou 4 m avec baies, L2 4 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "toiture adaptée à l'architecture et aux toitures voisines ; pente adaptée au matériau",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "emprise_max_pct",
+      "pleine_terre_min_pct",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        3979
+      ],
+      "limites_retrait_min_m": [
+        3978
+      ],
+      "cloture_voie_max_m": [
+        3990
+      ]
+    },
+    "secteurs": {
+      "bande A": {
+        "hauteur_niveaux": "R+1+C",
+        "pages": {}
+      },
+      "bande B": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 3.5,
+        "hauteur_point": "point_haut",
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            3978
+          ],
+          "hauteur_max_m": [
+            3978
+          ],
+          "pleine_terre_min_pct": [
+            3978
+          ]
+        }
+      }
+    }
+  }
+}

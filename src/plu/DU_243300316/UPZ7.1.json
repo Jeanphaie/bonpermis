@@ -1,0 +1,421 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). IMPORTANT : Toute règle portée au plan de zonage au 1/5000e et à sa légende (hauteur HF ou HT, emprise bâtie EB, espace en pleine terre EPT, marge de recul RM, implantation) se substitue à la règle écrite (p.2529). Chapitre UPZ7.1 lu pages 2506 à 2547 (pages 2506 et 2507, couverture en image, non lues), texte entièrement extrait ; articles 1.2, 1.3.2, 2.2, 2.3.1, 2.3.4 et 2.4.2 relus pour la zone et comparés par programme avec le chapitre US 1 (pages 1818 à 1855) ; les autres articles (accès, aspect, plantations, réseaux) sont présumés identiques à US 1 après comparaison automatique, sans relecture phrase à phrase. Le chapitre ne comporte pas de « caractère de la zone » : la vocation vient du libellé long du Géoportail et des destinations admises. Non lus : plan de zonage, document « dispositions relatives à l'environnement et aux continuités écologiques, aux paysages et au patrimoine », liste des dispositions en faveur de la diversité de l'habitat, OAP, annexes (PEB, PPRI, périmètres divers). Le texte extrait perd parfois « ti » ; les tableaux sont aplatis, leur lecture est signalée quand elle est douteuse.",
+  "document": {
+    "nom": "PLU 3.1 de Bordeaux Métropole (PLUi), règlement, pièces écrites par zones (pied de page : 11e modification du PLU)",
+    "partition": "DU_243300316",
+    "gpu_doc_id": "0b6c6621184959caf3fa5b684f929657",
+    "idurba": "243300316_PLUI_20260505",
+    "fichier": "243300316_reglement_20260505.pdf",
+    "approbation": "2026-05-05",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (243300316_PLUi_20260505, publié le 12/05/2026, statut en vigueur). Le pied de page indique « 11e modification du PLU » ; la date de délibération n'a pas été lue",
+    "communes": [
+      "Ambarès-et-Lagrave",
+      "Ambès",
+      "Artigues-près-Bordeaux",
+      "Bassens",
+      "Bègles",
+      "Blanquefort",
+      "Bordeaux",
+      "Bouliac",
+      "Le Bouscat",
+      "Bruges",
+      "Carbon-Blanc",
+      "Cenon",
+      "Eysines",
+      "Floirac",
+      "Gradignan",
+      "Le Haillan",
+      "Lormont",
+      "Martignas-sur-Jalle",
+      "Mérignac",
+      "Parempuyre",
+      "Pessac",
+      "Saint-Aubin-de-Médoc",
+      "Saint-Louis-de-Montferrand",
+      "Saint-Médard-en-Jalles",
+      "Saint-Vincent-de-Paul",
+      "Le Taillan-Médoc",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "communes_note": "liste des 28 communes de Bordeaux Métropole donnée de connaissance générale, non relue dans le règlement écrit (le règlement cite seulement certaines communes, par exemple Saint-Vincent-de-Paul, Ambarès-et-Lagrave, Bassens)",
+    "structure": "PDF unique de plus de 6 000 pages, un chapitre complet par zone. Zones US 1 à US 13 aux pages 1818 à 2281, zones UPZ 1 à UPZ 9 (dont UPZ 7.1 et 7.2) aux pages 2282 à 2659, puis UP 1 à partir de la page 2660. Pagination citée = numéro de page du PDF"
+  },
+  "zone": "UPZ7.1",
+  "commune": "Bordeaux Métropole (règlement commun aux 28 communes, zone localisée au plan de zonage)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-08",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'aménagement commercial identifiée au SCOT (libellé long Géoportail) : commerce et artisanat autorisés ; projet de renouvellement découpé en secteurs A, A', B, C, D, E, F, G et H (schéma p.2530) ; parc des Eyquems cité ; chapitre issu d'une mise en compatibilité",
+    "source": "libellé long Géoportail, pied de page et article 2.2"
+  },
+  "interdits": {
+    "texte": "bureaux, entrepôt, industrie (sauf 1.3) ; exploitation agricole et forestière ; en secteurs A à G : commerce et habitation sauf 1.3 ; camping, caravaning et parcs résidentiels de loisirs ; stationnement isolé de caravanes, résidences mobiles ou HLL ; terrains familiaux des gens du voyage (sauf locatifs publics et schéma départemental) ; résidences démontables d'habitat permanent ; dépôts de ferrailles, matériaux, déchets et véhicules (sauf liés à une destination autorisée) ; affouillements et exhaussements sauf 1.3",
+    "pages": [
+      2512
+    ]
+  },
+  "autorises_sous_conditions": {
+    "reconstruction": {
+      "texte": "reconstruction à l'identique d'un bâtiment régulièrement édifié détruit ou démoli depuis moins de 10 ans ; si démolition volontaire, seulement si une construction équivalente est impossible",
+      "page": 2513
+    },
+    "risques_icpe": {
+      "texte": "risques naturels et technologiques au titre du R.111-2 ; installations classées compatibles avec la vocation de la zone ; cote des accès du rez-de-chaussée 15 cm au-dessus du fil d'eau ou du terrain ; affouillements liés au projet ou à la protection contre les risques",
+      "pages": [
+        2515
+      ]
+    },
+    "bruit_captages": {
+      "texte": "PEB de l'aéroport de Bordeaux-Mérignac ; périmètres d'isolement acoustique ; bandes de 70 m des aqueducs et périmètres de captage",
+      "pages": [
+        2515,
+        2516
+      ]
+    },
+    "elements_plan": {
+      "texte": "continuités écologiques, patrimoine, EBC, plantations à réaliser, terrains cultivés protégés (abris de 5 m² et 2,50 m), zones humides : règles au plan et au document environnement et patrimoine",
+      "pages": [
+        2516
+      ]
+    },
+    "habitation": {
+      "texte": "secteurs A, A', B, C, D, E, F, G : habitation admise si liée aux activités (gardiennage) ou comprise dans une opération mixte ; habitations existantes : +20 % ; secteur H : habitation non interdite, donc autorisée",
+      "pages": [
+        2514
+      ]
+    },
+    "commerce": {
+      "texte": "commerce en opération mixte en secteurs A à G ; commerces existants : +30 % en A, +20 % ailleurs",
+      "pages": [
+        2513
+      ]
+    }
+  },
+  "acces": {
+    "regle": "accès sûr, nombre et position selon le fonctionnement de l'opération et du domaine public ; accès mutualisés à privilégier ; accès sur la voie la moins gênante ; au moins 10 m des intersections (terrains d'angle de 14 m de façade ou moins : partie la plus éloignée de l'angle)",
+    "largeur": "1 logement : entre 2,40 m et 3 m ; plus d'un logement ou autres destinations : 3 m (sens unique alterné) ou 5,50 m (double sens) ; largeur différente exceptionnellement autorisée",
+    "rampes": "rampe de parking : plateau de 4 m à 5 % maximum sur les 5 premiers mètres",
+    "bande_acces": "terrain en second rang par bande d'accès ou servitude de passage : constructibilité portée au plan de zonage ; si non conforme, seules extensions et surélévations mesurées",
+    "pages": [
+      2543,
+      2544
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "dispositions générales : EB ≤ 60 % ; secteurs A, A', B, C, H : 60 % ; D, G : 55 % ; E : surface de plancher maximale 30 000 m² ; F : 25 000 m²",
+    "pages": [
+      2531,
+      2532,
+      2533
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "dispositions générales : HT ≤ 15 m et R+3 ; A' et H : 15 m R+3 ; A : 18 m R+4 ; B et C : 24 m R+6 sur 60 % de l'emprise et 21 m R+5 au plus sur le reste ; D : 21 m R+5 ; G : 18 m R+4 et 9 m R+2 en limite du parc des Eyquems ; E : 26 m R+5 ; F : 28 m R+6 ; transition avec les tissus pavillonnaires voisins",
+    "pages": [
+      2531,
+      2532,
+      2533
+    ]
+  },
+  "recul_voie": {
+    "min_m": null,
+    "regle": "dispositions générales : R ≥ 3 m ou adapté à la séquence (3 m minimum) ; secteurs A à G : R ≥ 2,5 m ou adapté à la séquence, R = 0 ou ≥ 2,5 m à l'intérieur des secteurs ; H : séquence, à défaut 3 m",
+    "page": 2531
+  },
+  "limites_separatives": {
+    "min_m": null,
+    "regle": "A, A', B : L = 0 ou ≥ 3 m ; C, D, G : L ≥ 3 m ; E : L ≥ H ; F : L ≥ 0 ; H : L ≥ 0, et L1 ≥ HF, L2 ≥ 10 m le long d'une zone UM ou UP",
+    "pages": [
+      2531,
+      2532,
+      2533
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "non réglementé",
+    "pages": [
+      2531,
+      2532,
+      2533
+    ]
+  },
+  "aspect_general": {
+    "texte": "adaptation au caractère des lieux, aux paysages, aux perspectives et à la conception bioclimatique ; prise en compte des protections patrimoniales voisines ; matériaux clairs à albédo élevé, biosourcés ou de réemploi privilégiés ; aucun matériau à recouvrir laissé nu ; capteurs solaires intégrés à la composition, non encastrés admis",
+    "pages": [
+      2535
+    ]
+  },
+  "toiture": {
+    "types": "aucun type ni pente imposé",
+    "pente_deg": null,
+    "regles": "installations techniques en toiture intégrées ou traitées ; toiture terrasse : végétalisation et/ou panneaux photovoltaïques à privilégier",
+    "pages": [
+      2535
+    ]
+  },
+  "facades": {
+    "regles": "façades d'angle et pignons traités avec la même qualité ; protections solaires externes sur les baies exposées est-sud-ouest ; branchements discrets ; climatiseurs et pompes à chaleur non visibles de l'espace public ; rez-de-chaussée sur rue sans locaux aveugles",
+    "couleurs": "pas de nuancier ; teintes claires à privilégier",
+    "pages": [
+      2535
+    ]
+  },
+  "ouvertures": {
+    "regles": "nouveaux percements dans l'harmonie de la façade ; fermetures (volets roulants) sans dénaturer la composition",
+    "pages": [
+      2537
+    ]
+  },
+  "annexes": {
+    "texte": "2.3.1 « Piscines et constructions annexes à l'habitation » : sans objet",
+    "page": 2533
+  },
+  "clotures": {
+    "sur_voie": "texte contradictoire : « hauteur totale 0,6 m au plus » puis, dans les secteurs A à H, « 0,45 m ou 1,2 m si matériaux d'origine naturelle (volige bois) », doublée d'un massif arbustif de 1,5 m ; CINASPIC non réglementés",
+    "hauteur_max_voie_m": null,
+    "limites_separatives": "grillagée, pouvant être doublée d'une haie ; claire-voie en bordure de zone A ou N",
+    "hauteur_max_ls_m": null,
+    "pages": [
+      2537,
+      2538
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "A, A', B : EPT ≥ 20 % ; C, D, G : ≥ 30 % ; E, F, H : non réglementé ; coefficient de végétalisation de 5 % en plus dans tous les secteurs",
+    "pages": [
+      2531,
+      2532,
+      2533
+    ]
+  },
+  "stationnement": {
+    "texte": "tableau des normes (p.2520) en image sans texte, un nouvel essai fait sans succès : normes non lues",
+    "pages": [
+      2517,
+      2520
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement au réseau",
+    "eaux_pluviales": "infiltration ou rejet au milieu naturel en priorité, sinon caniveau, fossé ou collecteur ; pompage proscrit (sauf rampes de parking)",
+    "eaux_usees": "réseau collectif en secteur d'assainissement collectif ; assainissement autonome conforme ailleurs",
+    "dechets": "lieu de stockage dimensionné pour les flux imposés",
+    "pages": [
+      2544,
+      2545
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation : NON en secteurs A à G (seulement gardiennage ou opération mixte). En secteur H, l'habitation n'est pas interdite (HT 15 m R+3, EB 60 %, recul selon séquence ou 3 m), mais la zone reste un pôle commercial : à vérifier au plan et au schéma de secteurs (image, non lu)",
+    "Plan de zonage prioritaire : Toute règle portée au plan de zonage au 1/5000e et à sa légende (hauteur HF ou HT, emprise bâtie EB, espace en pleine terre EPT, marge de recul RM, implantation) se substitue à la règle écrite ; l'indice de stationnement (1 à 5), le périmètre de modération, les marges RM, les EBC, les éléments de patrimoine et de continuité écologique sont lus au plan de zonage, pas dans le texte",
+    "Cas particuliers 2.3 « autorisés ou imposés selon le cas » : faculté du service instructeur, pas un droit",
+    "Plan d'Exposition au Bruit de l'aéroport de Bordeaux-Mérignac (annexes), risques naturels et technologiques (PPRI, R.111-2), bandes de 70 m des aqueducs et périmètres de captage, routes à grande circulation (100 m ou 75 m hors espaces urbanisés) : à vérifier parcelle par parcelle",
+    "Pages 1 et 2 du chapitre (couverture) en image, non lues",
+    "Tableau des normes de stationnement p.2520 non lisible",
+    "Clôtures : deux hauteurs maximales différentes dans le même article (0,6 m et 0,45 m ou 1,2 m)",
+    "Annexes et piscines d'habitation : sans objet"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "2,5 m ou 3 m selon secteur, ou séquence",
+    "limites_retrait_min_m": null,
+    "limites": "selon secteur (0, 3 m, H ou règle UM/UP)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente imposée",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {},
+    "secteurs": {
+      "A": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 18,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+4",
+        "pleine_terre_min_pct": 20,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ],
+          "pleine_terre_min_pct": [
+            2531
+          ]
+        }
+      },
+      "A'": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+3",
+        "pleine_terre_min_pct": 20,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ],
+          "pleine_terre_min_pct": [
+            2531
+          ]
+        }
+      },
+      "B": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 24,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+6",
+        "pleine_terre_min_pct": 20,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ],
+          "pleine_terre_min_pct": [
+            2531
+          ]
+        }
+      },
+      "C": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 24,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+6",
+        "pleine_terre_min_pct": 30,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ],
+          "pleine_terre_min_pct": [
+            2531
+          ]
+        }
+      },
+      "D": {
+        "emprise_max_pct": 55,
+        "hauteur_max_m": 21,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+5",
+        "pleine_terre_min_pct": 30,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ],
+          "pleine_terre_min_pct": [
+            2531
+          ]
+        }
+      },
+      "G": {
+        "emprise_max_pct": 55,
+        "hauteur_max_m": 18,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+4",
+        "pleine_terre_min_pct": 30,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ],
+          "pleine_terre_min_pct": [
+            2531
+          ]
+        }
+      },
+      "E": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 26,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+5",
+        "pleine_terre_min_pct": null,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ]
+        }
+      },
+      "F": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 28,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+6",
+        "pleine_terre_min_pct": null,
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ]
+        }
+      },
+      "H": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+3",
+        "pleine_terre_min_pct": null,
+        "habitation_neuve": "oui",
+        "pages": {
+          "hauteur_max_m": [
+            2532,
+            2533
+          ],
+          "emprise_max_pct": [
+            2531
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). IMPORTANT : zone UP (règles propres à un site de projet ou d'intérêt patrimonial) : règles écrites chiffrées selon la largeur de la parcelle. Toute règle portée au plan de zonage au 1/5000e et à sa légende se substitue à la règle écrite (p.3938). Chapitre UP36 lu pages 3917 à 3952 (pages 3917 et 3918, couverture en image, non lues) ; articles propres à la zone (1.2, 1.3, normes de stationnement, 2.2, 2.3, 2.4) lus dans le texte de la zone, le reste (définitions, stationnement, accès, réseaux) comparé par programme au chapitre UP 23 (pages 3473 à 3504, chapitres 1 et 2 lus, chapitre 3 survolé) et présumé identique. Non lus : plan de zonage et schémas graphiques de la zone (images), document « dispositions relatives à l'environnement et aux continuités écologiques, aux paysages et au patrimoine », OAP, annexes (PEB, PPRI, périmètres divers). Le chapitre ne comporte pas de « caractère de la zone » : la vocation vient du libellé long du Géoportail et des destinations admises. Commune repérée par le centroïde de la zone sur le Géoportail, pas par le règlement.",
+  "document": {
+    "nom": "PLU 3.1 de Bordeaux Métropole (PLUi), règlement, pièces écrites par zones (pied de page : 11e modification du PLU)",
+    "partition": "DU_243300316",
+    "gpu_doc_id": "0b6c6621184959caf3fa5b684f929657",
+    "idurba": "243300316_PLUI_20260505",
+    "fichier": "243300316_reglement_20260505.pdf",
+    "approbation": "2026-05-05",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (243300316_PLUi_20260505, publié le 12/05/2026, statut en vigueur). Le pied de page indique « 11e modification du PLU » ; la date de délibération n'a pas été lue",
+    "communes": [
+      "Ambarès-et-Lagrave",
+      "Ambès",
+      "Artigues-près-Bordeaux",
+      "Bassens",
+      "Bègles",
+      "Blanquefort",
+      "Bordeaux",
+      "Bouliac",
+      "Le Bouscat",
+      "Bruges",
+      "Carbon-Blanc",
+      "Cenon",
+      "Eysines",
+      "Floirac",
+      "Gradignan",
+      "Le Haillan",
+      "Lormont",
+      "Martignas-sur-Jalle",
+      "Mérignac",
+      "Parempuyre",
+      "Pessac",
+      "Saint-Aubin-de-Médoc",
+      "Saint-Louis-de-Montferrand",
+      "Saint-Médard-en-Jalles",
+      "Saint-Vincent-de-Paul",
+      "Le Taillan-Médoc",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "communes_note": "liste des 28 communes de Bordeaux Métropole donnée de connaissance générale, non relue dans le règlement écrit (le règlement cite seulement certaines communes, par exemple Saint-Vincent-de-Paul, Ambarès-et-Lagrave, Bassens)",
+    "structure": "PDF unique de plus de 6 000 pages : un chapitre complet (environ 40 pages) par zone, zones UM 1 à UM 22 et plus, US, UPZ, UP 1 à UP 88, AU 1 à AU 10 et plus, A, N. Pagination citée = numéro de page du PDF"
+  },
+  "zone": "UP36",
+  "commune": "Mérignac (règlement commun aux 28 communes de Bordeaux Métropole)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-08",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de projet, d'aménagement et de renouvellement urbain (un seul site, à Mérignac, avenue de l'Yser) : quartier mixte avec commerces en rez-de-chaussée",
+    "libelle_long_geoportail": "Zones de projet, d'aménagement et de renouvellement urbain",
+    "source": "libellé long du Géoportail, destinations admises et règles du chapitre ; pas de chapeau de zone dans le règlement"
+  },
+  "interdits": {
+    "texte": "entrepôt, industrie, ICPE sauf 1.3, affouillements sauf 1.3 ; camping, caravanes, terrains familiaux, résidences démontables, dépôts, atteintes aux éléments repérés",
+    "pages": [
+      3923,
+      3924
+    ]
+  },
+  "autorises_sous_conditions": {
+    "lineaires_commerciaux": {
+      "texte": "le long des linéaires de diversité commerciale du plan : rez-de-chaussée affecté sur 8 m de profondeur à commerce, artisanat, services",
+      "page": 3924
+    },
+    "diversite_sociale": {
+      "texte": "secteur de diversité sociale : opération d'au moins 1 000 m² de surface de plancher d'habitation : 5 % au moins en accession sociale et 35 % au moins en locatif social ; secteurs de taille de logement (STL)",
+      "page": 3925
+    },
+    "bruit_aeroport": {
+      "texte": "PEB de l'aéroport de Bordeaux-Mérignac applicable",
+      "page": 3926
+    },
+    "reconstruction": {
+      "texte": "reconstruction à l'identique d'un bâtiment régulièrement édifié détruit ou démoli depuis moins de 10 ans ; si démolition volontaire, seulement si une construction équivalente est impossible avec le règlement",
+      "page": 3924
+    },
+    "risques_nuisances": {
+      "texte": "risques (R.111-2), ICPE compatibles avec la vocation, cote des accès 15 cm au-dessus du fil d'eau ou du terrain aménagé, affouillements liés au projet, bruit des infrastructures, et selon le cas captages/aqueducs (bande de 70 m) et PEB de l'aéroport de Bordeaux-Mérignac",
+      "page": 3926
+    }
+  },
+  "acces": {
+    "regle": "règles communes du chapitre 3 (desserte, accès, bande d'accès ou servitude de passage) identiques aux autres zones du PLU 3.1 ; non détaillées ici",
+    "pages": [
+      3948,
+      3948
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "parcelle de 20 m de large ou moins : EB ≤ 50 % ; plus de 20 m : EB ≤ 55 % ; jusqu'à 70 % pour des parkings semi-enterrés à toiture végétalisée ; volumes fragmentés si EB projetée ≥ 500 m²",
+    "pages": [
+      3939
+    ],
+    "definition": "emprise bâtie = projection au sol des volumes bâtis (différente de l'emprise au sol du Code). Non comptés : constructions à 60 cm au plus du sol (piscines non couvertes), par logement une construction de 10 m² au plus et moins de 2,50 m de haut, débords jusqu'à 1 m, balcons jusqu'à 1,50 m, abris vélos ouverts, dispositifs EnR, composteurs, murs de clôture",
+    "definition_page": 3933
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "HT 15 m et R+3 sur 40 % au plus de l'emprise bâtie ; HT 10 m et R+2 sur le reste ; épannelage progressif",
+    "pages": [
+      3939
+    ],
+    "mesure": "différence d'altitude entre le sol avant travaux (ou le niveau de la voie) et : pour HF, la corniche ou l'égout du toit en pente ou l'acrotère ; pour HT, le point le plus élevé. Non comptés : cheminées, dispositifs EnR, garde-corps ajourés, toitures végétalisées, sur-hauteur d'acrotère de sécurité de 1,10 m maximum. Terrain en pente : mesure par séquences de 20 m",
+    "mesure_pages": [
+      3935,
+      3941
+    ]
+  },
+  "recul_voie": {
+    "min_m": 0,
+    "regle": "R ≥ 0 m",
+    "page": 3939,
+    "dans_la_marge": "seuls admis : débords et dispositifs jusqu'à 1 m, balcons jusqu'à 1,50 m, clôtures, auvents, emmarchements, constructions à 60 cm au plus du sol SAUF piscines, locaux poubelles, une place de stationnement dans la bande de 5 m",
+    "dans_la_marge_page": 3934,
+    "nature_exception": "cas particuliers du 2.3 « autorisés ou imposés selon le cas » : faculté laissée au service instructeur, pas un droit"
+  },
+  "limites_separatives": {
+    "min_m": 4,
+    "regle": "parcelle de 20 m de large ou moins : L1 ≥ 0 sur une limite et ≥ 4 m sur l'autre, L2 ≥ 6 m ; plus de 20 m : L1 ≥ 4 m (L2 ≥ 6 m)",
+    "pages": [
+      3939
+    ],
+    "a_verifier": "tableau aplati : L2 ≥ 6 m semble commun aux deux cas",
+    "baie": "ne constitue pas une baie : ouverture à plus de 2,60 m du plancher en rez-de-chaussée ou 1,90 m à l'étage, châssis de toit sans vue directe, porte non vitrée, châssis fixe translucide",
+    "pages_definitions": [
+      3934
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "pas de distance minimale chiffrée entre deux constructions sur un même terrain dans le chapitre",
+    "page": 3939
+  },
+  "regles_communes_2_2": {
+    "texte": "implantation selon le site (constructions voisines, topographie, rien sous le houppier des arbres conservés ou projetés) ; lotissement ou division : règles appliquées à chaque terrain sauf opération de plus de 800 m² de surface de plancher (règles à l'ensemble) ; construction existante : si l'extension double au moins l'emprise ou crée un logement, règles du neuf ; projet mêlant neuf et extension : règles de l'existant pour emprise et pleine terre",
+    "pages": [
+      3938,
+      3938
+    ]
+  },
+  "existant": {
+    "texte": "travaux sur l'existant : mêmes règles que le neuf ; si l'existant n'est pas conforme, extension ou surélévation possible sans aggraver la règle non respectée",
+    "page": 3939
+  },
+  "aspect_general": {
+    "texte": "adaptation au caractère des lieux, aux paysages et à la conception bioclimatique ; double orientation privilégiée ; matériaux clairs, biosourcés ou de réemploi privilégiés ; aucun matériau à recouvrir laissé nu ; capteurs solaires intégrés à la composition, non encastrés admis",
+    "page": 3942
+  },
+  "toiture": {
+    "types": "aucun type ni pente imposé",
+    "pente_deg": null,
+    "regles": "installations techniques en toiture intégrées ou traitées ; toiture terrasse : végétalisation et/ou photovoltaïque à privilégier",
+    "page": 3942
+  },
+  "facades": {
+    "regles": "façades latérales, postérieures et couvertures traitées comme les façades principales ; commerces en rez-de-chaussée sur plus de 25 m de façade : interruptions de 6 m au moins",
+    "page": 3943
+  },
+  "ouvertures": {
+    "regles": "baie générant une vue droite : peut déclencher des retraits majorés (voir limites séparatives)",
+    "pages": [
+      3934
+    ]
+  },
+  "annexes": {
+    "texte": "2.3.1 sans objet : pas de règle propre aux annexes ; petite construction de 10 m² au plus et moins de 2,50 m non comptée dans l'emprise (définition)",
+    "page": 3939
+  },
+  "piscines": {
+    "regle": "pas de règle propre (2.3.1 sans objet) ; piscine non couverte à 60 cm au plus non comptée dans l'emprise, exclue de la marge de recul, interdite en pleine terre",
+    "pages": [
+      3939
+    ]
+  },
+  "clotures": {
+    "sur_voie": "claire-voie sur mur bahut de 0,20 m au plus, total 1,20 m ; le long de l'avenue de l'Yser : 0,60 m au plus",
+    "hauteur_max_voie_m": 1.2,
+    "mur_bahut_max_m": 0.2,
+    "limites_separatives": "au-delà d'une marge de recul de 3 m : 2 m au plus",
+    "hauteur_max_ls_m": 2,
+    "pages": [
+      3944,
+      3945
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 20,
+    "texte": "EPT ≥ 20 % ; CV 10 % en plus",
+    "pages": [
+      3939
+    ],
+    "definition": "pleine terre : sol non artificialisé, sans construction même enterrée ; interdits : voiries, bandes d'accès, stationnement, bassins étanches (piscines), fosses ; la moitié au moins d'un seul tenant",
+    "definition_pages": [
+      3936
+    ],
+    "plantations": "neuf ou extension de plus de 25 m² d'emprise : 1 arbre de petit développement pour 40 m² de pleine terre et/ou 1 arbre de moyen développement pour 80 m² ; arbres à 2 m au moins des constructions ; arbres de 1,60 m de circonférence et plus conservés ; aires de 3 places et plus ombragées (ombrières ou arbres)",
+    "plantations_page": 3946
+  },
+  "stationnement": {
+    "secteur": "secteur 4 hors périmètre de modération (indiqué dans le tableau de la zone)",
+    "logement": "1 place minimum pour 55 m² de surface de plancher, entre 1 et 2 places par logement pour l'opération",
+    "pages": [
+      3930
+    ],
+    "existant": "normes non applicables si la surface de plancher créée est de 40 m² au plus ; habitation existante de 130 m² au plus sans nouveau logement : non applicables jusqu'à 170 m² après travaux ; tout nouveau logement déclenche la norme (sauf logement social aidé)",
+    "velos": "normes vélos pour 2 logements et plus (local couvert et sécurisé)"
+  },
+  "reseaux": {
+    "texte": "règles communes du chapitre 3 : raccordement eau potable ; eaux pluviales infiltrées ou rejetées au milieu naturel en priorité, sinon réseau avec débit plafonné à 3 l/s/ha au-delà de 100 m² imperméabilisés ; assainissement collectif obligatoire en secteur desservi",
+    "pages": [
+      3950
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation : possible (habitation autorisée) ; emprise 50 à 55 %, pleine terre 20 %, retraits 4 et 6 m.",
+    "Clôtures sur voie très basses : 1,20 m (0,60 m avenue de l'Yser).",
+    "PEB de l'aéroport : dispositions à vérifier.",
+    "Toute règle portée au plan de zonage (hauteur, emprise, pleine terre, recul, implantation) se substitue à la règle écrite ; schémas de la zone en image non lus.",
+    "Cas particuliers 2.3 « autorisés ou imposés selon le cas » : faculté du service instructeur, pas un droit.",
+    "Éléments repérés au plan (EBC, continuités écologiques, patrimoine, zones humides) : règles dans un document séparé non lu."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 0,
+    "recul_voie": "R ≥ 0 m",
+    "limites_retrait_min_m": 4,
+    "limites": "largeur ≤ 20 m : 0 sur une limite et 4 m sur l'autre ; > 20 m : 4 m ; L2 6 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente ni type de toiture imposé",
+    "stationnement_logement": "secteur 4 : 1 place pour 55 m² de SP, entre 1 et 2 places/logt",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "pleine_terre_min_pct",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        3939
+      ],
+      "recul_voie_min_m": [
+        3939
+      ],
+      "limites_retrait_min_m": [
+        3939
+      ],
+      "pleine_terre_min_pct": [
+        3939
+      ],
+      "cloture_voie_max_m": [
+        3944
+      ],
+      "cloture_limite_max_m": [
+        3945
+      ],
+      "mur_plein_max_m": [
+        3944
+      ]
+    },
+    "secteurs": {}
+  }
+}

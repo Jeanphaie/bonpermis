@@ -1,0 +1,196 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Chapitre AU 99 (p.6383 à 6394) lu en entier : zone à urbaniser à long terme, fermée ; pas de règles morphologiques chiffrées (chapitre 2 réduit à un principe d'harmonie), stationnement et desserte « sans objet ». L'ouverture à l'urbanisation suppose une évolution du PLU (non dit dans le chapitre, principe général).",
+  "document": {
+    "nom": "PLU 3.1 de Bordeaux Métropole (PLUi), règlement, pièces écrites par zones (pied de page : 11e modification du PLU)",
+    "partition": "DU_243300316",
+    "gpu_doc_id": "0b6c6621184959caf3fa5b684f929657",
+    "idurba": "243300316_PLUI_20260505",
+    "fichier": "243300316_reglement_20260505.pdf",
+    "approbation": "2026-05-05",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (243300316_PLUi_20260505, publié le 12/05/2026, statut en vigueur). Le pied de page indique « 11e modification du PLU » ; la date de délibération n'a pas été lue",
+    "communes": [
+      "Ambarès-et-Lagrave",
+      "Ambès",
+      "Artigues-près-Bordeaux",
+      "Bassens",
+      "Bègles",
+      "Blanquefort",
+      "Bordeaux",
+      "Bouliac",
+      "Le Bouscat",
+      "Bruges",
+      "Carbon-Blanc",
+      "Cenon",
+      "Eysines",
+      "Floirac",
+      "Gradignan",
+      "Le Haillan",
+      "Lormont",
+      "Martignas-sur-Jalle",
+      "Mérignac",
+      "Parempuyre",
+      "Pessac",
+      "Saint-Aubin-de-Médoc",
+      "Saint-Louis-de-Montferrand",
+      "Saint-Médard-en-Jalles",
+      "Saint-Vincent-de-Paul",
+      "Le Taillan-Médoc",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "communes_note": "liste des 28 communes de Bordeaux Métropole donnée de connaissance générale, non relue dans le règlement écrit (le règlement cite seulement certaines communes, par exemple Saint-Vincent-de-Paul, Ambarès-et-Lagrave, Bassens)",
+    "structure": "PDF unique de plus de 6 000 pages : un chapitre complet par zone. Zones AU : AU 1 à AU 13, AU 15, AU 16, AU 17, AU 19, AU 20 et AU 99 (pas de chapitre AU 14 ni AU 18), pages 5689 à 6394 ; la zone Ab commence p.6395. Pagination citée = numéro de page du PDF"
+  },
+  "zone": "AU99",
+  "commune": "Bordeaux Métropole (règlement commun aux 28 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-08",
+    "statut": "brouillon"
+  },
+  "chapitre_pages": [
+    6383,
+    6394
+  ],
+  "vocation": {
+    "texte": "zone à urbaniser à long terme (libellé Géoportail : « Zones à urbaniser à long terme », typezone AUs)",
+    "source": "WFS Géoportail"
+  },
+  "conditions_ouverture": {
+    "texte": "zone fermée : sont interdites toutes les occupations non prévues au 1.3 ; aucune opération d'ensemble n'ouvre la zone dans le règlement écrit",
+    "operation_ensemble": false,
+    "page": 6389
+  },
+  "interdits": {
+    "texte": "toutes les occupations et utilisations du sol qui ne sont pas prévues au 1.3",
+    "page": 6389
+  },
+  "autorises_sous_conditions": {
+    "existant": {
+      "texte": "constructions existantes : réhabilitation, extension, surélévation dans la limite de 250 m² de surface de plancher totale sans nouveau logement pour l'habitation ; 20 % de l'emprise bâtie avant travaux pour les autres destinations",
+      "page": 6389
+    },
+    "spic": {
+      "texte": "services publics ou d'intérêt collectif : constructions prévues par un emplacement réservé ou une servitude de localisation ; installations techniques nécessaires (châteaux d'eau, antennes, transformateurs, ouvrages hydrauliques...) ; réhabilitation, extension, surélévation des SPIC existants",
+      "page": 6390
+    },
+    "reconstruction": {
+      "texte": "reconstruction à l'identique d'un bâtiment régulièrement édifié détruit depuis moins de 10 ans (démolition volontaire : seulement si construction équivalente impossible)",
+      "page": 6389
+    },
+    "risques_nuisances": {
+      "texte": "R.111-2, ruissellement (cote +15 cm), affouillements liés au projet, aqueducs (70 m), PEB de Bordeaux-Mérignac, bruit des infrastructures, EBC, PAR, zones humides, routes à grande circulation (100 m / 75 m)",
+      "pages": [
+        6390,
+        6391,
+        6392
+      ]
+    },
+    "diversite_sociale": {
+      "texte": "sans objet",
+      "page": 6390
+    }
+  },
+  "acces": {
+    "regle": "chapitre 3 « sans objet »",
+    "page": 6394
+  },
+  "emprise": {
+    "texte": "non réglementé : le chapitre 2 dit seulement que le projet doit être conçu en harmonie avec les constructions existantes et le paysage environnant",
+    "page": 6393,
+    "max_pct": null
+  },
+  "hauteur": {
+    "texte": "non réglementé : le chapitre 2 dit seulement que le projet doit être conçu en harmonie avec les constructions existantes et le paysage environnant",
+    "page": 6393,
+    "max_m": null
+  },
+  "recul_voie": {
+    "texte": "non réglementé : le chapitre 2 dit seulement que le projet doit être conçu en harmonie avec les constructions existantes et le paysage environnant",
+    "page": 6393,
+    "min_m": null
+  },
+  "limites_separatives": {
+    "texte": "non réglementé : le chapitre 2 dit seulement que le projet doit être conçu en harmonie avec les constructions existantes et le paysage environnant",
+    "page": 6393,
+    "min_m": null
+  },
+  "entre_constructions": {
+    "texte": "non réglementé : le chapitre 2 dit seulement que le projet doit être conçu en harmonie avec les constructions existantes et le paysage environnant",
+    "page": 6393,
+    "min_m": null
+  },
+  "aspect_general": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "toiture": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "facades": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "ouvertures": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "annexes": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "piscines": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "clotures": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393
+  },
+  "espaces_libres": {
+    "texte": "aucune règle écrite dans le chapitre (seul principe d'harmonie, p.6393)",
+    "page": 6393,
+    "pleine_terre_min_pct": null
+  },
+  "stationnement": {
+    "texte": "sans objet",
+    "page": 6392
+  },
+  "reseaux": {
+    "texte": "sans objet",
+    "page": 6394
+  },
+  "vigilance": [
+    "Zone fermée : maison neuve impossible ; habitation existante : extension ou surélévation jusqu'à 250 m² de surface de plancher totale, sans nouveau logement (p.6389)",
+    "Ouverture à l'urbanisation par évolution du PLU (procédure non décrite dans le chapitre)",
+    "Annexes, piscines, clôtures : aucune règle écrite propre ; une piscine ou une annexe d'une maison existante relève de l'extension limitée (250 m² de SP) : interprétation à confirmer avec le service instructeur",
+    "PEB de Bordeaux-Mérignac, risques et éléments repérés au plan de zonage : documents non lus"
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {}
+  }
+}

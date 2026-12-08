@@ -335,5 +335,68 @@
     "OAP (ex. MER-CLM à Mérignac), périmètres de sursis à statuer et emplacements réservés relevés par l'API sur certaines parcelles : à vérifier parcelle par parcelle",
     "Tableaux de stationnement de ce chapitre en image : valeurs reprises de la zone UM 1",
     "Maison et extension d'habitation possibles ; maison neuve sans mitoyenneté (6 m et 4 m des limites latérales) sauf opération groupée"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": 4.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "adaptée à la séquence ; à défaut 5 m minimum",
+    "limites_retrait_min_m": 4,
+    "limites": "L1 6 m min sur une limite et 4 m min sur les autres ; L2 au moins HF ; opérations groupées : 0 m sur limites internes",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 40,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente ni type de toiture imposé",
+    "stationnement_logement": "selon l'indice porté au plan : secteur 1 : 0,2 place/logt ; 2 : 1 place/logt ; 3, 4, 5 : 1 place pour 65, 55 ou 50 m² de SP, entre 1 et 2 places/logt",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "hauteur_niveaux",
+      "emprise_max_pct",
+      "pleine_terre_min_pct",
+      "recul_voie_min_m",
+      "stationnement_logement"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        707,
+        708
+      ],
+      "hauteur_max_m": [
+        707,
+        708
+      ],
+      "pleine_terre_min_pct": [
+        707,
+        708
+      ],
+      "limites_retrait_min_m": [
+        707,
+        708
+      ],
+      "annexe_hauteur_max_m": [
+        708
+      ],
+      "cloture_voie_max_m": [
+        714
+      ],
+      "cloture_limite_max_m": [
+        715
+      ],
+      "mur_plein_max_m": [
+        714
+      ]
+    },
+    "secteurs": {}
+  }
 }

@@ -1,0 +1,283 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement, sans navigateur). Zone de projet (UP) : règles propres au site. IMPORTANT : dès qu'une règle (hauteur, emprise, recul, pleine terre, stationnement) est portée au plan de zonage ou sur le schéma du chapitre, elle se substitue à la règle écrite (p.5102). Chapitre UP70 lu en entier pages 5083 à 5116 (texte extrait par API ; pages de couverture 5083-5084 sans texte). Pas de « caractère de la zone » dans le chapitre : la vocation vient du libellé du Géoportail et des indices du texte. Non lus : plan de zonage, schémas en image, document « dispositions relatives à l'environnement et aux continuités écologiques, aux paysages et au patrimoine », liste des dispositions en faveur de la diversité de l'habitat, OAP, annexes (PPRI, PEB, servitudes). Le texte extrait perd parfois « ti » ; les tableaux sont aplatis.",
+  "document": {
+    "nom": "PLU 3.1 de Bordeaux Métropole (PLUi), règlement, pièces écrites par zones (pied de page : 11e modification du PLU)",
+    "partition": "DU_243300316",
+    "gpu_doc_id": "0b6c6621184959caf3fa5b684f929657",
+    "idurba": "243300316_PLUI_20260505",
+    "fichier": "243300316_reglement_20260505.pdf",
+    "approbation": "2026-05-05",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (243300316_PLUi_20260505, publié le 12/05/2026, statut en vigueur). Le pied de page indique « 11e modification du PLU » ; la date de délibération n'a pas été lue",
+    "communes": [
+      "Ambarès-et-Lagrave",
+      "Ambès",
+      "Artigues-près-Bordeaux",
+      "Bassens",
+      "Bègles",
+      "Blanquefort",
+      "Bordeaux",
+      "Bouliac",
+      "Le Bouscat",
+      "Bruges",
+      "Carbon-Blanc",
+      "Cenon",
+      "Eysines",
+      "Floirac",
+      "Gradignan",
+      "Le Haillan",
+      "Lormont",
+      "Martignas-sur-Jalle",
+      "Mérignac",
+      "Parempuyre",
+      "Pessac",
+      "Saint-Aubin-de-Médoc",
+      "Saint-Louis-de-Montferrand",
+      "Saint-Médard-en-Jalles",
+      "Saint-Vincent-de-Paul",
+      "Le Taillan-Médoc",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "communes_note": "liste des 28 communes de Bordeaux Métropole donnée de connaissance générale, non relue dans le règlement écrit (le règlement cite seulement certaines communes, par exemple Saint-Vincent-de-Paul, Ambarès-et-Lagrave, Bassens)",
+    "structure": "PDF unique de plus de 6 000 pages, un chapitre par zone. Zones UP 68 à UP 89 lues pages 4999 à 5688 (AU 1 commence p.5689). Pagination citée = numéro de page du PDF. Les chapitres UP 87, UP 88 et UP 89 portent en pied de page « Mise en compatibilité » (approuvée par délibération du 28 janvier 2022 pour UP 87 et UP 88)."
+  },
+  "zone": "UP70",
+  "commune": "Floirac (secteur du chemin de Beaufeu et du chemin des Plateaux ; règlement commun aux 28 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-08",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de projet sur coteau (chemin de Beaufeu, chemin des Plateaux) : habitat peu dense, hauteurs calées sur l'altitude NGF de l'axe du chemin de Beaufeu",
+    "libelle_geoportail": "Zones de projet, d'aménagement et de renouvellement urbain",
+    "source": "libellé long du Géoportail (WFS zone_urba) et indices du texte du chapitre ; commune repérée par le centroïde d'un polygone de la zone (geo.api.gouv.fr)",
+    "maison_ou_extension": "oui (habitation non interdite, pas de condition propre à la zone) ; extension possible"
+  },
+  "interdits": {
+    "texte": "entrepôt et industrie (sauf extension de l'existant), ICPE et affouillements sauf 1.3 ; camping, caravaning et parcs résidentiels de loisirs ; garages collectifs de caravanes ; stationnement isolé de caravanes ou HLL ; terrains familiaux des gens du voyage (sauf terrains locatifs publics) et résidences démontables d'habitat permanent ; dépôts de ferrailles, déchets, véhicules désaffectés ; atteintes aux éléments repérés au plan de zonage (continuités écologiques, zones humides, patrimoine)",
+    "principe": "les destinations ni interdites ni soumises à conditions sont autorisées",
+    "pages": [
+      5089
+    ]
+  },
+  "autorises_sous_conditions": {
+    "entrepot_industrie": {
+      "texte": "extension mesurée des entrepôts existants ; industrie existante : extension dans la limite de 20 % de la SP avant travaux",
+      "page": 5090
+    },
+    "diversite_sociale": {
+      "texte": "SMS selon la liste dédiée (1.3.3)",
+      "page": 5090
+    },
+    "reconstruction": {
+      "texte": "reconstruction à l'identique d'un bâtiment régulièrement édifié détruit ou démoli depuis moins de 10 ans ; si démolition volontaire, seulement si une construction équivalente est impossible avec le règlement",
+      "page": 5090
+    },
+    "risques_nuisances": {
+      "texte": "conditions relatives à la salubrité, aux risques et aux nuisances (1.3.4) : R.111-2, zones inondables repérées, bruit des infrastructures",
+      "page": 5090
+    }
+  },
+  "acces": {
+    "regle": "accès sûr ; accès mutualisés à privilégier ; sur la voie la moins gênante ; au moins 10 m des intersections (terrains d'angle de 14 m de façade ou moins : partie la plus éloignée de l'angle) ; rampe de parking : plateau de 4 m à 5 % maximum sur les 5 premiers mètres",
+    "largeur": "1 logement : entre 2,40 m et 3 m ; plus d'un logement ou autres destinations : 3 m (sens unique alterné) ou 5,50 m (double sens)",
+    "bande_acces": "constructibilité par nouvelle bande d'accès ou servitude de passage portée au plan de zonage ; si interdite, seules extensions et surélévations mesurées en second rang",
+    "pages": [
+      5112,
+      5113
+    ]
+  },
+  "emprise": {
+    "max_pct": 35,
+    "regle": "EB ≤ 35 % maximum",
+    "pages": [
+      5103
+    ],
+    "definition": "emprise bâtie = projection au sol des volumes bâtis (différente de l'emprise au sol du Code). Non comptés : parties à 60 cm au plus du sol (piscines non couvertes), par logement une construction de 10 m² au plus et moins de 2,50 m de haut, débords jusqu'à 1 m, balcons jusqu'à 1,50 m, murs de clôture, abris vélos ouverts, dispositifs EnR, composteurs",
+    "definition_page": 5097
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "dans une bande de 60 m parallèle au chemin de Beaufeu : HT ≤ cote NGF de l'axe du chemin au point le plus proche + 7 m, et HT ≤ 9 m par rapport au terrain naturel en tout point ; au-delà : NGF de l'axe + 11 m et 15 m par rapport au terrain naturel",
+    "pages": [
+      5103
+    ],
+    "mesure": "HF : hauteur de façade ; HT : hauteur totale. Non comptés : cheminées, dispositifs EnR, garde-corps ajourés, épaisseur des toitures végétalisées, sur-hauteur d'acrotère de sécurité de 1,10 m maximum. HF (A) au plan : attique en retrait de 2,50 m. Terrain ou voie en pente : mesure par séquences de 20 m maximum",
+    "mesure_pages": [
+      5099,
+      5105
+    ]
+  },
+  "recul_voie": {
+    "min_m": null,
+    "regle": "cas général non réglementé ; R ≥ 8 m le long du chemin de Beaufeu et du chemin des Plateaux",
+    "page": 5103,
+    "dans_la_marge": "dans la marge de recul seuls admis : débords et dispositifs jusqu'à 1 m, balcons jusqu'à 1,50 m, clôtures, auvents, emmarchements, constructions à 60 cm au plus du sol SAUF piscines, locaux poubelles, places de stationnement prévues au 2.4.4.2"
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H avec un minimum de 4 m (L1 et L2)",
+    "min_m": 4,
+    "pages": [
+      5103
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "pas de distance minimale chiffrée entre constructions sur un même terrain dans le chapitre",
+    "pages": [
+      5103
+    ]
+  },
+  "aspect_general": {
+    "texte": "adaptation au caractère des lieux, aux paysages et à la conception bioclimatique ; double orientation des logements privilégiée ; matériaux clairs à albédo élevé, biosourcés ou de réemploi privilégiés ; aucun matériau à recouvrir laissé nu ; capteurs solaires intégrés à la composition, non encastrés admis",
+    "pages": [
+      5106
+    ]
+  },
+  "toiture": {
+    "types": "aucun type ni pente imposé",
+    "pente_deg": null,
+    "regles": "installations techniques en toiture intégrées ou traitées ; toiture terrasse : végétalisation et/ou panneaux photovoltaïques à privilégier",
+    "page": 5106
+  },
+  "facades": {
+    "regles": "façades d'angle et pignons traités avec la même qualité ; protections solaires externes sur les baies exposées est-sud-ouest ; climatiseurs et pompes à chaleur non visibles de l'espace public ; rez-de-chaussée sur rue sans locaux aveugles",
+    "pages": [
+      5106
+    ]
+  },
+  "ouvertures": {
+    "regles": "baie : ne constitue pas une baie une ouverture à plus de 2,60 m du plancher en rez-de-chaussée ou 1,90 m à l'étage, un châssis de toit sans vue directe, une porte pleine, un châssis fixe translucide ; une baie à vue droite peut déclencher des retraits majorés",
+    "pages": [
+      5098
+    ]
+  },
+  "annexes": {
+    "annexe_habitation": "une seule annexe par logement (garage, dépendance) sans accès direct avec l'habitation, non constitutive d'un logement : admise dans les marges de retrait et sans cercle de pleine terre si emprise de 30 m² au plus, HT 4,50 m au plus, HF 3,50 m au plus et sans baie avec vue droite sur le voisin",
+    "emprise_max_m2": 30,
+    "hauteur_totale_max_m": 4.5,
+    "hauteur_facade_max_m": 3.5,
+    "petite_construction": "abri de jardin, réserve à bois : une par logement, 10 m² au plus et HT 2,50 m au plus, sans tenir compte des retraits ni de l'emprise ni du cercle de pleine terre, avec un recul minimum de 3 m",
+    "nature": "règles « autorisées ou imposées selon le cas » (2.3)",
+    "page": 5104
+  },
+  "piscines": {
+    "regle": "construction principale existante avant le PLU 3.1 : une piscine par logement de 60 cm de haut au plus, recul minimum 3 m, pourcentage de pleine terre respecté (cercle non exigé)",
+    "maison_neuve": "pas de règle propre : règles générales (retraits, emprise, pleine terre) à appliquer",
+    "emprise": "piscine non couverte à 60 cm au plus du sol non comptée dans l'emprise bâtie",
+    "pleine_terre": "bassins étanches interdits dans les espaces de pleine terre",
+    "recul_voie": "piscines exclues des ouvrages admis dans la marge de recul",
+    "pages": [
+      5104,
+      5097,
+      5100
+    ]
+  },
+  "clotures": {
+    "sur_voie": "sur le domaine public ou dans la marge de recul : mur plein de 1,20 m au plus, ou claire-voie sur mur bahut de 1 m au plus, total 1,60 m au plus ; de préférence doublée d'une haie ; portail de hauteur différente possible",
+    "hauteur_max_voie_m": 1.6,
+    "mur_plein_max_m": 1.2,
+    "limites_separatives": "au-delà d'une marge de 3 m depuis la voie : 2 m au plus",
+    "hauteur_max_ls_m": 2,
+    "bordure_A_N_EBC": "murs pleins interdits en bordure de zone A ou N, d'EBC ou de protection paysagère : clôtures perméables à la petite faune",
+    "inondation": "clôtures transparentes à l'eau si terrain inondable",
+    "pages": [
+      5108,
+      5109
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 50,
+    "texte": "EPT ≥ 50 % du terrain avec un cercle de 10 m de diamètre en pleine terre ; coefficient de végétalisation 5 % en plus",
+    "pages": [
+      5103
+    ],
+    "definition": "pleine terre : sol non artificialisé, sans construction même enterrée ; interdits : voiries, bandes d'accès, stationnement, bassins étanches (piscines), fosses ; admis : géothermie horizontale, arrosage enterré, clôtures. La moitié au moins d'un seul tenant",
+    "definition_page": 5100,
+    "plantations": "arbres à 2 m au moins des constructions ; arbres de 1,60 m de circonférence et plus conservés ; arbre de moyen ou grand développement coupé remplacé par deux ; opération de plus de 5 logements : 20 % des EPT à usage collectif ; rien sous le houppier des arbres conservés",
+    "plantations_page": 5110
+  },
+  "stationnement": {
+    "logement": "secteur 4 : 1 place minimum pour 55 m² de surface de plancher, entre 1 et 2 places par logement",
+    "existant": "normes non applicables si la surface de plancher créée est de 40 m² au plus (au-delà, calcul sur la surface créée moins 40 m²) ; habitation existante de 130 m² au plus sans nouveau logement : non applicables jusqu'à 170 m² après travaux ; tout nouveau logement déclenche la norme (sauf logement locatif social aidé)",
+    "velos": "opérations de 2 logements et plus : local vélos (5 % de la surface de plancher, 5 m² minimum, ou 3 % avec hauteur sous plafond de 3 m et accroches à étage)",
+    "pages": [
+      5094,
+      5095
+    ]
+  },
+  "reseaux": {
+    "eaux_pluviales": "infiltration ou rejet au milieu naturel en priorité, sinon caniveau, fossé ou collecteur ; pompage proscrit ; surface imperméabilisée projetée de plus de 100 m² : solution de gestion à présenter, rejet plafonné à 3 l/s/ha",
+    "eaux_usees": "réseau collectif ou assainissement non collectif selon le secteur",
+    "dechets": "local ou aire de stockage dimensionné pour 3 flux",
+    "pages": [
+      5114,
+      5116
+    ]
+  },
+  "vigilance": [
+    "Maison ou extension d'habitation : oui (habitation non interdite, pas de condition propre à la zone) ; extension possible",
+    "Plan de zonage et schéma du chapitre prioritaires : toute règle qui y est portée se substitue à la règle écrite (p.5102)",
+    "Hauteur double : cote NGF de l'axe du chemin de Beaufeu + 7 m (ou + 11 m) ET 9 m (ou 15 m) au-dessus du terrain naturel : relevé altimétrique indispensable",
+    "Cas particuliers 2.3 « autorisées ou imposées selon le cas » : faculté du service instructeur, pas un droit",
+    "Risques : secteurs à risques naturels ou technologiques (R.111-2) ; zones inondables repérées au plan : hauteurs mesurées depuis la cote de seuil, étage refuge de 3 m possible pour l'habitation existante (2.3.5)",
+    "Éléments repérés au plan (EBC, arbres, continuités écologiques, patrimoine bâti ou paysager, zones humides) : règles dans un document séparé non lu ; murs pleins interdits dans les marges de trame verte ou bleue"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "non réglementé ; 8 m minimum le long des chemins de Beaufeu et des Plateaux",
+    "limites_retrait_min_m": 4,
+    "limites": "L ≥ H, minimum 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente ni type imposé",
+    "stationnement_logement": "1 place pour 55 m² de SP, entre 1 et 2 places par logement",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "hauteur_niveaux",
+      "emprise_max_pct",
+      "pleine_terre_min_pct",
+      "recul_voie_min_m",
+      "stationnement_logement"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        5103
+      ],
+      "limites_retrait_min_m": [
+        5103
+      ],
+      "pleine_terre_min_pct": [
+        5103
+      ],
+      "annexe_hauteur_max_m": [
+        5104
+      ],
+      "cloture_voie_max_m": [
+        5108
+      ],
+      "cloture_limite_max_m": [
+        5108
+      ],
+      "mur_plein_max_m": [
+        5108
+      ]
+    },
+    "secteurs": {}
+  }
+}

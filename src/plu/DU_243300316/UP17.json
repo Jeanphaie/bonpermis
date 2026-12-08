@@ -1,0 +1,234 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). IMPORTANT : toute règle portée au plan de zonage (et, en UP1 et UP2, aux plans au 1/1000e dits « ville de pierre ») se substitue à la règle écrite (2.2, p.3283). Chapitre UP17 : pages 3264 à 3293 (couverture de 2 pages en image). Lus en texte et relus pour la zone : 1.2, 1.3.2, 1.4.1.3 (norme de stationnement), 2.2 (tableau), 2.3.1, 2.3.5, 2.4.2, et 2.4.1 par comparaison ; les autres articles (destinations, définitions 2.1, stationnement hors tableau, aspect, plantations, accès, réseaux) sont présumés identiques aux zones UM et UP voisines après comparaison automatique, sans relecture phrase à phrase. Schémas de secteurs en image non lisibles. Pas de « caractère de la zone » : la vocation est déduite du libellé Géoportail et des règles. Localisation : Bordeaux (déduit de la position, rive droite près de la Garonne ; non vérifié). Non lus : plans de zonage, document environnement et patrimoine, OAP, annexes.",
+  "document": {
+    "nom": "PLU 3.1 de Bordeaux Métropole (PLUi), règlement, pièces écrites par zones (pied de page : 11e modification du PLU)",
+    "partition": "DU_243300316",
+    "gpu_doc_id": "0b6c6621184959caf3fa5b684f929657",
+    "idurba": "243300316_PLUI_20260505",
+    "fichier": "243300316_reglement_20260505.pdf",
+    "approbation": "2026-05-05",
+    "approbation_a_verifier": "date tirée du nom du document sur le Géoportail de l'urbanisme (243300316_PLUi_20260505, publié le 12/05/2026, statut en vigueur). Le pied de page indique « 11e modification du PLU » ; la date de délibération n'a pas été lue",
+    "communes": [
+      "Ambarès-et-Lagrave",
+      "Ambès",
+      "Artigues-près-Bordeaux",
+      "Bassens",
+      "Bègles",
+      "Blanquefort",
+      "Bordeaux",
+      "Bouliac",
+      "Le Bouscat",
+      "Bruges",
+      "Carbon-Blanc",
+      "Cenon",
+      "Eysines",
+      "Floirac",
+      "Gradignan",
+      "Le Haillan",
+      "Lormont",
+      "Martignas-sur-Jalle",
+      "Mérignac",
+      "Parempuyre",
+      "Pessac",
+      "Saint-Aubin-de-Médoc",
+      "Saint-Louis-de-Montferrand",
+      "Saint-Médard-en-Jalles",
+      "Saint-Vincent-de-Paul",
+      "Le Taillan-Médoc",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "communes_note": "liste des 28 communes de Bordeaux Métropole donnée de connaissance générale, non relue dans le règlement écrit (le règlement cite seulement certaines communes, par exemple Saint-Vincent-de-Paul, Ambarès-et-Lagrave, Bassens)",
+    "structure": "PDF unique de plus de 6 000 pages, un chapitre complet par zone (couverture de 2 pages en image, sommaire, puis articles). Zones UP 1 à UP 22 aux pages 2660 à 3472 (UP 23 à partir de 3473). Pagination citée = numéro de page du PDF"
+  },
+  "zone": "UP17",
+  "commune": "Bordeaux",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-08",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de projet urbain mixte de grande hauteur (HF 40 m), industrie compatible admise",
+    "localisation": "Bordeaux (déduit de la position, rive droite près de la Garonne ; non vérifié)",
+    "pages": [
+      3284
+    ]
+  },
+  "interdits": {
+    "texte": "industrie (sauf 1.3), installations classées (sauf 1.3), affouillements (sauf 1.3), camping, caravanes, terrains familiaux (sauf locatifs publics), résidences démontables, dépôts",
+    "principe": "l'habitation n'est ni interdite ni soumise à conditions : autorisée",
+    "pages": [
+      3270
+    ]
+  },
+  "autorises_sous_conditions": {
+    "texte": "industrie compatible avec la vocation et l'habitat ; industrie existante +20 % de surface de plancher ; diversité sociale (SMS et secteurs de diversité sociale du plan) ; risques, ICPE compatibles, cote du rez-de-chaussée 15 cm au-dessus du fil d'eau",
+    "pages": [
+      3271
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "EB non réglementée",
+    "pages": [
+      3284
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "HF = 40 m ou portée au plan de zonage ; +3 m si pleine terre ou CV +10 points",
+    "pages": [
+      3284
+    ]
+  },
+  "recul_voie": {
+    "min_m": 0,
+    "regle": "R ≥ 0 m",
+    "pages": [
+      3284
+    ]
+  },
+  "limites_separatives": {
+    "min_m": 0,
+    "regle": "L ≥ 0 m",
+    "pages": [
+      3284
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "non réglementé dans le chapitre"
+  },
+  "regles_communes_2_2": {
+    "texte": "implantation selon le site (constructions voisines, topographie, arbres : rien sous le houppier des arbres conservés), vues sur les espaces verts ; règles écrites et/ou au plan de zonage, le plan se substituant à l'écrit ; lotissement ou division : règles appliquées à chaque lot",
+    "pages": [
+      3283
+    ]
+  },
+  "existant": {
+    "texte": "travaux sur constructions existantes : mêmes règles que le neuf ; construction non conforme : extension ou surélévation sans aggraver l'écart",
+    "pages": [
+      3284
+    ]
+  },
+  "aspect_general": {
+    "texte": "adaptation au caractère des lieux, conception bioclimatique, matériaux clairs à albédo élevé à privilégier, installations techniques intégrées, climatiseurs et pompes à chaleur non visibles de l'espace public ; dispositions communes présumées identiques aux zones UM",
+    "pages": [
+      3287
+    ]
+  },
+  "toiture": {
+    "types": "aucun type ni pente imposé dans le texte ; toiture terrasse : végétalisation et/ou photovoltaïque à privilégier ; installations techniques intégrées",
+    "pente_deg": null,
+    "pages": [
+      3287
+    ]
+  },
+  "annexes": {
+    "texte": "2.3.1 « Piscines et constructions annexes à l'habitation de faibles dimensions » : sans objet. Annexes et piscines suivent les règles générales de la zone (emprise, implantation, hauteur)",
+    "pages": [
+      3284
+    ]
+  },
+  "piscines": {
+    "regle": "pas de règle propre (2.3.1 sans objet) : règles générales de la zone ; piscine non couverte de 60 cm au plus non comptée dans l'emprise bâtie et exclue des ouvrages admis dans la marge de recul (définitions 2.1)",
+    "pages": [
+      3278,
+      3284
+    ]
+  },
+  "clotures": {
+    "regle": "pas de hauteur fixée : intégration aux séquences urbaines, harmonie avec la construction",
+    "hauteur_max_voie_m": null,
+    "hauteur_max_ls_m": null,
+    "pages": [
+      3288
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "non réglementé ; coefficient de végétalisation 5 % en plus",
+    "pages": [
+      3284
+    ]
+  },
+  "hauteurs_differentes": {
+    "texte": "extension ou surélévation d'un existant plus haut jusqu'à sa hauteur ; limite de deux zones : hauteur inférieure imposable ; terrain en pente : mesure par séquences de 20 m ; zone inondable : hauteurs depuis la cote de seuil, étage refuge de 3 m",
+    "pages": [
+      3286
+    ]
+  },
+  "stationnement": {
+    "logement": "0,2 place minimum par logement",
+    "regles_communes": "modalités de calcul communes (existant : habitation de 130 m² au plus sans nouveau logement exemptée jusqu'à 170 m² après travaux ; tout nouveau logement déclenche la norme ; logement social aidé entre 0 et 1 place ; à moins de 500 m d'une gare ou d'un TCSP, 1 place par logement au plus)",
+    "velos": "local vélos pour les opérations de logements (1.4.2), non détaillé ici",
+    "pages": [
+      3273,
+      3275
+    ]
+  },
+  "acces": {
+    "regle": "dispositions communes du chapitre 3 (accès sûrs, largeurs selon le nombre de logements, bande d'accès), présumées identiques aux zones UM, non relues phrase à phrase",
+    "pages": [
+      3290
+    ]
+  },
+  "reseaux": {
+    "texte": "eau potable par le réseau ; eaux pluviales gérées sur le terrain en priorité (infiltration) ; assainissement collectif ou non collectif selon le secteur ; local déchets 3 flux ; raccordement au réseau de chaleur classé s'il existe. Dispositions présumées identiques aux zones UM",
+    "pages": [
+      3291,
+      3292
+    ]
+  },
+  "performances_energetiques": "tout projet de construction neuve de plus de 1 000 m² de surface de plancher : énergies renouvelables ou végétalisation performante (selon zones) ; 2.3.6 le cas échéant",
+  "vigilance": [
+    "Toute règle portée au plan de zonage au 1/5000e (et à sa légende) se substitue à la règle écrite (2.2, p.3283)",
+    "Cas particuliers du 2.3 « autorisés ou imposés selon le cas » : faculté du service instructeur, pas un droit",
+    "Risques (inondation, PPRI, R.111-2), PEB de l'aéroport, bruit des infrastructures, éléments repérés au plan (EBC, continuités écologiques, patrimoine), servitudes de mixité sociale et emplacements réservés : documents séparés non lus",
+    "Articles communs (destinations, stationnement hors tableau, définitions 2.1, aspect, plantations, accès, réseaux) non relus phrase à phrase : présumés identiques aux zones UM",
+    "Maison et extension juridiquement possibles (habitation autorisée), mais zone de projet urbain dense : règles pensées pour des opérations d'ensemble"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 40,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 0,
+    "recul_voie": "R ≥ 0 m",
+    "limites_retrait_min_m": 0,
+    "limites": "L ≥ 0 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente ni type de toiture imposé",
+    "stationnement_logement": "0,2 place minimum par logement",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "recul_voie_min_m",
+      "limites_retrait_min_m",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        3284
+      ],
+      "limites_retrait_min_m": [
+        3284
+      ],
+      "hauteur_max_m": [
+        3284
+      ]
+    },
+    "secteurs": {}
+  }
+}
