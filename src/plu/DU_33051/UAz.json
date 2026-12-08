@@ -202,5 +202,94 @@
     "Voie ferrée : bande de 20 m pour l'habitat, consultation SNCF, bruit sur 250 m (p.14, 16, 46)",
     "Risques communs : PPRIF (feu de forêt), inondation et remontées de nappe, loi Littoral (p.16, 17)",
     "Aucune pleine terre exigée sur les îlots E1, E2 et E3 (p.51)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 12,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou en retrait, en harmonie avec l'existant et selon les OAP ; 20 m de la voie ferrée pour l'habitat",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite si façade sans baies, sinon 3 m (vues secondaires) ou 6 m (vues principales)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35 % maximum (UAz, UAz1) ; toiture terrasse obligatoirement plantée",
+    "stationnement_logement": "1 place minimum par logement ; logement individuel : 2e place au-delà de 70 m² de SP",
+    "pleine_terre": "habitat : 10 % du terrain en espaces verts collectifs de pleine terre ; activités et opérations mixtes : 30 % d'espaces verts (pleine terre, dalle ou toiture)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        24,
+        47
+      ],
+      "hauteur_max_m": [
+        47,
+        48
+      ],
+      "hauteur_egout_max_m": [
+        47,
+        48
+      ],
+      "annexe_hauteur_max_m": [
+        47,
+        48
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        49
+      ],
+      "cloture_limite_max_m": [
+        49
+      ]
+    },
+    "secteurs": {
+      "UAz1": {
+        "hauteur_max_m": 9,
+        "hauteur_egout_max_m": 6,
+        "annexe_hauteur_max_m": 2.5,
+        "pages": {
+          "hauteur_max_m": [
+            47,
+            48
+          ],
+          "hauteur_egout_max_m": [
+            47,
+            48
+          ],
+          "annexe_hauteur_max_m": [
+            47,
+            48
+          ]
+        }
+      },
+      "UAz2": {
+        "hauteur_max_m": 18,
+        "hauteur_egout_max_m": 15,
+        "annexe_hauteur_max_m": null,
+        "pente_toit": "pente non fixée ; toiture terrasse obligatoirement plantée",
+        "pages": {
+          "hauteur_max_m": [
+            47,
+            48
+          ],
+          "hauteur_egout_max_m": [
+            47,
+            48
+          ]
+        }
+      }
+    }
+  }
 }

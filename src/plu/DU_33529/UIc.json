@@ -225,5 +225,66 @@
     "Incohérence entre la présentation des secteurs (p.8 : hébergement en UIc, habitat en étage en UIch) et le tableau (p.140) ; à confirmer sur le PDF",
     "Recul de 20 m imposé en limite des zones UA, UB, UC, UD et UD2 (p.144)",
     "Maison individuelle : non. Logement seulement en UIch à partir du R+1 au-dessus d'un commerce (p.140)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "20 m de l'axe de la RD112, 8 m de l'alignement des autres voies (plusieurs voies : 6 m sur les autres)",
+    "limites_retrait_min_m": 6,
+    "limites": "discontinu, 6 m de toutes les limites ; 20 m de la limite des zones UA, UB, UC, UD, UD2 ; annexes non accolées en limite (3 m de haut au plus) ou à 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "precisions": "Hauteur non réglementée en UIc et UIc* ; clôture sur voie : mur bahut de 1,40 m au plus surmonté d'un grillage, en limite grillage rigide",
+    "pages": {
+      "emprise_max_pct": [
+        144
+      ],
+      "limites_retrait_min_m": [
+        143,
+        144
+      ],
+      "pleine_terre_min_pct": [
+        146
+      ],
+      "cloture_voie_max_m": [
+        144,
+        145
+      ],
+      "cloture_limite_max_m": [
+        144,
+        145
+      ],
+      "piscine_limite_min_m": [
+        143,
+        144
+      ]
+    },
+    "secteurs": {
+      "UIc*": {
+        "limites": "continu (6 m du fond), semi-continu ou discontinu, 6 m ; 20 m de la limite des zones UA, UB, UC, UD, UD2 ; annexes non accolées en limite (3 m de haut au plus) ou à 4 m"
+      },
+      "UIch": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_point": "faitage",
+        "stationnement_logement": "collectif : 1 place jusqu'au T3, 2 à partir du T4, 1 par logement aidé",
+        "precisions": "Logement seulement en étage (à partir du R+1) au-dessus d'un commerce ; hauteur 11,5 m au faîtage, 8,5 m en limite avec les zones UC et UD2"
+      }
+    }
+  }
 }

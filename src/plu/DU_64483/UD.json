@@ -191,5 +191,55 @@
     "SDU : extension limitée à 25 % de la surface de plancher par bâtiment, commerces interdits (p.88)",
     "AVAP-SPR (3a, 3b, 3f) et PPRi (renvoi à l'article 11 au lieu de 12 des dispositions générales)",
     "Maison individuelle : possible en UD hors bande littorale et SDU, dans la limite de 15 % d'emprise et R+1. Extension d'habitation : possible ; en UDa seulement 20 % de l'emprise existante sans nouvel hébergement"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 15,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de la limite d'emprise si plateforme de plus de 10 m, 10 m de l'axe si moins de 10 m (sauf marge de recul au plan)",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou D ≥ H - 3 m, min 2 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, deux pans ou deux pans et croupes, tuiles canal ; toit plat si architecture contemporaine",
+    "stationnement_logement": "2 places par logement (1 pour un seul logement)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        93
+      ],
+      "limites_retrait_min_m": [
+        91
+      ],
+      "entre_constructions_min_m": [
+        92
+      ],
+      "cloture_voie_max_m": [
+        98
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      },
+      "UDa-rtc": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

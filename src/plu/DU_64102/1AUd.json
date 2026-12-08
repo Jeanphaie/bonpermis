@@ -218,5 +218,78 @@
     "Extension d'habitation existante : possible dans les mêmes conditions",
     "1AUdb ZAC d'Arrousets : plafond global de 10 870 m² de surface de plancher et plan 3B-3 (non lu)",
     "Hauteur de façade de 6,50 m seulement"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 6.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "voie de plus de 10 m : retrait d'au moins 5 m de l'alignement ; voie de 10 m ou moins : 10 m de l'axe au moins ; ou marge de recul graphique",
+    "limites_retrait_min_m": 2,
+    "limites": "sur une limite ou à 2 m au moins, avec D au moins H - 3",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": 1,
+    "toit_plat": null,
+    "pente_toit": "pentes traditionnelles de 35 à 45 % ; autres pentes admises seulement pour des technologies particulières",
+    "stationnement_logement": "1,8 place par logement",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        312,
+        313
+      ],
+      "recul_voie_min_m": [
+        310,
+        311
+      ],
+      "limites_retrait_min_m": [
+        311,
+        312
+      ],
+      "cloture_voie_max_m": [
+        315,
+        316
+      ],
+      "cloture_limite_max_m": [
+        316
+      ],
+      "mur_plein_max_m": [
+        315,
+        316
+      ],
+      "piscine_limite_min_m": [
+        311
+      ]
+    },
+    "secteurs": {
+      "1AUdb": {
+        "recul_voie": "alignement obligatoire graphique avec retraits ponctuels hors angles",
+        "cloture_voie_max_m": 1.4,
+        "cloture_limite_max_m": null,
+        "mur_plein_max_m": 0.6,
+        "pages": {
+          "cloture_voie_max_m": [
+            315,
+            316
+          ],
+          "mur_plein_max_m": [
+            315,
+            316
+          ]
+        }
+      }
+    }
+  }
 }

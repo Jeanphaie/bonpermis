@@ -242,5 +242,107 @@
     "AVAP-SPR (2, 3a, 3d, 3f, 3g) et PPRi (renvoi à l'article 11 des dispositions générales au lieu de 12) (p.63, 64)",
     "Reculs A63 (60 m ou 40 m) et RD 810 hors agglomération (35 m ou 25 m) matérialisés au plan (p.67)",
     "Maison individuelle et extension d'habitation : possibles en UC, dans la limite de l'emprise, des niveaux et des surfaces végétalisées du secteur ; dans les SDU de UCa, seulement l'extension limitée des constructions existantes semble visée ; bande littorale inconstructible"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de la limite d'emprise si plateforme de plus de 10 m, 10 m de l'axe si moins de 10 m (sauf marge de recul au plan) ; A63 : 60 m de l'axe (habitation) ; RD 810 hors agglomération : 35 m",
+    "limites_retrait_min_m": 2,
+    "limites": "UCa, UCb : en limite ou D ≥ H - 3 m ; UCc : D ≥ H/2 ; UCd : ordre continu ; dans tous les cas en limite ou min 2 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, deux pans ou deux pans et croupes, tuiles canal ; toit plat si architecture contemporaine",
+    "stationnement_logement": "2 places par logement (1 pour un seul logement) ; 1 place à moins de 500 m de la gare",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        68,
+        69
+      ],
+      "cloture_voie_max_m": [
+        75
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 25,
+        "hauteur_niveaux": "R+1",
+        "entre_constructions_min_m": 10,
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ],
+          "entre_constructions_min_m": [
+            69
+          ]
+        }
+      },
+      "UCa-epr": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 20,
+        "hauteur_niveaux": "R+1",
+        "entre_constructions_min_m": 10,
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ],
+          "entre_constructions_min_m": [
+            69
+          ]
+        }
+      },
+      "UCb": {
+        "emprise_max_pct": 40,
+        "hauteur_niveaux": "R+1+C",
+        "entre_constructions_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ],
+          "entre_constructions_min_m": [
+            69
+          ]
+        }
+      },
+      "UCc": {
+        "emprise_max_pct": 60,
+        "hauteur_niveaux": "R+2",
+        "entre_constructions_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ],
+          "entre_constructions_min_m": [
+            69
+          ]
+        }
+      },
+      "UCd": {
+        "hauteur_niveaux": "R+1",
+        "entre_constructions_min_m": 2,
+        "pages": {
+          "entre_constructions_min_m": [
+            69
+          ]
+        }
+      }
+    }
+  }
 }

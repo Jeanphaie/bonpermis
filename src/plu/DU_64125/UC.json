@@ -263,5 +263,82 @@
     "Pylônes hertziens interdits à l'article UC 1 et admis sous conditions à l'article UC 2 : incohérence",
     "Canalisations de transport de matières dangereuses : zones de danger à vérifier aux servitudes",
     "Pleine terre de 35 % cumulée avec 25 % d'emprise : vérifier le bilan des surfaces (accès, terrasses, piscine ne sont pas de la pleine terre)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement existant ou à créer, débords de toit exclus ; autres implantations possibles (opération d'ensemble, continuité d'alignement, îlot)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum, et D >= h - 3 m (pignons en limite : 1 m de dépassement)",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 35,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm minimum ; toiture-terrasse limitée à 25 % de l'emprise (accessible ou végétalisée) ; tropéziennes interdites",
+    "stationnement_logement": "1 place pour 50 m² de SP, minimum 2 places par logement ; collectif : 1 place visiteur par tranche de 3 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        49,
+        50
+      ],
+      "cloture_limite_max_m": [
+        49,
+        50
+      ],
+      "mur_plein_max_m": [
+        49,
+        50
+      ],
+      "piscine_limite_min_m": [
+        45
+      ],
+      "emprise_max_pct": [
+        46
+      ],
+      "hauteur_max_m": [
+        46
+      ],
+      "hauteur_egout_max_m": [
+        46
+      ],
+      "recul_voie_min_m": [
+        45
+      ],
+      "limites_retrait_min_m": [
+        45
+      ],
+      "entre_constructions_min_m": [
+        46
+      ],
+      "pleine_terre_min_pct": [
+        52,
+        53
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            46
+          ]
+        }
+      },
+      "UCr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
 }

@@ -271,5 +271,118 @@
     "Exceptions de recul : appréciation du service instructeur (sécurité, intégration), pas un droit (p.53)",
     "Retrait de 5 m des fossés et crastes (p.54)",
     "Couvert boisé : risque feu de forêt, débroussaillement et bande de 12 m vis-à-vis de la forêt (p.10)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 80,
+    "hauteur_max_m": 7,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4.7,
+    "recul_voie_min_m": null,
+    "recul_voie": "sauf ligne de recul au plan : entre l'alignement et 3 m (alignement limité à 60 % si linéaire de 20 m ou plus) ; 5 m minimum le long de la VC 16",
+    "limites_retrait_min_m": 2.5,
+    "limites": "en limite ou 2,5 m minimum ; marge de recul du plan sur les rives du lac",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.3,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "autorise",
+    "pente_toit": "2 pentes ou plus, tuiles de terre cuite (tuiles bois pour constructions bois) ; annexes séparées à une pente admises",
+    "stationnement_logement": "1 place jusqu'à 200 m² de SP, puis 1 place par tranche entamée de 75 m²",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        55
+      ],
+      "hauteur_max_m": [
+        56
+      ],
+      "hauteur_egout_max_m": [
+        56
+      ],
+      "annexe_hauteur_max_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        54
+      ],
+      "pleine_terre_min_pct": [
+        64,
+        198
+      ],
+      "cloture_voie_max_m": [
+        62
+      ],
+      "cloture_limite_max_m": [
+        62
+      ],
+      "mur_plein_max_m": [
+        62
+      ],
+      "piscine_limite_min_m": [
+        54
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 5.2,
+        "hauteur_egout_max_m": 4.2,
+        "limites": "retrait de 2,5 m, en limite sur une seule limite",
+        "pages": {
+          "emprise_max_pct": [
+            55
+          ],
+          "hauteur_max_m": [
+            56
+          ],
+          "hauteur_egout_max_m": [
+            56
+          ]
+        }
+      },
+      "UCb": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 5.2,
+        "hauteur_egout_max_m": 4.2,
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "recul_voie": "lignes de recul portées au plan de zonage",
+        "pages": {
+          "emprise_max_pct": [
+            55
+          ],
+          "hauteur_max_m": [
+            56
+          ],
+          "hauteur_egout_max_m": [
+            56
+          ]
+        }
+      },
+      "UCc": {
+        "emprise_max_pct": 60,
+        "pages": {
+          "emprise_max_pct": [
+            55
+          ]
+        }
+      },
+      "UCL": {
+        "emprise_max_pct": 60,
+        "pages": {
+          "emprise_max_pct": [
+            55
+          ]
+        }
+      }
+    }
+  }
 }

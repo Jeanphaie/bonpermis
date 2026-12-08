@@ -246,5 +246,61 @@
     "EBC, emplacements réservés, éléments de paysage L.151-19 et secteurs de mixité sociale : règlement graphique non lu (p.10-11)",
     "Clôtures soumises à déclaration préalable sur toute la commune selon la définition 6.17 (p.17)",
     "Transformation d'un garage en pièce habitable : une place de stationnement doit être recréée sur l'unité foncière (p.17)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "constructions 5 m minimum des voies, 4 m des autres emprises ; installations 3 m ; limite d'alignement du plan en façade littorale",
+    "limites_retrait_min_m": null,
+    "limites": "non réglementé en UE, UEa, UEl ; UEch : continu ou semi-continu, sinon 4 m ; secteurs PPRISM : H/2 min 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "20 à 40 %, tuiles terre cuite, deux pans minimum (plus fort admis pour le style arcachonnais)",
+    "stationnement_logement": "1,2 place si logement de moins de 55 m² de SP, 1 place si locatif aidé, 2 places sinon",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        14,
+        15,
+        48
+      ],
+      "cloture_voie_max_m": [
+        51
+      ]
+    },
+    "secteurs": {
+      "UEch": {
+        "limites_retrait_min_m": 4,
+        "limites": "latérales : continu ou semi-continu, sinon 4 m minimum ; fond 4 m minimum",
+        "entre_constructions_min_m": 4,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "limites_retrait_min_m": [
+            48,
+            49
+          ],
+          "entre_constructions_min_m": [
+            49
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      }
+    }
+  }
 }

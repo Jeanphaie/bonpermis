@@ -164,5 +164,57 @@
     "UEm (Citadelle) : abords de monument historique, avis ABF",
     "UEv : installation de traitement des déchets, reculs de 30 et 40 m",
     "Articles 3, 4, 8, 12 et gabarit non relus en détail"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "voie de plus de 10 m : à l'alignement ou retrait d'au moins 5 m ; voie de 10 m ou moins : 10 m de l'axe au moins ou marge de recul ; UEv : 30 m de l'axe de la RD 817, 40 m de l'axe de l'autoroute",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou à 2 m au moins, avec D au moins H - 3 ; UEv : 7 m au moins",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        231
+      ],
+      "cloture_voie_max_m": [
+        236
+      ],
+      "cloture_limite_max_m": [
+        236
+      ],
+      "mur_plein_max_m": [
+        236
+      ]
+    },
+    "secteurs": {
+      "UEv": {
+        "limites_retrait_min_m": 7,
+        "limites": "7 m au moins des limites",
+        "recul_voie": "30 m au moins de l'axe de la RD 817, 40 m au moins de l'axe de l'autoroute",
+        "pages": {
+          "limites_retrait_min_m": [
+            231
+          ]
+        }
+      }
+    }
+  }
 }

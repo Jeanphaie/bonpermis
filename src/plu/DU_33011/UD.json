@@ -212,5 +212,107 @@
     "Reconstruction à l'identique admise après sinistre de moins de 10 ans (p.9)",
     "Exceptions des articles 6, 7, 8 et 10 : elles jouent « à condition de ne pas constituer une gêne pour la sécurité publique et de présenter une bonne intégration », ce qui reste à l'appréciation du service instructeur",
     "Date du document : nom GPU au 16/12/2025 mais page de garde « modification n°1, juin 2023 ». Vérifier en mairie que le règlement en vigueur est bien celui-ci"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 15,
+    "hauteur_max_m": 8,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4.5,
+    "recul_voie_min_m": 15,
+    "recul_voie": "15 m minimum des voies sauf indication graphique ; 30 m du domaine public maritime",
+    "limites_retrait_min_m": 10,
+    "limites": "retrait de 10 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par studio ou T1, 2 places à partir du T2 ; +5 % visiteurs et 5 % PMR",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        10,
+        55
+      ],
+      "hauteur_max_m": [
+        55,
+        56
+      ],
+      "hauteur_egout_max_m": [
+        55,
+        56
+      ],
+      "annexe_hauteur_max_m": [
+        55,
+        56
+      ],
+      "recul_voie_min_m": [
+        53
+      ],
+      "limites_retrait_min_m": [
+        54
+      ],
+      "entre_constructions_min_m": [
+        54,
+        55
+      ],
+      "pleine_terre_min_pct": [
+        59
+      ],
+      "cloture_voie_max_m": [
+        57
+      ],
+      "cloture_limite_max_m": [
+        57
+      ],
+      "mur_plein_max_m": [
+        57
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": 10,
+        "recul_voie_min_m": null,
+        "recul_voie": "aucun recul sur voie fixé ; 30 m du domaine public maritime",
+        "habitation_neuve": null,
+        "extension_habitation": null,
+        "pages": {
+          "emprise_max_pct": [
+            10,
+            55
+          ]
+        }
+      },
+      "UDb": {
+        "emprise_max_pct": 30,
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum",
+        "limites_retrait_min_m": 4,
+        "limites": "en limite ou H/2 min 4 m ; second rang jamais en limite ; 5 m si contiguë à UK, N, Nh ou chemin rural",
+        "toit_plat": "autorise",
+        "pente_toit": "tuile de terre cuite, pente selon la tuile (non chiffrée) ; égouts et faîtages parallèles à la voie",
+        "pages": {
+          "emprise_max_pct": [
+            10,
+            55
+          ],
+          "recul_voie_min_m": [
+            53
+          ],
+          "limites_retrait_min_m": [
+            54
+          ]
+        }
+      }
+    }
+  }
 }

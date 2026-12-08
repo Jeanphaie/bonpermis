@@ -268,5 +268,135 @@
     "Stationnement habitation : 2 places par logement au minimum, plus exigeant qu'en UA et UB (p.65)",
     "Exceptions d'implantation « acceptées » ou « imposées » : faculté du service instructeur",
     "Maison individuelle et extension d'habitation possibles en UC (zone d'habitat aéré), avec emprise 35 %, recul 5 m, hauteur 10,50 m au faîtage hors UCa, sous réserve du PPRL"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 10.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7.5,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "recul de 5 m de l'alignement, construction dans une bande de 25 m (UCc : à l'alignement)",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou L ≥ H - 3 m, min 2 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 40 %, tuiles rouges, au moins deux pentes sur tout ou partie",
+    "stationnement_logement": "1 place par 80 m² de surface de plancher, au moins 2 par logement ; 1 par logement social",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "emprise_max_pct"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        59,
+        60
+      ],
+      "hauteur_max_m": [
+        60
+      ],
+      "hauteur_egout_max_m": [
+        60
+      ],
+      "recul_voie_min_m": [
+        57,
+        58
+      ],
+      "limites_retrait_min_m": [
+        58,
+        59
+      ],
+      "entre_constructions_min_m": [
+        59
+      ],
+      "pleine_terre_min_pct": [
+        66,
+        67
+      ],
+      "cloture_voie_max_m": [
+        62,
+        63
+      ],
+      "cloture_limite_max_m": [
+        62,
+        63
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "hauteur_max_m": 13.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 10.5,
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            60
+          ],
+          "hauteur_egout_max_m": [
+            60
+          ]
+        }
+      },
+      "UCc": {
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement"
+      },
+      "UC1": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null
+      },
+      "UC2": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null
+      },
+      "UC3a": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null
+      },
+      "UC3b": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null
+      },
+      "UC4": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null
+      },
+      "UCp": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      },
+      "UCp1": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null,
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

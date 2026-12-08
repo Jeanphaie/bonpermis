@@ -262,5 +262,63 @@
     "Programmes de 8 logements ou plus : 60 % de logements sociaux (p.69)",
     "Exceptions d'implantation « acceptées » ou « imposées » : faculté du service instructeur",
     "Maison individuelle et extension d'habitation possibles en UD (zone pavillonnaire) : emprise 25 %, retrait de 3 m des limites, R+1 en toiture en pente, 2 places de stationnement par logement, sous réserve du PPRL"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de l'alignement si voie de plus de 10 m, sinon 10 m de l'axe ; bâtiments dans une bande de 15 m depuis cette marge ; ligne de recul du plan",
+    "limites_retrait_min_m": 3,
+    "limites": "L ≥ H - 3 m, min 3 m ; pas en limite (annexes en limite possibles, 2,50 m de haut)",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 40 %, tuiles rouges, au moins deux pentes sur tout ou partie",
+    "stationnement_logement": "1 place par 80 m² de surface de plancher, au moins 2 par logement ; 1 par logement social",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "emprise_max_pct"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        74
+      ],
+      "limites_retrait_min_m": [
+        73
+      ],
+      "entre_constructions_min_m": [
+        74
+      ],
+      "pleine_terre_min_pct": [
+        81,
+        82
+      ],
+      "cloture_voie_max_m": [
+        77
+      ],
+      "cloture_limite_max_m": [
+        77
+      ]
+    },
+    "secteurs": {
+      "UDap": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      },
+      "UDp": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

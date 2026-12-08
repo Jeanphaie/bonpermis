@@ -233,5 +233,66 @@
     "Retrait sur voie plafonné à 5 m : une maison en fond de parcelle n'est pas conforme sauf exceptions",
     "Emprise élevée (0,7) mais espaces libres comptés hors bande de 20 m",
     "Exceptions d'implantation « admises ou imposées » : faculté du service instructeur"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 8.6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "voie de plus de 6 m : à l'alignement ou en retrait de 5 m au plus ; voie de 6 m ou moins : entre 3 et 8 m de l'axe ou selon la marge de recul graphique",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou retrait d'au moins 2 m avec D au moins H - 3 (au-delà de 20 m : en limite par adossement ou retrait de 2 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes traditionnelles de 35 à 45 % citées, autres pentes admises ou imposées ; ouvertures de toit 40 % au plus de la longueur du pan",
+    "stationnement_logement": "1,5 place par logement ; 1,2 en secteur de minoration (3B-8)",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        97
+      ],
+      "hauteur_max_m": [
+        97,
+        98,
+        99,
+        100
+      ],
+      "limites_retrait_min_m": [
+        95,
+        96
+      ],
+      "cloture_voie_max_m": [
+        103
+      ],
+      "cloture_limite_max_m": [
+        103
+      ],
+      "mur_plein_max_m": [
+        103
+      ]
+    },
+    "secteurs": {
+      "UAfa": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": null
+      },
+      "UAfy": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

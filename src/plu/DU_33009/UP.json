@@ -370,5 +370,445 @@
     "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
     "Commune littorale (loi Littoral citée p.6)",
     "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon secteur : 2, 4 ou 6 m ; annexes et garages dans le tiers arrière (sauf UP3)",
+    "limites_retrait_min_m": null,
+    "limites": "selon secteur ; 2,60 m de haut max sur limite",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "pentes recommandées, aucune pente chiffrée ; toit-terrasse végétalisé",
+    "stationnement_logement": "1 place et 2 vélos par maison ; collectif 1 à 1,5 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        101
+      ],
+      "entre_constructions_min_m": [
+        98
+      ],
+      "mur_plein_max_m": [
+        102,
+        103
+      ]
+    },
+    "secteurs": {
+      "UP1": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m min ; piscines 4 m",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m min de toutes les limites",
+        "piscine_limite_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP2": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 6,
+        "recul_voie": "6 m min ; piscines 4 m",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m min de toutes les limites (annexes comprises)",
+        "piscine_limite_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP3": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m min pour toutes constructions, annexes et piscines",
+        "limites_retrait_min_m": 2,
+        "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes",
+        "piscine_limite_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP4": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 11.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m min ; annexes, garages et piscines en tiers arrière",
+        "limites_retrait_min_m": 4,
+        "limites": "L=H/2 min 4 m",
+        "piscine_limite_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        },
+        "emprise_texte": "25 % et plafond de surface de plancher selon la taille du terrain (aucune surface nouvelle sous 500 m², extension seule de 500 à 1 000 m²)",
+        "habitation_neuve": "conditions"
+      },
+      "UP5": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 6,
+        "recul_voie": "6 m min ; annexes, garages et piscines en tiers arrière",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m min de toutes les limites",
+        "piscine_limite_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP6": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 2,
+        "recul_voie": "2 m min ; 4 m bd de la Plage, av. de Mendivil, rue des Mérics et côté Bassin ; piscines 4 m",
+        "limites_retrait_min_m": 2,
+        "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes",
+        "piscine_limite_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP7": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 6.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 4.5,
+        "hauteur_niveaux": "R+C",
+        "recul_voie_min_m": 2,
+        "recul_voie": "2 m min, un tiers de la façade peut être à l'alignement ; piscines 4 m",
+        "limites_retrait_min_m": 2,
+        "limites": "en limite ou 2 m min ; 2,60 m de haut sur limite",
+        "piscine_limite_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP8": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 2,
+        "recul_voie": "2 m min ; piscines 4 m",
+        "limites_retrait_min_m": 2,
+        "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes",
+        "piscine_limite_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ],
+          "piscine_limite_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      "UP9": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 14.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 12,
+        "hauteur_niveaux": "R+3",
+        "recul_voie_min_m": 6,
+        "recul_voie": "6 m min",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m min de toutes les limites",
+        "piscine_limite_min_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            89,
+            90
+          ],
+          "hauteur_max_m": [
+            100,
+            101
+          ],
+          "hauteur_egout_max_m": [
+            100,
+            101
+          ],
+          "recul_voie_min_m": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "limites_retrait_min_m": [
+            96,
+            97,
+            98
+          ]
+        }
+      }
+    }
+  }
 }

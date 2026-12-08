@@ -311,5 +311,57 @@
     "Prescriptions du plan à vérifier : secteurs de mixité sociale, emplacements réservés, éléments patrimoniaux L.151-19, continuités écologiques L.151-23, EBC, périmètre de bonne desserte en transport en commun, dispositions contraires de recul",
     "Renvois du règlement écrit vers « 0.2.5 Gestion des risques » et « E. Gestion des risques » : numérotation incohérente, il s'agit du paragraphe 2.5 du chapitre 1 du Titre I (p.22)",
     "Recul de 5 m sur voie : le texte dit « avant-toits inclus » puis exclut les débords jusqu'à 50 cm ; RD 81 et RD 154 citées en catégories 3 et 4 ; catégorie 1 mesurée à l'axe, catégories 2 à 4 « par rapport à la voie » (p.34-35)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min de l'alignement en agglomération (avant-toits jusqu'à 50 cm non comptés) ; hors agglomération, RD : 15 à 50 m de l'axe selon catégorie",
+    "limites_retrait_min_m": null,
+    "limites": "non réglementé : en limite ou en retrait",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "« 30 à 45 % » selon le texte (probable erreur pour 30° à 45°), volumes simples ; tuiles foncées interdites ; toitures-terrasses d'habitation autorisées à Ondres et Tarnos seulement ; indice p : tuiles rouge à rouge-brun, surélévation en principe proscrite",
+    "stationnement_logement": "1 place par logement de 1 ou 2 pièces, 2 places dès 3 pièces, +1 visiteur par tranche de 4 logements ; 1 place par logement dans le périmètre de bonne desserte TC ; aucune place pour extension ou annexe sans nouveau logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "stationnement_logement"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        121,
+        122,
+        248
+      ],
+      "hauteur_max_m": [
+        122,
+        125,
+        50,
+        250,
+        252
+      ],
+      "recul_voie_min_m": [
+        34,
+        35
+      ],
+      "cloture_voie_max_m": [
+        51,
+        52,
+        54,
+        55,
+        56
+      ]
+    }
+  }
 }

@@ -241,5 +241,128 @@
     "Couloirs de lignes électriques aériennes : hauteur limitée à 8 m (p.34), à repérer au plan",
     "Le paragraphe des exceptions de recul est écrit deux fois (p.30-31) : pas de différence de fond relevée",
     "Maison ou extension d'habitation : possible, hors aléas fort et moyen d'inondation et bandes de berge"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou 5 m minimum ; rue Clément Laurencenia : alignement imposé au plan",
+    "limites_retrait_min_m": 2,
+    "limites": "ordre continu, semi-continu (min 2 m de l'autre limite et du fond) ou discontinu D = H - 3 m, min 2 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "37 % minimum, au moins deux pentes, tuile canal ; toit terrasse limité aux liaisons, extensions en RDC, volumes secondaires et annexes",
+    "stationnement_logement": "2 places par logement ; 1 pour logement locatif aidé",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        33
+      ],
+      "hauteur_max_m": [
+        33,
+        34
+      ],
+      "annexe_hauteur_max_m": [
+        33,
+        34
+      ],
+      "limites_retrait_min_m": [
+        32
+      ],
+      "entre_constructions_min_m": [
+        33
+      ],
+      "cloture_voie_max_m": [
+        37,
+        38
+      ],
+      "cloture_limite_max_m": [
+        37,
+        38
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "pages": {
+          "hauteur_max_m": [
+            33,
+            34
+          ]
+        }
+      },
+      "UBb": {
+        "habitation_neuve": "conditions"
+      },
+      "UBc": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "recul_voie": "6 m minimum depuis l'axe de la plate-forme",
+        "pages": {
+          "hauteur_max_m": [
+            33,
+            34
+          ]
+        }
+      },
+      "UBd": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": 16,
+        "hauteur_point": "faitage",
+        "recul_voie": "5 m minimum de l'alignement des routes départementales",
+        "limites_retrait_min_m": 2,
+        "limites": "recul de 2 m minimum des limites",
+        "pages": {
+          "hauteur_max_m": [
+            33,
+            34
+          ],
+          "limites_retrait_min_m": [
+            32
+          ]
+        }
+      },
+      "UBe": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": 18,
+        "hauteur_point": "faitage",
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": 2,
+        "limites": "recul de 2 m minimum des limites",
+        "pages": {
+          "hauteur_max_m": [
+            33,
+            34
+          ],
+          "limites_retrait_min_m": [
+            32
+          ]
+        }
+      },
+      "UBi": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

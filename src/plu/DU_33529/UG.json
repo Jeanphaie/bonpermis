@@ -228,5 +228,86 @@
     "Secteurs UG1 et UG2 : non définis dans la présentation générale des zones (p.8) ; vérifier au plan de zonage",
     "Risque feu de forêt probable (secteur boisé du golf) : obligations de débroussaillement (p.17)",
     "Maison individuelle : non. Seul un logement de gardiennage ou pour saisonniers est admis (p.108)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": "discontinu : 4 m en UG1, 6 m en UG2 ; annexes non accolées en limite (2,50 m de haut au plus) ou à 4 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 40 % (tuiles, constructions traditionnelles), plus en cas de pignon ; architecture contemporaine sur étude d'intégration",
+    "stationnement_logement": "logement de gardien ou saisonnier : 1 place",
+    "valeurs_au_plan": [],
+    "precisions": "Logement seulement pour le gardiennage ou les saisonniers du golf",
+    "pages": {
+      "recul_voie_min_m": [
+        110,
+        111
+      ],
+      "entre_constructions_min_m": [
+        111
+      ],
+      "pleine_terre_min_pct": [
+        113
+      ],
+      "cloture_voie_max_m": [
+        113
+      ],
+      "cloture_limite_max_m": [
+        111,
+        113
+      ],
+      "piscine_limite_min_m": [
+        111
+      ]
+    },
+    "secteurs": {
+      "UG1": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 12.5,
+        "limites_retrait_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            112
+          ],
+          "hauteur_max_m": [
+            112
+          ],
+          "limites_retrait_min_m": [
+            111
+          ]
+        }
+      },
+      "UG2": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 8.5,
+        "limites_retrait_min_m": 6,
+        "pages": {
+          "emprise_max_pct": [
+            112
+          ],
+          "hauteur_max_m": [
+            112
+          ],
+          "limites_retrait_min_m": [
+            111
+          ]
+        }
+      }
+    }
+  }
 }

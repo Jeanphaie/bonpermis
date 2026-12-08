@@ -268,5 +268,90 @@
     "Servitude L.123-2 a (3B-1 secteur 2) : 250 m² de surface de plancher au plus pour les constructions nouvelles",
     "Secteurs à plan masse et OAP : hauteurs et implantations fixées hors règlement écrit (3B-9, 3B-13, 3B-14, document 2B)",
     "Le centre ancien (Grand et Petit Bayonne) est en secteur sauvegardé, hors PLU"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 14,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "voie de plus de 6 m : à l'alignement sur toute la longueur ; voie de 6 m ou moins : 3 m de l'axe ou marge de recul graphique",
+    "limites_retrait_min_m": 2,
+    "limites": "bande 0-10 m : de limite à limite ; bande 10-20 m : en limite ou retrait d'au moins 5 m ; au-delà de 20 m : en limite par adossement ou retrait d'au moins 2 m avec D au moins H - 3",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes traditionnelles de 35 à 45 % citées, autres pentes admises ou imposées ; ouvertures de toit 40 % au plus de la longueur du pan",
+    "stationnement_logement": "1 place par logement (UAe : 0,8)",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "limites_retrait_min_m": [
+        71,
+        72
+      ],
+      "cloture_voie_max_m": [
+        79,
+        80
+      ],
+      "cloture_limite_max_m": [
+        79,
+        80
+      ],
+      "mur_plein_max_m": [
+        79,
+        80
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_max_m": null
+      },
+      "UAc": {
+        "hauteur_max_m": 19.4,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ]
+        }
+      },
+      "UAd": {
+        "hauteur_max_m": 11.3,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ]
+        }
+      },
+      "UAe": {
+        "hauteur_max_m": 11.3,
+        "stationnement_logement": "0,8 place par logement",
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ]
+        }
+      },
+      "UAg": {
+        "hauteur_max_m": null,
+        "recul_voie": "emprises d'implantation du plan masse Tête de Pont (3B-9)"
+      }
+    }
+  }
 }

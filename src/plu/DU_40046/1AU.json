@@ -240,5 +240,201 @@
     "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) ; bande inconstructible de 12 m le long du massif en 1AUec (p.160-161)",
     "Plancher à +30 cm au-dessus du terrain naturel ; 1AUs : premier plancher à 21,55 m NGF, sans sous-sol (p.160-161)",
     "Secteurs à protéger pour motif écologique (L.151-23, diagnostic de juillet 2018) au plan de zonage (p.158)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min sauf indication graphique",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite latérale (4 m de haut max dans la bande de 3 m) ou L=H/2 min 3 m ; fond : 3 m avec baies",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45 %, deux pentes minimum",
+    "stationnement_logement": "2 places par logement + 0,5 place par lot en espace commun",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        167
+      ],
+      "hauteur_max_m": [
+        168
+      ],
+      "hauteur_egout_max_m": [
+        168
+      ],
+      "annexe_hauteur_max_m": [
+        170
+      ],
+      "recul_voie_min_m": [
+        164
+      ],
+      "limites_retrait_min_m": [
+        164,
+        165
+      ],
+      "entre_constructions_min_m": [
+        167
+      ],
+      "cloture_voie_max_m": [
+        172
+      ],
+      "cloture_limite_max_m": [
+        172
+      ],
+      "piscine_limite_min_m": [
+        165,
+        166
+      ]
+    },
+    "secteurs": {
+      "1AUs": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": null,
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_egout_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            168,
+            169
+          ]
+        }
+      },
+      "1AUt": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_egout_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            167,
+            168
+          ],
+          "hauteur_max_m": [
+            168,
+            169
+          ]
+        }
+      },
+      "1AUg": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "hauteur_egout_max_m": null,
+        "limites_retrait_min_m": 4,
+        "limites": "retrait de toutes les limites L=H/2 min 4 m ; 10 m le long d'un golf",
+        "entre_constructions_min_m": 8,
+        "pleine_terre_min_pct": 50,
+        "pages": {
+          "emprise_max_pct": [
+            167,
+            168
+          ],
+          "hauteur_max_m": [
+            169
+          ],
+          "limites_retrait_min_m": [
+            165
+          ],
+          "entre_constructions_min_m": [
+            167
+          ],
+          "pleine_terre_min_pct": [
+            177
+          ]
+        }
+      },
+      "1AUec1": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "limites_retrait_min_m": 5,
+        "limites": "retrait des limites latérales et arrière L=H/2 min 5 m",
+        "entre_constructions_min_m": 5,
+        "annexe_hauteur_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            167,
+            168
+          ],
+          "hauteur_max_m": [
+            169
+          ],
+          "hauteur_egout_max_m": [
+            169
+          ],
+          "limites_retrait_min_m": [
+            166
+          ],
+          "entre_constructions_min_m": [
+            167
+          ]
+        }
+      },
+      "1AUec2": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie_min_m": null,
+        "recul_voie": "en limite d'emprise ou 5 m min",
+        "annexe_hauteur_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            167,
+            168
+          ],
+          "hauteur_max_m": [
+            169
+          ],
+          "hauteur_egout_max_m": [
+            169
+          ]
+        }
+      },
+      "1AUec3": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "annexe_hauteur_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            167,
+            168
+          ],
+          "hauteur_max_m": [
+            169,
+            170
+          ],
+          "hauteur_egout_max_m": [
+            169,
+            170
+          ]
+        }
+      },
+      "1AUec4": {
+        "habitation_neuve": null,
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null
+      }
+    }
+  }
 }

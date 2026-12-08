@@ -233,5 +233,66 @@
     "Clôtures limitées à 1,50 m sur voie et en limite hors AVAP (p.52)",
     "Stationnement vélos : rien d'écrit pour 3 et 4 logements neufs (p.56)",
     "Maison individuelle ou extension d'habitation : possibles en UB et dans ses secteurs, sauf en UBh où l'habitation est interdite (extensions limitées dans les SDU seulement)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de la limite d'emprise si plateforme de plus de 10 m, 10 m de l'axe si moins de 10 m (sauf marge de recul au plan) ; A63 : 50 m de l'axe",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou D ≥ H - 3 m, min 2 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, deux pans ou deux pans et croupes, tuiles canal ; toit plat si architecture contemporaine",
+    "stationnement_logement": "1,5 place par logement (1 pour un seul logement) ; 1 place à moins de 500 m de la gare",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        46,
+        47
+      ],
+      "entre_constructions_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        52
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_niveaux": "R+2"
+      },
+      "UBb": {
+        "hauteur_niveaux": null
+      },
+      "UBc": {
+        "hauteur_niveaux": "R+5"
+      },
+      "UBd": {
+        "hauteur_niveaux": "R+3",
+        "toit_plat": "autorise"
+      },
+      "UBh": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "hauteur_niveaux": "R+2"
+      },
+      "UBi": {
+        "hauteur_niveaux": "R+3"
+      }
+    }
+  }
 }

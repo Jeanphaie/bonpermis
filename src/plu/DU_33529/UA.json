@@ -251,5 +251,53 @@
     "Linéaires commerciaux L.151-16 : vérifier au plan de zonage (p.25)",
     "Patrimoine bâti protégé L.151-19 et éléments végétaux L.151-23 : voir plan de zonage (p.31-32)",
     "Maison individuelle et extension : possibles (logement autorisé, hébergement interdit en UAa)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "bande A : alignement ou 1 m minimum ; bande B : sans prescription",
+    "limites_retrait_min_m": 4,
+    "limites": "bande A : continu (deux limites latérales, 4 m du fond) ou semi-continu (4 m de l'autre limite et du fond) ; bande B : 4 m de toutes les limites ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 40 % (tuiles, constructions traditionnelles), plus en cas de pignon ; architecture contemporaine sur étude d'intégration",
+    "stationnement_logement": "1 place par logement jusqu'au T3, 2 à partir du T4, 1 par logement social aidé",
+    "valeurs_au_plan": [],
+    "precisions": "Bande A = 22 m depuis l'alignement, bande B au-delà (angle : bande B seulement au-delà des deux bandes de 22 m). UA : emprise 70 % en A, 50 % en B ; hauteur 14,5 m au faîtage en A (dernier étage en attique, 50 % de l'emprise du RDC, retrait 3 m), 8,5 m en B ; pleine terre 10 % en A, 40 % en B. Pas de règle de hauteur de clôture en limite séparative",
+    "pages": {
+      "limites_retrait_min_m": [
+        28
+      ],
+      "entre_constructions_min_m": [
+        29
+      ],
+      "cloture_voie_max_m": [
+        31
+      ],
+      "mur_plein_max_m": [
+        31
+      ],
+      "piscine_limite_min_m": [
+        28,
+        29
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "precisions": "Bande A = 22 m depuis l'alignement, bande B au-delà. UAa : emprise 80 % en A, 50 % en B ; hauteur 17,5 m au faîtage en A (dernier étage en attique), 11,5 m en B ; pleine terre 10 % en A, 40 % en B. Hébergement interdit"
+      }
+    }
+  }
 }

@@ -273,5 +273,60 @@
     "Mixité sociale dès 4 logements ou 400 m² de surface de plancher, sauf UBc et UBi (p.36)",
     "Espaces proches du rivage : majoration de hauteur de 35 % encadrée (p.42)",
     "Page 13 (schéma des hauteurs) non lisible en texte"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement, sauf ligne d'implantation ou marge de 0 à 4 m portée au plan ; piscines exclues",
+    "limites_retrait_min_m": 2,
+    "limites": "bande de 16 m depuis l'alignement : implantation sur les limites latérales (une seule si façade de 15 m et plus) ; ailleurs et en fond : D >= H/2 ou D >= H - 3 m, ou en limite si h <= 3 m (4 m en pignon), sinon 2 m minimum ; piscines exclues",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "toitures à deux pentes non brisées : 40 % au plus",
+    "stationnement_logement": "maison : 2 places par logement sur la parcelle ; collectif : 1 place pour 60 m² de SP, minimum 1 par logement ; logement aidé : 1 place",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "hauteur_niveaux",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        39,
+        40
+      ],
+      "entre_constructions_min_m": [
+        41
+      ],
+      "cloture_voie_max_m": [
+        46,
+        48
+      ],
+      "cloture_limite_max_m": [
+        46,
+        48
+      ]
+    },
+    "secteurs": {
+      "UBc": {
+        "habitation_neuve": "non"
+      },
+      "UBi": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

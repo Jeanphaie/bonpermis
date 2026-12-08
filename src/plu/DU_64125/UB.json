@@ -276,5 +276,83 @@
     "UBa en espaces proches du rivage : l'« extension limitée » annoncée en tête de zone n'est traduite que par l'emprise et la hauteur ; l'extension limitée de l'urbanisation au titre de la loi Littoral reste appréciée par le service instructeur",
     "Pas de règle de recul propre aux piscines en UB (5 m seulement en UA)",
     "Couleurs imposées (enduit blanc, menuiseries rouge, vert ou bleu du nuancier de Bidart)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement existant ou à créer, débords de toit exclus ; autres implantations possibles (opération d'ensemble, continuité d'alignement, îlot)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum, et D >= h - 3 m (pignons en limite : 1 m de dépassement)",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm minimum ; toiture-terrasse limitée à 25 % de l'emprise (accessible ou végétalisée) ; tropéziennes interdites",
+    "stationnement_logement": "1 place pour 50 m² de SP, minimum 2 places par logement ; collectif : 1 place visiteur par tranche de 3 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        35
+      ],
+      "cloture_limite_max_m": [
+        35
+      ],
+      "mur_plein_max_m": [
+        35
+      ],
+      "piscine_limite_min_m": [
+        31
+      ],
+      "emprise_max_pct": [
+        31
+      ],
+      "hauteur_max_m": [
+        31
+      ],
+      "hauteur_egout_max_m": [
+        31
+      ],
+      "recul_voie_min_m": [
+        30
+      ],
+      "limites_retrait_min_m": [
+        31
+      ],
+      "entre_constructions_min_m": [
+        31
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 8,
+        "hauteur_egout_max_m": 6,
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "hauteur_max_m": [
+            31
+          ],
+          "hauteur_egout_max_m": [
+            31
+          ]
+        }
+      },
+      "UBm": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

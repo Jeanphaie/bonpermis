@@ -218,5 +218,170 @@
     "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
     "Commune littorale (loi Littoral citée p.6)",
     "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "UM1 : à l'alignement ; UM2 à UM4 : 2 m min (4 m bd de la Plage entre rue Léo Neveu et allée de la Chapelle) ; annexes en tiers arrière",
+    "limites_retrait_min_m": null,
+    "limites": "UM1 : en limite obligatoire sur 16 m depuis l'alignement ; UM2 à UM4 : sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "pentes recommandées, aucune pente chiffrée ; toit-terrasse végétalisé",
+    "stationnement_logement": "1 place et 2 vélos par maison ; collectif 1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        78,
+        79
+      ],
+      "cloture_limite_max_m": [
+        80,
+        81
+      ]
+    },
+    "secteurs": {
+      "UM1": {
+        "emprise_max_pct": 85,
+        "hauteur_max_m": 15,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 12.5,
+        "hauteur_niveaux": "R+3+C",
+        "recul_voie": "à l'alignement",
+        "piscine_limite_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ],
+          "hauteur_egout_max_m": [
+            78
+          ],
+          "piscine_limite_min_m": [
+            76,
+            77
+          ]
+        }
+      },
+      "UM2": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 11.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie_min_m": 2,
+        "limites_retrait_min_m": 2,
+        "entre_constructions_min_m": 2,
+        "piscine_limite_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ],
+          "hauteur_egout_max_m": [
+            78
+          ],
+          "recul_voie_min_m": [
+            74,
+            75
+          ],
+          "limites_retrait_min_m": [
+            76,
+            77
+          ],
+          "entre_constructions_min_m": [
+            77
+          ],
+          "piscine_limite_min_m": [
+            76,
+            77
+          ]
+        }
+      },
+      "UM3": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 11.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie_min_m": 2,
+        "limites_retrait_min_m": 2,
+        "entre_constructions_min_m": 2,
+        "piscine_limite_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ],
+          "hauteur_egout_max_m": [
+            78
+          ],
+          "recul_voie_min_m": [
+            74,
+            75
+          ],
+          "limites_retrait_min_m": [
+            76,
+            77
+          ],
+          "entre_constructions_min_m": [
+            77
+          ],
+          "piscine_limite_min_m": [
+            76,
+            77
+          ]
+        }
+      },
+      "UM4": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 8.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6.5,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 2,
+        "limites_retrait_min_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78,
+            79
+          ],
+          "hauteur_egout_max_m": [
+            78,
+            79
+          ],
+          "recul_voie_min_m": [
+            75,
+            76
+          ],
+          "limites_retrait_min_m": [
+            76,
+            77
+          ]
+        }
+      }
+    },
+    "emprise_texte": "emprise maximale des constructions neuves ; emprise MINIMALE imposée aussi (80 % en UM1, 60 % en UM2 à UM4) ; existant, annexes et garages : 80 % (UM1) ou 60 % max"
+  }
 }

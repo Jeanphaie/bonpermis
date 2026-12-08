@@ -208,5 +208,56 @@
     "Hauteur hors polygones écrite seulement pour les équipements (30 m) ; rien pour l'habitat hors polygones (p.104)",
     "Exceptions d'implantation et dépassements de hauteur « peuvent être acceptés » : faculté du service instructeur (p.102, 104)",
     "Page 13 (schéma des hauteurs) non lisible en texte"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "implantation libre dans les polygones du plan ; hors polygones : ligne ou marge du plan, sinon 5 m de l'alignement (voie de 10 m et plus) ou 10 m de l'axe, 35 m de l'axe du bd du BAB (habitation)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum, et D >= H - 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "couvertures obliques de 30 à 40 % ; autre disposition admise pour une création contemporaine bien insérée ; Mansart interdit",
+    "stationnement_logement": "maison : 2 places par logement (1 si prêt aidé) ; collectif : 1 place pour 60 m² de SP, minimum 1 par logement, 1 place maximum par logement social",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "hauteur_niveaux",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        103
+      ],
+      "limites_retrait_min_m": [
+        102,
+        103
+      ],
+      "pleine_terre_min_pct": [
+        107,
+        108
+      ],
+      "cloture_voie_max_m": [
+        105,
+        106
+      ],
+      "cloture_limite_max_m": [
+        105,
+        106
+      ]
+    },
+    "secteurs": {}
+  }
 }

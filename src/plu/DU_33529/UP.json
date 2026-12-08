@@ -279,5 +279,112 @@
     "Risque feu de forêt (couvert de pins) : débroussaillement (p.17)",
     "Division (R.151-21) : règles appréciées lot par lot sauf habitat collectif ou social ; phrase contradictoire sur les opérations de plus de 800 m² (p.184)",
     "Maison individuelle et extension : possibles (logement autorisé en UP1 et UP2 ; en UPac seulement lié à l'activité), sous fortes contraintes (emprise 20 %, pleine terre 70 %, 15 m entre constructions)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 8.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m minimum ; 15 m sur les boulevards Louis Lignon et de l'Océan, l'avenue Louis Gaume et l'avenue de Biscarrosse ; 25 m du domaine public maritime ; reculs et espaces verts protégés portés au plan",
+    "limites_retrait_min_m": null,
+    "limites": "discontinu, 4 m ; 2 m si la façade sur voie fait 15 m ou moins ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+    "entre_constructions_min_m": 15,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.2,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "interdit",
+    "pente_toit": "25 à 40 %, tuile creuse ou canal couleur terre cuite pour les constructions neuves",
+    "stationnement_logement": "individuel : 2 places par logement ; collectif : 1 place jusqu'au T2, 2 à partir du T3, 1 par logement aidé",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "precisions": "R+1 : étage limité à 50 % de l'emprise du RDC. Espaces verts intérieurs et bandes arborées protégés (L.151-19, L.151-23) au plan, quasi inconstructibles. Clôture sur voie maçonnée basse ou bois 1,20 m, mur bahut 0,60 m si grillage ; en limite maçonnerie proscrite, muret 0,80 m",
+    "pages": {
+      "hauteur_max_m": [
+        188
+      ],
+      "entre_constructions_min_m": [
+        187
+      ],
+      "cloture_voie_max_m": [
+        190,
+        191
+      ],
+      "cloture_limite_max_m": [
+        190,
+        191
+      ],
+      "piscine_limite_min_m": [
+        186,
+        187
+      ]
+    },
+    "secteurs": {
+      "UP1": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "limites_retrait_min_m": 2,
+        "pleine_terre_min_pct": 70,
+        "precisions": "Emprise 20 % de l'unité foncière, 10 % pour une parcelle de moins de 1000 m² créée après l'approbation ; une annexe de 25 m² et une gloriette de 12 m² ; longueur 30 m au plus ; pleine terre 70 % ou maintien de l'existante si inférieure",
+        "pages": {
+          "limites_retrait_min_m": [
+            186,
+            187
+          ],
+          "pleine_terre_min_pct": [
+            192,
+            193
+          ]
+        }
+      },
+      "UP2": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "limites_retrait_min_m": 2,
+        "pleine_terre_min_pct": 70,
+        "precisions": "Emprise 20 % de l'unité foncière, 10 % pour une parcelle de moins de 1000 m² créée après l'approbation ; une annexe de 25 m² et une gloriette de 12 m² ; longueur 25 m au plus ; pleine terre 70 % ou maintien de l'existante si inférieure",
+        "pages": {
+          "limites_retrait_min_m": [
+            186,
+            187
+          ],
+          "pleine_terre_min_pct": [
+            192,
+            193
+          ]
+        }
+      },
+      "UPac": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 35,
+        "limites_retrait_min_m": 4,
+        "pleine_terre_min_pct": 40,
+        "recul_voie": "parcelle de 1000 m² ou moins : entre 0 et 3 m de l'alignement ; plus de 1000 m² : 10 m ; hôtels sur les boulevards de l'Océan et Louis Gaume : 15 m",
+        "limites": "continu, semi-continu ou discontinu (4 m) ; 1500 à 2500 m² : semi-continu ou discontinu ; plus de 2500 m² : discontinu",
+        "precisions": "Logement seulement lié et nécessaire à l'activité commerciale",
+        "pages": {
+          "emprise_max_pct": [
+            187,
+            188
+          ],
+          "limites_retrait_min_m": [
+            186,
+            187
+          ],
+          "pleine_terre_min_pct": [
+            192,
+            193
+          ]
+        }
+      }
+    }
+  }
 }

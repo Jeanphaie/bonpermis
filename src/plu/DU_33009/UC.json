@@ -200,5 +200,80 @@
     "Espaces boisés classés, espaces verts à protéger, éléments remarquables du bâti (fiches de la charte architecturale) : voir le règlement graphique, non lu",
     "Commune littorale (loi Littoral citée p.6)",
     "Combles : autorisés seulement s'ils ne dépassent pas 60 % de la surface de plancher du niveau inférieur (annexe p.125)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 8.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6.5,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement des voies publiques ; annexes, garages et piscines dans le tiers arrière (piscines à 2 m des emprises publiques)",
+    "limites_retrait_min_m": 2,
+    "limites": "sur une seule limite touchant une voie et 2 m des autres, ou 2 m de toutes ; 2,60 m de haut sur limite",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "pentes recommandées, aucune pente chiffrée ; toit-terrasse autorisé à végétaliser",
+    "stationnement_logement": "1 place et 2 vélos par maison ; collectif 1 à 1,5 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        29,
+        30
+      ],
+      "hauteur_egout_max_m": [
+        29,
+        30
+      ],
+      "annexe_hauteur_max_m": [
+        30
+      ],
+      "limites_retrait_min_m": [
+        28,
+        29
+      ],
+      "entre_constructions_min_m": [
+        29
+      ],
+      "mur_plein_max_m": [
+        32
+      ],
+      "piscine_limite_min_m": [
+        28,
+        29
+      ]
+    },
+    "secteurs": {
+      "UCev": {
+        "emprise_max_pct": 65,
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": "R+2",
+        "recul_voie": "implantation libre ; façade d'entrée des commerces et services à 4 m min",
+        "entre_constructions_min_m": 4,
+        "pente_toit": "40° max",
+        "pages": {
+          "emprise_max_pct": [
+            29
+          ],
+          "hauteur_max_m": [
+            30
+          ],
+          "entre_constructions_min_m": [
+            29
+          ]
+        }
+      }
+    },
+    "emprise_texte": "80 % au total dont 20 % maximum pour l'habitat (60 % pour les activités) ; UCev 65 %"
+  }
 }

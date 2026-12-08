@@ -21,6 +21,7 @@ const PV = require('./planvente');
 const RL = require('./relances');
 const V = require('./visites');
 const BD = require('./bord');
+const PLU = require('./plu');
 const {crypto, CONF, P, repondre, lireCorps, lireJson, texte, journal, envoyerMail, signatureValide} = B;
 
 // ---------- demande de rappel ----------
@@ -159,6 +160,7 @@ const ROUTES = {
   'POST /api/admin/plan': D.equipePlan,
   'POST /api/admin/commande': D.equipeCommande,
   'GET /api/admin/brief': D.equipeBrief,
+  'GET /api/admin/plu': PLU.routeEquipe,
   'POST /api/admin/analyse': D.equipeAnalyse,
   'POST /api/admin/appliquer': D.equipeAppliquer,
   'POST /api/admin/generer': D.equipeGenerer,

@@ -212,5 +212,56 @@
     "Secteur UI* : extensions plafonnées à 50 % de l'existant ; vérifier au plan de zonage (p.134)",
     "Classement sonore et recul de 20 m de l'axe de la RD112 (p.133)",
     "Maison individuelle : non, logement interdit (p.130)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "20 m de l'axe de la RD112, 8 m de l'alignement des autres voies (plusieurs voies : 6 m sur les autres)",
+    "limites_retrait_min_m": 6,
+    "limites": "discontinu, 6 m de toutes les limites ; annexes non accolées en limite (3 m de haut au plus) ou à 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "precisions": "Hauteur non réglementée ; clôture sur voie : mur bahut de 1,40 m au plus surmonté d'un grillage, en limite grillage rigide ; piscines interdites",
+    "pages": {
+      "emprise_max_pct": [
+        134
+      ],
+      "limites_retrait_min_m": [
+        133,
+        134
+      ],
+      "pleine_terre_min_pct": [
+        135
+      ],
+      "cloture_voie_max_m": [
+        134,
+        135
+      ],
+      "cloture_limite_max_m": [
+        134,
+        135
+      ]
+    },
+    "secteurs": {
+      "UI*": {
+        "emprise_max_pct": null,
+        "precisions": "Extension des constructions existantes limitée à 50 % de l'emprise ou de la surface de plancher existante ; reconstruction après démolition admise"
+      }
+    }
+  }
 }

@@ -179,5 +179,66 @@
     "Maison individuelle : possible seulement en 1AUea, en maisons accolées (1 à 6 unités) et dans un projet d'aménagement d'ensemble de la zone ; pas en 1AUeb (habitat collectif)",
     "ZAC d'Arrousets : document 3B-3 non lu",
     "Articles 3, 4 et 8 non relus en détail"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 8.6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "au moins 5 m de l'alignement des voies et emprises publiques sauf indication graphique ; voies privées internes aux îlots : libre",
+    "limites_retrait_min_m": null,
+    "limites": "en limite (permis groupé, limite avec Nl ou construction de 3 m de haut au plus), sinon D au moins H - 3",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes traditionnelles, autres pentes admises pour des technologies particulières (pas de pourcentage cité)",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        330
+      ],
+      "recul_voie_min_m": [
+        328
+      ],
+      "cloture_voie_max_m": [
+        332,
+        333
+      ],
+      "mur_plein_max_m": [
+        332
+      ]
+    },
+    "secteurs": {
+      "1AUea": {
+        "emprise_max_pct": 30,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "emprise_max_pct": [
+            330
+          ]
+        }
+      },
+      "1AUeb": {
+        "emprise_max_pct": 40,
+        "stationnement_logement": "studio et deux pièces : 1 place ; autres : 1,7 place ; plus 10 % visiteurs",
+        "pages": {
+          "emprise_max_pct": [
+            330
+          ]
+        }
+      }
+    }
+  }
 }

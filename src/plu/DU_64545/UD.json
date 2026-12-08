@@ -214,5 +214,61 @@
     "Incohérence : UD 2 autorise l'extension des bâtiments agricoles alors que UD 1 n'admet que logement, hébergement et services publics (p.59-60)",
     "Monuments historiques et sites inscrits : prescriptions ABF prioritaires (p.59)",
     "Maison ou extension d'habitation : possible (logement autorisé), hors aléas fort et moyen d'inondation et bandes de berge"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou 5 m minimum",
+    "limites_retrait_min_m": 4,
+    "limites": "sur une seule limite (min 4 m de l'autre et du fond) ou D = H - 3 m, min 4 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "37 % minimum, au moins deux pentes, tuile canal ; toit terrasse limité aux liaisons, extensions en RDC, volumes secondaires et annexes",
+    "stationnement_logement": "2 places par logement ; 1 pour logement locatif aidé",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        62
+      ],
+      "hauteur_max_m": [
+        62,
+        63
+      ],
+      "annexe_hauteur_max_m": [
+        62,
+        63
+      ],
+      "limites_retrait_min_m": [
+        61,
+        62
+      ],
+      "entre_constructions_min_m": [
+        62
+      ],
+      "cloture_voie_max_m": [
+        66
+      ],
+      "cloture_limite_max_m": [
+        66
+      ]
+    },
+    "secteurs": {
+      "UDi": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

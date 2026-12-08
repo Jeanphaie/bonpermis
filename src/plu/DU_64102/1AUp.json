@@ -156,5 +156,61 @@
     "Maison individuelle : interdite ; seul un logement de fonction intégré au bâtiment principal d'une activité admise est possible",
     "Zone portuaire probablement inondable et proche d'installations à risques : vérifier PPRI et servitudes",
     "Document graphique 3B-1 secteur 1 (non lu) : zones inconstructibles et reculs"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 17,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "fleuve : libre en 1AUpa et 1AUpb, 8 m en 1AUpc ; RD309 : 5 m au moins de l'emplacement réservé ; rue Edmond Leroy : 8 m ; autres voies : libre",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou à 2 m au moins, avec D au moins H - 3",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": 0.05,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        375
+      ],
+      "limites_retrait_min_m": [
+        374
+      ],
+      "entre_constructions_min_m": [
+        375
+      ],
+      "cloture_voie_max_m": [
+        377
+      ],
+      "cloture_limite_max_m": [
+        377
+      ],
+      "mur_plein_max_m": [
+        377
+      ]
+    },
+    "secteurs": {
+      "1AUpc": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            375
+          ]
+        }
+      }
+    }
+  }
 }

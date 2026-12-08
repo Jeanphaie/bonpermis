@@ -194,5 +194,66 @@
     "Espaces verts protégés : plafond d'emprise manquant dans le texte (phrase inachevée, p.105)",
     "Limite avec UB, UC ou UD : retrait L ≥ H - 5 m (p.105)",
     "Les dispositions générales listent un secteur UYp et le chapitre parle aussi de secteurs indicés « p » (extension limitée de l'urbanisation) : UYp port et UYp « loi Littoral » peuvent se confondre (p.16, 101, 102)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 75,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "marge de reculement du plan (depuis l'axe) ; à défaut 5 m de l'alignement si voie de plus de 10 m, sinon 10 m de l'axe",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou min 2 m ; en limite de zone UB, UC ou UD : L ≥ H - 5 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        105
+      ],
+      "hauteur_max_m": [
+        105,
+        106
+      ],
+      "limites_retrait_min_m": [
+        105
+      ],
+      "entre_constructions_min_m": [
+        105
+      ],
+      "pleine_terre_min_pct": [
+        107,
+        108
+      ]
+    },
+    "secteurs": {
+      "UYp": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            105,
+            106
+          ]
+        }
+      },
+      "UYh": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
 }

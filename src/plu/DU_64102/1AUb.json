@@ -228,5 +228,73 @@
     "1AUbb Prissé-Chala : OAP et schéma d'aménagement opposables (îlots, hauteurs NGF)",
     "1AUba la Feuillée : zone inondable citée au titre 2-A (remblais possibles au cas par cas, p.17)",
     "Gabarit sur voie plus strict qu'en UB (H au plus L)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 11.3,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "voie de plus de 10 m : retrait d'au moins 4 m de l'alignement ; voie de 10 m ou moins : 9 m de l'axe au moins ; ou marge de recul graphique",
+    "limites_retrait_min_m": 2,
+    "limites": "sur une limite ou à 2 m au moins, avec D au moins H - 3",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1,6 place par logement ; 1,2 en secteur de minoration (3B-8)",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        273
+      ],
+      "hauteur_max_m": [
+        274
+      ],
+      "recul_voie_min_m": [
+        270,
+        271
+      ],
+      "limites_retrait_min_m": [
+        272,
+        273
+      ],
+      "cloture_voie_max_m": [
+        278,
+        279
+      ],
+      "cloture_limite_max_m": [
+        279
+      ]
+    },
+    "secteurs": {
+      "1AUba": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            273
+          ]
+        }
+      },
+      "1AUbb": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "recul_voie_min_m": null,
+        "recul_voie": "îlots de l'OAP Prissé-Chala : à l'alignement des voies à créer (îlot 4 : recul végétalisé admis)",
+        "stationnement_logement": "1,6 place par logement dans les îlots, 1 place visiteur pour 12 logements"
+      }
+    }
+  }
 }

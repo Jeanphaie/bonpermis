@@ -265,5 +265,53 @@
     "Prescriptions du plan à vérifier : secteurs de mixité sociale, emplacements réservés, éléments patrimoniaux L.151-19, continuités écologiques L.151-23, EBC, périmètre de bonne desserte en transport en commun, dispositions contraires de recul",
     "Renvois du règlement écrit vers « 0.2.5 Gestion des risques » et « E. Gestion des risques » : numérotation incohérente, il s'agit du paragraphe 2.5 du chapitre 1 du Titre I (p.22)",
     "Recul de 5 m sur voie : le texte dit « avant-toits inclus » puis exclut les débords jusqu'à 50 cm ; RD 81 et RD 154 citées en catégories 3 et 4 ; catégorie 1 mesurée à l'axe, catégories 2 à 4 « par rapport à la voie » (p.34-35)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min de l'alignement en agglomération (avant-toits jusqu'à 50 cm non comptés) ; hors agglomération, RD : 15 à 50 m de l'axe selon catégorie",
+    "limites_retrait_min_m": null,
+    "limites": "si terrain limitrophe d'une zone d'habitat : L = H/2 et 4,5 m max dans la bande de 3 m ; sinon non réglementé",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non imposée : toitures intégrées, couvertures foncées interdites sauf photovoltaïque",
+    "stationnement_logement": "1 place par logement de 1 ou 2 pièces, 2 places dès 3 pièces, +1 visiteur par tranche de 4 logements ; 1 place par logement dans le périmètre de bonne desserte TC ; aucune place pour extension ou annexe sans nouveau logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "stationnement_logement"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        149
+      ],
+      "hauteur_max_m": [
+        149,
+        151,
+        250
+      ],
+      "recul_voie_min_m": [
+        34,
+        35
+      ],
+      "cloture_voie_max_m": [
+        51,
+        52,
+        54,
+        55,
+        56
+      ]
+    }
+  }
 }

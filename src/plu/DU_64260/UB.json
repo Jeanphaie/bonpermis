@@ -281,5 +281,60 @@
     "Changement de destination des commerces en rez-de-chaussée interdit sur plusieurs voies du centre (p.36)",
     "Exceptions d'implantation « admises », « acceptées » ou « imposées » : faculté du service instructeur",
     "Maison individuelle et extension d'habitation possibles en UB (zone d'habitat dense en ordre continu), sous réserve du PPRL et de la marge de reculement ; pas de dépassement de hauteur prévu pour une extension"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à la marge de reculement du plan, à défaut à l'alignement",
+    "limites_retrait_min_m": 2,
+    "limites": "bande de 15 m : sur les deux limites latérales (interruption possible, alors min 2 m) ; au-delà : en limite ou L ≥ H - 3 m, min 2 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "40 % au plus (deux pentes non brisées), tuiles rouges, au moins deux pentes sur tout ou partie",
+    "stationnement_logement": "1 place par 80 m² de surface de plancher, au moins 1,5 par logement ; 1 par logement social",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "emprise_max_pct"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        41,
+        42
+      ],
+      "entre_constructions_min_m": [
+        42
+      ],
+      "pleine_terre_min_pct": [
+        52
+      ],
+      "cloture_voie_max_m": [
+        47,
+        48,
+        49
+      ],
+      "cloture_limite_max_m": [
+        47,
+        48,
+        49
+      ]
+    },
+    "secteurs": {
+      "UBap": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

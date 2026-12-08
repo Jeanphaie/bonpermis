@@ -214,5 +214,99 @@
     "Secteurs indicés « i » : PPRI",
     "Recul de 6 m du pied de berge des cours d'eau (article 4) en plus de la bande de 5 m (article 2)",
     "Commune littorale (loi Littoral)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement sauf indication contraire au plan ; voies privées : 5 m (plus de 10 m de plateforme) ou 10 m de l'axe",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou à 2 m minimum, et D >= h - 5 m (h - 3 m en limite de zone) ; Uyb et Uyc : une seule limite",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "Uy et Uya : pas de règle de forme",
+    "stationnement_logement": "1 place pour 50 m² de SP, minimum 2 places par logement ; collectif : 1 place visiteur par tranche de 3 logements",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        74
+      ],
+      "hauteur_max_m": [
+        74
+      ],
+      "recul_voie_min_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        73
+      ],
+      "entre_constructions_min_m": [
+        73
+      ],
+      "pleine_terre_min_pct": [
+        81
+      ],
+      "cloture_voie_max_m": [
+        78
+      ],
+      "cloture_limite_max_m": [
+        78
+      ],
+      "mur_plein_max_m": [
+        78
+      ]
+    },
+    "secteurs": {
+      "Uya": {
+        "emprise_max_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            74
+          ]
+        }
+      },
+      "Uyb": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2",
+        "toit_plat": "conditions",
+        "pente_toit": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm minimum ; toiture-terrasse limitée à 25 % de l'emprise (accessible ou végétalisée) ; tropéziennes interdites",
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ]
+        }
+      },
+      "Uyc": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2",
+        "toit_plat": "conditions",
+        "pente_toit": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm minimum ; toiture-terrasse limitée à 25 % de l'emprise (accessible ou végétalisée) ; tropéziennes interdites",
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ]
+        }
+      }
+    }
+  }
 }

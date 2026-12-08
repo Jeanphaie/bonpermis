@@ -145,7 +145,7 @@
   }
 
   // Fiche terrain (données IGN) à partir du point choisi par le client dans les suggestions d'adresse.
-  let terr = {ref: null, v: null};
+  let terr = {ref: null, v: null, plu: undefined};
   function ficheTerrain() {
     if (!d.lieu) return '<p class="note" style="margin:6px 0 0">Adresse saisie sans suggestion : pas de fiche terrain automatique.</p>';
     const t = terr.ref === d.ref ? terr.v : null; if (!t) return '<p class="note" style="margin:6px 0 0">Lecture du terrain…</p>';
@@ -154,6 +154,7 @@
     if (t.parcelle) li.push(['Parcelle', `${esc(t.parcelle.section)} ${esc(t.parcelle.numero)} · ${t.parcelle.contenance || t.parcelle.surfaceCalculee} m² · ${esc(t.parcelle.commune)}`]);
     if (t.zone) li.push(['PLU', `${esc(t.zone.libelle)} · ${esc(t.zone.libelleLong)}${t.zone.reglement ? ' · ' + esc(t.zone.reglement) : ''}`]);
     else if (t.commune) li.push(['PLU', t.commune.rnu ? 'Commune au RNU (règles nationales)' : 'Zone non trouvée']);
+    if (t.zone) li.push(['Fiche PLU', fichePlu()]);
     li.push(['Protection', t.protections.length ? t.protections.map(p => `${esc(p.libelle)} : ${esc(p.nom)}${p.detail ? ' (' + esc(p.detail) + ')' : ''}`).join('<br>') : (t.secteurProtege === false ? 'Aucune dans les données publiques (à confirmer)' : 'Non vérifiée')]);
     if (Array.isArray(t.prescriptions)) li.push(['Prescriptions PLU', t.prescriptions.length ? t.prescriptions.map(p => `<span style="${p.alerte ? 'color:#8A1C1C;font-weight:500' : ''}">${esc(p.libelle)}${p.texte ? ' (' + esc(p.texte) + ')' : ''}</span>`).join('<br>') + (t.prescriptions.some(p => p.alerte) ? '<br><small class="note">En rouge : règle à lire dans le règlement avant de dessiner.</small>' : '') : 'Aucune sur la parcelle']);
     if (Array.isArray(t.risques)) li.push(['Risques', t.risques.length ? t.risques.map(r => esc(r.libelle) + (r.niveau ? ' (' + esc(r.niveau) + ')' : '') + (r.detail ? ' · ' + esc(r.detail) : '')).join('<br>') + (t.georisques ? `<br><a href="${esc(t.georisques)}" target="_blank" rel="noopener">Rapport Géorisques</a>` : '') : 'Aucun risque majeur à l\'adresse']);
@@ -162,17 +163,59 @@
     if (t.erreurs && t.erreurs.length) li.push(['Non lu', esc(t.erreurs.join(', '))]);
     return `<dl class="dl" style="margin-top:8px">${li.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl><p class="note" style="margin:6px 0 0">Données IGN (cadastre, BD TOPO, Géoportail de l'urbanisme). Précision métrique, à vérifier.</p>`;
   }
+  // Fiche PLU de la zone : règles chiffrées retenues pour le secteur, pages du règlement, points de vigilance. Brouillon : à vérifier.
+  const ROUI = {oui: 'oui', non: 'non', conditions: 'sous conditions', autorise: 'autorisé', interdit: 'interdit'};
+  function fichePlu() {
+    const p = terr.plu;
+    if (p === undefined) return 'Lecture…';
+    if (!p) return 'Pas de fiche.';
+    if (!p.fiche) return `<span style="color:#8A1C1C">${esc(p.raison || 'Pas encore de fiche pour cette zone.')}</span> Lire le règlement.`;
+    const f = p.fiche, r = p.regles || {}, m = x => String(x).replace('.', ',') + ' m';
+    const pg = k => { const v = (r.pages || {})[k]; return Array.isArray(v) && v.length ? ` <small class="note" style="display:inline">p.${v.join(', ')}</small>` : ''; };
+    const plan = k => (r.valeurs_au_plan || []).includes(k) ? ' <small style="color:#8A1C1C">(au plan)</small>' : '';
+    const L = [];
+    const ajout = (nom, k, val) => { if (val != null && val !== '') L.push(`<li><b>${nom}</b> : ${val}${plan(k)}${pg(k)}</li>`); };
+    ajout('Logement neuf', 'habitation_neuve', ROUI[r.habitation_neuve]);
+    ajout('Extension d\'habitation', 'extension_habitation', ROUI[r.extension_habitation]);
+    ajout('Emprise au sol', 'emprise_max_pct', r.emprise_max_pct != null ? r.emprise_max_pct + ' % au plus' : null);
+    ajout('Hauteur', 'hauteur_max_m', r.hauteur_max_m != null ? m(r.hauteur_max_m) + (r.hauteur_point ? ' (' + ({faitage: 'au faîtage', point_haut: 'au point le plus haut', egout: 'à l\'égout', acrotere: 'à l\'acrotère'}[r.hauteur_point] || r.hauteur_point) + ')' : '') + (r.hauteur_egout_max_m != null ? ', ' + m(r.hauteur_egout_max_m) + ' à l\'égout ou l\'acrotère' : '') : r.hauteur_niveaux || null);
+    ajout('Hauteur des annexes', 'annexe_hauteur_max_m', r.annexe_hauteur_max_m != null ? m(r.annexe_hauteur_max_m) : null);
+    ajout('Recul sur rue', 'recul_voie_min_m', r.recul_voie_min_m != null ? m(r.recul_voie_min_m) + ' au moins' + (r.recul_voie ? ' · ' + esc(r.recul_voie) : '') : r.recul_voie ? esc(r.recul_voie) : null);
+    ajout('Limites séparatives', 'limites_retrait_min_m', r.limites ? esc(r.limites) : r.limites_retrait_min_m != null ? m(r.limites_retrait_min_m) + ' au moins' : null);
+    ajout('Entre deux bâtiments', 'entre_constructions_min_m', r.entre_constructions_min_m != null ? m(r.entre_constructions_min_m) : null);
+    ajout('Pleine terre', 'pleine_terre_min_pct', r.pleine_terre_min_pct != null ? r.pleine_terre_min_pct + ' % au moins' : null);
+    ajout('Clôture', 'cloture_voie_max_m', [r.cloture_voie_max_m != null ? 'sur rue ' + m(r.cloture_voie_max_m) : '', r.cloture_limite_max_m != null ? 'en limite ' + m(r.cloture_limite_max_m) : '', r.mur_plein_max_m != null ? 'mur plein ' + m(r.mur_plein_max_m) : ''].filter(Boolean).join(', ') || null);
+    ajout('Piscine', 'piscine_limite_min_m', r.piscine_limite_min_m != null ? m(r.piscine_limite_min_m) + ' des limites' : null);
+    ajout('Toit plat', 'toit_plat', ROUI[r.toit_plat]);
+    ajout('Pente du toit', 'pente_toit', r.pente_toit ? esc(r.pente_toit) : null);
+    ajout('Stationnement', 'stationnement_logement', r.stationnement_logement ? esc(r.stationnement_logement) : null);
+    for (const [k, nom] of [['emprise_texte', 'Emprise (détail)'], ['hauteur_texte', 'Hauteur (détail)'], ['pleine_terre', 'Pleine terre (détail)'], ['precisions', 'Précisions']]) if (r[k]) ajout(nom, k, esc(typeof r[k] === 'string' ? r[k] : Object.entries(r[k]).map(([a, b]) => a + ' : ' + (typeof b === 'string' ? b : JSON.stringify(b))).join(' ; ')));
+    const etat = [`fiche ${esc(p.fichier)}${p.secteur ? ', secteur ' + esc(p.secteur) : ''}`, f.analyse && f.analyse.statut === 'verifie' ? 'vérifiée' : 'brouillon',
+      p.aJour === false ? '<span style="color:#8A1C1C">PLU modifié depuis la fiche</span>' : p.aJour ? 'PLU à jour' : '',
+      p.correspondance === 'approchee' ? '<span style="color:#8A1C1C">secteur rattaché par son nom</span>' : '',
+      p.horsCommune ? `<span style="color:#8A1C1C">${esc(p.raison)}</span>` : ''].filter(Boolean).join(' · ');
+    const vig = Array.isArray(f.vigilance) ? f.vigilance : [];
+    return `${etat}${r.habitation_neuve === undefined && !L.length ? '<br><small class="note">Règles chiffrées pas encore extraites : voir le détail.</small>' : `<ul style="margin:4px 0;padding-left:18px">${L.join('')}</ul>`}`
+      + (vig.length ? `<details><summary>Vigilance (${vig.length})</summary><ul style="margin:4px 0;padding-left:18px">${vig.map(v => `<li>${esc(typeof v === 'string' ? v : JSON.stringify(v))}</li>`).join('')}</ul></details>` : '')
+      + `<details><summary>Fiche complète</summary><pre style="white-space:pre-wrap;font-size:12px;max-height:420px;overflow:auto">${esc(JSON.stringify(f, null, 1))}</pre></details>`
+      + (p.reglement ? `<a href="${esc(p.reglement)}" target="_blank" rel="noopener">Texte du règlement</a> · ` : '') + '<small class="note" style="display:inline">Fiche rédigée par Claude : vérifier dans le règlement avant de s\'y fier.</small>';
+  }
   function chargerTerrain() {
     if (!d.lieu || terr.ref === d.ref) return;
-    const ref = d.ref; terr = {ref, v: null};
+    const ref = d.ref; terr = {ref, v: null, plu: undefined};
+    const maj = () => { const z = el.querySelector('[data-tq]'); if (z) z.innerHTML = ficheTerrain(); const c = el.querySelector('[data-ctl]'); if (c) c.innerHTML = blocControles(); const k = el.querySelector('[data-ct]'); if (k) k.innerHTML = cartouche(); };
     fetch(`/api/terrain?lon=${d.lieu.lon}&lat=${d.lieu.lat}`).then(r => r.json()).catch(() => ({erreur: 'Service terrain indisponible.'}))
-      .then(v => { if (terr.ref !== ref) return; terr.v = v; const z = el.querySelector('[data-tq]'); if (z) z.innerHTML = ficheTerrain(); const c = el.querySelector('[data-ctl]'); if (c) c.innerHTML = blocControles(); const k = el.querySelector('[data-ct]'); if (k) k.innerHTML = cartouche(); });
+      .then(v => { if (terr.ref !== ref) return; terr.v = v; maj(); });
+    // Fiche PLU de la zone (src/plu), avec le secteur et les règles retenues : réservée à l'équipe.
+    fetch(`/api/admin/plu?lon=${d.lieu.lon}&lat=${d.lieu.lat}`).then(r => r.ok ? r.json() : null).catch(() => null)
+      .then(v => { if (terr.ref !== ref) return; terr.plu = v ? v.plu : null; maj(); });
   }
 
   // Contrôles de cohérence entre le simulateur, le plan du client et ses textes : à lire avant de lancer les plans.
   const KIND = {dp: 'déclaration préalable', pc: 'permis de construire', pd: 'permis de démolir', svc: 'service', none: 'aucune démarche'};
   const nb = x => (Math.round(x * 10) / 10).toLocaleString('fr-FR');
-  function controles() { return window.BPControles(d, terr.ref === d.ref && terr.v ? terr.v : null).map(x => x.texte); }
+  function controlesN() { const t = terr.ref === d.ref && terr.v && !terr.v.erreur ? terr.v : null; return window.BPControles(d, t, t ? terr.plu : undefined); }
+  function controles() { return controlesN().map(x => x.texte); }
   // Analyse faite par Claude depuis l'app : l'équipe la relit, corrige le message si besoin et applique en un clic.
   const NV = {bloquant: 'Bloquant', attention: 'À voir', ok: 'Conforme'};
   const Maj = t => t ? t[0].toUpperCase() + t.slice(1) : '';
@@ -208,8 +251,9 @@
       ${C('Échéance', ['apercu', 'corrections', 'livre'].includes(d.statut) ? (d.statut === 'livre' ? 'Livré' : 'Aperçu envoyé') : d.echeance ? jour(d.echeance) : 'Pas lancée', d.echeance ? '' : d.statut === 'elements' ? 'En attente du client' : d.statut === 'brouillon' ? 'Dossier non payé' : '')}`;
   }
   function blocControles() {
-    const c = controles(); if (!c.length || d.analyse) return '';
-    return `<section class="ana-auto"><h3>Contrôles automatiques <span class="cpt">${c.length}</span></h3><div class="pts"><div class="grp grp-bloquant">${c.map(x => `<div class="pt"><p>${esc(x)}</p></div>`).join('')}</div></div></section>`;
+    const c = controlesN(); if (!c.length || d.analyse) return '';
+    const g = k => c.filter(x => x.niveau === k).length ? `<div class="grp grp-${k}">${c.filter(x => x.niveau === k).map(x => `<div class="pt"><p>${esc(x.texte)}</p></div>`).join('')}</div>` : '';
+    return `<section class="ana-auto"><h3>Contrôles automatiques <span class="cpt">${c.length}</span></h3><div class="pts">${g('bloquant')}${g('attention')}</div></section>`;
   }
 
   function dessinerDossier() {

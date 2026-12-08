@@ -260,5 +260,70 @@
     "Jeanton : emprise 15 % par terrain mais 10 % sur l'ensemble de l'opération (p.131)",
     "Dune de Narsot : hauteur mesurée depuis le terrain naturel après travaux (p.132)",
     "Aval préalable de la maîtrise d'œuvre et d'ouvrage de l'opération exigé avant dépôt (p.133)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon la zone : 5 m (6 m des RD) à Montagnol, La Cousteyre, Moutchic ; 3 m à Garriga ; 5 m à la Dune de Narsot ; annexes 6 m, piscines 4 m",
+    "limites_retrait_min_m": null,
+    "limites": "selon la zone : 4 m d'une latérale et l'autre en limite ou 2,5 m ; Garriga et Jeanton en limite ou 2,5 m ; Dune de Narsot 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement (Dune de Narsot : 1 place et 1 visiteur pour 8 à 10 logements)",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUy": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": null,
+        "emprise_max_pct": 75,
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "recul_voie_min_m": 10,
+        "recul_voie": "10 m minimum et 100 m de l'axe de la voie de contournement",
+        "limites_retrait_min_m": 4,
+        "limites": "en limite ou 4 m minimum",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "stationnement_logement": null,
+        "pages": {
+          "emprise_max_pct": [
+            131
+          ],
+          "hauteur_max_m": [
+            132
+          ],
+          "recul_voie_min_m": [
+            127,
+            128
+          ],
+          "limites_retrait_min_m": [
+            128,
+            129
+          ],
+          "cloture_voie_max_m": [
+            137,
+            138
+          ],
+          "cloture_limite_max_m": [
+            137,
+            138
+          ]
+        }
+      }
+    }
+  }
 }

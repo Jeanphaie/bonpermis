@@ -266,5 +266,209 @@
     "SPR (ZPPAUP/AVAP) possible (villas balnéaires UDb notamment) : avis ABF, hauteur la plus récente en cas de conflit (p.71)",
     "Lotissements anciens : règles de lotissement éventuellement maintenues par les colotis (dispositions générales p.5)",
     "Page 13 (schéma des hauteurs) non lisible en texte"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de l'alignement si la voie a 10 m de plateforme ou plus, sinon 10 m de l'axe ; RD 810 et bd du BAB : 35 m de l'axe (habitation), 25 m (activités) ; 4 m des cours d'eau ; ligne ou marge de 0 à 4 m possible au plan ; 10 m des lacs et étangs",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum, et D >= h - 3 m (h = différence d'altitude) ; piscines exclues",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "couvertures obliques de 30 à 40 % ; autre disposition admise pour une création contemporaine bien insérée ; Mansart interdit",
+    "stationnement_logement": "maison : 2 places par logement sur la parcelle ; collectif : 1 place pour 60 m² de SP, minimum 1 par logement ; logement aidé : 1 place",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        70
+      ],
+      "hauteur_max_m": [
+        70,
+        71
+      ],
+      "hauteur_egout_max_m": [
+        70,
+        71
+      ],
+      "limites_retrait_min_m": [
+        69,
+        70
+      ],
+      "entre_constructions_min_m": [
+        70
+      ],
+      "cloture_voie_max_m": [
+        73,
+        74
+      ],
+      "cloture_limite_max_m": [
+        73,
+        74
+      ],
+      "mur_plein_max_m": [
+        73,
+        74
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            70,
+            71
+          ],
+          "hauteur_egout_max_m": [
+            70,
+            71
+          ]
+        }
+      },
+      "UDa*": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            70,
+            71
+          ],
+          "hauteur_egout_max_m": [
+            70,
+            71
+          ]
+        }
+      },
+      "UDb": {
+        "emprise_max_pct": null
+      },
+      "UDc": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null,
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ]
+        }
+      },
+      "UDi": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            70,
+            71
+          ],
+          "hauteur_egout_max_m": [
+            70,
+            71
+          ]
+        }
+      },
+      "UDi*": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            70,
+            71
+          ],
+          "hauteur_egout_max_m": [
+            70,
+            71
+          ]
+        }
+      },
+      "UDs": {
+        "emprise_max_pct": 15,
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            70,
+            71
+          ],
+          "hauteur_egout_max_m": [
+            70,
+            71
+          ],
+          "emprise_max_pct": [
+            70
+          ]
+        }
+      },
+      "UDt": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            70,
+            71
+          ],
+          "hauteur_egout_max_m": [
+            70,
+            71
+          ]
+        }
+      },
+      "UDti": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 55,
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null,
+        "cloture_limite_max_m": 3,
+        "recul_voie": "à l'alignement le long de l'avenue du Lac Marion ; ailleurs règle de la zone",
+        "limites": "en limite ou à 3 m minimum, et D >= h",
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ],
+          "cloture_limite_max_m": [
+            73,
+            74
+          ]
+        }
+      }
+    }
+  }
 }

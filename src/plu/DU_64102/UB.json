@@ -314,5 +314,114 @@
     "Hauteurs, recul et limites : nombreuses dérogations « admises ou imposées », faculté du service instructeur",
     "Servitude de l'article L.151-41 5° : surface de plancher créée limitée à 20 m² dans son périmètre (p.141), à repérer au plan",
     "Le terrain test Chemin de Saint-Étienne est en UBc, dans les abords du monument historique de la Citadelle et sur un emplacement réservé de voirie (n°152) : exemple de cumul de contraintes"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 11.3,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "voie de plus de 10 m : retrait d'au moins 4 m de l'alignement ; voie de 10 m ou moins : 9 m de l'axe au moins ; ou marge de recul graphique",
+    "limites_retrait_min_m": 2,
+    "limites": "sur une limite ou à 2 m au moins, avec D au moins H - 3",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes traditionnelles de 35 à 45 % citées, autres pentes admises ou imposées ; ouvertures de toit 40 % au plus de la longueur du pan",
+    "stationnement_logement": "1,6 place par logement ; 1,2 en secteur de minoration (3B-8) ; UBg : 1,2 sous ouvrage",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        147,
+        148
+      ],
+      "hauteur_max_m": [
+        148,
+        149,
+        150
+      ],
+      "recul_voie_min_m": [
+        144,
+        145
+      ],
+      "limites_retrait_min_m": [
+        146,
+        147
+      ],
+      "cloture_voie_max_m": [
+        153,
+        154
+      ],
+      "cloture_limite_max_m": [
+        154
+      ],
+      "mur_plein_max_m": [
+        153,
+        154
+      ],
+      "piscine_limite_min_m": [
+        147
+      ]
+    },
+    "secteurs": {
+      "UBc": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 14,
+        "recul_voie_min_m": null,
+        "recul_voie": "voie de plus de 10 m : à l'alignement ou retrait d'au moins 2 m ; voie de 10 m ou moins : 10 m de l'axe ou marge de recul",
+        "pages": {
+          "hauteur_max_m": [
+            149
+          ]
+        }
+      },
+      "UBe": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 12.8,
+        "recul_voie_min_m": null,
+        "recul_voie": "constructions neuves à l'alignement ou à la marge de recul",
+        "limites": "sur au moins une limite latérale, 2 m minimum du fond, D au moins H - 3 en retrait",
+        "pages": {
+          "hauteur_max_m": [
+            149
+          ]
+        }
+      },
+      "UBf": {
+        "limites_retrait_min_m": 3,
+        "limites": "3 m au moins des limites",
+        "pages": {
+          "limites_retrait_min_m": [
+            146,
+            147
+          ]
+        }
+      },
+      "UBg": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 18,
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement ou retrait d'au moins 2 m",
+        "limites": "en limite ou à 2 m minimum",
+        "mur_plein_max_m": null,
+        "stationnement_logement": "1,2 place par logement, toutes sous ouvrage",
+        "pages": {
+          "hauteur_max_m": [
+            149
+          ]
+        }
+      }
+    }
+  }
 }

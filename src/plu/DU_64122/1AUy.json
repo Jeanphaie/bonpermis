@@ -180,5 +180,54 @@
     "Pas d'OAP citée dans ce chapitre ; à vérifier dans le dossier (seule l'OAP 18 00 est publiée au Géoportail)",
     "Dépassement de hauteur et exceptions d'implantation : faculté du service instructeur (p.120, 121)",
     "Page 13 (schéma des hauteurs) non lisible en texte"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de l'alignement si la voie a 10 m de plateforme ou plus, sinon 10 m de l'axe ; RD 810 et bd du BAB : 35 m de l'axe (habitation), 25 m (activités) ; 4 m des cours d'eau ; ligne ou marge de 0 à 4 m possible au plan",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou à 4 m minimum, et D >= h - 5 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente imposée",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        121
+      ],
+      "hauteur_max_m": [
+        121
+      ],
+      "limites_retrait_min_m": [
+        120
+      ],
+      "entre_constructions_min_m": [
+        121
+      ],
+      "cloture_voie_max_m": [
+        121,
+        122
+      ],
+      "cloture_limite_max_m": [
+        121,
+        122
+      ]
+    },
+    "secteurs": {}
+  }
 }

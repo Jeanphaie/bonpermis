@@ -286,5 +286,147 @@
     "UA4 : prospect des limites séparatives non chiffré (seuls UA1, UA2 et UA3 cités)",
     "Secteur UAb cité dans le préambule du titre I et en article 2 (PPRI), mais le chapitre décrit UA3b : vérifier l'intitulé au plan de zonage",
     "Couleurs imposées (enduit blanc, menuiseries rouge, vert ou bleu du nuancier de Bidart) : à intégrer dès les plans de façade"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou à 5 m minimum de l'alignement ; UA4 : 5 m minimum ; piscines à 5 m minimum ; autres implantations possibles (opération d'ensemble, continuité, îlot)",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou à 2 m minimum ; D >= h - 6 m en UA1, D >= h - 3 m en UA2 et UA3 ; contre un voisin : 3 m au plus au-dessus de sa hauteur",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm minimum ; toiture-terrasse limitée à 25 % de l'emprise (accessible ou végétalisée) ; tropéziennes interdites",
+    "stationnement_logement": "1 place pour 50 m² de SP, minimum 2 places par logement ; collectif : 1 place visiteur par tranche de 3 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        20,
+        21
+      ],
+      "cloture_limite_max_m": [
+        20,
+        21
+      ],
+      "mur_plein_max_m": [
+        20,
+        21
+      ],
+      "piscine_limite_min_m": [
+        16
+      ],
+      "limites_retrait_min_m": [
+        16
+      ],
+      "entre_constructions_min_m": [
+        16,
+        17
+      ]
+    },
+    "secteurs": {
+      "UA1": {
+        "hauteur_max_m": 12,
+        "hauteur_egout_max_m": 9,
+        "pages": {
+          "hauteur_max_m": [
+            17
+          ],
+          "hauteur_egout_max_m": [
+            17
+          ]
+        }
+      },
+      "UA2": {
+        "hauteur_max_m": 10.8,
+        "hauteur_egout_max_m": 8.4,
+        "pages": {
+          "hauteur_max_m": [
+            17
+          ],
+          "hauteur_egout_max_m": [
+            17
+          ]
+        }
+      },
+      "UA3": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_egout_max_m": 7,
+        "pages": {
+          "emprise_max_pct": [
+            17
+          ],
+          "hauteur_max_m": [
+            17
+          ],
+          "hauteur_egout_max_m": [
+            17
+          ]
+        }
+      },
+      "UA3b": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_egout_max_m": 7,
+        "pages": {
+          "emprise_max_pct": [
+            17
+          ],
+          "hauteur_max_m": [
+            17
+          ],
+          "hauteur_egout_max_m": [
+            17
+          ]
+        }
+      },
+      "UA3c": {
+        "habitation_neuve": "non",
+        "extension_habitation": null,
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_egout_max_m": 7,
+        "pages": {
+          "emprise_max_pct": [
+            17
+          ],
+          "hauteur_max_m": [
+            17
+          ],
+          "hauteur_egout_max_m": [
+            17
+          ]
+        }
+      },
+      "UA4": {
+        "hauteur_max_m": 8,
+        "hauteur_egout_max_m": 6,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            17
+          ],
+          "hauteur_egout_max_m": [
+            17
+          ],
+          "recul_voie_min_m": [
+            16
+          ]
+        }
+      }
+    }
+  }
 }

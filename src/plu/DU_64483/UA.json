@@ -256,5 +256,64 @@
     "OAP îlot Foch et Fargeot : schémas de principe opposables en compatibilité (p.18, 22, 24, 26)",
     "Remontées de nappe : sous-sols interdits et plancher rehaussé de 0,30 m dans les secteurs exposés (p.20)",
     "Maison individuelle ou extension d'habitation : possibles (habitation non interdite), sous réserve de l'ordre continu dans la bande des 17 m, des règles de l'AVAP-SPR et du PPRi"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou sur la marge de recul du plan ; reculs imposés rue Mazarin (5 m) et cas listés",
+    "limites_retrait_min_m": 2,
+    "limites": "bande de 17 m : ordre continu d'une limite latérale à l'autre ; au-delà : en limite ou D ≥ H - 3 m, min 2 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, deux pans ou deux pans et croupes, tuiles canal ; toit plat si architecture contemporaine",
+    "stationnement_logement": "1,5 place par logement (1 pour un seul logement) ; 1 place à moins de 500 m de la gare",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        24,
+        25
+      ],
+      "entre_constructions_min_m": [
+        26
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_niveaux": "R+2"
+      },
+      "UAb": {
+        "hauteur_niveaux": "R+2"
+      },
+      "UAc": {
+        "hauteur_max_m": 29.5,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+8",
+        "pages": {
+          "hauteur_max_m": [
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      },
+      "UAi": {
+        "hauteur_niveaux": "R+3"
+      }
+    }
+  }
 }

@@ -200,5 +200,168 @@
     "Antennes individuelles interdites (p.112) : contrainte forte pour les paraboles",
     "Pente de toiture exprimée en pourcentage (20 à 45 %), pas en degrés (p.117)",
     "Secteur boisé : PPRif, débroussaillement 50 m et bande de 12 m (p.10)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4.7,
+    "recul_voie_min_m": null,
+    "recul_voie": "sauf marge au plan : UZd et UZs1 à 5 m ; UZe alignement ou 5 m minimum ; UZi et UZs2 alignement ou 2,5 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": "UZd et UZs1 : 4 m d'une limite, 2,5 m des autres ; UZi et UZs2 : en limite ou 2,5 m ; UZe : 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "autorise",
+    "pente_toit": "20 à 45 %, tuile d'aspect terre cuite naturelle (hors toitures terrasses)",
+    "stationnement_logement": "2 places par logement minimum",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        116
+      ],
+      "cloture_voie_max_m": [
+        117
+      ],
+      "cloture_limite_max_m": [
+        117
+      ],
+      "piscine_limite_min_m": [
+        114
+      ]
+    },
+    "secteurs": {
+      "UZd": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 7,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie": "à 5 m (distance fixe ou minimale à confirmer)",
+        "limites_retrait_min_m": 2.5,
+        "limites": "4 m d'une limite, 2,5 m des autres ; extensions et annexes en limite si 10 m cumulés par limite",
+        "pages": {
+          "emprise_max_pct": [
+            116
+          ],
+          "hauteur_max_m": [
+            116
+          ],
+          "hauteur_egout_max_m": [
+            116
+          ],
+          "limites_retrait_min_m": [
+            114
+          ]
+        }
+      },
+      "UZs1": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 7,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie": "à 5 m (distance fixe ou minimale à confirmer)",
+        "limites_retrait_min_m": 2.5,
+        "limites": "4 m d'une limite, 2,5 m des autres ; extensions et annexes en limite si 10 m cumulés par limite",
+        "pages": {
+          "emprise_max_pct": [
+            116
+          ],
+          "hauteur_max_m": [
+            116
+          ],
+          "hauteur_egout_max_m": [
+            116
+          ],
+          "limites_retrait_min_m": [
+            114
+          ]
+        }
+      },
+      "UZi": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 80,
+        "hauteur_max_m": 7,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie": "alignement ou 2,5 m minimum",
+        "limites_retrait_min_m": 2.5,
+        "limites": "en limite ou 2,5 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            116
+          ],
+          "hauteur_max_m": [
+            116
+          ],
+          "hauteur_egout_max_m": [
+            116
+          ],
+          "limites_retrait_min_m": [
+            114
+          ]
+        }
+      },
+      "UZs2": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 80,
+        "hauteur_max_m": 7,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie": "alignement ou 2,5 m minimum",
+        "limites_retrait_min_m": 2.5,
+        "limites": "en limite ou 2,5 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            116
+          ],
+          "hauteur_max_m": [
+            116
+          ],
+          "hauteur_egout_max_m": [
+            116
+          ],
+          "limites_retrait_min_m": [
+            114
+          ]
+        }
+      },
+      "UZe": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 12.7,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "recul_voie": "alignement ou 5 m minimum",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum (sauf annexes)",
+        "pages": {
+          "hauteur_max_m": [
+            116
+          ],
+          "hauteur_egout_max_m": [
+            116
+          ],
+          "limites_retrait_min_m": [
+            114
+          ]
+        }
+      }
+    }
+  }
 }

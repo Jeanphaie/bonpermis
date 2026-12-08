@@ -848,11 +848,8 @@ function aFaire(cmd) {
   if (cmd.statut === 'preparation' && !cmd.livrables.length) return 'Plans à produire';
   return null;
 }
-function fichePlu(t) {
-  if (!t || !t.zone || !t.zone.document) return null;
-  const part = 'DU_' + String(t.zone.document).split('_')[0].replace(/\W/g, ''), zone = String(t.zone.libelle || '').replace(/[^\w.-]/g, '');
-  try { return JSON.parse(fs.readFileSync(path.join(B.RACINE, 'src', 'plu', part, zone + '.json'), 'utf8')); } catch { return null; }
-}
+// Fiche PLU de la zone (api/plu.js) : fiche, secteur, règles retenues, à jour ou non.
+function fichePlu(t) { const P = require('./plu'); return t && t.zone ? P.trouver(t.zone, P.communeDe(t)) : null; }
 async function equipeBrief(req, res, url) {
   if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
   const ref = url.searchParams.get('ref');
@@ -864,12 +861,11 @@ async function equipeBrief(req, res, url) {
   const cmd = lireCmd(ref); if (!cmd) return repondre(res, 404, {erreur: 'Dossier introuvable.'});
   const d = vueCmd(cmd, true);
   let t = null; if (cmd.lieu) { try { t = await require('./terrain').lireTerrain(+cmd.lieu.lon, +cmd.lieu.lat); } catch (e) { journal('brief terrain', e.message); } }
-  const fiche = fichePlu(t);
-  let reglement = null;
-  if (t && t.zone && t.zone.reglement && fiche && fiche.document) reglement = `/api/terrain/reglement?doc=${fiche.document.gpu_doc_id}&part=${fiche.document.partition}&fic=${encodeURIComponent(fiche.document.fichier)}&de=1&a=40`;
+  const plu = fichePlu(t);
   repondre(res, 200, {
-    raison: aFaire(cmd), dossier: d, terrain: t, fichePlu: fiche, reglement,
-    controles: CONTROLES(d, t, t ? fiche : undefined),
+    raison: aFaire(cmd), dossier: d, terrain: t, fichePlu: plu && plu.fiche, plu: plu && {libelle: plu.libelle, fichier: plu.fichier, secteur: plu.secteur, correspondance: plu.correspondance, aJour: plu.aJour, horsCommune: !!plu.horsCommune, raison: plu.raison, regles: plu.regles || null},
+    reglement: (plu && plu.reglement) || null,
+    controles: CONTROLES(d, t, t ? plu : undefined),
     fichiers: cmd.fichiers.map(f => ({...fichierPublic(f), voir: `/api/admin/voir?ref=${cmd.ref}&id=${f.id}`})),
     analyse: cmd.analyse || null, dernierClient: dernierClient(cmd),
     modeEmploi: 'Enregistrer l\'analyse : POST /api/admin/analyse?ref= {dossier:{kind,total,motif}, resume, points:[{niveau:bloquant|attention|ok, texte, source}], demandes:[{nom, aide, type:texte|fichier}], refaire:[{piece, motif}], message}. Rien ne part au client : l\'équipe relit et applique.'

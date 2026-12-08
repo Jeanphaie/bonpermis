@@ -309,5 +309,261 @@
     "Plan d'exposition au bruit des aérodromes de Biscarrosse-Parentis et Cazaux (p.45)",
     "Bande de 10 m non aedificandi le long du golf en UCg (p.50) et bande de 5 m le long des crastes (p.48)",
     "Numérotation doublée des alinéas 13.14 et 13.15 (p.60-61) et 11.3.10 (p.54) : sans effet sur le fond"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min sauf indication graphique ; hors agglomération 25 m de l'axe RD 305, 35 m des RD 146 et 652",
+    "limites_retrait_min_m": 3,
+    "limites": "UC : sur une limite latérale (bande 0 à 3,5 m : 3 m sablière, 4,50 m faîtage) ou retrait L=H min 3 m (4 m si sablière > 3 m)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45 %, deux pentes minimum",
+    "stationnement_logement": "2 places par logement (UCg : 4 places au-delà de 300 m²)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "emprise_max_pct"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        50
+      ],
+      "hauteur_max_m": [
+        52
+      ],
+      "hauteur_egout_max_m": [
+        52
+      ],
+      "annexe_hauteur_max_m": [
+        52
+      ],
+      "recul_voie_min_m": [
+        48
+      ],
+      "limites_retrait_min_m": [
+        49
+      ],
+      "entre_constructions_min_m": [
+        50
+      ],
+      "cloture_voie_max_m": [
+        56
+      ],
+      "cloture_limite_max_m": [
+        56
+      ],
+      "mur_plein_max_m": [
+        56
+      ],
+      "piscine_limite_min_m": [
+        49,
+        50
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 20,
+        "hauteur_max_m": 8,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": null,
+        "limites_retrait_min_m": 4,
+        "limites": "retrait de toutes les limites, L=H/2 min 4 m",
+        "cloture_voie_max_m": 1.4,
+        "mur_plein_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            50
+          ],
+          "hauteur_max_m": [
+            52
+          ],
+          "limites_retrait_min_m": [
+            49,
+            50
+          ],
+          "cloture_voie_max_m": [
+            57
+          ]
+        }
+      },
+      "UCg": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "hauteur_egout_max_m": null,
+        "limites_retrait_min_m": 4,
+        "limites": "retrait de toutes les limites, L=H/2 min 4 m ; 10 m le long d'un golf",
+        "entre_constructions_min_m": 8,
+        "pleine_terre_min_pct": 50,
+        "cloture_voie_max_m": 1.4,
+        "mur_plein_max_m": null,
+        "pages": {
+          "emprise_max_pct": [
+            50
+          ],
+          "hauteur_max_m": [
+            52,
+            53
+          ],
+          "limites_retrait_min_m": [
+            49,
+            50
+          ],
+          "entre_constructions_min_m": [
+            50
+          ],
+          "pleine_terre_min_pct": [
+            59,
+            60
+          ],
+          "cloture_voie_max_m": [
+            57
+          ]
+        }
+      },
+      "UCh": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": null,
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 10,
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 1.4,
+        "mur_plein_max_m": 0.6,
+        "pages": {
+          "hauteur_max_m": [
+            52,
+            53
+          ],
+          "hauteur_egout_max_m": [
+            52,
+            53
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "cloture_voie_max_m": [
+            56,
+            57
+          ],
+          "mur_plein_max_m": [
+            56,
+            57
+          ]
+        }
+      },
+      "UCk": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 5.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 3.5,
+        "recul_voie_min_m": null,
+        "recul_voie": "dans les polygones d'implantation du plan de masse",
+        "limites_retrait_min_m": null,
+        "limites": "polygones du plan de masse",
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 1.4,
+        "mur_plein_max_m": 0.6,
+        "pages": {
+          "emprise_max_pct": [
+            50
+          ],
+          "hauteur_max_m": [
+            52,
+            53
+          ],
+          "hauteur_egout_max_m": [
+            52,
+            53
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "cloture_voie_max_m": [
+            56,
+            57
+          ],
+          "mur_plein_max_m": [
+            56,
+            57
+          ]
+        }
+      },
+      "UCl": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "limites_retrait_min_m": 4,
+        "limites": "retrait de toutes les limites, L=H/2 min 4 m",
+        "cloture_voie_max_m": 1.4,
+        "mur_plein_max_m": 0.6,
+        "pages": {
+          "hauteur_max_m": [
+            52,
+            53
+          ],
+          "hauteur_egout_max_m": [
+            52,
+            53
+          ],
+          "limites_retrait_min_m": [
+            49,
+            50
+          ],
+          "cloture_voie_max_m": [
+            56,
+            57
+          ],
+          "mur_plein_max_m": [
+            56,
+            57
+          ]
+        }
+      },
+      "UCr": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 5.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 3.5,
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 1.4,
+        "mur_plein_max_m": 0.6,
+        "pages": {
+          "hauteur_max_m": [
+            52,
+            53
+          ],
+          "hauteur_egout_max_m": [
+            52,
+            53
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "cloture_voie_max_m": [
+            56,
+            57
+          ],
+          "mur_plein_max_m": [
+            56,
+            57
+          ]
+        }
+      }
+    }
+  }
 }

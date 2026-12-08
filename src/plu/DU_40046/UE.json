@@ -168,5 +168,64 @@
     "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) pour les opérations en aléa fort ou interface 1 (p.93)",
     "Pas de paragraphe sur l'obligation légale de débroussaillement dans ce chapitre (p.99), alors que le règlement interdépartemental vise toute la zone urbaine",
     "Commerces en UE limités au projet global du site Latécoère, non décrit dans le règlement (p.91)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min sauf indication graphique ; hors agglomération 25 m de l'axe RD 305, 35 m RD 146 et 652",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite latérale ou L=H/2 min 3 m ; fond : 3 m avec baies, en limite sans baie si 4 m max",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "45 % max",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        96
+      ],
+      "recul_voie_min_m": [
+        95
+      ],
+      "limites_retrait_min_m": [
+        95,
+        96
+      ],
+      "cloture_voie_max_m": [
+        97
+      ],
+      "cloture_limite_max_m": [
+        97
+      ]
+    },
+    "secteurs": {
+      "UEp": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 13,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            96
+          ]
+        }
+      },
+      "UEa": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
 }

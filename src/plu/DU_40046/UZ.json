@@ -221,5 +221,125 @@
     "Pas d'article sur l'obligation légale de débroussaillement dans ce chapitre, contrairement aux zones UA à UD ; elle s'applique toutefois en zone urbaine selon le règlement interdépartemental cité ailleurs",
     "Article 8.2 : « devra être générateur de d'emprise au sol », rédaction douteuse (p.81)",
     "Schémas des articles 7, 8 et 10 non lisibles (images)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "UZec1 et UZec3 : 5 m min ; UZec2 : en limite ou 5 m min",
+    "limites_retrait_min_m": 3,
+    "limites": "selon secteur : L=H/2 min 3 m, limite arrière 4 m ; UZec2 continu possible ; UZec3 semi-continu ou discontinu",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45 %, deux pans minimum",
+    "stationnement_logement": "2 places par maison, 50 % des places dans le bâti",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        83,
+        84
+      ],
+      "limites_retrait_min_m": [
+        79,
+        80,
+        81
+      ],
+      "entre_constructions_min_m": [
+        81
+      ],
+      "cloture_limite_max_m": [
+        85,
+        86
+      ],
+      "piscine_limite_min_m": [
+        80,
+        81
+      ]
+    },
+    "secteurs": {
+      "UZec1": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "recul_voie_min_m": 5,
+        "entre_constructions_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            82
+          ],
+          "hauteur_max_m": [
+            82,
+            83
+          ],
+          "hauteur_egout_max_m": [
+            82,
+            83
+          ],
+          "recul_voie_min_m": [
+            79
+          ],
+          "entre_constructions_min_m": [
+            81
+          ]
+        }
+      },
+      "UZec2": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie": "en limite d'emprise ou 5 m min",
+        "pages": {
+          "emprise_max_pct": [
+            82
+          ],
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ]
+        }
+      },
+      "UZec3": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            82
+          ],
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "recul_voie_min_m": [
+            79
+          ]
+        }
+      },
+      "UZec4": {
+        "habitation_neuve": null,
+        "extension_habitation": null
+      }
+    }
+  }
 }

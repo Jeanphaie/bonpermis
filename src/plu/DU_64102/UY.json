@@ -157,5 +157,68 @@
     "UYas : proximité de l'aérodrome (plan d'exposition au bruit, servitudes aéronautiques)",
     "Zone inondable : règles propres à UY (sous-sols interdits, plancher à +30 cm, p.17)",
     "Plafonds NGF de UYs, UYas, UYcs, gabarit et articles 3, 4, 8, 12 non relus"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "voie de plus de 10 m : retrait d'au moins 8 m de l'alignement ; voie de 10 m ou moins : 12 m de l'axe ; ou marge de recul graphique",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m au moins ; en limite de zone, recul de 4 m minimum avec D au moins H - 3 et haie",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        251,
+        252
+      ],
+      "limites_retrait_min_m": [
+        250
+      ],
+      "cloture_voie_max_m": [
+        255
+      ],
+      "cloture_limite_max_m": [
+        255
+      ],
+      "mur_plein_max_m": [
+        255
+      ]
+    },
+    "secteurs": {
+      "UYs": {
+        "hauteur_max_m": null
+      },
+      "UYas": {
+        "hauteur_max_m": null,
+        "recul_voie": "à l'alignement de l'emplacement réservé ou de la marge de recul graphique"
+      },
+      "UYcs": {
+        "hauteur_max_m": null
+      },
+      "UYcf": {
+        "recul_voie": "à l'alignement ou retrait de 7 m minimum"
+      },
+      "UYcg": {
+        "recul_voie": "à l'alignement ou retrait de 5 m minimum"
+      }
+    }
+  }
 }

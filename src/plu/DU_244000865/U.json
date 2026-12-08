@@ -405,5 +405,43 @@
     "Secteurs d'OAP en zone U : régis par les OAP (pièce 4 ou 5 selon les pages, incohérence de numérotation p.8 et p.27)",
     "Périmètres d'attente de projet global (PAPAG) au plan 3.2.1 : constructions de plus de 10 m² d'emprise interdites (p.28)",
     "Mixité sociale à Capbreton : 40 % de logements sociaux dès 6 logements ou 500 m² de surface de plancher, 50 % dans les périmètres du plan 3.2.2 (p.64)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "fixé par le plan 3.2.3 en agglomération ; à Capbreton, logements collectifs (4 logements et plus) à 7 m min et piscines à 2,5 m min de la voie ; hors agglomération recul depuis l'axe des RD (25 à 50 m)",
+    "limites_retrait_min_m": null,
+    "limites": "fixé par le plan 3.2.4 (souvent en limite ou R=H/2 avec minimum de 3 m ou 5 m) ; annexes possibles sur limites latérales ou de fond",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35 % à 45 %, tuiles terre cuite, deux eaux minimum (degrés 3 et 4) ; à Capbreton, toiture terrasse interdite en degré 3 pour le neuf sauf annexes et extensions",
+    "stationnement_logement": "1 place par 60 m² de surface de plancher, 2 places minimum par logement ; à Capbreton 1 place visiteur par tranche de 3 logements",
+    "valeurs_au_plan": [
+      "habitation_neuve",
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "recul_voie_min_m",
+      "limites_retrait_min_m",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {
+      "entre_constructions_min_m": [
+        77
+      ]
+    },
+    "secteurs": {}
+  }
 }

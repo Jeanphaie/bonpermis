@@ -150,5 +150,58 @@
     "Îlots A à K et surfaces de plancher par îlot : documents de la ZAC Izarbel à consulter",
     "Article 2 cite encore l'article 130 et L 430-2 du code de l'urbanisme (références anciennes) et la surface hors œuvre nette (notion supprimée)",
     "Commune littorale (loi Littoral)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "Uy1ZT : marge de 5 m de l'alignement, aucun édifice ; Uy1ZE : 5 m de l'alignement (voie de plus de 10 m) ou 10 m de l'axe, réduction possible",
+    "limites_retrait_min_m": null,
+    "limites": "Uy1ZT : D >= h - 3 m, en limite seulement en jumelage ; Uy1ZE : en limite ou à 2 m minimum, et D >= h - 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune règle de forme",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        88
+      ],
+      "pleine_terre_min_pct": [
+        92
+      ]
+    },
+    "secteurs": {
+      "Uy1ZE": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "limites_retrait_min_m": 2,
+        "entre_constructions_min_m": 2,
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ],
+          "limites_retrait_min_m": [
+            88
+          ],
+          "entre_constructions_min_m": [
+            89
+          ]
+        }
+      }
+    }
+  }
 }

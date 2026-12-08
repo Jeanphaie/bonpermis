@@ -242,5 +242,90 @@
     "Mixité sociale dès 4 logements ou 400 m² (sauf UCc) (p.52)",
     "Constructions agricoles autorisées en UC, à l'inverse des autres zones U (p.52)",
     "Page 13 (schéma des hauteurs) non lisible en texte"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 12,
+    "hauteur_niveaux": "R+3+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de l'alignement si la voie a 10 m de plateforme ou plus, sinon 10 m de l'axe ; RD 810 et bd du BAB : 35 m de l'axe (habitation), 25 m (activités) ; 4 m des cours d'eau ; ligne ou marge de 0 à 4 m possible au plan",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum, et D >= h - 3 m (h = différence d'altitude) ; piscines exclues",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "couvertures obliques de 30 à 40 % ; autre disposition admise pour une création contemporaine bien insérée",
+    "stationnement_logement": "maison : 2 places par logement sur la parcelle ; collectif : 1 place pour 60 m² de SP, minimum 1 par logement ; logement aidé : 1 place",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        56
+      ],
+      "hauteur_max_m": [
+        56,
+        57
+      ],
+      "hauteur_egout_max_m": [
+        56,
+        57
+      ],
+      "limites_retrait_min_m": [
+        55,
+        56
+      ],
+      "entre_constructions_min_m": [
+        56
+      ],
+      "cloture_voie_max_m": [
+        60
+      ],
+      "cloture_limite_max_m": [
+        60
+      ]
+    },
+    "secteurs": {
+      "UC*": {
+        "hauteur_max_m": 14,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 8.5,
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            56,
+            57
+          ],
+          "hauteur_egout_max_m": [
+            56,
+            57
+          ]
+        }
+      },
+      "UCc": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": null,
+        "hauteur_niveaux": null,
+        "limites_retrait_min_m": null,
+        "limites": "polygones du plan de masse de la ZAC Kléber",
+        "recul_voie": "polygones du plan de masse de la ZAC Kléber",
+        "toit_plat": "autorise",
+        "pente_toit": "toiture-terrasse ; toits obliques admis en composition contemporaine",
+        "stationnement_logement": "logements privés 1,4 place par logement ; locatif social 1 ; accession en bande 2 ; accession collectif 1"
+      }
+    }
+  }
 }

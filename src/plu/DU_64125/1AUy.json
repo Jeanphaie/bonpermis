@@ -195,5 +195,78 @@
     "Constructions seulement dans une opération d'aménagement globale compatible avec les OAP",
     "Prospect sur voie (hauteur au plus égale à la distance à l'alignement opposé)",
     "Commune littorale (loi Littoral)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de l'alignement si la voie a plus de 10 m de plateforme, sinon 10 m de l'axe",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou à 2 m minimum, et D >= h - 5 m (h - 3 m en limite de zone)",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "activités : pas de règle de forme",
+    "stationnement_logement": "1 place pour 50 m² de SP, minimum 2 places par logement ; collectif : 1 place visiteur par tranche de 3 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        121
+      ],
+      "hauteur_max_m": [
+        121,
+        122
+      ],
+      "limites_retrait_min_m": [
+        121
+      ],
+      "entre_constructions_min_m": [
+        121
+      ],
+      "pleine_terre_min_pct": [
+        129
+      ],
+      "cloture_voie_max_m": [
+        125,
+        126
+      ],
+      "cloture_limite_max_m": [
+        125,
+        126
+      ],
+      "mur_plein_max_m": [
+        125,
+        126
+      ]
+    },
+    "secteurs": {
+      "1AUya": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 12,
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou à 3 m minimum, et D >= h - 5 m",
+        "toit_plat": "conditions",
+        "pente_toit": "2 pans à privilégier, pente voisine de 35 %, débords de 50 cm minimum ; toiture-terrasse limitée à 25 % de l'emprise (accessible ou végétalisée) ; tropéziennes interdites",
+        "pages": {
+          "hauteur_max_m": [
+            121,
+            122
+          ],
+          "limites_retrait_min_m": [
+            121
+          ]
+        }
+      }
+    }
+  }
 }

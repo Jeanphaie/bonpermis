@@ -237,5 +237,74 @@
     "Numérotation de l'article 10 incohérente (10.2.1.1 puis 10.1.1.2 et 10.1.1.3) : la règle de l'attique et des annexes est lue comme applicable au bourg (p.16)",
     "Bande non aedificandi de 5 m de part et d'autre des crastes (p.11)",
     "Secteurs de bruit le long des RD 652, 146, 305 et 83 (p.5) ; zones 1AUt, 1AUs et 1AU « Lette du petit Cugne » inapplicables après l'arrêt de la CAA de Bordeaux (p.4)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "UA : alignement si trait jaune au plan, plan d'épannelage ou RDC commercial, sinon retrait dans une bande de 3 à 5 m ; UAa : alignement ou 5 m",
+    "limites_retrait_min_m": 3,
+    "limites": "ordre continu ou semi-continu, retrait L=H/2 min 3 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45 %, deux pentes minimum (toiture contemporaine possible si intégrée)",
+    "stationnement_logement": "2 places par maison ; collectif 1 à 2 places selon la surface",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        15,
+        16
+      ],
+      "hauteur_egout_max_m": [
+        15,
+        16
+      ],
+      "annexe_hauteur_max_m": [
+        16
+      ],
+      "limites_retrait_min_m": [
+        13,
+        14
+      ],
+      "entre_constructions_min_m": [
+        14,
+        15
+      ],
+      "pleine_terre_min_pct": [
+        23
+      ],
+      "cloture_voie_max_m": [
+        20
+      ],
+      "cloture_limite_max_m": [
+        20
+      ],
+      "mur_plein_max_m": [
+        20
+      ],
+      "piscine_limite_min_m": [
+        14
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "recul_voie": "à défaut d'indication au plan : alignement ou retrait de 5 m"
+      }
+    }
+  }
 }

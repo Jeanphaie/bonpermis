@@ -285,5 +285,77 @@
     "Limites des secteurs UAa, UAb et UAr : voir le plan de zonage",
     "Éléments protégés L.151-19 et espaces boisés classés : voir le règlement graphique (p.5, 7)",
     "Droit de préemption urbain sur les zones U et AU (p.8)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 16,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement de fait ou alignement d'une des deux constructions voisines, pas de recul chiffré",
+    "limites_retrait_min_m": 3,
+    "limites": "dans les 15 m depuis l'alignement : en limite possible (d'une limite à l'autre si parcelle de moins de 8 m de large) ; au-delà en limite seulement pour annexes, adossement ou cour commune ; sinon L=H/2 min 3 m ; annexes de 20 m² au plus à 1 m min",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "principalement deux pentes, pas de pente chiffrée ; terrasse si parti architectural justifié",
+    "stationnement_logement": "1 place par logement minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        15
+      ],
+      "annexe_hauteur_max_m": [
+        15
+      ],
+      "limites_retrait_min_m": [
+        14,
+        15
+      ],
+      "entre_constructions_min_m": [
+        15
+      ],
+      "cloture_voie_max_m": [
+        21
+      ],
+      "cloture_limite_max_m": [
+        21
+      ],
+      "mur_plein_max_m": [
+        21
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            15
+          ]
+        }
+      },
+      "UAb": {
+        "hauteur_max_m": null,
+        "extension_habitation": "conditions"
+      },
+      "UAr": {
+        "hauteur_max_m": 16,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            15
+          ]
+        }
+      }
+    }
+  }
 }

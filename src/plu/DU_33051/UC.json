@@ -215,5 +215,76 @@
     "Piste cyclable Lège-Biganos : recul de 15 m (p.64) ; voie ferrée : 20 m",
     "Risques : PPRIF feu de forêt (débroussaillement, aléa fort inconstructible), remontées de nappe ; commune littorale (p.16, 17)",
     "Bande de 10 m autour des cours d'eau ; fossés mitoyens : annexes à 5 m"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; 15 m de la piste cyclable Lège-Biganos ; 20 m de la voie ferrée",
+    "limites_retrait_min_m": 4,
+    "limites": "retrait de 4 m de toutes les limites ; annexes en limite si 3,50 m de haut",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "35 à 45 %, tuile canal ou similaire en terre cuite claire",
+    "stationnement_logement": "2 places minimum par logement ; 1 place par logement locatif aidé",
+    "pleine_terre": "50 % des espaces libres de toute construction en pleine terre plantée (pourcentage des espaces libres et non du terrain)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        24,
+        64
+      ],
+      "hauteur_max_m": [
+        65,
+        25
+      ],
+      "hauteur_egout_max_m": [
+        65,
+        25
+      ],
+      "annexe_hauteur_max_m": [
+        65,
+        25
+      ],
+      "recul_voie_min_m": [
+        63,
+        64
+      ],
+      "limites_retrait_min_m": [
+        64
+      ],
+      "entre_constructions_min_m": [
+        64
+      ],
+      "cloture_voie_max_m": [
+        66
+      ],
+      "cloture_limite_max_m": [
+        66
+      ],
+      "mur_plein_max_m": [
+        66
+      ]
+    },
+    "secteurs": {
+      "UCb": {
+        "habitation_neuve": "conditions"
+      },
+      "UCc": {
+        "habitation_neuve": "conditions",
+        "stationnement_logement": "1 place minimum par logement"
+      }
+    }
+  }
 }

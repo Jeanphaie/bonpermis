@@ -233,5 +233,80 @@
     "Bande non aedificandi de 5 m le long des crastes (p.30)",
     "UBa : commerce et artisanat interdits (p.27)",
     "Article 2.5 vise seulement les « opérations d'aménagement » et non les constructions isolées, contrairement à UA (p.28)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement si trait jaune au plan, sinon retrait dans une bande de 3 à 5 m",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite latérale ou L=H/2 min 3 m ; fond : 3 m avec baies, en limite sans baie si 4 m de haut max",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45 % (40 à 45 % avec combles aménagés), deux pentes minimum",
+    "stationnement_logement": "2 places par maison ; collectif 1 à 2 places selon la surface",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        33
+      ],
+      "hauteur_max_m": [
+        33,
+        34
+      ],
+      "annexe_hauteur_max_m": [
+        34
+      ],
+      "limites_retrait_min_m": [
+        31,
+        32
+      ],
+      "entre_constructions_min_m": [
+        33
+      ],
+      "pleine_terre_min_pct": [
+        40
+      ],
+      "cloture_voie_max_m": [
+        37
+      ],
+      "cloture_limite_max_m": [
+        37
+      ],
+      "mur_plein_max_m": [
+        37
+      ],
+      "piscine_limite_min_m": [
+        31
+      ]
+    },
+    "secteurs": {
+      "UBc": {
+        "hauteur_max_m": 13,
+        "hauteur_point": null,
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "hauteur_max_m": [
+            34
+          ],
+          "entre_constructions_min_m": [
+            33
+          ]
+        }
+      }
+    }
+  }
 }

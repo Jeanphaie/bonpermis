@@ -238,5 +238,62 @@
     "Stationnement : mention « Pour la zone UIc* » dans le tableau de la zone UC, erreur de copie probable (p.63)",
     "Division (R.151-21) : règles appréciées lot par lot sauf habitat collectif ou social, avec une phrase contradictoire sur les opérations de plus de 800 m² (p.56)",
     "Maison individuelle et extension : possibles (logement autorisé)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "bande A : 3 m minimum ; bande B : sans prescription",
+    "limites_retrait_min_m": 4,
+    "limites": "bande A : semi-continu ou discontinu, 4 m ; bande B : 4 m ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 40 % (tuiles, constructions traditionnelles), plus en cas de pignon ; architecture contemporaine sur étude d'intégration",
+    "stationnement_logement": "individuel : 2 places par logement ; collectif : 1 place jusqu'au T2, 2 à partir du T3, 1 par logement aidé",
+    "valeurs_au_plan": [],
+    "precisions": "Bande A = 22 m depuis l'alignement, bande B au-delà. Emprise 50 % en A, 30 % en B (annexes 50 m² au total) ; hauteur 8,5 m au faîtage en A, 7 m en B ; pleine terre 30 % en A, 50 % en B (lotissement de 5 lots et plus : 30 %). Clôture : 1,60 m sur voie, mur plein 1,80 m en limite",
+    "pages": {
+      "recul_voie_min_m": [
+        57
+      ],
+      "limites_retrait_min_m": [
+        58,
+        59
+      ],
+      "entre_constructions_min_m": [
+        59
+      ],
+      "cloture_voie_max_m": [
+        60,
+        61
+      ],
+      "cloture_limite_max_m": [
+        59,
+        60
+      ],
+      "piscine_limite_min_m": [
+        58,
+        59
+      ]
+    },
+    "secteurs": {
+      "UC*": {
+        "recul_voie_min_m": null,
+        "recul_voie": "50 m le long de la RD112 ; autres voies : 3 m minimum en bande A",
+        "limites": "discontinu, 4 m de toutes les limites ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+        "pages": {}
+      }
+    }
+  }
 }

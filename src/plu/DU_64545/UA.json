@@ -231,5 +231,57 @@
     "Éléments de paysage L.151-19 : démolition complète interdite, modification soumise à déclaration préalable (p.14, 22)",
     "Périmètre de sursis à statuer signalé sur le centre-bourg par l'API terrain ; annexe non lue",
     "Maison ou extension d'habitation : possible (zone d'habitat mixte), hors zones d'aléas fort et moyen d'inondation et bandes de berge"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement",
+    "limites_retrait_min_m": 2,
+    "limites": "sur au moins une limite latérale ; en retrait de toutes les limites : D ≥ H/2, min 2 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "37 % minimum, au moins deux pentes, tuile canal ; toit terrasse limité aux liaisons, extensions en RDC, volumes secondaires et annexes",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        18,
+        19
+      ],
+      "annexe_hauteur_max_m": [
+        18,
+        19
+      ],
+      "limites_retrait_min_m": [
+        17
+      ],
+      "cloture_voie_max_m": [
+        22
+      ],
+      "cloture_limite_max_m": [
+        22
+      ]
+    },
+    "secteurs": {
+      "UAi": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
 }

@@ -257,5 +257,117 @@
     "OAP L'enclos du Cap Lande et Cazaux Ouest / Canal : règles de l'OAP prioritaires (p.72)",
     "Division (R.151-21) : règles appréciées lot par lot sauf habitat collectif ou social (p.72)",
     "Maison individuelle et extension : possibles (logement autorisé), zone pavillonnaire principale"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "bande A : 6 m minimum (plusieurs voies : 4 m sur les autres) ; bande B : sans prescription",
+    "limites_retrait_min_m": 4,
+    "limites": "discontinu, 4 m de toutes les limites (bandes A et B) ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 40 % (tuiles, constructions traditionnelles), plus en cas de pignon ; architecture contemporaine sur étude d'intégration",
+    "stationnement_logement": "individuel : 2 places par logement ; collectif : 1 place jusqu'au T2, 2 à partir du T3, 1 par logement aidé",
+    "valeurs_au_plan": [],
+    "precisions": "Bande A = 22 m depuis l'alignement, bande B au-delà. UD : emprise 25 % en A, 10 % en B (annexes 50 m² au total) ; hauteur 8,5 m au faîtage en A, 7 m en B ; pleine terre 40 % en A, 60 % en B",
+    "pages": {
+      "recul_voie_min_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        74,
+        75,
+        76
+      ],
+      "entre_constructions_min_m": [
+        76,
+        77
+      ],
+      "cloture_voie_max_m": [
+        78
+      ],
+      "cloture_limite_max_m": [
+        76
+      ],
+      "piscine_limite_min_m": [
+        75,
+        76
+      ]
+    },
+    "secteurs": {
+      "UD1": {
+        "recul_voie_min_m": 6,
+        "limites_retrait_min_m": 4,
+        "limites": "bande A : semi-continu ou discontinu, 4 m ; bande B : 4 m ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+        "piscine_limite_min_m": 4,
+        "precisions": "Emprise 30 % en bande A, 10 % en B ; hauteur 8,5 m au faîtage en A, 7 m en B ; pleine terre 40 % en A, 60 % en B",
+        "pages": {
+          "recul_voie_min_m": [
+            73
+          ],
+          "limites_retrait_min_m": [
+            74,
+            75,
+            76
+          ],
+          "piscine_limite_min_m": [
+            75,
+            76
+          ]
+        }
+      },
+      "UD2": {
+        "recul_voie_min_m": null,
+        "recul_voie": "bande A : entre 3 et 6 m de l'alignement (recul maximum) ; bande B : sans prescription",
+        "limites_retrait_min_m": 4,
+        "limites": "bande A : continu (4 m du fond), semi-continu ou discontinu, 4 m ; bande B : 4 m ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+        "piscine_limite_min_m": 2,
+        "precisions": "Emprise 30 % en bande A, 10 % en B ; hauteur 8,5 m au faîtage en A, 7 m en B ; pleine terre 40 % en A, 60 % en B",
+        "pages": {
+          "limites_retrait_min_m": [
+            74,
+            75,
+            76
+          ],
+          "piscine_limite_min_m": [
+            75,
+            76
+          ]
+        }
+      },
+      "UD3": {
+        "recul_voie_min_m": null,
+        "recul_voie": "bande A : entre 0 et 3 m de l'alignement (recul maximum) et 10 m de la berge du Canelot ; bande B : sans prescription",
+        "limites_retrait_min_m": 3,
+        "limites": "bande A : continu, semi-continu ou discontinu, 3 m ; bande B : 3 m ; annexes non accolées en limite (2,50 m de haut au plus) ou à 2 m",
+        "piscine_limite_min_m": 1,
+        "hauteur_max_m": 6.5,
+        "precisions": "Hauteur 6,50 m au faîtage en bandes A et B, mesurée depuis l'axe de la digue est sur l'avenue des Ostréiculteurs. Emprise 30 % en A, 10 % en B ; pleine terre 40 % en A, 60 % en B",
+        "pages": {
+          "limites_retrait_min_m": [
+            75,
+            76
+          ],
+          "piscine_limite_min_m": [
+            76
+          ],
+          "hauteur_max_m": [
+            77
+          ]
+        }
+      }
+    }
+  }
 }

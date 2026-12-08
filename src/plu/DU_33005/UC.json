@@ -240,5 +240,79 @@
     "EBC, emplacements réservés, éléments de paysage L.151-19 et secteurs de mixité sociale : règlement graphique non lu (p.10-11)",
     "Clôtures soumises à déclaration préalable sur toute la commune selon la définition 6.17 (p.17)",
     "Transformation d'un garage en pièce habitable : une place de stationnement doit être recréée sur l'unité foncière (p.17)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 8.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum des voies, 4 m des autres emprises publiques ; limite d'alignement du plan en façade littorale",
+    "limites_retrait_min_m": 4,
+    "limites": "semi-continu ou discontinu (continu sur terrain d'angle) ; retrait 4 m minimum ; étage à 4 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 55,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "20 à 40 %, tuiles terre cuite, deux pans minimum (plus fort admis pour le style arcachonnais)",
+    "stationnement_logement": "1 place si logement de moins de 55 m² de SP ou locatif aidé, 2 places sinon ; +1 place banalisée par tranche de 5 lots ou logements en opération d'ensemble",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        16,
+        41
+      ],
+      "hauteur_max_m": [
+        16,
+        17,
+        41,
+        42
+      ],
+      "hauteur_egout_max_m": [
+        16,
+        17,
+        41,
+        42
+      ],
+      "recul_voie_min_m": [
+        14,
+        15,
+        40
+      ],
+      "limites_retrait_min_m": [
+        15,
+        16,
+        40,
+        41
+      ],
+      "entre_constructions_min_m": [
+        41
+      ],
+      "pleine_terre_min_pct": [
+        17,
+        44
+      ],
+      "cloture_voie_max_m": [
+        43
+      ]
+    },
+    "secteurs": {
+      "UCb": {
+        "limites": "ordre discontinu obligatoire ; retrait 4 m minimum ; étage à 4 m minimum"
+      },
+      "UCs": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": null
+      }
+    }
+  }
 }

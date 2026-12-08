@@ -260,5 +260,131 @@
     "Le paragraphe UBa est numéroté « 3. » et vise « les sous-secteurs » alors qu'aucun sous-secteur UBa n'est listé (p.31)",
     "Formule d'emprise dans les espaces proches du rivage : vérifier au plan si le terrain est dans la trame",
     "Maison individuelle et extension d'habitation possibles dans tous les secteurs UB, sous réserve des règles SPR et des risques"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum de l'alignement si plateforme de plus de 10 m, et 10 m minimum de l'axe (sauf indication graphique)",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite latérale ou d ≥ H/2, min 3 m",
+    "entre_constructions_min_m": 2,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "interdit",
+    "pente_toit": "37 % maximum, deux pentes minimum pour les constructions principales neuves",
+    "stationnement_logement": "2 places par logement, plus 1 place pour 4 logements",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "hauteur_max_m",
+      "emprise_max_pct"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        34
+      ],
+      "limites_retrait_min_m": [
+        32,
+        33
+      ],
+      "entre_constructions_min_m": [
+        34
+      ],
+      "cloture_limite_max_m": [
+        38
+      ],
+      "mur_plein_max_m": [
+        38
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "recul_voie": "bande de 2 à 6 m de l'alignement",
+        "limites_retrait_min_m": 2,
+        "limites": "moins de 10 m de façade : sur les deux limites latérales ; sinon sur une limite au moins, retrait min 2 m de l'autre",
+        "pages": {
+          "limites_retrait_min_m": [
+            32,
+            33
+          ]
+        }
+      },
+      "UBb": {
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "recul_voie": "à l'alignement ou dans une bande de 1 à 5 m"
+      },
+      "UBb-2a": {
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "recul_voie": "à l'alignement ou dans une bande de 1 à 5 m",
+        "limites_retrait_min_m": 2,
+        "limites": "bande de 17 m : en limite latérale ou min 2 m ; au-delà seulement annexes de moins de 20 m²",
+        "pages": {
+          "limites_retrait_min_m": [
+            32,
+            33
+          ]
+        }
+      },
+      "UBb-3a": {
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "recul_voie": "à l'alignement ou dans une bande de 1 à 5 m",
+        "limites_retrait_min_m": 2,
+        "limites": "bande de 17 m : en limite latérale ou min 2 m ; au-delà seulement annexes de moins de 20 m²",
+        "pages": {
+          "limites_retrait_min_m": [
+            32,
+            33
+          ]
+        }
+      },
+      "UBc-3a": {
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "limites_retrait_min_m": 3,
+        "limites": "en retrait, L ≥ H à l'égout, min 3 m",
+        "pages": {
+          "limites_retrait_min_m": [
+            32,
+            33
+          ]
+        }
+      },
+      "UBc-3b": {
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "limites_retrait_min_m": 3,
+        "limites": "en retrait, L ≥ H à l'égout, min 3 m",
+        "pages": {
+          "limites_retrait_min_m": [
+            32,
+            33
+          ]
+        }
+      },
+      "UBc-4": {
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "limites_retrait_min_m": 3,
+        "limites": "en retrait, L ≥ H à l'égout, min 3 m",
+        "pages": {
+          "limites_retrait_min_m": [
+            32,
+            33
+          ]
+        }
+      }
+    }
+  }
 }

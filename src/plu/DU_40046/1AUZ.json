@@ -236,5 +236,130 @@
     "50 % des places de stationnement dans le bâti, y compris pour une maison : lecture littérale (p.152)",
     "Risque incendie de forêt : bande de 12 m (6 m avec voie périphérique) pour les opérations en aléa fort ou interface (p.140)",
     "Bruyère du Portugal (1AUZep) : protection écologique (p.139-140)"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "1AUZec1 : 5 m min ; 1AUZec2 : limite ou 5 m min ; 1AUZec3 : aires du plan de composition, à défaut 5 m min",
+    "limites_retrait_min_m": 3,
+    "limites": "selon secteur : L=H/2 min 3 m, limite arrière 4 m ; 1AUZec2 continu possible ; 1AUZec3 aires du plan de composition",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45 %, deux pans minimum",
+    "stationnement_logement": "2 places par maison, 50 % des places dans le bâti, garage de 15 m² min",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        148
+      ],
+      "limites_retrait_min_m": [
+        144,
+        145
+      ],
+      "entre_constructions_min_m": [
+        145,
+        146
+      ],
+      "cloture_limite_max_m": [
+        150,
+        151
+      ],
+      "piscine_limite_min_m": [
+        144,
+        145
+      ]
+    },
+    "secteurs": {
+      "1AUZec1": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "recul_voie_min_m": 5,
+        "entre_constructions_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            146
+          ],
+          "hauteur_max_m": [
+            147,
+            148
+          ],
+          "hauteur_egout_max_m": [
+            147,
+            148
+          ],
+          "recul_voie_min_m": [
+            143
+          ],
+          "entre_constructions_min_m": [
+            145,
+            146
+          ]
+        }
+      },
+      "1AUZec2": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "pages": {
+          "emprise_max_pct": [
+            146
+          ],
+          "hauteur_max_m": [
+            147,
+            148
+          ],
+          "hauteur_egout_max_m": [
+            147,
+            148
+          ]
+        }
+      },
+      "1AUZec3": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            146
+          ],
+          "hauteur_max_m": [
+            147,
+            148
+          ],
+          "hauteur_egout_max_m": [
+            147,
+            148
+          ],
+          "recul_voie_min_m": [
+            143,
+            144
+          ]
+        }
+      },
+      "1AUZep": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
 }

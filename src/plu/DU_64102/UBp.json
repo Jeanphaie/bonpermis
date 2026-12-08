@@ -241,5 +241,88 @@
     "Clôtures très encadrées selon le secteur : vérifier le secteur au plan",
     "Terrains étroits (15 m ou moins) : règle de prospect propre (p.169)",
     "Ensembles protégés catégorie 7 : prescriptions imposables sur clôtures et hauteurs"
-  ]
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 8.6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "voie de plus de 10 m : retrait d'au moins 4 m de l'alignement ; voie de 10 m ou moins : 9 m de l'axe au moins ; ou marge de recul graphique",
+    "limites_retrait_min_m": 2,
+    "limites": "sur une limite ou à 2 m au moins, avec D au moins H - 3 ; terrain de 15 m de large ou moins : règles propres",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes traditionnelles de 35 à 45 % citées, autres pentes admises ou imposées ; ouvertures de toit 40 % au plus de la longueur du pan",
+    "stationnement_logement": "1,6 place par logement ; 1,2 en secteur de minoration (3B-8)",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        170
+      ],
+      "hauteur_max_m": [
+        170,
+        171,
+        172
+      ],
+      "recul_voie_min_m": [
+        167,
+        168
+      ],
+      "limites_retrait_min_m": [
+        168,
+        169
+      ],
+      "cloture_voie_max_m": [
+        175,
+        176
+      ],
+      "cloture_limite_max_m": [
+        176
+      ],
+      "piscine_limite_min_m": [
+        169
+      ]
+    },
+    "secteurs": {
+      "UBpa": {
+        "hauteur_max_m": 8.6,
+        "cloture_voie_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            171
+          ]
+        }
+      },
+      "UBpb": {
+        "hauteur_max_m": 7.4,
+        "pages": {
+          "hauteur_max_m": [
+            171
+          ]
+        }
+      },
+      "UBpc": {
+        "hauteur_max_m": 7.4,
+        "cloture_voie_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            171
+          ]
+        }
+      }
+    }
+  }
 }
