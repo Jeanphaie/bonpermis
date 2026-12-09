@@ -1,0 +1,214 @@
+{
+  "_doc": "Texte extrait du PDF du règlement (788 pages, aucune page OCR), schémas et plans non vus. Pages = pages du PDF (fichier unique : règlement p.1 à 276, annexe 1 p.277 à 351, annexe 2 p.352 à 788 ; la numérotation imprimée des annexes repart à 1). Lu : chapitre UF p.228 à 250, dispositions communes p.59 à 72, stationnement p.33 à 41, mixité sociale p.15. Les valeurs chiffrées d'emprise, de hauteur, de recul, de distance entre constructions et de pleine terre ne sont PAS dans le texte : elles sont fixées par secteurs sur les plans 4.2.3 (pleine terre), 4.2.6 (emprise), 4.2.7 (hauteurs), 4.2.8 (implantation sur voie), 4.2.9 (limites séparatives, avec règles détaillées par commune en annexe 1), 4.2.10 A et B (distances entre constructions), non disponibles ici. Les secteurs UFa, UFc, UFi, UFp ne diffèrent dans le texte que par les destinations admises. Présence de la zone par commune non vérifiée (plans non disponibles).",
+  "document": {
+    "nom": "PLUi Grand Paris - Grand Est, règlement écrit (tome 4.1.1) avec annexe 1 (limites séparatives) et annexe 2 (zones de projet)",
+    "partition": "DU_200058790",
+    "gpu_doc_id": "1e91a9ffdb4cf43667905010b77437ab",
+    "idurba": "200058790_PLUi_20260930",
+    "fichier": "200058790_reglement_20260930.pdf",
+    "approbation": "2024-12-17",
+    "approbation_a_verifier": "page de garde : « version pour approbation en Conseil de territoire du 17 décembre 2024 » ; l'idurba du Géoportail porte la date du 30/09/2026 (mise à jour, arrêté de mise à jour des annexes du 30/09/2026), contenu des évolutions non vérifié",
+    "communes": [
+      "Clichy-sous-Bois",
+      "Coubron",
+      "Gagny",
+      "Gournay-sur-Marne",
+      "Le Raincy",
+      "Les Pavillons-sous-Bois",
+      "Livry-Gargan",
+      "Montfermeil",
+      "Neuilly-Plaisance",
+      "Neuilly-sur-Marne",
+      "Noisy-le-Grand",
+      "Rosny-sous-Bois",
+      "Vaujours",
+      "Villemomble"
+    ]
+  },
+  "zone": "UF",
+  "commune": null,
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques ; secteurs UFa (mixte, résidences sociales admises), UFc (dominante commerciale), UFi (dominante industrielle), UFp (exploitation des carrières).",
+    "pages": [
+      228
+    ]
+  },
+  "interdits": {
+    "texte": "Tableau p.228-231 en partie illisible (pictogrammes). Lisibles : habitation interdite sauf logement de fonction (hors UFa) ; commerce, restauration et services interdits en UFi sauf 500 m² ; industrie interdite en UFc et UFa, admise sans condition en UF, UFi et UFp (position des colonnes du tableau) ; certains équipements interdits à Montfermeil, Villemomble et Clichy-sous-Bois ; garages collectifs de caravanes : mention « uniquement à Noisy-le-Grand » dans la colonne des interdictions ; ICPE à autorisation et enregistrement interdites (sauf Grand Paris Express et, en UFp, ICPE existantes de ce régime).",
+    "pages": [
+      228,
+      229,
+      230,
+      231
+    ],
+    "a_verifier": "colonnes du tableau des destinations"
+  },
+  "autorises_sous_conditions": {
+    "texte": "Logement (UF, UFc, UFi, UFp) : seulement s'il est strictement nécessaire à l'activité (surveillance, maintenance), intégré aux bâtiments d'activité, 90 m² de surface de plancher au plus. UFa : logements autorisés, mais 100 % de logements locatifs sociaux en résidences sociales (p.15). Entrepôts : 500 m² en UFi ; 2 000 m² en UF et UFp à Livry-Gargan, Les Pavillons-sous-Bois, Gagny, Villemomble, Rosny-sous-Bois, Vaujours. Dépôts non visibles et étanches.",
+    "pages": [
+      15,
+      228,
+      229,
+      230
+    ]
+  },
+  "emprise": {
+    "regle": "au plan 4.2.6 (10 % à 100 %, LR1 à LR4 au Raincy) ; non réglementée pour les équipements publics",
+    "pages": [
+      232,
+      233,
+      234
+    ]
+  },
+  "hauteur": {
+    "regle": "au plan 4.2.7 (4 m à 35 m ou non réglementé)",
+    "depassement": "+1 m / +2 m à Clichy, Coubron, Livry, Montfermeil, Neuilly-sur-Marne, Noisy, Pavillons, Rosny, Vaujours ; Villemomble selon zone ; aucun à Gagny, Gournay, Neuilly-Plaisance",
+    "pages": [
+      235,
+      236,
+      237
+    ]
+  },
+  "recul_voie": {
+    "regle": "au plan 4.2.8 ; marge de retrait d'aspect paysager",
+    "pages": [
+      238,
+      239,
+      240,
+      241,
+      70
+    ]
+  },
+  "limites_separatives": {
+    "regle": "plan 4.2.9 et annexe 1 ; 10 m minimum, avec écran végétal arboré, quand le terrain jouxte une zone UA, UAp, UB, UC ou UG (sauf équipements publics)",
+    "min_m_contact_zones_habitat": 10,
+    "pages": [
+      59,
+      60,
+      241
+    ]
+  },
+  "entre_constructions": {
+    "regle": "au plan 4.2.10 A et B",
+    "pages": [
+      241,
+      242,
+      243
+    ]
+  },
+  "toiture": {
+    "texte": "Toitures terrasses traitées comme une façade, végétalisées sur 60 % au moins de leur superficie (sur l'extension seulement pour un existant), hors stationnement. Panneaux solaires intégrés. Pas de règle de pente.",
+    "pages": [
+      244
+    ]
+  },
+  "clotures": {
+    "max_m": 2.2,
+    "voie_max_m": 2.2,
+    "limite_max_m": 2.2,
+    "bonus": "+0,30 m sur terrain en pente à Clichy-sous-Bois, Villemomble (sur rue seulement) et Rosny-sous-Bois",
+    "types": "mêmes aspects que les zones d'habitat : sur rue grille doublée de haie ou mur bahut de 0,50 à 1,10 m (0,80 m à Gournay) sous grille ; en limite mur, mur bahut et grille, ou grillage surélevé de 15 cm",
+    "pages": [
+      246,
+      247,
+      248
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre au plan 4.2.3, coefficient de plantation 0,3, coefficient d'anticipation environnementale 15 % (arbre = 0,5 % en UFc à Rosny-sous-Bois au-delà de 5 000 m²).",
+    "pages": [
+      61,
+      62,
+      65,
+      66
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement : places adaptées aux besoins (hors UFa). UFa : résidences sociales 1 place pour 10 logements ; Rosny-sous-Bois 1 place par logement. Activités : normes de l'article 33 (commerce 1 place pour 100 m² puis 1 pour 50 m², etc.).",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "acces": {
+    "texte": "Dispositions communes : accès adaptés, pente 5 % sur 5 m puis 18 %, voies d'accès de 5 m.",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison individuelle non admise, sauf logement de fonction de 90 m² intégré au bâtiment d'activité ; UFa réservé aux résidences sociales (100 % LLS).",
+    "Recul de 10 m des limites au contact des zones d'habitat (p.59).",
+    "Plans réglementaires non disponibles : emprise (4.2.6), hauteur (4.2.7), implantation sur voie (4.2.8), limites séparatives (4.2.9 + annexe 1 par commune), distances entre constructions (4.2.10 A/B) et pleine terre (4.2.3) doivent être relevés sur les plans pour chaque terrain. Les valeurs de la fiche sont donc null.",
+    "Limites séparatives : règles différentes par commune et par secteur du plan 4.2.9 (ex. Clichy-sous-Bois CSB1 : L = H/2 min 4 m pour les vues, H/3 min 2,50 m sans vue ; CSB2 : L = H/2 min 6 m), annexe 1 p.277 à 351. Façades en limite : murs aveugles ou jours de souffrance seulement (p.59).",
+    "Risques : PPRI de la Marne (cote des PHEC, clôtures ajourées aux 2/3, remblais compensés), PPR mouvements de terrain de Gagny et périmètres d'anciennes carrières valant PPR, retrait-gonflement des argiles (p.11 à 13). Périmètre de protection de la prise d'eau de Neuilly-sur-Marne/Noisy-le-Grand (Gournay, Noisy, Neuilly-sur-Marne, p.5-6).",
+    "Secteurs de mixité sociale (plan 4.2.5, 25 à 35 % de logements sociaux selon seuils) et de taille minimale de logements (plan 4.2.4) ; linéaires commerciaux (plan 4.2.1 B) interdisant le logement en rez-de-chaussée sur rue (p.14-15).",
+    "Patrimoine : bâtiments remarquables, séquences patrimoniales (Neuilly-Plaisance, Noisy-le-Grand, Livry-Gargan), secteurs architecturaux de Rosny-sous-Bois et clôtures protégées avec prescriptions propres (p.16 à 32) ; fiches en annexe 4 non fournies."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon plan 4.2.8",
+    "limites_retrait_min_m": null,
+    "limites": "plan 4.2.9 et annexe 1 ; 10 m minimum au contact des zones UA, UAp, UB, UC, UG",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "pas de pente imposée ; terrasses végétalisées sur 60 %",
+    "stationnement_logement": "adapté aux besoins (UFa : résidences sociales 1 place pour 10 logements, Rosny-sous-Bois 1 par logement)",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "hauteur_niveaux",
+      "recul_voie_min_m",
+      "limites_retrait_min_m",
+      "entre_constructions_min_m",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        246
+      ],
+      "cloture_limite_max_m": [
+        248
+      ]
+    },
+    "secteurs": {
+      "UFa": {
+        "habitation_neuve": "conditions",
+        "precisions": "logements admis mais 100 % de logements locatifs sociaux en résidences sociales (p.15, 228) ; stationnement 1 place pour 10 logements en résidence sociale, 1 par logement à Rosny-sous-Bois (p.37-38)",
+        "stationnement_logement": "résidences sociales 1 place pour 10 logements ; Rosny-sous-Bois 1 par logement"
+      },
+      "UFc": {
+        "habitation_neuve": "conditions",
+        "precisions": "dominante commerciale ; logement de fonction seulement ; industrie interdite (tableau p.229)"
+      },
+      "UFi": {
+        "habitation_neuve": "conditions",
+        "precisions": "dominante industrielle ; commerce et services 500 m² max, entrepôts 500 m² max (p.228-230) ; logement de fonction seulement"
+      },
+      "UFp": {
+        "habitation_neuve": "conditions",
+        "precisions": "activités liées aux carrières ; ICPE existantes soumises à autorisation ou enregistrement autorisées (p.231) ; logement de fonction seulement"
+      }
+    },
+    "precisions": "logement seulement de fonction, intégré, 90 m² max ; bonus clôture +0,30 m en pente à Clichy, Villemomble, Rosny ; piscines à 2,50 m minimum des limites séparatives (4 m à Livry-Gargan), p.60"
+  }
+}

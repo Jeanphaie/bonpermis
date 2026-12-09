@@ -1,0 +1,231 @@
+{
+  "_doc": "Texte extrait du PDF du règlement (788 pages, aucune page OCR), schémas et plans non vus. Pages = pages du PDF (fichier unique : règlement p.1 à 276, annexe 1 p.277 à 351, annexe 2 p.352 à 788 ; la numérotation imprimée des annexes repart à 1). Lu : chapitre UG p.198 à 227 (comparé ligne à ligne avec UB), dispositions communes p.59 à 72, stationnement p.33 à 41. Les valeurs chiffrées d'emprise, de hauteur, de recul, de distance entre constructions et de pleine terre ne sont PAS dans le texte : elles sont fixées par secteurs sur les plans 4.2.3 (pleine terre), 4.2.6 (emprise), 4.2.7 (hauteurs), 4.2.8 (implantation sur voie), 4.2.9 (limites séparatives, avec règles détaillées par commune en annexe 1), 4.2.10 A et B (distances entre constructions), non disponibles ici. Communes : pas de zone UG à Gournay-sur-Marne, aux Pavillons-sous-Bois ni au Raincy (tableau p.37).",
+  "document": {
+    "nom": "PLUi Grand Paris - Grand Est, règlement écrit (tome 4.1.1) avec annexe 1 (limites séparatives) et annexe 2 (zones de projet)",
+    "partition": "DU_200058790",
+    "gpu_doc_id": "1e91a9ffdb4cf43667905010b77437ab",
+    "idurba": "200058790_PLUi_20260930",
+    "fichier": "200058790_reglement_20260930.pdf",
+    "approbation": "2024-12-17",
+    "approbation_a_verifier": "page de garde : « version pour approbation en Conseil de territoire du 17 décembre 2024 » ; l'idurba du Géoportail porte la date du 30/09/2026 (mise à jour, arrêté de mise à jour des annexes du 30/09/2026), contenu des évolutions non vérifié",
+    "communes": [
+      "Clichy-sous-Bois",
+      "Coubron",
+      "Gagny",
+      "Livry-Gargan",
+      "Montfermeil",
+      "Neuilly-Plaisance",
+      "Neuilly-sur-Marne",
+      "Noisy-le-Grand",
+      "Rosny-sous-Bois",
+      "Vaujours",
+      "Villemomble"
+    ]
+  },
+  "zone": "UG",
+  "commune": null,
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de grands collectifs (grands ensembles d'habitat).",
+    "page": 198
+  },
+  "interdits": {
+    "texte": "Tableau des destinations p.198-201 : cases non lisibles dans le texte extrait. Lisibles : ICPE soumises à autorisation, enregistrement ou déclaration interdites (sauf Grand Paris Express).",
+    "pages": [
+      198,
+      199,
+      200,
+      201
+    ],
+    "a_verifier": "colonnes du tableau des destinations sur le PDF"
+  },
+  "autorises_sous_conditions": {
+    "texte": "Habitation sous réserve des secteurs de mixité sociale ; artisanat, commerce, restauration et services compatibles, 200 m² de surface de plancher au plus ; entrepôts liés à une construction autorisée sur le même terrain, un tiers au plus de la surface de l'activité ; bureaux compatibles avec le caractère résidentiel.",
+    "pages": [
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "emprise": {
+    "regle": "au plan 4.2.6 (mêmes catégories qu'en UA) ; non réglementée pour les équipements publics",
+    "pages": [
+      202,
+      203,
+      204
+    ],
+    "existant": "constructions non conformes : extension sans augmenter l'emprise, +30 % / +20 % de surface de plancher, sans nouveau logement (p.80)"
+  },
+  "hauteur": {
+    "regle": "au plan 4.2.7 : de 4 m à 35 m selon secteur, avec nombre de niveaux (ex. 9 m R+1+combles ou attique, 12 m R+2+C, 15 m R+3+C...) et parfois différenciée bande principale / bande secondaire",
+    "mesure": "du terrain existant avant travaux au faîtage ou à l'acrotère, installations techniques et pergolas exclues ; en zone PPRI depuis les plus hautes eaux connues (lexique p.271)",
+    "depassement": "+1 m / +2 m selon la pente à Clichy, Livry, Montfermeil, Neuilly-sur-Marne, Noisy, Pavillons, Rosny, Vaujours ; Villemomble +1 m (UA, UAp, UB) ; aucun à Coubron, Gagny, Neuilly-Plaisance",
+    "autres": "attique dès 12 m ou 4 niveaux (60 %, retrait 2 m), deux attiques à partir de R+6 (60 % et 40 %), non réglementé à Montfermeil ; rez-de-chaussée de 4 m mini dans la bande principale (sauf Livry-Gargan hors linéaire commercial et Montfermeil hors liseré rouge ; hauteur max majorée de 1 m) ; 12 m et R+2+C sur 10 m de profondeur au contact d'une zone UC ; 6 m pour les constructions non destinées à l'habitation dans les périmètres en pointillé noir",
+    "pages": [
+      205,
+      206,
+      207,
+      208,
+      209
+    ]
+  },
+  "recul_voie": {
+    "regle": "au plan 4.2.8 : alignement imposé, alignement ou retrait (3 à 6 m), retrait imposé (2 à 15 m), marges de recul, non réglementé ; Neuilly-sur-Marne : plan annexe n°6",
+    "saillies": "balcons et protections solaires jusqu'à 2 m au-dessus de la marge (2 m restant jusqu'à l'alignement), débords de toit de 60 cm ; au Raincy et à Gournay seulement modénatures, persiennes, volets, marquises et débords ; sous-sol interdit dans la marge (sauf Montfermeil)",
+    "exceptions": "façade de 30 m ou plus à l'alignement : retrait partiel obligatoire (30 % du linéaire, 2 m mini) ; insertion dans une séquence bâtie ; linéaire commercial : alignement ; Neuilly-Plaisance avenue Foch : règle propre",
+    "pages": [
+      210,
+      211,
+      212,
+      213,
+      214
+    ]
+  },
+  "limites_separatives": {
+    "regle": "plan 4.2.9 et annexe 1 (règles par commune) ; façades en limite aveugles ou à jours de souffrance seulement",
+    "pages": [
+      59,
+      60,
+      214
+    ]
+  },
+  "entre_constructions": {
+    "regle": "au plan 4.2.10 A (façades avec vues : de 4 m à 30 m, ou H/2 ou H avec minimum) et 4.2.10 B (façades sans vues : de H - 3 m min 3 m à 30 m) ; annexes de 10 m² et 2,30 m au plus non réglementées",
+    "pages": [
+      215,
+      216,
+      217
+    ]
+  },
+  "toiture": {
+    "texte": "Pentes de 20° à 45° hors mansardes, terrasses, auvents, vérandas, lucarnes et annexes. Tuile, ardoise, métal ou bois. Toitures terrasses : 20 % de l'emprise au plus (habitation, bureaux) à Coubron, ailleurs végétalisées sur 50 % au moins (30 cm) hors accès, énergie et technique.",
+    "pages": [
+      219
+    ]
+  },
+  "facades": {
+    "texte": "Animation dès 20 m de façade ; fractionnement au-delà de 40 m (Coubron, Gagny, Gournay, Noisy, Rosny, Vaujours, Villemomble) ou 30 m (Le Raincy) ; porche traversant tous les 30 m (Neuilly-Plaisance, Clichy, Livry, Neuilly-sur-Marne, Pavillons). Façades aveugles sur rue interdites ; coffres de volets roulants intérieurs pour le neuf ; matériaux à enduire laissés nus, tôle, plastique ondulé, fibrociment interdits ; aucun ouvrage technique visible en façade sur rue ; paraboles interdites en façade.",
+    "pages": [
+      217,
+      218,
+      219,
+      220,
+      221,
+      225
+    ]
+  },
+  "annexes": {
+    "texte": "Traitées avec le même soin que la construction principale ; implantation dans la marge de retrait des limites aux conditions communes (2 au plus, 10 m², 2,30 m, sauf Livry-Gargan).",
+    "pages": [
+      60,
+      221
+    ]
+  },
+  "piscines": {
+    "texte": "2,50 m minimum des limites séparatives depuis le bassin (4 m à Livry-Gargan).",
+    "page": 60
+  },
+  "clotures": {
+    "max_m": 2,
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "types": "sur rue, à l'alignement : grille ou grillage sur potelets doublé d'une haie vive, ou mur bahut de 0,50 à 1,10 m surmonté d'une grille (espacement 5 cm mini) entre piles maçonnées (Gournay-sur-Marne : mur bahut de 0,80 m au plus) ; en limite : mur d'aspect pierre ou enduit avec passages petite faune tous les 20 m, mur bahut surmonté d'une grille, ou grille/grillage surélevé de 15 cm",
+    "bonus": "+0,40 m à Clichy-sous-Bois, Villemomble, Livry-Gargan et Rosny-sous-Bois si pente naturelle d'au moins 8 %",
+    "interdits": "lices ou barrières d'aspect plastique, grillage simple torsion (sur rue), barbelés visibles, tôle, matériaux à enduire laissés nus, matériaux hétéroclites ; écrans, treillages, cannisses et festonnage au Raincy, à Montfermeil et à Villemomble",
+    "exceptions": "Montfermeil : clôtures pleines sur rue admises le long des voies en zone de nuisances (plan des SUP) ; PPRI : clôtures ajourées sur les 2/3 sous la cote des PHEC ; murs de soutènement non concernés",
+    "portails": "matériaux pérennes, hauteur cohérente avec la clôture, portillon piéton de 1,50 m de large au plus, ouverture vers l'intérieur",
+    "pages": [
+      222,
+      223,
+      223,
+      224
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre au plan 4.2.3 (20 à 70 %, 50 % d'un seul tenant), coefficient de plantation 0,4, coefficient d'anticipation environnementale 10 %, marge de retrait sur voie végétalisée à 50 %, 47 unités de plantation pour 4 places de stationnement.",
+    "pages": [
+      61,
+      62,
+      64,
+      66,
+      70
+    ]
+  },
+  "stationnement": {
+    "texte": "Hors périmètre de 500 m autour des gares, places par logement : Clichy-sous-Bois 1 ; Coubron 2 pour 1 à 2 logements puis 1,5 ; Gagny 1,5 ; Livry-Gargan 0,5 ; Montfermeil 1,8 de 1 à 10 logements puis 1,5, 1 par studio ; Neuilly-Plaisance 1,2 ; Neuilly-sur-Marne 1,3 ; Noisy-le-Grand 1 jusqu'à 30 logements puis 0,8 ; Rosny-sous-Bois 1,2 ; Vaujours 1,9 ; Villemomble 1 (pas de zone UG à Gournay-sur-Marne, aux Pavillons-sous-Bois ni au Raincy). Dans les 500 m d'une gare en service : 1 place par logement (0,8 à Noisy-le-Grand). Logements financés par un prêt aidé : 0,5 près des gares, sinon 1 (0,8 à Noisy-le-Grand). Calcul arrondi à l'entier supérieur. À partir de 2 places, la moitié au moins close, couverte et intégrée à la construction principale ; à partir de 3 places, 75 %. Places commandées non comptées dès 2 logements. Places de 5 x 2,50 m. Extension d'habitation de 30 % au plus sans nouveau logement : pas de norme si les places existantes sont conservées.",
+    "pages": [
+      36,
+      37,
+      38
+    ]
+  },
+  "acces": {
+    "texte": "Un seul accès par unité foncière (deux à Livry-Gargan si plusieurs voies), de 3,50 m à 4 m de large (5 m au-delà de 40 logements ou sur RD à Villemomble). Pente : 5 % max sur 5 m depuis l'alignement puis 18 %. Voies d'accès de 5 m de large, 50 m de long, 10 logements au plus (sauf Neuilly-sur-Marne, Montfermeil). Voies nouvelles de 8 m.",
+    "pages": [
+      71,
+      72,
+      227
+    ]
+  },
+  "vigilance": [
+    "Grands ensembles souvent concernés par des projets de renouvellement urbain (NPNRU) et des OAP sectorielles : vérifier OAP et emplacements réservés.",
+    "Plans réglementaires non disponibles : emprise (4.2.6), hauteur (4.2.7), implantation sur voie (4.2.8), limites séparatives (4.2.9 + annexe 1 par commune), distances entre constructions (4.2.10 A/B) et pleine terre (4.2.3) doivent être relevés sur les plans pour chaque terrain. Les valeurs de la fiche sont donc null.",
+    "Limites séparatives : règles différentes par commune et par secteur du plan 4.2.9 (ex. Clichy-sous-Bois CSB1 : L = H/2 min 4 m pour les vues, H/3 min 2,50 m sans vue ; CSB2 : L = H/2 min 6 m), annexe 1 p.277 à 351. Façades en limite : murs aveugles ou jours de souffrance seulement (p.59).",
+    "Annexes (sauf Livry-Gargan) admises dans la marge de retrait des limites : façade aveugle, 2 au plus non accolées (1 seule aux Pavillons-sous-Bois si terrain < 300 m²), 10 m² d'emprise au plus (20 m² à Montfermeil) et 2,30 m de haut au plus (p.60).",
+    "Piscines : 2,50 m minimum des limites séparatives, 4 m à Livry-Gargan, mesurés depuis le bassin (p.60).",
+    "Risques : PPRI de la Marne (cote des PHEC, clôtures ajourées aux 2/3, remblais compensés), PPR mouvements de terrain de Gagny et périmètres d'anciennes carrières valant PPR, retrait-gonflement des argiles (p.11 à 13). Périmètre de protection de la prise d'eau de Neuilly-sur-Marne/Noisy-le-Grand (Gournay, Noisy, Neuilly-sur-Marne, p.5-6).",
+    "Secteurs de mixité sociale (plan 4.2.5, 25 à 35 % de logements sociaux selon seuils) et de taille minimale de logements (plan 4.2.4) ; linéaires commerciaux (plan 4.2.1 B) interdisant le logement en rez-de-chaussée sur rue (p.14-15).",
+    "Patrimoine : bâtiments remarquables, séquences patrimoniales (Neuilly-Plaisance, Noisy-le-Grand, Livry-Gargan), secteurs architecturaux de Rosny-sous-Bois et clôtures protégées avec prescriptions propres (p.16 à 32) ; fiches en annexe 4 non fournies.",
+    "Pleine terre (plan 4.2.3, 20 à 70 %), coefficient de plantation et coefficient d'anticipation environnementale (10 % en UA, UAp, UB, UC, UG, UP ; 15 % en UF) s'ajoutent (p.61 à 69). Marge de retrait sur voie en pleine terre ou éco-aménagée sur 50 % au moins (p.70).",
+    "Constructions existantes non conformes : extension limitée à +30 % de surface de plancher (existant ≤ 150 m²) ou +20 % (au-delà), sans nouveau logement ; régime propre à Neuilly-sur-Marne (surélévation de 3 m ou extension latérale de 5 m, p.60-61).",
+    "OAP sectorielles, OAP thématiques (socle écologique, mobilités, habitat) et périmètres d'attente (PAPAG, extension limitée à 20 m²) à vérifier selon le terrain (p.4, 13-14)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon plan 4.2.8 (alignement, alignement ou retrait, retrait imposé de 2 à 15 m) ; Neuilly-sur-Marne : plan annexe 6",
+    "limites_retrait_min_m": null,
+    "limites": "selon secteur du plan 4.2.9 et annexe 1 (règles par commune) ; en limite façades aveugles seulement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "20° à 45° ; terrasse végétalisée à 50 %, 20 % de l'emprise à Coubron",
+    "stationnement_logement": "selon commune, de 0,5 (Livry-Gargan) à 1,9 (Vaujours) place par logement hors 500 m des gares ; 1 près des gares",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "hauteur_niveaux",
+      "recul_voie_min_m",
+      "limites_retrait_min_m",
+      "entre_constructions_min_m",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        222
+      ],
+      "cloture_limite_max_m": [
+        223,
+        224
+      ]
+    },
+    "secteurs": {},
+    "precisions": "habitation admise sous réserve des secteurs de mixité sociale ; mur plein sur rue : mur bahut de 0,50 à 1,10 m (0,80 m à Gournay-sur-Marne) sous grille, sauf Montfermeil en zone de nuisances ; en limite séparative mur plein admis jusqu'à 2 m ; piscines à 2,50 m minimum des limites séparatives (4 m à Livry-Gargan), p.60 ; annexes dans la marge de retrait des limites (sauf Livry-Gargan) : 2 au plus, 10 m² (20 m² à Montfermeil), 2,30 m de haut, façade aveugle, p.60"
+  }
+}
