@@ -18,7 +18,7 @@ function charger() {
   try { parts = fs.readdirSync(DOSSIER).filter(p => /^(DU|PSMV)_[\w]+$/.test(p)); } catch { parts = []; }
   for (const p of parts) {
     let fichiers = [];
-    try { fichiers = fs.readdirSync(path.join(DOSSIER, p)).filter(f => f.endsWith('.json') && !f.startsWith('_')); } catch { continue; }
+    try { fichiers = fs.readdirSync(path.join(DOSSIER, p)).filter(f => f.endsWith('.json') && !f.startsWith('_') && !f.includes('@')); } catch { continue; }
     let meta = null; try { meta = JSON.parse(fs.readFileSync(path.join(DOSSIER, p, '_document.json'), 'utf8')); } catch {}
     docs[p] = {meta, zones: fichiers.map(f => f.slice(0, -5))};
   }
@@ -49,7 +49,7 @@ function reglesEffectives(fiche, secteur) {
    'approchee' (secteur rattaché à sa zone par le nom : à confirmer). */
 // Noms de commune comparés sans accents, casse ni tirets.
 const simple = c => String(c || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-function trouver(zone, commune) {
+function trouver(zone, commune, insee) {
   if (!zone || !zone.document || !zone.libelle) return null;
   const docs = charger(), part = partitionDe(zone.document), libelle = String(zone.libelle);
   const out = {partition: part, libelle, document: zone.document, fiche: null, fichier: null, secteur: null, correspondance: null, aJour: null, raison: null};
@@ -72,6 +72,8 @@ function trouver(zone, commune) {
     else if (doc.zones.some(z => norm(z) === n)) { out.fichier = doc.zones.find(z => norm(z) === n); out.correspondance = 'approchee'; }
   }
   if (!out.fichier) { out.raison = `Zone ${libelle} pas encore traitée pour ce document.`; return out; }
+  // PLUi aux règles propres à chaque commune : variante <zone>@<insee>.json quand elle existe.
+  if (insee && /^\d[\dAB]\d{3}$/.test(String(insee)) && lire(part, out.fichier + '@' + insee)) { out.fichier = out.fichier + '@' + insee; out.varianteCommune = true; }
   out.fiche = lire(part, out.fichier);
   if (!out.fiche) { out.raison = 'Fiche illisible.'; out.fichier = null; return out; }
   if (!out.secteur && out.fiche.regles && out.fiche.regles.secteurs && out.fiche.regles.secteurs[libelle]) out.secteur = libelle;
@@ -80,7 +82,7 @@ function trouver(zone, commune) {
   out.regles = reglesEffectives(out.fiche, out.secteur);
   // PLUi dont les fiches ne valent que pour certaines communes (règles propres à une commune, ou second règlement non lu).
   const cf = doc.meta && Array.isArray(doc.meta.communes_fiches) && doc.meta.communes_fiches;
-  if (cf && cf.length && commune && !cf.some(c => simple(c) === simple(commune))) {
+  if (cf && cf.length && commune && !out.varianteCommune && !cf.some(c => simple(c) === simple(commune))) {
     out.horsCommune = true; out.regles = null;
     out.raison = `Fiche rédigée pour ${cf.join(', ')} : à ${commune}, les règles du même PLUi peuvent différer. Lire le règlement.`;
   }
@@ -97,6 +99,7 @@ function couverture() {
 }
 
 const communeDe = t => (t && t.parcelle && t.parcelle.commune) || (t && t.commune && t.commune.nom) || null;
+const inseeDe = t => (t && t.parcelle && t.parcelle.insee) || (t && t.commune && t.commune.insee) || null;
 async function routeEquipe(req, res, url) {
   const C = require('./comptes');
   if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
@@ -104,7 +107,7 @@ async function routeEquipe(req, res, url) {
   const lon = +url.searchParams.get('lon'), lat = +url.searchParams.get('lat');
   if (!Number.isFinite(lon) || !Number.isFinite(lat)) return repondre(res, 400, {erreur: 'Coordonnées invalides.'});
   const t = await require('./terrain').lireTerrain(lon, lat);
-  repondre(res, 200, {zone: t.zone || null, commune: t.commune || null, plu: trouver(t.zone, communeDe(t))});
+  repondre(res, 200, {zone: t.zone || null, commune: t.commune || null, plu: trouver(t.zone, communeDe(t), inseeDe(t))});
 }
 
-module.exports = {communeDe, trouver, reglesEffectives, couverture, routeEquipe, partitionDe, _norm: norm, _vider: () => { memo.t = 0; }};
+module.exports = {communeDe, inseeDe, trouver, reglesEffectives, couverture, routeEquipe, partitionDe, _norm: norm, _vider: () => { memo.t = 0; }};

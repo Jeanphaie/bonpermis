@@ -849,7 +849,7 @@ function aFaire(cmd) {
   return null;
 }
 // Fiche PLU de la zone (api/plu.js) : fiche, secteur, règles retenues, à jour ou non.
-function fichePlu(t) { const P = require('./plu'); return t && t.zone ? P.trouver(t.zone, P.communeDe(t)) : null; }
+function fichePlu(t) { const P = require('./plu'); return t && t.zone ? P.trouver(t.zone, P.communeDe(t), P.inseeDe(t)) : null; }
 async function equipeBrief(req, res, url) {
   if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
   const ref = url.searchParams.get('ref');

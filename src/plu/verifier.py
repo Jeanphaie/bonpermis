@@ -71,6 +71,8 @@ def verifier_partition(part, err, avert):
         if f.startswith('_'):
             continue
         fiches[f[:-5]] = j
+        if '@' in f and not os.path.exists(os.path.join(d, f.split('@')[0] + '.json')):
+            avert.append(f'{part}/{f} : variante communale sans fiche de base')
         doc = j.get('document') or {}
         for k in ('partition', 'idurba', 'fichier'):
             if not doc.get(k):
