@@ -1,0 +1,113 @@
+{
+  "_doc": "Pages = pages du PDF du règlement écrit (texte extrait, aucune page OCR, schémas non vus). Lu partiellement : partie UP19-1 (p.775-776) et partie UP19-2 (p.782 à 788).",
+  "document": {
+    "nom": "PLUi de Plaine Commune, règlement écrit (révision approuvée le 16 décembre 2025)",
+    "partition": "DU_200057867",
+    "gpu_doc_id": "9ac270d37a778fa1bed02998270ab1b3",
+    "fichier": "200057867_reglement_20251216.pdf",
+    "approbation": "2025-12-16",
+    "idurba": "200057867_PLUi_20251216",
+    "communes": [
+      "Pierrefitte-sur-Seine",
+      "Saint-Denis"
+    ]
+  },
+  "zone": "UP19",
+  "commune": "Pierrefitte-sur-Seine, Saint-Denis",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur Sacco et Vanzetti à Pierrefitte-sur-Seine : UP19-1 façade urbaine sur la RN1, UP19-2 partie pavillonnaire",
+    "pages": [
+      762
+    ]
+  },
+  "vigilance": [
+    "Zone UP : les définitions et règles de la Partie 1 ne s'appliquent pas, sauf dispositions graphiques du plan de zonage, plans du patrimoine bâti et renvois exprès du règlement de zone (p.393). OAP sectorielles opposables.",
+    "UP19-2 : une seule construction par unité foncière, hors annexes en RDC non habitables (p.785).",
+    "Toitures-terrasses interdites sauf exceptions (p.776, 785).",
+    "Fiche de zone de projet faite à partir des règles chiffrées principales ; relire le chapitre complet (p.762 à 790) avant tout dossier : les règles alternatives, les schémas et les plans graphiques ne sont pas repris."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou recul de 5 m",
+    "limites_retrait_min_m": null,
+    "limites": "avec ouvertures : L=H min 6 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UP19-1": {
+        "emprise_max_pct": 60,
+        "hauteur_niveaux": "R+6",
+        "toit_plat": "conditions",
+        "limites_retrait_min_m": 2.5,
+        "limites": "de limite à limite ou sur une limite ; ouvertures : L=H min 6 m ; aveugles : 2,50 m",
+        "entre_constructions_min_m": 2.5,
+        "pages": {
+          "emprise_max_pct": [
+            776
+          ],
+          "limites_retrait_min_m": [
+            775
+          ],
+          "entre_constructions_min_m": [
+            776
+          ]
+        }
+      },
+      "UP19-2": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 11,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "hauteur_niveaux": "R+2",
+        "toit_plat": "conditions",
+        "pente_toit": "toitures-terrasses interdites sauf bâtiments de plus de 100 m² végétalisés ou solaires (8 m à l'acrotère)",
+        "cloture_voie_max_m": 2.1,
+        "cloture_limite_max_m": 2.1,
+        "mur_plein_max_m": 1,
+        "limites": "ouvertures : L=H min 6 m ; une seule construction par terrain hors annexes",
+        "pages": {
+          "emprise_max_pct": [
+            785
+          ],
+          "hauteur_max_m": [
+            785
+          ],
+          "hauteur_egout_max_m": [
+            785
+          ],
+          "cloture_voie_max_m": [
+            788
+          ],
+          "cloture_limite_max_m": [
+            788
+          ],
+          "mur_plein_max_m": [
+            788
+          ]
+        }
+      }
+    }
+  }
+}

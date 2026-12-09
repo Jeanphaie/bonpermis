@@ -1,0 +1,80 @@
+{
+  "_doc": "Pages = pages du PDF du règlement écrit (texte extrait, aucune page OCR, schémas non vus). Lu partiellement : partie UP08-1 (chapitre 2, p.586 à 594) et partie UP08-2 (p.606 à 612).",
+  "document": {
+    "nom": "PLUi de Plaine Commune, règlement écrit (révision approuvée le 16 décembre 2025)",
+    "partition": "DU_200057867",
+    "gpu_doc_id": "9ac270d37a778fa1bed02998270ab1b3",
+    "fichier": "200057867_reglement_20251216.pdf",
+    "approbation": "2025-12-16",
+    "idurba": "200057867_PLUi_20251216",
+    "communes": [
+      "Aubervilliers"
+    ]
+  },
+  "zone": "UP08",
+  "commune": "Aubervilliers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC Nozal Front Populaire (ouest du canal) à Aubervilliers : UP08-1 îlot B mixte ; UP08-2 îlots C, D et G à vocation économique",
+    "pages": [
+      578
+    ]
+  },
+  "vigilance": [
+    "Zone UP : les définitions et règles de la Partie 1 ne s'appliquent pas, sauf dispositions graphiques du plan de zonage, plans du patrimoine bâti et renvois exprès du règlement de zone (p.393). OAP sectorielles opposables.",
+    "UP08-2 : habitation seulement liée à l'activité implantée sur le terrain (p.606).",
+    "UP08-2 : emprise portée à 80 % selon la profondeur du terrain (p.610).",
+    "Fiche de zone de projet faite à partir des règles chiffrées principales ; relire le chapitre complet (p.578 à 619) avant tout dossier : les règles alternatives, les schémas et les plans graphiques ne sont pas repris."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UP08-1": {
+        "habitation_neuve": "oui",
+        "emprise_texte": "bande de 20 m : 80 % (100 % si profondeur faible) ; 20 à 50 m : 30 % ; au-delà : 10 %",
+        "hauteur_texte": "55 m face à la place du Front Populaire, 25 m sur les autres rues ; bande secondaire 9 m égout, 11 m faîtage, 9,50 m acrotère",
+        "pages": {}
+      },
+      "UP08-2": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 30,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            610
+          ],
+          "hauteur_max_m": [
+            610
+          ]
+        }
+      }
+    }
+  }
+}
