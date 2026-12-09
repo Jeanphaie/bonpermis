@@ -1,0 +1,1630 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (fichier 34003_reglement_20240521.txt, mise en page en deux colonnes remise en ordre). Pages = pages du PDF (marqueurs « page N »), soit la pagination imprimée + 2. Seule la page de garde (p.1) est en OCR, aucune valeur n'en vient. Lus : sommaire, titre I (p.5-7), titres II et III (zones U et AU, p.8-122). Non lus : zones A et N, règlement du SPR (ancienne AVAP) en annexe du PLU, PPRI, règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue, cahier des charges de la ZAC du Capiscol, plans de zonage. OAP parcourues seulement pour les hauteurs.",
+  "document": {
+    "nom": "PLU d'Agde, règlement écrit (révision allégée approuvée le 21 mai 2024)",
+    "partition": "DU_34003",
+    "gpu_doc_id": "abcb3be63af537d7f1726e9aff11225d",
+    "idurba": "34003_PLU_20240521",
+    "fichier": "34003_reglement_20240521.pdf",
+    "approbation": "2024-05-21",
+    "communes": [
+      "Agde"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Agde",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Faubourgs en continuité des trois centres : UC1 couronne urbaine d'Agde ville, UC2 couronne pavillonnaire du Cap d'Agde (sous-secteurs 1 à 20 pavillonnaire, 21 à 26 ancienne ZAC du quartier naturiste, 27 à 33 ancienne ZAC Richelieu-Rochelongue), UC3 entrée de ville du Cap (OAP), UC4 faubourg du Grau d'Agde.",
+    "page": 30
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, entrepôt ; camping, caravanes, aires d'accueil, HLL et mobil-homes, carrières.",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "stationnement": {
+    "texte": "UC1 et UC4 : 2 places par logement. UC2 et UC3 : 1 place par logement (cas particuliers UC2 21 à 26).",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "vigilance": [
+    "Organisation des secteurs : libellés « UC2 <numéro><lettre> » = sous-secteurs numérotés du règlement (UC2 1 à 33). La lettre ne change rien, sauf UC2 25a (9 m, hébergement hôtelier) et UC2 25b (13 m), et UC2 3c, 3d (discothèques) et 7c (parc à thème) pour les usages.",
+    "Hauteurs UC2 1 à 17, 22 et 26 à 33 en plafond NGF (altitude absolue, p.38-39) : il faut la cote NGF du terrain pour en déduire la hauteur. UC2 18 à 21 et 23 à 25 : hauteur en mètres depuis le terrain naturel.",
+    "UC2 : l'article 2 liste par sous-secteur les destinations admises sous condition de ne pas déséquilibrer l'architecture de la station ; l'habitation n'y est citée qu'en UC2 23, 24 et 27 à 33, mais l'article 1 ne l'interdit pas. En UC2 1 (commerce et équipements, un seul niveau), 21 (commerce, bureaux, artisanat), 22 (résidences hôtelières), 25a (hôtellerie) et 26 (services automobiles), une maison neuve est douteuse : à confirmer avec le service urbanisme.",
+    "UC3 : implantation, emprise et hauteur régies par l'OAP Entrée de station du Cap d'Agde.",
+    "UC2 (hors 3b, 3c, 3d, 7c) : jardins privatifs réductibles de 25 % au plus, autres espaces libres de 10 % au plus (p.43).",
+    "Éléments de paysage protégés (L.151-23) repérés au plan : tous travaux soumis à déclaration préalable (p.30). Zone en partie dans le SPR.",
+    "Maison neuve possible en UC1, UC4 et dans la plupart des sous-secteurs UC2 ; extension possible.",
+    "Commune littorale : loi Littoral applicable (L.121-1 et suivants), en plus du PLU.",
+    "PPRI (approuvé le 15 mai 2014) : dans les secteurs tramés au plan de zonage, les conditions du PPRI annexé s'ajoutent et peuvent interdire ou limiter les constructions.",
+    "Obligations légales de débroussaillement (arrêté préfectoral du 11 mars 2013) sur toute la zone."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        40
+      ],
+      "cloture_limite_max_m": [
+        40
+      ],
+      "mur_plein_max_m": [
+        40
+      ]
+    },
+    "secteurs": {
+      "UC1": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement ou 5 m min ; alignement sur une construction voisine admis ; balcons au-dessus de 4,30 m",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "piscine_limite_min_m": 1,
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "pleine_terre": "25 % des espaces libres en pleine terre végétalisée",
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "limites_retrait_min_m": [
+            36
+          ],
+          "piscine_limite_min_m": [
+            36
+          ],
+          "emprise_max_pct": [
+            38
+          ],
+          "hauteur_max_m": [
+            38
+          ]
+        }
+      },
+      "UC3": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "régi par l'OAP Entrée de station",
+        "limites": "régi par l'OAP",
+        "emprise_texte": "régie par l'OAP",
+        "hauteur_texte": "régie par l'OAP (R+4 à R+8 selon les lots)",
+        "stationnement_logement": "1 place par logement ; autres hébergements 1 place pour 30 m² de surface de plancher"
+      },
+      "UC4": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min ; alignement sur une construction voisine admis pour extension ou surélévation ; piscine à 1 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements (hors limites d'opération), si hauteur de 4 m au plus et 10 m de linéaire cumulé, si adossement ou projet commun",
+        "piscine_limite_min_m": 1,
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "pleine_terre": "50 % des espaces libres ou le quart de la parcelle en pleine terre végétalisée",
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "emprise_max_pct": [
+            38
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        }
+      },
+      "UC2 1": {
+        "habitation_neuve": null,
+        "extension_habitation": null,
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 7 m NGF (altitude, pas une hauteur depuis le sol) et un seul niveau ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 10": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 14,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 12": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 16 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 13": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 14": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 17,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 15a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 15b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 16": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 18,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 17": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 20,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 17b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 20,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 18a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 18b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 18c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 18d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 18e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 19a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 11,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "11 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 19b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 11,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "11 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 19c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 11,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "11 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 19d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 11,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "11 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 2": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8 m NGF (altitude, pas une hauteur depuis le sol), jusqu'à 13 m NGF sur 12,50 m² d'emprise ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 20B": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 7,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "7 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 20a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 7,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "7 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 21": {
+        "habitation_neuve": null,
+        "extension_habitation": null,
+        "stationnement_logement": "assuré par les parkings de la zone UP2",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_max_m": 11,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "11 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse (pente 0 %) ou pente adaptée à la couverture (textile, acier, zinc, tuiles)"
+      },
+      "UC2 22": {
+        "habitation_neuve": null,
+        "extension_habitation": null,
+        "stationnement_logement": "résidences de tourisme : 1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse (pente 0 %) ou pente adaptée à la couverture (textile, acier, zinc, tuiles)"
+      },
+      "UC2 23": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "maximum d'aires de stationnement (pas de chiffre)",
+        "recul_voie": "à l'alignement ou 5 m min",
+        "pages": {
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "12 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse (pente 0 %) ou pente adaptée à la couverture (textile, acier, zinc, tuiles)"
+      },
+      "UC2 24": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "7,5 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse (pente 0 %) ou pente adaptée à la couverture (textile, acier, zinc, tuiles)"
+      },
+      "UC2 25a": {
+        "habitation_neuve": null,
+        "extension_habitation": null,
+        "stationnement_logement": "maximum d'aires de stationnement (pas de chiffre)",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse (pente 0 %) ou pente adaptée à la couverture (textile, acier, zinc, tuiles)"
+      },
+      "UC2 25b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "maximum d'aires de stationnement (pas de chiffre)",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "hauteur_max_m": [
+            39
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_max_m": 13,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "13 m hors tout depuis le terrain naturel ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse (pente 0 %) ou pente adaptée à la couverture (textile, acier, zinc, tuiles)"
+      },
+      "UC2 26": {
+        "habitation_neuve": null,
+        "extension_habitation": null,
+        "stationnement_logement": "10 places minimum sur le secteur",
+        "recul_voie_min_m": 10,
+        "recul_voie": "10 m de l'alignement (surfaces non closes non concernées)",
+        "pages": {
+          "recul_voie_min_m": [
+            36
+          ]
+        },
+        "limites": "constructions possibles « à l'alignement des limites de zone » (texte peu clair)",
+        "hauteur_texte": "plafond 10 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse ou pente adaptée (textile, bac acier, inox, zinc)"
+      },
+      "UC2 27": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie": "en bordure ou en retrait",
+        "pages": {
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 15 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 28": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie": "en bordure ou en retrait",
+        "pages": {
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 16 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 29": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie": "en bordure ou en retrait",
+        "pages": {
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 30": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie": "en bordure ou en retrait",
+        "pages": {
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 17,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 31": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie": "en bordure ou en retrait",
+        "pages": {
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 32": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min sauf voies nouvelles d'un plan de masse",
+        "pages": {
+          "recul_voie_min_m": [
+            36
+          ],
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "pente_toit": "règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue (annexe, non lu)"
+      },
+      "UC2 33": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie": "en bordure ou en retrait",
+        "pages": {
+          "limites_retrait_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 3a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 3b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 3c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 3d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 4a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 4b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 4c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 4d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 8,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 5a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 11 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 5b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 11 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 6a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 6b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 6c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 7a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 13 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 7c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 13 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 8": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 13,5 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2 9b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "stationnement_logement": "1 place par logement",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min des voies automobiles (sauf plan masse) ; alignement possible sur chemins piétons et pistes cyclables ; pan coupé de 5 m aux carrefours",
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ],
+          "limites_retrait_min_m": [
+            36,
+            37
+          ],
+          "piscine_limite_min_m": [
+            37
+          ],
+          "entre_constructions_min_m": [
+            37
+          ]
+        },
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m, sauf plan masse justifiant le continu",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 14 m NGF (altitude, pas une hauteur depuis le sol) ; prospect sur voie : H <= distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %"
+      },
+      "UC2": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_texte": "fixée par sous-secteur numéroté : libellé sans numéro, chercher le sous-secteur sur le plan",
+        "stationnement_logement": "1 place par logement"
+      }
+    },
+    "precisions": "2 m maximum à l'alignement et en limite ; à l'alignement, mur plein de 1,20 m au plus surmonté d'un dispositif transparent ou végétalisé (2 m au total), ou mur plein de 2 m s'il est en retrait de 1 m avec une haie plantée devant ; moyens de fortune interdits ; quartiers du Cap d'Agde : clôtures en haies vives ou murs de pierres sèches en basalte (ou parement basalte)"
+  }
+}

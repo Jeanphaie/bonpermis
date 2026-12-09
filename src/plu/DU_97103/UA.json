@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (97103_reglement_20170523.txt). Pages = pages du PDF (marqueurs « page N »), identiques à la pagination imprimée. Pages en OCR : 1, 3 et 170 à 179 (chapitre UT ajouté par la modification n°1) ; seule la fiche UT en tire ses valeurs. Lus : sommaire, titre I (p.4-8), zones U et AU (p.10-147), zone UT (p.170-178). Non lus : zones A et N, Charte patrimoniale annexée, PPRN, PPRT, plans de zonage ; OAP non lues.",
+  "document": {
+    "nom": "PLU de Baie-Mahault (Guadeloupe), règlement écrit",
+    "partition": "DU_97103",
+    "gpu_doc_id": "6a8fe161348b2ff1ec41b3a2eb4d6595",
+    "idurba": "97103_PLU_20170523",
+    "fichier": "97103_reglement_20170523.pdf",
+    "approbation": "2017-05-23",
+    "approbation_a_verifier": "date tirée de l'idurba et du nom de fichier, pas lue sur la page de garde (OCR)",
+    "communes": [
+      "Baie-Mahault"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Baie-Mahault",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu de centre-bourg mixte (habitat individuel ou collectif et activités). Secteurs : UAl (libellé Géoportail « UAI ») près du littoral, UAp1 centre bourg historique, UAp2 extension du centre historique.",
+    "page": 10
+  },
+  "interdits": {
+    "texte": "Constructions interdites par le PPRN en zone de risque ; constructions incompatibles avec le voisinage ; exploitation agricole ; industrie ; carrières ; ICPE soumises à autorisation. Changement de destination des commerces en rez-de-chaussée dans les périmètres de protection des commerces ; démolition des bâtiments remarquables.",
+    "pages": [
+      10,
+      11
+    ]
+  },
+  "vigilance": [
+    "Hauteur fixée en niveaux (3 m au plus par niveau, mesurée depuis le sol fini) et non en mètres (p.16).",
+    "Habitation admise ; dans les périmètres de mixité, opérations de plus de 5 logements : 15 % de logements aidés (p.11).",
+    "Centre-bourg couvert par une OAP : compatibilité exigée (p.10, 12). UAl : prise en compte des perspectives sur la mer (p.11).",
+    "Bâtiments remarquables repérés au plan : démolition interdite (p.11). Charte patrimoniale annexée recommandée.",
+    "Maison neuve possible ; extension possible.",
+    "PPRN (arrêté du 30 décembre 2005 modifié le 17 janvier 2008) : servitude qui s'impose en plus du PLU ; études préalables obligatoires dans les zones de risque, interdictions possibles. PPRT de la Pointe-Jarry (5 septembre 2011) également opposable.",
+    "Commune littorale de Guadeloupe : loi Littoral et chapitre valant schéma de mise en valeur de la mer du SAR directement opposables (p.4).",
+    "Article 14 : le règlement fixe encore des COS ou des surfaces de plancher maximales ; les COS ne sont en principe plus opposables depuis la loi ALUR (2014), à confirmer avec le service urbanisme.",
+    "Construction parasismique et paracyclonique : guide AFPS recommandé ; canalisations de matières dangereuses à prendre en compte (p.8). Clôtures soumises à déclaration préalable (p.5)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou L = H/2 avec 2 m min des limites latérales et 3 m min des limites de fond ; annexes de moins de 15 m² en limite ou à 0,50 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "deux pans ou plus de 20 à 45°, ou toiture-terrasse de 5° au plus",
+    "stationnement_logement": "1 place par logement + 1 place visiteur pour 5 logements + 1 place vélo pour 10 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        15
+      ],
+      "cloture_voie_max_m": [
+        18
+      ],
+      "cloture_limite_max_m": [
+        18
+      ]
+    },
+    "secteurs": {
+      "UA": {
+        "recul_voie": "à l'alignement ou en retrait de 5 m au plus",
+        "hauteur_niveaux": "R+1+C",
+        "hauteur_texte": "R+1+C, chaque niveau de 3 m au plus"
+      },
+      "UAI": {
+        "recul_voie": "à l'alignement ou en retrait de 5 m au plus",
+        "limites": "en limite ou L = H/2 (2 m latéral, 3 m fond) ; 18 m min de la limite du secteur NL",
+        "hauteur_niveaux": "R+2",
+        "hauteur_texte": "R+2, chaque niveau de 3 m au plus ; COS 1"
+      },
+      "UAp1": {
+        "recul_voie": "commerce et artisanat : alignement ou 5 m au plus ; autres : alignement, ou retrait si une clôture marque la limite de l'espace public",
+        "hauteur_niveaux": "R+C",
+        "hauteur_texte": "rez-de-chaussée + comble aménageable",
+        "stationnement_logement": "non réglementé"
+      },
+      "UAp2": {
+        "recul_voie": "commerce et artisanat : alignement ou 5 m au plus ; autres : alignement, ou retrait si une clôture marque la limite de l'espace public",
+        "hauteur_niveaux": "R+1+C",
+        "hauteur_texte": "R+1+C ; R+2+C possible en façade sur la rue de la République si la partie à l'alignement reste en R+1+C et est surtout commerciale",
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "pleine_terre_min_pct": [
+            21
+          ]
+        }
+      }
+    },
+    "precisions": "clôtures sur rue : haies d'au moins deux essences locales, grilles ou claire-voie, partie pleine sur 1/3 de la hauteur au plus"
+  }
+}

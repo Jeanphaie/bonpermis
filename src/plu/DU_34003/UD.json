@@ -1,0 +1,661 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (fichier 34003_reglement_20240521.txt, mise en page en deux colonnes remise en ordre). Pages = pages du PDF (marqueurs « page N »), soit la pagination imprimée + 2. Seule la page de garde (p.1) est en OCR, aucune valeur n'en vient. Lus : sommaire, titre I (p.5-7), titres II et III (zones U et AU, p.8-122). Non lus : zones A et N, règlement du SPR (ancienne AVAP) en annexe du PLU, PPRI, règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue, cahier des charges de la ZAC du Capiscol, plans de zonage. OAP parcourues seulement pour les hauteurs.",
+  "document": {
+    "nom": "PLU d'Agde, règlement écrit (révision allégée approuvée le 21 mai 2024)",
+    "partition": "DU_34003",
+    "gpu_doc_id": "abcb3be63af537d7f1726e9aff11225d",
+    "idurba": "34003_PLU_20240521",
+    "fichier": "34003_reglement_20240521.pdf",
+    "approbation": "2024-05-21",
+    "communes": [
+      "Agde"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Agde",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions contemporaines : UD1 pavillonnaire d'Agde ville (UD1a, Cayrets UD1b1-b2, Capiscol UD1c1-c3), UD2 hauteurs majorées, UD3 artères urbaines (a, b, c), UD4 pavillonnaire du Grau d'Agde, UD5 pavillonnaire au sud-est du Cap (a devant le littoral, b en retrait), UD6 pavillonnaire du Cap (a nord du Cap, b château de Maraval).",
+    "page": 45
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, entrepôt ; camping, caravanes, aires d'accueil, HLL et mobil-homes, carrières. Commerce interdit en UD1 (sauf UD1c), le long des linéaires repérés en UD3, en UD4 et UD6a hors axes structurants. UD5 : tout ce qui n'est pas cité à l'article 2.",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "stationnement": {
+    "texte": "UD1, UD2, UD3, UD4, UD6 : 2 places par logement. UD5 : 1 place par logement.",
+    "page": 64
+  },
+  "vigilance": [
+    "Libellés du Géoportail identiques aux sous-secteurs du règlement (UD1a, UD1b1, UD1b2, UD1c1 à c3, UD2, UD3a à c, UD4, UD5a, UD5b, UD6a, UD6b) : chaque libellé a ses règles dans regles.secteurs.",
+    "UD1b1 : constructions conformes à l'OAP Les Cayrets (p.48). UD1c1 à c3 (ancienne ZAC du Capiscol) : toitures-terrasses obligatoires, nuancier en mairie, volets et garde-corps encadrés, clôtures propres (p.61-63) ; surface de plancher plafonnée par sous-secteur (p.65).",
+    "UD3 : bandes d'implantation, gabarits enveloppes et fronts bâtis minimaux (9 m de haut sur 3/4 du linéaire en UD3a, 2/3 en UD3b, 6 m sur la moitié en UD3c) ; clôture sur voie : muret de 0,80 m au plus avec grille, total 1,50 à 2 m, grillage proscrit (p.59-60).",
+    "UD4, UD6b : emprise de 10 % à 30 % selon la surface du terrain (p.57) ; UD4, UD5, UD6a : hauteur limitée aussi par la largeur de la voie.",
+    "UD6b (château de Maraval) : article 2 n'admet que l'habitat touristique et les commerces ; maison individuelle douteuse.",
+    "UD5 et UD6a : jardins privatifs réductibles de 25 % au plus, 20 % du terrain planté (p.65). UD1 à UD4 et UD6b : 50 % des espaces libres perméables et plantés.",
+    "Éléments de paysage protégés (L.151-23) au plan : travaux soumis à déclaration préalable. Zone en partie dans le SPR.",
+    "Maison neuve possible dans tous les secteurs (condition de 30 % de logements sociaux seulement pour 8 logements et plus en secteur L.151-15 ; UD1b1 conforme à l'OAP ; UD6b douteux) ; extension possible.",
+    "Commune littorale : loi Littoral applicable (L.121-1 et suivants), en plus du PLU.",
+    "PPRI (approuvé le 15 mai 2014) : dans les secteurs tramés au plan de zonage, les conditions du PPRI annexé s'ajoutent et peuvent interdire ou limiter les constructions.",
+    "Obligations légales de débroussaillement (arrêté préfectoral du 11 mars 2013) sur toute la zone."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UD1a": {
+        "habitation_neuve": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min ; piscine à 1 m min de l'alignement ; balcons au-dessus de 4,30 m",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements (hors limites d'opération), si hauteur de 4 m au plus et 10 m de linéaire cumulé, si adossement ou projet commun",
+        "piscine_limite_min_m": 1,
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "2 places par logement",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            51
+          ],
+          "limites_retrait_min_m": [
+            54
+          ],
+          "piscine_limite_min_m": [
+            54
+          ],
+          "emprise_max_pct": [
+            56
+          ],
+          "hauteur_max_m": [
+            57
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD1b1": {
+        "habitation_neuve": "conditions",
+        "recul_voie_min_m": 5,
+        "recul_voie": "35 m de l'axe de la RD612, 10 m de l'alignement du boulevard Maurice Pacull, 5 m des autres voies (exceptions : voisin de même gabarit, lotissements) ; piscine à 1 m min",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements (hors limites d'opération), si hauteur de 4 m au plus et 10 m de linéaire cumulé, si adossement ou projet commun",
+        "piscine_limite_min_m": 1,
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+1",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "2 places par logement",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            52
+          ],
+          "limites_retrait_min_m": [
+            54
+          ],
+          "piscine_limite_min_m": [
+            54
+          ],
+          "emprise_max_pct": [
+            56
+          ],
+          "hauteur_max_m": [
+            57
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD1b2": {
+        "habitation_neuve": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "35 m de l'axe de la RD612, 10 m de l'alignement du boulevard Maurice Pacull, 5 m des autres voies (exceptions : voisin de même gabarit, lotissements) ; piscine à 1 m min",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements (hors limites d'opération), si hauteur de 4 m au plus et 10 m de linéaire cumulé, si adossement ou projet commun",
+        "piscine_limite_min_m": 1,
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+2",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "2 places par logement",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            52
+          ],
+          "limites_retrait_min_m": [
+            54
+          ],
+          "piscine_limite_min_m": [
+            54
+          ],
+          "emprise_max_pct": [
+            56
+          ],
+          "hauteur_max_m": [
+            57
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD1c1": {
+        "habitation_neuve": "oui",
+        "recul_voie": "à l'alignement ou 3 m min",
+        "limites_retrait_min_m": 3,
+        "limites": "3 m min d'au moins une limite latérale ; sur l'autre, en limite pour constructions jumelées ou garage en rez-de-chaussée, sinon 3 m",
+        "piscine_limite_min_m": 1,
+        "entre_constructions_min_m": 3,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "emprise_texte": "non réglementée ; surface de plancher totale du sous-secteur plafonnée à 35 000 m²",
+        "toit_plat": "autorise",
+        "pente_toit": "toitures-terrasses obligatoires, tuiles proscrites",
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.5,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "limites_retrait_min_m": [
+            54
+          ],
+          "piscine_limite_min_m": [
+            54
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            62
+          ],
+          "cloture_limite_max_m": [
+            62
+          ]
+        }
+      },
+      "UD1c2": {
+        "habitation_neuve": "oui",
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": 3,
+        "limites": "sur au moins une limite latérale ; retrait de 3 m min sur l'autre",
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "point_haut",
+        "emprise_texte": "non réglementée ; surface de plancher totale du sous-secteur plafonnée à 10 000 m²",
+        "toit_plat": "autorise",
+        "pente_toit": "toitures-terrasses obligatoires, tuiles proscrites",
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.9,
+        "mur_plein_max_m": 1.9,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "limites_retrait_min_m": [
+            54
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            62
+          ],
+          "cloture_limite_max_m": [
+            62
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        }
+      },
+      "UD1c3": {
+        "habitation_neuve": "oui",
+        "recul_voie": "alignements imposés par le schéma des macro-lots (p.52), sans saillie",
+        "limites": "alignements imposés par le schéma des macro-lots",
+        "entre_constructions_min_m": 3,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+3 partiel",
+        "emprise_texte": "non réglementée ; surface de plancher totale du sous-secteur plafonnée à 40 000 m²",
+        "toit_plat": "autorise",
+        "pente_toit": "toitures-terrasses obligatoires, tuiles proscrites",
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.5,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            63
+          ],
+          "cloture_limite_max_m": [
+            63
+          ]
+        }
+      },
+      "UD2": {
+        "habitation_neuve": "oui",
+        "recul_voie": "à l'alignement ou 5 m min",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite possible pour les limites donnant sur la route de Sète",
+        "piscine_limite_min_m": 1,
+        "entre_constructions_min_m": 3,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "stationnement_logement": "2 places par logement",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "limites_retrait_min_m": [
+            54
+          ],
+          "piscine_limite_min_m": [
+            54
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD3a": {
+        "habitation_neuve": "oui",
+        "recul_voie": "façades jusqu'au R+2 entre l'alignement et 1 m de retrait au plus",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou 3 m min",
+        "emprise_texte": "avenues de Gaulle et du 11 Novembre : constructions principales dans une bande de 2/3 de l'unité foncière depuis l'alignement (deux bandes de 1/3 si riveraine des deux) ; au-delà annexes de plain-pied seulement",
+        "hauteur_texte": "12 m (R+3) si riveraine de l'avenue de Gaulle ou du 11 Novembre, 9 m (R+2) sinon ; gabarit enveloppe 9 m puis 45°",
+        "stationnement_logement": "2 places par logement ; stationnement sur 50 % au plus de l'espace entre alignement et façade",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 0.8,
+        "pages": {
+          "limites_retrait_min_m": [
+            55
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD3b": {
+        "habitation_neuve": "oui",
+        "recul_voie": "le long des artères urbaines : façades jusqu'au R+2 entre l'alignement et 5 m de retrait au plus (implantation libre au-delà de 15 m) ; autres voies : libre",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "emprise_max_pct": 66.6,
+        "emprise_texte": "2/3 de l'unité foncière au plus",
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+3",
+        "stationnement_logement": "2 places par logement ; stationnement sur 50 % au plus de l'espace entre alignement et façade",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 0.8,
+        "pages": {
+          "limites_retrait_min_m": [
+            55
+          ],
+          "emprise_max_pct": [
+            57
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        },
+        "hauteur_texte": "12 m (R+3) sauf prescriptions des OAP des artères urbaines ; gabarit enveloppe 4,5 m puis 1 pour 2 en fond de parcelle voisine d'habitations"
+      },
+      "UD3c": {
+        "habitation_neuve": "oui",
+        "recul_voie": "façades jusqu'au R+1 entre l'alignement et 5 m de retrait au plus ; boulevard Maurice Pacull : entre 10 et 13 m de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "emprise_max_pct": 66.6,
+        "emprise_texte": "2/3 de l'unité foncière au plus",
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+2",
+        "stationnement_logement": "2 places par logement ; stationnement sur 50 % au plus de l'espace entre alignement et façade",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 0.8,
+        "pages": {
+          "limites_retrait_min_m": [
+            55
+          ],
+          "emprise_max_pct": [
+            57
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD4": {
+        "habitation_neuve": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min ; piscine à 1 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements (hors limites d'opération), si hauteur de 3 m au plus et 6 m de linéaire cumulé, si adossement ou projet commun",
+        "piscine_limite_min_m": 1,
+        "entre_constructions_min_m": 3,
+        "emprise_texte": "CES 0,1 si terrain de moins de 500 m², 0,2 de 500 à 1 000 m², 0,3 au-delà de 1 000 m²",
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "7,50 m et H <= largeur de la voie (+ retrait)",
+        "stationnement_logement": "2 places par logement",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            53
+          ],
+          "limites_retrait_min_m": [
+            55
+          ],
+          "piscine_limite_min_m": [
+            55
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD5a": {
+        "habitation_neuve": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min de l'alignement ; lotissement existant ou reconstruction : alignement ou retrait libre",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements existants par accord entre voisins (acte authentique)",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 3,
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "7,5 m et H <= largeur de la voie (+ retrait)",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée, ou tuiles canal claires à 15 %",
+        "stationnement_logement": "1 place par logement",
+        "precisions": "quartiers du Cap d'Agde : clôtures en haies vives ou murs de pierres sèches en basalte (ou parement basalte)",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            53
+          ],
+          "limites_retrait_min_m": [
+            55
+          ],
+          "piscine_limite_min_m": [
+            55
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD5b": {
+        "habitation_neuve": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min de l'alignement ; lotissement existant ou reconstruction : alignement ou retrait libre",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements existants par accord entre voisins (acte authentique)",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 3,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "9 m et H <= largeur de la voie (+ retrait)",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée, ou tuiles canal claires à 15 %",
+        "stationnement_logement": "1 place par logement",
+        "precisions": "quartiers du Cap d'Agde : clôtures en haies vives ou murs de pierres sèches en basalte (ou parement basalte)",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            53
+          ],
+          "limites_retrait_min_m": [
+            55
+          ],
+          "piscine_limite_min_m": [
+            55
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD6a": {
+        "habitation_neuve": "oui",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min ; piscine à 1 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 min 3 m ; en limite dans les lotissements (hors limites d'opération), si hauteur de 3 m au plus et 6 m de linéaire cumulé, si adossement ou projet commun",
+        "piscine_limite_min_m": 1,
+        "entre_constructions_min_m": 3,
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "point_haut",
+        "hauteur_texte": "7,50 m et H <= largeur de la voie (+ retrait)",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée, ou tuiles canal claires à 15 %",
+        "stationnement_logement": "2 places par logement",
+        "precisions": "quartiers du Cap d'Agde : clôtures en haies vives ou murs de pierres sèches en basalte (ou parement basalte)",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            53
+          ],
+          "limites_retrait_min_m": [
+            55
+          ],
+          "piscine_limite_min_m": [
+            55
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "emprise_max_pct": [
+            57
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      },
+      "UD6b": {
+        "habitation_neuve": "conditions",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min ; piscine à 1 m min de l'alignement",
+        "limites": "conserver les reculs existants",
+        "piscine_limite_min_m": 1,
+        "entre_constructions_min_m": 3,
+        "emprise_texte": "CES 0,1 si terrain de moins de 500 m², 0,2 de 500 à 1 000 m², 0,3 au-delà",
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée, ou tuiles canal claires à 15 %",
+        "stationnement_logement": "2 places par logement",
+        "precisions": "quartiers du Cap d'Agde : clôtures en haies vives ou murs de pierres sèches en basalte (ou parement basalte)",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 1.2,
+        "pages": {
+          "recul_voie_min_m": [
+            53
+          ],
+          "piscine_limite_min_m": [
+            55
+          ],
+          "entre_constructions_min_m": [
+            56
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "cloture_voie_max_m": [
+            60
+          ],
+          "cloture_limite_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            60
+          ]
+        }
+      }
+    }
+  }
+}

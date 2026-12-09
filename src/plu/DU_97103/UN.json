@@ -1,0 +1,125 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (97103_reglement_20170523.txt). Pages = pages du PDF (marqueurs « page N »), identiques à la pagination imprimée. Pages en OCR : 1, 3 et 170 à 179 (chapitre UT ajouté par la modification n°1) ; seule la fiche UT en tire ses valeurs. Lus : sommaire, titre I (p.4-8), zones U et AU (p.10-147), zone UT (p.170-178). Non lus : zones A et N, Charte patrimoniale annexée, PPRN, PPRT, plans de zonage ; OAP non lues.",
+  "document": {
+    "nom": "PLU de Baie-Mahault (Guadeloupe), règlement écrit",
+    "partition": "DU_97103",
+    "gpu_doc_id": "6a8fe161348b2ff1ec41b3a2eb4d6595",
+    "idurba": "97103_PLU_20170523",
+    "fichier": "97103_reglement_20170523.pdf",
+    "approbation": "2017-05-23",
+    "approbation_a_verifier": "date tirée de l'idurba et du nom de fichier, pas lue sur la page de garde (OCR)",
+    "communes": [
+      "Baie-Mahault"
+    ]
+  },
+  "zone": "UN",
+  "commune": "Baie-Mahault",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités de la ZAC de Moudong, secteurs UNa à UNd.",
+    "page": 67
+  },
+  "interdits": {
+    "texte": "Constructions interdites par le PPRN ; exploitation agricole ; carrières ; ICPE soumises à autorisation ; industrie en UNa et UNc.",
+    "pages": [
+      67
+    ]
+  },
+  "vigilance": [
+    "Habitation admise seulement pour le gardiennage ou le fonctionnement des activités (p.68) : pas de maison individuelle.",
+    "Libellés longs du Géoportail : COS 0,40 (UNa), 0,80 (UNb, UNd), 0,50 (UNc), conformes à l'article UN 14 (p.76).",
+    "PPRN (arrêté du 30 décembre 2005 modifié le 17 janvier 2008) : servitude qui s'impose en plus du PLU ; études préalables obligatoires dans les zones de risque, interdictions possibles. PPRT de la Pointe-Jarry (5 septembre 2011) également opposable.",
+    "Commune littorale de Guadeloupe : loi Littoral et chapitre valant schéma de mise en valeur de la mer du SAR directement opposables (p.4).",
+    "Article 14 : le règlement fixe encore des COS ou des surfaces de plancher maximales ; les COS ne sont en principe plus opposables depuis la loi ALUR (2014), à confirmer avec le service urbanisme.",
+    "Construction parasismique et paracyclonique : guide AFPS recommandé ; canalisations de matières dangereuses à prendre en compte (p.8). Clôtures soumises à déclaration préalable (p.5)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "10 m de l'emprise des RN10 et RN1 ; 5 m min des autres voies",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait de 3 m min et L = H/2 ; sur une limite latérale si dans l'héberge du voisin",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        70
+      ],
+      "limites_retrait_min_m": [
+        71
+      ],
+      "entre_constructions_min_m": [
+        71
+      ],
+      "mur_plein_max_m": [
+        73
+      ]
+    },
+    "secteurs": {
+      "UN": {
+        "hauteur_max_m": 7,
+        "hauteur_texte": "7 m à l'égout ; COS 0,60",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ]
+        }
+      },
+      "UNa": {
+        "hauteur_max_m": 7,
+        "hauteur_texte": "7 m à l'égout, 4 m sous la servitude des lignes HT ; COS 0,40",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ]
+        }
+      },
+      "UNb": {
+        "hauteur_max_m": 7,
+        "hauteur_texte": "7 m à l'égout ; COS 0,80",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ]
+        }
+      },
+      "UNc": {
+        "hauteur_niveaux": "R",
+        "hauteur_texte": "rez-de-chaussée seulement ; COS 0,50"
+      },
+      "UNd": {
+        "hauteur_max_m": 10,
+        "emprise_max_pct": 60,
+        "hauteur_texte": "10 m à l'égout ; COS 0,80",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ],
+          "emprise_max_pct": [
+            72
+          ]
+        }
+      }
+    },
+    "precisions": "partie pleine des clôtures de 1 m au plus ; pilotis interdits"
+  }
+}

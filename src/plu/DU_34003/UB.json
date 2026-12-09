@@ -1,0 +1,2321 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (fichier 34003_reglement_20240521.txt, mise en page en deux colonnes remise en ordre). Pages = pages du PDF (marqueurs « page N »), soit la pagination imprimée + 2. Seule la page de garde (p.1) est en OCR, aucune valeur n'en vient. Lus : sommaire, titre I (p.5-7), titres II et III (zones U et AU, p.8-122). Non lus : zones A et N, règlement du SPR (ancienne AVAP) en annexe du PLU, PPRI, règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue, cahier des charges de la ZAC du Capiscol, plans de zonage. OAP parcourues seulement pour les hauteurs.",
+  "document": {
+    "nom": "PLU d'Agde, règlement écrit (révision allégée approuvée le 21 mai 2024)",
+    "partition": "DU_34003",
+    "gpu_doc_id": "abcb3be63af537d7f1726e9aff11225d",
+    "idurba": "34003_PLU_20240521",
+    "fichier": "34003_reglement_20240521.pdf",
+    "approbation": "2024-05-21",
+    "communes": [
+      "Agde"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Agde",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centralités secondaires d'Agde ville et principales du Cap d'Agde et du Grau d'Agde : UB1 faubourgs d'Agde, UB2 centre du Cap d'Agde (sous-secteurs UB2 1 à 24 centre, UB2 25 à 39 Richelieu-Rochelongue), UB3 autres centralités du Cap, UB4 front de mer du Grau, UB5 abords de l'Hérault au Grau.",
+    "page": 15
+  },
+  "interdits": {
+    "texte": "En toutes zones : industrie, exploitation agricole ou forestière, entrepôt ; camping, caravanes, aires d'accueil, HLL et mobil-homes, stockage et traitement de déchets, carrières. UB2 : seules les destinations listées par sous-secteur (36 à 39 : habitat et équipements seulement).",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "hauteur": {
+    "texte": "UB1, UB4, UB5 : règlement du SPR. UB2 : plafond NGF par sous-secteur (10,50 à 34 m NGF), UB2 4c 30 m (OAP). UB3 1, 2, 3 : 18, 22, 28 m NGF. UB2 et UB3 : hauteur relative H <= distance à l'alignement opposé + 50 %.",
+    "pages": [
+      23,
+      24,
+      25
+    ]
+  },
+  "stationnement": {
+    "texte": "UB1 : 1 place par logement pour 5 logements et plus. UB2 1 à 35 : 1 place par logement ; UB2 36 à 39 : 2 places. UB3 : 1 place. UB4 et UB5 : 2 places par logement.",
+    "pages": [
+      27,
+      28
+    ]
+  },
+  "vigilance": [
+    "Organisation des secteurs : les libellés du Géoportail « UB2 <numéro><lettre> » sont les sous-secteurs numérotés du règlement (UB2 1 à 39). Les règles changent par numéro (hauteur, recul, limites, toiture, stationnement) ; la lettre ne change rien sauf UB2 4c (OAP, 30 m) et UB2 5d (18 m NGF au lieu de 15).",
+    "Hauteurs UB2 et UB3 exprimées en plafond NGF (altitude absolue, p.23-25) : ce n'est pas une hauteur depuis le sol. Il faut la cote NGF du terrain naturel (plan topographique) pour en déduire la hauteur possible ; hauteur_max_m laissé vide pour cette raison. Tolérance de 1 m pour superstructures et 0,50 m pour un prolongement de toiture en UB2 1 à 24.",
+    "UB1, UB4, UB5 : implantation sur voie et hauteur renvoient au règlement du SPR (ancienne AVAP), non lu ; avis de l'architecte des Bâtiments de France.",
+    "UB2 : constructions admises seulement si elles ne déséquilibrent pas l'architecture et la composition urbaine du Cap d'Agde (p.16) : appréciation du service instructeur, prévoir une insertion soignée.",
+    "UB2 et UB3 : jardins privatifs réductibles de 25 % au plus et autres espaces libres de 10 % au plus ; espaces collectifs maintenus (p.29).",
+    "UB2 32 à 35 : règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue en annexe (non lu). UB2 36 à 39 : rez-de-chaussée et toiture-terrasse seulement (p.27).",
+    "Dessertes : voie privée 3 m pour un logement, 4 m pour deux, 5,50 m au-delà ; impasses interdites dans les opérations de plus de 5 logements (p.18).",
+    "Maison neuve possible dans la plupart des secteurs (en UB2, sous condition d'intégration à l'architecture de la station) ; extension possible.",
+    "Commune littorale : loi Littoral applicable (L.121-1 et suivants), en plus du PLU.",
+    "PPRI (approuvé le 15 mai 2014) : dans les secteurs tramés au plan de zonage, les conditions du PPRI annexé s'ajoutent et peuvent interdire ou limiter les constructions.",
+    "Obligations légales de débroussaillement (arrêté préfectoral du 11 mars 2013) sur toute la zone."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        25
+      ],
+      "cloture_limite_max_m": [
+        25
+      ],
+      "mur_plein_max_m": [
+        25
+      ]
+    },
+    "secteurs": {
+      "UB1": {
+        "recul_voie": "selon le règlement du SPR ; piscines non couvertes (0,60 m au plus au-dessus du TN) à 1 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "bande de 15 m : en limite ou L = H/2 min 3 m ; au-delà : L = H/2 min 3 m, en limite si voisin de gabarit identique ou hauteur de 4 m au plus",
+        "piscine_limite_min_m": 1,
+        "hauteur_texte": "selon le règlement du SPR (ancienne AVAP)",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement pour les opérations neuves de 5 logements et plus",
+        "pages": {
+          "limites_retrait_min_m": [
+            21
+          ],
+          "piscine_limite_min_m": [
+            21
+          ]
+        },
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui"
+      },
+      "UB4": {
+        "recul_voie": "selon le règlement du SPR ; piscines non couvertes à 1 m min de l'alignement ; front de mer : attique en retrait au dernier niveau",
+        "limites_retrait_min_m": 3,
+        "limites": "bande de 15 m : en limite ou L = H/2 min 3 m ; au-delà : L = H/2 min 3 m, en limite si voisin de gabarit identique ou hauteur de 4 m au plus",
+        "piscine_limite_min_m": 1,
+        "hauteur_texte": "selon le règlement du SPR (ancienne AVAP)",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "2 places par logement minimum",
+        "pages": {
+          "limites_retrait_min_m": [
+            21
+          ],
+          "piscine_limite_min_m": [
+            21
+          ]
+        },
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui"
+      },
+      "UB5": {
+        "recul_voie": "selon le règlement du SPR ; piscines non couvertes à 1 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "bande de 15 m : en limite ou L = H/2 min 3 m ; au-delà : L = H/2 min 3 m, en limite si voisin de gabarit identique ou hauteur de 4 m au plus",
+        "piscine_limite_min_m": 1,
+        "hauteur_texte": "selon le règlement du SPR (ancienne AVAP)",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "2 places par logement minimum",
+        "pages": {
+          "limites_retrait_min_m": [
+            21
+          ],
+          "piscine_limite_min_m": [
+            21
+          ]
+        },
+        "emprise_texte": "70 % de l'unité foncière ; non réglementée pour les parcelles bordant les quais Théophile Cornu et Commandant Méric et la place de la République",
+        "pleine_terre": "50 % des espaces libres perméables (sauf parcelles des quais et de la place de la République)",
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui"
+      },
+      "UB2 10a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 10b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 11g": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12L": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12N": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12g": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12h": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12i": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12j": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12k": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 12m": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 13": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 21 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 14a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 22 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 14b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 22 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 14c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 22 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 14d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 22 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 14e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 22 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 14f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 22 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 15a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 23 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 15b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 23 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 15c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 23 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 15d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 23 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 15e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 23 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 15f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 23 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 16a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 24 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 16b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 24 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 16c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 24 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 16d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 24 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 16e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 24 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 16f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 24 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 17a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 17b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 17c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 17d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 17e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 17f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 25 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 18a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 26 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 18b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 26 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 18c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 26 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 19a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 27 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 19b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 27 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 19c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 27 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 1a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 10,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 1b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 10,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 20": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 28 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 21": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 30 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 22a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 31 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 22b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 31 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 23": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 33 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 24": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 34 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 25": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 11,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 26": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 12,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 27": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 14 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 28": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 16,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 29": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 2a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 2b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 30": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 19 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 31": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 21,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 32": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus ; trait d'implantation obligatoire le long du Mail (plan)",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "pente_toit": "règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue (annexe, non lu)",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 33": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus ; trait d'implantation obligatoire le long du Mail (plan)",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "pente_toit": "règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue (annexe, non lu)",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 34": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus ; trait d'implantation obligatoire le long du Mail (plan)",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 20 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "pente_toit": "règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue (annexe, non lu)",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 35": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            22
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait ; balcons en saillie sur le domaine public au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m ; autre implantation possible sur plan de masse sauf en limite d'opération",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "pente_toit": "règlement d'architecture de l'ancienne ZAC Richelieu-Rochelongue (annexe, non lu)",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 36": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "recul_voie_min_m": [
+            20
+          ],
+          "limites_retrait_min_m": [
+            22
+          ]
+        },
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "hauteur_texte": "plafond 7,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "rez-de-chaussée avec toiture-terrasse seulement (texte écrit « UD2 36 », lu comme UB2 36 à 39)",
+        "stationnement_logement": "2 places par logement"
+      },
+      "UB2 37": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "recul_voie_min_m": [
+            20
+          ],
+          "limites_retrait_min_m": [
+            22
+          ]
+        },
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "hauteur_texte": "plafond 11 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "rez-de-chaussée avec toiture-terrasse seulement (texte écrit « UD2 36 », lu comme UB2 36 à 39)",
+        "stationnement_logement": "2 places par logement"
+      },
+      "UB2 38": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "recul_voie_min_m": [
+            20
+          ],
+          "limites_retrait_min_m": [
+            22
+          ]
+        },
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "hauteur_texte": "plafond 11,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "rez-de-chaussée avec toiture-terrasse seulement (texte écrit « UD2 36 », lu comme UB2 36 à 39)",
+        "stationnement_logement": "2 places par logement"
+      },
+      "UB2 39": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "recul_voie_min_m": [
+            20
+          ],
+          "limites_retrait_min_m": [
+            22
+          ]
+        },
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min de l'alignement",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "hauteur_texte": "plafond 12 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "rez-de-chaussée avec toiture-terrasse seulement (texte écrit « UD2 36 », lu comme UB2 36 à 39)",
+        "stationnement_logement": "2 places par logement"
+      },
+      "UB2 4a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 14 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 4b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 14 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 4c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ],
+          "hauteur_max_m": [
+            24
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "30 m (secteur régi par une OAP : R+9 selon l'OAP)",
+        "hauteur_max_m": 30,
+        "hauteur_point": "point_haut",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 5a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 15 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 5b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 15 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 5c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 15 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 5d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 6a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 16 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 6b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 16 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 6c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 16 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 6d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 16 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 7": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 16,5 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 8a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 8b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 8c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 8d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 8e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 8f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 17 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 9a": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 9b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 9c": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 9d": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 9e": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2 9f": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            21
+          ]
+        },
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite ou à 1,90 m min",
+        "hauteur_texte": "plafond 18 m NGF (altitude, pas une hauteur depuis le sol) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "terrasse plantée ou carrelée (terre cuite), ou tuiles canal claires à 25 %",
+        "stationnement_logement": "1 place par logement"
+      },
+      "UB2": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "entre_constructions_min_m": 4,
+        "recul_voie": "selon le sous-secteur (1 à 35 : alignement ou retrait ; 36 à 39 : 5 m min)",
+        "hauteur_texte": "plafond NGF fixé par sous-secteur numéroté : libellé sans numéro, chercher le sous-secteur sur le plan",
+        "pages": {
+          "entre_constructions_min_m": [
+            22
+          ]
+        }
+      },
+      "UB3 1": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "recul_voie": "à l'alignement ou en retrait ; balcons au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 18 m NGF (altitude) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "tuiles canal claires à 25 % ; terrasses carrelées, plantées ou gravillonnées tolérées",
+        "stationnement_logement": "1 place par logement",
+        "pages": {
+          "limites_retrait_min_m": [
+            22
+          ],
+          "piscine_limite_min_m": [
+            22
+          ],
+          "entre_constructions_min_m": [
+            22
+          ]
+        }
+      },
+      "UB3 2": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "recul_voie": "à l'alignement ou en retrait ; balcons au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 22 m NGF (altitude) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "tuiles canal claires à 25 % ; terrasses carrelées, plantées ou gravillonnées tolérées",
+        "stationnement_logement": "1 place par logement",
+        "pages": {
+          "limites_retrait_min_m": [
+            22
+          ],
+          "piscine_limite_min_m": [
+            22
+          ],
+          "entre_constructions_min_m": [
+            22
+          ]
+        }
+      },
+      "UB3 3": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "recul_voie": "à l'alignement ou en retrait ; balcons au-dessus de 4,30 m, 0,80 m de large au plus",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou L = H/2 min 3 m",
+        "piscine_limite_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "hauteur_texte": "plafond 28 m NGF (altitude) ; hauteur relative H <= 1,5 x distance à l'alignement opposé",
+        "toit_plat": "autorise",
+        "pente_toit": "tuiles canal claires à 25 % ; terrasses carrelées, plantées ou gravillonnées tolérées",
+        "stationnement_logement": "1 place par logement",
+        "pages": {
+          "limites_retrait_min_m": [
+            22
+          ],
+          "piscine_limite_min_m": [
+            22
+          ],
+          "entre_constructions_min_m": [
+            22
+          ]
+        }
+      }
+    },
+    "precisions": "2 m maximum à l'alignement et en limite ; à l'alignement, mur plein de 1,20 m au plus surmonté d'un dispositif transparent ou végétalisé (2 m au total), ou mur plein de 2 m s'il est en retrait de 1 m avec une haie plantée devant ; moyens de fortune interdits ; quartiers du Cap d'Agde : clôtures en haies vives ou murs de pierres sèches en basalte (ou parement basalte)"
+  }
+}

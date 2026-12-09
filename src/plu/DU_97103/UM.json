@@ -1,0 +1,309 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (97103_reglement_20170523.txt). Pages = pages du PDF (marqueurs « page N »), identiques à la pagination imprimée. Pages en OCR : 1, 3 et 170 à 179 (chapitre UT ajouté par la modification n°1) ; seule la fiche UT en tire ses valeurs. Lus : sommaire, titre I (p.4-8), zones U et AU (p.10-147), zone UT (p.170-178). Non lus : zones A et N, Charte patrimoniale annexée, PPRN, PPRT, plans de zonage ; OAP non lues.",
+  "document": {
+    "nom": "PLU de Baie-Mahault (Guadeloupe), règlement écrit",
+    "partition": "DU_97103",
+    "gpu_doc_id": "6a8fe161348b2ff1ec41b3a2eb4d6595",
+    "idurba": "97103_PLU_20170523",
+    "fichier": "97103_reglement_20170523.pdf",
+    "approbation": "2017-05-23",
+    "approbation_a_verifier": "date tirée de l'idurba et du nom de fichier, pas lue sur la page de garde (OCR)",
+    "communes": [
+      "Baie-Mahault"
+    ]
+  },
+  "zone": "UM",
+  "commune": "Baie-Mahault",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone mixte (habitat et activités) réalisée en ZAC. Secteurs UMa, UMb, UMe, UMg (et sous-secteur UMg1), UMi, UMs (ZAC de Moudong Sud et Moudong Centre), UMp et UMr (ZAC de Houelbourg Sud).",
+    "page": 54
+  },
+  "interdits": {
+    "texte": "Constructions interdites par le PPRN ; constructions incompatibles avec le voisinage ; industrie ; carrières ; ICPE soumises à autorisation ; affouillements non autorisés ; exploitation agricole (sauf UMg1) ; en UMr, constructions sous les lignes haute tension.",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "vigilance": [
+    "Hauteurs mesurées à l'égout du toit (p.60) ; UMs n'a qu'une limite en niveaux (R+3+C).",
+    "Distance entre bâtiments : égale à la hauteur du plus haut, 4 m min (UM, UMa, UMb, UMi, UMs, UMr) ; 4 m (UMe, UMg) ; H/2 min 4 m (UMp) (p.59) : entre_constructions_min_m ne donne que le minimum.",
+    "UMg1 : sous-secteur de UMg où l'exploitation agricole est admise (p.54) ; règles de UMg appliquées faute de règles propres.",
+    "Maison neuve possible (habitat admis, 15 % de logements aidés au-delà de 5 logements dans les périmètres de mixité) ; extension possible.",
+    "PPRN (arrêté du 30 décembre 2005 modifié le 17 janvier 2008) : servitude qui s'impose en plus du PLU ; études préalables obligatoires dans les zones de risque, interdictions possibles. PPRT de la Pointe-Jarry (5 septembre 2011) également opposable.",
+    "Commune littorale de Guadeloupe : loi Littoral et chapitre valant schéma de mise en valeur de la mer du SAR directement opposables (p.4).",
+    "Article 14 : le règlement fixe encore des COS ou des surfaces de plancher maximales ; les COS ne sont en principe plus opposables depuis la loi ALUR (2014), à confirmer avec le service urbanisme.",
+    "Construction parasismique et paracyclonique : guide AFPS recommandé ; canalisations de matières dangereuses à prendre en compte (p.8). Clôtures soumises à déclaration préalable (p.5)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "10 m de l'emprise des RN1 et RN10 ; 5 m min de l'alignement des autres voies",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "deux pans ou plus de 20 à 45° (galeries 15 à 20°), autres pentes si caractère traditionnel préservé ; toitures-terrasses admises",
+    "stationnement_logement": "1 place par logement + 1 place visiteur pour 5 logements + 1 place vélo pour 10 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        57,
+        58
+      ]
+    },
+    "secteurs": {
+      "UM": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min et L = H/2 ; annexes de moins de 25 m² en limite ou à 0,50 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "hauteur_texte": "R+2+C et 9 m à l'égout ; COS 0,50",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMa": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min et L = H/2 ; annexes de moins de 25 m² en limite ou à 0,50 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "hauteur_texte": "R+2+C et 9 m à l'égout ; bâtiment signal plus haut admis sur 25 % de la surface de plancher; COS 0,35",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMe": {
+        "limites_retrait_min_m": 3,
+        "limites": "sur une limite ou retrait de 3 m min et L = H/2",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "hauteur_texte": "R+2+C et 9 m à l'égout ; COS 0,55",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMp": {
+        "limites_retrait_min_m": 4,
+        "limites": "retrait de 4 m min et L = H/2",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "hauteur_texte": "R+2+C et 9 m à l'égout ; COS 0,50",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMb": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min et L = H/2 ; annexes de moins de 25 m² en limite ou à 0,50 m",
+        "entre_constructions_min_m": 4,
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "hauteur_texte": "habitation : R+2+C et 9 m à l'égout ; autres : 10 m à l'égout ; COS 0,50 habitation, 0,80 autres",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "emprise_max_pct": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMg": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 6,
+        "hauteur_texte": "6 m à l'égout ; COS 0,25",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMg1": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 6,
+        "hauteur_texte": "6 m à l'égout ; COS 0,25",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMi": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min et L = H/2 ; annexes de moins de 25 m² en limite ou à 0,50 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "hauteur_texte": "habitation : R+2+C et 9 m à l'égout ; autres : 7 m à l'égout ; COS 0,50 habitation, 0,60 autres",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMs": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min et L = H/2 ; annexes de moins de 25 m² en limite ou à 0,50 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_niveaux": "R+3+C",
+        "hauteur_texte": "R+3+C (pas de hauteur en mètres) ; COS 0,60",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "mur_plein_max_m": [
+            62
+          ]
+        },
+        "mur_plein_max_m": 1
+      },
+      "UMr": {
+        "limites_retrait_min_m": 3,
+        "limites": "retrait de 3 m min et L = H/2 ; annexes de moins de 25 m² en limite ou à 0,50 m",
+        "entre_constructions_min_m": 4,
+        "hauteur_max_m": 3,
+        "hauteur_niveaux": "R+C",
+        "hauteur_texte": "R+C et 3 m à l'égout ; 6 m à l'égout au point bas si pente de plus de 20 % ; surface de plancher totale 21 590 m²",
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 1.6,
+        "precisions": "clôtures 1,60 m ; sur rue haies d'au moins deux essences locales, grilles ou claire-voie, partie pleine sur 1/3 au plus ; constructions interdites sous les lignes haute tension",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ],
+          "entre_constructions_min_m": [
+            59
+          ],
+          "hauteur_max_m": [
+            60
+          ],
+          "cloture_voie_max_m": [
+            62
+          ],
+          "cloture_limite_max_m": [
+            62
+          ]
+        }
+      }
+    },
+    "precisions": "partie pleine des clôtures de 1 m au plus (hauteur totale non fixée hors UMr) ; constructions sur pilotis interdites"
+  }
+}
