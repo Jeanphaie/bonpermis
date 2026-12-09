@@ -1,0 +1,445 @@
+{
+  "_doc": "Variante communale de la fiche zone U du PLUi MACS, pour Saint-Vincent-de-Tyrosse seulement, écrite par Claude (agent) à partir du texte extrait du règlement écrit (branche plu-textes, sans accès réseau). Pages = pagination du PDF du règlement écrit. La zone U est unique : les règles chiffrées de gabarit (recul voie, limites séparatives, emprise, hauteur, vocation, patrimoine, trame verte et bleue) sont portées par les plans thématiques 3.2.1 à 3.2.11, NON DISPONIBLES ici. Seules les règles écrites applicables à Saint-Vincent-de-Tyrosse sont retenues ; les règles propres aux autres communes sont écartées. Lu : dispositions générales (p.25-45), zone U (p.47-155), zones AU (p.157). Non lus : lexique p.9-23 (repris de la fiche U de Capbreton), page image p.13 (tableau des destinations, OCR). Illisibles : tableaux à cases cochées p.75 (volumétrie sur limite), p.76 (piscines), p.131 (catégorie de clôtures), p.132 et 133 (hauteurs de clôtures), p.144 et 145 (arbres à planter), p.153 (largeur des accès) : les coches ne sont pas dans le texte extrait. Annexes du règlement : liste des éléments bâtis L.151-19 de la commune p.280 (texte), non OCR.",
+  "document": {
+    "nom": "PLUi Maremne Adour Côte-Sud (MACS), règlement écrit",
+    "partition": "DU_244000865",
+    "gpu_doc_id": "9e56752842d9aaf5bba3c1aad0c467f4",
+    "idurba": "244000865_PLUI_20260625",
+    "fichier": "244000865_reglement_20260625.pdf",
+    "approbation": "2020-02-27",
+    "approbation_a_verifier": "élaboration du PLUi approuvée le 27/02/2020 (page de garde). Dernières procédures intégrées le 25/06/2026, document publié sur le Géoportail le 02/07/2026, mis en ligne le 30/06/2026 selon l'en-tête. idurba écrit « 244000865_PLUi_20260625 » dans l'extraction du Géoportail (document.json) et « 244000865_PLUI_20260625 » dans le WFS et _document.json : même document, casse différente",
+    "communes": [
+      "Saint-Vincent-de-Tyrosse"
+    ]
+  },
+  "zone": "U",
+  "commune": "Saint-Vincent-de-Tyrosse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine unique du PLUi, redécoupée par le plan 3.2.2 (non disponible) en secteurs : mixité des fonctions renforcée, sommaire, limitée, vocation résidentielle exclusive, commerciale exclusive, équipements, hébergement touristique, énergie renouvelable, sports et loisirs, golf, activités économiques (espaces stratégiques, d'équilibre, de proximité, implantation ponctuelle locale)",
+    "secteurs_commune_cites": "ZA Terreblanque et Casablanca classées « espace d'équilibre » (p.59). Secteurs d'emprise au sol de 30 %, 40 % et 60 % cités par le règlement écrit (p.142, 146, 150). Autres secteurs au plan 3.2.2",
+    "pages": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ]
+  },
+  "interdits": {
+    "tous_secteurs": "Caravane installée plus de 3 mois par an (hors PRL, camping, village de vacances), camping isolé sur les sites de l'article R.111-33, carrières, dépôts de ferraille, matériaux, déchets et véhicules désaffectés, constructions incompatibles avec la sécurité, la tranquillité ou la commodité du voisinage",
+    "mixite_renforcee": "Commerce de gros (création et extension) ; exploitation forestière ; changement de destination vers l'habitat des rez-de-chaussée commerciaux existants donnant sur un linéaire commercial du plan 3.2.2",
+    "mixite_sommaire": "Commerce de gros (création et extension) ; exploitation forestière",
+    "mixite_limitee": "Commerce de détail, commerce de gros, cinéma, activités de service avec accueil de clientèle, artisanat de production, industrie, entrepôt, locaux des administrations publiques, exploitation agricole et forestière",
+    "residentiel_exclusif": "Commerce de détail (hors linéaire commercial), restauration, commerce de gros, hébergement hôtelier et touristique, cinéma, industrie, entrepôt, centre de congrès et d'exposition, exploitation forestière",
+    "activites_economiques": "Logement et hébergement interdits dans tous les secteurs d'activités économiques (espaces stratégiques, d'équilibre, de proximité, implantation ponctuelle locale)",
+    "pages": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      58,
+      59,
+      60,
+      61
+    ]
+  },
+  "autorises_sous_conditions": {
+    "logement": {
+      "texte": "Logement et hébergement autorisés en mixité renforcée, sommaire, limitée et en secteur résidentiel exclusif ; interdits dans les secteurs commerciaux exclusifs et d'activités économiques ; limités au logement de fonction, de gardiennage ou lié à l'exploitation dans les secteurs d'équipements, d'hébergement touristique, de sports et loisirs ou de golf",
+      "pages": [
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    "artisanat": {
+      "texte": "Artisanat admis sous condition de ne pas créer de nuisances pour le voisinage (mixité renforcée, sommaire, résidentiel exclusif)",
+      "pages": [
+        47,
+        49,
+        51
+      ]
+    },
+    "industrie_agricole_existant": {
+      "texte": "Industrie et exploitation agricole seulement par aménagement d'un bâtiment existant, dans le volume existant (mixité renforcée et sommaire ; agricole aussi en résidentiel exclusif)",
+      "pages": [
+        47,
+        49,
+        51
+      ]
+    },
+    "entrepot": {
+      "texte": "Entrepôt lié à l'artisanat ou au commerce, sans nuisances (mixité renforcée et sommaire)",
+      "pages": [
+        47,
+        49
+      ]
+    },
+    "commerce_de_detail": {
+      "texte": "En mixité sommaire et en résidentiel exclusif : seulement le long d'un linéaire commercial du plan 3.2.2",
+      "pages": [
+        49,
+        51
+      ]
+    },
+    "exhaussements_affouillements": {
+      "texte": "Plus de 2 m de dénivelé et 100 m² : admis s'ils sont liés à une construction autorisée ou à l'aménagement paysager",
+      "pages": [
+        47,
+        51
+      ]
+    },
+    "caravane": {
+      "texte": "Admise dans les conditions d'un arrêté municipal (R.111-49)",
+      "pages": [
+        47
+      ]
+    },
+    "papag": {
+      "texte": "Périmètres d'attente de projet global du plan 3.2.1 : constructions et extensions de plus de 10 m² d'emprise au sol interdites pendant 5 ans au plus",
+      "page": 28
+    },
+    "mixite_sociale": {
+      "texte": "Objectif en zone U : à partir de 3 logements réalisés, 1 logement social ; à partir de 8 logements, 2 logements sociaux ; à partir de 15 logements, 25 % de logements sociaux. Arrondi à l'unité supérieure à partir de 0,5",
+      "pages": [
+        64,
+        65
+      ]
+    },
+    "zones_activites": {
+      "texte": "ZA Terreblanque et Casablanca, espace d'équilibre : commerce de détail de plus de 300 m² et moins de 1000 m² de surface de vente par cellule si ensemble commercial ; au-delà de 1000 m² seulement dans les périmètres ZACOM ; logement, hébergement, cellules de moins de 300 m², hôtellerie et cinéma interdits",
+      "page": 59
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage aménagé sur fonds voisin. Terrain enclavé inconstructible sans servitude suffisante",
+    "largeur": "Règle générale : 3,50 m minimum pour un logement ; 5 m pour une voie desservant plus d'un logement. Le tableau p.153 attribue à chaque commune une option (1 : 3,50 m pour 1 logement, 6 m avec chaussée de 3,5 m au-delà ; 2 : 3,50 m / 5 m de 2 à 5 logements / 6 m au-delà de 5 ; 3 : 3,50 m par accès pour 2 logements, 5 m de 3 à 5, 6 m au-delà) : option retenue pour Saint-Vincent-de-Tyrosse non lisible. En mixité renforcée, 3,50 m quel que soit le nombre de logements",
+    "acces_jumeles": "3 au maximum ; au-delà, voie de desserte de 5 m minimum",
+    "carrefours": "accès éloignés des carrefours de 5 à 10 m",
+    "permission_voirie": "obligatoire pour toute création ou modification d'accès",
+    "hors_agglomeration": "nouveaux accès individuels directs proscrits sur les routes de 1re, 2e et 3e catégorie",
+    "voies_impasse": "nouvelles impasses proscrites sauf OAP ou impossibilité de mailler ; demi-tour obligatoire",
+    "pages": [
+      152,
+      153,
+      154
+    ]
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Emprise au sol maximale fixée par secteur au document graphique 3.2.5 (non disponible). Le règlement écrit cite pour Saint-Vincent-de-Tyrosse des secteurs à 30 %, 40 % et 60 % (p.142, 146, 150).",
+    "secteur_0pct": "constructions nouvelles et piscines interdites ; reconstruction et adaptation de l'existant dans l'emprise et le volume initiaux (règle placée sur la ligne Angresse du tableau p.81, portée pour les autres communes ambiguë)",
+    "tvb": "si le terrain est concerné par la trame verte et bleue (plan 3.2.8), ses dispositions priment sur l'emprise au sol",
+    "definition_lexique": "projection verticale du volume, débords et surplombs inclus : balcons, loggias, garages clos, auvents et abris de voiture, rampes d'accès, bassins de piscine, bassins de rétention maçonnés. Exclus : pergolas non couvertes, débords de toit non soutenus de 1,50 m au plus, terrasses non couvertes de 0,60 m au plus au-dessus du TN, rampes de sous-sol, isolation par l'extérieur de l'existant (repris de la fiche U de Capbreton, lexique p.14)",
+    "bonus": "dépassement de 10 % des règles de gabarit pour les constructions labellisées énergie positive ou biosourcées",
+    "pages": [
+      14,
+      81,
+      140
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Hauteur maximale fixée par secteur au document graphique 3.2.6 (non disponible), dont la légende donne aussi la hauteur à l'égout ou à l'acrotère",
+    "mesure": "au faîtage, depuis le terrain naturel avant travaux ; ouvrages techniques, cheminées et superstructures exclus. Terrain en pente : depuis le terrain naturel le plus bas au droit de l'emprise",
+    "adossement": "hauteur pouvant être dépassée ou réduite en cas d'adossement à un bâtiment existant (terrain contigu ou terrain d'assiette), sans dépasser la hauteur de l'existant",
+    "comble": "pied droit de plus de 1,80 m : le comble compte comme un niveau entier (lexique, repris de la fiche U de Capbreton)",
+    "exceptions": "ouvrages techniques (cheminées, capteurs solaires), équipements d'intérêt collectif et services publics",
+    "pages": [
+      16,
+      78,
+      79
+    ]
+  },
+  "recul_voie": {
+    "regle": "En agglomération : recul fixé par le document graphique 3.2.3 (non disponible). Hors agglomération : recul depuis l'axe selon la catégorie de route",
+    "min_m": null,
+    "hors_agglomeration_commune": "RD 810 (cat. 1, entre Saint-Geours-de-Maremne et Labenne) : 75 m de l'axe ; RD 33 entre Pey et Saint-Vincent-de-Tyrosse (cat. 1) : 50 m ; RD 33 entre Saint-Vincent-de-Tyrosse et Soorts-Hossegor (cat. 2) : 35 m ; RD 112 (cat. 2, entre Saint-Jean-de-Marsacq et RD 33 à Saint-Vincent-de-Tyrosse, et entre RD 810 et RD 652) : 35 m ; RD 54 entre Saint-André-de-Seignanx et RD 112 (cat. 3) : 25 m ; RD 337 entre RD 652 (Seignosse) et RD 33 (Saint-Vincent-de-Tyrosse) et entre RD 33 et RD 810 (cat. 4) : 15 m. A63 : 100 m. Hors agglomération seulement",
+    "autoroute": "A63 et bretelles (RD 824) : 100 m de part et d'autre de l'axe, hors agglomération",
+    "derogation_rd": "dérogation possible sur avis du conseil départemental (catégories 1, pour le seul recul de 50 m, à 4)",
+    "calcul": "en tout point de la construction, hors avant-toit de 1,50 m maximum (au nu du mur)",
+    "voies_pietons_cycles": "1,5 m minimum",
+    "espaces_verts": "en limite d'espaces verts, jardins et parcs publics : règles des limites séparatives",
+    "voie_ferree": "2 m des emprises ferroviaires",
+    "piscines": "piscines non couvertes non concernées par les règles générales de recul (l'exception ne vise que Soorts-Hossegor et Capbreton)",
+    "exceptions": "Non concernés : équipements d'intérêt collectif, extensions ou surélévations dans le prolongement sans réduire le retrait, installations techniques (ascenseurs, escaliers, EnR), patrimoine protégé, terrains atypiques (triangle, forte pente), opérations d'aménagement d'ensemble, isolation par l'extérieur, saillies sur domaine public autorisées par le gestionnaire, balcons et dispositifs EnR de 0,80 m au plus",
+    "nature_exception": "Retrait de façade ou recul plus important « pourra être imposé » pour un boisement ou la continuité végétale : faculté du service instructeur",
+    "pages": [
+      66,
+      67,
+      68,
+      69,
+      70
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Implantation fixée par le document graphique 3.2.4 (non disponible). Lexique : sur limite latérale avec retrait R = H/2 sur l'autre, minimum 3 m ou 5 m selon les cas ; ou retrait des deux limites R = H/2 avec un minimum fixé au plan",
+    "min_m": null,
+    "calcul": "au nu du mur, hors avant-toit de 1,50 m maximum",
+    "annexes": "seules les annexes de moins de 10 m² peuvent s'implanter dans la bande de 0 à 3 m de la limite séparative ; les autres annexes respectent les reculs du plan 3.2.4",
+    "extension_existant": "extension dans le prolongement d'un bâtiment qui déroge déjà, sans dépasser sa hauteur ni réduire le retrait",
+    "volumetrie_sur_limite": "longueur maximale X (NR, 6, 8, 10 ou 12 m), hauteur maximale Y à l'égout sur limite (NR, 2,5, 3, 3,5 ou 6 m) et Z dans une bande de 3 m et H/2 (NR, 3, 3,5, 4 ou 4,5 m), selon la commune : ligne Saint-Vincent-de-Tyrosse non lisible (tableau p.75) ; les renvois d'astérisque sont placés sous les colonnes Y = 3,5 m et Z = 4 m, ce qui laisse supposer ces valeurs (lecture probable, non confirmée). Ces dispositions ne s'appliquent pas dans les secteurs d'emprise au sol maximale de 60 %, où le plan 3.2.6 régit la hauteur. Dépassement possible en adossement à un bâtiment voisin existant, sans dépasser sa hauteur. En secteur d'activités, hauteur sur limite fixée par le plan 3.2.6",
+    "piscines": "piscines extérieures non couvertes hors règle générale, à une distance X des limites mesurée depuis margelles ou terrasses (pas de dérogation, 2,5 m, 1 m ou libre selon la commune) : valeur pour Saint-Vincent-de-Tyrosse non lisible (tableau p.76)",
+    "exceptions": "Autres dispositions « pourront être exceptionnellement autorisées ou imposées » : équipements collectifs, installations techniques, patrimoine, terrain atypique, arbres protégés (retrait de 5 m au moins au tronc), continuité végétale, isolation extérieure, risque feu de forêt, parcelles en biais",
+    "nature_exception": "Faculté laissée au service instructeur, pas un droit",
+    "pages": [
+      17,
+      18,
+      71,
+      72,
+      73,
+      75,
+      76
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "3 m minimum entre deux bâtiments non contigus, en tout point, avant-toit exclu, seulement dans le secteur de mixité des fonctions sommaire du plan 3.2.2. Autres implantations possibles pour les piscines non couvertes et les annexes de 10 m² d'emprise au plus",
+    "page": 77
+  },
+  "aspect_general": {
+    "texte": "Architecture traditionnelle ou contemporaine sans atteinte au caractère des lieux. Matériaux à enduire non laissés nus. Adaptation au terrain naturel, mouvements de terre limités. Annexes intégrées au volume principal autant que possible. Climatiseurs et pompes à chaleur implantés pour limiter l'impact visuel et sonore",
+    "degre_patrimoine": "Aspect régi par le degré du plan patrimoine 3.2.7 (non disponible). Les degrés 1 et 2 sont propres à Soorts-Hossegor, Vieux-Boucau et Seignosse : à Saint-Vincent-de-Tyrosse s'appliquent les règles des degrés 3 et/ou 4 (et pour les clôtures, les « dispositions générales » dites degré 5). Degré de la parcelle à vérifier",
+    "degre_3_existant": "volumes simples orthogonaux, faîtages parallèles ou perpendiculaires, respect de la composition d'origine, enduits talochés, écrasés ou grattés, bardages avec recherche d'intégration",
+    "degre_4_extensions": "extension dans le prolongement du volume existant ou par un volume perpendiculaire en R ou R+1",
+    "derogation_energie": "dérogation possible aux règles d'aspect pour les constructions à exemplarité énergétique",
+    "pages": [
+      83,
+      103,
+      107,
+      139
+    ]
+  },
+  "toiture": {
+    "degre_3_neuf": "tuiles canal ou d'aspect similaire en terre cuite, rouge à rouge-brun uni, mélangé ou vieilli (pastel, noir, gris interdits) ; pente de 35 % à 45 % ; au moins deux eaux, 3 pans pour le style local, 6 pans au plus ; faîtages parallèles ou perpendiculaires, faîtage principal parallèle ou perpendiculaire à la rue. Non applicable aux annexes de moins de 20 m² d'emprise",
+    "pente_pct": [
+      35,
+      45
+    ],
+    "toiture_terrasse_degre_3": "autorisée (neuf et existant) si elle n'excède pas 30 % de la surface de la toiture principale, ou couvre des annexes, ou est végétalisée ; intégration harmonieuse au volume",
+    "degre_3_existant": "extension avec les mêmes pentes et la même couverture, même couleur (vérandas non concernées) ; réfection avec le même type de tuile",
+    "degre_4_neuf": "tuiles à privilégier : rouge-brun, fort galbe, pente 35 à 45 % (non applicable aux annexes de moins de 20 m²) ; autre couverture en tons foncés (gris foncé à noir), bronze corrodé ou cuivre. Le degré 4 ne dit rien des toitures terrasses",
+    "solaire": "technologies EnR autorisées sous réserve d'intégration ; orientation sud d'un pan de toit préconisée",
+    "pages": [
+      83,
+      104,
+      106,
+      109,
+      139
+    ]
+  },
+  "facades": {
+    "degre_3": "maçonneries enduites ; arcades maçonnées interdites sauf architecture basco-landaise ; volets battants bois privilégiés ; bois ou pans de bois d'aspect traditionnel (aspect et pose des planches)",
+    "degre_4": "maçonneries enduites",
+    "couleurs": "deux couleurs de façade au plus (la seconde pour distinguer les volumes ou souligner les encadrements) ; enduits gamme des blancs à sable ; tons exogènes (vert, bleu, couleurs vives) interdits ; menuiseries, volets, avant-toits, bardages : bois naturel, blanc, rouge-brun, vert basque, gamme des gris",
+    "isolation_exterieure": "autorisée si sans gêne sur l'espace public ; interdite sur maçonneries anciennes et édifices de qualité",
+    "pages": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      139
+    ]
+  },
+  "ouvertures": {
+    "regle": "Degré 3 neuf : ouvertures plus hautes que larges (hors baies vitrées). Degré 4 neuf : ouvertures alignées, proportions harmonieuses. Existant : respect des proportions et rythmes des percements",
+    "pages": [
+      103,
+      106,
+      108
+    ]
+  },
+  "annexes": {
+    "definition": "construction secondaire de dimensions réduites, à 30 m au plus de la construction principale, accolée ou non, sans accès direct depuis celle-ci (lexique, repris de la fiche U de Capbreton)",
+    "implantation": "seules les annexes de moins de 10 m² peuvent s'implanter dans la bande de 0 à 3 m de la limite séparative ; les autres annexes respectent les reculs du plan 3.2.4",
+    "aspect": "traitées comme la construction principale ou en bardage ou clins bois teinte naturelle ou d'aspect bois ; couleurs en harmonie ; volumes hiérarchisés (habitation plus importante que le garage ou le pool-house)",
+    "toiture": "règles de couverture des degrés 3 et 4 non applicables aux annexes de moins de 20 m² ; toiture terrasse admise sur les annexes en degré 3",
+    "pages": [
+      11,
+      71,
+      105,
+      106,
+      110
+    ]
+  },
+  "piscines": {
+    "emprise": "le bassin compte dans l'emprise au sol",
+    "recul_voie": "piscines non couvertes non concernées par les règles générales de recul par rapport aux voies",
+    "limites_separatives": "distance aux limites fixée par commune dans un tableau non lisible (p.76)",
+    "pleine_terre": "bassins à fond étanche exclus des espaces de pleine terre",
+    "secteur_0pct": "interdites dans les secteurs d'emprise au sol de 0 %",
+    "feu_foret": "en limite de l'aléa fort : recul de 12 m réductible à 6 m pour les piscines",
+    "pages": [
+      14,
+      41,
+      69,
+      76,
+      81,
+      141
+    ]
+  },
+  "clotures": {
+    "generalites": "Non obligatoires. Clôtures sur rue coordonnées avec la construction principale (matériaux et couleurs). Portails et portillons pas plus hauts que la clôture. Interdits : toiles d'occultation, canisses ou brandes sur grillage ou claire-voie, imitations décoratives de piliers. Règles de hauteur non applicables aux équipements publics. Déclaration préalable (R.421-12)",
+    "limites_types_categorie_1": "grillage ; mur bahut de 0,60 m maximum surmonté d'une claire-voie (vides de 4 cm minimum entre lames), doublable d'une haie ; haie d'essences locales variées doublée ou non d'un grillage vert ou gris (haies monospécifiques de résineux interdites) ; lisses bois sur poteaux bois ou ganivelles ; mur plein enduit couleur de l'habitation ou blanc à sable. En catégorie 1, plaques pleines (PVC, composite, béton, bois) et occultations pleines (hors murs pleins) interdites sur voie et en limite. Catégorie 2 : pas de disposition spécifique, dispositions générales seulement",
+    "sur_voie_types": "mur bahut de 0,60 m maximum surmonté d'une claire-voie (vides de 4 cm minimum), doublable d'une haie ; haie d'essences locales doublée ou non d'un grillage vert ou gris ; lisses bois ou ganivelles ; mur plein sur 5 m au plus de longueur (de part et d'autre du portail ou d'un côté), enduit comme l'habitation ou blanc à sable",
+    "hauteur_max_m": 1.5,
+    "risques_tvb": "perméables à la petite faune dans les secteurs de trame verte (sauf piscines) ; transparence hydraulique en zone inondable ; à 6 m au moins du massif en zone de risque incendie, sans végétaux secs ; le long des cours d'eau, passage de 2 m en fond de parcelle et sur limites latérales",
+    "anti_bruit": "hors agglomération le long des RD de catégorie 1 à 3 : merlons paysagers ou haies vives, éventuellement doublées d'un mur anti-bruit de 1,80 m maximum",
+    "secteurs_activite": "grillage gris ou vert, fossés plantés ou haies ; partie opaque de 4 m au plus en façade sur voie",
+    "categorie": "catégorie 1 ou 2 attribuée par commune dans un tableau à cases non lisible (p.131) ; Saint-Vincent-de-Tyrosse figure dans les règles particulières de la liste des types de la catégorie 1, ce qui laisse supposer la catégorie 1",
+    "hauteur": "sur voie : 1,50 m maximum pour chacun des types autorisés (règle écrite propre à la commune, p.134). En limite séparative : hauteur dans le tableau non lisible p.132",
+    "limites_separatives_commune": "panneaux de bois, murs traditionnels en pierre ou enduits d'aspect équivalent, et matériaux contemporains (lames PVC, ciment aggloméré, gabion, ganivelle) peuvent être autorisés ; soubassements non obligatoires",
+    "sur_voie_commune": "seules autorisées sur emprises publiques : mur maçonné de 1,50 m maximum ; muret ou soubassement surmonté de panneaux de grillage rigides occultés par lames bois ou PVC, ou de grillage simple torsion ou soudé sans occultation, ou de lames ou panneaux bois, PVC, alu ou ciment aggloméré, le tout 1,50 m maximum ; gabion de 1,50 m maximum ; ganivelle de 1,50 m maximum ; haie d'essences locales seule ou en doublage",
+    "anti_bruit_commune": "hors agglomération le long des RD de catégorie 1 à 3 : aussi mur traditionnel enduit surmonté d'une grille, d'un grillage ou de lames (PVC, bois, ciment aggloméré), l'ensemble de 1,80 m au plus",
+    "pages": [
+      25,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "regle_generale": "10 % de pleine terre sur l'assiette si l'emprise au sol est non réglementée ; 50 % des espaces libres restants (assiette moins emprise maximale autorisée) si l'emprise est de 80 % ou moins",
+    "commune": "calcul sur l'assiette totale du projet : emprise de 30 % : 50 % de pleine terre ; emprise de 40 % : 40 % ; emprise de 60 % : 20 % ; autres emprises : règle générale",
+    "definition": "sol non artificialisé sur 80 cm minimum, pouvant recevoir des plantations. Exclus : constructions même enterrées, toitures végétalisées, voiries, terrasses, stationnements, evergreen et graviers, bassins à fond étanche (piscines), fosses d'assainissement",
+    "couvert_boise": "terrains en couvert boisé ou surface naturelle (plan 3.2.7) : 70 % de pleine terre ; dérogation possible pour les assiettes de 500 m² au plus qui ne peuvent plus s'adapter",
+    "plantations": "plantations existantes maintenues ou remplacées, essences locales (liste en annexe), sujets de 1,20 m minimum. Ratio d'arbres de haute tige par surface libre (NR, 1 par 500 m², 1 par 200 m², 2 par 100 m² ou 1 pour 60 m² de pleine terre) et par place de stationnement (sans objet, 1 par 2 places ou 1 par 6 places) fixé par commune dans des tableaux non lisibles (p.144, 145)",
+    "secteurs_activite": "15 % de pleine terre minimum ; 1 arbre pour 4 places",
+    "pages": [
+      29,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+    ],
+    "operations": {
+      "texte": "Opérations d'habitation sur plus de 5 000 m² de terrain en secteur d'emprise de 30 % : 15 % de la surface en espaces verts collectifs plantés. Secteurs d'emprise de 40 et 60 % : espaces libres non affectés à la circulation ou au stationnement aménagés en espaces verts plantés, sauf contrainte fonctionnelle. Plantations existantes conservées au maximum, chaque sujet supprimé remplacé ; dépôts masqués par un écran végétal d'essences locales",
+      "page": 146
+    }
+  },
+  "stationnement": {
+    "logement_regle_generale": "1 place par tranche de 60 m² de surface de plancher, 2 places minimum par logement, arrondi au supérieur ; opérations d'au moins 5 logements : en plus 1 place visiteur par tranche de 5 logements ou lots et local vélo d'1 place par logement",
+    "commune": "secteurs d'emprise au sol de 40 % et 60 % : 1 emplacement (garage ou aire aménagée) par logement ; 1 place visiteur par tranche de 5 logements (sauf logements sociaux) ; opérations de plus de 5 logements groupés ou collectifs : local vélo d'1 place par logement. Secteur de 60 % : aucune place supplémentaire en cas de réaménagement ou de démolition-reconstruction dans le même volume si les activités existantes en rez-de-chaussée sont maintenues. Autres secteurs : règle générale. Autres usages : commerces et bureaux 2 places pour 60 m² de surface de plancher, hôtels 1 place pour 20 m², commerces de détail et restaurants en mixité renforcée ou sur linéaire commercial non réglementés",
+    "existant": "extension ou réhabilitation sans changement de destination : pas de place supplémentaire, places existantes maintenues ; places perdues (garage transformé) à restituer",
+    "autres_usages": "bureaux, commerces et services : surface de stationnement au moins égale à 60 % de la surface de plancher ; restaurants : 1 place par 10 m² de salle ; hôtel : 1 place par chambre ; salles de spectacle : 1 place pour 5 spectateurs ; équipements publics non soumis",
+    "dimensions": "recommandées 2,5 m x 5 m ; vélos 0,75 m² (1 à 2 pièces) ou 1,50 m²",
+    "pages": [
+      149,
+      150,
+      151
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement au réseau collectif",
+    "eaux_usees": "raccordement au réseau s'il existe, sinon assainissement autonome conforme",
+    "eaux_pluviales": "gestion sur l'unité foncière, infiltration privilégiée ; respect du zonage pluvial si schéma directeur ; rejet limité à 3 l/s/ha si infiltration impossible ; étude de sol exigée dans les secteurs de remontée de nappe du plan 3.2.9",
+    "electricite_telecom": "réseaux idéalement souterrains",
+    "pages": [
+      155
+    ]
+  },
+  "risques": {
+    "inondation": "PPRI annexé valant servitude là où il existe ; hors PPRI, en secteur inondable (atlas des zones inondables) : tout nouveau logement interdit, sous-sols et remblais interdits, extensions et annexes soumises à R.111-2",
+    "remontee_nappe": "sous-sols interdits ; plancher surélevé de 0,30 m au-dessus du terrain naturel dans les zones sujettes aux débordements de nappe, sauf étude hydrogéologique",
+    "feu_foret": "en limite de l'aléa fort : 12 m des limites séparatives jouxtant l'aléa (réductible à 6 m pour petites parcelles et piscines) ; débroussaillement 50 m ; haies et clôtures à 6 m du massif au moins",
+    "cours_eau": "bande inconstructible de 12 m depuis l'axe des cours d'eau classés, 4 m pour fossés et crastes non classés, 12 m autour des lacs et plans d'eau",
+    "pages": [
+      36,
+      38,
+      41,
+      42
+    ]
+  },
+  "vigilance": [
+    "PLUi à zone U unique : sans les plans 3.2.2 (vocation, mixité, linéaires), 3.2.3 (recul voie), 3.2.4 (limites), 3.2.5 (emprise), 3.2.6 (hauteur), 3.2.7 (patrimoine) et 3.2.8 (trame verte et bleue), non disponibles, aucune règle chiffrée de gabarit n'est connue pour une parcelle. Lire les prescriptions graphiques du Géoportail parcelle par parcelle",
+    "Maison et extension d'habitation : possibles dans les secteurs résidentiels et mixtes (logement autorisé), sous réserve des règles graphiques ; interdites en secteur commercial exclusif, d'activités économiques et d'emprise 0 %",
+    "Tableaux à cases illisibles dans le texte extrait : volumétrie sur limite (p.75), distance des piscines aux limites (p.76), catégorie et hauteur des clôtures (p.131-133), arbres à planter (p.144-145), largeur des accès (p.153). À lire sur le PDF original",
+    "Commune non soumise à la loi Littoral (liste p.43) et hors SPR (propre à Soorts-Hossegor)",
+    "Secteurs d'OAP en zone U et zones 1AU : régis par les OAP (pièce 4), non lues. Zone 2AU fermée (p.157). Aucune règle de zone AU propre à la commune dans le règlement écrit",
+    "Trame verte et bleue (plan 3.2.8) : réservoirs de biodiversité et corridors en pas japonais quasi inconstructibles, extensions limitées à 30 % de l'emprise existante et 50 m², annexes 40 m² ; ses règles priment sur l'emprise au sol (p.32-36, 81)",
+    "Couvert boisé ou surface naturelle du plan 3.2.7 : 70 % de pleine terre sur l'assiette du projet, dérogation possible pour les assiettes de 500 m² au plus qui ne peuvent plus s'adapter (p.29)",
+    "Secteur d'emprise 0 % : règles rédigées sur la ligne Angresse du tableau p.81, application aux autres communes ambiguë",
+    "Mixité sociale dès 3 logements réalisés (1 logement social), 2 dès 8 logements, 25 % dès 15 logements (p.64)",
+    "Annexes : seules celles de moins de 10 m² peuvent être à moins de 3 m d'une limite séparative ; un garage ou un abri plus grand suit le recul du plan 3.2.4 (p.71)",
+    "Volumétrie sur limite (p.75) : valeurs Y = 3,5 m à l'égout et Z = 4 m supposées d'après la position des astérisques, à confirmer sur le PDF ; non applicable en secteur d'emprise 60 %",
+    "Clôtures sur voie : 1,50 m maximum et liste fermée de types (p.134) ; hauteur en limite séparative non lisible (p.132)",
+    "Stationnement : règle propre aux secteurs d'emprise de 40 % et 60 % (1 emplacement par logement), règle générale ailleurs (p.150)",
+    "Patrimoine bâti L.151-19 : liste des parcelles en annexe p.280 ; déclaration préalable pour toute modification d'un élément repéré (p.30)"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "fixé par le plan 3.2.3 en agglomération ; hors agglomération depuis l'axe : 75 m RD 810, 50 m RD 33 (vers Pey), 35 m RD 33 et RD 112, 25 m RD 54, 15 m RD 337, 100 m A63 ; piscines non couvertes non concernées",
+    "limites_retrait_min_m": null,
+    "limites": "fixé par le plan 3.2.4 (souvent en limite ou R=H/2 avec minimum de 3 m ou 5 m) ; seules les annexes de moins de 10 m² dans la bande de 0 à 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35 % à 45 %, tuiles terre cuite rouge à rouge-brun, deux eaux minimum en degré 3 ; degré 4 : tuiles à privilégier (35 à 45 %), sinon tons foncés ; annexes de moins de 20 m² non concernées ; toiture terrasse en degré 3 si 30 % au plus de la toiture principale, annexe ou végétalisée",
+    "stationnement_logement": "secteurs d'emprise 40 % et 60 % : 1 emplacement par logement et 1 visiteur par 5 logements (hors sociaux) ; ailleurs 1 place par 60 m² de surface de plancher, 2 minimum par logement",
+    "valeurs_au_plan": [
+      "habitation_neuve",
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "recul_voie_min_m",
+      "limites_retrait_min_m",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        134
+      ]
+    },
+    "secteurs": {},
+    "pleine_terre": "emprise 30 % : 50 % ; 40 % : 40 % ; 60 % : 20 % de l'assiette ; autres secteurs règle générale (10 % ou 50 % des espaces libres restants) ; 70 % en couvert boisé"
+  }
+}
