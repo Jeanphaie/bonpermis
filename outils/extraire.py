@@ -47,7 +47,11 @@ def get(url, binaire=False, essais=3, delai=120):
 
 def doc_en_vigueur(part):
     docs = get(f'{GPU}/document?partition={part}')
-    docs = [d for d in docs if d.get('effectiveStatus') == 'EN_VIGUEUR'] or [d for d in docs if d.get('status') == 'document.production']
+    tous = docs or []
+    docs = [d for d in tous if d.get('effectiveStatus') == 'EN_VIGUEUR'] or [d for d in tous if d.get('status') == 'document.production']
+    if not docs and tous:
+        log(f'{part} : statuts trouvés {sorted(set((str(d.get("effectiveStatus")), str(d.get("status"))) for d in tous))}, on prend le plus récent publié')
+        docs = sorted([d for d in tous if d.get('status') != 'document.deleted'], key=lambda d: str(d.get('updateDate') or d.get('uploadDate') or d.get('publicationDate') or ''), reverse=True)
     return docs[0] if docs else None
 
 
