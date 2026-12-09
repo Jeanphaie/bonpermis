@@ -1,0 +1,430 @@
+{
+  "_doc": "Fiche analysée par Claude à partir du texte extrait du règlement écrit (335 pages, seule la page 7, page de titre, est en OCR et elle ne contient aucune règle). Pages = pages du PDF du règlement. Lus : préambule et prescriptions graphiques p.8 à 18, chapitre de la zone en entier, lexique p.302 à 306. Hauteurs mesurées à la sablière (ou à l'acrotère pour les toitures-terrasses) depuis le terrain naturel avant ou après travaux, point le plus défavorable (lexique p.303). Plans de zonage non consultés. La zone 1AU n'a pas de règles propres : chaque sous-secteur applique le règlement de la zone urbaine correspondante (p.224). Les valeurs des secteurs sont reprises des fiches UA2, UA3, UB1, UB2, UB3 et UC1.",
+  "document": {
+    "nom": "PLUi-H de Rumilly Terre de Savoie, règlement écrit (modification n°2)",
+    "partition": "DU_247400740",
+    "gpu_doc_id": "a63a5c3630b434090ec8f48777f81c57",
+    "idurba": "247400740_PLUi_20240930",
+    "fichier": "247400740_reglement_20240930.pdf",
+    "approbation": "2024-09-30",
+    "communes": [
+      "Bloye",
+      "Boussy",
+      "Crempigny-Bonneguête",
+      "Étercy",
+      "Hauteville-sur-Fier",
+      "Lornay",
+      "Marcellaz-Albanais",
+      "Marigny-Saint-Marcel",
+      "Massingy",
+      "Moye",
+      "Rumilly",
+      "Saint-Eusèbe",
+      "Sales",
+      "Thusy",
+      "Vallières-sur-Fier",
+      "Vaulx",
+      "Versonnex"
+    ]
+  },
+  "zone": "1AU",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à vocation principale résidentielle, immédiatement constructibles dans le respect des OAP et de l'échéancier prévisionnel. Sous-secteurs 1AUA2, 1AUA3, 1AUB1, 1AUB2, 1AUB3, 1AUC1 (et 1AUB1b au Géoportail).",
+    "pages": [
+      223,
+      224
+    ]
+  },
+  "renvoi": {
+    "texte": "Le règlement de chaque sous-secteur est identique à celui de la zone urbaine correspondante (AUa1 = UA1, AUa2 = UA2, AUa3 = UA3, AUb1 = UB1, AUb2 = UB2, AUb3 = UB3, AUc1 = UC1). Les travaux ne doivent pas s'opposer aux OAP sectorielles, qui peuvent fixer des conditions d'ouverture à l'urbanisation.",
+    "page": 224
+  },
+  "hauteur": {
+    "secteurs": "1AUA3 : possibilité de mesurer la hauteur depuis la cote moyenne du domaine public aménagé si le projet aménage un espace public et si la pente moyenne du terrain dépasse 5 %",
+    "page": 224
+  },
+  "vigilance": [
+    "Prescriptions graphiques communes à toutes les zones (p.13 à 18) : recul de 10 m minimum le long des ruisseaux et torrents repérés, zones humides inconstructibles, bâti remarquable et séquences bâties (toitures-terrasses interdites, démolition soumise à permis), jardins à préserver (abri de jardin de 12 m² au plus), servitudes de mixité sociale par OAP, reculs graphiques portés au plan. Vérifier le plan de zonage de la commune.",
+    "Un plan de prévention des risques naturels s'applique sur trois communes (servitude, p.9) : consulter les servitudes d'utilité publique.",
+    "Déblais et remblais encadrés, niveau du terrain inchangé dans une bande de 1 m le long des limites (hors accès) ; murs de soutènement de 1,50 m au plus.",
+    "Piscines considérées comme des annexes (lexique p.302).",
+    "Consulter l'OAP du secteur : densité, programme, phasage, part de logements sociaux (tableau p.16) et conditions d'ouverture.",
+    "1AUB1b : sous-secteur présent au Géoportail mais non cité par le texte, rattaché par analogie à UB1b (à confirmer).",
+    "Maison neuve possible sous conditions (compatibilité avec l'OAP, opération d'ensemble ou réalisation des équipements prévus)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon le sous-secteur (règles de la zone U correspondante)",
+    "limites_retrait_min_m": null,
+    "limites": "selon le sous-secteur",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUA2": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement actuel ou futur ; autre implantation admise en mitoyenneté d'un bâtiment existant, sur ligne d'implantation graphique ou pour la sécurité",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite pour maisons jumelées ou habitat groupé ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "entre_constructions_min_m": 6,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "55 % (29°) à 120 % (50°), toiture à un pan interdite (sauf extension ou annexe accolée) ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "1 place par 40 m² de surface de plancher, 2 places par logement minimum ; logement social 1 place",
+        "pages": {
+          "hauteur_max_m": [
+            45
+          ],
+          "recul_voie_min_m": [
+            43
+          ],
+          "limites_retrait_min_m": [
+            44
+          ],
+          "entre_constructions_min_m": [
+            45
+          ],
+          "piscine_limite_min_m": [
+            45
+          ],
+          "cloture_voie_max_m": [
+            49
+          ],
+          "cloture_limite_max_m": [
+            49
+          ],
+          "mur_plein_max_m": [
+            49
+          ]
+        },
+        "hauteur_texte": "12 m à la sablière principale, 13 m à l'acrotère en toiture-terrasse ; tolérance 0,5 m pour un nombre entier d'étages",
+        "precisions": "règlement identique à la zone UA2 (p.224), dans le respect des OAP et de l'échéancier d'ouverture"
+      },
+      "1AUA3": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement actuel ou futur ; autre implantation admise en mitoyenneté d'un bâtiment existant, sur ligne d'implantation graphique ou pour la sécurité",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite admis pour construction simultanée des deux côtés ou contre un bâtiment existant en limite ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "entre_constructions_min_m": 6,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "55 % (29°) à 120 % (50°), toiture à un pan interdite (sauf extension ou annexe accolée) ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "1 place par 40 m² de surface de plancher, 2 places par logement minimum ; logement social 1 place",
+        "pages": {
+          "hauteur_max_m": [
+            64
+          ],
+          "recul_voie_min_m": [
+            62
+          ],
+          "limites_retrait_min_m": [
+            63
+          ],
+          "entre_constructions_min_m": [
+            64
+          ],
+          "piscine_limite_min_m": [
+            64
+          ],
+          "cloture_voie_max_m": [
+            69
+          ],
+          "cloture_limite_max_m": [
+            69
+          ],
+          "mur_plein_max_m": [
+            69
+          ]
+        },
+        "hauteur_texte": "9 m à la sablière principale, 10 m à l'acrotère en toiture-terrasse ; tolérance 0,5 m pour un nombre entier d'étages ; adaptation possible : hauteur mesurée depuis le domaine public aménagé si le terrain a une pente moyenne de plus de 5 % (p.224)",
+        "pleine_terre": "opérations de plus de 200 m² de surface de plancher : 40 % du terrain non imperméabilisé dont 20 % de pleine terre",
+        "precisions": "règlement identique à la zone UA3 (p.224), dans le respect des OAP et de l'échéancier d'ouverture"
+      },
+      "1AUB1": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement actuel ou futur, sauf recul graphique au plan",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite pour maisons jumelées ou habitat groupé ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "entre_constructions_min_m": 6,
+        "pleine_terre_min_pct": 20,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "55 % (29°) à 120 % (50°) ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "logement neuf : 1 place par 50 m² de surface de plancher, 2 places par logement minimum ; réhabilitation : 1,5 place ; logement social 1 place",
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ],
+          "recul_voie_min_m": [
+            82
+          ],
+          "limites_retrait_min_m": [
+            82
+          ],
+          "entre_constructions_min_m": [
+            84
+          ],
+          "pleine_terre_min_pct": [
+            88
+          ],
+          "piscine_limite_min_m": [
+            83
+          ],
+          "cloture_voie_max_m": [
+            89
+          ],
+          "cloture_limite_max_m": [
+            89
+          ],
+          "mur_plein_max_m": [
+            89
+          ]
+        },
+        "hauteur_texte": "18 m à la sablière principale, 19 m à l'acrotère en toiture-terrasse ; tolérance 0,5 m",
+        "precisions": "règlement identique à la zone UB1 (p.224), dans le respect des OAP et de l'échéancier d'ouverture"
+      },
+      "1AUB1b": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 12.5,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement actuel ou futur, sauf recul graphique au plan",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite pour maisons jumelées ou habitat groupé ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "entre_constructions_min_m": 6,
+        "pleine_terre_min_pct": 20,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "55 % (29°) à 120 % (50°) ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "logement neuf : 1 place par 50 m² de surface de plancher, 2 places par logement minimum ; réhabilitation : 1,5 place ; logement social 1 place",
+        "pages": {
+          "hauteur_max_m": [
+            85
+          ],
+          "recul_voie_min_m": [
+            82
+          ],
+          "limites_retrait_min_m": [
+            82
+          ],
+          "entre_constructions_min_m": [
+            84
+          ],
+          "pleine_terre_min_pct": [
+            88
+          ],
+          "piscine_limite_min_m": [
+            83
+          ],
+          "cloture_voie_max_m": [
+            89
+          ],
+          "cloture_limite_max_m": [
+            89
+          ],
+          "mur_plein_max_m": [
+            89
+          ]
+        },
+        "hauteur_texte": "12,50 m à la sablière de la façade principale, 13,50 m à l'acrotère",
+        "precisions": "libellé non cité par le texte (p.224) ; libellé long « secteur de densité intermédiaire » : règles de UB1 et du sous-secteur UB1b retenues par analogie, à confirmer"
+      },
+      "1AUB2": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement actuel ou futur, sauf recul graphique au plan",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite admis pour construction simultanée ou contre un bâtiment existant en limite ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "entre_constructions_min_m": 6,
+        "pleine_terre_min_pct": 20,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "55 % (29°) à 120 % (50°), un pan interdit sauf extension ou annexe accolée, débords de toit de 0,80 m minimum ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "1 place par 40 m² de surface de plancher, 2 places par logement minimum ; logement social 1 place",
+        "pages": {
+          "hauteur_max_m": [
+            103
+          ],
+          "recul_voie_min_m": [
+            101
+          ],
+          "limites_retrait_min_m": [
+            101
+          ],
+          "entre_constructions_min_m": [
+            103
+          ],
+          "pleine_terre_min_pct": [
+            107
+          ],
+          "piscine_limite_min_m": [
+            102
+          ],
+          "cloture_voie_max_m": [
+            108
+          ],
+          "cloture_limite_max_m": [
+            108
+          ],
+          "mur_plein_max_m": [
+            108
+          ]
+        },
+        "hauteur_texte": "9 m à la sablière principale, 10 m à l'acrotère en toiture-terrasse ; tolérance 0,5 m",
+        "precisions": "règlement identique à la zone UB2 (p.224), dans le respect des OAP et de l'échéancier d'ouverture"
+      },
+      "1AUB3": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement actuel ou futur, sauf recul graphique au plan",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite pour maisons jumelées ou habitat groupé ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "entre_constructions_min_m": 6,
+        "pleine_terre_min_pct": 20,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "40 % (22°) à 120 % (50°), débords de toit de 0,80 m minimum ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "1 place par 50 m² de surface de plancher, 2 places par logement minimum ; logement social 1 place",
+        "pages": {
+          "hauteur_max_m": [
+            122
+          ],
+          "recul_voie_min_m": [
+            120
+          ],
+          "limites_retrait_min_m": [
+            121
+          ],
+          "entre_constructions_min_m": [
+            122
+          ],
+          "pleine_terre_min_pct": [
+            126
+          ],
+          "piscine_limite_min_m": [
+            122
+          ],
+          "cloture_voie_max_m": [
+            127
+          ],
+          "cloture_limite_max_m": [
+            127
+          ],
+          "mur_plein_max_m": [
+            127
+          ]
+        },
+        "hauteur_texte": "9.5 m à la sablière principale, 10.5 m à l'acrotère en toiture-terrasse ; tolérance 0,5 m",
+        "precisions": "règlement identique à la zone UB3 (p.224), dans le respect des OAP et de l'échéancier d'ouverture"
+      },
+      "1AUC1": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement, sauf recul graphique",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; en limite admis pour construction simultanée ou contre un bâtiment existant en limite ; hors Rumilly, recul observé aussi vis-à-vis des limites de lots en lotissement ; annexes non accolées entre 0 et 1 m de la limite si façades sur limite de 10 m cumulés au plus et 3,50 m de haut au plus en limite, sinon H/2 min 2 m",
+        "pleine_terre_min_pct": 40,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 4,
+        "toit_plat": "conditions",
+        "pente_toit": "40 % (22°) à 120 % (50°), un pan interdit sauf extension ou annexe accolée, débords 0,80 m minimum ; Toitures-terrasses autorisées seulement si accessibles et rattachées aux logements, ou de moins de 40 % de l'emprise de la construction (élément d'articulation), ou végétalisées, ou d'équipements publics",
+        "stationnement_logement": "1 place par 40 m² de surface de plancher, 2 places par logement minimum ; logement social 1 place",
+        "pages": {
+          "emprise_max_pct": [
+            147
+          ],
+          "hauteur_max_m": [
+            144
+          ],
+          "recul_voie_min_m": [
+            141
+          ],
+          "limites_retrait_min_m": [
+            142
+          ],
+          "pleine_terre_min_pct": [
+            147
+          ],
+          "piscine_limite_min_m": [
+            143
+          ],
+          "cloture_voie_max_m": [
+            149
+          ],
+          "cloture_limite_max_m": [
+            149
+          ],
+          "mur_plein_max_m": [
+            149
+          ]
+        },
+        "hauteur_texte": "7 m à la sablière principale, 8 m à l'acrotère ; tolérance 0,5 m",
+        "precisions": "règlement identique à la zone UC1 (p.224), dans le respect des OAP et de l'échéancier d'ouverture"
+      }
+    }
+  }
+}

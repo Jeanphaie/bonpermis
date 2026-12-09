@@ -1,0 +1,178 @@
+{
+  "_doc": "Fiche analysée par Claude à partir du texte extrait du règlement écrit (335 pages, seule la page 7, page de titre, est en OCR et elle ne contient aucune règle). Pages = pages du PDF du règlement. Lus : préambule et prescriptions graphiques p.8 à 18, chapitre de la zone en entier, lexique p.302 à 306. Hauteurs mesurées à la sablière (ou à l'acrotère pour les toitures-terrasses) depuis le terrain naturel avant ou après travaux, point le plus défavorable (lexique p.303). Plans de zonage non consultés. Pas de règles propres : chaque sous-secteur applique le règlement de la zone UX correspondante (p.226).",
+  "document": {
+    "nom": "PLUi-H de Rumilly Terre de Savoie, règlement écrit (modification n°2)",
+    "partition": "DU_247400740",
+    "gpu_doc_id": "a63a5c3630b434090ec8f48777f81c57",
+    "idurba": "247400740_PLUi_20240930",
+    "fichier": "247400740_reglement_20240930.pdf",
+    "approbation": "2024-09-30",
+    "communes": [
+      "Bloye",
+      "Boussy",
+      "Crempigny-Bonneguête",
+      "Étercy",
+      "Hauteville-sur-Fier",
+      "Lornay",
+      "Marcellaz-Albanais",
+      "Marigny-Saint-Marcel",
+      "Massingy",
+      "Moye",
+      "Rumilly",
+      "Saint-Eusèbe",
+      "Sales",
+      "Thusy",
+      "Vallières-sur-Fier",
+      "Vaulx",
+      "Versonnex"
+    ]
+  },
+  "zone": "1AUx",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser réservées aux activités économiques : 1AUx1 industrie, 1AUx2 activités mixtes, 1AUx3 éco-parc tertiaire, 1AUx4 zone commerciale du Crêt et entrée Sud de Rumilly.",
+    "pages": [
+      225,
+      226
+    ]
+  },
+  "renvoi": {
+    "texte": "Le règlement de chaque sous-secteur AUx est identique à celui de la zone UX correspondante ; travaux compatibles avec les OAP.",
+    "page": 226
+  },
+  "vigilance": [
+    "Prescriptions graphiques communes à toutes les zones (p.13 à 18) : recul de 10 m minimum le long des ruisseaux et torrents repérés, zones humides inconstructibles, bâti remarquable et séquences bâties (toitures-terrasses interdites, démolition soumise à permis), jardins à préserver (abri de jardin de 12 m² au plus), servitudes de mixité sociale par OAP, reculs graphiques portés au plan. Vérifier le plan de zonage de la commune.",
+    "Un plan de prévention des risques naturels s'applique sur trois communes (servitude, p.9) : consulter les servitudes d'utilité publique.",
+    "Déblais et remblais encadrés, niveau du terrain inchangé dans une bande de 1 m le long des limites (hors accès) ; murs de soutènement de 1,50 m au plus.",
+    "Piscines considérées comme des annexes (lexique p.302).",
+    "Maison neuve impossible."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUx1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 20,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement, sauf recul graphique",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; annexes entre 0 et 1 m si façades sur limite de 10 m cumulés et 3,50 m de haut, sinon H/2 min 4 m",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pente_toit": "non réglementée hors UX4",
+        "pages": {
+          "hauteur_max_m": [
+            198
+          ],
+          "recul_voie_min_m": [
+            196
+          ],
+          "limites_retrait_min_m": [
+            197
+          ],
+          "cloture_voie_max_m": [
+            201
+          ],
+          "cloture_limite_max_m": [
+            201
+          ]
+        },
+        "hauteur_texte": "20 m à la sablière principale (UX1, UX2)",
+        "precisions": "règlement identique à la zone UX1 (p.226)"
+      },
+      "1AUx2": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 20,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement, sauf recul graphique",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; annexes entre 0 et 1 m si façades sur limite de 10 m cumulés et 3,50 m de haut, sinon H/2 min 4 m",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pente_toit": "non réglementée hors UX4",
+        "pages": {
+          "hauteur_max_m": [
+            198
+          ],
+          "recul_voie_min_m": [
+            196
+          ],
+          "limites_retrait_min_m": [
+            197
+          ],
+          "cloture_voie_max_m": [
+            201
+          ],
+          "cloture_limite_max_m": [
+            201
+          ]
+        },
+        "hauteur_texte": "20 m à la sablière principale (UX1, UX2)",
+        "precisions": "règlement identique à la zone UX2 (p.226)"
+      },
+      "1AUx4": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 13,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum de l'alignement, sauf recul graphique",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L = H/2 (moitié de la différence d'altitude) avec 4 m minimum ; annexes entre 0 et 1 m si façades sur limite de 10 m cumulés et 3,50 m de haut, sinon H/2 min 4 m",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pente_toit": "45 % (24°) à 100 % (45°), un pan interdit sauf extension ou annexe accolée ou masqué derrière l'acrotère",
+        "pages": {
+          "hauteur_max_m": [
+            198
+          ],
+          "recul_voie_min_m": [
+            196
+          ],
+          "limites_retrait_min_m": [
+            197
+          ],
+          "cloture_voie_max_m": [
+            201
+          ],
+          "cloture_limite_max_m": [
+            201
+          ]
+        },
+        "hauteur_texte": "13 m à la sablière principale ou à l'acrotère",
+        "toit_plat": "autorise",
+        "precisions": "règlement identique à la zone UX4 (p.226) ; entrée Sud de Rumilly : extensions et annexes des habitations existantes à la date de la modification n°2, +30 % d'emprise et 80 m² de surface de plancher au plus, deux annexes hors piscine ; 20 % du terrain non imperméabilisé"
+      }
+    }
+  }
+}
