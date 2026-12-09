@@ -1,0 +1,340 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (révision du PLU, PDF de 219 pages ; pages 3 et 21 en OCR = pages de garde illisibles, sans règle). Pages = pages du PDF. Lu : dispositions générales p.11 à 21, lexique (hauteur, annexe, piscine, pleine terre), chapitres 1 et 2 de la zone et les normes de stationnement du logement. Les tableaux de destinations (chapitre 1) sont extraits sans colonnes : la colonne « autorisé » est déduite de la lecture. Plans de zonage non vus. La page de garde porte « Document de travail - septembre 2023 ». Zone UP p.164 à 185 (secteurs UPa à UPg). OAP sectorielles (hors UPg) non analysées.",
+  "document": {
+    "nom": "PLU de Franconville, règlement écrit",
+    "partition": "DU_95252",
+    "gpu_doc_id": "da839e9867d154d3a89f60803c052f8a",
+    "fichier": "95252_reglement_20241003.pdf",
+    "approbation": "2024-10-03",
+    "communes": [
+      "Franconville"
+    ],
+    "idurba": "95252_PLU_20241003"
+  },
+  "zone": "UP",
+  "commune": "Franconville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs de projet de renouvellement urbain, chacun couvert par une OAP sectorielle sauf UPg ; UPg en périmètre d'attente (PAPAG) pour 5 ans depuis le 03/10/2024",
+    "page": 164
+  },
+  "conditions": {
+    "texte": "UPg : seules les extensions de 20 m² de surface de plancher pendant le PAPAG ; bureaux de 100 m² max en UPg",
+    "pages": [
+      164,
+      165
+    ]
+  },
+  "recul_voie": {
+    "regle": "UPa, UPb, UPc : 5 m minimum ; UPd, UPg : alignement ou retrait ; UPe, UPf : alignement ou retrait dans la continuité de l'existant ; prescriptions graphiques d'implantation du plan prioritaires",
+    "page": 168
+  },
+  "limites_separatives": {
+    "regle": "UPa : retrait L≥H min 10 m ; UPb, UPc : en limite ou L≥H min 10 m ; UPd : retrait d'une ou deux limites ; UPe : 10 m (20 m du fond opposé à la rue Henri Barbusse) ; UPf : en limite latérale ou retrait, fond 10 m min ; UPg : comme UCV, L≥H min 4 m, H/2 min 4 m sans vues",
+    "pages": [
+      169,
+      170
+    ]
+  },
+  "entre_constructions": {
+    "regle": "UPa, UPb, UPe, UPf 10 m ; UPc, UPg 8 m ; UPd non réglementé",
+    "page": 171
+  },
+  "emprise": {
+    "texte": "UPa, UPf, UPd 50 % ; UPb, UPe 40 % ; UPc, UPg 60 %",
+    "page": 171
+  },
+  "hauteur": {
+    "texte": "UPa, UPb, UPf : R+3+A, 12 m à l'égout et 15 m au faîtage ou à l'acrotère ; UPc : R+3, 9 m et 12 m ; UPe : R+4+A, 15 m et 18 m ; UPg : 21 m au point le plus haut ; UPd : R+5+2A, 21 m à l'égout et 27 m au faîtage, ou R+6 à 21 m ; gabarit de 8 m face aux zones UI et UIg",
+    "pages": [
+      172,
+      173
+    ]
+  },
+  "toiture": {
+    "texte": "Pente de 15° minimum ; toitures-terrasses admises seulement si élément ponctuel, végétalisées sur 80 % au moins, ou supports de panneaux solaires ; tuiles petit moule 22 au m² minimum",
+    "page": 174
+  },
+  "clotures": {
+    "texte": "Sur rue : 2 m maximum poteaux compris, muret limité au tiers de la hauteur totale, le reste en barreaudage, lames, grille ou grillage (vert, bordeaux, noir, gris ou blanc), doublage tôle ou haie possible ; canisses et brise-vues textiles interdits ; portails de 3,50 m de large max, coulissant côté intérieur. Autres clôtures : 2 m max, murs pleins enduits des deux côtés, claustras d'aspect bois admis.",
+    "page": 177
+  },
+  "stationnement": {
+    "texte": "moins de 500 m d'une gare : 1 place par logement ; au-delà : 1 place (logement de moins de 45 m²) ou 1,3 place (plus de 45 m²)",
+    "page": 180
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre : UPa, UPf 30 % ; UPb, UPe, UPd 40 % ; UPc, UPg 10 %",
+    "page": 173
+  },
+  "vigilance": [
+    "Piscines (lexique p.38) : bassin non couvert à 2,50 m minimum des limites séparatives et 5 m de l'alignement ; installations techniques à 4 m des limites ; piscine couverte de 1,80 m ou plus = construction principale.",
+    "Annexe (lexique p.25) : 8 m² d'emprise max, 2,20 m à la gouttière et 3,50 m au faîtage, non contiguë, 2 annexes max par unité foncière ; tout élément accolé est une extension.",
+    "Hauteur (lexique) : du terrain existant au faîtage ou à l'acrotère.",
+    "Axes de ruissellement au plan : recul de 5 m (p.17) ; argiles (étude G1/G2 obligatoire), gypse, zones humides, arbres remarquables (rayon de 5 m inconstructible), espaces paysagers au plan (p.13 à 18).",
+    "Marges de recul des autoroutes au plan : habitation nouvelle interdite dans la première marge, limitée à 12 m dans la seconde.",
+    "Muret de clôture sur rue limité au tiers de la hauteur (0,66 m pour une clôture de 2 m) : non reporté en chiffre dans regles.mur_plein_max_m.",
+    "OAP sectorielle à respecter dans chaque secteur sauf UPg (p.164), non analysée ici.",
+    "UPg : périmètre d'attente de projet jusqu'en octobre 2029, seules les extensions de 20 m² (p.164).",
+    "Prescriptions graphiques d'implantation du plan de zonage prioritaires sur le texte (p.168, 170)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "conditions",
+    "pente_toit": "15° minimum ; terrasse si ponctuelle, végétalisée à 80 % ou solaire",
+    "stationnement_logement": "moins de 500 m d'une gare : 1 place par logement ; au-delà : 1 place (logement de moins de 45 m²) ou 1,3 place (plus de 45 m²)",
+    "valeurs_au_plan": [
+      "recul_voie",
+      "limites"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        177
+      ],
+      "cloture_limite_max_m": [
+        177
+      ],
+      "piscine_limite_min_m": [
+        38
+      ],
+      "annexe_hauteur_max_m": [
+        25
+      ]
+    },
+    "secteurs": {
+      "UPa": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": 12,
+        "hauteur_niveaux": "R+3+A",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 10,
+        "limites": "retrait L≥H min 10 m",
+        "entre_constructions_min_m": 10,
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "hauteur_egout_max_m": [
+            172
+          ],
+          "recul_voie_min_m": [
+            168
+          ],
+          "limites_retrait_min_m": [
+            169
+          ],
+          "entre_constructions_min_m": [
+            171
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      },
+      "UPb": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": 12,
+        "hauteur_niveaux": "R+3+A",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 10,
+        "limites": "en limite ou L≥H min 10 m",
+        "entre_constructions_min_m": 10,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "hauteur_egout_max_m": [
+            172
+          ],
+          "recul_voie_min_m": [
+            168
+          ],
+          "limites_retrait_min_m": [
+            169
+          ],
+          "entre_constructions_min_m": [
+            171
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      },
+      "UPc": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "hauteur_egout_max_m": 9,
+        "hauteur_niveaux": "R+3",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 10,
+        "limites": "en limite ou L≥H min 10 m",
+        "entre_constructions_min_m": 8,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "hauteur_egout_max_m": [
+            172
+          ],
+          "recul_voie_min_m": [
+            168
+          ],
+          "limites_retrait_min_m": [
+            169
+          ],
+          "entre_constructions_min_m": [
+            171
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      },
+      "UPd": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 27,
+        "hauteur_egout_max_m": 21,
+        "hauteur_niveaux": "R+5+2A",
+        "recul_voie": "alignement ou retrait",
+        "limites": "retrait d'une ou deux limites, distance non fixée",
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "hauteur_egout_max_m": [
+            172
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      },
+      "UPe": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 18,
+        "hauteur_egout_max_m": 15,
+        "hauteur_niveaux": "R+4+A",
+        "recul_voie": "alignement ou retrait dans la continuité de l'existant",
+        "limites_retrait_min_m": 10,
+        "limites": "retrait de 10 m min, 20 m du fond opposé à la rue Henri Barbusse",
+        "entre_constructions_min_m": 10,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "hauteur_egout_max_m": [
+            172
+          ],
+          "limites_retrait_min_m": [
+            169
+          ],
+          "entre_constructions_min_m": [
+            171
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      },
+      "UPf": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": 12,
+        "hauteur_niveaux": "R+3+A",
+        "recul_voie": "alignement ou retrait dans la continuité de l'existant",
+        "limites": "en limite latérale ou retrait ; fond de parcelle 10 m min",
+        "entre_constructions_min_m": 10,
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "hauteur_egout_max_m": [
+            172
+          ],
+          "entre_constructions_min_m": [
+            171
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      },
+      "UPg": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 21,
+        "hauteur_point": "point_haut",
+        "recul_voie": "alignement ou retrait",
+        "limites_retrait_min_m": 4,
+        "limites": "bande de 25 m : en limite latérale ou retrait ; au-delà retrait ; L≥H min 4 m, H/2 min 4 m sans vues",
+        "entre_constructions_min_m": 8,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            172
+          ],
+          "limites_retrait_min_m": [
+            170
+          ],
+          "entre_constructions_min_m": [
+            171
+          ],
+          "pleine_terre_min_pct": [
+            173
+          ]
+        }
+      }
+    }
+  }
+}

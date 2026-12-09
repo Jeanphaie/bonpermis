@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (modification simplifiée n°2, PDF de 72 pages ; pages 65 à 68 en OCR = nuancier de couleurs, non utilisées pour les règles). Pages = pages du PDF. Lu : dispositions générales p.2 à 5, le chapitre de la zone (articles 1, 2, 6 à 13) et le glossaire en survol. Plans de zonage et OAP non disponibles dans les textes fournis. Chapitre UE p.35 à 43 (secteurs UEa, UEb).",
+  "document": {
+    "nom": "PLU de Vigneux-sur-Seine, règlement écrit",
+    "partition": "DU_91657",
+    "gpu_doc_id": "7707529b2859a974a6f0ca479cef50b7",
+    "fichier": "91657_reglement_20151214.pdf",
+    "approbation": "2015-12-14",
+    "communes": [
+      "Vigneux-sur-Seine"
+    ],
+    "idurba": "91657_PLU_20151214"
+  },
+  "zone": "UE",
+  "commune": "Vigneux-sur-Seine",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; UEa entre les voies ferrées et Montgeron ; UEb au niveau de la gare ; périmètre de protection de l'usine d'eau de Choisy-le-Roi",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Habitation sauf article 2 ; entrepôts non liés ; agriculture ; carrières ; caravanes, camping, HLL ; aires de jeux",
+    "page": 35
+  },
+  "conditions": {
+    "texte": "Logement de gardiennage de 100 m² max intégré au bâtiment d'activités ; en UEa seulement : habitation si l'unité foncière fait 1 000 m² au plus, sinon extension de 30 % max de l'habitation existante",
+    "page": 36
+  },
+  "recul_voie": {
+    "regle": "4 m minimum ; UEb : alignement ou 4 m minimum",
+    "min_m": 4,
+    "page": 38
+  },
+  "limites_separatives": {
+    "regle": "UEb : en limite ou 4 m (8 m avec ouvertures) ; ailleurs : en limite si mur aveugle, sinon H/2",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "emprise": {
+    "texte": "UEb 60 % ; reste de la zone 80 %",
+    "page": 39
+  },
+  "hauteur": {
+    "texte": "UEb 13 m ; reste de la zone 15 m. H mesurée à l'égout (pente de 40° au plus), à la ligne de bris (pente de plus de 40°) ou à l'acrotère (terrasse), depuis le terrain naturel ; au-dessus, gabarit de 40° n'abritant qu'un niveau d'habitation",
+    "page": 40
+  },
+  "clotures": {
+    "texte": "Sur rue : clôtures, portails et portillons de 2 m maximum, soubassement plein de 90 cm maximum surmonté d'un barreaudage à claire-voie d'aspect métallique, haie vive possible ; murs en pierre existants conservés. Limites latérales et de fond : 2 m maximum, grillage doublé d'une haie vive ou comme sur rue. Pare-vues 1,80 m max. Grille plus haute acceptée pour besoins spécifiques.",
+    "pages": [
+      41,
+      42
+    ]
+  },
+  "espaces_libres": {
+    "texte": "1 arbre par 50 m² de terrain non bâti",
+    "page": 43
+  },
+  "vigilance": [
+    "Plan de prévention des risques d'inondation de la Seine (P.P.R.i.) : peut imposer des règles différentes, et en zone inondable la hauteur se compte depuis la cote de crue (p.4).",
+    "Retrait-gonflement des argiles, plan d'exposition au bruit d'Orly, couloirs de bruit des voies (p.4).",
+    "Nuancier communal de couleurs obligatoire (p.65 à 69, pages OCR).",
+    "Lisières : bande de 50 m inconstructible le long des massifs boisés hors sites urbains constitués (p.5).",
+    "Zone d'activités : maison neuve seulement en UEa sur une unité foncière de 1 000 m² au plus (p.36) ; ailleurs logement de gardien intégré seulement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 80,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": "en limite si mur aveugle, sinon H/2",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.9,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        39
+      ],
+      "hauteur_max_m": [
+        40
+      ],
+      "recul_voie_min_m": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        42
+      ],
+      "cloture_limite_max_m": [
+        42
+      ],
+      "mur_plein_max_m": [
+        42
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions"
+      },
+      "UEb": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 13,
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 4 m minimum",
+        "limites_retrait_min_m": 4,
+        "limites": "en limite ou 4 m (8 m avec ouvertures)",
+        "pages": {
+          "emprise_max_pct": [
+            39
+          ],
+          "hauteur_max_m": [
+            40
+          ],
+          "limites_retrait_min_m": [
+            38
+          ]
+        }
+      }
+    }
+  }
+}

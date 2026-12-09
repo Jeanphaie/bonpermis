@@ -1,0 +1,143 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (PDF de 210 pages, pages 5 et 199 en OCR, non utilisées pour les règles). Pages = pages du PDF. Lu : dispositions générales p.7 à 16 et le chapitre de la zone en entier. Plans de zonage non vus. Chapitre UCV2 p.31 à 42.",
+  "document": {
+    "nom": "PLU de Brétigny-sur-Orge, règlement écrit",
+    "partition": "DU_91103",
+    "gpu_doc_id": "322f477078a7512ebbbfe1cdce89783e",
+    "fichier": "91103_reglement_20240926.pdf",
+    "approbation": "2024-09-26",
+    "communes": [
+      "Brétigny-sur-Orge"
+    ],
+    "idurba": "91103_PLU_20240926"
+  },
+  "zone": "UCV2",
+  "commune": "Brétigny-sur-Orge",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville plus récent, autour de la gare RER : habitat, commerces et services dans le P.I.C., équipements",
+    "page": 31
+  },
+  "interdits": {
+    "texte": "Commerces nouveaux hors P.I.C. ; changement d'affectation des rez-de-chaussée commerciaux du P.I.C. et transformation en logement des commerces du P.I.C. ; industrie ; entrepôts ; agriculture ; caravanes, camping, HLL ; carrières ; dépôts",
+    "page": 32
+  },
+  "conditions": {
+    "texte": "Commerces, services et artisanat nouveaux seulement dans le P.I.C. ; démolition des édifices remarquables interdite sauf impossibilité de réhabiliter",
+    "pages": [
+      32,
+      33
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en retrait de 4 m MAXIMUM, avec continuité bâtie (clôture) matérialisant l'alignement ; pan coupé de 3,50 à 8 m à l'angle de deux voies",
+    "pages": [
+      35,
+      36
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 20 m : implantation obligatoire sur au moins une limite latérale ; retrait D=H min 6 m avec vues, D=H/2 min 3 m sans vues ; au-delà de 20 m : retrait (sauf annexes et adossement à un bâtiment voisin en limite) ; fonds de parcelle : retrait sauf annexes",
+    "min_m": 3,
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "entre_constructions": {
+    "regle": "D=H-4 m min 6 m avec vues ; D=H-6 m min 3 m sans vues",
+    "page": 37
+  },
+  "emprise": {
+    "max_pct": 60,
+    "bonus": "+20 % d'emprise au rez-de-chaussée pour commerces et services dans le P.I.C.",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "hauteur": {
+    "texte": "R+4+C, soit 16 m à l'égout ou à l'acrotère et 21 m au faîtage",
+    "page": 38
+  },
+  "toiture": {
+    "texte": "Pentes de 45 % maximum (texte en %), toitures à la Mansart et toitures-terrasses autorisées ; lucarnes à 2 ou 3 versants, verrières et châssis sur 30 % au plus de la longueur ; chiens assis et lucarnes rampantes interdits ; panneaux solaires intégrés",
+    "page": 39
+  },
+  "clotures": {
+    "texte": "Sur rue : 2 m maximum ; soubassement plein de 0,60 m minimum et 1 m maximum, surmonté de préférence d'une grille ou d'un dispositif à claire-voie ; soubassement jusqu'à 1,20 m pour coffrets techniques et terrains d'angle ; pan coupé de 1,50 à 3,50 m à l'angle. Limites séparatives : pas de règle.",
+    "max_m": 2,
+    "mur_plein_max_m": 1,
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitat : 1 place par 60 m² de SDP, min 1 et max 3 par logement, + 1 visiteur par 6 logements ; au-delà de 10 logements 1,3 place max par logement et 50 % en sous-sol",
+    "page": 40
+  },
+  "espaces_libres": {
+    "texte": "15 % minimum en espaces verts, dont 60 % max en dalle-jardin (dalle à 1 m max au-dessus du terrain naturel) ; 1 arbre par 200 m² d'espaces libres, la moitié en pleine terre",
+    "page": 41
+  },
+  "vigilance": [
+    "Recul MAXIMUM de 4 m depuis l'alignement (p.35).",
+    "Implantation obligatoire sur au moins une limite latérale dans la bande de 20 m (p.36).",
+    "Pente de toit « 45 % » dans le texte (p.39) : probable confusion avec des degrés, à faire confirmer.",
+    "P.I.C. au plan de zonage : commerces protégés en rez-de-chaussée (p.32).",
+    "Argiles et secteurs de bruit (p.33)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 21,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 16,
+    "hauteur_niveaux": "R+4+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait de 4 m maximum (clôture à l'alignement)",
+    "limites_retrait_min_m": 3,
+    "limites": "sur au moins une limite latérale dans la bande de 20 m ; retrait D=H min 6 m avec vues, D=H/2 min 3 m sans vues ; au-delà de 20 m en retrait sauf annexes et adossement",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "45 % maximum (texte), toits à la Mansart et terrasses admis",
+    "stationnement_logement": "1 place par 60 m² de SDP, min 1 et max 3 par logement, + 1 visiteur par 6 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        37
+      ],
+      "hauteur_max_m": [
+        38
+      ],
+      "hauteur_egout_max_m": [
+        38
+      ],
+      "limites_retrait_min_m": [
+        36
+      ],
+      "entre_constructions_min_m": [
+        37
+      ],
+      "cloture_voie_max_m": [
+        39
+      ],
+      "mur_plein_max_m": [
+        39
+      ]
+    },
+    "secteurs": {}
+  }
+}

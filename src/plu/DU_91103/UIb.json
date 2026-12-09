@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (PDF de 210 pages, pages 5 et 199 en OCR, non utilisées pour les règles). Pages = pages du PDF. Lu : dispositions générales p.7 à 16 et le chapitre de la zone (articles 1, 2, 6 à 13). Plans de zonage non vus. Attention : le sommaire p.3 est décalé à partir de la zone UIm (chapitres UIm p.85 et UVI p.121 absents du sommaire). Chapitre UIb p.77 à 84.",
+  "document": {
+    "nom": "PLU de Brétigny-sur-Orge, règlement écrit",
+    "partition": "DU_91103",
+    "gpu_doc_id": "322f477078a7512ebbbfe1cdce89783e",
+    "fichier": "91103_reglement_20240926.pdf",
+    "approbation": "2024-09-26",
+    "communes": [
+      "Brétigny-sur-Orge"
+    ],
+    "idurba": "91103_PLU_20240926"
+  },
+  "zone": "UIb",
+  "commune": "Brétigny-sur-Orge",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques (base aérienne 217) ; logements de fonction et de gardien seulement ; sous-secteur UIb* pour un bâtiment modulaire",
+    "page": 77
+  },
+  "interdits": {
+    "texte": "Habitation non liée au gardiennage ; caravanes, camping",
+    "page": 78
+  },
+  "recul_voie": {
+    "regle": "UIb : 7 m minimum ; 75 m de l'axe de la RD 19 (étude entrée de ville). UIb* : 5 m de l'alignement de la RD 19, alignement ou 1 m minimum ailleurs",
+    "page": 80
+  },
+  "limites_separatives": {
+    "regle": "UIb : retrait D=H/2 min 12 m. UIb* : en limite ou retrait de 1 m minimum",
+    "page": 80
+  },
+  "entre_constructions": {
+    "regle": "D=H-4 m min 12 m",
+    "page": 81
+  },
+  "emprise": {
+    "max_pct": 75,
+    "page": 81
+  },
+  "hauteur": {
+    "point_haut_m": 25,
+    "page": 81
+  },
+  "clotures": {
+    "texte": "Pas de règle de clôture dans le chapitre",
+    "page": 81
+  },
+  "espaces_libres": {
+    "texte": "10 % en espaces verts, 1 arbre pour 400 m² ; merlon planté le long de la RD 19 (sauf UIb*)",
+    "page": 83
+  },
+  "vigilance": [
+    "Zone d'activités : pas de maison neuve, logement de gardien seulement (p.78).",
+    "Recul de 75 m de l'axe de la RD 19 en UIb (p.80)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 75,
+    "hauteur_max_m": 25,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 7,
+    "recul_voie": "7 m minimum, 75 m de l'axe de la RD 19",
+    "limites_retrait_min_m": 12,
+    "limites": "retrait D=H/2 min 12 m",
+    "entre_constructions_min_m": 12,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        81
+      ],
+      "hauteur_max_m": [
+        81
+      ],
+      "recul_voie_min_m": [
+        80
+      ],
+      "limites_retrait_min_m": [
+        80
+      ],
+      "entre_constructions_min_m": [
+        81
+      ]
+    },
+    "secteurs": {
+      "UIb*": {
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 1 m minimum ; 5 m de l'alignement de la RD 19",
+        "limites_retrait_min_m": 1,
+        "limites": "en limite ou retrait de 1 m minimum",
+        "pages": {
+          "limites_retrait_min_m": [
+            80
+          ]
+        }
+      }
+    }
+  }
+}

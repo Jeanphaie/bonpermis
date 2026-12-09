@@ -1,0 +1,128 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (révision du PLU, PDF de 219 pages ; pages 3 et 21 en OCR = pages de garde illisibles, sans règle). Pages = pages du PDF. Lu : dispositions générales p.11 à 21, lexique (hauteur, annexe, piscine, pleine terre), chapitres 1 et 2 de la zone et les normes de stationnement du logement. Les tableaux de destinations (chapitre 1) sont extraits sans colonnes : la colonne « autorisé » est déduite de la lecture. Plans de zonage non vus. La page de garde porte « Document de travail - septembre 2023 ». Zone UIG (secteurs UIg) p.118 à 141.",
+  "document": {
+    "nom": "PLU de Franconville, règlement écrit",
+    "partition": "DU_95252",
+    "gpu_doc_id": "da839e9867d154d3a89f60803c052f8a",
+    "fichier": "95252_reglement_20241003.pdf",
+    "approbation": "2024-10-03",
+    "communes": [
+      "Franconville"
+    ],
+    "idurba": "95252_PLU_20241003"
+  },
+  "zone": "UIg",
+  "commune": "Franconville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Opérations d'habitat individuel groupé, aspect d'ensemble à préserver, évolutions limitées",
+    "page": 118
+  },
+  "recul_voie": {
+    "regle": "implantation existante maintenue ; constructions nouvelles en retrait de 4 m minimum",
+    "min_m": 4,
+    "page": 122
+  },
+  "limites_separatives": {
+    "regle": "sur les limites aboutissant aux voies ou en retrait L≥H (égout) min 4 m, H/2 min 1,50 m sans vues ; annexes en fond de parcelle si 3 m de haut dans les 1,50 m",
+    "min_m": 1.5,
+    "page": 124
+  },
+  "entre_constructions": {
+    "regle": "6 m avec vues, 3 m sinon",
+    "page": 125
+  },
+  "emprise": {
+    "texte": "Pas de pourcentage : extensions limitées à 20 m² de surface de plancher et 20 m² d'emprise par logement (cumul depuis le 10/12/2009) ; annexes 10 m² et 3 m de haut par logement",
+    "page": 126
+  },
+  "hauteur": {
+    "texte": "Hauteur de la construction existante au 03/10/2024 ; constructions nouvelles 3 m",
+    "page": 126
+  },
+  "toiture": {
+    "texte": "Pente de 15° minimum ; toitures-terrasses admises seulement si élément ponctuel, végétalisées sur 80 % au moins, ou supports de panneaux solaires ; tuiles petit moule 22 au m² minimum",
+    "page": 129
+  },
+  "clotures": {
+    "texte": "Sur rue : 2 m maximum poteaux compris, muret limité au tiers de la hauteur totale, le reste en barreaudage, lames, grille ou grillage (vert, bordeaux, noir, gris ou blanc), doublage tôle ou haie possible ; canisses et brise-vues textiles interdits ; portails de 3,50 m de large max, coulissant côté intérieur. Autres clôtures : 2 m max, murs pleins enduits des deux côtés, claustras d'aspect bois admis.",
+    "pages": [
+      131,
+      132
+    ]
+  },
+  "stationnement": {
+    "texte": "moins de 500 m d'une gare : 1 place par logement ; au-delà : 1 place (logement de moins de 45 m²) ou 1,3 place (plus de 45 m²)",
+    "page": 135
+  },
+  "espaces_libres": {
+    "texte": "50 % non imperméabilisés dont 20 % de pleine terre d'un seul tenant",
+    "page": 127
+  },
+  "vigilance": [
+    "Piscines (lexique p.38) : bassin non couvert à 2,50 m minimum des limites séparatives et 5 m de l'alignement ; installations techniques à 4 m des limites ; piscine couverte de 1,80 m ou plus = construction principale.",
+    "Annexe (lexique p.25) : 8 m² d'emprise max, 2,20 m à la gouttière et 3,50 m au faîtage, non contiguë, 2 annexes max par unité foncière ; tout élément accolé est une extension.",
+    "Hauteur (lexique) : du terrain existant au faîtage ou à l'acrotère.",
+    "Axes de ruissellement au plan : recul de 5 m (p.17) ; argiles (étude G1/G2 obligatoire), gypse, zones humides, arbres remarquables (rayon de 5 m inconstructible), espaces paysagers au plan (p.13 à 18).",
+    "Marges de recul des autoroutes au plan : habitation nouvelle interdite dans la première marge, limitée à 12 m dans la seconde.",
+    "Muret de clôture sur rue limité au tiers de la hauteur (0,66 m pour une clôture de 2 m) : non reporté en chiffre dans regles.mur_plein_max_m.",
+    "Habitat groupé figé : extension de 20 m² max par logement (cumul depuis 2009), hauteur de l'existant (p.126). Une maison neuve n'est pas encadrée par le texte (hauteur 3 m pour les constructions nouvelles) : habitation_neuve laissé à null.",
+    "Le Géoportail porte aussi un libellé « Ulg » (L minuscule), probablement une coquille pour UIg : non affecté faute de confirmation.",
+    "Titre de la section hauteur numéroté 2.4.2 par erreur (p.126)."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 4,
+    "recul_voie": "implantation existante maintenue ; nouvelles constructions à 4 m minimum",
+    "limites_retrait_min_m": 1.5,
+    "limites": "sur les limites aboutissant aux voies ou L≥H min 4 m (H/2 min 1,50 m sans vues)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "conditions",
+    "pente_toit": "15° minimum ; terrasse si ponctuelle, végétalisée à 80 % ou solaire",
+    "stationnement_logement": "moins de 500 m d'une gare : 1 place par logement ; au-delà : 1 place (logement de moins de 45 m²) ou 1,3 place (plus de 45 m²)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        122
+      ],
+      "limites_retrait_min_m": [
+        124
+      ],
+      "entre_constructions_min_m": [
+        125
+      ],
+      "pleine_terre_min_pct": [
+        127
+      ],
+      "cloture_voie_max_m": [
+        131
+      ],
+      "cloture_limite_max_m": [
+        132
+      ],
+      "piscine_limite_min_m": [
+        38
+      ],
+      "annexe_hauteur_max_m": [
+        126
+      ]
+    },
+    "secteurs": {}
+  }
+}
