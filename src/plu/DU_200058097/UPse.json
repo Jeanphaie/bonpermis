@@ -1,0 +1,147 @@
+{
+ "_doc": "Fiche zone UPse du PLUi Paris Terres d'Envol (Zones de projet UP SE1 et UP SE2, Sevran, Plaine de Montceleux, Terre d'Eau et de Culture, Pont Blanc), lecture du texte extrait du règlement écrit. Les dispositions générales, le lexique et le titre 5 (qualité urbaine, clôtures) s'appliquent sauf mention contraire (p.329). Tout projet doit être compatible avec l'OAP du secteur.",
+ "document": {
+  "nom": "PLUi Paris Terres d'Envol, règlement écrit (approuvé le 07/07/2025)",
+  "partition": "DU_200058097",
+  "gpu_doc_id": "5614d44e272a25b8a30391b37cf71798",
+  "idurba": "200058097_PLUi_20250707",
+  "fichier": "200058097_reglement_20250707.pdf",
+  "approbation": "2025-07-07",
+  "communes": [
+   "Sevran"
+  ]
+ },
+ "zone": "UPse",
+ "commune": "Sevran",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zones de projet UP SE1 et UP SE2, Sevran, Plaine de Montceleux, Terre d'Eau et de Culture, Pont Blanc",
+  "pages": [
+   381,
+   384
+  ]
+ },
+ "occupation": {
+  "texte": "Logement au tableau (cases non lisibles) ; quartier mixte en renouvellement.",
+  "pages": [
+   381,
+   384
+  ]
+ },
+ "recul_voie": {
+  "regle": "alignement ou retrait de 2,5 m min ; venelles de plus de 10 m assimilées à des emprises publiques",
+  "page": 385
+ },
+ "limites_separatives": {
+  "regle": "retrait d'au moins une limite latérale ; 5 m si vues, 3 m mur aveugle",
+  "page": 385
+ },
+ "entre_constructions": {
+  "regle": "5 m (vues sur mur aveugle) ; L=H/2 min 8 m (vues réciproques)",
+  "page": 385
+ },
+ "emprise": {
+  "regle": "UPse1 50 %, UPse2 55 % (annexes comprises)",
+  "page": 386
+ },
+ "hauteur": {
+  "regle": "UPse1 15 m au faîtage ou à l'acrotère ; UPse2 23 m au point le plus haut",
+  "page": 386
+ },
+ "espaces_libres": {
+  "regle": "20 % de pleine terre + 10 % ; UPse1 30 %",
+  "page": 388
+ },
+ "stationnement": {
+  "texte": "1 place par logement créé dans les périmètres autour des gares ; hors périmètres : 1 place par logement (1,5 en zone U1) et 2 places pour un projet ne créant qu'un seul logement ; logement social 0,5 / 1 place",
+  "page": 38
+ },
+ "clotures": {
+  "texte": "2 m max sur rue et en limite",
+  "pages": [
+   479,
+   480
+  ]
+ },
+ "vigilance": [
+  "Une seule fiche pour UPse1 et UPse2 (même chapitre du règlement), valeurs propres dans regles.secteurs.",
+  "Tableau d'occupation à cases cochées non lisible dans le texte : la possibilité de construire un logement est déduite de la vocation de la zone, à confirmer sur le PDF.",
+  "Prescriptions graphiques (plan de zonage, plan des hauteurs, linéaires, patrimoine L.151-19, OAP, emplacements réservés p.61 à 81, périmètres de mixité sociale et de stationnement autour des gares) non consultées : à vérifier sur le plan.",
+  "Risques à vérifier : dissolution du gypse, inondation, servitudes aéronautiques et plan d'exposition au bruit des aéroports du Bourget et de Roissy (selon la commune)."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "conditions",
+  "annexe_hauteur_max_m": 3.2,
+  "stationnement_logement": "UPse1 : 2 places par logement individuel (p.389) ; sinon 1 place par logement créé dans les périmètres autour des gares ; hors périmètres : 1 place par logement (1,5 en zone U1) et 2 places pour un projet ne créant qu'un seul logement ; logement social 0,5 / 1 place",
+  "valeurs_au_plan": [],
+  "recul_voie": "alignement ou retrait de 2,5 m min",
+  "limites": "retrait d'au moins une limite latérale : 5 m si vues, 3 m pour un mur aveugle",
+  "limites_retrait_min_m": 3,
+  "entre_constructions_min_m": 5,
+  "secteurs": {
+   "UPse1": {
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_niveaux": "R+4+C",
+    "pleine_terre_min_pct": 30,
+    "precisions": "15 m au faîtage ou à l'acrotère, 4 niveaux + combles ou étage en retrait de 3 m ; R+2 dans une bande de 30 m le long de la rue Paul Lafargue et de l'avenue Clignancourt ; 2 places par logement individuel",
+    "pages": {
+     "emprise_max_pct": [
+      386
+     ],
+     "hauteur_max_m": [
+      386
+     ],
+     "pleine_terre_min_pct": [
+      388
+     ]
+    }
+   },
+   "UPse2": {
+    "emprise_max_pct": 55,
+    "hauteur_max_m": 23,
+    "hauteur_point": "point_haut",
+    "pleine_terre_min_pct": 20,
+    "precisions": "23 m au point le plus haut, RDC + 4 niveaux + 1 étage en retrait (2 étages en retrait le long d'un espace public majeur) ; 20 % de pleine terre + 10 % en biotope",
+    "pages": {
+     "emprise_max_pct": [
+      386
+     ],
+     "hauteur_max_m": [
+      386
+     ],
+     "pleine_terre_min_pct": [
+      388
+     ]
+    }
+   }
+  },
+  "pages": {
+   "annexe_hauteur_max_m": [
+    7
+   ],
+   "limites_retrait_min_m": [
+    385
+   ],
+   "entre_constructions_min_m": [
+    385
+   ],
+   "cloture_voie_max_m": [
+    479,
+    480
+   ],
+   "cloture_limite_max_m": [
+    479,
+    480
+   ]
+  },
+  "cloture_voie_max_m": 2.0,
+  "cloture_limite_max_m": 2.0
+ }
+}

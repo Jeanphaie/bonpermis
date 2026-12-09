@@ -1,0 +1,181 @@
+{
+ "_doc": "Variante de la fiche U4 pour Le Bourget : mêmes règles, clôtures de la commune. Fiche zone U4 du PLUi Paris Terres d'Envol, établie par lecture du texte extrait du règlement écrit (pages du PDF, lexique compris). Lu : chapitre U4, dispositions générales (stationnement p.37 à 42), lexique, titre 5 clôtures par commune. Le libellé du plan de zonage code la zone, le secteur puis 6 lettres d'indices dans cet ordre : 1 implantation par rapport à l'alignement, 2 limites séparatives, 3 distance entre constructions, 4 emprise au sol, 5 hauteur, 6 pleine terre (p.84). Exemple : U1aCCBADA = zone U1, secteur a, indices C, C, B, A, D, A.",
+ "document": {
+  "nom": "PLUi Paris Terres d'Envol, règlement écrit (approuvé le 07/07/2025)",
+  "partition": "DU_200058097",
+  "gpu_doc_id": "5614d44e272a25b8a30391b37cf71798",
+  "idurba": "200058097_PLUi_20250707",
+  "fichier": "200058097_reglement_20250707.pdf",
+  "approbation": "2025-07-07",
+  "communes": [
+   "Le Bourget"
+  ]
+ },
+ "zone": "U4",
+ "commune": "Le Bourget",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zones de bourgs et centres anciens ; secteurs : U4a : général ; U4b : logements sous conditions qualitatives, entrepôts limités, agriculture interdite",
+  "pages": [
+   196,
+   197
+  ]
+ },
+ "occupation": {
+  "texte": "Logement autorisé en U4a ; en U4b, logements de 26 m² min et 60 % max de T1 et T2 dans les opérations de 2 logements ou plus. Commerces en U4b le long des linéaires de mixité.",
+  "pages": [
+   198,
+   202
+  ]
+ },
+ "indices": {
+  "lecture": "Le libellé du plan de zonage code la zone, le secteur puis 6 lettres d'indices dans cet ordre : 1 implantation par rapport à l'alignement, 2 limites séparatives, 3 distance entre constructions, 4 emprise au sol, 5 hauteur, 6 pleine terre (p.84). Exemple : U1aCCBADA = zone U1, secteur a, indices C, C, B, A, D, A.",
+  "implantation par rapport à l'alignement": {
+   "A": "à l'alignement ; second rang seulement si un premier rang est réalisé (p.205)",
+   "B": "à l'alignement ; recul de 5 m min admis si la continuité est assurée par un mur de clôture ; saillies interdites sur voie (p.205)"
+  },
+  "limites séparatives": {
+   "A": "sur les limites latérales dans la bande de 15 m ; au-delà limite ou retrait ; retrait du fond ; L=H/3 min 5 m si vues, min 3 m sans vues (p.207)",
+   "B": "selon largeur de façade (8 m, 16 m) sur une ou deux limites latérales ; retrait du fond ; L=H min 8 m si vues, L=H/3 min 2,5 m sans vues (p.208)"
+  },
+  "distance entre constructions sur un même terrain": {
+   "A": "L=H/2 min 8 m si les deux façades ont des vues ; min 5 m sans vues (p.210)",
+   "B": "8 m si vues, 3 m sans vues, règle des 45° (p.210)"
+  },
+  "emprise au sol": {
+   "A": "non réglementée (p.212)"
+  },
+  "hauteur": {
+   "A": "15 m au faîtage (p.215)",
+   "B": "9 m égout ou acrotère, 13 m faîtage, R+3 (p.215)"
+  },
+  "pleine terre": {
+   "A": "15 % de pleine terre + 15 % en biotope (p.219)"
+  }
+ },
+ "dispositions_transversales": [
+  "Saillies interdites en surplomb des voies (indice 1 B, p.205)."
+ ],
+ "piscines": {
+  "regle": "retrait de 2,5 m min de toutes les limites, margelle incluse",
+  "page": 206
+ },
+ "stationnement": {
+  "texte": "1 place par logement créé dans les périmètres autour des gares ; hors périmètres : 1 place par logement (1,5 en zone U1) et 2 places pour un projet ne créant qu'un seul logement ; logement social 0,5 / 1 place",
+  "page": 38
+ },
+ "clotures": {
+  "texte": "sur rue : 2,20 m max, mur bahut de 0,80 m max ; limites : 2,20 m max",
+  "pages": [
+   476
+  ]
+ },
+ "vigilance": [
+  "PLUi à indices : les règles chiffrées dépendent du libellé exact du plan de zonage (voir regles.secteurs). Les valeurs du niveau zone sont vides quand elles changent d'un libellé à l'autre.",
+  "Retraits : quand l'indice distingue façade avec ou sans éléments créant des vues, limites_retrait_min_m donne le minimum sans vues ; avec des vues le retrait est plus grand (voir limites).",
+  "Clôtures : règles propres à chaque commune (titre 5, Qualité urbaine, p.431 à 495) ; voir les fiches <zone>@<commune> et le bloc clotures. Passage de la petite faune exigé en limite séparative (p.433).",
+  "Prescriptions graphiques (plan de zonage, plan des hauteurs, linéaires, patrimoine L.151-19, OAP, emplacements réservés p.61 à 81, périmètres de mixité sociale et de stationnement autour des gares) non consultées : à vérifier sur le plan.",
+  "Risques à vérifier : dissolution du gypse, inondation, servitudes aéronautiques et plan d'exposition au bruit des aéroports du Bourget et de Roissy (selon la commune).",
+  "Texte extrait du PDF, aucune page OCR ; tableaux d'occupation du sol à cases cochées dont les marques ne sont pas lisibles dans le texte : seules les mentions écrites sont reprises."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "recul_voie_min_m": null,
+  "limites_retrait_min_m": null,
+  "annexe_hauteur_max_m": 3.2,
+  "piscine_limite_min_m": 2.5,
+  "cloture_voie_max_m": 2.2,
+  "cloture_limite_max_m": 2.2,
+  "mur_plein_max_m": 0.8,
+  "toit_plat": null,
+  "stationnement_logement": "1 place par logement créé dans les périmètres autour des gares ; hors périmètres : 1 place par logement (1,5 en zone U1) et 2 places pour un projet ne créant qu'un seul logement ; logement social 0,5 / 1 place",
+  "valeurs_au_plan": [],
+  "pages": {
+   "annexe_hauteur_max_m": [
+    7
+   ],
+   "piscine_limite_min_m": [
+    206
+   ],
+   "cloture_voie_max_m": [
+    476
+   ],
+   "cloture_limite_max_m": [
+    476
+   ],
+   "mur_plein_max_m": [
+    476
+   ]
+  },
+  "secteurs": {
+   "U4aAAAAAA": {
+    "recul_voie": "à l'alignement ; second rang seulement si un premier rang est réalisé",
+    "limites": "sur les limites latérales dans la bande de 15 m ; au-delà limite ou retrait ; retrait du fond ; L=H/3 min 5 m si vues, min 3 m sans vues",
+    "limites_retrait_min_m": 3,
+    "entre_constructions_min_m": 5,
+    "emprise_texte": "non réglementée",
+    "hauteur_texte": "15 m au faîtage",
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "pleine_terre": "15 % de pleine terre + 15 % en biotope",
+    "pleine_terre_min_pct": 15,
+    "precisions": "Secteur U4a. 1-A alignement : à l'alignement ; second rang seulement si un premier rang est réalisé (p.205) ; 2-A limites : sur les limites latérales dans la bande de 15 m ; au-delà limite ou retrait ; retrait du fond ; L=H/3 min 5 m si vues, min 3 m sans vues (p.207) ; 3-A entre constructions : L=H/2 min 8 m si les deux façades ont des vues ; min 5 m sans vues (p.210) ; 4-A emprise : non réglementée (p.212) ; 5-A hauteur : 15 m au faîtage (p.215) ; 6-A 15 % de pleine terre + 15 % en biotope (p.219)",
+    "pages": {
+     "limites_retrait_min_m": [
+      207
+     ],
+     "entre_constructions_min_m": [
+      210
+     ],
+     "hauteur_max_m": [
+      215
+     ],
+     "pleine_terre_min_pct": [
+      219
+     ]
+    }
+   },
+   "U4bBBBABA": {
+    "recul_voie": "à l'alignement ; recul de 5 m min admis si la continuité est assurée par un mur de clôture ; saillies interdites sur voie",
+    "limites": "selon largeur de façade (8 m, 16 m) sur une ou deux limites latérales ; retrait du fond ; L=H min 8 m si vues, L=H/3 min 2,5 m sans vues",
+    "limites_retrait_min_m": 2.5,
+    "entre_constructions_min_m": 3,
+    "emprise_texte": "non réglementée",
+    "hauteur_texte": "9 m égout ou acrotère, 13 m faîtage, R+3",
+    "hauteur_max_m": 13,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": "R+3",
+    "pleine_terre": "15 % de pleine terre + 15 % en biotope",
+    "pleine_terre_min_pct": 15,
+    "habitation_neuve": "conditions",
+    "precisions": "Secteur U4b. 1-B alignement : à l'alignement ; recul de 5 m min admis si la continuité est assurée par un mur de clôture ; saillies interdites sur voie (p.205) ; 2-B limites : selon largeur de façade (8 m, 16 m) sur une ou deux limites latérales ; retrait du fond ; L=H min 8 m si vues, L=H/3 min 2,5 m sans vues (p.208) ; 3-B entre constructions : 8 m si vues, 3 m sans vues, règle des 45° (p.210) ; 4-A emprise : non réglementée (p.212) ; 5-B hauteur : 9 m égout ou acrotère, 13 m faîtage, R+3 (p.215) ; 6-A 15 % de pleine terre + 15 % en biotope (p.219)",
+    "pages": {
+     "limites_retrait_min_m": [
+      208
+     ],
+     "entre_constructions_min_m": [
+      210
+     ],
+     "hauteur_max_m": [
+      215
+     ],
+     "hauteur_egout_max_m": [
+      215
+     ],
+     "pleine_terre_min_pct": [
+      219
+     ]
+    }
+   }
+  }
+ }
+}
