@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pages = pages du PDF). Lu : sommaire, chapitres UA, UB, UC, US, UX et 1AU (destinations, implantation, volumétrie, toitures, clôtures, coefficient de biotope, stationnement) ; dispositions générales (p.13 à 31) survolées.",
+  "document": {
+    "nom": "PLU d'Ambérieu-en-Bugey, règlement écrit (5.A, délibération du 19 juin 2025)",
+    "partition": "DU_01004",
+    "gpu_doc_id": "881d36bc8e8bb04766effc45c1c8d678",
+    "idurba": "01004_PLU_20260107",
+    "fichier": "01004_reglement_20260107.pdf",
+    "communes": [
+      "Ambérieu-en-Bugey"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Ambérieu-en-Bugey",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques ; UXb (En Pragnat, santé), UXc (zone commerciale Porte du Bugey), UXn (secteur majoritairement résidentiel sous réserve des réseaux)",
+    "page": 106
+  },
+  "interdits": {
+    "texte": "Logement interdit sauf logement de fonction ou de gardiennage intégré au bâtiment d'activité (60 m² au plus) ; UXb et UXc : logement interdit ; UXn : logements admis si l'assainissement est suffisant, extension de 20 % pour les logements existants",
+    "pages": [
+      107,
+      108,
+      109,
+      110
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum",
+    "page": 110
+  },
+  "limites_separatives": {
+    "regle": "5 m, 8 m contre une zone d'habitat",
+    "page": 111
+  },
+  "emprise": {
+    "regle": "UXb : CES 0,5 ; ailleurs non réglementée",
+    "page": 112
+  },
+  "hauteur": {
+    "regle": "hauteur fixée par la carte des hauteurs (document graphique) ; bonus de 1,50 m pour un RDC de commerce ou service",
+    "page": 112
+  },
+  "toiture": {
+    "texte": "deux versants ou plus, pente de 30 à 50 % ; pentes plus faibles pour vérandas et annexes de 20 m² au plus ; toitures terrasses seulement tolérées (éléments de faible importance, projet innovant, équipements) ; couvertures végétalisées admises ; tuiles terre cuite rouge ou marron rouge",
+    "page": 115
+  },
+  "clotures": {
+    "regle": "grillage ou muret de 0,60 m surmonté d'un grillage ; 2 m au total ; panneaux béton interdits",
+    "page": 116
+  },
+  "espaces_libres": {
+    "texte": "CBS 0,4 et pleine terre 30 %",
+    "page": 116
+  },
+  "stationnement": {
+    "texte": "2 places par maison individuelle ou groupée ; 1,5 par logement collectif ; 1 par logement social",
+    "page": 118
+  },
+  "vigilance": [
+    "Maison neuve impossible en UX, UXb, UXc ; possible sous conditions de réseaux en UXn.",
+    "Hauteur à la carte des hauteurs."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "retrait de 5 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "retrait de 5 m minimum, 8 m si la limite jouxte une zone UA, UB ou UC ; en limite possible si 5 m de haut au plus sur limite",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        110
+      ],
+      "limites_retrait_min_m": [
+        111
+      ],
+      "cloture_voie_max_m": [
+        116
+      ],
+      "cloture_limite_max_m": [
+        116
+      ],
+      "entre_constructions_min_m": [
+        112
+      ],
+      "pleine_terre_min_pct": [
+        116
+      ],
+      "mur_plein_max_m": [
+        116
+      ]
+    },
+    "secteurs": {
+      "UXb": {
+        "emprise_max_pct": 50,
+        "pages": {
+          "emprise_max_pct": [
+            112
+          ]
+        }
+      },
+      "UXc": {},
+      "UXn": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

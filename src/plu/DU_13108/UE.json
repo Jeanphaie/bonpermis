@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche zone UE établie par Claude (agent) à partir du texte extrait du règlement. Lu en entier : dispositions communes (p.5-37, PPRi et risques survolés), chapitre de la zone, annexe 1 stationnement (p.139-140). Pages = pages du PDF (page imprimée + 1 ; chapitre UD en fin de document).",
+  "document": {
+    "nom": "PLU de Tarascon, règlement écrit (DPMEC centre d'incendie et de secours)",
+    "partition": "DU_13108",
+    "gpu_doc_id": "64d17bb510f8f1a48b89d9151a2e777c",
+    "fichier": "13108_reglement_20231130.pdf",
+    "approbation": "2023-11-30",
+    "communes": [
+      "Tarascon"
+    ],
+    "idurba": "13108_PLU_20231130"
+  },
+  "zone": "UE",
+  "commune": "Tarascon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques des Radoubs et du Roubian (usine Cellulose du Rhône, centre de détention, site portuaire). Secteur UEi : extension nord-ouest du Roubian, aucune construction nouvelle.",
+    "page": 74
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière ; habitation sauf logement de fonction ; dépôts ; aucune construction nouvelle en UEi.",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "habitation": {
+    "texte": "Logement de fonction si le PPRi le permet : 100 m² de surface de plancher et 30 % de la surface des bâtiments d'activité au plus, intégré au bâtiment ; sinon local de repos de 15 m².",
+    "page": 75
+  },
+  "emprise": {
+    "regle": "60 % hors stockages non couverts",
+    "max_pct": 60,
+    "page": 77
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "à l'égout ou à l'acrotère : 15 m pour industrie, entrepôt, commerce de gros, services publics ; 12 m pour les autres destinations",
+    "page": 77
+  },
+  "recul_voie": {
+    "regle": "H/2 minimum 5 m",
+    "min_m": 5,
+    "page": 76
+  },
+  "limites_separatives": {
+    "regle": "H/2 minimum 5 m ou en limite",
+    "min_m": 5,
+    "page": 77
+  },
+  "entre_constructions": {
+    "regle": "accolées ou 5 m",
+    "min_m": 5,
+    "page": 77
+  },
+  "clotures": {
+    "texte": "Grillage de 2 m maximum doublé d'une haie ; portails en retrait de 5 m.",
+    "max_m": 2,
+    "page": 78
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de non-imperméabilisation 15 %.",
+    "page": 79
+  },
+  "vigilance": [
+    "PPRi du Rhône approuvé le 09/02/2017 : toutes les constructions neuves, extensions et remblais doivent d'abord être admis par le PPRi (zones rouges R1, R2, R2A, RH ; bleues B1, B2 ; ESM) ; le PLU ne fait que s'y ajouter.",
+    "Maison neuve impossible : seul un logement de fonction intégré à l'activité."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "H/2 min 5 m",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou H/2 min 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        77
+      ],
+      "hauteur_max_m": [
+        77
+      ],
+      "recul_voie_min_m": [
+        76
+      ],
+      "limites_retrait_min_m": [
+        77
+      ],
+      "entre_constructions_min_m": [
+        77
+      ],
+      "pleine_terre_min_pct": [
+        79
+      ],
+      "cloture_voie_max_m": [
+        78
+      ],
+      "cloture_limite_max_m": [
+        78
+      ]
+    },
+    "secteurs": {
+      "UEi": {
+        "habitation_neuve": "non"
+      }
+    }
+  }
+}

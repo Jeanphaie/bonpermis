@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone UB établie par Claude (agent) à partir du texte extrait du règlement. Lu en entier : dispositions communes (p.5-37, PPRi et risques survolés), chapitre de la zone, annexe 1 stationnement (p.139-140). Pages = pages du PDF (page imprimée + 1 ; chapitre UD en fin de document).",
+  "document": {
+    "nom": "PLU de Tarascon, règlement écrit (DPMEC centre d'incendie et de secours)",
+    "partition": "DU_13108",
+    "gpu_doc_id": "64d17bb510f8f1a48b89d9151a2e777c",
+    "fichier": "13108_reglement_20231130.pdf",
+    "approbation": "2023-11-30",
+    "communes": [
+      "Tarascon"
+    ],
+    "idurba": "13108_PLU_20231130"
+  },
+  "zone": "UB",
+  "commune": "Tarascon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Première couronne autour du centre historique, toutes fonctions urbaines, habitat collectif dominant.",
+    "page": 49
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière, commerce de gros, locaux techniques des administrations, industrie, entrepôt, ICPE non liées à la vie urbaine, HLL, caravanes, campings, éoliennes.",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "habitation": {
+    "texte": "Programmes de 5 logements et plus : 25 % de logements locatifs sociaux (QPV du centre ancien exonérés). Logement neuf ou rénové : 24 m² et 56,4 m³ habitables minimum.",
+    "page": 51
+  },
+  "emprise": {
+    "regle": "60 % de l'unité foncière (+10 % pour exemplarité énergétique)",
+    "max_pct": 60,
+    "pages": [
+      53,
+      57
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "4 niveaux et 12 m, en tout point des façades, du sol naturel à l'égout ou à l'acrotère ; dépassement admis pour le niveau sécuritaire du PPRi ; +10 % pour exemplarité énergétique ; minimum 2 niveaux (R+1)",
+    "page": 53
+  },
+  "recul_voie": {
+    "regle": "à l'alignement obligatoire (retrait admis au dernier étage) ; retrait possible si voisin en retrait, îlot entier, sauvegarde d'un élément, bâtiments de 2e ou 3e rang",
+    "page": 52
+  },
+  "limites_separatives": {
+    "regle": "en bordure de voie : sur au moins une limite latérale (ou porche ou clôture avec portail) ; au-delà : en limite ou retrait L = H/2 minimum 3 m ; fond de parcelle : en limite ou H/2 minimum 3 m ; piscines non réglementées",
+    "min_m": 3,
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "entre_constructions": {
+    "regle": "accolées ou 1,90 m minimum",
+    "min_m": 1.9,
+    "page": 53
+  },
+  "clotures": {
+    "texte": "Sauf disposition contraire du PPRi : mur bahut de 0,40 m au plus surmonté d'une grille ou d'un grillage à claire-voie, ou grillage seul, ou haie ; 2 m au total maximum ; portail de même hauteur (0,50 m de marge pour les piliers). OAP trame verte : même règle sur voie et en limite privée, haie doublant de 1,80 m au plus.",
+    "max_m": 2,
+    "mur_plein_max_m": 0.4,
+    "page": 54
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de non-imperméabilisation 30 % (surfaces pondérées, annexe 3) ; un arbre de haute tige pour 100 m² de terrain libre.",
+    "page": 55
+  },
+  "stationnement": {
+    "texte": "Annexe 1 : habitation 2 places par logement plus 1 place par tranche complète de 100 m² de surface de plancher créée, plus 1 place banalisée par tranche de 3 logements ; portail en recul de 5 m minimum de la voie ; logement social 1 place.",
+    "pages": [
+      57,
+      139
+    ]
+  },
+  "vigilance": [
+    "PPRi du Rhône approuvé le 09/02/2017 : toutes les constructions neuves, extensions et remblais doivent d'abord être admis par le PPRi (zones rouges R1, R2, R2A, RH ; bleues B1, B2 ; ESM) ; le PLU ne fait que s'y ajouter.",
+    "Construction d'au moins deux niveaux (R+1) obligatoire : une maison de plain-pied est refusée.",
+    "Le 30 % est un coefficient de non-imperméabilisation pondéré, pas de la pleine terre stricte.",
+    "Maison neuve possible si R+1 et à l'alignement."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "4 niveaux maximum, R+1 minimum",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement obligatoire (exceptions limitées)",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite latérale au moins en bordure de voie ; sinon H/2 min 3 m",
+    "entre_constructions_min_m": 1.9,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.4,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement + 1 par tranche complète de 100 m² de surface de plancher + 1 banalisée pour 3 logements ; portail en recul de 5 m",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        53
+      ],
+      "hauteur_max_m": [
+        53
+      ],
+      "limites_retrait_min_m": [
+        52,
+        53
+      ],
+      "entre_constructions_min_m": [
+        53
+      ],
+      "pleine_terre_min_pct": [
+        55
+      ],
+      "cloture_voie_max_m": [
+        54
+      ],
+      "cloture_limite_max_m": [
+        54
+      ],
+      "mur_plein_max_m": [
+        54
+      ]
+    },
+    "secteurs": {}
+  }
+}

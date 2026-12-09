@@ -1,0 +1,118 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : zone UF pages 59 à 69 (articles 11 à 13 survolés).",
+  "document": {
+    "nom": "PLU de Muret, règlement écrit",
+    "partition": "DU_31395",
+    "gpu_doc_id": "33edb4c9f6943c88d8d92518bff20bec",
+    "idurba": "31395_PLU_20240215",
+    "fichier": "31395_reglement_20240215.pdf",
+    "approbation": "2024-02-15",
+    "communes": [
+      "Muret"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Muret",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques ; UFa activités militaires, UFc dispositions particulières, UFd activités sportives existantes",
+    "page": 59
+  },
+  "interdits": {
+    "texte": "Habitation, sauf extension de 50 m² des habitations existantes et logement de gardien de 50 m² ou foyer de jeunes travailleurs",
+    "page": 60
+  },
+  "recul_voie": {
+    "regle": "10 m de l'alignement (UFc 1 m) ; A64, RN117, voie ferrée : reculs spécifiques",
+    "page": 64
+  },
+  "limites_separatives": {
+    "regle": "L=H/2 min 3 m (habitation), 6 m (autres), 10 m (ICPE autorisation) ; mitoyenneté avec mur coupe-feu ; UFc 1,5 m",
+    "page": 65
+  },
+  "emprise": {
+    "regle": "50 % ; UFc néant",
+    "page": 66
+  },
+  "hauteur": {
+    "regle": "10 m à la sablière et 15 m toiture comprise ; UFc 24 m",
+    "page": 66
+  },
+  "vigilance": [
+    "PPRN inondation et mouvements de terrain (2014) : prescriptions du PPRN dans les secteurs repérés (art. 1 et 2, p.5).",
+    "Périmètres de monuments historiques et ensemble urbain du centre : avis ou accord de l'ABF (p.6).",
+    "Recul de 4 m des berges des cours d'eau non busés (art. 2). Reculs spécifiques A64 (50 m habitation), RN117 et voie ferrée (35 m de l'axe pour l'habitation, 10 m minimum des emprises).",
+    "Hauteurs mesurées à la sablière (égout) ou à l'acrotère, pas au faîtage.",
+    "Règlement ancien (articles 1 à 14, COS supprimé) : vérifier les définitions avec le service urbanisme.",
+    "Maison neuve non : logement de gardien de 50 m² au plus ; extension de 50 m² des habitations existantes."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m",
+    "limites_retrait_min_m": null,
+    "limites": "L=H/2 min 3 m habitation, 6 m autres bâtiments",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        66
+      ],
+      "hauteur_max_m": [
+        66
+      ],
+      "hauteur_egout_max_m": [
+        66
+      ],
+      "recul_voie_min_m": [
+        64
+      ]
+    },
+    "secteurs": {
+      "UFa": {
+        "pages": {}
+      },
+      "UFc": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 24,
+        "hauteur_egout_max_m": null,
+        "recul_voie_min_m": 1,
+        "limites_retrait_min_m": 1.5,
+        "pages": {
+          "hauteur_max_m": [
+            66
+          ],
+          "recul_voie_min_m": [
+            64
+          ],
+          "limites_retrait_min_m": [
+            65
+          ]
+        }
+      },
+      "UFd": {
+        "habitation_neuve": "non",
+        "pages": {}
+      }
+    }
+  }
+}

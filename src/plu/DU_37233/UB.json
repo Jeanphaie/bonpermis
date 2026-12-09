@@ -1,0 +1,136 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pas du PDF). Lu : introduction p.5 à 8 et le chapitre de la zone (articles 1, 2, 6 à 10 en entier, 11 clôtures et toitures, 12 et 13 pour les chiffres). Non lus : PPRi, OAP, lexique p.96 et suivantes. Chapitre UB p.24 à 37.",
+  "document": {
+    "nom": "PLU de Saint-Pierre-des-Corps, règlement écrit, modification n°1 (12/12/2022)",
+    "partition": "DU_37233",
+    "gpu_doc_id": "bea3cc2a9f91e3d2262b7063ab3c1e28",
+    "idurba": "37233_PLU_20260408",
+    "fichier": "37233_reglement_20221212.pdf",
+    "communes": [
+      "Saint-Pierre-des-Corps"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Saint-Pierre-des-Corps",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte du Vieux-Saint-Pierre.",
+    "page": 24
+  },
+  "interdits": {
+    "texte": "Camping, caravanes, dépôts, industrie, abris précaires et modulaires, sous-sols sauf parkings collectifs, démolition des bâtiments protégés sauf exceptions, pylônes de téléphonie.",
+    "pages": [
+      25
+    ]
+  },
+  "emprise": {
+    "regle": "constructions nouvelles : 20 % du terrain pour les logements, 50 % pour les activités (sous réserve PPRi) ; abris de jardin 9 m² max ; extension d'habitation : si 20 % atteint, 30 m² supplémentaires dans la limite de 40 % du terrain",
+    "max_pct": 20,
+    "pages": [
+      30
+    ]
+  },
+  "hauteur": {
+    "regle": "10 m à l'égout (R+2+C), accordée au voisinage ; bâtiments d'activité le long de l'avenue Pompidou 12 m ; voies de moins de 6 m : sur 3 m de profondeur, hauteur au plus égale à la largeur de la voie, 4 m max ; annexes en limite séparative ne donnant pas sur la rue : 3 m, pignon à deux pentes 5 m au faîtage",
+    "max_m": 10,
+    "pages": [
+      30
+    ]
+  },
+  "recul_voie": {
+    "regle": "constructions principales dans une bande de 20 m ; ordonnancement de la rue ; sans alignement voisin : retrait entre 0 et 6 m ; au-delà de 6 m pour extensions de l'existant et annexes",
+    "pages": [
+      28
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 16 m : continu ou sur une limite, sinon H/2 min 2 m ; au-delà : sur une limite ou H/2 min 2 m ; implantation différente pour extensions et annexes",
+    "min_m": 2,
+    "pages": [
+      29
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum",
+    "min_m": 4,
+    "page": 29
+  },
+  "clotures": {
+    "regle": "sur espace public : grillage ajouré 1,60 m max, ou muret 0,50 m max surmonté d'un élément ajouré, total 1,60 m, ou mur plein 1,50 m max ; doublage seulement végétal ; coffrets intégrés dans un muret maçonné ; en limite séparative : mêmes caractéristiques, 1,80 m max ; prescriptions du PPRi à respecter",
+    "pages": [
+      32
+    ]
+  },
+  "toiture": {
+    "texte": "pas de forme imposée ; toiture terrasse admise avec acrotère traité ; toiture à deux pans : pente de 40° à 45° (hors annexes), toiture au plus 1/3 de la hauteur totale en façade principale",
+    "page": 31
+  },
+  "stationnement": {
+    "texte": "habitat individuel : stationnement des voitures sur la parcelle, sans nombre fixé ; collectif, lotissements et groupements : 1,2 place par logement jusqu'au T3, 1,5 pour T4 et T5, 2 au-delà, moitié des places couvertes",
+    "page": 35
+  },
+  "espaces_libres": {
+    "texte": "collectif 25 % d'espaces libres ; individuel 50 % des espaces libres en pleine terre ; activités 10 % d'espaces verts",
+    "page": 37
+  },
+  "vigilance": [
+    "PPRi Val de Tours : dispositions les plus contraignantes applicables ; en zone B aléa ZDE (dissipation d'énergie) les constructions neuves d'habitation sont interdites ; emprise et hauteur cumulées avec l'indice de surface de plancher et la cote PHEC du PPRi (annexe du PLU, non lue).",
+    "Emprise de 20 % pour les logements : très contraignante, à calculer avant tout projet.",
+    "Maison neuve possible (sous PPRi) ; extension possible même si plafond atteint (30 m², 40 % max)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 20,
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "bande de 20 m ; sans alignement voisin retrait 0 à 6 m",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite (bande 16 m) ou H/2 min 2 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "toiture terrasse admise ; deux pans entre 40° et 45°",
+    "stationnement_logement": "individuel : sur la parcelle ; collectif 1,2 à 2 places selon taille",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        30
+      ],
+      "hauteur_max_m": [
+        30
+      ],
+      "annexe_hauteur_max_m": [
+        30
+      ],
+      "limites_retrait_min_m": [
+        29
+      ],
+      "entre_constructions_min_m": [
+        29
+      ],
+      "cloture_voie_max_m": [
+        32
+      ],
+      "cloture_limite_max_m": [
+        32
+      ],
+      "mur_plein_max_m": [
+        32
+      ]
+    },
+    "secteurs": {}
+  }
+}

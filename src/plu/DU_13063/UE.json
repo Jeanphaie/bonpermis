@@ -1,0 +1,233 @@
+{
+  "_doc": "Fiche zone UE rédigée par Claude (agent) à partir du texte extrait du règlement (branche plu-textes). Pages = pages du PDF du règlement. Va à l'essentiel : vérifier les plans de zonage, prescriptions graphiques et OAP.",
+  "document": {
+    "nom": "PLU de Miramas, règlement écrit",
+    "partition": "DU_13063",
+    "gpu_doc_id": "adde538aa74af70825bfd35a2e6e3099",
+    "fichier": "13063_reglement_20261015.pdf",
+    "communes": [
+      "Miramas"
+    ],
+    "idurba": "13063_PLU_20261015"
+  },
+  "zone": "UE",
+  "commune": "Miramas",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques : UEa, UEb1 à UEb4 (Clésud), UEf (ferroviaire), UEm (Molières), UEp1a, UEp1b, UEp2, UEp3, UEpn (ZAC de la Péronne)",
+    "page": 80
+  },
+  "interdits": {
+    "texte": "habitation interdite sauf logement de fonction de 80 m² de SDP au plus, intégré au bâtiment, un par lot",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "recul_voie": {
+    "regle": "UEa et UEp : 5 m ; UEb : hors trouées graphiques ; UEm : H/2 min 5 m",
+    "page": 87
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum si non contigu, traité en paysage",
+    "min_m": 5,
+    "page": 88
+  },
+  "emprise": {
+    "regle": "50 % en UEa, UEf, UEm, UEp",
+    "page": 88
+  },
+  "hauteur": {
+    "regle": "UEa, UEf 12 m à l'égout ; UEb 15 m total ; UEm 15 m ; UEp1a 12 m ; UEp1b 15 m ; UEp2 18 m ; UEp3 12 m",
+    "page": 89
+  },
+  "vigilance": {
+    "texte": "Maison neuve non. UEb4 soumis au risque du dépôt de munitions ; UEpn naturel (espaces verts, voirie, rétention seulement). Vérifier sur les documents graphiques : risques (règlement risque inondation au titre III, zones F1p et F2 feu de forêt, ruissellement diffus en trame violette), marges de recul, emplacements réservés, éléments L151-19 et L151-23, linéaires de diversité commerciale, EBC, loi Barnier, bruit de l'aérodrome (zones C et D). Retraits de 4 m des canaux maîtres et 2 m des canaux secondaires. Dans les opérations d'ensemble, les règles s'appliquent à chaque lot. Hauteur mesurée du terrain naturel avant travaux, au plus bas de la façade, jusqu'à l'égout. Commune littorale (étang de Berre) : secteurs « pr » en espaces proches du rivage. Rétention des eaux de toiture imposée aux maisons (25 à 30 l/m² selon la zone pluviale). Pages OCR 3 et 17 (dispositions générales) non utilisées."
+  },
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        88
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ],
+          "recul_voie_min_m": [
+            87
+          ]
+        }
+      },
+      "UEb1": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UEb2": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UEb3": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UEb4": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UEf": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UEm": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UEp1a": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ],
+          "recul_voie_min_m": [
+            87
+          ]
+        }
+      },
+      "UEp1b": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ],
+          "recul_voie_min_m": [
+            87
+          ]
+        }
+      },
+      "UEp2": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ],
+          "recul_voie_min_m": [
+            87
+          ]
+        }
+      },
+      "UEp3": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            88
+          ],
+          "hauteur_max_m": [
+            89
+          ],
+          "recul_voie_min_m": [
+            87
+          ]
+        }
+      },
+      "UEpn": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pas du PDF). Lu : titre I p.3 à 8 et le chapitre de la zone (articles 1, 2, 6 à 11 en entier, 12 et 13 pour les chiffres). Page 1 seule en OCR (page de garde). Non lus : plans de zonage, plan des hauteurs 3.2, définitions p.118. Chapitre AU p.80 à 88.",
+  "document": {
+    "nom": "PLU de Roissy-en-Brie, règlement écrit, modification n°2 (26/06/2017)",
+    "partition": "DU_77390",
+    "gpu_doc_id": "7e18a1849e1548c38936f74e33f6cdbc",
+    "idurba": "77390_PLU_20170626",
+    "fichier": "77390_reglement_20170626.pdf",
+    "communes": [
+      "Roissy-en-Brie"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Roissy-en-Brie",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extension sud de l'urbanisation en ZAC : AUa accueil de logements, AUc équipements publics (AUce sous lignes THT), AUv aire d'accueil des gens du voyage.",
+    "page": 80
+  },
+  "interdits": {
+    "texte": "AUa : ICPE, abris de plus de 15 m², sous-sols enterrés, urbanisation à moins de 20 m du Bois des Berchères ; AUc et AUce : tout ce qui n'est pas équipement public ; AUv : habitation autre que liée à une exploitation.",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "pages": [
+      86
+    ]
+  },
+  "hauteur": {
+    "regle": "AUa, AUce, AUv : 7 m à l'égout ; toiture terrasse : façade de 2,60 m max à l'égout",
+    "pages": [
+      86
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum, ramené à 4 m en AUa (sauf garages) et à 2 m sur voies piétonnes ; pignons à l'angle de deux voies 2 m min",
+    "pages": [
+      84
+    ]
+  },
+  "limites_separatives": {
+    "regle": "AUa : dans la bande de 20 m, en retrait, sur une ou deux limites ; au-delà en retrait ; retrait égal à la hauteur à l'égout min 6 m (façade), moitié min 2,50 m (pignon) ; non applicable aux opérations groupées",
+    "pages": [
+      85
+    ]
+  },
+  "clotures": {
+    "regle": "haies avec ou sans grillage vert ou lames sur potelets, 1,80 m ; muret 0,80 m surmonté de lattes ; limites séparatives en grillage vert ; 1,80 m max partout",
+    "pages": [
+      87
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place (T1-T2), 1,5 (T3), 2 (T4 et plus) ; opérations groupées en AUa : 1 place visiteur pour 2 logements",
+    "page": 87
+  },
+  "vigilance": [
+    "Urbanisation sous forme de ZAC : maison neuve en AUa seulement dans l'opération.",
+    "AUc, AUce, AUv : pas de maison.",
+    "Toiture terrasse : 2,60 m de façade seulement, de fait rez-de-chaussée."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum (4 m en AUa sauf garages, 2 m sur voie piétonne)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "bande de 20 m : en limite possible ; retrait H min 6 m (façade) ou H/2 min 2,50 m (pignon)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "1 à 2 places selon la taille du logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        85
+      ],
+      "cloture_voie_max_m": [
+        87
+      ],
+      "cloture_limite_max_m": [
+        87
+      ],
+      "mur_plein_max_m": [
+        87
+      ]
+    },
+    "secteurs": {
+      "AUa": {
+        "hauteur_max_m": 7,
+        "recul_voie_min_m": 4,
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ],
+          "recul_voie_min_m": [
+            84
+          ]
+        }
+      },
+      "AUc": {
+        "habitation_neuve": "non"
+      },
+      "AUce": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ]
+        }
+      },
+      "AUv": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ]
+        }
+      }
+    }
+  }
+}

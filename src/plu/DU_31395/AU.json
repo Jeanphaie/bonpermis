@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : zone AU pages 80 à 91.",
+  "document": {
+    "nom": "PLU de Muret, règlement écrit",
+    "partition": "DU_31395",
+    "gpu_doc_id": "33edb4c9f6943c88d8d92518bff20bec",
+    "idurba": "31395_PLU_20240215",
+    "fichier": "31395_reglement_20240215.pdf",
+    "approbation": "2024-02-15",
+    "communes": [
+      "Muret"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Muret",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat à court terme, quartier du Pic du Ger, règles voisines de UC ; AUa îlot d'habitat de la ZAC Porte des Pyrénées ; AUb hameau d'Ox avec OAP",
+    "page": 80
+  },
+  "conditions": {
+    "texte": "Après réalisation des équipements ; en AU opération d'au moins 1 ha ou solde de zone (ou parcelles contiguës déjà construites) ; AUa et AUb compatibles avec l'OAP",
+    "page": 81
+  },
+  "recul_voie": {
+    "regle": "6 m des emprises ; A64 50 m ; voie ferrée 35 m de l'axe",
+    "min_m": 6,
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L=H/2, 3 m minimum ; en limite seulement si hauteur de 2,20 m au plus sur sablière (sans pignon) ou adossement à une construction voisine, 8 m de long au plus par limite ; opérations d'ensemble : constructions jointives admises ; piscines à 2 m des limites",
+    "page": 85,
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "emprise": {
+    "regle": "50 %",
+    "page": 86
+  },
+  "hauteur": {
+    "regle": "6 m à la sablière ; +3 m sur moins de 20 % de l'emprise",
+    "page": 86
+  },
+  "toiture": {
+    "texte": "2 versants au moins, pente 30 à 35 %, tuiles courbes ; terrasse seulement annexes de moins de 20 m² et bâtiments autres qu'habitation (30 % de la surface couverte)",
+    "page": 87
+  },
+  "clotures": {
+    "texte": "Sur voie : haie d'essences locales de 1,80 m au plus, ou mur plein de 1,60 m au plus surmonté ou non, total 1,80 m ; brise-vues interdits. Limites séparatives : 1,80 m au plus. Voies bruyantes : mur plein de 2 m admis",
+    "pages": [
+      88,
+      89
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place si logement de 30 m² ou moins, 2 places au-delà ; +0,25 place par logement en opération de plus de 20 logements",
+    "page": 90
+  },
+  "vigilance": [
+    "PPRN inondation et mouvements de terrain (2014) : prescriptions du PPRN dans les secteurs repérés (art. 1 et 2, p.5).",
+    "Périmètres de monuments historiques et ensemble urbain du centre : avis ou accord de l'ABF (p.6).",
+    "Recul de 4 m des berges des cours d'eau non busés (art. 2). Reculs spécifiques A64 (50 m habitation), RN117 et voie ferrée (35 m de l'axe pour l'habitation, 10 m minimum des emprises).",
+    "Hauteurs mesurées à la sablière (égout) ou à l'acrotère, pas au faîtage.",
+    "Règlement ancien (articles 1 à 14, COS supprimé) : vérifier les définitions avec le service urbanisme.",
+    "Maison neuve sous conditions : opération d'ensemble d'au moins 1 ha ou solde de zone ; un terrain isolé n'est constructible que si les parcelles voisines sont déjà bâties.",
+    "AUa : OAP de la ZAC Porte des Pyrénées."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; en limite si 2,20 m sur sablière ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.6,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 35 %, tuiles courbes",
+    "stationnement_logement": "1 place si logement de 30 m² ou moins, 2 places au-delà ; +0,25 place par logement en opération de plus de 20 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        86
+      ],
+      "hauteur_max_m": [
+        86
+      ],
+      "recul_voie_min_m": [
+        84
+      ],
+      "limites_retrait_min_m": [
+        85
+      ],
+      "cloture_voie_max_m": [
+        88
+      ],
+      "cloture_limite_max_m": [
+        88
+      ],
+      "mur_plein_max_m": [
+        88
+      ],
+      "piscine_limite_min_m": [
+        86
+      ]
+    },
+    "secteurs": {
+      "AUa": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pages = pages du PDF). Lu : introduction, lexique survolé, dispositions communes (pages 41 à 64 : annexes, piscines, accès, stationnement, mixité), zones U (pages 65 à 92) et AU (pages 93 à 102) en entier.",
+  "document": {
+    "nom": "PLU révisé des Clayes-sous-Bois, règlement écrit (approuvé le 23 mai 2024)",
+    "partition": "DU_78165",
+    "gpu_doc_id": "6042974b44682eb53005ae75edc586f0",
+    "idurba": "78165_PLU_20240523",
+    "fichier": "78165_reglement_20240523.pdf",
+    "communes": [
+      "Les Clayes-sous-Bois"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Les Clayes-sous-Bois",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser : AUAis (activités du Puits à Loup, schéma d'ensemble et OAP) et AUs (urbanisation stricte, toutes destinations interdites)",
+    "page": 94
+  },
+  "interdits": {
+    "texte": "AUAis : logement de gardien de 100 m² au plus, activités dans un schéma d'ensemble compatible avec l'OAP Puits à Loup ; AUs : toutes destinations interdites",
+    "pages": [
+      95,
+      96,
+      97
+    ]
+  },
+  "emprise": {
+    "regle": "AUAis : indice b, 60 %, espaces verts 30 % dont 15 % de pleine terre",
+    "page": 99
+  },
+  "hauteur": {
+    "regle": "AUAis : 16 m au point le plus haut, façade 13 m",
+    "page": 101
+  },
+  "vigilance": [
+    "Maison neuve impossible en AUAis (gardien) et AUs (fermée).",
+    "AUAis : clôture de 2,50 m au plus à l'alignement (p.102)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par tranche de 60 m² de surface de plancher, 1,95 place par logement au plus (logement social : 1 place, 0,5 à moins de 500 m d'une gare)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        48
+      ],
+      "piscine_limite_min_m": [
+        49
+      ]
+    },
+    "secteurs": {
+      "AUAis8b16": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 16,
+        "hauteur_egout_max_m": 13,
+        "hauteur_niveaux": "R+4 en toiture terrasse ou R+3+C / R+3+A",
+        "recul_voie_min_m": 5,
+        "recul_voie": "retrait de 5 m minimum ; 45 m de l'axe de la RN12",
+        "limites_retrait_min_m": null,
+        "limites": "en limite ou retrait L=h/2",
+        "entre_constructions_min_m": 6,
+        "pleine_terre_min_pct": 15,
+        "pages": {
+          "emprise_max_pct": [
+            99
+          ],
+          "hauteur_max_m": [
+            101
+          ],
+          "hauteur_egout_max_m": [
+            101
+          ],
+          "entre_constructions_min_m": [
+            100
+          ],
+          "recul_voie_min_m": [
+            100
+          ],
+          "pleine_terre_min_pct": [
+            99
+          ],
+          "cloture_voie_max_m": [
+            102
+          ]
+        },
+        "habitation_neuve": "non",
+        "cloture_voie_max_m": 2.5
+      },
+      "AUs": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

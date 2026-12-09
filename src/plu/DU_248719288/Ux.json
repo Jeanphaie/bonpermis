@@ -1,0 +1,130 @@
+{
+  "_doc": "Fiche zone Ux établie par Claude (agent) à partir du texte extrait du règlement. Règlement entièrement en pages image lues par OCR (toutes les pages [OCR]) : chiffres à vérifier sur le PDF. Lu : préambule (p.3-7) et chapitre de la zone. Pages = pages du PDF (la page imprimée vaut page PDF moins 1).",
+  "document": {
+    "nom": "PLUi du Val de Vienne, règlement écrit (révision n°2)",
+    "partition": "DU_248719288",
+    "gpu_doc_id": "87538aee0dd2b2668dabb16ae2f85437",
+    "fichier": "248719288_reglement_20221004.pdf",
+    "communes": [
+      "Aixe-sur-Vienne",
+      "Beynac",
+      "Bosmie-l'Aiguille",
+      "Burgnac",
+      "Jourgnac",
+      "Saint-Martin-le-Vieux",
+      "Saint-Priest-sous-Aixe",
+      "Saint-Yrieix-sous-Aixe",
+      "Séreilhac"
+    ],
+    "idurba": "248719288_PLUi_20260924"
+  },
+  "zone": "Ux",
+  "commune": "Aixe-sur-Vienne, Beynac, Bosmie-l'Aiguille, Burgnac, Jourgnac, Saint-Martin-le-Vieux, Saint-Priest-sous-Aixe, Saint-Yrieix-sous-Aixe, Séreilhac",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques (industrie, artisanat, commerce, services, bureaux, entrepôts).",
+    "page": 43
+  },
+  "interdits": {
+    "texte": "Habitations autres que logements de surveillance ; dépôts non liés.",
+    "page": 43
+  },
+  "habitation": {
+    "texte": "Seuls les logements de surveillance ou de gestion des activités autorisées.",
+    "page": 44
+  },
+  "emprise": {
+    "regle": "50 % (60 % avec gestion adaptée des eaux pluviales)",
+    "max_pct": 50,
+    "page": 45
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "12 m en tout point du bâtiment",
+    "page": 45
+  },
+  "recul_voie": {
+    "regle": "10 m minimum",
+    "min_m": 10,
+    "page": 44
+  },
+  "limites_separatives": {
+    "regle": "en limite d'une zone d'habitat : H/2 minimum 10 m avec bande plantée de 5 m ; ailleurs H/2 minimum 5 m",
+    "min_m": 5,
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "entre_constructions": {
+    "regle": "8 m",
+    "min_m": 8,
+    "page": 45
+  },
+  "clotures": {
+    "texte": "Sur domaine public : maçonnerie 0,80 m ou grillage doublé de haie, 2 m au total.",
+    "voie_max_m": 2,
+    "page": 46
+  },
+  "espaces_libres": {
+    "texte": "30 % de pleine terre.",
+    "pleine_terre_min_pct": 30,
+    "page": 46
+  },
+  "vigilance": [
+    "Toutes les valeurs viennent de pages OCR : relire le PDF avant de conclure sur un chiffre.",
+    "Maison neuve impossible."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 min 5 m ; min 10 m face à une zone d'habitat",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        45
+      ],
+      "hauteur_max_m": [
+        45
+      ],
+      "recul_voie_min_m": [
+        44
+      ],
+      "limites_retrait_min_m": [
+        44
+      ],
+      "entre_constructions_min_m": [
+        45
+      ],
+      "pleine_terre_min_pct": [
+        46
+      ],
+      "cloture_voie_max_m": [
+        46
+      ]
+    },
+    "secteurs": {}
+  }
+}

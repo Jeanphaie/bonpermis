@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : zone UD pages 47 à 58.",
+  "document": {
+    "nom": "PLU de Muret, règlement écrit",
+    "partition": "DU_31395",
+    "gpu_doc_id": "33edb4c9f6943c88d8d92518bff20bec",
+    "idurba": "31395_PLU_20240215",
+    "fichier": "31395_reglement_20240215.pdf",
+    "approbation": "2024-02-15",
+    "communes": [
+      "Muret"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Muret",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat résidentiel aéré, partiellement desservi par l'assainissement collectif",
+    "page": 47
+  },
+  "conditions": {
+    "texte": "Opérations d'ensemble seulement si desservies par l'assainissement collectif ; extensions mesurées",
+    "page": 48
+  },
+  "recul_voie": {
+    "regle": "6 m des emprises ; 10 m des routes départementales ; piscines 2 m",
+    "min_m": 6,
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L=H/2, 3 m minimum ; en limite seulement si hauteur de 2,20 m au plus sur sablière (sans pignon) ou adossement à une construction voisine, 8 m de long au plus par limite ; opérations d'ensemble : constructions jointives admises ; piscines à 2 m des limites",
+    "page": 52,
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "emprise": {
+    "regle": "15 %",
+    "page": 53
+  },
+  "hauteur": {
+    "regle": "6 m à la sablière",
+    "page": 53
+  },
+  "toiture": {
+    "texte": "2 versants au moins, pente 30 à 35 %, tuiles courbes ; terrasse seulement annexes de moins de 20 m² et bâtiments autres qu'habitation (30 % de la surface couverte)",
+    "page": 54
+  },
+  "clotures": {
+    "texte": "Sur voie : haie d'essences locales de 1,80 m au plus, ou mur plein de 1,60 m au plus surmonté ou non, total 1,80 m ; brise-vues interdits. Limites séparatives : 1,80 m au plus. Voies bruyantes : mur plein de 2 m admis",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place si logement de 30 m² ou moins, 2 places au-delà ; +0,25 place par logement en opération de plus de 20 logements",
+    "page": 56
+  },
+  "vigilance": [
+    "PPRN inondation et mouvements de terrain (2014) : prescriptions du PPRN dans les secteurs repérés (art. 1 et 2, p.5).",
+    "Périmètres de monuments historiques et ensemble urbain du centre : avis ou accord de l'ABF (p.6).",
+    "Recul de 4 m des berges des cours d'eau non busés (art. 2). Reculs spécifiques A64 (50 m habitation), RN117 et voie ferrée (35 m de l'axe pour l'habitation, 10 m minimum des emprises).",
+    "Hauteurs mesurées à la sablière (égout) ou à l'acrotère, pas au faîtage.",
+    "Règlement ancien (articles 1 à 14, COS supprimé) : vérifier les définitions avec le service urbanisme.",
+    "Maison neuve possible, mais emprise très faible (15 %). Assainissement autonome possible selon les secteurs."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 15,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m, 10 m des routes départementales",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; en limite si 2,20 m sur sablière ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.6,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 35 %, tuiles courbes",
+    "stationnement_logement": "1 place si logement de 30 m² ou moins, 2 places au-delà ; +0,25 place par logement en opération de plus de 20 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        53
+      ],
+      "hauteur_max_m": [
+        53
+      ],
+      "recul_voie_min_m": [
+        51
+      ],
+      "limites_retrait_min_m": [
+        52
+      ],
+      "cloture_voie_max_m": [
+        54
+      ],
+      "cloture_limite_max_m": [
+        55
+      ],
+      "mur_plein_max_m": [
+        54
+      ],
+      "piscine_limite_min_m": [
+        53
+      ]
+    },
+    "secteurs": {}
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : chapitre UB pages 25 à 35.",
+  "document": {
+    "nom": "PLU de Soisy-sous-Montmorency, règlement écrit, modification n°1",
+    "partition": "DU_95598",
+    "gpu_doc_id": "400173d3ef8a849f11045e58d98447b4",
+    "idurba": "95598_PLU_20220623",
+    "fichier": "95598_reglement_20220623.pdf",
+    "approbation": "2022-06-23",
+    "communes": [
+      "Soisy-sous-Montmorency"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Soisy-sous-Montmorency",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat de type individuel dense",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Industrie, agricole, entrepôts, garages automobiles, ICPE autorisation et enregistrement, dépôts, camping, HLL ; en zone C du PEB tout sauf l'art. UB2",
+    "page": 25
+  },
+  "conditions": {
+    "texte": "Commerce en rez-de-chaussée sous logements ou bureaux, 100 m² de plancher au plus ; artisanat complément de l'habitation d'un artisan, 100 m² au plus",
+    "page": 25
+  },
+  "acces": {
+    "texte": "Un seul accès véhicule par unité foncière ; voies nouvelles 4 m de large (4 logements ou moins), 6 m au-delà",
+    "page": 26
+  },
+  "recul_voie": {
+    "regle": "retrait d'au moins 4 m (ou alignement graphique du plan) ; 6 m au moins entre portail et porte de garage ou place couverte",
+    "min_m": 4,
+    "page": 28
+  },
+  "limites_separatives": {
+    "regle": "bande de 25 m : retrait obligatoire L=H min 6 m si ouvertures, L=H/3 min 1 m si façade aveugle ; au-delà de 25 m seulement annexes et extension mineure (moins de 30 % de la surface de plancher) ; 6 m au moins des limites de fond (piscines et abris de jardin de moins de 5 m² admis dans cette marge) ; annexes à 1 m au moins ; piscine à 2,5 m",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "entre_constructions": {
+    "regle": "8 m si ouvertures, 4 m si façade aveugle",
+    "page": 29
+  },
+  "emprise": {
+    "regle": "40 % de l'unité foncière",
+    "page": 29
+  },
+  "hauteur": {
+    "regle": "10 m au faîtage pour toits de 35° et plus ; 7 m à l'acrotère pour toits terrasses ou au faîtage pour toits de moins de 35°",
+    "pages": [
+      29
+    ]
+  },
+  "toiture": {
+    "texte": "2 ou 4 pans ; toits terrasses par exception avec insertion paysagère de qualité ; caissons de volets roulants intérieurs",
+    "page": 30
+  },
+  "clotures": {
+    "texte": "2,20 m au plus. Opérations groupées : clôtures du premier permis à l'identique. Sinon sur voie : mur bahut de 1/3 de la hauteur au plus surmonté d'une grille verticale non occultée, ou haie doublée d'un grillage sombre de 1,60 m au plus, ou mur plein d'aspect pierre ou enduit. En limite : mur, haie, mur bahut et barreaudage, ou clôture d'aspect bois",
+    "page": 31
+  },
+  "stationnement": {
+    "texte": "1 logement : 2 places dont 1 couverte ; plus d'1 logement : 1,5 place par logement dont 1 couverte",
+    "page": 32
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de biotope 0,4 dont 75 % de pleine terre ; plantations selon surface libre",
+    "page": 34
+  },
+  "vigilance": [
+    "Plan d'exposition au bruit (zone C), PPR mouvements de terrain, zones humides, périmètre de vigilance du gisement hydrothermal d'Enghien, voies bruyantes : vérifier les plans annexés (art. 2).",
+    "Espaces paysagers protégés L.151-23 au plan : seules annexes de 12 m² au plus, accès et cheminements.",
+    "Alignement graphique possible au plan de zonage (art. 6).",
+    "Hauteur mesurée au point le plus élevé, ouvrages techniques inclus, cheminées exclues.",
+    "Maison neuve possible. La règle de hauteur dépend du type de toit : 10 m au faîtage seulement avec pente de 35° ou plus, sinon 7 m.",
+    "Division : règles appréciées lot par lot (R.151-21), sauf dans les OAP."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum (ou alignement graphique), 6 m devant le garage",
+    "limites_retrait_min_m": 1,
+    "limites": "retrait obligatoire dans la bande de 25 m : L=H min 6 m avec ouvertures, L=H/3 min 1 m si aveugle ; 6 m des limites de fond",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "conditions",
+    "pente_toit": "2 ou 4 pans ; 10 m si pente de 35° ou plus, 7 m sinon",
+    "stationnement_logement": "1 logement : 2 places dont 1 couverte ; plus d'1 logement : 1,5 place par logement dont 1 couverte",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        29
+      ],
+      "hauteur_max_m": [
+        29
+      ],
+      "hauteur_egout_max_m": [
+        29
+      ],
+      "recul_voie_min_m": [
+        28
+      ],
+      "limites_retrait_min_m": [
+        28
+      ],
+      "entre_constructions_min_m": [
+        29
+      ],
+      "cloture_voie_max_m": [
+        31
+      ],
+      "cloture_limite_max_m": [
+        31
+      ],
+      "piscine_limite_min_m": [
+        29
+      ]
+    },
+    "secteurs": {}
+  }
+}

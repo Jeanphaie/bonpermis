@@ -1,0 +1,189 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (95572_reglement_20260625.pdf). Pages = pages du PDF. Lu : chapitres 1 et 2.1 (destinations, implantation, emprise, hauteur) de chaque zone U et AU, et par recherche ciblée les toitures, clôtures, pleine terre et stationnement (p.40 à 232). Les tableaux de destinations (pictogrammes autorisé / sous condition / interdit) ne sont pas lisibles dans le texte extrait : seules les conditions écrites ont été lues. Pages OCR 35, 209, 264 non utilisées.",
+  "document": {
+    "nom": "PLU de Saint-Ouen-l'Aumône, règlement (modification simplifiée n°1)",
+    "partition": "DU_95572",
+    "gpu_doc_id": "99db437473b1e48eca8404188028f731",
+    "idurba": "95572_PLU_20260625",
+    "fichier": "95572_reglement_20260625.pdf",
+    "approbation": "2026-06-25",
+    "communes": [
+      "Saint-Ouen-l'Aumône"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Saint-Ouen-l'Aumône",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Espace urbain central ; UAa avenue de Verdun, UAb rue de Paris, UAs extension de la clinique du Parc.",
+    "pages": [
+      40
+    ]
+  },
+  "destinations": {
+    "texte": "Restauration nouvelle interdite en UAa et UAb ; pas de transformation de commerce en logement en rez-de-chaussée le long des linéaires commerciaux ; UAs : logement seulement pour le fonctionnement ou le gardiennage des équipements d'enseignement, santé et action sociale.",
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "recul_voie": {
+    "texte": "Reculs du plan ou d'alignement ; à défaut à l'alignement, en front bâti continu ; attique en retrait de 1,50 m ; 2 m le long des chemins piétons.",
+    "pages": [
+      43
+    ]
+  },
+  "limites_separatives": {
+    "texte": "D'une limite latérale à l'autre (front bâti) sans baies sur limite ; à l'arrière du front bâti et en fond de terrain : L = H, 5 m minimum, ou H/2 et 3,50 m si sans baies ; piscines 2 m.",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "entre_constructions": {
+    "texte": "H du plus haut, 5 m minimum ; 4 m ou 3,50 m selon les baies.",
+    "pages": [
+      45
+    ]
+  },
+  "emprise": {
+    "texte": "Bande de 50 m depuis l'alignement : 50 % (UA, UAa, UAb), 70 % (UAs) ; au-delà, seulement un abri de moins de 10 m² et 2,20 m.",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "hauteur": {
+    "texte": "Au faîtage : UA 16 m et R+3+C ou attique ; UAa 9 m R+1+C ; UAb 12 m R+2+C ; UAs 15 m (7 m à l'égout et 9,50 m au faîtage rue du Parc) ; annexes 3,60 m.",
+    "pages": [
+      46
+    ]
+  },
+  "toiture": {
+    "texte": "Au moins deux pans de 30° à 45° ; terrasses et Mansart interdites ; attique couvert d'une toiture de 10° à 25°.",
+    "pages": [
+      48
+    ]
+  },
+  "clotures": {
+    "texte": "2 m maximum.",
+    "pages": [
+      49
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre 15 % (10 % en UAs) ; 1 arbre pour 100 m².",
+    "pages": [
+      53
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places jusqu'à 130 m² de plancher, puis 1 place par tranche de 30 m², plafond 2,25 places par logement ; logement social 1 place",
+    "pages": [
+      59
+    ]
+  },
+  "vigilance": [
+    "Tableaux des destinations illisibles dans le texte extrait (pictogrammes) : vérifier dans le PDF que la destination du projet est autorisée.",
+    "PPRI de la vallée de l'Oise (PPRIVO) : hauteurs comptées depuis la cote du premier plancher utile ; zones jaunes et autres du PPRI à vérifier.",
+    "Marges de recul et zones non aedificandi de la RN 184 et de l'A 15 au plan de zonage ; 20 m du rail des voies ferrées ; berges de l'Oise.",
+    "Secteurs d'intérêt architectural (article 2.2.2) et hameau d'Épluches / bords de l'Oise (secteurs 1 et 2 du plan) : règles de hauteur et d'aspect propres.",
+    "Au-delà de 50 m de profondeur, terrain inconstructible sauf un abri de 10 m² (p.46)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 16,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3+C",
+    "annexe_hauteur_max_m": 3.6,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement (front bâti) sauf recul porté au plan",
+    "limites_retrait_min_m": 3.5,
+    "limites": "front bâti d'une limite latérale à l'autre ; sinon H (5 m min) ou H/2 (3,50 m min) sans baies",
+    "entre_constructions_min_m": 3.5,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "interdit",
+    "pente_toit": "2 pans minimum, 30° à 45°",
+    "stationnement_logement": "2 places jusqu'à 130 m² de plancher, puis 1 place par tranche de 30 m², plafond 2,25 places par logement ; logement social 1 place",
+    "valeurs_au_plan": [
+      "recul_voie"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        45
+      ],
+      "hauteur_max_m": [
+        46
+      ],
+      "annexe_hauteur_max_m": [
+        46
+      ],
+      "limites_retrait_min_m": [
+        44
+      ],
+      "entre_constructions_min_m": [
+        45
+      ],
+      "piscine_limite_min_m": [
+        44
+      ],
+      "pleine_terre_min_pct": [
+        53
+      ],
+      "cloture_voie_max_m": [
+        49
+      ],
+      "cloture_limite_max_m": [
+        49
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            46
+          ]
+        }
+      },
+      "UAb": {
+        "hauteur_max_m": 12,
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            46
+          ]
+        }
+      },
+      "UAs": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 15,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "emprise_max_pct": [
+            45
+          ],
+          "hauteur_max_m": [
+            46
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : zone UC pages 60 à 71.",
+  "document": {
+    "nom": "PLUi Sud-Hérault, règlement écrit",
+    "partition": "DU_200042653",
+    "gpu_doc_id": "cdce0b2d785d474ac677b3446c1bbfe5",
+    "idurba": "200042653_PLUi_20230124",
+    "fichier": "200042653_reglement_20230124.pdf",
+    "approbation": "2023-01-24",
+    "communes": [
+      "Assignan",
+      "Babeau-Bouldoux",
+      "Capestang",
+      "Cazedarnes",
+      "Cébazan",
+      "Cessenon-sur-Orb",
+      "Creissan",
+      "Cruzy",
+      "Montels",
+      "Montouliers",
+      "Pierrerue",
+      "Poilhes",
+      "Prades-sur-Vernazobre",
+      "Puisserguier",
+      "Quarante",
+      "Saint-Chinian",
+      "Villespassans"
+    ]
+  },
+  "zone": "UC",
+  "commune": "17 communes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions pavillonnaires ; UCa non raccordé à l'assainissement collectif ; UCb commerce interdit",
+    "page": 60
+  },
+  "recul_voie": {
+    "regle": "Erreur probable du règlement : le paragraphe « voies et emprises publiques » reprend le texte des limites séparatives (3 m et moitié de la différence d'altitude) ; garages en limite de voie soumis au gestionnaire de voirie",
+    "page": 63
+  },
+  "limites_separatives": {
+    "regle": "L = 3 m au moins et au moins la moitié de la différence d'altitude ; en limite si 4 m de haut au plus, adossement à un bâtiment de gabarit identique, ou opération d'ensemble",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "hauteur": {
+    "regle": "sommet 8,50 m ; annexes 4 m",
+    "page": 64
+  },
+  "toiture": {
+    "texte": "tuile canal ou tuile maçonnée de teinte traditionnelle, pente 25 à 35 %, génoises en tuiles canal ; débords en pignon interdits ; terrasses sur les annexes (30 % de la toiture au plus) ; maison entièrement en toit terrasse possible si bonne intégration, hors périmètre de protection",
+    "page": 65
+  },
+  "clotures": {
+    "texte": "Mur plein de 1,80 m au plus, ou mur-bahut de 80 cm au plus surmonté d'un dispositif à claire-voie, total 1,80 m",
+    "page": 68
+  },
+  "stationnement": {
+    "texte": "2 places par logement sur la parcelle, + 1/2 place par logement en opération d'ensemble",
+    "page": 70
+  },
+  "vigilance": [
+    "PPRi ou, à défaut, atlas des zones inondables ; risque feu de forêt : débroussaillement (arrêté annexé) et RDDECI.",
+    "Piscines : bassin à 1 m au moins des voies et des limites, mesuré au fil de l'eau (dispositions communes p.17).",
+    "Emprise au sol non réglementée dans les zones U et AU.",
+    "Hauteur mesurée au sommet de la construction (hauteur absolue).",
+    "Clôture soumise à autorisation d'urbanisme si la commune l'a instituée ; clôture en dur enduite (p.20).",
+    "Pas de règle chiffrée propre à une commune relevée : la fiche vaut pour toutes les communes du PLUi.",
+    "Recul sur voie ambigu (texte erroné) : retenir 3 m par prudence et faire confirmer par le service instructeur.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 8.5,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "texte ambigu : 3 m minimum probable",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m minimum et L au moins H/2 (différence d'altitude) ; en limite si 4 m de haut au plus ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, tuile canal",
+    "stationnement_logement": "2 places par logement sur la parcelle, + 1/2 place par logement en opération d'ensemble",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        64
+      ],
+      "annexe_hauteur_max_m": [
+        64
+      ],
+      "limites_retrait_min_m": [
+        63
+      ],
+      "cloture_voie_max_m": [
+        68
+      ],
+      "cloture_limite_max_m": [
+        68
+      ],
+      "mur_plein_max_m": [
+        68
+      ],
+      "piscine_limite_min_m": [
+        17
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "pages": {}
+      },
+      "UCb": {
+        "pages": {}
+      }
+    }
+  }
+}

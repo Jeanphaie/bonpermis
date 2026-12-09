@@ -1,0 +1,162 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pages = pages du PDF). Lu : sommaire, chapitres 1 à 11 (zones U et AU) : destinations, articles 4 (implantation), 5 (emprise, hauteur), 6 (toitures, clôtures), 7 (pleine terre), 8 (stationnement) ; titre I (dispositions générales) survolé.",
+  "document": {
+    "nom": "PLUi Cœur Haute Lande, règlement écrit (approuvé le 28 novembre 2024)",
+    "partition": "DU_200069656",
+    "gpu_doc_id": "644538c338d06dc8e35e1a44ff5fa06f",
+    "idurba": "200069656_PLUi_20241128",
+    "fichier": "200069656_reglement_20241128.pdf",
+    "communes": [
+      "Argelouse",
+      "Belhade",
+      "Bélis",
+      "Brocas",
+      "Callen",
+      "Canenx-et-Réaut",
+      "Cère",
+      "Commensacq",
+      "Escource",
+      "Garein",
+      "Labouheyre",
+      "Labrit",
+      "Liposthey",
+      "Luglon",
+      "Luxey",
+      "Maillères",
+      "Mano",
+      "Moustey",
+      "Pissos",
+      "Sabres",
+      "Saugnac-et-Muret",
+      "Le Sen",
+      "Solférino",
+      "Sore",
+      "Trensacq",
+      "Vert"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Argelouse, Belhade, Bélis, Brocas, Callen, Canenx-et-Réaut, Cère, Commensacq, Escource, Garein, Labouheyre, Labrit, Liposthey, Luglon, Luxey, Maillères, Mano, Moustey, Pissos, Sabres, Saugnac-et-Muret, Le Sen, Solférino, Sore, Trensacq, Vert",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Périphéries des bourgs, habitat : UF1 lotissements de densité moyenne (secteur UFn à Luxey), UF2 périphéries extérieures peu denses",
+    "page": 76
+  },
+  "emprise": {
+    "regle": "Brocas, Labouheyre, Labrit, Luxey, Moustey, Pissos, Sabres, Saugnac-et-Muret, Sore : UF1 50/40 %, UF2 40/30 % ; Belhade, Bélis, Callen, Cère, Commensacq, Escource, Garein, Liposthey, Luglon, Maillères, Solférino, Trensacq : UF1 40/30 %, UF2 35/25 % ; Argelouse, Canenx-et-Réaut, Le Sen, Mano, Vert : 35/25 % (terrain de 750 m² ou moins / plus) ; +10 % si performance thermique",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "hauteur": {
+    "regle": "6 m à l'égout ou à l'acrotère, R+1 ; annexes 4 m",
+    "page": 85
+  },
+  "clotures": {
+    "regle": "sur voie 1,50 m (UF1) ou 1,20 m (UF2) ; en limite murs de 1 m (UF1) ou 60 cm (UF2), total 1,80 m (UF1) ou 1,60 m (UF2)",
+    "pages": [
+      93,
+      94
+    ]
+  },
+  "espaces_libres": {
+    "texte": "pleine terre (habitation) : UF1 20 à 30 %, UF2 30 à 40 % selon la surface (tableau variable selon les communes)",
+    "page": 95
+  },
+  "stationnement": {
+    "texte": "1 place par logement de moins de 70 m² de surface de plancher, 1,5 de 70 à 100 m², 2 au-delà ; 0,5 à 1 place pour les logements sociaux près de la gare de Labouheyre",
+    "page": 97
+  },
+  "vigilance": [
+    "PLUi de 26 communes : les zones UC1, UC2, UC3 et les tableaux d'emprise de UF sont rattachés à des groupes de communes nommés dans le règlement ; pas d'autre règle chiffrée propre à une commune relevée.",
+    "Aléas (article 7 des dispositions générales) : interface avec un aléa fort de feu de forêt, remontées de nappes, retrait-gonflement des argiles ; reculs des RD hors agglomération (15 à 50 m de l'axe selon la catégorie), 100 m de l'A63.",
+    "Cours d'eau : 10 m de la limite ; fossés : 5 m ; berges des cours d'eau domaniaux : 15 m. Éléments de patrimoine inventoriés au plan.",
+    "Emprise au sol et pleine terre varient selon la surface du terrain (et +10 % d'emprise pour une construction plus performante que la RT) : pas de valeur unique.",
+    "Emprise au sol par groupes de communes (p.84-85) : à lire avec la commune du terrain.",
+    "Secteur UFn (Luxey) : festivaliers et stationnement temporaire, non présent dans les libellés du Géoportail."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (moins pour s'aligner sur les voisins, ou en UF1 le long des voies internes d'opération) ; 15 m des voies ferrées",
+    "limites_retrait_min_m": 3,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "38 à 50 % en tuile ; terrasse sur 30 % de la toiture au plus",
+    "stationnement_logement": "1 place par logement de moins de 70 m² de surface de plancher, 1,5 de 70 à 100 m², 2 au-delà ; 0,5 à 1 place pour les logements sociaux près de la gare de Labouheyre",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        85
+      ],
+      "annexe_hauteur_max_m": [
+        85
+      ],
+      "recul_voie_min_m": [
+        81
+      ],
+      "limites_retrait_min_m": [
+        82,
+        83
+      ],
+      "piscine_limite_min_m": [
+        82,
+        83
+      ]
+    },
+    "secteurs": {
+      "UF1": {
+        "limites": "bande de 0 à 15 m : une seule limite latérale ; au-delà seules les annexes de 3,50 m en limite ; sinon 3 m",
+        "entre_constructions_min_m": 3,
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.8,
+        "pages": {
+          "entre_constructions_min_m": [
+            84
+          ],
+          "cloture_voie_max_m": [
+            93
+          ],
+          "cloture_limite_max_m": [
+            94
+          ]
+        }
+      },
+      "UF2": {
+        "limites": "construction principale sur une seule limite latérale ; annexes de 3,50 m en limite ; sinon 3 m",
+        "entre_constructions_min_m": 4,
+        "cloture_voie_max_m": 1.2,
+        "cloture_limite_max_m": 1.6,
+        "pages": {
+          "entre_constructions_min_m": [
+            84
+          ],
+          "cloture_voie_max_m": [
+            93
+          ],
+          "cloture_limite_max_m": [
+            94
+          ]
+        }
+      }
+    }
+  }
+}

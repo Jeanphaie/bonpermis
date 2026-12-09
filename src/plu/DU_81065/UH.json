@@ -1,0 +1,112 @@
+{
+  "_doc": "Fiche zone UH du PLU de Castres (Tarn), établie à partir du texte OCR du règlement écrit (pages lues : 45 à 49).",
+  "document": {
+    "nom": "PLU de Castres, règlement écrit (modification n°7 du 22 décembre 2020)",
+    "partition": "DU_81065",
+    "gpu_doc_id": "b05ff7122561df1318aa9e4bbcc0c731",
+    "idurba": "81065_PLU_20230105",
+    "fichier": "81065_reglement_20230105.pdf",
+    "approbation": "2023-01-05",
+    "communes": [
+      "Castres"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Castres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hameaux extérieurs desservis par l'assainissement collectif : La Caulié, Campans, Hauterive, La Combelié, Lacaze Haute, Lambert, Puech-Auriol.",
+    "page": 45
+  },
+  "interdits": {
+    "texte": "Aléa fort de mouvement de terrain, ICPE à autorisation, camping, caravaning, carrières, dépôts, HLL.",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait minimum de 4 m de l'alignement ou implantation identique aux voisins.",
+    "min_m": 4,
+    "page": 47
+  },
+  "limites_separatives": {
+    "regle": "Dans une bande de 15 m depuis l'alignement, en limite autorisée ; au-delà, en limite seulement en adossement à une construction voisine de hauteur équivalente ; sinon L = H/2, 3 m minimum. Annexes et extensions de 3,50 m au faîtage et 30 m² au plus : aucune distance.",
+    "min_m": 3,
+    "page": 47
+  },
+  "emprise": {
+    "regle": "Habitations 70 % ; mixte 100 % si dépassement en rez-de-chaussée ; activités 100 %.",
+    "max_pct": 70,
+    "page": 48
+  },
+  "hauteur": {
+    "regle": "Hauteur des voisins ; en présence de voisins plus hauts, jamais plus de R+2 ou 9 m à l'égout.",
+    "max_m": 9,
+    "page": 48
+  },
+  "clotures": {
+    "texte": "Murs de clôture : 1,40 m en limite du domaine public, 1,20 m en limite séparative.",
+    "page": 48
+  },
+  "stationnement": {
+    "texte": "Logement de moins de 60 m² : 1 place ; plus de 60 m² : 2 places ; plus 20 % visiteurs.",
+    "page": 49
+  },
+  "vigilance": [
+    "Toutes les pages du règlement sont des pages scannées lues par OCR : chiffres à revérifier sur le PDF avant un dépôt.",
+    "PPR inondation de Castres et PPR retrait-gonflement des argiles ; secteurs de mouvement de terrain en aléa fort repérés au plan : toute construction nouvelle et extension y sont interdites (art. 1 de chaque zone).",
+    "Règlement ancien (articles 1 à 14, avant 2016) : les orientations d'aménagement (pièce 3) et les OAP entrées de ville peuvent modifier les reculs.",
+    "Date du document au Géoportail (2023-01-05) postérieure à la page de garde (modification n°7 du 22/12/2020) : mises à jour possibles non vues.",
+    "Hauteurs de clôture données pour les murs (1,40 m sur domaine public, 1,20 m en limite)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ou implantation des voisins",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite dans une bande de 15 m, au-delà adossement ; sinon H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": 1.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement de plus de 60 m² + 20 % visiteurs",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        48
+      ],
+      "hauteur_max_m": [
+        48
+      ],
+      "recul_voie_min_m": [
+        47
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        48
+      ],
+      "cloture_limite_max_m": [
+        48
+      ]
+    },
+    "secteurs": {}
+  }
+}

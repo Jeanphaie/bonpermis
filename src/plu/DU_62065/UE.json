@@ -1,0 +1,123 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (aucune page OCR). Pages = pages du PDF (la page imprimée vaut page PDF + 1). Dispositions générales lues pages 1 à 8 ; chapitre de zone lu en entier sauf articles 3, 4 et 16 survolés.",
+  "document": {
+    "nom": "PLU d'Avion, règlement écrit (version approbation)",
+    "partition": "DU_62065",
+    "gpu_doc_id": "efa4404445aad525c26861660d4cdd4f",
+    "idurba": "62065_PLU_20161013",
+    "fichier": "62065_reglement_20161013.pdf",
+    "approbation": "2016-10-13",
+    "communes": [
+      "Avion"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Avion",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités, commerces, bureaux et installations classées. Secteur UEa : zone industrielle « les 14 ».",
+    "page": 33
+  },
+  "interdits": {
+    "texte": "Habitation sauf logement de surveillance ; carrières ; camping ; caravanes ; bâtiments agricoles ; dépôts (sauf en UEa).",
+    "page": 33
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de l'unité foncière ; non réglementé en UEa",
+    "page": 36
+  },
+  "hauteur": {
+    "max_m": 14,
+    "mesure": "au faîtage ; 8 m sous lignes THT ; non réglementé en UEa",
+    "page": 37
+  },
+  "recul_voie": {
+    "regle": "10 m de l'axe des voies ; UEa : 15 m de la voie primaire ; 10 m de la RD40",
+    "page": 35
+  },
+  "limites_separatives": {
+    "regle": "en limite possible (sauf limite avec zone d'habitat) pour une hauteur de 3,50 m en limite ; sinon H/2 min 5 m",
+    "min_m": 5,
+    "pages": [
+      35,
+      36
+    ]
+  },
+  "clotures": {
+    "texte": "partie pleine 1 m, grilles ou haies jusqu'à 2 m ; UEa grillage de 2 m max à l'alignement",
+    "page": 37
+  },
+  "vigilance": [
+    "Risques : cavités souterraines et argiles, plan annexe risque à consulter ; puits de mine avec rayon non aedificandi de 10 m (p.33, 39).",
+    "Reculs SNCF : 2 m de la limite légale du domaine ferroviaire, 10 m pour les bâtiments avec pièces habitables.",
+    "Éléments de patrimoine repérés au plan de zonage : travaux soumis à déclaration préalable. Clôtures soumises à déclaration préalable sur toute la commune (p.7).",
+    "idurba des zones au Géoportail non renseigné : le zonage publié pourrait ne pas venir exactement de ce document.",
+    "Habitation seulement pour le personnel de surveillance ou de gardiennage (p.34) : pas de maison neuve.",
+    "Recul compté depuis l'axe des voies et non depuis l'alignement (p.35)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 14,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m de l'axe des voies",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite si hauteur en limite de 3,50 m au plus (sauf contre zone d'habitat) ; sinon H/2 min 5 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        36
+      ],
+      "hauteur_max_m": [
+        37
+      ],
+      "limites_retrait_min_m": [
+        36
+      ],
+      "entre_constructions_min_m": [
+        36
+      ],
+      "cloture_voie_max_m": [
+        37
+      ],
+      "cloture_limite_max_m": [
+        37
+      ],
+      "mur_plein_max_m": [
+        37
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "recul_voie_min_m": 15,
+        "mur_plein_max_m": null,
+        "pages": {
+          "recul_voie_min_m": [
+            35
+          ]
+        }
+      }
+    }
+  }
+}

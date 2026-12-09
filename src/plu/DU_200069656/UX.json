@@ -1,0 +1,155 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pages = pages du PDF). Lu : sommaire, chapitres 1 à 11 (zones U et AU) : destinations, articles 4 (implantation), 5 (emprise, hauteur), 6 (toitures, clôtures), 7 (pleine terre), 8 (stationnement) ; titre I (dispositions générales) survolé.",
+  "document": {
+    "nom": "PLUi Cœur Haute Lande, règlement écrit (approuvé le 28 novembre 2024)",
+    "partition": "DU_200069656",
+    "gpu_doc_id": "644538c338d06dc8e35e1a44ff5fa06f",
+    "idurba": "200069656_PLUi_20241128",
+    "fichier": "200069656_reglement_20241128.pdf",
+    "communes": [
+      "Argelouse",
+      "Belhade",
+      "Bélis",
+      "Brocas",
+      "Callen",
+      "Canenx-et-Réaut",
+      "Cère",
+      "Commensacq",
+      "Escource",
+      "Garein",
+      "Labouheyre",
+      "Labrit",
+      "Liposthey",
+      "Luglon",
+      "Luxey",
+      "Maillères",
+      "Mano",
+      "Moustey",
+      "Pissos",
+      "Sabres",
+      "Saugnac-et-Muret",
+      "Le Sen",
+      "Solférino",
+      "Sore",
+      "Trensacq",
+      "Vert"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Argelouse, Belhade, Bélis, Brocas, Callen, Canenx-et-Réaut, Cère, Commensacq, Escource, Garein, Labouheyre, Labrit, Liposthey, Luglon, Luxey, Maillères, Mano, Moustey, Pissos, Sabres, Saugnac-et-Muret, Le Sen, Solférino, Sore, Trensacq, Vert",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques : UXc commerce, UXc1 proximité (Liposthey), UXd activités diversifiées, UXi industrie et logistique, UXr renouvellement (Garein)",
+    "page": 162
+  },
+  "interdits": {
+    "texte": "Logement interdit sauf UXc1 (une seule construction neuve avec logement, extension de 30 %) et UXd à Sabres (extension de 25 % des logements existants)",
+    "page": 165
+  },
+  "vigilance": [
+    "Maison neuve impossible sauf en UXc1 (une seule construction).",
+    "Hauteurs de UXc1 et UXr non relevées (suite de la p.171)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "UXc, UXd, UXi : 5 m des voies internes d'opération, 10 m des autres voies ; 15 m des voies ferrées et cyclables",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite sauf contre une zone d'habitat, agricole ou naturelle (ou à moins de 10 m) ; sinon recul de 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        170
+      ],
+      "entre_constructions_min_m": [
+        170
+      ],
+      "cloture_voie_max_m": [
+        176
+      ],
+      "cloture_limite_max_m": [
+        177
+      ]
+    },
+    "secteurs": {
+      "UXc": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            171
+          ]
+        }
+      },
+      "UXc1": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 50,
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou recul de 3 m",
+        "recul_voie": "5 m de la RD43 ; alignement ou 3 m de la RD10E",
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "limites_retrait_min_m": [
+            170
+          ]
+        }
+      },
+      "UXd": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            171
+          ]
+        }
+      },
+      "UXi": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "pages": {
+          "emprise_max_pct": [
+            171
+          ],
+          "hauteur_max_m": [
+            171
+          ]
+        }
+      },
+      "UXr": {
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "recul_voie": "5 m de la RD834, ailleurs non réglementé",
+        "emprise_texte": "pas d'extension de l'emprise existante"
+      }
+    }
+  }
+}

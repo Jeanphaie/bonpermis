@@ -1,0 +1,112 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : zone AUf pages 101 à 112 (articles 1, 2, 9 et 10).",
+  "document": {
+    "nom": "PLU de Muret, règlement écrit",
+    "partition": "DU_31395",
+    "gpu_doc_id": "33edb4c9f6943c88d8d92518bff20bec",
+    "idurba": "31395_PLU_20240215",
+    "fichier": "31395_reglement_20240215.pdf",
+    "approbation": "2024-02-15",
+    "communes": [
+      "Muret"
+    ]
+  },
+  "zone": "AUf",
+  "commune": "Muret",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; AUfa ZAC Porte des Pyrénées (OAP), AUfb activités aéronautiques, AUfc, AUfd activités industrielles",
+    "page": 101
+  },
+  "interdits": {
+    "texte": "Habitation, sauf extension de 50 m² et logement de gardien de 50 m² ; AUfa habitat selon l'OAP de la ZAC",
+    "page": 102
+  },
+  "emprise": {
+    "regle": "50 %",
+    "page": 108
+  },
+  "hauteur": {
+    "regle": "10 m à la sablière et 15 m toiture comprise ; AUfc 16 m (25 m au droit de la prescription) ; AUfd 16 m ; AUfa 19 m",
+    "pages": [
+      108,
+      109
+    ]
+  },
+  "vigilance": [
+    "Maison neuve non (gardien seulement), sauf en AUfa selon l'OAP de la ZAC Porte des Pyrénées.",
+    "PEB de l'aérodrome Muret-Lherm (courbes B, C, D)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        108
+      ],
+      "hauteur_max_m": [
+        108
+      ],
+      "hauteur_egout_max_m": [
+        108
+      ]
+    },
+    "secteurs": {
+      "AUfa": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 19,
+        "hauteur_egout_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ]
+        }
+      },
+      "AUfb": {
+        "pages": {}
+      },
+      "AUfc": {
+        "hauteur_max_m": 16,
+        "hauteur_egout_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            108
+          ]
+        }
+      },
+      "AUfd": {
+        "hauteur_max_m": 16,
+        "hauteur_egout_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            108
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) à partir du texte extrait du règlement. Lu en entier : dispositions communes (p.5-37, PPRi et risques survolés), chapitre de la zone, annexe 1 stationnement (p.139-140). Pages = pages du PDF (page imprimée + 1 ; chapitre UD en fin de document).",
+  "document": {
+    "nom": "PLU de Tarascon, règlement écrit (DPMEC centre d'incendie et de secours)",
+    "partition": "DU_13108",
+    "gpu_doc_id": "64d17bb510f8f1a48b89d9151a2e777c",
+    "fichier": "13108_reglement_20231130.pdf",
+    "approbation": "2023-11-30",
+    "communes": [
+      "Tarascon"
+    ],
+    "idurba": "13108_PLU_20231130"
+  },
+  "zone": "UC",
+  "commune": "Tarascon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Deuxième couronne autour du centre-ville, habitat individuel groupé dominant. UC1 : premier temps du projet communal ; UC2 : second temps, lié à la qualification des digues du Rhône (RAR), très limité par le PPRi.",
+    "page": 61
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière, commerce de gros, locaux techniques des administrations, industrie, entrepôt, ICPE non liées, HLL, caravanes, campings, éoliennes.",
+    "page": 62
+  },
+  "habitation": {
+    "texte": "Programmes de 5 logements et plus : 25 % de logements locatifs sociaux (QPV du centre ancien exonérés). Servitudes de mixité sociale de 40 % sur certains secteurs (plan). Logement neuf ou rénové : 24 m² et 56,4 m³ habitables minimum.",
+    "page": 63
+  },
+  "emprise": {
+    "regle": "50 % de l'unité foncière hors bassins et plages de piscines (+10 % pour exemplarité énergétique)",
+    "max_pct": 50,
+    "pages": [
+      66,
+      69
+    ]
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "3 niveaux et 9 m, en tout point des façades, du sol naturel à l'égout ou à l'acrotère ; dépassement pour le niveau refuge du PPRi",
+    "page": 66
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement ; Implantation dérogatoire pour une construction d'habitat isolée, ses annexes ou une extension : à l'alignement et en limite séparative si la hauteur absolue ne dépasse pas 4,50 m (toiture à pans) ou 3,30 m (toiture terrasse), en rez-de-chaussée, sur 5,50 m de linéaire au plus, ou si adossée à une construction voisine comparable ; dans une opération d'ensemble, selon le plan de composition (retrait de 1,90 m minimum).",
+    "min_m": 4,
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L = H/2 minimum 3 m ; Implantation dérogatoire pour une construction d'habitat isolée, ses annexes ou une extension : à l'alignement et en limite séparative si la hauteur absolue ne dépasse pas 4,50 m (toiture à pans) ou 3,30 m (toiture terrasse), en rez-de-chaussée, sur 5,50 m de linéaire au plus, ou si adossée à une construction voisine comparable ; dans une opération d'ensemble, selon le plan de composition (retrait de 1,90 m minimum). Piscines non réglementées.",
+    "min_m": 3,
+    "page": 65
+  },
+  "entre_constructions": {
+    "regle": "1,90 m minimum",
+    "min_m": 1.9,
+    "page": 66
+  },
+  "clotures": {
+    "texte": "Sauf disposition contraire du PPRi : mur bahut de 0,40 m au plus surmonté d'une grille ou d'un grillage à claire-voie, ou grillage seul, ou haie ; 2 m au total maximum ; portail de même hauteur (0,50 m de marge pour les piliers). OAP trame verte : même règle sur voie et en limite privée, haie doublant de 1,80 m au plus.",
+    "max_m": 2,
+    "mur_plein_max_m": 0.4,
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de non-imperméabilisation 40 % ; un arbre de haute tige pour 100 m².",
+    "page": 68
+  },
+  "stationnement": {
+    "texte": "Annexe 1 : habitation 2 places par logement plus 1 place par tranche complète de 100 m² de surface de plancher créée, plus 1 place banalisée par tranche de 3 logements ; portail en recul de 5 m minimum de la voie ; logement social 1 place.",
+    "pages": [
+      70,
+      139
+    ]
+  },
+  "vigilance": [
+    "PPRi du Rhône approuvé le 09/02/2017 : toutes les constructions neuves, extensions et remblais doivent d'abord être admis par le PPRi (zones rouges R1, R2, R2A, RH ; bleues B1, B2 ; ESM) ; le PLU ne fait que s'y ajouter.",
+    "UC2 : aménagements et constructions limités par le PPRi jusqu'à la qualification des ouvrages de protection (p.61).",
+    "Annexes et petites extensions en limite ou à l'alignement seulement si 4,50 m (pans) ou 3,30 m (terrasse) de hauteur absolue et 5,50 m de linéaire.",
+    "Piscines : implantation non réglementée.",
+    "Maison neuve possible en UC1 (sous PPRi)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "3 niveaux maximum",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; alignement possible pour constructions de 4,50 m (pans) ou 3,30 m (terrasse) sur 5,50 m",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m ; en limite si 4,50 m (pans) ou 3,30 m (terrasse) de haut et 5,50 m de long, ou adossé",
+    "entre_constructions_min_m": 1.9,
+    "pleine_terre_min_pct": 40,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.4,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement + 1 par tranche complète de 100 m² de surface de plancher + 1 banalisée pour 3 logements ; portail en recul de 5 m",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        66
+      ],
+      "hauteur_max_m": [
+        66
+      ],
+      "recul_voie_min_m": [
+        64
+      ],
+      "limites_retrait_min_m": [
+        65
+      ],
+      "entre_constructions_min_m": [
+        66
+      ],
+      "pleine_terre_min_pct": [
+        68
+      ],
+      "cloture_voie_max_m": [
+        66
+      ],
+      "cloture_limite_max_m": [
+        66
+      ],
+      "mur_plein_max_m": [
+        66
+      ]
+    },
+    "secteurs": {
+      "UC1": {},
+      "UC2": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

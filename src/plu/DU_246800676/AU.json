@@ -1,0 +1,114 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement (88 pages, sans OCR). Pages = pages du PDF (identiques à la pagination imprimée). Lus : règles générales p. 7 à 17, chapitres UP, US, UC, UE, AU p. 29 à 70. Lexique (CBS, pleine terre) p. 71 et suivantes non relu en détail. Les indices 1, 2, 3 correspondent aux secteurs Haute-Vallée, Pôle d'ancrage et Avant-Vallée, portés directement par les libellés de zone : pas de variante par commune nécessaire.",
+  "document": {
+    "nom": "PLUi de la Vallée de la Doller et du Soultzbach, règlement écrit (modification n°1 du 16/09/2026)",
+    "partition": "DU_246800676",
+    "gpu_doc_id": "223844b5329423d3f19315bff305f2cf",
+    "idurba": "246800676_PLUi_20261109",
+    "fichier": "246800676_reglement_20261109.pdf",
+    "approbation": "2026-09-16",
+    "communes": [
+      "Burnhaupt-le-Bas",
+      "Burnhaupt-le-Haut",
+      "Dolleren",
+      "Guewenheim",
+      "Kirchberg",
+      "Lauw",
+      "Masevaux-Niederbruck",
+      "Le Haut Soultzbach",
+      "Oberbruck",
+      "Rimbach-près-Masevaux",
+      "Sentheim",
+      "Sewen",
+      "Sickert",
+      "Soppe-le-Bas",
+      "Wegscheid"
+    ]
+  },
+  "zone": "AU",
+  "commune": "PLUi (15 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs à urbaniser : AUp, AUs, AUe ouverts, régis par les règles de la zone U correspondant à l'indice (UP, US, UE) et par les OAP ; AUu non constructible à l'horizon du PLUi.",
+    "page": 69
+  },
+  "renvoi": {
+    "texte": "Pour AUp et AUs, les chiffres dépendent du secteur Haute-Vallée, Pôle d'ancrage ou Avant-Vallée de la commune (UP1/UP2/UP3, US1/US2/US3) ; le règlement ne donne pas la liste des communes par secteur : prendre la zone U voisine de même indice.",
+    "pages": [
+      69,
+      70
+    ]
+  },
+  "vigilance": [
+    "AUp et AUs : maison possible selon l'OAP et les règles UP ou US du secteur de la commune.",
+    "AUe : activités, pas de maison.",
+    "AUu : inconstructible.",
+    "PPRi du bassin versant de la Doller annulé le 8/02/2018 : vérifier les risques d'inondation connus (règle générale I.1 b : en secteur de risque, pas d'occupation accroissant le risque).",
+    "Clôtures soumises à déclaration (délibération du 15/06/2022) : sur rue 1,50 m maximum, mur bahut 1 m maximum, ajourées au-delà de 1 m (10 cm entre lames) ; en limite séparative 2 m (p. 14).",
+    "Règle générale d'éclairement (II.2 b, p. 12) : préserver un cône d'éclairement des pièces principales voisines, applicable à toute implantation.",
+    "Annexes : à 20 m au plus de la construction principale (10 m pour les annexes à une extension) (p. 12).",
+    "Recul de 6 m des berges de la Doller et du Soultzbach (5 m cours d'eau temporaires), 10 m des lisières forestières ; haies monospécifiques interdites (p. 14).",
+    "Bâtiments à préserver repérés au plan : démolition interdite, toiture d'origine conservée (p. 12, 13).",
+    "OAP sectorielles et OAP Paysage et Patrimoine à respecter."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon la zone U de même indice et l'OAP",
+    "limites_retrait_min_m": null,
+    "limites": "selon la zone U de même indice",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        14
+      ],
+      "cloture_limite_max_m": [
+        14
+      ],
+      "mur_plein_max_m": [
+        14
+      ]
+    },
+    "secteurs": {
+      "AUp": {
+        "habitation_neuve": "conditions"
+      },
+      "AUs": {
+        "habitation_neuve": "conditions"
+      },
+      "AUe": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 16,
+        "pages": {
+          "hauteur_max_m": [
+            66
+          ]
+        }
+      },
+      "AUu": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

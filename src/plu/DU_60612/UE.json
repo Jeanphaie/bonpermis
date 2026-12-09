@@ -1,0 +1,125 @@
+{
+  "_doc": "Fiche lue dans le texte extrait du règlement (pas d'OCR). Pages = pages du PDF (le numéro imprimé en pied de page vaut page PDF moins 3).",
+  "document": {
+    "nom": "PLU de Senlis, règlement (modification n°4)",
+    "partition": "DU_60612",
+    "gpu_doc_id": "0e1342af2ebb39838cfca72bf73a8f9b",
+    "idurba": "60612_PLU_20170716",
+    "fichier": "60612_reglement_20170716.pdf",
+    "approbation": "2017-07-16",
+    "communes": [
+      "Senlis"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Senlis",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; UEa commerce, UEb centre d'exploitation de l'autoroute, UEc parc des Portes de Senlis",
+    "page": 61
+  },
+  "interdits": {
+    "texte": "Habitation sauf logement de direction ou de surveillance nécessaire ; agricole ; logistique hors UEc ; commerce hors UEa.",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "recul_voie": {
+    "regle": "10 m minimum ; 35 m le long de l'A1",
+    "min_m": 10,
+    "page": 68
+  },
+  "limites_separatives": {
+    "regle": "sur une limite au plus ; retrait = hauteur, min 6 m",
+    "page": 68
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 69
+  },
+  "hauteur": {
+    "texte": "10 m au point le plus haut ; UEc selon l'OAP",
+    "page": 69
+  },
+  "clotures": {
+    "texte": "grillage sombre doublé d'une haie ; UEc 2 m max en treillis soudé vert ; plaques béton interdites",
+    "page": 71
+  },
+  "espaces_libres": {
+    "texte": "15 % du terrain en espaces paysagers",
+    "page": 74
+  },
+  "vigilance": [
+    "Pas de maison : seul un logement de surveillance.",
+    "Le PLU ne s'applique pas dans le secteur sauvegardé (PSMV de 1965) du centre-ville (p.6).",
+    "Hauteur totale = du sol fini (après travaux) au point le plus haut ; terrain en pente ou en contre-haut : mesure depuis une ligne entre le trottoir et le terrain à 18 m (articles 10, annexe du titre 6).",
+    "Risques repérés au plan : inondation (Nonette, Aunette), marnières et cavités, pollution des sols, bruit des infrastructures ; 5 m minimum de la tête de berge des cours d'eau (articles 2 et 7).",
+    "Abords de monuments historiques très étendus à Senlis : avis de l'ABF fréquent.",
+    "Plan de zonage non disponible ici : OAP, linéaires commerciaux, éléments de patrimoine L.123-1-5 §7 à vérifier."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m ; 35 m le long de l'A1",
+    "limites_retrait_min_m": 6,
+    "limites": "sur une limite au plus ; retrait = H min 6 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        69
+      ],
+      "hauteur_max_m": [
+        69
+      ],
+      "recul_voie_min_m": [
+        68
+      ],
+      "limites_retrait_min_m": [
+        68
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "pages": {}
+      },
+      "UEb": {
+        "pages": {}
+      },
+      "UEc": {
+        "hauteur_max_m": null,
+        "hauteur_texte": "selon l'OAP",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "cloture_voie_max_m": [
+            71
+          ],
+          "cloture_limite_max_m": [
+            71
+          ]
+        }
+      }
+    }
+  }
+}

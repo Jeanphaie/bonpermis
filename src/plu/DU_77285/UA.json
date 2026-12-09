@@ -1,0 +1,177 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : zone UA pages 35 à 50, lexique hauteur pages 17-18. Titre 2 (dispositions communes, p.25 à 32) non relu.",
+  "document": {
+    "nom": "PLU du Mée-sur-Seine, règlement écrit, modification n°1",
+    "partition": "DU_77285",
+    "gpu_doc_id": "f803ba88515a8a0a71d6a228efec2d03",
+    "idurba": "77285_PLU_20221013",
+    "fichier": "77285_reglement_20221013.pdf",
+    "approbation": "2022-10-13",
+    "communes": [
+      "Le Mée-sur-Seine"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Le Mée-sur-Seine",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat individuel ; UAa densification à favoriser ; UAb quais, densification et animation commerciale",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôt, carrières, dépôts incompatibles, camping, HLL, stationnement de caravanes ; changement de destination des commerces en rez-de-chaussée sur les axes commerciaux",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "emprise": {
+    "regle": "UA 30 % ; UAa et UAb 45 %",
+    "page": 39
+  },
+  "hauteur": {
+    "regle": "UA et UAa : 7 m (R+1 ou R+1+combles) ; UAb : 12 m ; annexes 4 m",
+    "page": 39
+  },
+  "recul_voie": {
+    "regle": "dans une bande de 25 m : à l'alignement ou en recul de 5 m au moins (alignement alors restitué par un mur de clôture) ; césure obligatoire au-delà de 20 m de façade",
+    "page": 40
+  },
+  "limites_separatives": {
+    "regle": "sur une ou plusieurs limites latérales ou en retrait : 3 m (2,50 m dans la continuité du bâti) si façade aveugle, 6 m avec baies ; 6 m au moins du fond de parcelle (abris de jardin de moins de 8 m² admis) ; piscines à 2 m",
+    "page": 42,
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "bande": {
+    "texte": "Au-delà de 25 m : seulement des annexes, à 2 m des limites latérales et 6 m du fond",
+    "page": 43
+  },
+  "entre_constructions": {
+    "regle": "4 m entre façades aveugles, D=H min 8 m sinon",
+    "page": 43
+  },
+  "toiture": {
+    "texte": "toits terrasses admis s'ils sont fonctionnalisés (énergie renouvelable, végétalisation, agriculture urbaine ou rétention des eaux pluviales) ; toits en pente d'aspect tuile vieillie ou ardoise",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "clotures": {
+    "texte": "Sur voie 1,80 m au plus : mur plein maçonné, grillage doublé de haie, ou mur-bahut de 0,60 m surmonté d'une grille ou de lisses ; portail en retrait de 2,50 m. Limites séparatives : 1,80 m au plus",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "espaces_libres": {
+    "texte": "UA : 50 % d'espaces libres dont 30 % de pleine terre ; UAa : 30 % dont 10 % ; UAb : 30 % dont 20 %",
+    "page": 47
+  },
+  "stationnement": {
+    "texte": "1 place couverte par logement à moins de 500 m d'une gare ; au-delà 1 place couverte (60 m² ou moins) ou 1,5 place (plus de 60 m²)",
+    "page": 49
+  },
+  "vigilance": [
+    "Tableau des destinations (art. 1) en pictogrammes illisibles dans le texte extrait : destinations interdites déduites des articles 1 et 2 et du caractère de zone ; à vérifier sur le PDF.",
+    "PPRN Vallée de la Seine (inondation) et aléa retrait-gonflement des argiles (étude de sol obligatoire en aléa moyen ou fort) ; voies bruyantes.",
+    "Aucune construction à moins de 5 m des espaces boisés classés.",
+    "Hauteur mesurée au faîtage ou à l'acrotère (lexique p.17-18).",
+    "Clôtures sur voie soumises à déclaration préalable ; portails en retrait de 2,50 m de l'alignement ; passages pour la petite faune (15 x 15 cm tous les 10 m).",
+    "Maison neuve possible dans la bande de 25 m."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 7,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m minimum, bande de 25 m",
+    "limites_retrait_min_m": 2.5,
+    "limites": "en limite ou retrait 3 m (2,50 m en continuité) aveugle, 6 m avec baies ; fond 6 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "1 place couverte par logement à moins de 500 m d'une gare ; au-delà 1 place couverte (60 m² ou moins) ou 1,5 place (plus de 60 m²)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        39
+      ],
+      "hauteur_max_m": [
+        39
+      ],
+      "annexe_hauteur_max_m": [
+        39
+      ],
+      "limites_retrait_min_m": [
+        42
+      ],
+      "entre_constructions_min_m": [
+        43
+      ],
+      "pleine_terre_min_pct": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        46
+      ],
+      "cloture_limite_max_m": [
+        46
+      ],
+      "mur_plein_max_m": [
+        46
+      ],
+      "piscine_limite_min_m": [
+        43
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "emprise_max_pct": 45,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "emprise_max_pct": [
+            39
+          ],
+          "pleine_terre_min_pct": [
+            47
+          ]
+        }
+      },
+      "UAb": {
+        "emprise_max_pct": 45,
+        "hauteur_max_m": 12,
+        "hauteur_niveaux": null,
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            39
+          ],
+          "hauteur_max_m": [
+            39
+          ],
+          "pleine_terre_min_pct": [
+            47
+          ]
+        }
+      }
+    }
+  }
+}

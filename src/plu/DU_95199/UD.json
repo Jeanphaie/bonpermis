@@ -1,0 +1,134 @@
+{
+  "_doc": "Fiche lue dans le texte extrait du règlement (pas d'OCR). Pages = pages du PDF (identiques à la pagination imprimée).",
+  "document": {
+    "nom": "PLU de Domont, règlement écrit",
+    "partition": "DU_95199",
+    "gpu_doc_id": "b0076c0c8d5566c671d24e2fa4c5fceb",
+    "idurba": "95199_PLU_20240703",
+    "fichier": "95199_reglement_20240703.pdf",
+    "approbation": "2024-07-03",
+    "communes": [
+      "Domont"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Domont",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu pavillonnaire résidentiel ; secteur UDe d'équipements publics",
+    "page": 89
+  },
+  "interdits": {
+    "texte": "En UDe : logement, hébergement et hébergement touristique interdits (sauf logement de gardiennage lié aux équipements, 1/3 de l'emprise). opérations de 15 logements et plus : 30 % de la surface de plancher en logement social (hors UDe).",
+    "pages": [
+      90,
+      91,
+      92,
+      93
+    ]
+  },
+  "recul_voie": {
+    "regle": "UD : construction principale dans une marge de 4 à 15 m des voies (recul des voisins admis) ; UDe : alignement ou 1 m min",
+    "page": 96
+  },
+  "limites_separatives": {
+    "regle": "fond de terrain 4 m ; latérales selon la largeur du terrain : moins de 12 m, en limite ou 2 m ; 12 à 20 m, en limite ou 4 m ; plus de 20 m, 4 m des deux limites ; au-delà de 15 m, en limite si 5 m de haut sur 5 m de façade ; UDe 2 m",
+    "page": 97
+  },
+  "emprise": {
+    "max_pct": 40,
+    "page": 95
+  },
+  "hauteur": {
+    "texte": "9 m au faîtage ou à l'attique, R+1+combles (R+2 en toiture terrasse selon le texte) ; 10 m avec commerce en RDC ; abris 2,20 m",
+    "page": 95
+  },
+  "toiture": {
+    "texte": "toits à pentes de 30 à 45° (pente plus faible pour annexes, vérandas, petits bâtiments) ; toitures terrasses interdites (le texte de la hauteur évoque pourtant les toitures terrasses)",
+    "page": 99
+  },
+  "espaces_libres": {
+    "texte": "55 % d'espaces perméables",
+    "page": 107
+  },
+  "stationnement": {
+    "texte": "2 places par logement + 1 par 20 m² d'emprise ajoutée",
+    "page": 109
+  },
+  "vigilance": [
+    "Recul de 4 à 15 m : bande d'implantation, pas de maison en fond de terrain au-delà de 15 m.",
+    "Toitures terrasses interdites (p.99) alors que l'article hauteur prévoit R+2 en toiture terrasse (p.95) : contradiction interne.",
+    "Hauteur mesurée du terrain naturel avant travaux au point le plus haut, en tout point, par paliers de 5 m sur terrain en pente ; cheminées 1 m au-dessus du faîtage au plus.",
+    "Clôtures (toutes zones) : 2 m max sur voie, partie pleine d'une clôture mixte 1 m max, maçonneries pleines non mixtes 1 m max ; 2 m en limite (hauteur de la clôture sur rue dans les 5 premiers mètres) ; ajourées d'au moins 1 cm ; portail 4 m de large max, un portail et un portillon par terrain ; occultations interdites sur rue.",
+    "Plans graphiques non disponibles ici : patrimoine bâti repéré (démolition interdite, cahier de prescriptions), arbres et parcs, linéaires commerciaux, axes de ruissellement, zone de gypse.",
+    "En cas de contradiction entre normes de même valeur, la plus restrictive s'applique (p.4)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "marge de 4 à 15 m",
+    "limites_retrait_min_m": 2,
+    "limites": "selon largeur : < 12 m en limite ou 2 m ; 12-20 m en limite ou 4 m ; > 20 m 4 m ; fond 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "interdit",
+    "pente_toit": "30 à 45°",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        106
+      ],
+      "cloture_limite_max_m": [
+        106
+      ],
+      "mur_plein_max_m": [
+        106
+      ],
+      "emprise_max_pct": [
+        95
+      ],
+      "hauteur_max_m": [
+        95
+      ],
+      "recul_voie_min_m": [
+        96
+      ],
+      "limites_retrait_min_m": [
+        97
+      ],
+      "piscine_limite_min_m": [
+        97
+      ]
+    },
+    "secteurs": {
+      "UDe": {
+        "habitation_neuve": "non",
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 1 m minimum",
+        "limites_retrait_min_m": 2,
+        "limites": "2 m de toutes les limites",
+        "pages": {
+          "limites_retrait_min_m": [
+            97
+          ]
+        }
+      }
+    }
+  }
+}

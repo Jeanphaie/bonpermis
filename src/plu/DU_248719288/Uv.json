@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone Uv établie par Claude (agent) à partir du texte extrait du règlement. Règlement entièrement en pages image lues par OCR (toutes les pages [OCR]) : chiffres à vérifier sur le PDF. Lu : préambule (p.3-7) et chapitre de la zone. Pages = pages du PDF (la page imprimée vaut page PDF moins 1).",
+  "document": {
+    "nom": "PLUi du Val de Vienne, règlement écrit (révision n°2)",
+    "partition": "DU_248719288",
+    "gpu_doc_id": "87538aee0dd2b2668dabb16ae2f85437",
+    "fichier": "248719288_reglement_20221004.pdf",
+    "communes": [
+      "Aixe-sur-Vienne",
+      "Beynac",
+      "Bosmie-l'Aiguille",
+      "Burgnac",
+      "Jourgnac",
+      "Saint-Martin-le-Vieux",
+      "Saint-Priest-sous-Aixe",
+      "Saint-Yrieix-sous-Aixe",
+      "Séreilhac"
+    ],
+    "idurba": "248719288_PLUi_20260924"
+  },
+  "zone": "Uv",
+  "commune": "Aixe-sur-Vienne, Beynac, Bosmie-l'Aiguille, Burgnac, Jourgnac, Saint-Martin-le-Vieux, Saint-Priest-sous-Aixe, Saint-Yrieix-sous-Aixe, Séreilhac",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones denses des villages, hameaux et groupes bâtis anciens hors bourgs ; caractère et morphologie à préserver.",
+    "pages": [
+      4,
+      35
+    ]
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières ; autres activités des secteurs secondaire et tertiaire ; hébergement, commerce de gros, cinéma, équipements sportifs ; commerces et artisanat sauf extension ou changement de destination ; dépôts, mobile homes, carrières.",
+    "page": 35
+  },
+  "habitation": {
+    "texte": "Habitation non interdite (aucune condition de densité).",
+    "pages": [
+      35,
+      36
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 37
+  },
+  "hauteur": {
+    "max_m": 7,
+    "mesure": "7 m à l'égout du toit. Hauteur mesurée du sol naturel existant à l'égout du toit ou à l'acrotère.",
+    "page": 37
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou recul de 5 m maximum ; annexes de moins de 4 m et 30 m² au-delà possibles",
+    "page": 36
+  },
+  "limites_separatives": {
+    "regle": "en limite ou d=H/2 minimum 3 m ; piscines 1,50 m margelles comprises ; Annexes de moins de 4 m au faîtage et de moins de 30 m² : recul de 1,50 m minimum des limites sans ouverture directe vers la limite.",
+    "min_m": 3,
+    "page": 37
+  },
+  "toiture": {
+    "texte": "Tuile terre cuite rouge vieilli ou similaire, ardoise là où elle existe ; pas de mention de toiture terrasse dans le chapitre.",
+    "page": 39
+  },
+  "facades": {
+    "texte": "Couleurs des façades et menuiseries dans le nuancier départemental (annexe p.102 et suivantes) ; blanc, gris foncé et anthracite admis pour les menuiseries (hors Ua1, Ua2, abords MH et sites) ; matériaux à enduire non laissés bruts.",
+    "page": 39
+  },
+  "clotures": {
+    "texte": "Sur le domaine public : maçonnerie de pierre ou enduite de 0,80 m au plus (hors soutènement), ou palissade ou grillage doublé ou non d'une haie, 2 m au total maximum ; ou mur bahut de 0,80 m surmonté d'un grillage ou d'une palissade, 2 m au total ; murets de pierre existants conservés. Pas de règle chiffrée en limite séparative.",
+    "voie_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "page": 39
+  },
+  "stationnement": {
+    "texte": "1 place par logement, sur le terrain ou à proximité immédiate ; rénovation et changement de destination non réglementés.",
+    "page": 40
+  },
+  "vigilance": [
+    "Toutes les valeurs viennent de pages OCR : relire le PDF avant de conclure sur un chiffre.",
+    "Bande d'implantation : alignement ou 5 m maximum depuis la voie (recul maximal).",
+    "Toiture terrasse non prévue en Uv (le texte lu ne la cite pas).",
+    "Distances de réciprocité agricoles dérogatoires reportées au plan (Beynac, Burgnac, Saint-Yrieix-sous-Aixe, Saint-Priest-sous-Aixe), p.6.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou recul de 5 m maximum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 min 3 m ; petites annexes 1,50 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": 1.5,
+    "toit_plat": null,
+    "pente_toit": "tuile rouge vieilli ou ardoise, pas de pente chiffrée",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        37
+      ],
+      "limites_retrait_min_m": [
+        37
+      ],
+      "cloture_voie_max_m": [
+        39
+      ],
+      "mur_plein_max_m": [
+        39
+      ],
+      "piscine_limite_min_m": [
+        37
+      ]
+    },
+    "secteurs": {}
+  }
+}

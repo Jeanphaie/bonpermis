@@ -1,0 +1,118 @@
+{
+  "_doc": "Fiche zone 1AUH du PLU de Castres (Tarn), établie à partir du texte OCR du règlement écrit (pages lues : 105 à 111).",
+  "document": {
+    "nom": "PLU de Castres, règlement écrit (modification n°7 du 22 décembre 2020)",
+    "partition": "DU_81065",
+    "gpu_doc_id": "b05ff7122561df1318aa9e4bbcc0c731",
+    "idurba": "81065_PLU_20230105",
+    "fichier": "81065_reglement_20230105.pdf",
+    "approbation": "2023-01-05",
+    "communes": [
+      "Castres"
+    ]
+  },
+  "zone": "1AUH",
+  "commune": "Castres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Urbanisation future à court terme après mise en place des réseaux, en continuité urbaine (Beaumont, Sicardens Bas, La Badayre, Villegagne) ou autour des hameaux ; assainissement autonome admis sous conditions. Toute division foncière doit faire l'objet d'une opération d'aménagement d'ensemble. Sous-secteurs 1AUHk (activités existantes admises, habitation interdite) et 1AUHu (implantation particulière).",
+    "page": 105
+  },
+  "interdits": {
+    "texte": "Industrie (sauf 1AUHk), entrepôts commerciaux, grands commerces, agriculture, groupes d'habitations (sauf aménagement d'un bâtiment existant), carrières, HLL, camping. 1AUHk : habitation interdite.",
+    "pages": [
+      105,
+      106
+    ]
+  },
+  "recul_voie": {
+    "regle": "1AUH : Hors bande urbaine : 75 m de l'axe des routes à grande circulation, 35 m des routes de catégorie 1, 15 m (20 m avec arbres d'alignement) des catégories 2 et 3, 12 m des autres voies, 6 m des berges ; implantation identique aux voisins possible. 1AUHu : retrait de 4 m de l'alignement (ou autre option non relue).",
+    "page": 108
+  },
+  "limites_separatives": {
+    "regle": "1AUH : retrait H/2, 3 m minimum (en limite seulement en adossement) ; annexes de 3,50 m et 30 m² sans distance. 1AUHu : en limite dans une bande de 15 m.",
+    "min_m": 3,
+    "pages": [
+      108,
+      109
+    ]
+  },
+  "emprise": {
+    "regle": "Sans objet",
+    "page": 109
+  },
+  "hauteur": {
+    "regle": "Hauteur des voisins ; en présence de voisins plus hauts, jamais plus de R+1 ou 7 m à l'égout.",
+    "max_m": 7,
+    "page": 109
+  },
+  "toiture": {
+    "texte": "Toitures des habitations : pente maximale de 35 %.",
+    "page": 110
+  },
+  "clotures": {
+    "texte": "Clôtures à dominante végétale ; murs admis en bordure de voie publique jusqu'à 1,20 m.",
+    "page": 110
+  },
+  "stationnement": {
+    "texte": "2 places par logement ; 1 place en 1AUHu.",
+    "page": 110
+  },
+  "vigilance": [
+    "Toutes les pages du règlement sont des pages scannées lues par OCR : chiffres à revérifier sur le PDF avant un dépôt.",
+    "PPR inondation de Castres et PPR retrait-gonflement des argiles ; secteurs de mouvement de terrain en aléa fort repérés au plan : toute construction nouvelle et extension y sont interdites (art. 1 de chaque zone).",
+    "Règlement ancien (articles 1 à 14, avant 2016) : les orientations d'aménagement (pièce 3) et les OAP entrées de ville peuvent modifier les reculs.",
+    "Date du document au Géoportail (2023-01-05) postérieure à la page de garde (modification n°7 du 22/12/2020) : mises à jour possibles non vues.",
+    "Toute division foncière doit passer par une opération d'aménagement d'ensemble (p.105).",
+    "1AUHk : habitation interdite (p.106)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "reculs depuis l'axe des voies (12 m voies ordinaires) ; 1AUHu 4 m de l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m (en limite si adossement) ; 1AUHu en limite dans une bande de 15 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "35 % maximum pour les habitations",
+    "stationnement_logement": "2 places par logement (1 en 1AUHu)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        109
+      ],
+      "limites_retrait_min_m": [
+        108
+      ],
+      "mur_plein_max_m": [
+        110
+      ]
+    },
+    "secteurs": {
+      "1AUHk": {
+        "habitation_neuve": "non",
+        "pages": {}
+      },
+      "1AUHu": {
+        "recul_voie": "retrait de 4 m de l'alignement",
+        "pages": {}
+      }
+    }
+  }
+}

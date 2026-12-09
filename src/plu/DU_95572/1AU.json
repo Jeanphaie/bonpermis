@@ -1,0 +1,98 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (95572_reglement_20260625.pdf). Pages = pages du PDF. Lu : chapitres 1 et 2.1 (destinations, implantation, emprise, hauteur) de chaque zone U et AU, et par recherche ciblée les toitures, clôtures, pleine terre et stationnement (p.40 à 232). Les tableaux de destinations (pictogrammes autorisé / sous condition / interdit) ne sont pas lisibles dans le texte extrait : seules les conditions écrites ont été lues. Pages OCR 35, 209, 264 non utilisées.",
+  "document": {
+    "nom": "PLU de Saint-Ouen-l'Aumône, règlement (modification simplifiée n°1)",
+    "partition": "DU_95572",
+    "gpu_doc_id": "99db437473b1e48eca8404188028f731",
+    "idurba": "95572_PLU_20260625",
+    "fichier": "95572_reglement_20260625.pdf",
+    "approbation": "2026-06-25",
+    "communes": [
+      "Saint-Ouen-l'Aumône"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Saint-Ouen-l'Aumône",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC Liesse 2 : 1AUa et 1AUa1 habitat, activités et équipements ; 1AUb et 1AUb1 activités économiques.",
+    "pages": [
+      213
+    ]
+  },
+  "volumetrie": {
+    "texte": "Alignement ou recul de 3 m minimum en 1AUa ; emprise 75 % ; hauteur R+4 (R+4+A le long de la RD 14) en 1AUa, 16 m en 1AUb.",
+    "pages": [
+      215,
+      216,
+      219
+    ]
+  },
+  "vigilance": [
+    "Constructions dans le cadre de la ZAC Liesse 2 ; OAP.",
+    "1AUb : activités, pas de maison.",
+    "Tableaux des destinations illisibles dans le texte extrait (pictogrammes) : vérifier dans le PDF que la destination du projet est autorisée.",
+    "PPRI de la vallée de l'Oise (PPRIVO) : hauteurs comptées depuis la cote du premier plancher utile ; zones jaunes et autres du PPRI à vérifier."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 75,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m minimum (1AUa)",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        216
+      ]
+    },
+    "secteurs": {
+      "1AUa": {
+        "hauteur_niveaux": "R+4",
+        "pages": {}
+      },
+      "1AUa1": {
+        "hauteur_niveaux": "R+4",
+        "pages": {}
+      },
+      "1AUb": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 16,
+        "pages": {
+          "hauteur_max_m": [
+            216
+          ]
+        }
+      },
+      "1AUb1": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 16,
+        "pages": {
+          "hauteur_max_m": [
+            216
+          ]
+        }
+      }
+    }
+  }
+}

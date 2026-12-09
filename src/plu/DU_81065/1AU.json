@@ -1,0 +1,118 @@
+{
+  "_doc": "Fiche zone 1AU du PLU de Castres (Tarn), établie à partir du texte OCR du règlement écrit (pages lues : 91 à 97).",
+  "document": {
+    "nom": "PLU de Castres, règlement écrit (modification n°7 du 22 décembre 2020)",
+    "partition": "DU_81065",
+    "gpu_doc_id": "b05ff7122561df1318aa9e4bbcc0c731",
+    "idurba": "81065_PLU_20230105",
+    "fichier": "81065_reglement_20230105.pdf",
+    "approbation": "2023-01-05",
+    "communes": [
+      "Castres"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Castres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à court terme, essentiellement habitat, urbanisée au fur et à mesure des équipements internes. Sous-secteur 1AUe : équipements publics (secteur de la Pause, sud de Lameilhé).",
+    "page": 91
+  },
+  "interdits": {
+    "texte": "Activités sauf hôtels, commerces et bureaux sans nuisances ; camping, carrières, ICPE à autorisation, caravanes isolées, affouillements, HLL. Habitation admise sous réserve des réseaux nécessaires.",
+    "pages": [
+      91,
+      92
+    ]
+  },
+  "recul_voie": {
+    "regle": "Hors bande urbaine : 75 m de l'axe des routes à grande circulation, 35 m des routes de catégorie 1, 15 m (20 m avec arbres d'alignement) des catégories 2 et 3, 12 m des autres voies, 6 m des berges ; implantation identique aux voisins possible.",
+    "page": 94
+  },
+  "limites_separatives": {
+    "regle": "Dans une bande de 15 m depuis l'alignement, en limite autorisée ; au-delà, en limite seulement en adossement à une construction voisine de hauteur équivalente ; sinon L = H/2, 3 m minimum. Annexes et extensions de 3,50 m au faîtage et 30 m² au plus : aucune distance.",
+    "min_m": 3,
+    "page": 94
+  },
+  "emprise": {
+    "regle": "50 % maximum.",
+    "max_pct": 50,
+    "page": 95
+  },
+  "hauteur": {
+    "regle": "R+1 ou 7 m à l'égout du toit, combles compris. 1AUe : R+2 ou 12 m à l'égout.",
+    "max_m": 7,
+    "page": 95
+  },
+  "clotures": {
+    "texte": "Murs de clôture : 1,40 m maximum ; non réglementé en 1AUe.",
+    "page": 95
+  },
+  "stationnement": {
+    "texte": "Logement de moins de 25 m² de surface de plancher : 1 place ; plus de 25 m² : 2 places ; plus 20 % pour les visiteurs.",
+    "page": 96
+  },
+  "vigilance": [
+    "Toutes les pages du règlement sont des pages scannées lues par OCR : chiffres à revérifier sur le PDF avant un dépôt.",
+    "PPR inondation de Castres et PPR retrait-gonflement des argiles ; secteurs de mouvement de terrain en aléa fort repérés au plan : toute construction nouvelle et extension y sont interdites (art. 1 de chaque zone).",
+    "Règlement ancien (articles 1 à 14, avant 2016) : les orientations d'aménagement (pièce 3) et les OAP entrées de ville peuvent modifier les reculs.",
+    "Date du document au Géoportail (2023-01-05) postérieure à la page de garde (modification n°7 du 22/12/2020) : mises à jour possibles non vues.",
+    "Construction subordonnée à la mise en place des réseaux nécessaires (p.92) ; orientations d'aménagement à respecter.",
+    "Recul de 12 m depuis l'axe des voies ordinaires (OCR p.94) : très contraignant, à vérifier sur le PDF."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "reculs depuis l'axe : 75 m grande circulation, 35 m cat. 1, 15 à 20 m cat. 2-3, 12 m autres voies ; ou implantation des voisins",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite dans une bande de 15 m, au-delà adossement ; sinon H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.4,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement de plus de 25 m² + 20 % visiteurs",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        95
+      ],
+      "hauteur_max_m": [
+        95
+      ],
+      "limites_retrait_min_m": [
+        94
+      ],
+      "mur_plein_max_m": [
+        95
+      ]
+    },
+    "secteurs": {
+      "1AUe": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2",
+        "pages": {
+          "hauteur_max_m": [
+            95
+          ]
+        }
+      }
+    }
+  }
+}

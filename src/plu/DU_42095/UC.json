@@ -1,0 +1,139 @@
+{
+  "_doc": "Fiche zone UC du PLU de Firminy, rédigée par Claude (agent) à partir du texte extrait du règlement (dispositions générales pages 7 à 14 et pages 33 à 39 lues, texte natif ; les pages 5 et 15 en OCR ne sont que des intercalaires). Règlement ancien (articles 1 à 14, SHON, COS).",
+  "document": {
+    "nom": "PLU de Firminy, règlement écrit (modification du 1er octobre 2013)",
+    "partition": "DU_42095",
+    "gpu_doc_id": "d67374660e459e74acb6583b5c0bec82",
+    "fichier": "42095_reglement_20131001.pdf",
+    "idurba": "42095_PLU_20131001",
+    "communes": [
+      "Firminy"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Firminy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat individuel de densité moyenne à faible ; UCz : quartier des Noyers (ZPPAUP) ; UCin inondable.",
+    "page": 33
+  },
+  "piscines": {
+    "texte": "Piscine à moins de 30 m de l'habitation, une seule par propriété, 50 m² au plus (plages, local technique et couverture compris).",
+    "page": 34
+  },
+  "secteur_UCz": {
+    "texte": "Extensions de 50 m² d'emprise au plus, contiguës et intégrées à la pente ; reconstruction dans l'emprise démolie plus 50 m².",
+    "page": 34
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en retrait (espace traité) ; future déviation RD500 : 35 m de l'axe pour l'habitation, 25 m pour le reste",
+    "pages": [
+      35,
+      36
+    ]
+  },
+  "limites_separatives": {
+    "regle": "retrait au moins égal à H, minimum 3 m (H/2 si pignon aveugle) ; bande de 0 à 3 m possible si 4 m au plus en limite, adossement ou maisons groupées",
+    "min_m": 3,
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "CES 0,40 ; UCz non réglementé",
+    "page": 37
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m ; annexes 3,50 m ; UCz : ZPPAUP",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "toiture": {
+    "texte": "pente de 30 % à 50 % si toiture en pente ; tuiles rouge uni ; autres toitures possibles selon le site",
+    "page": 38
+  },
+  "clotures": {
+    "max_m": 1.7,
+    "regle": "sur voie : mur plein en pierre ou enduit de 1,20 m au plus, éventuellement surmonté d'une claire-voie, 1,70 m au total ; grillage sur rue interdit ; en limite séparative : clôtures pleines de 1,20 m au plus (hauteur totale non fixée)",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement, plus 1 par logement sur les parties communes des groupes d'habitations.",
+    "page": 39
+  },
+  "vigilance": [
+    "Maison neuve possible ; en UCz seulement extensions de 50 m² et reconstructions (ZPPAUP).",
+    "Zones indicées in (inondables) : avis de la cellule hydraulique et principes des circulaires de 1994 et 1996 (DG 4 E, p. 12).",
+    "Routes départementales : marges de recul portées au plan de zonage (minimum par rapport à l'axe), accès restreints, portail à 5 m du bord de chaussée hors agglomération (DG 7, p. 13 et 14).",
+    "Secteurs affectés par le bruit (pièce 9) : isolation acoustique.",
+    "Piscines : à moins de 30 m de l'habitation, une par propriété, 50 m² au plus tout compris (UA, UB, UC, UD, AU, AUb, AUc)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait libre",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H min 3 m (H/2 si pignon aveugle) ; 4 m au plus dans la bande de 0 à 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.7,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 50 %, tuiles rouges",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        37
+      ],
+      "hauteur_max_m": [
+        37
+      ],
+      "annexe_hauteur_max_m": [
+        37
+      ],
+      "limites_retrait_min_m": [
+        36
+      ],
+      "cloture_voie_max_m": [
+        38
+      ],
+      "mur_plein_max_m": [
+        38
+      ]
+    },
+    "secteurs": {
+      "UCin": {
+        "precisions": "zone inondable"
+      },
+      "UCz": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "precisions": "ZPPAUP : extensions de 50 m² d'emprise au plus et reconstructions"
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "_doc": "Fiche zone analysée par Claude (agent) à partir du texte extrait du règlement écrit, sans les plans. Pages = pages du PDF. Lu : chapitre UI pages 54 à 61.",
+  "document": {
+    "nom": "PLU de Soisy-sous-Montmorency, règlement écrit, modification n°1",
+    "partition": "DU_95598",
+    "gpu_doc_id": "400173d3ef8a849f11045e58d98447b4",
+    "idurba": "95598_PLU_20220623",
+    "fichier": "95598_reglement_20220623.pdf",
+    "approbation": "2022-06-23",
+    "communes": [
+      "Soisy-sous-Montmorency"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Soisy-sous-Montmorency",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités, avec un secteur UIc",
+    "page": 8
+  },
+  "conditions": {
+    "texte": "Habitation seulement pour les personnes dont la présence permanente est nécessaire (gardiennage)",
+    "page": 54
+  },
+  "recul_voie": {
+    "regle": "6 m au moins (ou alignement graphique) ; UIc aussi à l'alignement",
+    "page": 56
+  },
+  "limites_separatives": {
+    "regle": "retrait L=H min 6 m si ouvertures, L=H/3 min 3 m si aveugle",
+    "page": 56
+  },
+  "emprise": {
+    "regle": "60 % ; UIc 40 %",
+    "page": 57
+  },
+  "hauteur": {
+    "regle": "16 m",
+    "page": 57
+  },
+  "espaces_libres": {
+    "texte": "UI : biotope 0,3 dont 25 % pleine terre ; UIc : 0,4 dont 50 %",
+    "page": 59
+  },
+  "vigilance": [
+    "Plan d'exposition au bruit (zone C), PPR mouvements de terrain, zones humides, périmètre de vigilance du gisement hydrothermal d'Enghien, voies bruyantes : vérifier les plans annexés (art. 2).",
+    "Espaces paysagers protégés L.151-23 au plan : seules annexes de 12 m² au plus, accès et cheminements.",
+    "Alignement graphique possible au plan de zonage (art. 6).",
+    "Hauteur mesurée au point le plus élevé, ouvrages techniques inclus, cheminées exclues.",
+    "Maison neuve non : seul le logement de gardien est admis."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 16,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L=H min 6 m, L=H/3 min 3 m si aveugle",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        57
+      ],
+      "hauteur_max_m": [
+        57
+      ],
+      "recul_voie_min_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        56
+      ]
+    },
+    "secteurs": {
+      "UIc": {
+        "emprise_max_pct": 40,
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 6 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            57
+          ]
+        }
+      }
+    }
+  }
+}

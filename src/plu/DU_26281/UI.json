@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche lue dans le texte extrait (pas d'OCR dans le règlement). Pages = pages du PDF unique (partie I puis partie II). Partie I lue pour clôtures, hauteurs, pleine terre et BCP/BCS.",
+  "document": {
+    "nom": "PLU de Romans-sur-Isère, règlement écrit (parties I et II)",
+    "partition": "DU_26281",
+    "gpu_doc_id": "c82343791b4cee330397b20e2c18a51c",
+    "idurba": "26281_PLU_20260114",
+    "fichier": "26281_reglement_20260114.pdf",
+    "approbation": "2026-01-14",
+    "communes": [
+      "Romans-sur-Isère"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Romans-sur-Isère",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques : UI industrie et commerce de gros, UIa avenue des Allobroges, UIc pôle commercial de Meilleux, UIt production au contact du tissu urbain",
+    "page": 227
+  },
+  "interdits": {
+    "texte": "Habitation interdite (constructions nouvelles et extensions) ; hôtels, cinémas, équipements recevant du public, congrès ; commerce selon secteur.",
+    "pages": [
+      228,
+      229
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum",
+    "min_m": 5,
+    "page": 231
+  },
+  "limites_separatives": {
+    "regle": "contre zones d'habitat, A ou N : H/2 min 4 m ; UI, UIa, UIc : en limite ou 4 m ; UIt : H/2 min 4 m",
+    "page": 232
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 233
+  },
+  "hauteur": {
+    "texte": "façade 15 m en UI et UIa, 12 m en UIc et UIt ; attique interdit au-delà",
+    "page": 233
+  },
+  "clotures": {
+    "texte": "non obligatoires ; muret de 30 cm max sur rue ou décollées du sol de 10 cm ; sans muret en limite ; 1,80 m max",
+    "page": 235
+  },
+  "espaces_libres": {
+    "texte": "pleine terre 10 % (5 % avec toiture végétalisée ou panneaux solaires sur plus de 10 % du terrain)",
+    "page": 236
+  },
+  "vigilance": [
+    "Habitation interdite, y compris l'extension des logements existants.",
+    "Règlement en trois parties : partie I commune (PDF p.7-93), partie II par zone (PDF p.94 et suivantes, pages du PDF = pages de la partie II + 91), partie III graphique (non disponible ici) : marges de recul, hauteurs graphiques, éléments patrimoniaux, EVV, EBC.",
+    "Clôtures (partie I, p.68-69, sauf règle de zone) : sur la limite de référence 1,80 m max (claire-voie sur mur bahut de 1 m max, mur plein pour l'harmonie avec les voisins, ou haie) ; sur les autres limites 2 m max ; pare-vues seulement végétaux ; murs enduits des deux côtés ; portails non réglementés.",
+    "Hauteur de façade = du point bas au dessus de la dalle du dernier niveau, hors toiture et attique (p.54-56) ; attique en retrait de 1,50 m (p.58-59).",
+    "Risques : inondation (Savasse, Chalon, Joyeuse, Isère : zones rouges et bleues p.26-34), risques technologiques et nucléaire, retrait de la voie ferrée (p.43), retrait des RD (p.48).",
+    "Pleine terre (p.71) : espace végétalisé sans sous-sol construit, aux deux tiers d'un seul tenant."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou 4 m (UIt : H/2 min 4 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.3,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        235
+      ],
+      "cloture_limite_max_m": [
+        235
+      ],
+      "recul_voie_min_m": [
+        231
+      ],
+      "limites_retrait_min_m": [
+        232
+      ],
+      "pleine_terre_min_pct": [
+        236
+      ],
+      "mur_plein_max_m": [
+        235
+      ]
+    },
+    "secteurs": {
+      "UI": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            233
+          ]
+        }
+      },
+      "UIa": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            233
+          ]
+        }
+      },
+      "UIc": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            233
+          ]
+        }
+      },
+      "UIt": {
+        "hauteur_max_m": 12,
+        "limites": "H/2 min 4 m",
+        "pages": {
+          "hauteur_max_m": [
+            233
+          ]
+        }
+      }
+    }
+  }
+}

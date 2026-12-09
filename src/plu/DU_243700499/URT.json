@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (243700499_reglement_20251217.pdf). Pages = pages du PDF. Lu : titre 1 (dispositions communes, stationnement p.18-20), titre 2 zones U (p.24-79), titre 3 zones AU (p.80-98). Règles identiques pour toutes les communes (aucune règle propre à une commune, hors secteurs « cr » de Château-Renault). OAP non détaillées.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes du Castelrenaudais, règlement écrit (modification n°1)",
+    "partition": "DU_243700499",
+    "gpu_doc_id": "210c4f5dab4666e2c58d37b3f24cf0e2",
+    "idurba": "243700499_PLUi_20251217",
+    "fichier": "243700499_reglement_20251217.pdf",
+    "approbation": "2025-12-17",
+    "communes": [
+      "Autrèche",
+      "Auzouer-en-Touraine",
+      "Le Boulay",
+      "Château-Renault",
+      "Crotelles",
+      "Dame-Marie-les-Bois",
+      "La Ferrière",
+      "Les Hermites",
+      "Monthodon",
+      "Morand",
+      "Neuville-sur-Brenne",
+      "Nouzilly",
+      "Saint-Laurent-en-Gâtines",
+      "Saint-Nicolas-des-Motets",
+      "Saunay",
+      "Villedômer"
+    ]
+  },
+  "zone": "URT",
+  "commune": "PLUi, 16 communes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Périmètre du PPRT de l'usine Synthron : URT1 cœur de l'usine (zone grise du PPRT), URT2 développement de l'usine (r2), URT3 bureaux et logements du personnel (B2), URT4 pavillonnaire de l'extension sud de Château-Renault (b), sans urbanisation nouvelle.",
+    "pages": [
+      73
+    ]
+  },
+  "destinations": {
+    "texte": "Seulement ce que permet la zone correspondante du règlement du PPRT ; la règle la plus contraignante entre PPRT et PLUi s'applique.",
+    "pages": [
+      73
+    ]
+  },
+  "volumetrie": {
+    "texte": "URT1 à URT3 : alignement ou 5 m, limite ou 5 m, 14 m. URT4 : au moins une limite du terrain occupée, 2 m des autres, R+2+combles.",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "clotures": {
+    "texte": "URT1 à URT3 : 2 m, mur plein 1,80 m. URT4 : règles de type UA/UB (mur plein 2 m sur voie selon le texte, à vérifier).",
+    "pages": [
+      76,
+      77,
+      78,
+      79
+    ]
+  },
+  "vigilance": [
+    "PPRT Synthron : lire le règlement du PPRT avant tout projet.",
+    "URT4 : toute urbanisation nouvelle exclue, pas de maison neuve ; extensions selon la zone b du PPRT.",
+    "URT3 : logements liés au personnel de l'usine seulement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par tranche de 65 m² de surface de plancher ; sites à OAP 1 place par logement + 1 sur espaces communs",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "URT1": {
+        "extension_habitation": "non",
+        "hauteur_max_m": 14,
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ],
+          "limites_retrait_min_m": [
+            74
+          ]
+        }
+      },
+      "URT2": {
+        "extension_habitation": "non",
+        "hauteur_max_m": 14,
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ],
+          "limites_retrait_min_m": [
+            74
+          ]
+        }
+      },
+      "URT3": {
+        "hauteur_max_m": 14,
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ],
+          "limites_retrait_min_m": [
+            74
+          ]
+        }
+      },
+      "URT4": {
+        "hauteur_niveaux": "R+2+C",
+        "limites_retrait_min_m": 2,
+        "pages": {
+          "limites_retrait_min_m": [
+            74
+          ]
+        }
+      }
+    },
+    "pleine_terre": "20 % non imperméabilisés et végétalisés si unité foncière de plus de 300 m²"
+  }
+}

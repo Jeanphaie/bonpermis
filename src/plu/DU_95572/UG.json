@@ -1,0 +1,174 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (95572_reglement_20260625.pdf). Pages = pages du PDF. Lu : chapitres 1 et 2.1 (destinations, implantation, emprise, hauteur) de chaque zone U et AU, et par recherche ciblée les toitures, clôtures, pleine terre et stationnement (p.40 à 232). Les tableaux de destinations (pictogrammes autorisé / sous condition / interdit) ne sont pas lisibles dans le texte extrait : seules les conditions écrites ont été lues. Pages OCR 35, 209, 264 non utilisées.",
+  "document": {
+    "nom": "PLU de Saint-Ouen-l'Aumône, règlement (modification simplifiée n°1)",
+    "partition": "DU_95572",
+    "gpu_doc_id": "99db437473b1e48eca8404188028f731",
+    "idurba": "95572_PLU_20260625",
+    "fichier": "95572_reglement_20260625.pdf",
+    "approbation": "2026-06-25",
+    "communes": [
+      "Saint-Ouen-l'Aumône"
+    ]
+  },
+  "zone": "UG",
+  "commune": "Saint-Ouen-l'Aumône",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers pavillonnaires ; UGa et UGb opérations groupées.",
+    "pages": [
+      132
+    ]
+  },
+  "destinations": {
+    "texte": "Restauration nouvelle, ICPE à risque, dépôts, camping interdits ; bureaux de 50 m² au plus ; subdivision de logements en lots de 50 m² minimum au label BBC rénovation.",
+    "pages": [
+      132,
+      133
+    ]
+  },
+  "recul_voie": {
+    "texte": "Constructions dans une bande de 6 à 20 m depuis l'alignement ; au-delà un seul abri de 5 m² et 2,60 m ; 2 m des chemins piétons ; RN 184 et A 15 selon le plan ; 15 m de la berge de l'Oise, 6 m des autres cours d'eau, 20 m du rail.",
+    "pages": [
+      134,
+      135
+    ]
+  },
+  "limites_separatives": {
+    "texte": "Retrait L = H, 5 m minimum ; H/2 et 4 m si mur sans baies (ou appui à plus de 1,90 m). Terrain de moins de 20 m de large : sur une limite latérale admise pour le premier rang. UGa, UGb : sur une ou deux limites latérales. Fond de terrain : marges sauf abri de jardin de 5 m² et 2,60 m. Piscines 2 m. Une annexe de 10 m² et une extension de moins de 25 m² dérogent.",
+    "pages": [
+      135,
+      136
+    ]
+  },
+  "entre_constructions": {
+    "texte": "H du plus haut, 5 m minimum ; 4 m ou 3,50 m selon les baies.",
+    "pages": [
+      136
+    ]
+  },
+  "emprise": {
+    "texte": "30 % ; terrain de 300 m² au plus : calcul sur 300 m² sans dépasser 35 % ; UGb non réglementée. Bonus de 15 à 20 % pour performance énergétique (p.146).",
+    "pages": [
+      137,
+      146
+    ]
+  },
+  "hauteur": {
+    "texte": "7 m à l'égout depuis le terrain naturel ; annexes 2,60 m ; hameau d'Épluches 10 m à l'égout, bords de l'Oise 13 m (secteurs 1 et 2 du plan).",
+    "pages": [
+      137
+    ]
+  },
+  "toiture": {
+    "texte": "Au moins deux pans de 35° à 45° ; Mansart et terrasses admises (terrasses végétalisées à 80 %) ; tuile petit moule brun-ocre, ardoise ou zinc ; bac acier interdit pour l'habitation.",
+    "pages": [
+      139
+    ]
+  },
+  "clotures": {
+    "texte": "2 m maximum ; sur voie mur bahut de 0,70 m surmonté d'une grille (environ 1/3, 2/3) ; bois, canisses, tôle et plastique interdits sur voie ; passage petite faune ; portails de 3,50 m au plus ; murs anciens conservés.",
+    "pages": [
+      140,
+      141
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre 50 % (35 % en UGb) ; 1 arbre pour 100 m².",
+    "pages": [
+      144
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places jusqu'à 130 m² de plancher, puis 1 place par tranche de 30 m², plafond 2,25 places par logement ; logement social 1 place",
+    "pages": [
+      148
+    ]
+  },
+  "vigilance": [
+    "Tableaux des destinations illisibles dans le texte extrait (pictogrammes) : vérifier dans le PDF que la destination du projet est autorisée.",
+    "PPRI de la vallée de l'Oise (PPRIVO) : hauteurs comptées depuis la cote du premier plancher utile ; zones jaunes et autres du PPRI à vérifier.",
+    "Marges de recul et zones non aedificandi de la RN 184 et de l'A 15 au plan de zonage ; 20 m du rail des voies ferrées ; berges de l'Oise.",
+    "Secteurs d'intérêt architectural (article 2.2.2) et hameau d'Épluches / bords de l'Oise (secteurs 1 et 2 du plan) : règles de hauteur et d'aspect propres.",
+    "Bande constructible de 6 à 20 m depuis la voie : une maison ne peut pas être implantée à moins de 6 m ni au-delà de 20 m (p.134).",
+    "Retraits latéraux importants (5 m ou 4 m) sauf UGa, UGb et terrains étroits."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.6,
+    "recul_voie_min_m": 6,
+    "recul_voie": "bande de constructibilité de 6 m à 20 m depuis l'alignement",
+    "limites_retrait_min_m": 4,
+    "limites": "L = H 5 m min, H/2 4 m min sans baies ; sur limite latérale seulement si terrain de moins de 20 m de large (1er rang)",
+    "entre_constructions_min_m": 3.5,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans minimum, 35° à 45° ; terrasse végétalisée à 80 %",
+    "stationnement_logement": "2 places jusqu'à 130 m² de plancher, puis 1 place par tranche de 30 m², plafond 2,25 places par logement ; logement social 1 place",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        137
+      ],
+      "hauteur_max_m": [
+        137
+      ],
+      "annexe_hauteur_max_m": [
+        137
+      ],
+      "recul_voie_min_m": [
+        134
+      ],
+      "limites_retrait_min_m": [
+        135
+      ],
+      "entre_constructions_min_m": [
+        136
+      ],
+      "piscine_limite_min_m": [
+        136
+      ],
+      "pleine_terre_min_pct": [
+        144
+      ],
+      "cloture_voie_max_m": [
+        140
+      ],
+      "cloture_limite_max_m": [
+        140
+      ]
+    },
+    "secteurs": {
+      "UGa": {
+        "limites": "sur une ou deux limites latérales ; sinon L = H 5 m min, H/2 4 m min",
+        "pages": {}
+      },
+      "UGb": {
+        "emprise_max_pct": null,
+        "pleine_terre_min_pct": 35,
+        "limites": "sur une ou deux limites latérales ; sinon L = H 5 m min, H/2 4 m min",
+        "pages": {
+          "pleine_terre_min_pct": [
+            144
+          ]
+        }
+      }
+    }
+  }
+}

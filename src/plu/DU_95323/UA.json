@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche zone UA rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt, pages du PDF). Lu : articles 1-2 (destinations), 4 (emprise, hauteur, implantations), 5.4 et 5.6 (toitures, clôtures), 6.1.4 (pleine terre) et 7.2.1 (stationnement) du chapitre de la zone, à partir du texte extrait sur deux colonnes (remis en ordre par script). Tableau des destinations (article 1) mal lisible dans le texte : l'admission du logement est déduite de l'article 2. Dispositions générales p.4 à 10 survolées. OAP, PPRI et annexes non lus.",
+  "document": {
+    "nom": "PLU de Jouy-le-Moutier, règlement écrit (révision approuvée le 20/11/2025)",
+    "partition": "DU_95323",
+    "gpu_doc_id": "fbd8f04a4d01418da7081e04974c375a",
+    "fichier": "95323_reglement_20251120.pdf",
+    "approbation": "2025-11-20",
+    "idurba": "95323_PLU_20251120",
+    "communes": [
+      "Jouy-le-Moutier"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Jouy-le-Moutier",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine du village ancien.",
+    "page": 12
+  },
+  "habitation": {
+    "habitation_neuve": "oui",
+    "texte": "Logement admis (tableau des destinations, p.14) ; hôtels, services et commerces sous conditions.",
+    "pages": [
+      14,
+      16
+    ]
+  },
+  "emprise": {
+    "regle": "40 % de l'unité foncière",
+    "max_pct": 40,
+    "page": 18
+  },
+  "hauteur": {
+    "max_m": 11,
+    "mesure": "11 m au faîtage ; 7 m à l'égout pour un toit à pentes ; 7 m à l'acrotère pour un toit plat ; annexes 3,50 m.",
+    "annexes_max_m": 3.5,
+    "page": 18
+  },
+  "recul_voie": {
+    "regle": "À l'alignement ou en recul ; en cas de recul, alignement restitué par un mur de clôture ou des annexes.",
+    "page": 20
+  },
+  "limites_separatives": {
+    "regle": "Latérales : en limite (sans baie) ou en retrait ; fond de parcelle : retrait obligatoire ; L ≥ H/2 et 2,50 m minimum pour une façade aveugle, L ≥ H et 4 m minimum pour une façade avec baies ; piscines 2 m ; annexes de moins de 15 m² en limite ou à 0,50 m.",
+    "min_m": 2.5,
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "entre_constructions": {
+    "regle": "8 m si une façade a des baies, 5 m si les deux sont aveugles",
+    "page": 23
+  },
+  "toiture": {
+    "texte": "Toitures à pans : deux versants, faîtage parallèle à la longueur ; une seule pente seulement pour les petits volumes de moins de 30 m² adossés ; toitures terrasses obligatoirement fonctionnalisées (énergie renouvelable, agriculture urbaine, végétalisation sur 60 % au moins ou rétention d'eau) ; matériaux précaires interdits. Pentes de 35 à 45°.",
+    "page": 25
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "Sur voie : 1,80 m au plus, mur plein enduit ou d'aspect pierre, ou mur-bahut de 0,50 à 0,80 m surmonté d'un dispositif plein ou à claire-voie, ou grille doublée d'une haie ; pare-vues (canisses, brandes, panneaux bois, plastique) interdits. En limite séparative : 2 m au plus, de préférence doublées de haies. Clôtures perméables à la petite faune demandées.",
+    "page": 26
+  },
+  "espaces_libres": {
+    "texte": "35 % de pleine terre.",
+    "page": 31
+  },
+  "stationnement": {
+    "texte": "1 place par tranche entamée de 50 m² de surface de plancher, 2 places par logement au plus, dont 1 couverte ; logement locatif aidé 1 place.",
+    "page": 35
+  },
+  "vigilance": [
+    "Retrait obligatoire en fond de parcelle (L ≥ H/2, 2,50 m min si façade aveugle ; L ≥ H, 4 m min si baies).",
+    "PPRI de la vallée de l'Oise annexé (règlement PPRI séparé) : prescriptions supplémentaires en zone inondable ; aléa retrait-gonflement des argiles (annexe p.376).",
+    "Constructions interdites à moins de 5 m des espaces boisés classés (article 1.1.3 des zones concernées) ; patrimoine bâti repéré (L.151-19) non démolissable ; sentes protégées.",
+    "Axes de ruissellement au plan : pas de sous-sol à moins de 10 m de l'axe.",
+    "Hauteur mesurée depuis le sol existant au droit de la construction ; +1 m possible avec commerce en rez-de-chaussée ; dépassement de 0,30 m pour isolation de l'existant.",
+    "Clôtures soumises à déclaration préalable (délibération du 5 juillet 2007)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 11,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou en recul, l'alignement étant alors restitué par un mur de clôture ou des annexes",
+    "limites_retrait_min_m": 2.5,
+    "limites": "latérales : en limite (façade sans baie) ou en retrait ; fond de parcelle : retrait obligatoire ; retrait L ≥ H/2 min 2,50 m (façade aveugle) ou L ≥ H min 4 m (façade avec baies) ; annexes de moins de 15 m² en limite ou à 0,50 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 35,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 versants de 35 à 45° ; terrasse fonctionnalisée (solaire, végétalisation 60 %, rétention)",
+    "stationnement_logement": "1 place par tranche entamée de 50 m² de surface de plancher, 2 places par logement au plus, dont 1 couverte",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        18
+      ],
+      "hauteur_max_m": [
+        18
+      ],
+      "hauteur_egout_max_m": [
+        18
+      ],
+      "annexe_hauteur_max_m": [
+        18
+      ],
+      "limites_retrait_min_m": [
+        21,
+        22
+      ],
+      "pleine_terre_min_pct": [
+        31
+      ],
+      "cloture_voie_max_m": [
+        26
+      ],
+      "cloture_limite_max_m": [
+        26
+      ],
+      "piscine_limite_min_m": [
+        22
+      ]
+    },
+    "secteurs": {}
+  }
+}

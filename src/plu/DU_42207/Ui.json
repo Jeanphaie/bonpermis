@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement (pages = pages du PDF). Lu : dispositions générales survolées (p.4 à 19), chapitre de chaque zone U et AU (articles 1, 2, 6, 7, 8, 9, 10, 12, 13), article 11 commun (p.121 à 140) pour clôtures et toitures.",
+  "document": {
+    "nom": "PLU de Saint-Chamond, règlement écrit",
+    "partition": "DU_42207",
+    "gpu_doc_id": "555991dfc2eef75edc74fc80660ce508",
+    "idurba": "42207_PLU_20240530",
+    "fichier": "42207_reglement_20240530.pdf",
+    "communes": [
+      "Saint-Chamond"
+    ]
+  },
+  "zone": "Ui",
+  "commune": "Saint-Chamond",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques ; secteurs Uic1 et Uic2 où le commerce est admis sous conditions (risque inondation)",
+    "page": 66
+  },
+  "interdits": {
+    "texte": "Habitation et extensions, annexes, piscines, commerce (hors Uic1 et Uic2), SEVESO, camping",
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m",
+    "page": 71
+  },
+  "limites_separatives": {
+    "regle": "L=H/2 min 5 m",
+    "page": 71
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 71
+  },
+  "hauteur": {
+    "regle": "12 m au faîtage ; Uic1 : 6 m dans la bande de 0 à 5 m des limites",
+    "mesure": "depuis le sol naturel avant travaux jusqu'au faîtage",
+    "page": 72
+  },
+  "clotures": {
+    "regle": "Art. 11 : clôtures à l'alignement ; claire-voie, ou muret enduit de 0,60 m surmonté d'une claire-voie (1,70 m au total, 2 m en Ua), ou mur plein enduit de 1,70 m (2 m en Ua) limité à 30 % du linéaire ; brise-vues imitant haie ou bois, bâches et plaques PVC interdits ; haies de 3 espèces au moins",
+    "pages": [
+      123,
+      124
+    ]
+  },
+  "toiture": {
+    "texte": "Constructions neuves : pentes de 25 à 50 %, faîtage dans le sens de la plus grande longueur ; toitures terrasses admises (pente 8 % au plus) ; façades d'habitation de plus de 20 m à recouper",
+    "page": 125
+  },
+  "stationnement": {
+    "texte": "1 place par logement de 50 m² de surface de plancher au plus, 1,6 place au-delà ; 1 place par logement social"
+  },
+  "vigilance": [
+    "Risques naturels (PPRNPi du Gier notamment) et éléments remarquables du plan : vérifier les servitudes et le plan de zonage.",
+    "Distances de recul portées au plan prioritaires sur l'article 6 ; reculs le long des routes départementales (dispositions générales art. 15).",
+    "Maison neuve et extension d'habitation interdites."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "retrait de 5 m minimum, bande paysagée ; Uic2 : polygone d'implantation du plan",
+    "limites_retrait_min_m": 5,
+    "limites": "L = différence d'altitude / 2, minimum 5 m ; Uic1 : en limite possible avec mur coupe-feu ; Uic2 : polygone du plan",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.7,
+    "cloture_limite_max_m": 1.7,
+    "mur_plein_max_m": 1.7,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "25 à 50 % ; terrasses admises (8 % au plus)",
+    "stationnement_logement": "selon les besoins de l'activité",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        72
+      ],
+      "cloture_voie_max_m": [
+        72,
+        124
+      ],
+      "cloture_limite_max_m": [
+        123,
+        124
+      ],
+      "mur_plein_max_m": [
+        123,
+        124
+      ],
+      "recul_voie_min_m": [
+        71
+      ],
+      "limites_retrait_min_m": [
+        71
+      ]
+    },
+    "secteurs": {
+      "Uic1": {},
+      "Uic2": {
+        "recul_voie_min_m": null,
+        "limites_retrait_min_m": null
+      }
+    }
+  }
+}
