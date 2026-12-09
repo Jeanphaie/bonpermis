@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte OCR du règlement écrit (pages = pages du PDF ; le numéro imprimé est la page PDF moins 1). Lu en entier : chapitre UE, pages 28 à 33, toutes en [OCR].",
+  "document": {
+    "nom": "PLU de Rouvroy, règlement écrit (révision approuvée le 29 février 2012 selon la page de garde)",
+    "partition": "DU_62724",
+    "gpu_doc_id": "a912a757594e2b3ab68b3c73457fc35a",
+    "idurba": "62724_PLU_20250624",
+    "fichier": "62724_reglement_20220623.pdf",
+    "approbation": null,
+    "communes": [
+      "Rouvroy"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Rouvroy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone destinée principalement aux activités artisanales, commerciales ou de services, englobant des terrains déjà affectés à l'industrie.",
+    "page": 28
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas admis à l'article 2.",
+    "page": 29
+  },
+  "autorises_sous_conditions": {
+    "texte": "Activités artisanales, commerciales, de services sans risques ni nuisances ; habitation exclusivement pour les personnes dont la présence permanente est nécessaire (direction, surveillance, sécurité) ; annexes et garages liés aux habitations ; travaux de confort ; reconstruction ; équipements ; stationnement ouvert au public lié à l'activité.",
+    "page": 29
+  },
+  "acces": {
+    "texte": "Avis du gestionnaire ; poids lourds sans manœuvre sur la voie publique ; aucun accès direct sur les RD 40E et RD 46 hors carrefours existants ; chaussées de 5 m, cheminements piétons de 1,50 m minimum.",
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "recul_voie": {
+    "regle": "15 m de la limite d'emprise des RD 40E et RD 46 ; 10 m des autres voies",
+    "min_m": 10,
+    "exceptions": "reconstruction, extension : pas moins que l'existant ; ouvrages de réseaux de 15 m² : en limite ou 1 m",
+    "page": 31
+  },
+  "limites_separatives": {
+    "regle": "sur une ou deux limites, ou en retrait L >= H/2, 5 m minimum",
+    "min_m": 5,
+    "page": 31
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum",
+    "min_m": 4,
+    "page": 31
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % pour les bâtiments d'activités ; équipements non réglementés",
+    "page": 31
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "au faîtage ; équipements publics non concernés",
+    "page": 31
+  },
+  "aspect": {
+    "texte": "Façades et pignons harmonisés ; blanc interdit en couleur dominante (préférer teintes plus foncées, beiges, blanc cassé).",
+    "page": 32
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Non obligatoires ; si clôture : 2 m de haut, mailles rectangulaires verticales 50 x 100 mm, teinte vert foncé ; portails de même hauteur entre deux pilastres techniques, ouverture de 6 à 9 m ; clôtures défensives en recul de 3 m du domaine public, 3 m de haut au plus.",
+    "page": 32
+  },
+  "stationnement": {
+    "texte": "Non réglementé.",
+    "page": 33
+  },
+  "espaces_libres": {
+    "texte": "Écrans plantés dans les marges en bordure des zones d'habitation ; 10 % minimum du terrain en espaces verts ; plantations d'alignement le long des RD 46 et RD 40E.",
+    "page": 33
+  },
+  "vigilance": [
+    "Pas de maison neuve : seul le logement des personnes nécessaires à la direction, la surveillance ou la sécurité est admis (p.29).",
+    "Clôture imposée dans son modèle (2 m, treillis vert foncé) si l'on clôt (p.32).",
+    "Règlement entièrement scanné : texte lu par OCR (pages 1 à 74), chiffres à confirmer sur le PDF avant tout usage décisif.",
+    "Commune minière : puits de mine (zone d'intervention de 15 m inconstructible et couronne de 5 m avec précautions), cavités souterraines, sapes de guerre, affaissements miniers : études recommandées (préambules de zone).",
+    "Zonage archéologique sur tout le territoire (arrêté du 15 juin 2004) : dossiers transmis au service régional de l'archéologie.",
+    "Périmètres de 500 m autour des monuments historiques de la cité Nouméa (école des filles, église Saint-Louis, presbytères) : avis de l'architecte des Bâtiments de France.",
+    "Document Géoportail daté du 24/06/2025 mais règlement écrit daté du 23/06/2022 et page de garde de la révision du 29/02/2012 : vérifier qu'aucune modification postérieure ne change ces règles."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m ; 15 m des RD 40E et RD 46",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou L>=H/2 min 5 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "10 % d'espaces verts",
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        31
+      ],
+      "hauteur_max_m": [
+        31
+      ],
+      "recul_voie_min_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        31
+      ],
+      "entre_constructions_min_m": [
+        31
+      ],
+      "cloture_voie_max_m": [
+        32
+      ],
+      "cloture_limite_max_m": [
+        32
+      ]
+    },
+    "secteurs": {}
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu en entier : chapitre UE, pages 40 à 53. Aucune page OCR dans ce chapitre.",
+  "document": {
+    "nom": "PLU de Marck, règlement écrit",
+    "partition": "DU_62548",
+    "gpu_doc_id": "db632964e4abfaa6a142e5b405832b88",
+    "idurba": "62548_PLU_20200707",
+    "fichier": "62548_reglement_20200707.pdf",
+    "approbation": "2020-07-07",
+    "communes": [
+      "Marck"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Marck",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones économiques équipées (activités secondaires et tertiaires). Secteurs : UEa (zone d'activités légères « Léonard de Vinci »), UEb (vocation économique, conditions d'implantation spécifiques).",
+    "page": 40
+  },
+  "interdits": {
+    "texte": "Habitation sauf logement de fonction ; exploitations agricoles ou forestières ; camping, caravaning, stationnement de caravanes ; décharges et dépôts ; constructions précaires ; puits et forages ; affouillements, exhaussements et carrières non nécessaires aux travaux.",
+    "page": 42
+  },
+  "autorises_sous_conditions": {
+    "texte": "UE et UEb : activités secondaires et tertiaires, ICPE compatibles ; artisanat, commerce de détail et de gros, hébergement hôtelier et touristique ; habitations seulement si directement liées aux activités (logement de fonction) ; équipements. UEa : activités secondaires ou tertiaires de moins de 1 500 m² de surface de plancher, équipements, commerces et services, logement de fonction.",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "recul_voie": {
+    "regle": "recul de 5 m par rapport aux limites d'emprise publique ; retraits supérieurs possibles aux débouchés, carrefours et courbes",
+    "min_m": 5,
+    "exceptions": "domaine ferroviaire : 10 m (6 m à l'est de la rue Pascal) ; autoroute A16 : 100 m de la limite en UE et UEa, 50 m de l'axe en UEb ; extensions de l'existant non conforme : recul au moins égal ; réseaux publics non concernés",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "limites_separatives": {
+    "regle": "sur une ou plusieurs limites, ou en retrait de 3 m minimum ; bande forestière plantée de 10 m minimum sur les limites de zone contiguës aux zones d'habitat (article 6)",
+    "min_m": 3,
+    "pages": [
+      45,
+      49
+    ]
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum entre bâtiments non contigus",
+    "min_m": 3,
+    "page": 46
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % de la surface totale du terrain",
+    "page": 46
+  },
+  "hauteur": {
+    "max_m": 17,
+    "mesure": "à l'égout du toit depuis le point le plus haut de la voirie desservant la parcelle",
+    "secteurs": "UE et UEb : 17 m ; UEa : 10 m",
+    "exceptions": "adaptations pour cheminées, antennes, éoliennes ; existant non conforme ; ouvrages publics",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "toiture": {
+    "texte": "Volumes simples et harmonieux depuis l'A16 ; panneaux solaires autorisés ; toitures métalliques ondulées visibles de l'espace public interdites.",
+    "page": 47
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "haie vive d'essences locales, grille ou grillage doublé d'une haie ou opacifié, claire-voie dont la partie pleine ne dépasse pas 0,80 m ; pare-vues (tôles, plastiques) interdits. UEb : haie vive obligatoire, grillage derrière la haie, passages pour la petite faune, haie arbustive persistante de 3 à 5 m de large en limites séparatives.",
+    "mur_plein_max_m": 0.8,
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "espaces_libres": {
+    "texte": "20 % minimum du terrain non imperméabilisé, ou coefficient de biotope par surface d'au moins 0,22 avec part de pleine terre ; marges de recul plantées d'arbres de haute tige ; bande forestière de 10 m en limite des zones d'habitat ; 1 arbre pour 4 places.",
+    "page": 49
+  },
+  "stationnement": {
+    "texte": "Hors voies publiques ; surfaces pour livraisons, personnel et visiteurs ; poids lourds sur chaque lot ; vélos couverts. Pas de ratio chiffré.",
+    "page": 50
+  },
+  "acces": {
+    "texte": "Accès de 4 m minimum ; aucun accès direct sur la RD247 (rue Pascal) sauf secours ; un seul accès (ou deux en sens unique) pour les aires de stationnement.",
+    "page": 51
+  },
+  "reseaux": {
+    "texte": "Raccordement eau et assainissement ; eaux pluviales à la parcelle ; réseaux enterrés.",
+    "pages": [
+      51,
+      52,
+      53
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve : seule l'habitation liée aux activités (logement de fonction) est admise (p.42, 43).",
+    "Autoroute A16 : 100 m de la limite en UE et UEa, 50 m de l'axe en UEb (p.44, 45).",
+    "Secteur UEa : hauteur 10 m à l'égout et activités limitées à 1 500 m² de surface de plancher (p.42, 46).",
+    "Commune littorale et PPRL du Calaisis (p.40)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 17,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m des emprises publiques ; A16 100 m (UE, UEa) ou 50 m de l'axe (UEb) ; ferroviaire 10 m",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou retrait 3 m min ; bande plantée de 10 m contre les zones d'habitat",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "20 % du terrain non imperméabilisé ou CBS 0,22",
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        46
+      ],
+      "hauteur_max_m": [
+        46
+      ],
+      "recul_voie_min_m": [
+        44
+      ],
+      "limites_retrait_min_m": [
+        45
+      ],
+      "entre_constructions_min_m": [
+        46
+      ],
+      "cloture_voie_max_m": [
+        48
+      ],
+      "cloture_limite_max_m": [
+        48
+      ],
+      "mur_plein_max_m": [
+        48
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            46
+          ]
+        }
+      },
+      "UEb": {
+        "recul_voie": "5 m des emprises publiques ; 50 m de l'axe de l'A16",
+        "pages": {}
+      }
+    }
+  }
+}

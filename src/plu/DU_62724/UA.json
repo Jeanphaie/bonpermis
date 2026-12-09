@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte OCR du règlement écrit (pages = pages du PDF ; le numéro imprimé est la page PDF moins 1). Lu en entier : chapitre UA, pages 2 à 10. Toutes ces pages sont des pages [OCR].",
+  "document": {
+    "nom": "PLU de Rouvroy, règlement écrit (révision approuvée le 29 février 2012 selon la page de garde)",
+    "partition": "DU_62724",
+    "gpu_doc_id": "a912a757594e2b3ab68b3c73457fc35a",
+    "idurba": "62724_PLU_20250624",
+    "fichier": "62724_reglement_20220623.pdf",
+    "approbation": null,
+    "communes": [
+      "Rouvroy"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Rouvroy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine de forte densité : habitation, commerces, services, bureaux, activités non nuisantes, équipements publics.",
+    "page": 3
+  },
+  "interdits": {
+    "texte": "Activité industrielle ; sièges d'exploitation et élevages agricoles ; camping, caravaning, caravanes isolées ; carrières ; abris de fortune de plus de 3 mois ; dépôts ; parcs résidentiels de loisirs ; parcs d'attraction, stands de tir, karting.",
+    "page": 5
+  },
+  "autorises_sous_conditions": {
+    "texte": "Activités artisanales, commerciales ou de services (ICPE comprises) sans risques ni nuisances ; garages groupés de cinq unités au plus ou intégrés à une opération ; exhaussements et affouillements indispensables ou liés aux bassins de retenue.",
+    "page": 5
+  },
+  "acces": {
+    "texte": "Accès soumis à l'avis du gestionnaire de voirie ; garages groupés de plus de deux autour d'une cour avec une seule sortie ; impasses nouvelles avec demi-tour et 5 parcelles au plus.",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  "reseaux": {
+    "texte": "Eau et électricité raccordées ; assainissement collectif obligatoire en zone collective (non collectif admis en attente du réseau sous conditions) ; eaux pluviales infiltrées de préférence, sinon stockage et débit de fuite limité à l'existant.",
+    "page": 6
+  },
+  "recul_voie": {
+    "regle": "façade sur rue des constructions principales : à la limite d'emprise de la voie, ou au recul de l'une des deux constructions voisines, ou en recul de 5 m minimum et 20 m maximum ; rue Raoul Briquet (repérée au plan) : habitation entre 5 et 10 m",
+    "min_m": null,
+    "exceptions": "reconstruction, extension, confort de l'existant : recul pas inférieur à l'existant ; ouvrages de réseaux de 15 m² au plus : libre",
+    "page": 7
+  },
+  "limites_separatives": {
+    "regle": "implantation obligatoire sur au moins une des deux limites séparatives latérales ; en retrait : L >= H/2 « sans pouvoir être inférieure à 8 mètres » selon l'OCR (valeur probablement 3 m, à vérifier) ; extensions : pas moins que le recul existant ; ouvrages de réseaux de 15 m² : en limite ou 1 m",
+    "min_m": null,
+    "page": 7,
+    "a_verifier": "minimum lu « 8 mètres » par OCR, incohérent avec les autres zones (3 m)"
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum ; 2 m pour les annexes de 3 m au faîtage au plus",
+    "min_m": 3,
+    "page": 7
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % de la surface totale du terrain ; pas de règle pour les commerces, l'artisanat, les services et les équipements",
+    "page": 7
+  },
+  "hauteur": {
+    "regle": "Habitation : R+2+combles aménageables ou R+3 (trois niveaux habitables sur rez-de-chaussée, un seul niveau de combles). Autres constructions : 9 m au faîtage depuis le sol naturel. Hauteur relative H <= L par rapport à l'alignement opposé ; modulations possibles ; extensions jusqu'à la hauteur de l'existant.",
+    "max_m": null,
+    "page": 8
+  },
+  "aspect": {
+    "texte": "Extensions, annexes et garages en harmonie avec la construction principale ; matériaux à recouvrir enduits ; annexes de fortune interdites ; branchements enterrés si réseaux enterrés ; dérogations pour énergies renouvelables, matériaux renouvelables, toitures végétalisées. Pas de règle de pente de toit.",
+    "pages": [
+      8,
+      9
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 2,
+    "texte": "En harmonie avec le bâtiment ; à l'angle des voies sur 10 m : 0,80 m maximum ; en front à rue et dans la marge de recul : 2 m maximum, en grilles ou en mur plein des mêmes matériaux que la construction principale ; plaques béton interdites en front à rue. Pas de règle en limite séparative.",
+    "page": 9
+  },
+  "stationnement": {
+    "texte": "Habitation neuve : 1 place par logement minimum ; transformation ou division : 1 place par logement supplémentaire ou créé.",
+    "page": 9
+  },
+  "espaces_libres": {
+    "texte": "Dépôts et citernes masqués par des écrans de verdure ; arbre abattu remplacé ; essences locales ; opérations d'ensemble : 1 arbre de haute tige pour 4 places.",
+    "page": 10
+  },
+  "vigilance": [
+    "Retrait des limites séparatives : l'OCR donne « sans pouvoir être inférieure à 8 mètres » (p.7) ; dans les autres zones le minimum est de 3 m : vérifier sur le PDF. limites_retrait_min_m laissé vide.",
+    "Implantation obligatoire sur au moins une limite latérale (p.7).",
+    "Hauteur de l'habitation fixée en niveaux seulement (R+2+C ou R+3) ; 9 m au faîtage pour les autres constructions (p.8).",
+    "Règlement entièrement scanné : texte lu par OCR (pages 1 à 74), chiffres à confirmer sur le PDF avant tout usage décisif.",
+    "Commune minière : puits de mine (zone d'intervention de 15 m inconstructible et couronne de 5 m avec précautions), cavités souterraines, sapes de guerre, affaissements miniers : études recommandées (préambules de zone).",
+    "Zonage archéologique sur tout le territoire (arrêté du 15 juin 2004) : dossiers transmis au service régional de l'archéologie.",
+    "Périmètres de 500 m autour des monuments historiques de la cité Nouméa (école des filles, église Saint-Louis, presbytères) : avis de l'architecte des Bâtiments de France.",
+    "Document Géoportail daté du 24/06/2025 mais règlement écrit daté du 23/06/2022 et page de garde de la révision du 29/02/2012 : vérifier qu'aucune modification postérieure ne change ces règles."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C ou R+3",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "limite d'emprise, ou recul d'un voisin, ou 5 à 20 m ; rue Raoul Briquet 5 à 10 m",
+    "limites_retrait_min_m": null,
+    "limites": "sur au moins une limite latérale ; sinon L>=H/2, minimum lu « 8 m » par OCR (probablement 3 m)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        7
+      ],
+      "entre_constructions_min_m": [
+        7
+      ],
+      "cloture_voie_max_m": [
+        9
+      ]
+    },
+    "secteurs": {}
+  }
+}

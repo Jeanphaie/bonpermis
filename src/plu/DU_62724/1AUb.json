@@ -1,0 +1,118 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte OCR du règlement écrit (pages = pages du PDF ; le numéro imprimé est la page PDF moins 1). Lu en entier : chapitre 1AUb, pages 52 à 56, toutes en [OCR].",
+  "document": {
+    "nom": "PLU de Rouvroy, règlement écrit (révision approuvée le 29 février 2012 selon la page de garde)",
+    "partition": "DU_62724",
+    "gpu_doc_id": "a912a757594e2b3ab68b3c73457fc35a",
+    "idurba": "62724_PLU_20250624",
+    "fichier": "62724_reglement_20220623.pdf",
+    "approbation": null,
+    "communes": [
+      "Rouvroy"
+    ]
+  },
+  "zone": "1AUb",
+  "commune": "Rouvroy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone mixte d'urbanisation à court terme destinée aux activités économiques.",
+    "page": 52
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas admis à l'article 2.",
+    "page": 53
+  },
+  "autorises_sous_conditions": {
+    "texte": "Activités industrielles, commerciales, artisanales, de bureaux ou de services sans risques ni nuisances inacceptables ; habitation exclusivement pour les personnes dont la présence permanente est nécessaire (direction, surveillance, sécurité) ; équipements ; clôtures ; stationnement lié.",
+    "page": 53
+  },
+  "recul_voie": {
+    "regle": "façade à rue : à l'alignement ou en recul d'au moins « À m » (chiffre illisible dans l'OCR)",
+    "min_m": null,
+    "page": 55,
+    "a_verifier": "distance de recul illisible"
+  },
+  "limites_separatives": {
+    "regle": "sur une ou deux limites, ou L >= H/2, 5 m minimum",
+    "min_m": 5,
+    "page": 55
+  },
+  "entre_constructions": {
+    "regle": "5 m minimum",
+    "min_m": 5,
+    "page": 55
+  },
+  "emprise": {
+    "max_pct": 70,
+    "page": 55
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "au faîtage ; équipements d'infrastructure non concernés",
+    "page": 55
+  },
+  "aspect": {
+    "texte": "Façades et pignons harmonisés, annexes en harmonie, postes électriques intégrés.",
+    "page": 56
+  },
+  "clotures": {
+    "texte": "Pas de règle de hauteur dans l'article 11 de la zone.",
+    "page": 56
+  },
+  "stationnement": {
+    "texte": "Non réglementé.",
+    "page": 56
+  },
+  "vigilance": [
+    "Pas de maison neuve : seul le logement des personnes nécessaires à la direction, la surveillance ou la sécurité est admis (p.53).",
+    "Recul sur voie illisible dans l'OCR (p.55).",
+    "Règlement entièrement scanné : texte lu par OCR (pages 1 à 74), chiffres à confirmer sur le PDF avant tout usage décisif.",
+    "Commune minière : puits de mine (zone d'intervention de 15 m inconstructible et couronne de 5 m avec précautions), cavités souterraines, sapes de guerre, affaissements miniers : études recommandées (préambules de zone).",
+    "Zonage archéologique sur tout le territoire (arrêté du 15 juin 2004) : dossiers transmis au service régional de l'archéologie.",
+    "Périmètres de 500 m autour des monuments historiques de la cité Nouméa (école des filles, église Saint-Louis, presbytères) : avis de l'architecte des Bâtiments de France.",
+    "Document Géoportail daté du 24/06/2025 mais règlement écrit daté du 23/06/2022 et page de garde de la révision du 29/02/2012 : vérifier qu'aucune modification postérieure ne change ces règles."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou recul minimum illisible (OCR)",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou L>=H/2 min 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        55
+      ],
+      "hauteur_max_m": [
+        55
+      ],
+      "limites_retrait_min_m": [
+        55
+      ],
+      "entre_constructions_min_m": [
+        55
+      ]
+    },
+    "secteurs": {}
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu en entier : chapitre UH, pages 54 à 65. Aucune page OCR dans ce chapitre.",
+  "document": {
+    "nom": "PLU de Marck, règlement écrit",
+    "partition": "DU_62548",
+    "gpu_doc_id": "db632964e4abfaa6a142e5b405832b88",
+    "idurba": "62548_PLU_20200707",
+    "fichier": "62548_reglement_20200707.pdf",
+    "approbation": "2020-07-07",
+    "communes": ["Marck"]
+  },
+  "zone": "UH",
+  "commune": "Marck",
+  "analyse": {"par": "Claude (agent)", "date": "2026-12-09", "statut": "brouillon"},
+  "vocation": {"texte": "Zones à vocation d'équipements d'intérêt collectif et services publics. Secteurs : UHa (aérodrome de Marck), UHb (équipements sportifs du Fort Vert).", "page": 54},
+  "interdits": {"texte": "Exploitations agricoles ou forestières ; commerces et activités de services ; activités secondaires et tertiaires et habitations sauf celles de l'article UH 2 ; dépôts ; constructions précaires ; affouillements et carrières non nécessaires.", "page": 56},
+  "autorises_sous_conditions": {"texte": "UH et UHb : équipements d'intérêt collectif ; habitations et bureaux seulement s'ils sont directement liés aux activités autorisées. UHa : extension des constructions existantes nécessaires à l'aérodrome ; entrepôts liés aux activités de la zone.", "page": 56},
+  "recul_voie": {"regle": "à l'alignement ou en retrait d'au moins 5 m ; autres règles admises ou imposées (alignement de fait, topographie, impératifs architecturaux)", "min_m": null, "exceptions": "6 m des berges des watergangs", "page": 57},
+  "limites_separatives": {"regle": "sur une ou plusieurs limites, ou en retrait de 3 m minimum", "min_m": 3, "exceptions": "extensions de l'existant non conforme ; équipements de 20 m² au plus : en limite ou 1 m", "pages": [57, 58]},
+  "entre_constructions": {"regle": "3 m minimum", "min_m": 3, "page": 58},
+  "emprise": {"regle": "UH et UHb : 60 % ; UHa : 10 %", "max_pct": 60, "page": 58},
+  "hauteur": {"regle": "UH et UHa : 10 m à l'égout ; UHb : 7 m à l'égout, mesurés depuis le point le plus haut de la voirie desservant la parcelle ; adaptations pour cheminées, antennes, éoliennes", "max_m": 10, "pages": [58, 59]},
+  "toiture": {"texte": "Toitures métalliques ondulées visibles de l'espace public interdites ; panneaux solaires autorisés.", "page": 60},
+  "clotures": {"max_m": 2, "types": "haie vive d'essences locales, grille ou grillage doublé d'une haie ou opacifié, claire-voie avec partie pleine de 0,80 m maximum ; le même article interdit ensuite « les grillages » et les pare-vues (contradiction dans le texte)", "mur_plein_max_m": 0.8, "page": 60},
+  "espaces_libres": {"texte": "Marges de recul plantées ; 1 arbre pour 4 places ; 1 arbre de haute tige par 100 m² de surface libre ; essences régionales.", "page": 61},
+  "stationnement": {"texte": "Hors voies publiques, besoins de l'opération ; pas de ratio chiffré.", "pages": [61, 62]},
+  "acces": {"texte": "Accès de 4 m minimum ; voies de 7 m (double sens) ou 4 m (sens unique).", "page": 63},
+  "vigilance": [
+    "Pas de maison neuve : seule l'habitation directement liée aux équipements est admise en UH et UHb ; rien en UHa (p.56).",
+    "Article clôtures contradictoire : il admet une grille ou un grillage doublé d'une haie puis interdit « les grillages » (p.60).",
+    "Commune littorale et PPRL du Calaisis (p.54)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m min ; 6 m des watergangs",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou retrait 3 m min",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {"emprise_max_pct": [58], "hauteur_max_m": [58], "limites_retrait_min_m": [57], "entre_constructions_min_m": [58], "cloture_voie_max_m": [60], "cloture_limite_max_m": [60], "mur_plein_max_m": [60]},
+    "secteurs": {
+      "UHa": {"extension_habitation": "non", "emprise_max_pct": 10, "pages": {"emprise_max_pct": [58]}},
+      "UHb": {"hauteur_max_m": 7, "hauteur_point": "egout", "pages": {"hauteur_max_m": [59]}}
+    }
+  }
+}

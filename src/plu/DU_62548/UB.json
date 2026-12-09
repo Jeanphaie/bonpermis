@@ -1,0 +1,105 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu en entier : chapitre UB, pages 23 à 39. Aucune page OCR dans ce chapitre.",
+  "document": {
+    "nom": "PLU de Marck, règlement écrit",
+    "partition": "DU_62548",
+    "gpu_doc_id": "db632964e4abfaa6a142e5b405832b88",
+    "idurba": "62548_PLU_20200707",
+    "fichier": "62548_reglement_20200707.pdf",
+    "approbation": "2020-07-07",
+    "communes": ["Marck"]
+  },
+  "zone": "UB",
+  "commune": "Marck",
+  "analyse": {"par": "Claude (agent)", "date": "2026-12-09", "statut": "brouillon"},
+  "vocation": {"texte": "Zone urbaine de densité moyenne à vocation polyvalente. Secteur UBa : Fort Vert et Hemmes-de-Marck.", "page": 23},
+  "interdits": {
+    "texte": "Constructions incompatibles avec le voisinage ; nouveaux sièges d'exploitation agricole et forestière ; industrie ; entrepôts ; exhaussements et affouillements non indispensables ; dépôts de ferrailles, véhicules, déchets ; carrières ; caravanes isolées et campings.",
+    "page": 25
+  },
+  "autorises_sous_conditions": {
+    "texte": "UB : habitations, commerces et activités de services, équipements d'intérêt collectif, bureaux, centres de congrès ; extension des ICPE, exploitations agricoles et industries existantes si compatibles ; division d'une habitation en plusieurs logements sous réserve des règles sur les déchets. UBa : habitations, commerces et activités de services, équipements d'intérêt collectif (pas de bureaux).",
+    "pages": [25, 26]
+  },
+  "recul_voie": {
+    "regle": "nu des façades en retrait compris entre 5 m et 30 m de l'alignement ; au-delà de 30 m seulement les constructions de faible volume et faible hauteur ; extension pas en avant du nu bâti existant sauf même recul qu'un voisin ; décrochés sur 25 % de la façade avec 3 m minimum (pas pour garages et carports)",
+    "min_m": 5,
+    "exceptions": "10 m du domaine public ferroviaire ; 6 m des berges des watergangs ; deuxième rang, terrains d'angle, harmonisation avec un voisin non conforme ; équipements publics à l'alignement ou à 1 m minimum",
+    "pages": [27, 28]
+  },
+  "limites_separatives": {
+    "regle": "Dans une bande de 20 m depuis la fin de la marge de recul : sur une des limites séparatives (sur plusieurs seulement pour des constructions couvertes non closes) ou en retrait de 2,50 m minimum (1,90 m pour les extensions) avec L >= H/2 - 1. Au-delà : retrait selon les mêmes modalités, sauf adossement à une construction voisine en limite de mêmes proportions.",
+    "min_m": null,
+    "annexes": "annexes non accolées de moins de 15 m² et moins de 3 m de haut : 1 m minimum",
+    "exceptions": "extensions et surélévations de l'existant non conforme : retrait au moins égal à l'existant ; équipements publics de 20 m² au plus : en limite ou 1 m",
+    "pages": [29, 30]
+  },
+  "entre_constructions": {"regle": "3 m minimum entre deux bâtiments non contigus", "min_m": 3, "page": 30},
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de la surface des parcelles ; reconstruction : emprise initiale ; améliorations (vérandas) et mises aux normes de l'existant non conforme : 70 % maximum après travaux ; espaces verts protégés : 10 %",
+    "page": 31
+  },
+  "hauteur": {
+    "max_m": 6,
+    "mesure": "à l'égout du toit, depuis le point le plus haut de la voirie desservant la parcelle",
+    "exceptions": "reconstruction : hauteur initiale ; équipements d'intérêt collectif et services publics : 12 m ; dalle finie conseillée à +20 cm",
+    "page": 31
+  },
+  "facades": {"texte": "Mêmes règles qu'en UA : enduit clair, pierre, brique, bardage clair, bois, matériaux bioclimatiques ; 2 matériaux (emprise < 200 m²) ou 3 (> 200 m²), matériau principal 60 % ; teintes claires sur 60 % des façades ; couleurs criardes proscrites.", "pages": [32, 33]},
+  "toiture": {
+    "texte": "Constructions principales visibles de la rue : deux versants minimum, pente de 10 à 55 degrés. Toitures terrasses non accessibles sur 40 % maximum de l'emprise au sol de l'ensemble des constructions de l'unité foncière, sans dépasser l'égout de la toiture à pentes. Tuile ou aspect tuile de préférence. Vérandas transparentes possibles. Dérogations pour le solaire et les annexes.",
+    "page": 33
+  },
+  "clotures": {
+    "voie_max_m": 1.6,
+    "limite_max_m": 2,
+    "types": "à l'alignement (1,60 m) : matériaux harmonieux avec la construction, grillage doublé d'une haie ou opacifié, claire-voie dont la partie pleine ne dépasse pas 0,80 m, haie vive, mur d'intimité à l'arrière de la construction sur 3 m de profondeur. En limite (2 m) : grillage doublé ou opacifié, claire-voie avec partie pleine de 0,80 m maximum, haie vive, murs surmontés d'une grille qualitative. Haies d'essences locales. À moins de 6 m des watergangs : claire-voie non scellée.",
+    "mur_plein": "partie pleine des dispositifs à claire-voie : 0,80 m ; pas de hauteur propre pour les « matériaux harmonieux » à l'alignement ni pour les « murs adossés d'une grille » en limite",
+    "exceptions": "non applicable aux équipements publics",
+    "pages": [33, 34]
+  },
+  "espaces_libres": {"texte": "Surfaces libres plantées, matériaux perméables ; 1 arbre pour 4 places de stationnement ; 1 arbre de haute tige obligatoire par tranche de 100 m² de surface libre ; espaces verts communs en lotissement.", "page": 34},
+  "stationnement": {
+    "texte": "Habitation : 2 places non couvertes ; division : autant de places que de logements créés ; lotissements : 1 place visiteurs par 5 logements ; collectifs : 1 place par 50 m² de surface de plancher, 1 par logement minimum ; non applicable aux logements locatifs aidés. Commerce et bureaux : 1 place par 50 m² au-delà de 150 m².",
+    "pages": [35, 36]
+  },
+  "acces": {"texte": "Accès de 4 m minimum, 5 m au-delà de deux logements ; voies nouvelles 8 m (double sens) ou 4 m (sens unique).", "page": 37},
+  "reseaux": {"texte": "Raccordement eau et assainissement collectif séparatif ; en l'absence de réseau, assainissement individuel admis seulement pour des parcelles d'au moins 700 m² (le texte dit « surface de plancher minimale de 700 m² ») ; eaux pluviales à la parcelle selon le zonage pluvial ; local pour conteneurs au-delà de deux logements ; fibre recommandée.", "pages": [37, 38, 39]},
+  "vigilance": [
+    "Recul de 5 m minimum et 30 m maximum depuis l'alignement (p.27) : bande d'implantation.",
+    "Une seule limite séparative peut être occupée dans la bande de 20 m, sauf constructions couvertes non closes (p.29).",
+    "Hauteur faible : 6 m à l'égout mesurés depuis le point haut de la voirie (p.31).",
+    "Stationnement : 2 places non couvertes par habitation (p.35).",
+    "Commune littorale (espaces proches du rivage, bande des 100 m, coupures d'urbanisation) et PPRL du Calaisis (p.23) ; remontée de nappe, argiles, plan d'exposition au bruit.",
+    "Secteur UBa (Fort Vert, Hemmes-de-Marck) : mêmes règles chiffrées que UB, bureaux non listés (p.26). Vérifier la loi Littoral sur ces hameaux."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "retrait de 5 à 30 m de l'alignement ; décrochés sur 25 % de façade à 3 m min ; 6 m des watergangs, 10 m du ferroviaire",
+    "limites_retrait_min_m": null,
+    "limites": "bande de 20 m : sur une limite ou retrait 2,50 m min (1,90 m extensions) avec L>=H/2-1 ; au-delà : retrait, sauf adossement ; annexes < 15 m² et < 3 m : 1 m",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "2 versants min, 10 à 55 degrés ; terrasses non accessibles sur 40 % max de l'emprise bâtie",
+    "stationnement_logement": "2 places non couvertes par habitation",
+    "valeurs_au_plan": [],
+    "pages": {"emprise_max_pct": [31], "hauteur_max_m": [31], "recul_voie_min_m": [27], "entre_constructions_min_m": [30], "cloture_voie_max_m": [33], "cloture_limite_max_m": [33]},
+    "secteurs": {
+      "UBa": {"pages": {}}
+    }
+  }
+}
