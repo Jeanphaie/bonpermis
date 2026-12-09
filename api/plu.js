@@ -75,8 +75,8 @@ function trouver(zone, commune, insee) {
   // PLUi aux règles propres à une commune ou à un groupe de communes : variante <zone>@<groupe>.json, le groupe étant donné
   // par _document.json (groupes : {nom: [communes ou codes INSEE]}), ou <zone>@<insee>.json.
   const grp = (doc.meta && doc.meta.groupes) || {};
-  const groupe = Object.keys(grp).find(k => Array.isArray(grp[k]) && grp[k].some(c => (commune && simple(c) === simple(commune)) || (insee && String(c) === String(insee))));
-  for (const suffixe of [groupe, insee && /^\d[\dAB]\d{3}$/.test(String(insee)) ? String(insee) : null]) {
+  const groupes = Object.keys(grp).filter(k => Array.isArray(grp[k]) && grp[k].some(c => (commune && simple(c) === simple(commune)) || (insee && String(c) === String(insee))));
+  for (const suffixe of [...groupes, insee && /^\d[\dAB]\d{3}$/.test(String(insee)) ? String(insee) : null]) {
     if (suffixe && lire(part, out.fichier + '@' + suffixe)) { out.fichier = out.fichier + '@' + suffixe; out.varianteCommune = true; break; }
   }
   out.fiche = lire(part, out.fichier);
