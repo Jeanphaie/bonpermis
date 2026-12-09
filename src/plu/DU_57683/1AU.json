@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (72 pages, aucune page OCR ; pages = pages du PDF). Vérifiée le 09/12/2026 : dispositions générales et lexique p.5 à 24, chapitre 1AU (p.54 à 59) et OAP lus en entier. Règlements du PPRi (pages OCR) et du PPRt annexés non analysés. Schémas et plans non vus.",
+  "document": {
+    "nom": "PLU d'Uckange, règlement (modification n°3)",
+    "partition": "DU_57683",
+    "gpu_doc_id": "c97930047d773298742fc836d08cf3e1",
+    "fichier": "57683_reglement_20251008.pdf",
+    "communes": [
+      "Uckange"
+    ],
+    "idurba": "57683_PLU_20251008",
+    "approbation": "2025-10-08"
+  },
+  "zone": "1AU",
+  "commune": "Uckange",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur à ouvrir à l'urbanisation, compatible avec les OAP ; secteur 1AUe destiné à une centrale photovoltaïque",
+    "pages": [
+      7,
+      54
+    ]
+  },
+  "interdits": {
+    "texte": "Agricole, commerce de gros, cinéma, salles de spectacle, industrie, entrepôt, centre de congrès ; en 1AUe, logement, commerces, services, bureaux et équipements recevant du public interdits. Carrières, camping, serres interdits.",
+    "pages": [
+      54,
+      55,
+      56
+    ]
+  },
+  "recul_voie": {
+    "regle": "2 m minimum ; 10 m des RD hors agglomération",
+    "min_m": 2,
+    "page": 56
+  },
+  "limites_separatives": {
+    "regle": "sur limite ou à 2 m minimum",
+    "min_m": 2,
+    "page": 56
+  },
+  "emprise": {
+    "regle": "50 % de l'unité foncière",
+    "page": 56
+  },
+  "hauteur": {
+    "max_m": 13,
+    "mesure": "au faîtage ou au sommet de l'acrotère ; limitée sous les lignes électriques",
+    "page": 56
+  },
+  "clotures": {
+    "voie_max_m": 1.5,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "types": "voie : 1,50 m, murs bahuts ou pleins 0,50 m ; limites : 2 m",
+    "page": 57
+  },
+  "espaces_libres": {
+    "texte": "50 % au moins de la surface libre en espaces perméables",
+    "page": 57
+  },
+  "vigilance": [
+    "PPRi de la Moselle (trame au plan) : cotes de référence du PPRi majorées de 30 cm (PGRi Rhin), p.8. Règlement du PPRi annexé, non analysé ici.",
+    "Zone de recommandation du PPRt Air Liquide de Richemont au sud du ban ; canalisations d'azote, d'oxygène et de gaz avec servitudes non aedificandi de 2,50 m de part et d'autre, p.8.",
+    "Retrait-gonflement des argiles faible à fort : arrêté du 22 juillet 2020 en aléa moyen ou fort, p.8.",
+    "Hauteur totale au faîtage ou au sommet de l'acrotère depuis le terrain existant avant travaux, installations techniques exclues (lexique p.20).",
+    "Maison neuve possible hors 1AUe, en compatibilité avec l'OAP du secteur (p.54).",
+    "Hauteur limitée sous les lignes électriques (p.56).",
+    "OAP secteur 2, extension du lotissement Le Pont de Pierre (7,76 ha) : 150 à 200 logements recherchés, maisons individuelles ou jumelées et petits collectifs ; hauteur et implantation selon les contraintes RTE des lignes électriques ; OAP secteur 1 (1AUe) : centrale photovoltaïque avec zone tampon d'une dizaine de mètres (OAP p.5, 7)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 13,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 2,
+    "recul_voie": "2 m minimum ; 10 m des RD hors agglomération",
+    "limites_retrait_min_m": 2,
+    "limites": "sur limite ou 2 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        56
+      ],
+      "hauteur_max_m": [
+        56
+      ],
+      "recul_voie_min_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        56
+      ],
+      "cloture_voie_max_m": [
+        57
+      ],
+      "cloture_limite_max_m": [
+        57
+      ],
+      "mur_plein_max_m": [
+        57
+      ]
+    },
+    "secteurs": {
+      "1AUe": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "precisions": "secteur destiné à une centrale photovoltaïque, logement interdit (p.54)"
+      }
+    }
+  }
+}
