@@ -1,0 +1,170 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (132 pages, aucune page OCR). Pages = pages du PDF (numérotation imprimée identique). Lu : sommaire, guide de lecture (p.4-6), dispositions générales (p.7-15 : risques, PPRI, cavités, éléments protégés), dispositions communes section 3 (p.16-19), le chapitre de la zone, lexique (p.125-127). Non lus : plans de zonage, OAP sectorielles et OAP « Aménagement artisanal, commercial et logistique », PPRI du Doubs amont, annexes et servitudes. Schémas non vus.",
+  "document": {
+    "nom": "PLUi-H de la Communauté de communes du Grand Pontarlier, règlement écrit",
+    "partition": "DU_242500338",
+    "gpu_doc_id": "697ade4364b4eebfb215a8b86bb10e9e",
+    "idurba": "242500338_PLUi_20260623",
+    "fichier": "242500338_reglement_20260623.pdf",
+    "approbation": "2026-06-23",
+    "approbation_a_verifier": "date tirée de l'idurba du Géoportail, non lue dans le règlement",
+    "communes": [
+      "Pontarlier"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Pontarlier",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Faubourgs et abords du centre-ville de Pontarlier, secteurs stratégiques de densification ; sous-secteur UBa à volumétrie plus restreinte.",
+    "page": 30
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, mobil-homes et chalets, caravanes isolées et campings, carrières, dépôts de ferrailles, déchets et véhicules, industrie et entrepôt. Commerces, services, bureaux et ICPE sous conditions de compatibilité avec l'habitat. En zone du PPRI : remblais et sous-sols interdits.",
+    "pages": [
+      30,
+      31,
+      32
+    ]
+  },
+  "mixite_sociale": {
+    "texte": "Opération de 10 logements ou plus : au moins 20 % de logements aidés.",
+    "page": 32
+  },
+  "recul_voie": {
+    "regle": "premier rang à l'alignement, selon le retrait dominant des bâtiments voisins, ou en recul de 5 m minimum ; reculs imposables aux carrefours",
+    "min_m": null,
+    "page": 33
+  },
+  "limites_separatives": {
+    "regle": "UB : en limite ou à 3 m minimum de la limite la plus proche ; UBa : D au moins égal à H/2 (H mesurée à l'égout ou à la base de l'acrotère), 3 m minimum, en limite admis en appui sur un bâtiment voisin ou pour 60 m² d'emprise et 4 m au faîtage au plus ; rues de Salins, de Besançon et des Lavaux : reconstruction en limite si l'existant y était",
+    "min_m": 3,
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum",
+    "min_m": 4,
+    "page": 34
+  },
+  "emprise": {
+    "regle": "non réglementée ; 10 % d'espaces libres perméables et végétalisés en cas d'emprise supplémentaire",
+    "pages": [
+      34,
+      38
+    ]
+  },
+  "hauteur": {
+    "egout_max_m": 12.5,
+    "attique_max_m": 15,
+    "mesure": "à l'égout de toiture ou à la base de l'acrotère, depuis le terrain naturel ; attique 15 m à la base de son acrotère ; UBa : 10 m et 13 m avec attique ; pas de hauteur au faîtage fixée",
+    "exceptions": "jusqu'à la hauteur des bâtiments adjacents plus hauts ; extension à la hauteur de l'existant",
+    "pages": [
+      34,
+      35
+    ]
+  },
+  "toiture": {
+    "texte": "Pentes de 20° à 45° ; toit plat seulement pour annexe, extension ou liaison de moins de 20 m² d'emprise ; matériaux réfléchissants interdits.",
+    "page": 36
+  },
+  "clotures": {
+    "regle": "2 m sur rue et en limite ; 1 m aux angles sur 5 m ; haie ou mur bahut de 80 cm au plus surmonté d'une grille ou claire-voie ; arches interdites",
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "espaces_libres": {
+    "texte": "10 % d'espaces libres perméables et végétalisés en cas d'emprise supplémentaire ; 10 % d'espace vert collectif pour 10 logements ou plus ; 1 arbre pour 3 places.",
+    "page": 38
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place par tranche de 80 m² de surface de plancher, minimum 1 par logement (y compris réhabilitation et extension) ; vélos 1,5 m² par logement dès 4 logements.",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "vigilance": [
+    "Hauteur fixée à l'égout ou à l'acrotère seulement, pas au faîtage : un comble à 45° peut dépasser nettement 12,5 m (p.34).",
+    "PPRI du Doubs amont (Vuillecin, Doubs, Pontarlier, La Cluse-et-Mijoux) : servitude qui prime sur le PLUi ; atlas des zones inondables : plancher habitable au-dessus d'une cote de référence à justifier (p.9, 15).",
+    "Cavités recensées par le BRGM : toute urbanisation interdite dans un rayon de 60 m, extensions limitées à 20 m² d'emprise pour l'habitat (p.11).",
+    "Argiles d'aléa moyen : étude géotechnique préalable (p.10). Périmètres de captage (Vuillecin, Doubs, Dommartin) : prescriptions des DUP, infiltration des eaux pluviales interdite en périmètre rapproché (p.10, 18). Canalisation de matières dangereuses (Pontarlier, Verrières-de-Joux) et lignes haute tension : bandes de 30 à 100 m (p.11).",
+    "Éléments repérés au plan (L.151-19 et L.151-23) : patrimoine bâti, arbres (recul de 4 m du houppier), haies, zones humides, bande inconstructible de 5 m de part et d'autre des cours d'eau, pelouses sèches (p.12-15).",
+    "Section 3 commune : accès charretier sur voie publique, accès mutualisé en cas de division, voie d'accès de 5 m dès 6 logements, impasses interdites sauf impossibilité, eaux pluviales infiltrées sur l'unité foncière, réseaux enterrés, emplacement de présentation des bacs et local à bacs clos (p.16-19). Loi Montagne applicable (p.9)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement, retrait dominant des voisins ou recul de 5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "20° à 45° ; toit plat seulement pour annexe, extension ou liaison de moins de 20 m²",
+    "stationnement_logement": "1 place par 80 m² de surface de plancher, minimum 1 par logement créé",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        34
+      ],
+      "limites_retrait_min_m": [
+        33
+      ],
+      "entre_constructions_min_m": [
+        34
+      ],
+      "cloture_voie_max_m": [
+        37
+      ],
+      "cloture_limite_max_m": [
+        37
+      ],
+      "mur_plein_max_m": [
+        37
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "limites_retrait_min_m": 3,
+        "limites": "D=H/2 min 3 m ; en limite si appui sur un bâtiment voisin ou volume de 60 m² et 4 m au faîtage au plus",
+        "hauteur_texte": "10 m à l'égout ou à la base de l'acrotère, 13 m à l'acrotère d'un attique",
+        "pages": {
+          "hauteur_max_m": [
+            34
+          ],
+          "limites_retrait_min_m": [
+            33,
+            34
+          ]
+        }
+      }
+    },
+    "pleine_terre": "10 % d'espaces libres perméables et végétalisés en cas d'emprise supplémentaire",
+    "hauteur_texte": "12,5 m à l'égout ou à la base de l'acrotère, 15 m à l'acrotère d'un attique ; pas de hauteur au faîtage"
+  }
+}

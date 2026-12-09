@@ -1,0 +1,210 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (134 pages, aucune page OCR). Pages = pages du PDF. Lu : sommaire (p.3-5), dispositions générales (p.7-14), le chapitre de la zone, lexique (p.120-130 ; définition de la hauteur p.124). Non lus : plans de zonage, OAP (dont l'OAP « Optimisation foncière »), annexes (PPRI, PPRMT, AVAP de Nouaillé-Maupertuis, servitudes). Le règlement est commun aux 16 communes : aucune règle propre à une commune, sauf le secteur Uci (Iteuil) pour le stationnement.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes des Vallées du Clain, règlement écrit (pièce 4.1.1)",
+    "partition": "DU_200043628",
+    "gpu_doc_id": "b54fa3f6eb5dd0404994275a74c46864",
+    "idurba": "200043628_PLUi_20260922",
+    "fichier": "200043628_reglement_20260922.pdf",
+    "approbation": "2026-09-22",
+    "approbation_a_verifier": "date tirée de l'idurba du Géoportail, la page de garde ne porte pas de date lisible",
+    "communes": [
+      "Aslonnes",
+      "Château-Larcher",
+      "Dienné",
+      "Fleuré",
+      "Gizay",
+      "Iteuil",
+      "Marçay",
+      "Marigny-Chemereau",
+      "Marnay",
+      "Nieuil-l'Espoir",
+      "Nouaillé-Maupertuis",
+      "Roches-Prémarie-Andillé",
+      "Smarves",
+      "Vernon",
+      "La Villedieu-du-Clain",
+      "Vivonne"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Toutes les communes du PLUi où le libellé existe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine économique : espaces d'activités économiques. Secteurs : UEp équipements publics et services (Géoportail Uep), UEm secteur Maupet à spécificité industrielle et artisanale (Uem), UEc à spécificité commerciale (Uec), UEd déchetteries (Ued).",
+    "page": 51
+  },
+  "interdits": {
+    "texte": "Toute la zone : hébergement, autres hébergements touristiques et camping, caravanes et mobil-homes, photovoltaïque au sol professionnel (hors toitures). Hors UEc, UEm, UEp : commerce de détail comme activité principale. Hors UEd : dépôts. UEd : en plus logement, commerces et services, salles de spectacle, équipements sportifs et recevant du public, bureaux, centres de congrès. UEc et UEm : exploitation agricole et forestière. UEp : exploitation agricole et forestière, habitation, commerces et services, industrie, entrepôt, bureau. Logement admis seulement pour le gardiennage, intégré au bâtiment d'activité et de moins de 100 m² de surface de plancher.",
+    "pages": [
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  "emprise": {
+    "regle": "80 % du terrain au plus (UE, UEc, UEd, UEm) ; 70 % en UEp ; UEm : extensions de commerce de détail limitées à 30 % de l'emprise ; équipements publics non soumis",
+    "max_pct": 80,
+    "page": 56
+  },
+  "hauteur": {
+    "max_m": 18,
+    "mesure": "au faîtage, ou à l'attique pour les toits terrasses",
+    "exceptions": "continuité avec une construction voisine ; équipements publics non réglementés ; +0,30 m pour isolation par l'extérieur ; extensions dans le prolongement de l'existant ; éoliennes et ombrières 12 m au plus",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "recul_voie": {
+    "regle": "alignement ou retrait libre ; implantation imposable (sécurité, cône de vue, impératif technique)",
+    "min_m": null,
+    "page": 57
+  },
+  "limites_separatives": {
+    "regle": "UE et UEd : en limite ou retrait de 1 m minimum ; UEc, UEm, UEp : retrait L au moins égal à H/2, 4 m minimum ; en limite d'une zone mixte (UC, UB, UP) : 10 m",
+    "min_m": 1,
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "entre_constructions": {
+    "regle": "distance suffisante pour l'entretien, l'ensoleillement et la défense incendie, non chiffrée",
+    "page": 58
+  },
+  "toiture": {
+    "texte": "Non réglementées.",
+    "page": 59
+  },
+  "aspect": {
+    "texte": "Couleurs neutres de tonalité moyenne à sombre ; paraboles, pompes à chaleur et climatiseurs non perceptibles depuis la rue.",
+    "page": 59
+  },
+  "clotures": {
+    "regle": "facultatives ; 2 m au plus, 1,60 m pour la partie pleine pouvant être surmontée d'une grille ou d'un ajouré ; sobres ; en fond de parcelle au contact d'une zone A ou N, perméables à la faune",
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 1.6,
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Au moins 10 % du terrain en espaces perméables (20 % en UEp). Stationnements de 10 places et plus perméables sur 80 % (50 % en UEc, UEm, UEp) ; arbres de haute tige selon la surface d'espaces libres (1 pour 120 m² en UEc, UEm, UEp).",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "stationnement": {
+    "texte": "Nombre de places adapté au projet ; en UEc, stationnement mutualisé entre points de vente.",
+    "page": 62
+  },
+  "acces_voirie": {
+    "texte": "Accès nouveaux interdits sur les voies à grande circulation RN10, RN147 et RD741. Voies nouvelles : 3,50 m à sens unique, 5 m à double sens.",
+    "page": 63
+  },
+  "vigilance": [
+    "Maison neuve impossible : seul un logement de gardiennage intégré au bâtiment d'activité et de moins de 100 m² est admis (interdit en UEp et UEd) (p.52, 54).",
+    "Retrait de 10 m imposé en limite d'une zone mixte UC, UB ou UP (p.57).",
+    "Patrimoine bâti repéré au plan (L.151-19) : toute construction nouvelle à 5 m minimum de ces bâtiments ; dans un rayon de 20 m d'un bâtiment repéré (habitat, moulin, grange, église, pigeonnier) de plus de 5 m, hauteur au faîtage ou à l'attique inférieure d'au moins 1,50 m à celle de ce bâtiment (p.10).",
+    "Autres prescriptions graphiques : murs et murets protégés (pas de rehaussement ni de chaperon), cônes de vue, arbres et alignements, trame jardin (85 % de pleine terre, seules annexes de 20 m² d'emprise au plus), EBC, haies, mares (aucune construction à moins de 5 m du haut de berge), zones humides, espaces naturels protégés (p.10-13).",
+    "Secteurs termites : construction dont la matière touche directement le sol interdite, isolant obligatoire entre sol et bâtiment (p.14).",
+    "Dérogations pour isolation : 30 cm de dépassement admis sur les reculs et sur la hauteur pour les constructions de plus de deux ans (p.8).",
+    "Pas de règle chiffrée de hauteur des annexes ni de distance des piscines aux limites dans cette zone.",
+    "Annexes du PLUi non lues : PPRI, PPRMT (mouvements de terrain), atlas des zones inondables, AVAP / SPR de Nouaillé-Maupertuis, plan de prévention autour du CNPE de Civaux, classement sonore, risque argiles et incendie de forêt : à vérifier selon le terrain."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 80,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait libre ; implantation imposable (sécurité, cône de vue, impératif technique)",
+    "limites_retrait_min_m": 1,
+    "limites": "en limite ou retrait de 1 m minimum ; 10 m en limite d'une zone mixte UC, UB ou UP",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "toitures non réglementées",
+    "stationnement_logement": "logement de gardiennage seulement ; nombre de places adapté au projet",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        56
+      ],
+      "hauteur_max_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        57
+      ],
+      "cloture_voie_max_m": [
+        59
+      ],
+      "cloture_limite_max_m": [
+        59
+      ],
+      "mur_plein_max_m": [
+        59
+      ]
+    },
+    "secteurs": {
+      "Uec": {
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L au moins égal à H/2, 4 m minimum ; 10 m en limite d'une zone mixte",
+        "pages": {
+          "limites_retrait_min_m": [
+            57
+          ]
+        }
+      },
+      "Uem": {
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L au moins égal à H/2, 4 m minimum ; 10 m en limite d'une zone mixte",
+        "pages": {
+          "limites_retrait_min_m": [
+            57
+          ]
+        }
+      },
+      "Uep": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 70,
+        "limites_retrait_min_m": 4,
+        "limites": "retrait L au moins égal à H/2, 4 m minimum ; 10 m en limite d'une zone mixte",
+        "pleine_terre": "20 % du terrain en espaces perméables",
+        "pages": {
+          "emprise_max_pct": [
+            56
+          ],
+          "limites_retrait_min_m": [
+            57
+          ]
+        }
+      },
+      "Ued": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "pages": {}
+      }
+    },
+    "pleine_terre": "10 % du terrain en espaces perméables"
+  }
+}

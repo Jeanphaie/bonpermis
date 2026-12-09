@@ -1,0 +1,168 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (132 pages, aucune page OCR). Pages = pages du PDF (numérotation imprimée identique). Lu : sommaire, guide de lecture (p.4-6), dispositions générales (p.7-15 : risques, PPRI, cavités, éléments protégés), dispositions communes section 3 (p.16-19), le chapitre de la zone, lexique (p.125-127). Non lus : plans de zonage, OAP sectorielles et OAP « Aménagement artisanal, commercial et logistique », PPRI du Doubs amont, annexes et servitudes. Schémas non vus.",
+  "document": {
+    "nom": "PLUi-H de la Communauté de communes du Grand Pontarlier, règlement écrit",
+    "partition": "DU_242500338",
+    "gpu_doc_id": "697ade4364b4eebfb215a8b86bb10e9e",
+    "idurba": "242500338_PLUi_20260623",
+    "fichier": "242500338_reglement_20260623.pdf",
+    "approbation": "2026-06-23",
+    "approbation_a_verifier": "date tirée de l'idurba du Géoportail, non lue dans le règlement",
+    "communes": [
+      "Chaffois",
+      "La Cluse-et-Mijoux",
+      "Dommartin",
+      "Doubs",
+      "Granges-Narboz",
+      "Houtaud",
+      "Pontarlier",
+      "Sainte-Colombe",
+      "Verrières-de-Joux",
+      "Vuillecin"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Toutes les communes du PLUi où le libellé existe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs résidentiels peu denses du pôle Pontarlier-Doubs et des villages ; sous-secteur UDs (La Cluse-et-Mijoux) aux normes de stationnement renforcées.",
+    "page": 52
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, commerce de gros, cinéma, entrepôt, centres de congrès, carrières, dépôts, campings, caravanes hors garage plus de 3 mois, ICPE nouvelles. Commerces et services, industrie et bureau sous conditions de compatibilité avec l'habitat.",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "mixite_sociale": {
+    "texte": "Opération de 10 logements ou plus : au moins 10 % de logements aidés.",
+    "page": 55
+  },
+  "recul_voie": {
+    "regle": "selon le retrait dominant des bâtiments voisins ; à défaut recul de 3 m minimum, porté à 5 m devant les garages et places extérieures (pas pour les carports, sauf à Doubs) ; 15 m de l'axe des rivières (sauf Pontarlier) ; 3 m des voies ferrées",
+    "min_m": null,
+    "page": 56
+  },
+  "limites_separatives": {
+    "regle": "D=H/2, 3 m minimum ; en limite admis pour une annexe ou extension de 20 m² d'emprise et 3 m de haut en limite (1 m de recul si la gouttière est côté voisin)",
+    "min_m": 3,
+    "page": 57
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum",
+    "min_m": 3,
+    "page": 57
+  },
+  "emprise": {
+    "regle": "au moins 40 % de l'unité foncière libre de toute construction (soit 60 % d'emprise au plus)",
+    "max_pct": 60,
+    "page": 57
+  },
+  "hauteur": {
+    "max_m": 10,
+    "egout_max_m": 6,
+    "mesure": "6 m à l'égout et 10 m au faîtage, ou 6 m à l'acrotère du toit terrasse et 10 m à l'acrotère de l'attique, depuis le terrain naturel avant travaux",
+    "exceptions": "1 m de plus admis si cela permet un étage complet supplémentaire ; extension dans le prolongement de l'existant",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "terrain": {
+    "texte": "Exhaussements et talus de plus de 1,50 m interdits, enrochements interdits. Plaine de l'Arlier (Houtaud, Doubs) : premier niveau pas sous la voirie.",
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "toiture": {
+    "texte": "1 à 4 pans de 28° à 45° ; forme libre pour extensions et annexes de 40 m² d'emprise au plus ; couverture brune ou rouge vieilli. La règle de hauteur prévoit pourtant le toit terrasse et l'attique.",
+    "page": 59
+  },
+  "clotures": {
+    "regle": "sur rue 1,80 m, haie ou mur bahut de 60 cm au plus surmonté d'une grille ou claire-voie, 1 m aux angles ; en limite 2 m, composition libre ; perméables à la petite faune",
+    "voie_max_m": 1.8,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "page": 60
+  },
+  "espaces_libres": {
+    "texte": "40 % d'espaces libres, dont 50 % végétalisés (60 % à Pontarlier) ; 1 arbre pour 3 places.",
+    "page": 61
+  },
+  "stationnement": {
+    "texte": "Hors Pontarlier et Doubs : en plus d'un éventuel garage, 1 place (moins de 40 m²), 2 places (40 à 100 m²), 3 places (plus de 100 m²) par logement. Pontarlier : 1 place par tranche de 80 m² entamée. Doubs : 1 place par 30 m² (40 m² en individuel). UDs : 3 places par logement.",
+    "page": 62
+  },
+  "vigilance": [
+    "Toiture : le texte n'autorise que 1 à 4 pans de 28° à 45° pour le bâtiment principal alors que la hauteur prévoit des toits terrasses et attiques ; le toit plat d'une maison est à faire confirmer par le service instructeur (p.57, 59).",
+    "Règles différentes selon la commune pour le stationnement, la part végétalisée et le recul des rivières (p.56, 61, 62).",
+    "PPRI du Doubs amont (Vuillecin, Doubs, Pontarlier, La Cluse-et-Mijoux) : servitude qui prime sur le PLUi ; atlas des zones inondables : plancher habitable au-dessus d'une cote de référence à justifier (p.9, 15).",
+    "Cavités recensées par le BRGM : toute urbanisation interdite dans un rayon de 60 m, extensions limitées à 20 m² d'emprise pour l'habitat (p.11).",
+    "Argiles d'aléa moyen : étude géotechnique préalable (p.10). Périmètres de captage (Vuillecin, Doubs, Dommartin) : prescriptions des DUP, infiltration des eaux pluviales interdite en périmètre rapproché (p.10, 18). Canalisation de matières dangereuses (Pontarlier, Verrières-de-Joux) et lignes haute tension : bandes de 30 à 100 m (p.11).",
+    "Éléments repérés au plan (L.151-19 et L.151-23) : patrimoine bâti, arbres (recul de 4 m du houppier), haies, zones humides, bande inconstructible de 5 m de part et d'autre des cours d'eau, pelouses sèches (p.12-15).",
+    "Section 3 commune : accès charretier sur voie publique, accès mutualisé en cas de division, voie d'accès de 5 m dès 6 logements, impasses interdites sauf impossibilité, eaux pluviales infiltrées sur l'unité foncière, réseaux enterrés, emplacement de présentation des bacs et local à bacs clos (p.16-19). Loi Montagne applicable (p.9)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "retrait dominant des voisins, à défaut 3 m minimum (5 m devant garage et places extérieures) ; 15 m de l'axe des rivières hors Pontarlier",
+    "limites_retrait_min_m": 3,
+    "limites": "D=H/2 min 3 m ; en limite seulement pour annexe ou extension de 20 m² et 3 m de haut",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "1 à 4 pans de 28° à 45° ; forme libre pour extensions et annexes de 40 m² au plus",
+    "stationnement_logement": "hors Pontarlier et Doubs : 1, 2 ou 3 places par logement selon la surface (moins de 40, 40 à 100, plus de 100 m²) en plus du garage ; Pontarlier 1 par 80 m² ; Doubs 1 par 30 m² (40 m² en individuel)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        57
+      ],
+      "hauteur_max_m": [
+        57
+      ],
+      "hauteur_egout_max_m": [
+        57
+      ],
+      "limites_retrait_min_m": [
+        57
+      ],
+      "entre_constructions_min_m": [
+        57
+      ],
+      "cloture_voie_max_m": [
+        60
+      ],
+      "cloture_limite_max_m": [
+        60
+      ],
+      "mur_plein_max_m": [
+        60
+      ]
+    },
+    "secteurs": {
+      "UDs": {
+        "stationnement_logement": "3 places par nouveau logement",
+        "pages": {}
+      }
+    },
+    "pleine_terre": "40 % d'espaces libres dont 50 % végétalisés (60 % à Pontarlier)"
+  }
+}

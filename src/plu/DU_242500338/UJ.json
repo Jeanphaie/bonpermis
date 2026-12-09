@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (132 pages, aucune page OCR). Pages = pages du PDF (numérotation imprimée identique). Lu : sommaire, guide de lecture (p.4-6), dispositions générales (p.7-15 : risques, PPRI, cavités, éléments protégés), dispositions communes section 3 (p.16-19), le chapitre de la zone, lexique (p.125-127). Non lus : plans de zonage, OAP sectorielles et OAP « Aménagement artisanal, commercial et logistique », PPRI du Doubs amont, annexes et servitudes. Schémas non vus.",
+  "document": {
+    "nom": "PLUi-H de la Communauté de communes du Grand Pontarlier, règlement écrit",
+    "partition": "DU_242500338",
+    "gpu_doc_id": "697ade4364b4eebfb215a8b86bb10e9e",
+    "idurba": "242500338_PLUi_20260623",
+    "fichier": "242500338_reglement_20260623.pdf",
+    "approbation": "2026-06-23",
+    "approbation_a_verifier": "date tirée de l'idurba du Géoportail, non lue dans le règlement",
+    "communes": [
+      "Chaffois",
+      "La Cluse-et-Mijoux",
+      "Dommartin",
+      "Doubs",
+      "Granges-Narboz",
+      "Houtaud",
+      "Pontarlier",
+      "Sainte-Colombe",
+      "Verrières-de-Joux",
+      "Vuillecin"
+    ]
+  },
+  "zone": "UJ",
+  "commune": "Toutes les communes du PLUi où le libellé existe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Parcs et jardins publics ou privés à protéger pour raisons paysagères ou environnementales, en lisière urbaine ou en cœur de bourg.",
+    "page": 81
+  },
+  "interdits": {
+    "texte": "Toutes constructions sauf : une unique extension des constructions existantes de 20 m² d'emprise au plus sans nouveau logement, annexes (hors piscine) de 20 m² d'emprise au total, piscines de 40 m² d'emprise au total (margelles comprises), stationnement de camping-car et caravane liés au logement, bureaux d'administrations, locaux techniques publics et équipements sportifs avec intégration paysagère renforcée.",
+    "pages": [
+      82,
+      83
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement, selon l'alignement dominant, ou en recul de 5 m minimum ; services publics à l'alignement ou à 1 m",
+    "min_m": null,
+    "page": 83
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait D=H/2, 4 m minimum ; appui sur un bâtiment voisin en limite pour moins de 20 m² et 3 m au faîtage (1 m de recul si la gouttière est côté voisin)",
+    "min_m": 4,
+    "page": 83
+  },
+  "emprise": {
+    "regle": "au moins 80 % d'espace libre dont 80 % en pleine terre (soit 20 % d'emprise au plus et 64 % du terrain en pleine terre)",
+    "max_pct": 20,
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "hauteur": {
+    "regle": "annexes 3 m au faîtage ; extension pas plus haute que la construction existante",
+    "annexes_max_m": 3,
+    "page": 84
+  },
+  "toiture": {
+    "texte": "1 à 4 pans de 28° à 45°, forme libre pour extensions et annexes de 40 m² au plus ; couverture brune ou rouge vieilli.",
+    "page": 84
+  },
+  "clotures": {
+    "regle": "règles de la zone urbaine qui englobe la zone UJ (par exemple UD) ; perméables à la petite faune",
+    "page": 85
+  },
+  "piscines": {
+    "texte": "Admises dans la limite de 40 m² d'emprise au total, margelles comprises ; pas de distance aux limites spécifique.",
+    "page": 83
+  },
+  "vigilance": [
+    "Pas de maison neuve : seules une extension unique de 20 m², des annexes de 20 m² au total et une piscine de 40 m² au plus sont admises (p.83).",
+    "Clôtures : appliquer la règle de la zone U voisine (p.85).",
+    "PPRI du Doubs amont (Vuillecin, Doubs, Pontarlier, La Cluse-et-Mijoux) : servitude qui prime sur le PLUi ; atlas des zones inondables : plancher habitable au-dessus d'une cote de référence à justifier (p.9, 15).",
+    "Cavités recensées par le BRGM : toute urbanisation interdite dans un rayon de 60 m, extensions limitées à 20 m² d'emprise pour l'habitat (p.11).",
+    "Argiles d'aléa moyen : étude géotechnique préalable (p.10). Périmètres de captage (Vuillecin, Doubs, Dommartin) : prescriptions des DUP, infiltration des eaux pluviales interdite en périmètre rapproché (p.10, 18). Canalisation de matières dangereuses (Pontarlier, Verrières-de-Joux) et lignes haute tension : bandes de 30 à 100 m (p.11).",
+    "Éléments repérés au plan (L.151-19 et L.151-23) : patrimoine bâti, arbres (recul de 4 m du houppier), haies, zones humides, bande inconstructible de 5 m de part et d'autre des cours d'eau, pelouses sèches (p.12-15).",
+    "Section 3 commune : accès charretier sur voie publique, accès mutualisé en cas de division, voie d'accès de 5 m dès 6 logements, impasses interdites sauf impossibilité, eaux pluviales infiltrées sur l'unité foncière, réseaux enterrés, emplacement de présentation des bacs et local à bacs clos (p.16-19). Loi Montagne applicable (p.9)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 20,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement, alignement dominant ou recul de 5 m minimum",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou D=H/2 min 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 64,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "1 à 4 pans de 28° à 45° ; forme libre pour extensions et annexes de 40 m² au plus",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        83
+      ],
+      "annexe_hauteur_max_m": [
+        84
+      ],
+      "limites_retrait_min_m": [
+        83
+      ],
+      "pleine_terre_min_pct": [
+        83,
+        84
+      ]
+    },
+    "secteurs": {},
+    "hauteur_texte": "annexes 3 m au faîtage ; extension limitée à la hauteur de l'existant"
+  }
+}
