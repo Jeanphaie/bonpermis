@@ -1,0 +1,166 @@
+{
+ "_doc": "Fiche faite par Claude (agent) sur le texte extrait du règlement (276 pages ; seule la page 2 est en OCR, non utilisée). Pages = pages du PDF. Lu : article 3.1 (implantation, hauteur, emprise) et 3.3.2 (CBS, pleine terre) de la zone, dispositions communes sur toitures et clôtures (p.44-48) et stationnement (p.68-70). Tableaux des destinations mal extraits (cases d'autorisation non lisibles) : vocation déduite du caractère de la zone et des conditions. Chapitre risques naturels (p.18-41) survolé ; lexique, plans et OAP non lus. Vérifié le 09/12/2026 contre le texte du chapitre de la zone.",
+ "document": {
+  "nom": "PLU de Rives, règlement écrit (version du 12 février 2026)",
+  "partition": "DU_38337",
+  "gpu_doc_id": "c7a82280d8fd01d212395405a0f794e2",
+  "idurba": "38337_PLU_20260212",
+  "fichier": "38337_reglement_20260212.pdf",
+  "communes": [
+   "Rives"
+  ]
+ },
+ "zone": "AUm",
+ "commune": "Rives",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zones AUm1 à AUm6 de renouvellement urbain du quartier de la gare, chacune ouverte par une opération d'aménagement d'ensemble (OAP).",
+  "page": 169
+ },
+ "interdits": {
+  "texte": "Logements locatifs sociaux imposés : AUm2 et AUm6 37 %, AUm3 29 %, AUm4 et AUm5 100 %.",
+  "page": 173
+ },
+ "recul_voie": {
+  "regle": "A l'alignement ou en retrait de 0 à 5 m maximum.",
+  "page": 174
+ },
+ "limites_separatives": {
+  "regle": "Limites externes de la zone : retrait H/2 min 3 m ; piscines à 3 m.",
+  "min_m": 3,
+  "page": 175
+ },
+ "hauteur": {
+  "regle": "Selon le gabarit prévu (OAP / plan) : R+1 9 m au faîtage, R+2 12 m, R+3 15 m, plus avec commerces ; 7,50 m au faîtage en limite externe ; minimum 9 m pour le logement.",
+  "pages": [
+   175,
+   176
+  ]
+ },
+ "emprise": {
+  "regle": "AUm1 et AUm2 45 %, AUm3 50 %, AUm4 et AUm5 35 %, AUm6 40 % ; minimum 25 %.",
+  "page": 176
+ },
+ "espaces_libres": {
+  "texte": "Pleine terre : 30 % (AUm1, AUm2, AUm3 sud, AUm6), 25 % (AUm3 nord), 35 % (AUm4, AUm5).",
+  "page": 178
+ },
+ "vigilance": [
+  "Risques naturels : plan de zonage des risques 3.2 au 1/5000 (parcelles rouges inconstructibles, orange constructibles dans des cas très particuliers, bistre constructibles avec prescriptions), règles du chapitre 1 de la partie 2 (p.18-41, survolées). En zone inondable constructible, RESI de 0,3 pour une maison et ses annexes ; en aléa moyen d'inondation, niveau habitable surélevé de 1 m ; tout niveau enterré demande une étude de faisabilité (p.19-20). La hauteur maximale peut être augmentée de la surélévation imposée.",
+  "Patrimoine bâti et paysager protégé (L.151-19, L.151-23) : dispositions communes p.42 et suivantes.",
+  "Logements neufs : 30 % minimum d'énergies renouvelables dans la consommation finale.",
+  "Pas de maison individuelle isolée attendue : opérations d'ensemble denses (hauteur minimale 9 m pour le logement)."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": null,
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "alignement ou retrait de 5 m au plus",
+  "limites_retrait_min_m": 3,
+  "limites": "limites externes : H/2 min 3 m",
+  "entre_constructions_min_m": 4,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": 3,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": "1 place par logement dans le périmètre de 500 m de la gare (0,5 pour le locatif aidé)",
+  "valeurs_au_plan": [
+   "hauteur_max_m"
+  ],
+  "pages": {
+   "limites_retrait_min_m": [
+    175
+   ],
+   "entre_constructions_min_m": [
+    175
+   ],
+   "piscine_limite_min_m": [
+    175
+   ]
+  },
+  "secteurs": {
+   "AUm1": {
+    "emprise_max_pct": 45,
+    "pleine_terre_min_pct": 30,
+    "pages": {
+     "emprise_max_pct": [
+      176
+     ],
+     "pleine_terre_min_pct": [
+      178
+     ]
+    }
+   },
+   "AUm2": {
+    "emprise_max_pct": 45,
+    "pleine_terre_min_pct": 30,
+    "pages": {
+     "emprise_max_pct": [
+      176
+     ],
+     "pleine_terre_min_pct": [
+      178
+     ]
+    }
+   },
+   "AUm3": {
+    "emprise_max_pct": 50,
+    "pleine_terre": "25 % au nord, 30 % au sud",
+    "pages": {
+     "emprise_max_pct": [
+      176
+     ]
+    }
+   },
+   "AUm4": {
+    "emprise_max_pct": 35,
+    "pleine_terre_min_pct": 35,
+    "pages": {
+     "emprise_max_pct": [
+      176
+     ],
+     "pleine_terre_min_pct": [
+      178
+     ]
+    }
+   },
+   "AUm5": {
+    "emprise_max_pct": 35,
+    "pleine_terre_min_pct": 35,
+    "pages": {
+     "emprise_max_pct": [
+      176
+     ],
+     "pleine_terre_min_pct": [
+      178
+     ]
+    }
+   },
+   "AUm6": {
+    "emprise_max_pct": 40,
+    "pleine_terre_min_pct": 30,
+    "pages": {
+     "emprise_max_pct": [
+      176
+     ],
+     "pleine_terre_min_pct": [
+      178
+     ]
+    }
+   }
+  }
+ }
+}

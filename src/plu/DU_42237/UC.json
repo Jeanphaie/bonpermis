@@ -1,0 +1,178 @@
+{
+ "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF. Lu : sommaire, dispositions générales DG 1 à 22 (p.7 à 33 : titres, DG 3, DG 9, DG 14 à 22 lus), et pour chaque zone U et AU le caractère, les articles 1, 2, 6 à 10, toitures et clôtures (11) et stationnement de l'habitation (12). Vérifié le 09/12/2026 contre le texte des chapitres de zone.",
+ "document": {
+  "nom": "PLU de Saint-Jean-Bonnefonds, règlement écrit (modification du 30 juin 2026)",
+  "partition": "DU_42237",
+  "gpu_doc_id": "c0cb07d2a81d1c7ff2367961178922c0",
+  "fichier": "42237_reglement_20260630.pdf",
+  "idurba": "42237_PLU_20260630",
+  "communes": [
+   "Saint-Jean-Bonnefonds"
+  ]
+ },
+ "zone": "UC",
+ "commune": "Saint-Jean-Bonnefonds",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone réservée à l'habitat : UCa quartier du Fay en ordre continu ; UCb ordre discontinu en recul ; UCb1 hauteur plus élevée ; UCb2 hauteur réduite (OAP n°2.9) ; UCgv aire d'accueil des gens du voyage.",
+  "page": 55
+ },
+ "recul_voie": {
+  "regle": "UCa : alignement ou bande de 0 à 5 m ; UCb et UCb1 : alignement ou bande de 0 à 8 m ; UCb2 : 6 m des voies existantes, 20 m des voies de l'OAP ; UCgv : 3 m",
+  "pages": [
+   57,
+   58
+  ]
+ },
+ "limites_separatives": {
+  "regle": "UCa sur rue : limite à limite ou sur une limite avec mur ou grille jusqu'à l'autre ; arrière et UCb : bande de 0 à 4 m si 4 m de haut au plus, adossement, ou 4 m et H/2 ; piscines 2 m ; UCgv 3 m",
+  "min_m": 4,
+  "pages": [
+   58,
+   59
+  ]
+ },
+ "emprise": {
+  "max_pct": 50,
+  "regle": "CES 0,5 (UCgv non réglementé)",
+  "page": 59
+ },
+ "hauteur": {
+  "regle": "UCa 12 m, UCb 9 m, UCb1 14 m, UCb2 6 m, UCgv 6 m ; hauteur relative par rapport à l'alignement opposé",
+  "page": 59
+ },
+ "toiture": {
+  "texte": "UCa : 2 pentes ; terrasses interdites sauf végétalisées, liaison, annexe ou terrasse d'agrément.",
+  "page": 60
+ },
+ "clotures": {
+  "texte": "Clôtures facultatives, 1,60 m au plus : haie vive, ou mur bahut de 0,60 m (pierre ou enduit) surmonté d'une claire-voie de 1 m au plus, doublé ou non d'une haie de 1,60 m au plus ; autres types possibles selon le site (soutènement, reconstruction de clôtures pleines). Autorisation d'urbanisme pour les clôtures : voir DG 3 (p.10).",
+  "page": 63
+ },
+ "stationnement": {
+  "texte": "Habitation : 2 places par logement.",
+  "page": 63
+ },
+ "vigilance": [
+  "Pas de libellé UC seul au Géoportail : toutes les règles chiffrées sont par secteur (p.59).",
+  "UCb2 : OAP n°2.9 et recul de 20 m des voies à créer (p.57).",
+  "UCgv : aire d'accueil des gens du voyage, pas de maison.",
+  "Couleurs des façades, toitures et menuiseries conformes au nuancier en annexe 2 (p.147).",
+  "Éléments protégés L.151-19 et L.151-23 repérés au plan : se reporter aux dispositions générales. Risques minier, inondation, gaz, retrait-gonflement des argiles et radon traités en DG 17 à 20 et annexes 4 et 5.",
+  "UCb2 : seuls les affouillements et exhaussements sont cités comme admis sous conditions (p.56) ; l'habitation n'y est pas interdite par l'article UC 1. Article 11 (aspect, clôtures) et article 12 non réglementés en UCgv (p.59, 61)."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": 50,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": null,
+  "limites_retrait_min_m": 4,
+  "limites": "bande de 0 à 4 m si 4 m de haut max, adossement, ou retrait 4 m et H/2",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 1.6,
+  "cloture_limite_max_m": 1.6,
+  "mur_plein_max_m": 0.6,
+  "piscine_limite_min_m": 2,
+  "toit_plat": "conditions",
+  "pente_toit": "2 pentes avec faîtage dans la plus grande dimension en UCa seulement ; toits-terrasses seulement végétalisés, sur un volume de liaison ou annexe, ou terrasse d'agrément",
+  "stationnement_logement": "2 places par logement",
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    59
+   ],
+   "limites_retrait_min_m": [
+    58
+   ],
+   "cloture_voie_max_m": [
+    63
+   ],
+   "cloture_limite_max_m": [
+    63
+   ],
+   "mur_plein_max_m": [
+    63
+   ],
+   "piscine_limite_min_m": [
+    58
+   ]
+  },
+  "secteurs": {
+   "UCa": {
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "recul_voie": "alignement ou bande de 0 à 5 m",
+    "limites": "sur rue : limite à limite ou une limite avec mur jusqu'à l'autre",
+    "pages": {
+     "hauteur_max_m": [
+      59
+     ]
+    }
+   },
+   "UCb": {
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "recul_voie": "alignement ou bande de 0 à 8 m",
+    "pages": {
+     "hauteur_max_m": [
+      59
+     ]
+    }
+   },
+   "UCb1": {
+    "hauteur_max_m": 14,
+    "hauteur_point": "point_haut",
+    "recul_voie": "alignement ou bande de 0 à 8 m",
+    "pages": {
+     "hauteur_max_m": [
+      59
+     ]
+    }
+   },
+   "UCb2": {
+    "hauteur_max_m": 6,
+    "hauteur_point": "point_haut",
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m des voies existantes, 20 m des voies de l'OAP",
+    "pages": {
+     "hauteur_max_m": [
+      59
+     ],
+     "recul_voie_min_m": [
+      57
+     ]
+    }
+   },
+   "UCgv": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 6,
+    "recul_voie_min_m": 3,
+    "limites_retrait_min_m": 3,
+    "pages": {
+     "hauteur_max_m": [
+      59
+     ],
+     "recul_voie_min_m": [
+      58
+     ],
+     "limites_retrait_min_m": [
+      59
+     ]
+    }
+   }
+  }
+ }
+}
