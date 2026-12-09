@@ -1,0 +1,195 @@
+#!/usr/bin/env python3
+"""Extraction des règlements de PLU du Géoportail de l'urbanisme, exécutée par GitHub Actions (branche plu-textes).
+
+Entrée : a_extraire.txt, une ligne par document :
+  DU_02408              partition connue
+  64122                 code INSEE (PLU communal DU_<insee>, sinon document trouvé au point de la mairie)
+  64122 Biarritz        code INSEE et nom (nom utilisé pour géocoder la mairie si besoin)
+  # commentaire, ligne ignorée ; ajouter « !refaire » en fin de ligne pour forcer une nouvelle extraction.
+
+Sortie, par document, dans textes/<partition>/ :
+  document.json   fiche du document en vigueur (Géoportail), liste des fichiers, fichiers extraits, pages lues par OCR
+  zones.json      libellés de zones du Géoportail (WFS zone_urba) : libellé, libellé long, type, nombre de polygones
+  <fichier>.txt   texte page par page (« ===== page N ===== », « [OCR] » quand la page était une image) :
+                  règlements écrits et OAP. Même découpage que /api/terrain/reglement (pdftotext -layout).
+textes/index.json : documents extraits. textes/journal.txt : compte rendu de la dernière exécution (à lire depuis le cloud).
+Un document déjà extrait sur le même idurba n'est pas refait."""
+import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timezone
+
+GPU = 'https://www.geoportail-urbanisme.gouv.fr/api'
+GEOPF = 'https://data.geopf.fr'
+CARTO = 'https://apicarto.ign.fr/api'
+UA = {'User-Agent': 'bonpermis.fr (extraction des reglements PLU)'}
+RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SORTIE = os.path.join(RACINE, 'textes')
+OCR_MAX = int(os.environ.get('OCR_MAX', '600'))   # pages OCR au plus par fichier
+journal = []
+
+
+def log(*a):
+    ligne = ' '.join(str(x) for x in a)
+    print(ligne, flush=True)
+    journal.append(ligne)
+
+
+def get(url, binaire=False, essais=3, delai=120):
+    for i in range(essais):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=delai) as r:
+                b = r.read()
+                return b if binaire else json.loads(b.decode('utf-8'))
+        except Exception as e:
+            if i == essais - 1:
+                raise
+            time.sleep(5 * (i + 1))
+
+
+def doc_en_vigueur(part):
+    docs = get(f'{GPU}/document?partition={part}')
+    docs = [d for d in docs if d.get('effectiveStatus') == 'EN_VIGUEUR'] or [d for d in docs if d.get('status') == 'document.production']
+    return docs[0] if docs else None
+
+
+def partition_par_point(insee, nom):
+    q = f'mairie {nom or ""} {insee}'.strip()
+    g = get(f'{GEOPF}/geocodage/search?' + urllib.parse.urlencode({'q': q, 'limit': 1, 'citycode': insee}))
+    if not g.get('features'):
+        g = get(f'{GEOPF}/geocodage/search?' + urllib.parse.urlencode({'q': nom or insee, 'limit': 1, 'type': 'municipality', 'citycode': insee}))
+    lon, lat = g['features'][0]['geometry']['coordinates']
+    geom = json.dumps({'type': 'Point', 'coordinates': [lon, lat]})
+    z = get(f'{CARTO}/gpu/zone-urba?' + urllib.parse.urlencode({'geom': geom}))
+    for f in z.get('features', []):
+        p = f['properties'].get('partition')
+        if p:
+            return p
+    return None
+
+
+def zones(part):
+    vus, debut = {}, 0
+    while True:
+        u = (f'{GEOPF}/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=wfs_du:zone_urba&outputFormat=application/json'
+             f'&COUNT=5000&STARTINDEX={debut}&PROPERTYNAME=libelle,libelong,typezone,idurba&CQL_FILTER=' + urllib.parse.quote(f"partition='{part}'"))
+        j = get(u)
+        for f in j.get('features', []):
+            p = f['properties']
+            k = p.get('libelle')
+            v = vus.setdefault(k, {'libelle': k, 'libelong': p.get('libelong'), 'typezone': p.get('typezone'), 'idurba': p.get('idurba'), 'polygones': 0})
+            v['polygones'] += 1
+        n = len(j.get('features', []))
+        if n < 5000:
+            break
+        debut += 5000
+    return sorted(vus.values(), key=lambda v: (v['typezone'] or '', v['libelle'] or ''))
+
+
+def texte_pdf(pdf, txt):
+    """pdftotext page par page ; OCR (tesseract, français) pour les pages presque vides."""
+    out = subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', pdf, '-'], capture_output=True, timeout=1800).stdout.decode('utf-8', 'replace')
+    pages = out.split('\f')
+    if pages and not pages[-1].strip():
+        pages = pages[:-1]
+    ocr = []
+    for i, p in enumerate(pages):
+        if len(re.sub(r'\s', '', p)) < 40 and len(ocr) < OCR_MAX:
+            n = i + 1
+            try:
+                subprocess.run(['pdftoppm', '-f', str(n), '-l', str(n), '-r', '200', '-gray', '-png', '-singlefile', pdf, '/tmp/ocr'], check=True, timeout=120, capture_output=True)
+                t = subprocess.run(['tesseract', '/tmp/ocr.png', '-', '-l', 'fra', '--psm', '6'], capture_output=True, timeout=180).stdout.decode('utf-8', 'replace')
+                if len(re.sub(r'\s', '', t)) >= 20:
+                    pages[i] = '[OCR] ' + t
+                    ocr.append(n)
+            except Exception:
+                pass
+    with open(txt, 'w', encoding='utf-8') as f:
+        for i, p in enumerate(pages):
+            f.write(f'===== page {i + 1} =====\n{p.strip()}\n\n')
+    return len(pages), ocr
+
+
+def extraire(part, forcer):
+    d = doc_en_vigueur(part)
+    if not d:
+        log(f'{part} : aucun document en vigueur au Géoportail')
+        return None
+    rep = os.path.join(SORTIE, part)
+    meta_p = os.path.join(rep, 'document.json')
+    if not forcer and os.path.exists(meta_p):
+        try:
+            ancien = json.load(open(meta_p, encoding='utf-8'))
+            if ancien.get('idurba') == d.get('originalName') and ancien.get('fichiers_extraits'):
+                log(f'{part} : déjà extrait ({ancien["idurba"]}), ignoré')
+                return ancien
+        except Exception:
+            pass
+    os.makedirs(rep, exist_ok=True)
+    fichiers = get(f'{GPU}/document/{d["id"]}/files')
+    a_lire = [f for f in fichiers if re.search(r'reglement', f['name'], re.I) and not re.search(r'graphique|zonage|plan', f['name'], re.I)]
+    a_lire += [f for f in fichiers if re.search(r'oap|orientation', f['name'] + ' ' + (f.get('title') or ''), re.I)]
+    extraits = []
+    for f in a_lire:
+        nom = f['name']
+        url = f'{GEOPF}/annexes/gpu/documents/{part}/{d["id"]}/{urllib.parse.quote(nom)}'
+        pdf = '/tmp/doc.pdf'
+        try:
+            b = get(url, binaire=True, delai=600)
+            open(pdf, 'wb').write(b)
+            n, ocr = texte_pdf(pdf, os.path.join(rep, nom[:-4] + '.txt'))
+            extraits.append({'fichier': nom, 'titre': f.get('title'), 'pages': n, 'pages_ocr': ocr, 'octets': len(b)})
+            log(f'{part} : {nom} {n} pages, {len(ocr)} en OCR')
+        except Exception as e:
+            extraits.append({'fichier': nom, 'titre': f.get('title'), 'erreur': str(e)[:200]})
+            log(f'{part} : {nom} ERREUR {e}')
+    try:
+        z = zones(part)
+        json.dump(z, open(os.path.join(rep, 'zones.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    except Exception as e:
+        z = []
+        log(f'{part} : zones ERREUR {e}')
+    meta = {'partition': part, 'gpu_doc_id': d['id'], 'idurba': d.get('originalName'), 'type': d.get('type'),
+            'publication': d.get('publicationDate'), 'territoire': (d.get('grid') or {}).get('title'),
+            'fichiers': [{'nom': f['name'], 'titre': f.get('title'), 'rubrique': f.get('path')} for f in fichiers],
+            'fichiers_extraits': extraits, 'zones_U_AU': sorted({x['libelle'] for x in z if (x['typezone'] or '').startswith(('U', 'AU'))}),
+            'extrait_le': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')}
+    json.dump(meta, open(meta_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return meta
+
+
+def main():
+    lignes = [l.strip() for l in open(os.path.join(RACINE, 'a_extraire.txt'), encoding='utf-8') if l.strip() and not l.lstrip().startswith('#')]
+    os.makedirs(SORTIE, exist_ok=True)
+    log(f'Exécution du {datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")} UTC, {len(lignes)} ligne(s)')
+    for l in lignes:
+        forcer = '!refaire' in l
+        l = l.replace('!refaire', '').strip()
+        try:
+            if re.match(r'^(DU|PSMV)_\w+$', l):
+                part = l
+            else:
+                m = re.match(r'^(\d[\dAB]\d{3})\s*(.*)$', l)
+                if not m:
+                    log(f'Ligne non comprise : {l}')
+                    continue
+                insee, nom = m.group(1), m.group(2)
+                part = f'DU_{insee}' if doc_en_vigueur(f'DU_{insee}') else partition_par_point(insee, nom)
+                if not part:
+                    log(f'{l} : pas de document d\'urbanisme trouvé (RNU ou carte communale ?)')
+                    continue
+                log(f'{l} -> {part}')
+            extraire(part, forcer)
+        except Exception as e:
+            log(f'{l} : ERREUR {e}')
+    index = {}
+    for p in sorted(os.listdir(SORTIE)):
+        mp = os.path.join(SORTIE, p, 'document.json')
+        if os.path.exists(mp):
+            m = json.load(open(mp, encoding='utf-8'))
+            index[p] = {'idurba': m.get('idurba'), 'territoire': m.get('territoire'), 'extrait_le': m.get('extrait_le'),
+                        'fichiers': [f['fichier'] for f in m.get('fichiers_extraits', []) if 'erreur' not in f], 'zones_U_AU': len(m.get('zones_U_AU', []))}
+    json.dump(index, open(os.path.join(SORTIE, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    open(os.path.join(SORTIE, 'journal.txt'), 'w', encoding='utf-8').write('\n'.join(journal) + '\n')
+
+
+if __name__ == '__main__':
+    main()
