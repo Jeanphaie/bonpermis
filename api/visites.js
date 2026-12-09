@@ -17,7 +17,8 @@ const {crypto, repondre, lireCorps, journal} = B;
 
 const DOSSIER = 'visites';
 const ROBOT = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|monitor|uptime|curl|wget|python|scrapy|facebookexternalhit|whatsapp|telegram|bingpreview|gptbot|claude|perplexity|semrush|ahrefs|dataprovider/i;
-const ETAPES = ['simu', 'prix', 'continuer', 'defile', 'adr', 'rappel']; // simulateur ouvert, prix affiché, clic sur « Continuer » ou « Créer mon dossier », moitié de la page parcourue, adresse commencée
+const ETAPES = ['simu', 'prix', 'continuer', 'defile', 'adr', 'rappel', 'ck-vu', 'ck-oui', 'ck-non']; // ck-* : bandeau cookies affiché, accepté, refusé (depuis le 09/12/2026)
+// Autres étapes : simulateur ouvert, prix affiché, clic sur « Continuer » ou « Créer mon dossier », moitié de la page parcourue, adresse commencée
 const MAX_CLES = 400;      // au plus 400 pages, sources ou campagnes différentes par jour
 const MAX_PAR_VISITEUR = 300; // signaux par visiteur et par jour (au-delà : ignoré)
 
@@ -189,7 +190,7 @@ function direct(req, res) {
       maintenant++;
       if (v.p) pages[v.p] = (pages[v.p] || 0) + 1;
       sources[v.s || 'Inconnue'] = (sources[v.s || 'Inconnue'] || 0) + 1;
-      liste.push({page: v.p || '', source: v.s || '', depuis: v.d ? Math.round((t - v.d) / 60e3) : null, vues: v.n || 0, etapes: (v.e || []).filter(x => x !== 'defile' && x !== 'adr').length});
+      liste.push({page: v.p || '', source: v.s || '', depuis: v.d ? Math.round((t - v.d) / 60e3) : null, vues: v.n || 0, etapes: (v.e || []).filter(x => x !== 'defile' && x !== 'adr' && !x.startsWith('ck-')).length});
     }
   }
   const tri = o => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([nom, n]) => ({nom, n}));

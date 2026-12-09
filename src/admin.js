@@ -649,6 +649,7 @@
       <h2 class="vis-h" style="margin:4px 0 8px">En direct</h2>
       <div data-direct>${blocDirect(rd.ok ? rd.j : null)}</div>
       <h2 class="vis-h" style="margin:22px 0 8px">Sur ${visJours} jours</h2>
+      ${E['ck-vu'] ? `<p class="note" style="margin:0 0 10px">Bandeau cookies : affiché à ${E['ck-vu']} visiteur${E['ck-vu'] > 1 ? 's' : ''}, accepté par ${E['ck-oui'] || 0} (${Math.round(100 * (E['ck-oui'] || 0) / E['ck-vu'])} %), refusé par ${E['ck-non'] || 0}. Google Ads ne voit que ceux qui acceptent. Compté depuis le 9 décembre 2026.</p>` : ''}
       <div class="vis-k">
         <div class="carte"><span>Visiteurs</span><b>${nb(T.visiteurs)}</b><small>${pct(T.mobile, T.visiteurs)} sur téléphone</small></div>
         <div class="carte"><span>Pages vues</span><b>${nb(T.vues)}</b><small>${T.visiteurs ? (Math.round(T.vues / T.visiteurs * 10) / 10).toLocaleString('fr-FR') : '-'} par visiteur</small></div>

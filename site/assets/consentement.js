@@ -25,9 +25,13 @@
     document.head.appendChild(s);
   }
 
+  // Compteur maison, sans cookie (mesure.js) : bandeau affiché, accepté, refusé. Sert à savoir quelle part des visiteurs
+  // Google Ads peut voir. mesure.js est chargé après ce fichier : on attend la fin du chargement s'il n'est pas encore là.
+  const noter = e => { const f = () => { if (window.bpMesure) window.bpMesure(e); }; if (window.bpMesure) f(); else addEventListener('load', f); };
   let bandeau;
   function afficher() {
     if (bandeau) { bandeau.hidden = false; return; }
+    noter('ck-vu');
     const base = document.documentElement.dataset.base || '';
     bandeau = document.createElement('div');
     bandeau.className = 'cookies'; bandeau.setAttribute('role', 'dialog'); bandeau.setAttribute('aria-label', 'Cookies');
@@ -36,6 +40,7 @@
     bandeau.addEventListener('click', e => {
       const b = e.target.closest('[data-c]'); if (!b) return;
       ecrire(b.dataset.c); bandeau.hidden = true;
+      noter(b.dataset.c === 'oui' ? 'ck-oui' : 'ck-non');
       if (b.dataset.c === 'oui') chargerGoogle();
       else {
         // Retrait ou refus : on efface les cookies Google déjà déposés, puis on recharge si la balise tournait.
