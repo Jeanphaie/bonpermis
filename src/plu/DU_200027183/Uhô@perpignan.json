@@ -1,0 +1,150 @@
+{
+ "_doc": "Fiche zone PLUi analysée par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF de 1300 pages). Secteur géographique : Ville Centre (Perpignan). Pages lues : 79 à 84, plus livret 1 (dispositions communes) p.8 à 41. Tableaux des destinations illisibles dans le texte extrait (symboles perdus) : destinations déduites des paragraphes d'interdictions et de conditions.",
+ "document": {
+  "nom": "PLUi-D de Perpignan Méditerranée Métropole, règlement écrit (livret 1 dispositions communes et livret 2 secteur Ville Centre)",
+  "partition": "DU_200027183",
+  "gpu_doc_id": "167b224efb12cfe46434c0d86a79b669",
+  "idurba": "200027183_PLUI_20260224",
+  "fichier": "200027183_reglement_20260224.pdf",
+  "approbation": "2026-02-24",
+  "communes": [
+   "Perpignan"
+  ]
+ },
+ "zone": "Uhô",
+ "communes": [
+  "Perpignan"
+ ],
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Campings existants dont l'activité est à conforter.",
+  "page": [
+   79
+  ]
+ },
+ "interdits": {
+  "texte": "Tout ce qui n'est pas listé au B) est interdit (sauf reconstruction à l'identique) : pas de logement ni de maison.",
+  "pages": [
+   80
+  ]
+ },
+ "autorises_sous_conditions": {
+  "texte": "Camping, caravanes, résidences mobiles de loisirs et HLL ; constructions, installations et aménagements liés à l'hébergement touristique et aux activités connexes (restauration, sport et loisirs, commerce de détail) et au fonctionnement de l'établissement.",
+  "pages": [
+   80
+  ]
+ },
+ "recul_voie": {
+  "regle": "10 m minimum de l'alignement, réductible pour s'aligner sur les constructions voisines ; équipements non réglementés.",
+  "min_m": 10,
+  "pages": [
+   81
+  ]
+ },
+ "limites_separatives": {
+  "regle": "L = H/2 et 4 m minimum, réductible pour s'aligner sur les voisins.",
+  "min_m": 4,
+  "pages": [
+   81
+  ]
+ },
+ "entre_constructions": {
+  "regle": "non réglementé",
+  "pages": [
+   81
+  ]
+ },
+ "emprise": {
+  "regle": "non réglementé",
+  "pages": [
+   81
+  ]
+ },
+ "hauteur": {
+  "max_m": 9,
+  "annexes_max_m": 3,
+  "texte": "9 m (dépassements techniques pour les équipements) ; extensions d'habitation existantes : hauteur de l'existant ; annexes d'habitation existantes 3 m.",
+  "pages": [
+   82
+  ]
+ },
+ "toiture": {
+  "texte": "Livret 1 : tôle ondulée et fibrociment interdits ; toiture en pente entre 25 % et 35 %, tuiles canal rouges ou terre cuite (hors UE et 1AUE ; autre pente admise pour réhabilitation, véranda, annexes et constructions autres que l'habitation) ; toitures terrasses admises sous condition de bonne intégration (p.22)",
+  "pages": [
+   22,
+   82
+  ]
+ },
+ "clotures": {
+  "texte": "Traitement de qualité, murs pleins interdits, 1,80 m au plus au total.",
+  "pages": [
+   83
+  ]
+ },
+ "stationnement": {
+  "texte": "Dispositions communes (hébergement touristique : 1 place par emplacement de camping, livret 1 p.31).",
+  "pages": [
+   31
+  ]
+ },
+ "vigilance": [
+  "Zone de camping : pas de maison neuve ; seules les extensions et annexes de bâtiments d'habitation existants sont évoquées (hauteurs p.743 ou équivalent), sans règle d'admission explicite.",
+  "Murs pleins interdits en clôture (mur_plein_max_m = 0).",
+  "Livret 1 (dispositions communes, p.8 à 41) : s'applique sauf règle contraire du livret 2. Les règles d'aspect extérieur propres à chaque commune sont dans l'annexe n°2 du livret 3, et les reculs le long de certaines voies dans l'annexe n°4 du livret 3 : ces annexes ne figurent pas dans le texte lu.",
+  "Plan de zonage 3.2.1 : périmètres de hauteur maximale et d'emprise au sol maximale particulières qui remplacent les valeurs du règlement écrit ; plan 3.2.3 : périmètres de mixité sociale, centralités, secteurs gares (hauteur 12 m minimum, CES 0,5 minimum, stationnement plafonné). Plans non disponibles ici.",
+  "Risques : PPRI annexés en servitude, carte 3.2.5 des aléas inondation, carte 3.2.4 et annexe 5 du livret 3 pour les feux de forêt (p.10).",
+  "Bonus de 10 % de hauteur et d'emprise pour exemplarité énergétique ou restructuration d'îlot, sauf abords de monument historique, SPR, site inscrit ou classé et espaces proches du rivage (p.18 à 20)."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": 9,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 3,
+  "recul_voie_min_m": 10,
+  "recul_voie": "10 m minimum (réductible pour s'aligner sur les voisins)",
+  "limites_retrait_min_m": 4,
+  "limites": "L = H/2 min 4 m",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 1.8,
+  "cloture_limite_max_m": 1.8,
+  "mur_plein_max_m": 0,
+  "piscine_limite_min_m": null,
+  "toit_plat": "conditions",
+  "pente_toit": "25 à 35 %, tuiles canal (livret 1)",
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {
+   "hauteur_max_m": [
+    82
+   ],
+   "annexe_hauteur_max_m": [
+    82
+   ],
+   "recul_voie_min_m": [
+    81
+   ],
+   "limites_retrait_min_m": [
+    81
+   ],
+   "cloture_voie_max_m": [
+    83
+   ],
+   "cloture_limite_max_m": [
+    83
+   ],
+   "mur_plein_max_m": [
+    83
+   ]
+  },
+  "secteurs": {}
+ }
+}
