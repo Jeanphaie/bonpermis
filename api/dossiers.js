@@ -863,7 +863,7 @@ async function equipeBrief(req, res, url) {
   let t = null; if (cmd.lieu) { try { t = await require('./terrain').lireTerrain(+cmd.lieu.lon, +cmd.lieu.lat); } catch (e) { journal('brief terrain', e.message); } }
   const plu = fichePlu(t);
   repondre(res, 200, {
-    raison: aFaire(cmd), dossier: d, terrain: t, fichePlu: plu && plu.fiche, plu: plu && {libelle: plu.libelle, fichier: plu.fichier, secteur: plu.secteur, correspondance: plu.correspondance, aJour: plu.aJour, horsCommune: !!plu.horsCommune, raison: plu.raison, regles: plu.regles || null},
+    raison: aFaire(cmd), dossier: d, terrain: t, fichePlu: plu && plu.fiche, plu: plu && {libelle: plu.libelle, fichier: plu.fichier, secteur: plu.secteur, correspondance: plu.correspondance, aJour: plu.aJour, horsCommune: !!plu.horsCommune, raison: plu.raison, etiquette: plu.etiquette || null, regles: plu.regles || null},
     reglement: (plu && plu.reglement) || null,
     controles: CONTROLES(d, t, t ? plu : undefined),
     fichiers: cmd.fichiers.map(f => ({...fichierPublic(f), voir: `/api/admin/voir?ref=${cmd.ref}&id=${f.id}`})),

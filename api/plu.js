@@ -85,6 +85,24 @@ function trouver(zone, commune, insee) {
   const idFiche = out.fiche.document && out.fiche.document.idurba;
   out.aJour = idFiche ? String(idFiche).toLowerCase() === String(zone.document).toLowerCase() : null;
   out.regles = reglesEffectives(out.fiche, out.secteur);
+  // Étiquette portée par le libellé long du polygone (ex. Toulouse : « UM4-3 (7-3/4L-30-40) » = HF, H/V, CES, CEPT).
+  const et = doc.meta && doc.meta.etiquette;
+  if (et && zone.libelleLong && out.regles) {
+    const m = String(zone.libelleLong).match(new RegExp(et.motif || '\\(([^)]*)\\)\\s*$'));
+    if (m) {
+      const vals = m[1].split(et.separateur || '-'), appliquees = {};
+      (et.champs || []).forEach((cle, i) => {
+        const v = (vals[i] || '').trim().replace(',', '.');
+        if (!cle || !v) return;
+        if (/^\d+(\.\d+)?$/.test(v)) { out.regles[cle] = +v; appliquees[cle] = +v; if (et.points && et.points[cle]) out.regles[et.points[cle][0]] = et.points[cle][1]; }
+        else if (/^NR$/i.test(v)) { out.regles[cle] = null; appliquees[cle] = 'non réglementé'; }
+      });
+      if (Object.keys(appliquees).length) {
+        out.etiquette = {texte: m[1], appliquees};
+        if (Array.isArray(out.regles.valeurs_au_plan)) out.regles.valeurs_au_plan = out.regles.valeurs_au_plan.filter(k => !(k in appliquees));
+      }
+    }
+  }
   // PLUi dont les fiches ne valent que pour certaines communes (règles propres à une commune, ou second règlement non lu).
   // communes_par_fiche : {fichier: [communes]} pour une fiche propre à un groupe (zone qui n'existe que dans un second règlement).
   const cpf = doc.meta && doc.meta.communes_par_fiche && doc.meta.communes_par_fiche[out.fichier];
