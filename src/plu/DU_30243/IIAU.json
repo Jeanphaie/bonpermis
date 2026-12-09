@@ -1,0 +1,122 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLU de Saint-Christol-lez-Alès, règlement écrit (modification simplifiée n°5 du 01/10/2026)",
+    "partition": "DU_30243",
+    "gpu_doc_id": "21d143a411456d1e2d2a41f1ee32d4b0",
+    "fichier": "30243_reglement_20261001.pdf",
+    "approbation": "2026-10-01",
+    "communes": [
+      "Saint-Christol-lez-Alès"
+    ],
+    "idurba": "30243_PLU_20261001"
+  },
+  "zone": "IIAU",
+  "commune": "Saint-Christol-lez-Alès",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs peu ou pas équipés ouverts à l'urbanisation sous condition des équipements publics ; sous-secteur IIAUcam ouvert par opération d'aménagement d'ensemble à la charge de l'aménageur. Zone concernée par le risque inondation.",
+    "page": 37
+  },
+  "interdits": {
+    "texte": "Camping, caravaning, HLL ; carrières ; affouillements et exhaussements non nécessaires ; activités industrielles ; ICPE dangereuses ou nuisantes.",
+    "page": 37
+  },
+  "admis": {
+    "texte": "Constructions compatibles avec la zone ; constructions nouvelles seulement après réalisation du réseau d'assainissement collectif (opérations individuelles ou d'ensemble) ; extensions de 30 % de la SHON une fois ; annexes de 25 m² de SHOB ; 25 % de logements sociaux dans les secteurs de mixité sociale.",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "recul_voie": {
+    "texte": "75 m de l'axe de la RD 910A hors agglomération, 35 m RD 6110 hors agglomération, 25 m en agglomération, 15 m RD 324A, 367 et 325, 8,5 m de l'axe des autres voies sans être à moins de 4 m de l'emprise.",
+    "pages": [
+      41,
+      42
+    ]
+  },
+  "limites_separatives": {
+    "texte": "En limite, ou demi-différence d'altitude avec 4 m minimum.",
+    "page": 42
+  },
+  "entre_constructions": {
+    "texte": "8 m entre bâtiments d'habitation non contigus, 4 m pour les annexes.",
+    "page": 42
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 42
+  },
+  "hauteur": {
+    "texte": "À l'égout, surélévation comprise : 7,8 m (R+1) en individuel, 9,8 m (R+2) en collectif ; extension pas plus haute que l'existant (niveau refuge admis en zone inondable).",
+    "page": 42
+  },
+  "toiture": {
+    "texte": "Tuile ronde, romane ou assimilée seulement ; pentes de 30 à 35 % ; terrasses accessibles à l'étage limitées à 50 % de l'emprise du bâtiment. Toitures-terrasses autorisées.",
+    "page": 43
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "texte": "1,80 m maximum ; transparentes en zone inondable ; pan coupé de 5 m ; portails en retrait de 5 m.",
+    "page": 43
+  },
+  "stationnement": {
+    "texte": "2 places par logement, +1 par logement en opération d'ensemble ou collectif.",
+    "page": 43
+  },
+  "vigilance": [
+    "Maison neuve seulement après réalisation de l'assainissement collectif.",
+    "Risque inondation : secteurs hachurés en bleu au plan (zone non aedificandi, aléas fort, modéré, résiduel). En aléa fort : pas de construction nouvelle, extension d'habitation limitée à 20 m² d'emprise cumulée, plancher à PHE + 0,30 m ; en aléa modéré : planchers à +0,80 m du terrain naturel ; en aléa résiduel : plancher bas habitable à plus de 0,80 m du TN (plan de géomètre). Clôtures transparentes aux écoulements seulement (grillage ou haie, muret de moins de 20 cm).",
+    "Hauteur : 7,8 m en individuel, 9,8 m en collectif.",
+    "IIAUcam : opération d'aménagement d'ensemble à la charge de l'aménageur ; aucune règle chiffrée propre."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 7.8,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "8,5 m de l'axe et 4 m min de l'emprise ; 15 à 75 m des RD",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou demi-différence d'altitude min 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "tuile, 30 à 35 %",
+    "stationnement_logement": "2 places par logement, +1 en opération d'ensemble ou collectif",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        42
+      ],
+      "limites_retrait_min_m": [
+        42
+      ],
+      "cloture_voie_max_m": [
+        43
+      ],
+      "cloture_limite_max_m": [
+        43
+      ]
+    },
+    "secteurs": {
+      "IIAUcam": {
+        "habitation_neuve": "conditions"
+      }
+    },
+    "hauteur_texte": "7,8 m (R+1) en individuel, 9,8 m (R+2) en collectif, à l'égout"
+  }
+}

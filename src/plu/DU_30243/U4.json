@@ -1,0 +1,116 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLU de Saint-Christol-lez-Alès, règlement écrit (modification simplifiée n°5 du 01/10/2026)",
+    "partition": "DU_30243",
+    "gpu_doc_id": "21d143a411456d1e2d2a41f1ee32d4b0",
+    "fichier": "30243_reglement_20261001.pdf",
+    "approbation": "2026-10-01",
+    "communes": [
+      "Saint-Christol-lez-Alès"
+    ],
+    "idurba": "30243_PLU_20261001"
+  },
+  "zone": "U4",
+  "commune": "Saint-Christol-lez-Alès",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine à vocation principale d'activités économiques. Secteurs U4a (socio-éducatif, sport, tertiaire, enseignement, casernement), U4b (commerce et tertiaire avec plan d'ensemble), U4c (commerce, tertiaire, logements sociaux et étudiants, équipements).",
+    "page": 26
+  },
+  "interdits": {
+    "texte": "Habitations sauf article 2 ; camping et caravaning ; carrières.",
+    "page": 26
+  },
+  "habitat": {
+    "texte": "U4 et U4b : un seul logement par activité, nécessaire au gardiennage, dans le même volume, SHON au plus 50 % du local et 150 m². U4a : logements locatifs sociaux et logements des enseignants, étudiants et agents admis. U4c : logements locatifs sociaux et logements liés aux activités et à l'enseignement.",
+    "page": 28
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 31
+  },
+  "hauteur": {
+    "max_m": 14,
+    "texte": "14 m à l'égout, surélévation comprise ; 17 m pour les équipements publics d'enseignement ; ouvrages techniques au-delà.",
+    "page": 31
+  },
+  "recul_voie": {
+    "texte": "35 m de l'axe de la RD 6110 hors agglomération, 25 m en agglomération et RD 24, 15 m de la RD 325, 10 m de l'axe des autres voies sans être à moins de 3 m de l'emprise. U4c : voies internes d'opération non réglementées.",
+    "page": 31
+  },
+  "limites_separatives": {
+    "texte": "3 m minimum, et 15 m de la limite d'une zone U ou AU (sauf équipements d'enseignement, sport, éducation) ; en limite si bâtiments accolés selon le plan d'ensemble.",
+    "page": 31
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "texte": "1,80 m maximum ; transparentes en zone inondable ; aucune clôture dans la marge de recul de l'Alzon ; portails en retrait de 10 m.",
+    "page": 32
+  },
+  "stationnement": {
+    "texte": "Logement de fonction : 2 places ; bureaux et activités : 1 place pour 40 m².",
+    "page": 32
+  },
+  "vigilance": [
+    "Risque inondation : secteurs hachurés en bleu au plan (zone non aedificandi, aléas fort, modéré, résiduel). En aléa fort : pas de construction nouvelle, extension d'habitation limitée à 20 m² d'emprise cumulée, plancher à PHE + 0,30 m ; en aléa modéré : planchers à +0,80 m du terrain naturel ; en aléa résiduel : plancher bas habitable à plus de 0,80 m du TN (plan de géomètre). Clôtures transparentes aux écoulements seulement (grillage ou haie, muret de moins de 20 cm).",
+    "Maison neuve impossible en U4 et U4b (seul un logement de gardien intégré) ; en U4a et U4c, seuls des logements sociaux, étudiants ou de fonction.",
+    "Recul de 15 m depuis la limite d'une zone U ou AU."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 14,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m de l'axe et 3 m min de l'emprise ; 15 à 35 m des RD",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m min, 15 m d'une zone U ou AU",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement de fonction",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        31
+      ],
+      "hauteur_max_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        31
+      ],
+      "cloture_voie_max_m": [
+        32
+      ],
+      "cloture_limite_max_m": [
+        32
+      ]
+    },
+    "secteurs": {
+      "U4a": {
+        "habitation_neuve": "conditions"
+      },
+      "U4b": {
+        "habitation_neuve": "non"
+      },
+      "U4c": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}
