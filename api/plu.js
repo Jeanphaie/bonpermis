@@ -85,9 +85,9 @@ function trouver(zone, commune, insee) {
   const idFiche = out.fiche.document && out.fiche.document.idurba;
   out.aJour = idFiche ? String(idFiche).toLowerCase() === String(zone.document).toLowerCase() : null;
   // Secteur porté par le libellé long du polygone (ex. Metz : libellé « UA », libellé long « UAV2 » -> secteur UAV).
-  if (doc.meta && doc.meta.secteur_par_libelle_long && zone.libelleLong && out.fiche.regles && out.fiche.regles.secteurs) {
+  if (doc.meta && (doc.meta.secteur_par_libelle_long || !out.secteur) && zone.libelleLong && out.fiche.regles && out.fiche.regles.secteurs) {
     const ll = String(zone.libelleLong).toUpperCase().replace(/\s+/g, '');
-    const cle = Object.keys(out.fiche.regles.secteurs).filter(k => ll.startsWith(k.toUpperCase().replace(/\s+/g, ''))).sort((a, b) => b.length - a.length)[0];
+    const cle = Object.keys(out.fiche.regles.secteurs).filter(k => k.length >= 2 && ll.startsWith(k.toUpperCase().replace(/\s+/g, '')) && (ll.length === k.replace(/\s+/g, '').length || !/[a-z0-9]/i.test(ll[k.replace(/\s+/g, '').length]) || /\d/.test(ll[k.replace(/\s+/g, '').length]))).sort((a, b) => b.length - a.length)[0];
     if (cle) out.secteur = cle;
   }
   out.regles = reglesEffectives(out.fiche, out.secteur);
