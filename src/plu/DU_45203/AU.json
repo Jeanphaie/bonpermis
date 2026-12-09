@@ -1,0 +1,136 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF. Règlement en deux colonnes, texte remis en ordre par colonne. Lu : chapitres UAp, UB, UC, UDp, UI, AU, AUa, 1AU, 3AUI (caractère, articles 1, 2, 6 à 12) ; règlement de la ZPPAUP (annexe 45203_reglement_zppaup_20221215.pdf) consulté seulement pour les clôtures (p.39 à 47).",
+  "document": {
+    "nom": "PLU de Meung-sur-Loire, règlement écrit (modification n°5)",
+    "partition": "DU_45203",
+    "gpu_doc_id": "a049f7fafae32c23d909f248e7400980",
+    "fichier": "45203_reglement_20221215.pdf",
+    "idurba": "45203_PLU_20221215",
+    "communes": [
+      "Meung-sur-Loire"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Meung-sur-Loire",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation principale d'habitation, par opération d'ensemble ou au fur et à mesure des équipements internes, selon les orientations d'aménagement. Secteur AUt : ZAC des Tertres (règles propres). Secteur AUp : dans la ZPPAUP.",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Toute construction incompatible avec les conditions d'ouverture inscrites dans les orientations d'aménagement ; agriculture, carrières, ICPE, dépôts.",
+    "page": 35
+  },
+  "recul_voie": {
+    "regle": "AU : alignement, prolongement ou 5 m minimum, piscines à 4 m ; AUt : alignement ou 5 m (façade principale), 3 m (autres façades) ; AUp : alignement ou bande de 0 à 10 m sous conditions",
+    "pages": [
+      36,
+      37,
+      38
+    ]
+  },
+  "limites_separatives": {
+    "regle": "dans les 20 m : en limite ; au-delà en limite si 3,50 m au plus dans une bande de 3 m ou adossement ; sinon H/2, 3 m minimum ; piscines 4 m",
+    "min_m": 3,
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 39
+  },
+  "hauteur": {
+    "max_m": 9,
+    "regle": "habitation 9 m au faîtage et 6 m à l'égout ; moyenne de l'opération 3 niveaux combles compris",
+    "page": 39
+  },
+  "clotures": {
+    "texte": "Zone AU : murs pleins, grilles, grillages ou haies de 1,80 m au plus. AUt : sur voie 1,50 m au plus (haie en recul, mur bahut de 0,40 m avec grille de 1,10 m, PVC et bois interdits pour la grille), en limite 1,80 m.",
+    "pages": [
+      40,
+      41,
+      42
+    ]
+  },
+  "stationnement": {
+    "texte": "AUt : 2 places par logement.",
+    "page": 43
+  },
+  "vigilance": [
+    "Habitation seulement si compatible avec les orientations d'aménagement (p.35).",
+    "AUt : règles spécifiques de la ZAC des Tertres (toiture tuile plate 30° minimum ou contemporain, clôtures 1,50 m sur voie).",
+    "AUp : ZPPAUP (devenue site patrimonial remarquable) : son règlement s'applique en plus du PLU (aspect, clôtures, matériaux) et l'avis de l'architecte des Bâtiments de France est requis. Clôtures sur rue en secteurs PU1 et PU2 de la ZPPAUP : murs pleins de 1,80 m minimum ou murs bahuts de 0,60 à 0,90 m surmontés d'une grille de 1,20 à 1,60 m ; PVC interdit (ZPPAUP p.39, 43). Correspondance entre secteurs PU de la ZPPAUP et zones du PLU non vérifiée.",
+    "Risque cavités : secteurs définis en annexe 1 du règlement (p.63)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement, prolongement ou 5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : en limite ; au-delà en limite si 3,50 m max ; sinon H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        39
+      ],
+      "hauteur_egout_max_m": [
+        39
+      ],
+      "limites_retrait_min_m": [
+        39
+      ],
+      "cloture_voie_max_m": [
+        42
+      ],
+      "cloture_limite_max_m": [
+        42
+      ],
+      "piscine_limite_min_m": [
+        39
+      ]
+    },
+    "secteurs": {
+      "AUt": {
+        "recul_voie": "alignement ou 5 m (façade principale), 3 m (autres)",
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.8,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "cloture_voie_max_m": [
+            40
+          ],
+          "cloture_limite_max_m": [
+            41
+          ]
+        }
+      },
+      "AUp": {
+        "recul_voie": "alignement ou bande de 0 à 10 m sous conditions",
+        "cloture_voie_max_m": null,
+        "cloture_limite_max_m": null
+      }
+    }
+  }
+}

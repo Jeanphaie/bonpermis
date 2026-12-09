@@ -1,0 +1,139 @@
+{
+ "_doc": "Fiche faite à partir du texte extrait du règlement (aucune page OCR). Lu : chapitre UR, pages 35 à 48, par comparaison avec UA et UB. Secteurs URa et URb dans la même fiche.",
+ "document": {
+  "nom": "PLU de Châteauneuf-sur-Loire, règlement écrit",
+  "partition": "DU_45082",
+  "gpu_doc_id": "7fb69a333c81335d86ef30e55976615e",
+  "idurba": "45082_PLU_20250704",
+  "fichier": "45082_reglement_20250704.pdf",
+  "communes": [
+   "Châteauneuf-sur-Loire"
+  ]
+ },
+ "zone": "UR",
+ "commune": "Châteauneuf-sur-Loire",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone urbaine de renouvellement ou de densification, couverte par des OAP.",
+  "page": 35
+ },
+ "interdits": {
+  "texte": "Comme UA. Tout projet compatible avec l'OAP, avec un schéma d'organisation globale de la zone joint à la demande.",
+  "page": 36
+ },
+ "emprise": {
+  "regle": "non réglementé",
+  "page": 40
+ },
+ "hauteur": {
+  "regle": "URa : 13 m à l'égout (R+3+C) ; URb : 10 m à l'égout (R+2+C)",
+  "page": 40
+ },
+ "recul_voie": {
+  "regle": "alignement ou retrait d'au moins 1 m",
+  "min_m": 1,
+  "page": 39
+ },
+ "limites_separatives": {
+  "regle": "sur les 20 premiers mètres : en limite (une ou plusieurs) ou retrait H/2 à l'égout min 3 m ; au-delà de 20 m : retrait H min 3 m, en limite seulement garages et abris de 2 m à l'égout et 16 m² au plus ; piscines à 3 m",
+  "min_m": 3,
+  "page": 39
+ },
+ "toiture": {
+  "texte": "Toits inclinés de l'habitation 35° minimum (p.43).",
+  "page": 43
+ },
+ "clotures": {
+  "texte": "URa : sur rue 1,80 m au plus (règles UA) ; URb : règles UB, muret 0,30 à 0,60 m, 1,60 m au total",
+  "pages": [
+   44,
+   45
+  ]
+ },
+ "stationnement": {
+  "texte": "1 place par logement de moins de 50 m², 1,5 place de 50 à 80 m², 2 places au-delà de 80 m².",
+  "page": 45
+ },
+ "espaces_libres": {
+  "texte": "Coefficient d'imperméabilisation : 25 % au moins de l'unité foncière non imperméabilisée (minéral ou végétal perméable, toitures végétalisées comprises), 10 % pour le logement social ; ce n'est pas de la pleine terre.",
+  "page": 46
+ },
+ "vigilance": [
+  "Commune entièrement dans le périmètre du Val de Loire inscrit au patrimoine mondial UNESCO ; périmètres de monuments historiques (avis ABF) ; argiles (étude de sol recommandée) ; clôtures soumises à déclaration préalable.",
+  "Maison neuve sous conditions : compatibilité avec l'OAP et schéma d'ensemble de la zone exigé.",
+  "Pente de 35° lue une seule fois dans le chapitre (p.43) ; vérifier si URa reprend les 40° de UA."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 1,
+  "recul_voie": "alignement ou retrait 1 m min, compatible avec l'OAP",
+  "limites_retrait_min_m": 3,
+  "limites": "sur les 20 premiers mètres : en limite (une ou plusieurs) ou retrait H/2 à l'égout min 3 m ; au-delà de 20 m : retrait H min 3 m, en limite seulement garages et abris de 2 m à l'égout et 16 m² au plus",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": 3,
+  "toit_plat": "autorise",
+  "pente_toit": "toit incliné de l'habitation : 35° min",
+  "stationnement_logement": "1 place par logement de moins de 50 m², 1,5 place de 50 à 80 m², 2 places au-delà de 80 m²",
+  "valeurs_au_plan": [],
+  "pages": {
+   "recul_voie_min_m": [
+    39
+   ],
+   "limites_retrait_min_m": [
+    39
+   ],
+   "piscine_limite_min_m": [
+    39
+   ]
+  },
+  "secteurs": {
+   "URa": {
+    "hauteur_max_m": 13,
+    "hauteur_point": "egout",
+    "hauteur_niveaux": "R+3+C",
+    "cloture_voie_max_m": 1.8,
+    "pages": {
+     "hauteur_max_m": [
+      40
+     ],
+     "cloture_voie_max_m": [
+      44
+     ]
+    }
+   },
+   "URb": {
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_niveaux": "R+2+C",
+    "cloture_voie_max_m": 1.6,
+    "mur_plein_max_m": 0.6,
+    "pages": {
+     "hauteur_max_m": [
+      40
+     ],
+     "cloture_voie_max_m": [
+      45
+     ],
+     "mur_plein_max_m": [
+      45
+     ]
+    }
+   }
+  }
+ }
+}

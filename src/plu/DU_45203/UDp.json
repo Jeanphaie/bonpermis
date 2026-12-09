@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF. Règlement en deux colonnes, texte remis en ordre par colonne. Lu : chapitres UAp, UB, UC, UDp, UI, AU, AUa, 1AU, 3AUI (caractère, articles 1, 2, 6 à 12) ; règlement de la ZPPAUP (annexe 45203_reglement_zppaup_20221215.pdf) consulté seulement pour les clôtures (p.39 à 47).",
+  "document": {
+    "nom": "PLU de Meung-sur-Loire, règlement écrit (modification n°5)",
+    "partition": "DU_45203",
+    "gpu_doc_id": "a049f7fafae32c23d909f248e7400980",
+    "fichier": "45203_reglement_20221215.pdf",
+    "idurba": "45203_PLU_20221215",
+    "communes": [
+      "Meung-sur-Loire"
+    ]
+  },
+  "zone": "UDp",
+  "commune": "Meung-sur-Loire",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat au nord de la ville (vallée des Mauves, la Nivelle, la Bonnerie), entièrement dans la ZPPAUP. Secteurs UDpa (noyau dense de la Nivelle), UDpb (coulée des Mauves), UDpc (route de Clan, assainissement individuel).",
+    "page": 25
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou dans une bande de 5 à 20 m",
+    "page": 26
+  },
+  "limites_separatives": {
+    "regle": "dans les 20 m : en limite, obligatoire sur une si terrain de moins de 20 m ; au-delà : en limite si 5 m de haut au plus, adossement ou reconstruction ; sinon H/2, 3 m minimum ; 15 m du fond de parcelle en limite des Mauves",
+    "min_m": 3,
+    "pages": [
+      26,
+      27
+    ]
+  },
+  "emprise": {
+    "regle": "UDpa 50 % ; UDpb et UDpc 30 %",
+    "page": 27
+  },
+  "hauteur": {
+    "regle": "UDpa et UDpb 9 m au faîtage ; UDpc 8 m au faîtage et 6 m à l'égout",
+    "page": 28
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 50 m² de surface de plancher, 1 par logement minimum.",
+    "page": 28
+  },
+  "vigilance": [
+    "ZPPAUP (devenue site patrimonial remarquable) : son règlement s'applique en plus du PLU (aspect, clôtures, matériaux) et l'avis de l'architecte des Bâtiments de France est requis. Clôtures sur rue en secteurs PU1 et PU2 de la ZPPAUP : murs pleins de 1,80 m minimum ou murs bahuts de 0,60 à 0,90 m surmontés d'une grille de 1,20 à 1,60 m ; PVC interdit (ZPPAUP p.39, 43). Correspondance entre secteurs PU de la ZPPAUP et zones du PLU non vérifiée.",
+    "Recul de 15 m du fond de parcelle en bordure des Mauves (p.27).",
+    "Risque cavités : secteurs définis en annexe 1 du règlement (p.63)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou bande de 5 à 20 m",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : en limite ; au-delà en limite si 5 m max ; sinon H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 50 m² de surface de plancher, 1 par logement minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        27
+      ]
+    },
+    "secteurs": {
+      "UDpa": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "pages": {
+          "emprise_max_pct": [
+            27
+          ],
+          "hauteur_max_m": [
+            28
+          ]
+        }
+      },
+      "UDpb": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "pages": {
+          "emprise_max_pct": [
+            27
+          ],
+          "hauteur_max_m": [
+            28
+          ]
+        }
+      },
+      "UDpc": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 8,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "pages": {
+          "emprise_max_pct": [
+            27
+          ],
+          "hauteur_max_m": [
+            28
+          ],
+          "hauteur_egout_max_m": [
+            28
+          ]
+        }
+      }
+    }
+  }
+}

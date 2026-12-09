@@ -1,0 +1,164 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF. Règlement en deux colonnes, texte remis en ordre par colonne. Lu : chapitres UAp, UB, UC, UDp, UI, AU, AUa, 1AU, 3AUI (caractère, articles 1, 2, 6 à 12) ; règlement de la ZPPAUP (annexe 45203_reglement_zppaup_20221215.pdf) consulté seulement pour les clôtures (p.39 à 47).",
+  "document": {
+    "nom": "PLU de Meung-sur-Loire, règlement écrit (modification n°5)",
+    "partition": "DU_45203",
+    "gpu_doc_id": "a049f7fafae32c23d909f248e7400980",
+    "fichier": "45203_reglement_20221215.pdf",
+    "idurba": "45203_PLU_20221215",
+    "communes": [
+      "Meung-sur-Loire"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Meung-sur-Loire",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités : 1UI zone industrielle le long de la voie ferrée Paris-Tours ; 2UI zone artisanale des Sablons (orientations d'aménagement) ; 3UI Parc Synergie Val-de-Loire, secteur 3UIc en périmètre rapproché du captage des Papecets.",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "admis": {
+    "texte": "Habitation seulement pour le gardiennage ou le fonctionnement, incorporée au volume du bâtiment d'activité.",
+    "page": 31
+  },
+  "recul_voie": {
+    "regle": "marge portée au plan ; à défaut 5 m (1UI, 2UI) ou 7 m (3UI)",
+    "page": 32
+  },
+  "limites_separatives": {
+    "regle": "1UI et 2UI : 15 m des limites avec une zone d'habitat ; sinon H/2, 5 m minimum",
+    "min_m": 5,
+    "page": 32
+  },
+  "emprise": {
+    "regle": "1UI et 2UI non réglementée ; 3UI 50 %, surfaces revêtues 80 % au plus",
+    "page": 33
+  },
+  "hauteur": {
+    "regle": "2UI 14 m ; 1UI et 3UI 25 m",
+    "page": 33
+  },
+  "clotures": {
+    "texte": "Hauteur maximale 2 m.",
+    "page": 34
+  },
+  "vigilance": [
+    "Maison neuve impossible : seul un logement de gardien intégré au bâtiment d'activité (p.31).",
+    "Libellé « 2UI* » du Géoportail : l'astérisque n'est pas expliqué dans le règlement ; règles de 2UI appliquées par défaut.",
+    "Risque cavités : secteurs définis en annexe 1 du règlement (p.63)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "marge au plan, à défaut 5 m (1UI, 2UI) ou 7 m (3UI)",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 min 5 m ; 15 m des zones d'habitat en 1UI et 2UI",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        32
+      ],
+      "cloture_voie_max_m": [
+        34
+      ],
+      "cloture_limite_max_m": [
+        34
+      ]
+    },
+    "secteurs": {
+      "1UI": {
+        "hauteur_max_m": 25,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            33
+          ],
+          "recul_voie_min_m": [
+            32
+          ]
+        }
+      },
+      "2UI": {
+        "hauteur_max_m": 14,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            33
+          ],
+          "recul_voie_min_m": [
+            32
+          ]
+        }
+      },
+      "2UI*": {
+        "hauteur_max_m": 14,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            33
+          ],
+          "recul_voie_min_m": [
+            32
+          ]
+        }
+      },
+      "3UI": {
+        "hauteur_max_m": 25,
+        "emprise_max_pct": 50,
+        "recul_voie_min_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            33
+          ],
+          "emprise_max_pct": [
+            33
+          ],
+          "recul_voie_min_m": [
+            32
+          ]
+        }
+      },
+      "3UIc": {
+        "hauteur_max_m": 25,
+        "emprise_max_pct": 50,
+        "recul_voie_min_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            33
+          ],
+          "emprise_max_pct": [
+            33
+          ],
+          "recul_voie_min_m": [
+            32
+          ]
+        }
+      }
+    }
+  }
+}
