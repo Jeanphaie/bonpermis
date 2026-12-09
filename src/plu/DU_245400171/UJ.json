@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude (agent) à partir du texte extrait du règlement littéral. Pages = pagination du PDF. Chapitre 7, p.88 à 95. Lu : sommaire et titre I (p.1 à 11), chapitre de la zone en entier jusqu'à l'article 6 (stationnement), articles 7 à 9 (accès, réseaux) lus pour UA et survolés ailleurs (rédaction identique). Non lus : zones A et N, glossaire (p.371 et suivantes), plans de règlement graphique, OAP, annexes (servitudes, risques). Aucune page OCR.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes Moselle et Madon, règlement littéral (5.0)",
+    "partition": "DU_245400171",
+    "gpu_doc_id": "77de22c41ab36404f4cd470468d124b9",
+    "idurba": "245400171_PLUi_20250522",
+    "fichier": "245400171_reglement_20250522.pdf",
+    "approbation": "2025-05-22",
+    "communes": [
+      "Bainville-sur-Madon",
+      "Chaligny",
+      "Chavigny",
+      "Flavigny-sur-Moselle",
+      "Frolois",
+      "Maizières",
+      "Maron",
+      "Marthemont",
+      "Méréville",
+      "Messein",
+      "Neuves-Maisons",
+      "Pierreville",
+      "Pont-Saint-Vincent",
+      "Pulligny",
+      "Richardménil",
+      "Sexey-aux-Forges",
+      "Thélod",
+      "Viterne",
+      "Xeuilley"
+    ]
+  },
+  "zone": "UJ",
+  "commune": "Moselle et Madon (19 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Terrains d'agrément et jardins à l'arrière des habitations, pour éviter les constructions en seconde ligne ; piscines admises.",
+    "pages": [
+      6,
+      88
+    ]
+  },
+  "interdits": {
+    "texte": "Seuls sont autorisés les annexes et piscines liées à une construction principale sur la même unité foncière ; toute autre construction (logement neuf compris) interdite.",
+    "pages": [
+      88,
+      89
+    ]
+  },
+  "recul_voie": {
+    "regle": "annexes et piscines : 3 m minimum des voies, 1 m des chemins et emprises publiques",
+    "min_m": 3,
+    "page": 90
+  },
+  "limites_separatives": {
+    "regle": "annexes et piscines : 1 m minimum des limites",
+    "min_m": 1,
+    "page": 90
+  },
+  "hauteur": {
+    "regle": "abris de jardin : 3 m de hauteur absolue",
+    "annexes_max_m": 3,
+    "page": 91
+  },
+  "emprise": {
+    "regle": "abris de jardin : 12 m² cumulés sur la partie du terrain classée UJ, existant compris",
+    "page": 91
+  },
+  "clotures": {
+    "max_voie_m": 1.5,
+    "mur_plein_voie_max_m": 0.8,
+    "max_limite_m": 2,
+    "types": "sur voie : maçonnerie de 0,80 m au plus, clôture totale 1,50 m au plus ; maçonnerie, pierres sèches, claire-voie éventuellement sur mur bahut, ou haie doublée d'une claire-voie ; parcelle d'angle : sur la voie secondaire, maçonnerie de 0,80 m surmontée d'une claire-voie ou d'un dispositif plein, jusqu'à 2 m, dans l'alignement de la façade principale ; en limite séparative et sur chemin piéton : 2 m au plus",
+    "interdits": "haies d'une seule essence ; matériaux de fortune ; matériaux de gros oeuvre laissés bruts",
+    "pages": [
+      92,
+      93
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Espaces non bâtis végétalisés ; 1 arbre par tranche de 50 m² d'espace non bâti.",
+    "page": 93
+  },
+  "vigilance": [
+    "Maison neuve et extension de maison impossibles : seulement annexes, abris de jardin (12 m², 3 m) et piscines.",
+    "L'emprise n'est plafonnée que pour les abris de jardin ; pour les autres annexes et les piscines, pas de chiffre.",
+    "Bande de 10 m de part et d'autre du lit mineur des cours d'eau : constructions nouvelles et remblais interdits (article 3-2).",
+    "Recul de la forêt reporté au plan de règlement graphique : aucune construction dans cette bande (article 3-2).",
+    "Éléments patrimoniaux et paysagers repérés aux plans (L.151-19, L.151-23) : démolition interdite, déclaration préalable pour tous travaux ; espaces boisés classés (p.10, 11).",
+    "Risques et servitudes : documents en annexe du PLUi non lus (inondation, mouvements de terrain, servitudes) ; vérifier sur le Géoportail et les annexes."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 3,
+    "recul_voie": "annexes et piscines 3 m des voies, 1 m des chemins",
+    "limites_retrait_min_m": 1,
+    "limites": "annexes et piscines 1 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": 1,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        91
+      ],
+      "recul_voie_min_m": [
+        90
+      ],
+      "limites_retrait_min_m": [
+        90
+      ],
+      "cloture_voie_max_m": [
+        92
+      ],
+      "cloture_limite_max_m": [
+        93
+      ],
+      "mur_plein_max_m": [
+        92
+      ],
+      "piscine_limite_min_m": [
+        90
+      ]
+    },
+    "secteurs": {},
+    "emprise_texte": "abris de jardin 12 m² cumulés"
+  }
+}

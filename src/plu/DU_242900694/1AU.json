@@ -1,0 +1,114 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude (agent) à partir du texte extrait. Le règlement écrit (242900694_reglement_20261117.txt, p.67) dit que les zones 1AU sont uniquement régies par les OAP : les règles ci-dessous viennent du livret n°1 des OAP (242900694_orientations_amenagement_1_20261117.txt), cadre commun des OAP mixtes à dominante habitat, p.36 à 47 (pages du PDF = pagination imprimée). Cadres communes des OAP économiques (p.49 à 53) et équipements (p.59 à 62) lus en partie ; cadres touristiques (p.63 et suivantes) et OAP sectorielles des livrets 2 à 4 non lus en détail. Aucune page OCR utilisée. Le Géoportail n'a qu'un libellé 1AU (libellé long « Zone à urbaniser ») pour toutes les vocations : habitat, économie, équipements, tourisme.",
+  "document": {
+    "nom": "PLUi de Quimperlé Communauté, règlement écrit et OAP (livret n°1)",
+    "partition": "DU_242900694",
+    "gpu_doc_id": "ccf3704234cef95d57da544761741e10",
+    "idurba": "242900694_PLUi_20261117",
+    "fichier": "242900694_reglement_20261117.pdf",
+    "fichier_oap": "242900694_orientations_amenagement_1_20261117.pdf",
+    "communes": ["Arzano", "Bannalec", "Baye", "Clohars-Carnoët", "Guilligomarc'h", "Locunolé", "Mellac", "Moëlan-sur-Mer", "Querrien", "Quimperlé", "Rédené", "Riec-sur-Bélon", "Saint-Thurien", "Scaër", "Tréméven", "Le Trévoux"]
+  },
+  "zone": "1AU",
+  "commune": "Quimperlé Communauté (16 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser ouverte, régie uniquement par les OAP (règlement p.67). Selon l'OAP du secteur : habitat (cadre commun des OAP mixtes à dominante habitat), activités économiques, équipements ou tourisme. Urbanisation par opération d'aménagement, éventuellement en plusieurs tranches.",
+    "pages": [67]
+  },
+  "interdits": {
+    "texte": "OAP habitat : entrepôts, exploitations agricoles et forestières, centres de congrès, commerce de gros, cinéma ; commerces et services seulement si l'OAP du secteur les prévoit ; industrie sans nuisance. OAP économiques : habitation interdite sauf local de gardiennage de 30 m² dans le volume du bâtiment. OAP équipements : habitat interdit.",
+    "pages_oap": [37, 49, 59]
+  },
+  "programmation": {
+    "texte": "Opération d'aménagement obligatoire ; autorisations par tranches de 15 logements minimum sauf si l'OAP du secteur en dispose autrement (OAP de moins de 15 logements non concernées). Densité et nombre de logements minimaux fixés par chaque OAP sectorielle. Opérations de 15 logements et plus : 20 % de logements locatifs sociaux.",
+    "pages_oap": [37]
+  },
+  "hauteur": {
+    "regle": "rez-de-chaussée + 2 étages + combles aménageables ou non, ou attique ; un niveau de plus possible pour l'habitat collectif bien intégré",
+    "annexes_max_m": 4,
+    "annexes": "4 m à l'acrotère (toit plat ou monopente) ou à la gouttière (double pente), jamais plus haut que la construction principale",
+    "sous_sols": "habitat collectif seulement, interdits en zone rouge du zonage pluvial",
+    "pages_oap": [38]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en retrait des voies et emprises publiques ou privées ; annexes à l'arrière libres ; règlement ou plan de composition de l'opération",
+    "pages_oap": [39]
+  },
+  "limites_separatives": {
+    "regle": "implantation sur 0 à 2 limites séparatives ; en retrait, 2 m minimum ; équipements non concernés",
+    "min_m": 2,
+    "pages_oap": [39]
+  },
+  "toiture": {
+    "texte": "Couvertures d'aspect tuile interdites sauf restauration ou extension d'existant ; bac acier seulement masqué par un acrotère (sauf annexes de moins de 12 m², existant, couverture entièrement solaire) ; châssis de toit encastrés ; toitures conçues pour recevoir des panneaux solaires.",
+    "pages_oap": [40, 46]
+  },
+  "facades": {
+    "texte": "Expression traditionnelle ou contemporaine ; volumes simples et compacts ; architecture étrangère à la région interdite ; matériaux à enduire laissés nus interdits ; annexes de plus de 12 m² en harmonie avec la construction.",
+    "pages_oap": [39, 40]
+  },
+  "clotures": {
+    "max_voie_m": 1.6,
+    "max_limite_m": 1.8,
+    "mur_plein_voie_max_m": 0.8,
+    "mur_plein_limite_max_m": 1.2,
+    "types": "non obligatoires ; 1,60 m sur voie, 1,80 m en limite ; murs et clôtures pleines 0,80 m sur voie, 1,20 m en limite ; au-dessus d'un mur de 80 cm, claire-voie seulement ; murs enduits des deux côtés ; haies d'au moins 3 essences, 1/3 de persistantes au plus ; limite agricole ou naturelle : clôture végétale éventuellement doublée d'un grillage",
+    "interdits": "plaques de béton, parpaings non enduits, toiles, bâches, films plastiques, palplanches, brise-vue, matériaux précaires, aspect PVC, grillage seul sur voie",
+    "pages_oap": [41]
+  },
+  "stationnement": {
+    "texte": "Logement : 2 places par logement jusqu'à 2 logements créés, 1,5 place par logement à partir de 3. Stationnement à l'air libre perméable.",
+    "pages_oap": [46]
+  },
+  "espaces_libres": {
+    "texte": "30 % de l'unité foncière en pleine terre dans tous les cas. Un arbre de haute tige par 200 m² d'espace libre. Haies et talus repérés au schéma d'OAP conservés ; double haie ou talus planté en limite agricole. Recul de 10 m le long des cours d'eau, zones humides, espaces boisés classés et boisements protégés (sauf annexes de moins de 12 m²).",
+    "pages_oap": [42, 43]
+  },
+  "vigilance": [
+    "Pages des règles = pages du livret n°1 des OAP (242900694_orientations_amenagement_1_20261117.pdf), pas du règlement écrit : le règlement renvoie entièrement aux OAP (p.67).",
+    "Les OAP s'appliquent en compatibilité, pas en conformité : les chiffres ci-dessus (2 m, 1,60 m, 30 %) sont écrits comme des règles mais leur portée juridique est celle d'une OAP.",
+    "Maison neuve : seulement dans une opération d'aménagement d'une OAP à dominante habitat (tranches de 15 logements minimum, densité minimale du secteur). Impossible dans les 1AU à vocation économique, d'équipements ou touristique (seul le libellé 1AU apparaît au Géoportail : lire l'OAP du secteur).",
+    "Hauteur en niveaux (R+2+combles ou attique) : pas de hauteur en mètres.",
+    "Loi Littoral à Riec-sur-Bélon, Moëlan-sur-Mer et Clohars-Carnoët ; SPR à Clohars-Carnoët, Moëlan-sur-Mer et Quimperlé (règlement p.18 et annexes AC4)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "emprise_texte": "non réglementée par l'OAP habitat (densité minimale par secteur)",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "hauteur_texte": "R+2 + combles ou attique ; +1 niveau possible pour le collectif",
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait",
+    "limites_retrait_min_m": 2,
+    "limites": "sur 0 à 2 limites ; en retrait 2 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente imposée ; aspect tuile interdit ; bac acier seulement derrière acrotère",
+    "stationnement_logement": "2 places/logement jusqu'à 2 logements, 1,5 à partir de 3",
+    "precisions": "Règles du cadre commun des OAP mixtes à dominante habitat (livret n°1, pages citées = pages de ce livret). Murs pleins 0,80 m sur voie, 1,20 m en limite. Opération d'aménagement obligatoire.",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [38],
+      "limites_retrait_min_m": [39],
+      "pleine_terre_min_pct": [42],
+      "cloture_voie_max_m": [41],
+      "cloture_limite_max_m": [41]
+    },
+    "secteurs": {}
+  }
+}

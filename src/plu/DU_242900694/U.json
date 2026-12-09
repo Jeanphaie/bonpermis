@@ -1,0 +1,134 @@
+{
+  "_doc": "Fiche zone PLUi analysée par Claude (agent) à partir du texte extrait du règlement écrit (242900694_reglement_20261117.txt, aucune page OCR). Pages = pagination du PDF, identique à la pagination imprimée. Lu en entier : sommaire et mode d'emploi (p.1 à 17), dispositions générales (p.18 à 41), zone U (p.42 à 65), zones AU (p.66 et 67). Lu partiellement : OAP livret 1 (cadres communs, p.36 à 62). Non lus : zones A et N, plans de zonage et plans thématiques (mixité des fonctions, implantation par rapport aux voies, implantation aux limites séparatives, emprise au sol, hauteur des constructions), annexes, règlements des SPR de Clohars-Carnoët, Moëlan-sur-Mer et Quimperlé. La page de garde indique « Approuvé le 09/02/2023, modification de droit commun n°1 approuvée le 03/04/2025 » ; le Géoportail publie le document sous l'idurba 242900694_PLUi_20261117 (procédure plus récente non décrite dans le texte lu). Le Géoportail ne distingue qu'un libellé U (libellé long « Zone urbaine ») : les secteurs de la zone U (mixité des fonctions, implantation, emprise, hauteur) ne sont repérés que sur les plans thématiques.",
+  "document": {
+    "nom": "PLUi de Quimperlé Communauté, règlement écrit",
+    "partition": "DU_242900694",
+    "gpu_doc_id": "ccf3704234cef95d57da544761741e10",
+    "idurba": "242900694_PLUi_20261117",
+    "fichier": "242900694_reglement_20261117.pdf",
+    "communes": ["Arzano", "Bannalec", "Baye", "Clohars-Carnoët", "Guilligomarc'h", "Locunolé", "Mellac", "Moëlan-sur-Mer", "Querrien", "Quimperlé", "Rédené", "Riec-sur-Bélon", "Saint-Thurien", "Scaër", "Tréméven", "Le Trévoux"]
+  },
+  "zone": "U",
+  "commune": "Quimperlé Communauté (16 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine unique, découpée par le plan thématique « Mixité des fonctions » en secteurs : mixité des fonctions renforcée (centres), mixité des fonctions sommaire (périphéries résidentielles), secteur déjà urbanisé au titre de l'article L.121-8 (communes littorales), équipements d'intérêt collectif, activités artisanales et industrielles exclusif, activités commerciales exclusif majeur et de proximité, activités économiques mixtes, hébergement hôtelier et touristique exclusif, camping, activités portuaires exclusif. Implantation, emprise et hauteur sont fixées par d'autres plans thématiques.",
+    "pages": [8, 43]
+  },
+  "interdits": {
+    "texte": "Toute la zone : constructions incompatibles avec la sécurité, la tranquillité ou la bonne tenue du voisinage. Mixité renforcée : exploitations agricoles et forestières, commerce de gros. Mixité sommaire : en plus, cinéma, centre de congrès ; nouveaux commerces et services seulement en extension de 10 % de l'existant. Secteur déjà urbanisé : commerces, services, hébergement touristique, industrie, entrepôt, bureau interdits ; logement admis sans étendre le périmètre bâti. Secteurs d'équipements, d'activités, commerciaux, touristiques, de camping et portuaire : logement interdit ou limité à un local de gardiennage ou logement de fonction (30 m² dans le volume du bâtiment en secteur artisanal et industriel, un seul logement de 50 m² en secteurs touristique et camping).",
+    "pages": [44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]
+  },
+  "mixite_sociale": {
+    "texte": "Opérations d'aménagement de 15 logements et plus : au moins 20 % de logements locatifs sociaux (arrondi à l'unité inférieure). Changement de destination des rez-de-chaussée commerciaux vers l'habitat interdit le long des linéaires et dans les périmètres commerciaux.",
+    "page": 56
+  },
+  "acces": {
+    "texte": "Terrain constructible seulement avec un accès automobile à une voie publique ou privée (directement ou par servitude). Accès par la voie la moins dangereuse si plusieurs voies. Voie nouvelle en impasse : aire de retournement.",
+    "page": 32
+  },
+  "reseaux": {
+    "texte": "Eaux pluviales gérées à l'unité foncière (infiltration), étude d'infiltration selon l'aléa du zonage pluvial : aléa fort dès 60 m² imperméabilisés, moyen dès 200 m², faible dès 1000 m² ; débit de fuite 3 l/s/ha. Sous-sols : étude de sol. Réseaux en souterrain. Raccordement à la fibre pour toute construction nouvelle hors annexes.",
+    "pages": [37, 38, 39]
+  },
+  "emprise": {
+    "regle": "fixée par secteur au plan thématique « Emprise au sol des constructions » ; non réglementée pour les équipements, les unités foncières de moins de 200 m², les réhabilitations et reconstructions à emprise équivalente, et les unités foncières déjà au-delà de la règle (majoration des volumes existants de 20 % au plus)",
+    "annexes": "habitation : 50 m² d'emprise au plus par annexe, garage ou carport (cumul non réglementé) ; bassin de piscine 50 m² au plus, margelles et abri compris",
+    "pages": [59, 60]
+  },
+  "hauteur": {
+    "regle": "fixée par secteur au plan thématique « Hauteur des constructions », en niveaux (ex. rez-de-chaussée + 2 étages + combles ou attique) ; ouvrages techniques et cheminées exclus",
+    "annexes_max_m": 4,
+    "annexes": "4 m à l'acrotère (toit plat ou monopente) ou à la gouttière (double pente), jamais plus haut que la construction principale",
+    "sous_sols": "admis seulement pour l'habitat collectif, interdits dans les zones rouges du zonage pluvial",
+    "exceptions": "équipements collectifs ; reconstruction après sinistre à hauteur équivalente ; en espaces proches du rivage, hauteurs réduites (p.23)",
+    "pages": [23, 59]
+  },
+  "recul_voie": {
+    "regle": "fixée par secteur au plan thématique « Implantation par rapport aux voies » ; règle « entre 0 et 15 m, second rideau libre » : façade dans une bande de 0 à 15 m ; second rideau libre ; continuité avec les voisins possible ; opérations d'aménagement : plan de composition ; parcelle sur deux voies : règle appliquée à la voie d'accès principal",
+    "garages": "en mixité sommaire, garage neuf d'une maison (2 places au plus) : 5 m libres devant la porte",
+    "routes": "hors agglomération : RN165 100 m de l'axe, RD62, RD765 et RD769 75 m (L.111-6) ; routes départementales 35 m ou 20 m de l'axe pour l'habitation selon la route, et 10 m minimum de l'emprise départementale",
+    "pages": [32, 33, 34, 57, 58]
+  },
+  "limites_separatives": {
+    "regle": "fixée par secteur au plan thématique « Implantation par rapport aux limites séparatives » ; annexes en limite ou en retrait, sauf dans les secteurs imposant 3 m sur une limite latérale (règle étendue aux annexes) ; opérations d'aménagement : plan de composition",
+    "pages": [58]
+  },
+  "toiture": {
+    "texte": "Pas de pente imposée. Couvertures d'aspect tuile interdites, sauf restauration ou extension d'une construction déjà couverte ainsi. Couverture d'aspect bac acier seulement masquée par un acrotère (sauf annexes de moins de 12 m², extension d'une couverture bac acier existante, couverture entièrement solaire). Châssis de toit encastrés, alignés sur les ouvertures de façade. Conduits de poêle noirs mats ou couleur de façade.",
+    "pages": [60, 61]
+  },
+  "facades": {
+    "texte": "Volumes simples et compacts. Architecture étrangère à la région interdite (sauf lien avec l'environnement proche ; annexes de moins de 12 m² non concernées). Matériaux à enduire laissés nus interdits. Façades d'aspect bac acier interdites (sauf agricole, industrie, entrepôt). Annexes de plus de 12 m² : au moins un aspect en harmonie avec la construction ; annexes en matériaux détériorés interdites.",
+    "pages": [60, 61]
+  },
+  "clotures": {
+    "max_voie_m": 1.6,
+    "max_limite_m": 1.8,
+    "mur_plein_voie_max_m": 0.8,
+    "mur_plein_limite_max_m": 1.2,
+    "types": "secteurs de mixité renforcée et sommaire, déjà urbanisé, équipements, hébergement touristique, camping : clôtures non obligatoires ; 1,60 m sur voie et 1,80 m en limite ; murs et clôtures pleines 0,80 m sur voie et 1,20 m en limite ; au-dessus d'un mur de 80 cm, claire-voie seulement ; murs enduits des deux côtés ; haies d'au moins 3 essences, 1/3 de persistantes au plus ; limite avec l'espace agricole ou naturel : clôture végétale éventuellement doublée d'un grillage ; mur de continuité visuelle : 70 cm minimum",
+    "routes": "routes départementales hors agglomération : 1,80 m sur voie",
+    "activites": "secteurs d'activités, commerciaux et portuaire : 1,80 m maximum, grillage rigide doublé d'une haie de préférence",
+    "interdits": "plaques de béton, parpaings non enduits ou peints, toiles, bâches, films plastiques, palplanches, brise-vue, matériaux précaires, peinture brillante, aspect PVC, grillage seul sur voie ; grillage rigide à lamelles admis si lamelles d'aspect bois et claire-voie respectée",
+    "portails": "hauteur différente admise, en harmonie avec la clôture",
+    "pages": [61, 62, 63]
+  },
+  "stationnement": {
+    "texte": "Logement : en mixité renforcée, 1 place par nouveau logement ; ailleurs, 2 places par logement jusqu'à 2 logements créés, 1,5 place par logement à partir de 3 ; 1 place par logement de fonction. Non exigé pour un changement de destination vers l'habitation en zone U ni pour une extension de moins de 60 m² de surface de plancher par logement. Vélos : 1,75 m² par logement dès 3 logements.",
+    "pages": [34, 35, 36]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre : 30 % de l'unité foncière en mixité renforcée et sommaire, secteur déjà urbanisé, hébergement touristique et camping ; 20 % en secteurs d'activités et commerciaux ; non applicable aux équipements, aux unités foncières de moins de 200 m² et aux réhabilitations à pleine terre équivalente. Un arbre de haute tige par 200 m² d'espace libre. Talus plantés en limite ou sur voie conservés.",
+    "pages": [63, 64]
+  },
+  "vigilance": [
+    "Le Géoportail ne connaît qu'un libellé U : le secteur de mixité, la hauteur en niveaux, l'emprise et les reculs ne se lisent que sur les plans thématiques (non disponibles ici). Toujours vérifier ces cinq plans avant de chiffrer un projet.",
+    "Maison neuve : oui en secteurs de mixité renforcée et sommaire ; en secteur déjà urbanisé (communes littorales), seulement sans étendre le périmètre bâti ; non dans les secteurs d'équipements, d'activités, commerciaux, touristiques, de camping et portuaire (gardiennage ou logement de fonction seulement).",
+    "Loi Littoral à Riec-sur-Bélon, Moëlan-sur-Mer et Clohars-Carnoët (p.18) : espaces proches du rivage à hauteurs réduites, bande des 100 m non reportée sur les plans (p.23, 24).",
+    "Sites patrimoniaux remarquables à Clohars-Carnoët, Moëlan-sur-Mer et Quimperlé : règlements propres en servitude AC4 (annexes non lues), avis de l'architecte des Bâtiments de France.",
+    "PPRi de Quimperlé et Tréméven (2005), submersion marine à Clohars-Carnoët, Moëlan-sur-Mer, Quimperlé et Riec-sur-Bélon (sous-sols et clôtures faisant obstacle interdits), cavités souterraines dans 10 communes, mouvements de terrain à Quimperlé et Moëlan-sur-Mer (p.26 à 29).",
+    "Patrimoine bâti protégé (L.151-19) : pour les maisons repérées, toit à deux pans de 42° à 50° en cas de restauration ou d'extension, bardages PVC et blancs interdits, murs en pierre conservés (p.25, 26).",
+    "Couvertures d'aspect tuile interdites, y compris pour une maison neuve (p.60) : ardoise ou autre aspect à prévoir.",
+    "Secteurs OAP sectorielles et OAP « intensification » (densité de 15 à 20 logements/ha) repérés au zonage : compatibilité obligatoire (p.40)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "emprise_texte": "au plan thématique « Emprise au sol » ; non réglementée sous 200 m² de terrain et pour les équipements ; annexe 50 m² et piscine 50 m² au plus",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "en niveaux au plan thématique « Hauteur des constructions » (ex. R+2+C ou attique)",
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "au plan thématique « Implantation par rapport aux voies » (ex. bande de 0 à 15 m, second rideau libre)",
+    "limites_retrait_min_m": null,
+    "limites": "au plan thématique « Implantation par rapport aux limites séparatives » ; annexes libres sauf secteurs à 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "pleine_terre": "30 % dans les secteurs où le logement est admis ; 20 % en secteurs d'activités ; non réglementé sous 200 m² et pour les équipements",
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente imposée ; aspect tuile interdit sauf existant ; bac acier seulement derrière acrotère",
+    "stationnement_logement": "mixité renforcée : 1 place/logement ; ailleurs 2 places/logement jusqu'à 2 logements, 1,5 à partir de 3",
+    "precisions": "Valeurs de clôture et de pleine terre : celles des secteurs où le logement est admis (en secteurs d'activités, clôture 1,80 m et pleine terre 20 %). Murs pleins : 0,80 m sur voie, 1,20 m en limite. Secteur de mixité seulement sur plan thématique, aucun libellé Géoportail.",
+    "valeurs_au_plan": ["emprise_max_pct", "hauteur_max_m", "hauteur_niveaux", "recul_voie_min_m", "limites_retrait_min_m", "habitation_neuve"],
+    "pages": {
+      "annexe_hauteur_max_m": [59],
+      "pleine_terre_min_pct": [64],
+      "cloture_voie_max_m": [62],
+      "cloture_limite_max_m": [62]
+    },
+    "secteurs": {}
+  }
+}
