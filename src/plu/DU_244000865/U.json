@@ -1,5 +1,5 @@
 {
-  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. PLUi intercommunal à zone U unique : les règles chiffrées (recul voie, limites séparatives, hauteur, emprise au sol, mixité) sont portées par les documents graphiques thématiques 3.2.2 à 3.2.11, non lus ici. Seules les règles écrites applicables à Capbreton sont retenues, les règles propres aux autres communes sont écartées. Lu : sommaire (p.1-8), lexique (p.9-23), dispositions générales (p.24-45), zone U (p.46-155). Non lus : pages image p.12-13 (tableau des destinations) et p.23 (carte du classement des routes) ; tableaux à cases cochées dont la colonne applicable à Capbreton n'apparaît pas dans le texte extrait (p.75, 76, 131, 132, 133, 144, 145, 153) ; annexes du règlement écrit (fiches des villas remarquables de Capbreton, essences locales) ; plans 3.2.x ; OAP ; PPRL Bourret Boudigau.",
+  "_doc": "Fiche zone PLUi analysée par Claude depuis le cloud (lecture via /api/terrain/reglement). Pages = pagination du règlement écrit PDF. PLUi intercommunal à zone U unique : les règles chiffrées (recul voie, limites séparatives, hauteur, emprise au sol, mixité) sont portées par les documents graphiques thématiques 3.2.2 à 3.2.11, non lus ici. Seules les règles écrites applicables à Capbreton sont retenues, les règles propres aux autres communes sont écartées. Lu : sommaire (p.1-8), lexique (p.9-23), dispositions générales (p.24-45), zone U (p.46-155). Non lus : pages image p.12-13 (tableau des destinations) et p.23 (carte du classement des routes) ; annexes du règlement écrit (fiches des villas remarquables de Capbreton, essences locales) ; plans 3.2.x ; OAP ; PPRL Bourret Boudigau. Tableaux à cases cochées (p.75, 76, 131 à 133, 144, 145, 153) relevés sur les images des pages (09/12/2026).",
   "document": {
     "nom": "PLUi Maremne Adour Côte-Sud (MACS), règlement écrit",
     "partition": "DU_244000865",
@@ -144,7 +144,7 @@
   },
   "acces": {
     "regle": "Accès à une voie publique ou privée, directement ou par passage aménagé sur fonds voisin. Terrain enclavé inconstructible sans servitude suffisante",
-    "largeur": "3,50 m minimum pour un logement ; 5 m pour une voie desservant plus d'un logement (règle générale). Un tableau prévoit des options par commune (6 m avec chaussée de 3,5 m selon le nombre de logements) : l'option retenue pour Capbreton n'est pas lisible dans le texte extrait",
+    "largeur": "Règle générale : 3,50 m minimum pour un accès desservant un logement ; 5 m pour une voie desservant plus d'un logement, chaussée permettant le croisement. À Capbreton : option 2 (p.153) : 3,50 m pour 1 logement ; 5 m de 2 à 5 logements ; 6 m avec chaussée de 3,5 m au-delà de 5. En mixité renforcée, 3,50 m quel que soit le nombre de logements",
     "acces_jumeles": "3 au maximum ; au-delà, voie de desserte de 5 m minimum",
     "carrefours": "accès éloignés des carrefours de 5 à 10 m",
     "permission_voirie": "obligatoire pour toute création ou modification d'accès",
@@ -211,9 +211,9 @@
     "calcul": "au nu du mur, hors avant-toit de 1,50 m maximum ; hauteur prise en tout point du bâtiment",
     "annexes": "les annexes peuvent s'implanter sur les limites latérales ou de fond de parcelle",
     "extension_existant": "extension dans le prolongement d'un bâtiment qui déroge déjà, sans dépasser sa hauteur ni réduire le retrait",
-    "volumetrie_sur_limite": "longueur maximale X, hauteur maximale Y à l'égout sur limite et Z dans une bande de 3 m et H/2 : valeurs par commune dans un tableau à cases dont la ligne Capbreton n'est pas lisible (p.75). Dépassement possible en adossement à un bâtiment voisin existant",
+    "volumetrie_sur_limite": "Tableau p.75 pour Capbreton : longueur maximale sur limite (X) non réglementée ; hauteur maximale à l'égout sur limite (Y) 3,5 m ; hauteur maximale dans une bande de 3 m et H/2 (Z) non réglementée. Longueurs cumulées sur une même limite ; dépassement possible en adossement à un bâtiment voisin existant, sans dépasser sa hauteur ; en secteur d'activités, hauteur sur limite fixée par le plan 3.2.6.",
     "debord_toit": "aucun débord de toit sur le terrain voisin en cas d'implantation sur limite ; chéneau obligatoire",
-    "piscines": "piscines extérieures non couvertes hors règle générale, à une distance X des limites (pas de dérogation, 2,5 m, 1 m ou libre selon la commune) mesurée depuis margelles ou terrasses : valeur pour Capbreton non lisible (p.76)",
+    "piscines": "piscines extérieures non couvertes à 2,5 m minimum des limites séparatives à Capbreton, mesuré depuis margelles ou terrasses (p.76)",
     "exceptions": "Autres dispositions « pourront être exceptionnellement autorisées ou imposées » : équipements collectifs, installations techniques, patrimoine, terrain atypique, arbres protégés (retrait de 5 m au moins au tronc), continuité végétale, isolation extérieure, risque feu de forêt, parcelles en biais",
     "nature_exception": "Faculté laissée au service instructeur, pas un droit",
     "prescription_gpu_exemple": "À l'adresse de la mairie, le Géoportail affiche « implantation sur limite ou retrait égal à H/2 avec minimum de 3 m » : à vérifier au plan 3.2.4 pour chaque parcelle",
@@ -303,7 +303,7 @@
   "piscines": {
     "emprise": "le bassin compte dans l'emprise au sol",
     "recul_voie": "2,5 m minimum de la voie publique à Capbreton (pas d'exemption des règles de recul pour les piscines non couvertes à Capbreton)",
-    "limites_separatives": "distance aux limites fixée par commune dans un tableau non lisible pour Capbreton (p.76)",
+    "limites_separatives": "piscines extérieures non couvertes à 2,5 m minimum des limites séparatives à Capbreton, mesuré depuis margelles ou terrasses (p.76)",
     "pleine_terre": "bassins à fond étanche exclus des espaces de pleine terre",
     "secteur_0pct": "interdites dans les secteurs d'emprise au sol de 0 %",
     "risques": "en zone inondable de l'étang de Soustons, admises enterrées avec balisage (non concerné a priori à Capbreton) ; feu de forêt : recul de 12 m réductible à 6 m pour les piscines",
@@ -319,11 +319,11 @@
   },
   "clotures": {
     "generalites": "Non obligatoires. Clôtures sur rue coordonnées avec la construction principale. Portails et portillons pas plus hauts que la clôture. Interdits : toiles d'occultation, canisses ou brandes sur grillage, imitations décoratives de piliers. Déclaration préalable (R.421-12)",
-    "categorie": "Capbreton semble classée en catégorie 1 (règles particulières citées dans la liste des types de la catégorie 1) : plaques pleines (PVC, composite, béton, bois) et occultations pleines interdites hors murs pleins, sauf règles particulières. Classement à confirmer, tableau illisible",
+    "categorie": "catégorie 1 (p.131) : plaques pleines (PVC, composite, béton, bois) et occultations pleines interdites sur voie et en limite, hors murs pleins et sauf règles particulières ; en limite, types admis : grillage, mur bahut de 0,60 m maximum surmonté d'une claire-voie, haie d'essences locales, lisses bois ou ganivelles, mur plein enduit",
     "limites_separatives": "grillage ; mur bahut de 0,60 m maximum surmonté d'un dispositif à claire-voie (espacement réduit à 2 cm à Capbreton) ; haie d'essences locales doublée ou non d'un grillage vert ou gris ; lisses bois ou ganivelles ; mur plein enduit. À Capbreton : planches ou clins non ajourés en bois d'aspect naturel et grillages rigides gris ou verts avec lames occultantes en bois autorisés",
     "sur_voie": "mur bahut de 0,60 m maximum surmonté d'un dispositif à claire-voie (espacement réduit à 2 ou 3 cm à Capbreton) ; haie d'essences locales ; lisses bois ou ganivelles ; mur plein sur 5 m au plus de longueur, enduit comme l'habitation ou blanc à sable",
     "hauteur_max_m": null,
-    "hauteur": "hauteurs maximales (1,5 m, 1,8 m ou 2 m sur limite ; 1,5 m ou 1,8 m sur voie) attribuées par commune dans des tableaux non lisibles pour Capbreton (p.132, 133)",
+    "hauteur": "secteurs de degré 3 et 4 du plan patrimoine, Capbreton : hauteur maximale en limite séparative 1,80 m (p.132) ; sur voies et emprises publiques 1,80 m (p.133). Sur voie : mur bahut de 0,60 m maximum surmonté d'une claire-voie, haie, lisses bois ou ganivelles, ou mur plein sur 5 m de long au plus.",
     "risques_tvb": "perméables à la petite faune dans les secteurs de trame verte (sauf piscines) ; transparence hydraulique en zone inondable ; recul de 6 m du massif en zone de risque incendie",
     "secteurs_activite": "grillage gris ou vert, fossés plantés ou haies ; partie opaque de 4 m au plus en façade sur voie",
     "pages": [
@@ -342,7 +342,7 @@
     "capbreton": "calcul sur l'assiette totale du projet : emprise de 30 % : 50 % de pleine terre ; emprise de 40 % : 40 % ; emprise de 60 % : 20 % ; autres emprises : règle générale. Recommandation : pleine terre d'un seul tenant et en majorité en fond de parcelle",
     "definition": "sol non artificialisé sur 80 cm minimum, pouvant recevoir des plantations. Exclus : terrasses, voiries, stationnements, toitures végétalisées, graviers et gazon synthétique, piscines, fosses d'assainissement",
     "couvert_boise_capbreton": "terrains en élément de paysage couvert boisé ou surface naturelle (plan 3.2.7) : 60 % de pleine terre à Capbreton au lieu de 70 % ; dérogation possible pour les assiettes de 500 m² au plus qui ne peuvent plus s'adapter",
-    "plantations": "plantations existantes maintenues ou remplacées, essences locales, sujets de 1,20 m minimum. Ratio d'arbres de haute tige par surface libre et par place de stationnement fixé par commune dans des tableaux non lisibles pour Capbreton (p.144, 145)",
+    "plantations": "plantations existantes maintenues ou remplacées, essences locales (annexe), sujets de 1,20 m minimum. Secteurs résidentiels ou mixtes (plan 3.2.2) à Capbreton : espaces libres 2 arbres de haute tige par tranche de 100 m² de surface libre (p.144) ; stationnement 1 arbre de haute tige par tranche complète de 2 places de stationnement (p.145), en plus des arbres des espaces libres ; arbres existants maintenus comptés",
     "stationnement_capbreton": "parcs et aires de stationnement nouveaux ou modifiés en revêtement perméable et infiltrant ou végétalisés",
     "secteurs_activite": "15 % de pleine terre minimum ; 1 arbre pour 4 places",
     "pages": [
@@ -398,7 +398,6 @@
     "Érosion du trait de côte et submersion marine : secteurs au plan 3.2.9 ; PPRL Bourret Boudigau valant servitude (p.40)",
     "Abords de monuments historiques (Maison du Rey, église Saint-Nicolas) et site inscrit des étangs landais sud relevés à l'adresse de la mairie : avis ABF et permis de démolir (p.25-26)",
     "Villas remarquables de Capbreton (patrimoine L.151-19) : démolition même partielle interdite sauf étude technique ou argumentaire avec avis favorable de l'ABF ; fiches en annexe du règlement non lues (p.31)",
-    "Tableaux à cases illisibles dans le texte extrait pour Capbreton : volumétrie sur limite (p.75), distance des piscines aux limites (p.76), catégorie et hauteur des clôtures (p.131-133), arbres à planter (p.144-145), largeur des accès (p.153). À lire sur le PDF original",
     "Degré 3 ou 4 du plan patrimoine : la règle de toiture terrasse propre à Capbreton n'est écrite que pour le degré 3 ; vérifier le degré de la parcelle",
     "Règle « après division ou lotissement » sur l'emprise au sol à Capbreton (p.81) : renvoi au plan 3.2.5 sans formule écrite",
     "Secteur d'emprise 0 % : règles rédigées sur la ligne Angresse du tableau p.81, application aux autres communes ambiguë",
@@ -421,10 +420,10 @@
     "limites": "fixé par le plan 3.2.4 (souvent en limite ou R=H/2 avec minimum de 3 m ou 5 m) ; annexes possibles sur limites latérales ou de fond",
     "entre_constructions_min_m": 4,
     "pleine_terre_min_pct": null,
-    "cloture_voie_max_m": null,
-    "cloture_limite_max_m": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
     "mur_plein_max_m": null,
-    "piscine_limite_min_m": null,
+    "piscine_limite_min_m": 2.5,
     "toit_plat": "conditions",
     "pente_toit": "35 % à 45 %, tuiles terre cuite, deux eaux minimum (degrés 3 et 4) ; à Capbreton, toiture terrasse interdite en degré 3 pour le neuf sauf annexes et extensions",
     "stationnement_logement": "1 place par 60 m² de surface de plancher, 2 places minimum par logement ; à Capbreton 1 place visiteur par tranche de 3 logements",
@@ -440,8 +439,42 @@
     "pages": {
       "entre_constructions_min_m": [
         77
+      ],
+      "piscine_limite_min_m": [
+        76
+      ],
+      "cloture_voie_max_m": [
+        133
+      ],
+      "cloture_limite_max_m": [
+        132
+      ],
+      "precisions.volumetrie_limite": [
+        75
+      ],
+      "precisions.piscines": [
+        76
+      ],
+      "precisions.clotures": [
+        131,
+        132,
+        133
+      ],
+      "precisions.arbres": [
+        144,
+        145
+      ],
+      "precisions.acces_largeur": [
+        153
       ]
     },
-    "secteurs": {}
+    "secteurs": {},
+    "precisions": {
+      "volumetrie_limite": "Tableau p.75 pour Capbreton : longueur maximale sur limite (X) non réglementée ; hauteur maximale à l'égout sur limite (Y) 3,5 m ; hauteur maximale dans une bande de 3 m et H/2 (Z) non réglementée. Longueurs cumulées sur une même limite ; dépassement possible en adossement à un bâtiment voisin existant, sans dépasser sa hauteur ; en secteur d'activités, hauteur sur limite fixée par le plan 3.2.6.",
+      "piscines": "piscines extérieures non couvertes à 2,5 m minimum des limites séparatives à Capbreton, mesuré depuis margelles ou terrasses (p.76)",
+      "clotures": "catégorie 1 (p.131) : plaques pleines (PVC, composite, béton, bois) et occultations pleines interdites sur voie et en limite, hors murs pleins et sauf règles particulières ; en limite, types admis : grillage, mur bahut de 0,60 m maximum surmonté d'une claire-voie, haie d'essences locales, lisses bois ou ganivelles, mur plein enduit. Hauteurs : secteurs de degré 3 et 4 du plan patrimoine, Capbreton : hauteur maximale en limite séparative 1,80 m (p.132) ; sur voies et emprises publiques 1,80 m (p.133). Sur voie : mur bahut de 0,60 m maximum surmonté d'une claire-voie, haie, lisses bois ou ganivelles, ou mur plein sur 5 m de long au plus.",
+      "arbres": "espaces libres : 2 arbres de haute tige par tranche de 100 m² de surface libre (p.144) ; stationnement : 1 arbre de haute tige par tranche complète de 2 places de stationnement (p.145)",
+      "acces_largeur": "option 2 (p.153) : 3,50 m pour 1 logement ; 5 m de 2 à 5 logements ; 6 m avec chaussée de 3,5 m au-delà de 5"
+    }
   }
 }
