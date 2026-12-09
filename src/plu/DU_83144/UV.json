@@ -1,0 +1,147 @@
+{
+  "_doc": "Pages = pages du PDF du règlement (texte extrait, pas d'OCR ; numéro imprimé identique). Les zones IUA et IIUA du règlement correspondent aux libellés 1UA et 2UA du Géoportail. Lu : zone UV p.65 à 70.",
+  "document": {
+    "nom": "PLU de La Valette-du-Var, règlement (modification simplifiée n°6)",
+    "partition": "DU_83144",
+    "gpu_doc_id": "9d4daed5649c358cf4d5436ec11ea386",
+    "idurba": "83144_PLU_20260917",
+    "fichier": "83144_reglement_20260917.pdf",
+    "approbation": "2026-09-17",
+    "communes": [
+      "La Valette-du-Var"
+    ]
+  },
+  "zone": "UV",
+  "commune": "La Valette-du-Var",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Ancienne ZAC Valgora à vocation d'activités : UVb bureaux, UVc commerces, UVm mixte",
+    "page": 65
+  },
+  "interdits": {
+    "texte": "Habitation sauf article 2 ; commerces en UVb sauf article 2 ; industrie ; agricole ; dépôts ; carrières ; HLL, caravanes, camping.",
+    "page": 65
+  },
+  "conditions": {
+    "texte": "Logement de direction, surveillance ou gardiennage de 70 m² de surface de plancher au plus et inférieur au quart des bâtiments ; extension des habitations existantes de 20 % dans la limite de 200 m² au total ; commerces de moins de 100 m² en UVb.",
+    "page": 65
+  },
+  "recul_voie": {
+    "regle": "40 m de l'axe de l'autoroute, 35 m de la RD 98, 15 m de la RD 86, 2 m des autres voies",
+    "min_m": 2,
+    "page": 67
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum et au moins la hauteur de façade moins 5 m ; en limite pour bâtiments jointifs ou 3,50 m à l'égout sur la moitié de la limite",
+    "min_m": 5,
+    "page": 67
+  },
+  "emprise": {
+    "regle": "UVb 40 %, UVc 30 %, UVm 35 %",
+    "page": 68
+  },
+  "hauteur": {
+    "regle": "à l'égout : UVb 9 m ; UVc et UVm 13 m ; hôtels 15 m",
+    "page": 68
+  },
+  "stationnement": {
+    "texte": "Logement de fonction : 2 places.",
+    "page": 69
+  },
+  "espaces_libres": {
+    "texte": "30 % d'espaces libres dont 20 % de pleine terre (UVb, UVm), 25 % (UVc).",
+    "page": 70
+  },
+  "vigilance": [
+    "PPR mouvements de terrain (1989) : report indicatif au zonage, zone rouge inconstructible, zone bleue avec prescriptions (p.6).",
+    "PPRT du site militaire de Tourris, zones de bruit, sismicité 2 (p.6, 7).",
+    "Hauteurs mesurées à l'égout des toitures, depuis le terrain existant ; relevé altimétrique obligatoire.",
+    "Maison neuve non admise (logement de fonction seulement) ; extension des maisons existantes limitée (20 %, 200 m² au total)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 2,
+    "recul_voie": "2 m ; 15 à 40 m de l'axe des RD et de l'autoroute",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m min et H-5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement de fonction",
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        67
+      ],
+      "limites_retrait_min_m": [
+        67
+      ]
+    },
+    "secteurs": {
+      "UVb": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ],
+          "pleine_terre_min_pct": [
+            70
+          ]
+        }
+      },
+      "UVc": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 13,
+        "pleine_terre_min_pct": 25,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ],
+          "pleine_terre_min_pct": [
+            70
+          ]
+        }
+      },
+      "UVm": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 13,
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ],
+          "pleine_terre_min_pct": [
+            70
+          ]
+        }
+      }
+    }
+  }
+}

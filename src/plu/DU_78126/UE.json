@@ -1,0 +1,268 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (texte natif, aucune page OCR). Pages = pages du PDF du règlement. Chapitre de la zone lu (sections I et II en entier, section III survolée), titre IV chapitre 6 (stationnement) lu. Les tableaux de destinations sont en couleurs dans le PDF : les cases autorisé/interdit ne sont pas lisibles dans le texte, seules les conditions écrites le sont.",
+  "document": {
+    "nom": "PLU de La Celle-Saint-Cloud, règlement écrit (modification n°1 du 08/10/2024)",
+    "partition": "DU_78126",
+    "gpu_doc_id": "473708c738fd25b4e5d7842cccd1427d",
+    "idurba": "78126_PLU_20241008",
+    "fichier": "78126_reglement_20241008.pdf",
+    "approbation": "2024-10-08",
+    "communes": [
+      "La Celle-Saint-Cloud"
+    ]
+  },
+  "zone": "UE",
+  "commune": "La Celle-Saint-Cloud",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat en grands ensembles et résidences, avec équipements, commerces et activités ; secteurs UE, UEa (RD 173 / av. du capitaine Siry), UEb (av. des Etangs), UEc (gare de Bougival), UEd (pavillons du domaine de Beauregard), UEe et UEf (av. Maurice de Hirsch), UEg (collège Louis Pasteur), UEh (av. Corneille)",
+    "page": 32
+  },
+  "secteurs": {
+    "UEa": "règles de UE",
+    "UEb": "hauteur 15 m à l'égout ou acrotère (12 m si en limite), limites : en limite ou 5 m dans une bande de 10 m le long de l'avenue des Etangs, 5 m au-delà",
+    "UEc": "règles de UE",
+    "UEd": "hauteur 9 m au faîtage ou acrotère et 6 m à l'égout",
+    "UEe": "emprise 60 %, hauteur 15 m, pleine terre 15 %",
+    "UEf": "reculs de 3 m, emprise 70 %, R+3+attique, pleine terre non réglementée",
+    "UEg": "reculs non réglementés, emprise libre pour les équipements, hauteur 15 m",
+    "UEh": "reculs non réglementés, emprise 80 %, 12 m au faîtage et R+2"
+  },
+  "destinations": {
+    "texte": "Habitation autorisée ; équipements, commerces, services sous conditions selon le tableau (cases en couleur non lisibles dans le texte).",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "recul_voie": {
+    "regle": "UE, UEa, UEc, UEd, UEe : 5 m minimum ; UEf : 3 m ; UEg, UEh : non réglementé ; UEb : pas de règle de recul sur voie dans le texte",
+    "min_m": 5,
+    "pages": [
+      36
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UE, UEa, UEc, UEd, UEe : L = H/2 à l'égout ou acrotère, 2,50 m minimum, 5,50 m minimum face à des baies ; accolement possible ; UEb : en limite ou 5 m dans la bande de 10 m, 5 m au-delà ; UEf : 3 m ; UEg, UEh : non réglementé",
+    "min_m": 2.5,
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "entre_constructions": {
+    "regle": "moitié de la somme des hauteurs, 5 m minimum sans baies ; 11 m si baies des deux côtés ; 8 m si un seul ; 3 m avec une annexe ; UEf 3 m",
+    "pages": [
+      37
+    ]
+  },
+  "emprise": {
+    "regle": "30 % (UE, UEa, UEb, UEc, UEd) ; UEe 60 % ; UEf 70 % ; UEh 80 % ; UEg non réglementée pour les équipements",
+    "pages": [
+      38
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "UE, UEa, UEc : 12 m au faîtage ou à l'acrotère ; UEb 15 m à l'égout ou acrotère (12 m si en limite) ; UEd 9 m faîtage, 6 m égout ; UEe 15 m ; UEg 15 m ; UEf R+3+attique ; UEh 12 m au faîtage et R+2",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m maximum sur rue (depuis le trottoir) et en limite (depuis le terrain naturel) ; grille, grillage ou claire-voie sur mur bahut de 0,90 m maximum ; murs pleins (2 m, 20 cm d'épaisseur, crépi clair ou pierre, chaperon tuiles) seulement le long des routes départementales ; haie possible ; murs pleins aussi le long de la voie ferrée",
+    "pages": [
+      40
+    ]
+  },
+  "toiture": {
+    "texte": "Pas de règle de forme ou de pente de toit dans le chapitre ; capteurs solaires encastrés ou en saillie de 15 cm maximum",
+    "pages": [
+      40
+    ]
+  },
+  "pleine_terre": {
+    "texte": "60 % du terrain perméable dont 45 % de pleine terre ; UEe : 30 % dont 15 % ; UEf, UEg, UEh non réglementé ; 1 arbre par 150 m² de terrain",
+    "pages": [
+      41
+    ]
+  },
+  "stationnement": {
+    "texte": "habitation : 1 place de 50 à 70 m² de surface de plancher, 2 places de 70 à 199 m², au-delà de 200 m² 2 places + 1 par tranche de 50 m² (titre IV chapitre 6, p.120)",
+    "pages": [
+      42,
+      120
+    ]
+  },
+  "vigilance": [
+    "Maison neuve possible (zone d'habitat collectif surtout).",
+    "UEb : aucune règle de recul sur voie dans le texte (seulement pour UE, UEa, UEc, UEd, UEe).",
+    "Titre de l'article 2.2 écrit « UA 2.2 » par erreur dans le chapitre UE (p.39).",
+    "Stationnement (titre IV, chapitre 6, p.119-120) : 1 place pour un logement de 50 à 70 m², 2 places de 70 à 199 m², puis 1 de plus par tranche achevée de 50 m² ; extensions et changements de destination comptés comme constructions neuves.",
+    "Piscines (margelles comprises) et leurs locaux techniques à 4 m au moins des limites séparatives ; climatiseurs et PAC à 4 m des limites, et sous coffrage insonorisant à moins de 12 m.",
+    "Arbres de haute tige à conserver : aucune construction dans un rayon de 3 m autour du pied ; abattage seulement sur justification et avec remplacement.",
+    "Clôtures ajourées à 20 % minimum (portails 10 %), passages petite faune de 10 x 10 cm en pied ; un seul portail par unité foncière en UA.",
+    "Éléments du paysage repérés au plan (L.151-23) : seulement abris de jardin de moins de 8 m² et 2,50 m au faîtage, toit plat interdit.",
+    "Pour tout programme de plus de 3 200 m² de surface de plancher de logements : 30 % de logements sociaux ou intermédiaires.",
+    "Lisière des massifs boisés de plus de 100 ha (SDRIF) : bande de 50 m inconstructible hors sites urbains constitués ; vérifier le plan."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 2.5,
+    "limites": "L=H/2 à l'égout ou acrotère, min 2,50 m ; 5,50 m face à des baies",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 45,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "habitation : 1 place de 50 à 70 m² de surface de plancher, 2 places de 70 à 199 m², au-delà de 200 m² 2 places + 1 par tranche de 50 m² (titre IV chapitre 6, p.120)",
+    "pages": {
+      "emprise_max_pct": [
+        38
+      ],
+      "hauteur_max_m": [
+        38
+      ],
+      "recul_voie_min_m": [
+        36
+      ],
+      "limites_retrait_min_m": [
+        36
+      ],
+      "pleine_terre_min_pct": [
+        41
+      ],
+      "cloture_voie_max_m": [
+        40
+      ],
+      "cloture_limite_max_m": [
+        40
+      ],
+      "piscine_limite_min_m": [
+        37
+      ]
+    },
+    "secteurs": {
+      "UEa": {},
+      "UEc": {},
+      "UEb": {
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": 15,
+        "recul_voie_min_m": null,
+        "recul_voie": "pas de règle de recul sur voie dans le texte",
+        "limites_retrait_min_m": 5,
+        "limites": "bande de 10 m le long de l'avenue des Etangs : en limite ou 5 m ; au-delà 5 m",
+        "pages": {
+          "hauteur_egout_max_m": [
+            38
+          ],
+          "limites_retrait_min_m": [
+            37
+          ]
+        }
+      },
+      "UEd": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "pages": {
+          "hauteur_max_m": [
+            38
+          ],
+          "hauteur_egout_max_m": [
+            38
+          ]
+        }
+      },
+      "UEe": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "pleine_terre_min_pct": 15,
+        "pages": {
+          "emprise_max_pct": [
+            38
+          ],
+          "hauteur_max_m": [
+            38
+          ],
+          "pleine_terre_min_pct": [
+            41
+          ]
+        }
+      },
+      "UEf": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": null,
+        "hauteur_niveaux": "R+3+attique",
+        "recul_voie_min_m": 3,
+        "recul_voie": "3 m minimum",
+        "limites_retrait_min_m": 3,
+        "limites": "3 m minimum",
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            38
+          ],
+          "recul_voie_min_m": [
+            36
+          ],
+          "limites_retrait_min_m": [
+            37
+          ]
+        }
+      },
+      "UEg": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 15,
+        "recul_voie_min_m": null,
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "hauteur_max_m": [
+            39
+          ]
+        }
+      },
+      "UEh": {
+        "emprise_max_pct": 80,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_niveaux": "R+2",
+        "recul_voie_min_m": null,
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            38
+          ],
+          "hauteur_max_m": [
+            38
+          ]
+        }
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

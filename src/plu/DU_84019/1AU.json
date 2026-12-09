@@ -1,0 +1,161 @@
+{
+  "_doc": "Fiche générée par Claude (agent) depuis le texte OCR du règlement (78 pages, TOUTES en OCR). Pages = pages du PDF (= numéro imprimé « n/77 »). Les articles des zones UA, UB, UC et UD sont présentés en tableaux à colonnes UA | UB | UC | UD : l'OCR a conservé les croix mais pas leur colonne, l'attribution d'une règle à une zone est donc déduite (ordre des croix, logique de densité) et doit être vérifiée sur le PDF. Chiffres lus en OCR.",
+  "document": {
+    "nom": "PLU de Bollène, règlement (modification simplifiée n°1)",
+    "partition": "DU_84019",
+    "gpu_doc_id": "e0d283825044bd899437ea1a74691d56",
+    "idurba": "84019_PLU_20251027",
+    "fichier": "84019_reglement_20251027.pdf",
+    "approbation": "2025-10-27",
+    "communes": [
+      "Bollène"
+    ]
+  },
+  "zone": "1AU",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser insuffisamment équipées ; la lettre renvoie à la zone U de référence (1AUb = UB, 1AUd = UD, 1AUe = UE, 1AUy = UY, 1AUya = UYa) dont le règlement s'applique.",
+    "page": 36
+  },
+  "interdits": {
+    "texte": "Constructions admises seulement si voies, réseaux et défense incendie sont réalisés sans compromettre le reste de la zone et si le projet respecte les OAP ; à défaut, seulement équipements publics et extension de l'existant (200 m² de surface de plancher pour l'habitation, +25 % pour le reste).",
+    "page": 36
+  },
+  "recul_voie": {
+    "texte": "En agglomération : zone U de référence. Hors agglomération : 100 m de l'axe de l'autoroute, 75 m de la RN7 et des RD994, RD8, RD243, RD204, 25 m des RD26 (sud), RD12, RD160, 6 m des berges.",
+    "page": 37
+  },
+  "espaces_libres": {
+    "texte": "Règles de la zone U de référence ; haie tampon persistante de 2 m de large et de haut en limite d'une zone cultivée.",
+    "page": 38
+  },
+  "vigilance": [
+    "Maison seulement en 1AUb et 1AUd, une fois les équipements réalisés et en respectant les OAP (p.36) ; 1AUe, 1AUy, 1AUya, 1AUY : activités.",
+    "Le libellé « 1AUY » (type U au Géoportail) est traité comme 1AUy.",
+    "Toutes les pages sont des pages OCR : chiffres à confirmer sur le PDF avant dépôt.",
+    "PPRi du Rhône (2000) et du Lez (2006), zone inondable du Lauzon (plancher à +0,20 m de la cote de référence, ou +0,50 m du terrain naturel si inconnue), PPRIF du massif d'Uchaux, risques technologiques (Tricastin), argiles, sismicité, ruissellement : chapitre 5, dispositions les plus restrictives (p.54 et suivantes).",
+    "Éléments bâtis et paysagers protégés (L.151-19, L.151-23) au plan : chapitre 6.",
+    "Le règlement suit le code de l'urbanisme antérieur au 1er janvier 2016 (articles 1 à 16) (p.3)."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "zone U de référence ; reculs à l'axe hors agglomération",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUb": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 10,
+        "recul_voie": "alignement si matérialisé par les voisins, sinon 3 m (colonne OCR incertaine)",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite sur 15 m (9 m au faîtage), au-delà 3,50 m ; sinon retrait min 3 m (colonne OCR incertaine)",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 2,
+        "pages": {
+          "hauteur_max_m": [
+            10
+          ],
+          "hauteur_egout_max_m": [
+            10
+          ],
+          "limites_retrait_min_m": [
+            9
+          ],
+          "cloture_voie_max_m": [
+            12
+          ],
+          "cloture_limite_max_m": [
+            12
+          ],
+          "mur_plein_max_m": [
+            12
+          ]
+        },
+        "precisions": "règles de la zone UB"
+      },
+      "1AUd": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "recul_voie_min_m": 3,
+        "recul_voie": "3 m minimum ; piscines 2 m",
+        "limites_retrait_min_m": 3,
+        "limites": "L=H/2 min 3 m ; en limite si 3,50 m au faîtage (12 m de long) ou jumelées",
+        "entre_constructions_min_m": 3,
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 2,
+        "pages": {
+          "hauteur_max_m": [
+            10
+          ],
+          "hauteur_egout_max_m": [
+            10
+          ],
+          "recul_voie_min_m": [
+            8
+          ],
+          "limites_retrait_min_m": [
+            9
+          ],
+          "entre_constructions_min_m": [
+            10
+          ],
+          "pleine_terre_min_pct": [
+            14
+          ],
+          "cloture_voie_max_m": [
+            12
+          ],
+          "cloture_limite_max_m": [
+            12
+          ],
+          "mur_plein_max_m": [
+            12
+          ]
+        },
+        "precisions": "règles de la zone UD"
+      },
+      "1AUe": {
+        "habitation_neuve": "non",
+        "precisions": "règles de UE"
+      },
+      "1AUy": {
+        "habitation_neuve": "non",
+        "precisions": "règles de UY"
+      },
+      "1AUya": {
+        "habitation_neuve": "non",
+        "precisions": "règles de UYa"
+      }
+    }
+  }
+}

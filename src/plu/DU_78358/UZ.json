@@ -1,0 +1,122 @@
+{
+  "_doc": "Fiche zone UZ établie par Claude (agent) à partir du texte extrait du règlement écrit (185 pages, texte natif). Lu : dispositions communes (p.3 à 17, lexique survolé) et chapitre UZ (p.150 à 161), articles 1 à 6 ; articles 7 et 8 (voirie, réseaux) survolés. Schémas de gabarit non vus.",
+  "document": {
+    "nom": "PLU de Maisons-Laffitte, règlement écrit (modification simplifiée n°2 du 7 juin 2021)",
+    "partition": "DU_78358",
+    "gpu_doc_id": "123a118f9c6f3ee8d51b47f1a766524d",
+    "idurba": "78358_PLU_20230313",
+    "fichier": "78358_reglement_20210607.pdf",
+    "approbation": "2023-03-13",
+    "communes": [
+      "Maisons-Laffitte"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Maisons-Laffitte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC de « l'entrée de Maisons » : logements, activités, commerces, hôtels, équipements ; secteur UZa pour équipements touristiques",
+    "page": 150
+  },
+  "interdits": {
+    "texte": "Carrières, camping ; en UZa tout sauf hôtels, résidences de tourisme et para-hôtellerie",
+    "pages": [
+      150,
+      151
+    ]
+  },
+  "emprise": {
+    "regle": "75 %",
+    "page": 152
+  },
+  "hauteur": {
+    "regle": "gabarit 18 m, façade 15 m",
+    "page": 152
+  },
+  "recul_voie": {
+    "regle": "alignement ou retrait",
+    "page": 153
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait H/2 « sans être inférieure à 3 m (L = H/2 mini 4 m) », 8 m avec baie",
+    "page": 153
+  },
+  "entre_constructions": {
+    "regle": "H/2 min 4 m, 8 m avec baies",
+    "page": 154
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts 15 %",
+    "page": 156
+  },
+  "stationnement": {
+    "texte": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 1,2 (40 à 60 m²), 1,5 (60 à 100 m²), 2 (100 à 200 m²), 1 par 100 m² au-delà de 200 m²",
+    "pages": [
+      157,
+      158
+    ]
+  },
+  "vigilance": [
+    "Minimum de retrait contradictoire (3 m dans la phrase, 4 m dans la formule) : retenir 4 m par prudence.",
+    "Pas de règle de clôture dans la zone.",
+    "ZAC : cahier des charges de cession possible.",
+    "Habitat admis en UZ, interdit en UZa (hôtellerie seulement).",
+    "Éléments de patrimoine bâti de rang 1 (démolition interdite) et de rang 2, linéaires végétalisés, EBC et espaces boisés du Parc repérés au plan de zonage (dispositions communes, p.15 à 17).",
+    "« Espaces verts » au sens du PLU : terrains sur terre végétale ou substrat (lexique p.8) ; ce n'est pas de la pleine terre, d'où pleine_terre_min_pct laissé vide et le pourcentage donné en texte.",
+    "Opération de plus de 12 logements ou 800 m² de surface de plancher : logements sociaux exigés (dispositions communes p.15).",
+    "Secteurs affectés par le bruit des infrastructures (annexe 6.e du dossier) ; plan de prévention du risque inondation (annexe 6.g) dans certaines zones.",
+    "Le texte extrait présente des « à » à la place de « a » (police du PDF) ; les chiffres ont été relus. Pages = pages du PDF. Aucune page OCR dans le règlement."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 75,
+    "hauteur_max_m": 18,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 15,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait libre",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou H/2 min 3 ou 4 m (texte contradictoire), 8 m avec baie",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "espaces verts 15 %",
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 1,2 (40 à 60 m²), 1,5 (60 à 100 m²), 2 (100 à 200 m²), 1 par 100 m² au-delà de 200 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        152
+      ],
+      "hauteur_max_m": [
+        152
+      ],
+      "hauteur_egout_max_m": [
+        152
+      ],
+      "limites_retrait_min_m": [
+        153
+      ],
+      "entre_constructions_min_m": [
+        154
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

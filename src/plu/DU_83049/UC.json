@@ -1,0 +1,145 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (130 pages, sans OCR). Pages = pages du PDF. Lus : titre I chapitre 2 (modalités communes, p13 à 26) et les articles 1 à 7 du chapitre de la zone ; articles 8 et 9 (desserte, réseaux) survolés. OAP et plans non lus. Chapitre UC, pages 46 à 54.",
+  "document": {
+    "nom": "PLU de Cuers, règlement écrit (modification n°3)",
+    "partition": "DU_83049",
+    "gpu_doc_id": "34b400e7949406baf0ee07dcf6b16355",
+    "idurba": "83049_PLU_20251211",
+    "fichier": "83049_reglement_20251211.pdf",
+    "communes": [
+      "Cuers"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Cuers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone résidentielle discontinue ; secteurs UCa (dernière couronne, Haut Plan de Loube), UCb (la Pouverine), UCh (mixité sociale à la Clauvade), UCls (périmètre de mixité sociale)",
+    "page": 46
+  },
+  "interdits": {
+    "texte": "Commerce de gros, industrie, entrepôts, HLL, camping, dépôts de véhicules, carrières ; zone inondable : constructions nouvelles (aléa faible à modéré), habitations et ERP (aléa résiduel)",
+    "pages": [
+      47
+    ]
+  },
+  "vigilance": [
+    "UCb : emprise 7 % et pleine terre 80 % (p48, 53).",
+    "Clôtures 2 m ; mur plein seulement sur limites séparatives et aux entrées (p52).",
+    "Maison neuve possible (hors zone inondable).",
+    "Hauteur mesurée à l'égout pour un toit en pente, à l'acrotère pour un toit terrasse ; excavations limitées à 2 m (p16, 17).",
+    "Piscines à 2 m minimum des voies, emprises publiques et limites séparatives, sans exception (p18). Portails en retrait de 5 m du bord de chaussée, sauf portail automatisé (p18).",
+    "Clôtures perméables à la petite faune : passages de 10 x 10 cm au moins tous les 10 m (p24). Façades : blanc interdit, tons clairs ocres imposés.",
+    "Mixité sociale : 40 % de logements sociaux pour toute opération en UA et 1AUa, au-delà de 12 logements en UB, UBb, UBls, UC, UCa, UCh, UCls ; 30 % en UBa (p14).",
+    "Secteurs inondables repérés au plan : constructions nouvelles interdites en aléa faible à modéré, extensions limitées à 20 % ; débroussaillement obligatoire à moins de 200 m des espaces boisés (p25).",
+    "Patrimoine bâti et paysager, jardins à préserver repérés au plan (p22 à 24)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m ; 50 m de l'axe de l'A57, 20 m de l'axe de la RD97",
+    "limites_retrait_min_m": 4,
+    "limites": "L=H/2 min 4 m, ou en limite si hauteur 3,50 m au plus, ou jumelé ou en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "1, 2 ou 4 pentes de 25 à 35 %, tuile canal ; toit plat non végétalisé sur 30 % de la toiture au plus",
+    "stationnement_logement": "2 places par logement + 1 place visiteur pour 3 logements",
+    "emprise_texte": "40 % (UCa 20 %, UCb 7 %) + 30 m² pour garages ou abris de 3,50 m au plus",
+    "hauteur_texte": "7 m, 9 m pour les logements collectifs (UC et UCh)",
+    "pages": {
+      "piscine_limite_min_m": [
+        18
+      ],
+      "limites_retrait_min_m": [
+        49
+      ],
+      "emprise_max_pct": [
+        48
+      ],
+      "hauteur_max_m": [
+        48
+      ],
+      "recul_voie_min_m": [
+        49
+      ],
+      "cloture_voie_max_m": [
+        52
+      ],
+      "cloture_limite_max_m": [
+        52
+      ],
+      "pleine_terre_min_pct": [
+        53
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": 20,
+        "pleine_terre_min_pct": 60,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "pages": {
+          "emprise_max_pct": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ],
+          "hauteur_max_m": [
+            49
+          ]
+        }
+      },
+      "UCb": {
+        "emprise_max_pct": 7,
+        "pleine_terre_min_pct": 80,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "pages": {
+          "emprise_max_pct": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ],
+          "hauteur_max_m": [
+            49
+          ]
+        }
+      },
+      "UCh": {
+        "emprise_max_pct": 40,
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      },
+      "UCls": {
+        "precisions": "périmètre de mixité sociale, règles de UC",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement (184 pages, aucune page OCR). Pages = pages du PDF. Lu : titre 1 (pages 5 à 12) et le chapitre du secteur ; lexique (pages 20 à 45) non relu en détail ; schémas de hauteur non vus. Commune nouvelle : Coulonces, Maisoncelles-la-Jourdan, Roullours, Saint-Germain-de-Tallevende-La-Lande-Vaumont, Truttemer-le-Grand, Truttemer-le-Petit, Vaudry et Vire.",
+  "document": {
+    "nom": "PLU de Vire Normandie, règlement écrit, modification n°3 (approuvée le 27 février 2025)",
+    "partition": "DU_14762",
+    "gpu_doc_id": "865d56ae221327b404d1cfd142de6df7",
+    "fichier": "14762_reglement_20250227.pdf",
+    "communes": [
+      "Vire Normandie"
+    ],
+    "idurba": "14762_PLU_20250611"
+  },
+  "zone": "Ux",
+  "commune": "Vire Normandie",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques incompatibles avec l'habitat ; Uxa : acte la présence d'habitat dans les zones de commerces et services ; Uxc : commerces et services ; Uxm (libellé UXm au Géoportail) : entreprises ayant besoin de hauteur",
+    "pages": [
+      8,
+      91
+    ]
+  },
+  "interdits": {
+    "texte": "Habitation et agriculture, y compris extensions et annexes ; caravanes non liées à une activité ; reconstruction après sinistre d'habitations (Uxa : seulement à l'identique) ; risques GRTgaz et Messageries Laitières (pas d'habitation dans la zone des premiers effets létaux).",
+    "pages": [
+      91,
+      92,
+      93,
+      94
+    ]
+  },
+  "conditions": {
+    "texte": "Hôtellerie, bureaux, commerce liés aux activités admises ; logements nécessaires à l'activité intégrés au volume du bâtiment d'activités. Uxc : commerce, bureaux, hôtellerie libres, mais au moins 200 m² de surface de commerce par construction neuve.",
+    "page": 94
+  },
+  "emprise": {
+    "regle": "75 % au plus, dépassable avec toiture végétalisée sur la moitié de l'emprise ; non applicable aux unités foncières de 300 m² et moins",
+    "max_pct": 75,
+    "page": 98
+  },
+  "hauteur": {
+    "regle": "mesurée depuis la voirie de desserte ; 14 m (Uxc 10 m, Uxm 25 m), hors hébergement hôtelier",
+    "max_m": 14,
+    "pages": [
+      98,
+      99,
+      100
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou à 5 m minimum ; marges de recul en pointillés au plan : RD674 12 ou 16 m de l'emprise du projet (étude Loi Barnier), RD577 au nord de la RD674 20 m de l'axe, avenue de Bischwiller 20 m de l'axe ; aucune construction nouvelle dans ces marges",
+    "pages": [
+      97,
+      98
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 5 m minimum ; Uxc : en limite ou à 1 m minimum",
+    "min_m": 5,
+    "page": 98
+  },
+  "clotures": {
+    "types": "style simple, haies d'essences locales doublées éventuellement d'un grillage ; pas de hauteur chiffrée",
+    "page": 101
+  },
+  "vigilance": [
+    "Pas de maison : habitation interdite y compris extensions et annexes ; seul un logement intégré au bâtiment d'activités.",
+    "Uxa : maisons existantes, seule la reconstruction à l'identique après sinistre est admise ; aucune extension.",
+    "Libellé Géoportail UXm = sous-secteur Uxm du règlement (hauteur 25 m, p.100).",
+    "Point de mesure de la hauteur non précisé (depuis la voirie de desserte)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 75,
+    "hauteur_max_m": 14,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou à 5 m minimum ; marges de recul RD674 (12 ou 16 m), RD577 et avenue de Bischwiller (20 m de l'axe) au plan",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou à 5 m minimum (Uxc : 1 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        98
+      ],
+      "hauteur_max_m": [
+        99
+      ],
+      "limites_retrait_min_m": [
+        98
+      ]
+    },
+    "secteurs": {
+      "Uxa": {
+        "pages": {}
+      },
+      "Uxc": {
+        "hauteur_max_m": 10,
+        "limites_retrait_min_m": 1,
+        "limites": "en limite ou à 1 m minimum",
+        "pages": {
+          "hauteur_max_m": [
+            99
+          ],
+          "limites_retrait_min_m": [
+            98
+          ]
+        }
+      },
+      "UXm": {
+        "hauteur_max_m": 25,
+        "pages": {
+          "hauteur_max_m": [
+            100
+          ]
+        }
+      }
+    }
+  }
+}

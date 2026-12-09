@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (texte natif, aucune page OCR). Pages = pages du PDF du règlement. Chapitre de la zone lu (sections I et II en entier, section III survolée), titre IV chapitre 6 (stationnement) lu. Les tableaux de destinations sont en couleurs dans le PDF : les cases autorisé/interdit ne sont pas lisibles dans le texte, seules les conditions écrites le sont.",
+  "document": {
+    "nom": "PLU de La Celle-Saint-Cloud, règlement écrit (modification n°1 du 08/10/2024)",
+    "partition": "DU_78126",
+    "gpu_doc_id": "473708c738fd25b4e5d7842cccd1427d",
+    "idurba": "78126_PLU_20241008",
+    "fichier": "78126_reglement_20241008.pdf",
+    "approbation": "2024-10-08",
+    "communes": [
+      "La Celle-Saint-Cloud"
+    ]
+  },
+  "zone": "UL",
+  "commune": "La Celle-Saint-Cloud",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités tertiaires, de services et d'équipements ; ULa : logements pour personnes âgées, services et équipements ; ULb : changement de destination vers l'habitat autorisé",
+    "page": 63
+  },
+  "secteurs": {
+    "ULa": "habitation seulement pour personnes âgées ou handicapées ; hauteur 16 m",
+    "ULb": "habitation admise sous réserve d'insertion paysagère et urbaine ; recul, limites, emprise non réglementés"
+  },
+  "destinations": {
+    "texte": "UL : logement seulement pour les personnes nécessaires à la direction, la surveillance ou le gardiennage ; ULa : habitation pour personnes âgées ou handicapées ; ULb : habitation sous réserve d'insertion paysagère et urbaine.",
+    "pages": [
+      64
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m (sauf ULb)",
+    "min_m": 5,
+    "pages": [
+      66
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L = H/2 à l'égout, 2,50 m minimum, 5,50 m face à des baies (sauf ULb)",
+    "min_m": 2.5,
+    "pages": [
+      66
+    ]
+  },
+  "emprise": {
+    "regle": "50 % (ULb non réglementée)",
+    "pages": [
+      67
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "hauteur totale 12 m (depuis le trottoir le long de l'avenue Jean Moulin) ; ULa 16 m au point le plus bas du terrain",
+    "pages": [
+      68
+    ]
+  },
+  "vigilance": [
+    "Maison neuve non admise en UL (logement de gardien seulement) ni en ULa (résidence pour personnes âgées) ; en ULb habitation possible sous conditions, surtout par changement de destination.",
+    "Stationnement (titre IV, chapitre 6, p.119-120) : 1 place pour un logement de 50 à 70 m², 2 places de 70 à 199 m², puis 1 de plus par tranche achevée de 50 m² ; extensions et changements de destination comptés comme constructions neuves.",
+    "Piscines (margelles comprises) et leurs locaux techniques à 4 m au moins des limites séparatives ; climatiseurs et PAC à 4 m des limites, et sous coffrage insonorisant à moins de 12 m.",
+    "Arbres de haute tige à conserver : aucune construction dans un rayon de 3 m autour du pied ; abattage seulement sur justification et avec remplacement.",
+    "Clôtures ajourées à 20 % minimum (portails 10 %), passages petite faune de 10 x 10 cm en pied ; un seul portail par unité foncière en UA.",
+    "Éléments du paysage repérés au plan (L.151-23) : seulement abris de jardin de moins de 8 m² et 2,50 m au faîtage, toit plat interdit.",
+    "Pour tout programme de plus de 3 200 m² de surface de plancher de logements : 30 % de logements sociaux ou intermédiaires.",
+    "Lisière des massifs boisés de plus de 100 ha (SDRIF) : bande de 50 m inconstructible hors sites urbains constitués ; vérifier le plan."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m",
+    "limites_retrait_min_m": 2.5,
+    "limites": "L=H/2, min 2,50 m ; 5,50 m face à des baies",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "habitation : 1 place de 50 à 70 m² de surface de plancher, 2 places de 70 à 199 m², au-delà de 200 m² 2 places + 1 par tranche de 50 m² (titre IV chapitre 6, p.120)",
+    "pages": {
+      "emprise_max_pct": [
+        67
+      ],
+      "hauteur_max_m": [
+        68
+      ],
+      "recul_voie_min_m": [
+        66
+      ],
+      "limites_retrait_min_m": [
+        66
+      ],
+      "piscine_limite_min_m": [
+        66
+      ]
+    },
+    "secteurs": {
+      "ULa": {
+        "hauteur_max_m": 16,
+        "pages": {
+          "hauteur_max_m": [
+            68
+          ]
+        }
+      },
+      "ULb": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": null,
+        "recul_voie_min_m": null,
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "stationnement_logement": "non réglementé pour le changement de destination vers l'habitation",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

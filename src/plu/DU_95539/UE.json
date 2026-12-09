@@ -1,0 +1,136 @@
+{
+  "_doc": "Pages = pages du PDF du règlement (texte extrait ; les pages OCR 65, 81, 82 et 91 sont hors zones urbaines et n'ont pas servi). Lu : zone UE p.48 à 53.",
+  "document": {
+    "nom": "PLU de Saint-Brice-sous-Forêt, règlement écrit (mise en compatibilité du 11 décembre 2025)",
+    "partition": "DU_95539",
+    "gpu_doc_id": "807ce23c038b33d714dc538d0975714c",
+    "idurba": "95539_PLU_20251211",
+    "fichier": "95539_reglement_20251211.pdf",
+    "approbation": "2025-12-11",
+    "communes": [
+      "Saint-Brice-sous-Forêt"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Saint-Brice-sous-Forêt",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques avec un secteur UEa",
+    "page": 48
+  },
+  "interdits": {
+    "texte": "Agricole, garages de caravanes, aires d'accueil des gens du voyage.",
+    "page": 48
+  },
+  "conditions": {
+    "texte": "Habitation seulement pour le fonctionnement, la surveillance ou le gardiennage des entreprises ; UEa : extensions des habitations existantes de moins de 20 m² de surface de plancher.",
+    "page": 48
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en retrait d'au moins H/2 avec 10 m minimum ; RD 301 40 m, RD 125 20 m de l'axe",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait H/2 avec 6 m minimum",
+    "min_m": 6,
+    "page": 50
+  },
+  "entre_constructions": {
+    "regle": "8 m si ouverture, 4 m sinon",
+    "min_m": 4,
+    "page": 50
+  },
+  "emprise": {
+    "regle": "60 %",
+    "max_pct": 60,
+    "page": 50
+  },
+  "hauteur": {
+    "regle": "12 m ; UEa 9 m",
+    "mesure": "mesurée du sol naturel au point le plus élevé, ouvrages techniques exclus",
+    "page": 50
+  },
+  "clotures": {
+    "texte": "2 m maximum ; grillage doublé d'une haie ou muret de 1 m surmonté d'un barreaudage ou grillage.",
+    "page": 51
+  },
+  "stationnement": {
+    "texte": "Habitation : 2 places au moins.",
+    "page": 52
+  },
+  "vigilance": [
+    "Bande de 50 m de protection des lisières des massifs boisés de plus de 100 ha : toute construction interdite (p.7), à vérifier au zonage.",
+    "Servitude des canalisations de gaz (ERP et IGH seulement) et secteurs affectés par le bruit des RD 11, 123, 125, 301 et de la voie ferrée (isolement acoustique).",
+    "Retrait-gonflement des argiles : mesures préventives en annexe (p.94).",
+    "Espaces paysagers protégés, arbres remarquables et patrimoine bâti L.123-1-5 7° repérés au zonage.",
+    "Clôtures : pare-vues et brise-vues (canisses, claustras) interdits.",
+    "Maison neuve non admise (logement de gardiennage seulement) ; UEa : extension des maisons existantes limitée à moins de 20 m²."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou H/2 min 10 m",
+    "limites_retrait_min_m": 6,
+    "limites": "en limite ou H/2 min 6 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        50
+      ],
+      "hauteur_max_m": [
+        50
+      ],
+      "limites_retrait_min_m": [
+        50
+      ],
+      "entre_constructions_min_m": [
+        50
+      ],
+      "cloture_voie_max_m": [
+        51
+      ],
+      "cloture_limite_max_m": [
+        51
+      ],
+      "mur_plein_max_m": [
+        51
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "extension_habitation": "conditions",
+        "precisions": "extension des habitations existantes de moins de 20 m²",
+        "pages": {
+          "hauteur_max_m": [
+            50
+          ]
+        }
+      }
+    }
+  }
+}

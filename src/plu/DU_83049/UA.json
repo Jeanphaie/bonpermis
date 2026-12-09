@@ -1,0 +1,104 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (130 pages, sans OCR). Pages = pages du PDF. Lus : titre I chapitre 2 (modalités communes, p13 à 26) et les articles 1 à 7 du chapitre de la zone ; articles 8 et 9 (desserte, réseaux) survolés. OAP et plans non lus. Chapitre UA, pages 29 à 36.",
+  "document": {
+    "nom": "PLU de Cuers, règlement écrit (modification n°3)",
+    "partition": "DU_83049",
+    "gpu_doc_id": "34b400e7949406baf0ee07dcf6b16355",
+    "idurba": "83049_PLU_20251211",
+    "fichier": "83049_reglement_20251211.pdf",
+    "communes": [
+      "Cuers"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Cuers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre à caractère central, bâti continu ; secteurs UAa (bâti ancien) et UAb (hameau de Valcros)",
+    "page": 29
+  },
+  "interdits": {
+    "texte": "Commerce de gros, industrie, entrepôts, HLL, camping, dépôts de véhicules, garages et aires collectifs de caravanes ou bateaux, carrières ; changement de destination des commerces de rez-de-chaussée en habitation",
+    "pages": [
+      30
+    ]
+  },
+  "vigilance": [
+    "+3 m sur 50 % de l'emprise pour les opérations avec 40 % de logements sociaux (p31).",
+    "Clôtures : mur plein ou mur bahut de 0,60 m surmonté de barreaudage, 2 m au plus, grillage simple torsion et palissades interdits (p34).",
+    "Terrains cultivés et jardins à préserver : seuls abris de 15 m² et piscines de 40 m² (p30).",
+    "Maison neuve possible.",
+    "Hauteur mesurée à l'égout pour un toit en pente, à l'acrotère pour un toit terrasse ; excavations limitées à 2 m (p16, 17).",
+    "Piscines à 2 m minimum des voies, emprises publiques et limites séparatives, sans exception (p18). Portails en retrait de 5 m du bord de chaussée, sauf portail automatisé (p18).",
+    "Clôtures perméables à la petite faune : passages de 10 x 10 cm au moins tous les 10 m (p24). Façades : blanc interdit, tons clairs ocres imposés.",
+    "Mixité sociale : 40 % de logements sociaux pour toute opération en UA et 1AUa, au-delà de 12 logements en UB, UBb, UBls, UC, UCa, UCh, UCls ; 30 % en UBa (p14).",
+    "Secteurs inondables repérés au plan : constructions nouvelles interdites en aléa faible à modéré, extensions limitées à 20 % ; débroussaillement obligatoire à moins de 200 m des espaces boisés (p25).",
+    "Patrimoine bâti et paysager, jardins à préserver repérés au plan (p22 à 24)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou prolongement des façades mitoyennes",
+    "limites_retrait_min_m": 4,
+    "limites": "bande de 15 m : d'une limite à l'autre, ou sur une limite et plus de 4 m de l'autre (parcelle de plus de 10 m de façade) ; au-delà : en limite si 3,50 m au plus, sinon L=H/2 min 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "1 ou 2 pentes de 25 à 35 %, tuile canal ; terrasses « tropéziennes » sur 30 % de la couverture au plus",
+    "stationnement_logement": "1 place par logement",
+    "emprise_texte": "non réglementée",
+    "pages": {
+      "hauteur_max_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        31
+      ],
+      "cloture_voie_max_m": [
+        34
+      ],
+      "cloture_limite_max_m": [
+        34
+      ],
+      "piscine_limite_min_m": [
+        18
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            31
+          ]
+        }
+      },
+      "UAb": {
+        "hauteur_max_m": 8,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            31
+          ]
+        }
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

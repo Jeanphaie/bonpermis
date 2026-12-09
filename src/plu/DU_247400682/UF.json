@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (267 pages, aucune page OCR). Pages = pages du PDF. Lu : partie 1 (zones, définitions de la hauteur et de l'emprise), partie 2 article 2, et le chapitre de la zone (articles d'implantation, hauteur, emprise, aspect, clôtures, stationnement). Annexes, PPR et OAP non lus. Plans de zonage non vus. Chapitre UF/UT, pages 98 à 129.",
+  "document": {
+    "nom": "PLUi-H du Haut-Chablais, règlement écrit",
+    "partition": "DU_247400682",
+    "gpu_doc_id": "2faa7986a2310a439c4445a6b00e86ba",
+    "idurba": "247400682_PLUi_20260519",
+    "fichier": "247400682_reglement_20260519.pdf",
+    "approbation": "2026-05-19",
+    "communes": [
+      "Morzine",
+      "Les Gets"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Morzine, Les Gets",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Fronts de neige : UF1 Pléney-Joux Plane (Morzine), UF2 Chavannes (Les Gets)",
+    "page": 98
+  },
+  "habitation": {
+    "texte": "UF1 : réfection et réhabilitation des logements dans le volume existant, extension seulement technique ou énergétique ; UF2 : habitations de 50 m² et plus : extension de 15 % et 40 m² au plus, deux annexes de 40 m² au total à moins de 10 m",
+    "page": 99
+  },
+  "hauteur": {
+    "regle": "UF1 12 m, UF2 10 m ; hôtels 15 m",
+    "pages": [
+      109,
+      110
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 112
+  },
+  "recul_voie": {
+    "regle": "extensions : UF1 2 m minimum, UF2 5 m minimum",
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "limites_separatives": {
+    "regle": "extensions : 3 m minimum",
+    "min_m": 3,
+    "page": 108
+  },
+  "clotures": {
+    "max_m": 1.6,
+    "texte": "clôture déconseillée ; sinon barrière bois, ou muret enduit ou en pierre de 0,50 m au plus surmonté d'une barrière bois ou d'un grillage neutre, 1,60 m au total ; haies en limite d'essences locales caduques, 1,80 m au plus, mono-essence continue interdite ; soutènements et enrochements 1,80 m au plus",
+    "page": 119
+  },
+  "vigilance": [
+    "Hauteur : la hauteur moyenne des constructions avoisinantes doit être respectée dans les secteurs bâtis, sans dépasser le plafond de la zone ; mesurée depuis le terrain naturel avant travaux jusqu'au point le plus haut (faîtage ou acrotère) (p.15, 51).",
+    "Le recul sur les limites est exprimé en différence d'altitude : D au moins égal à la moitié de la différence d'altitude entre le point de la construction et la limite (terrains en pente).",
+    "Annexes non accolées en limite si 3,50 m au faîtage au plus et 8 m de long au plus ; piscines et espaces de bien-être soumis aux reculs généraux (p.50).",
+    "Routes départementales hors agglomération : 25 m de l'axe (structurantes, grande circulation) ou 18 m (autres) (p.44).",
+    "Risques : PPR de Morzine, Les Gets, Montriond, Bellevaux, Saint-Jean-d'Aulps, La Côte-d'Arbroz et Vailly annexés (non lus) ; loi Montagne.",
+    "Pas de maison neuve : seules l'évolution limitée des logements existants (UF2) ou leur réhabilitation (UF1)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": "extensions à 3 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        108
+      ],
+      "cloture_voie_max_m": [
+        119
+      ],
+      "cloture_limite_max_m": [
+        119
+      ],
+      "mur_plein_max_m": [
+        119
+      ]
+    },
+    "secteurs": {
+      "UF1": {
+        "hauteur_max_m": 12,
+        "extension_habitation": "conditions",
+        "recul_voie_min_m": 2,
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "recul_voie_min_m": [
+            106
+          ]
+        }
+      },
+      "UF2": {
+        "hauteur_max_m": 10,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "recul_voie_min_m": [
+            106
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+ "_doc": "Fiche rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF du règlement.",
+ "document": {
+  "partition": "DU_97120",
+  "gpu_doc_id": "9a6bdbd84220c47d1ea999569ca69bea",
+  "idurba": "97120_PLU_20091229",
+  "fichier": "97120_reglement_20091229.pdf",
+  "nom": "PLU de Pointe-à-Pitre, règlement (version d'août 2013)",
+  "communes": [
+   "Pointe-à-Pitre"
+  ]
+ },
+ "zone": "UE",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Secteurs mal urbanisés autour de l'usine Darboussier à urbaniser par opération d'aménagement ; UEa abords de la Darse (port, tourisme, loisirs) ; UEb Carénage (construction et réparation navales, OAP n° 8).",
+  "page": 63
+ },
+ "destinations": {
+  "texte": "Zone UE : maisons individuelles et immeubles d'habitation seulement dans une opération concertée avec les autorités publiques. UEa et UEb : habitation seulement pour les personnes dont la présence permanente est nécessaire.",
+  "page": 64
+ },
+ "recul_voie": {
+  "regle": "Plans d'organisation ; 12 m de la limite du rivage ; UEa 9,5 m de l'axe ou alignement des constructions existantes ; UEb L = H/2 depuis l'axe.",
+  "pages": [
+   65,
+   66
+  ]
+ },
+ "limites_separatives": {
+  "regle": "Plans d'organisation ; UEa en limite ou L = H/2 min 5 m.",
+  "page": 66
+ },
+ "entre_constructions": {
+  "regle": "UEa : H/2, 5 m minimum.",
+  "page": 66
+ },
+ "emprise": {
+  "regle": "Plans d'organisation ; UEa 70 %.",
+  "page": 66
+ },
+ "hauteur": {
+  "regle": "7 m à l'égout sauf impératifs techniques ; hôtels et équipements publics : UEa 15 m à l'égout et 19 m au faîtage, UEb 13 et 17 m.",
+  "page": 67
+ },
+ "clotures": {
+  "texte": "Clôtures de 2 m au plus depuis le sol naturel ou les terrasses ; sur rue haies, grilles ou dispositifs à claire-voie, dispositif à claire-voie ; entre constructions d'une même unité foncière, toujours végétales.",
+  "page": 67
+ },
+ "vigilance": [
+  "Règlement daté « août 2013 » en page de garde, idurba du 29/12/2009 : version modifiée du PLU de 2009 ; vérifier les évolutions postérieures.",
+  "PPRN approuvé : servitude d'utilité publique dont les dispositions priment (titre I, art. 11, p. 11). Risque sismique et cyclonique.",
+  "Zone à caractère pittoresque (arrêté du 10/06/1976) et périmètres de 500 m autour des monuments : permis de démolir et avis conforme de l'ABF (p. 10, 18).",
+  "Règlement de type POS/PLU ancien : hauteurs mesurées à l'égout du toit depuis le sol naturel, prospects L=H/2, COS encore cités (article 14, caduc depuis la loi ALUR).",
+  "Habitat seulement dans une opération concertée ; règles renvoyées à des plans d'organisation."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": 7,
+  "hauteur_point": "egout",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "plans d'organisation ; 12 m du rivage",
+  "limites_retrait_min_m": null,
+  "limites": null,
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 2,
+  "cloture_limite_max_m": 2,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [
+   "emprise_max_pct",
+   "recul_voie_min_m",
+   "limites_retrait_min_m"
+  ],
+  "pages": {
+   "hauteur_max_m": [
+    67
+   ],
+   "cloture_voie_max_m": [
+    67
+   ],
+   "cloture_limite_max_m": [
+    67
+   ]
+  },
+  "secteurs": {
+   "UEa": {
+    "habitation_neuve": "non",
+    "emprise_max_pct": 70,
+    "recul_voie": "9,5 m de l'axe ou alignement des constructions existantes",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou L=H/2 min 5 m",
+    "entre_constructions_min_m": 5,
+    "pages": {
+     "emprise_max_pct": [
+      66
+     ],
+     "limites_retrait_min_m": [
+      66
+     ],
+     "entre_constructions_min_m": [
+      66
+     ]
+    }
+   },
+   "UEb": {
+    "habitation_neuve": "non",
+    "recul_voie": "L=H/2 depuis l'axe, plan de Carénage (OAP)"
+   }
+  }
+ }
+}

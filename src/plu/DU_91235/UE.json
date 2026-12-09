@@ -1,0 +1,111 @@
+{
+  "_doc": "Fiche zone UE établie par Claude (agent) à partir du texte extrait du règlement écrit (177 pages, texte natif). Lu : titre I (dispositions générales, p.4 à 8) et chapitre UE (p.72 à 88). Annexes non lues (définitions, argiles, listes).",
+  "document": {
+    "nom": "PLU de Fleury-Mérogis, règlement écrit (mise en compatibilité)",
+    "partition": "DU_91235",
+    "gpu_doc_id": "af2c07d7f8fbd69550d484acac816242",
+    "idurba": "91235_PLU_20260701",
+    "fichier": "91235_reglement_20260701.pdf",
+    "approbation": "2026-07-01",
+    "communes": [
+      "Fleury-Mérogis"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Fleury-Mérogis",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'équipements : UEa centre pénitentiaire et constructions nécessaires à son fonctionnement ; UEb autres équipements",
+    "page": 72
+  },
+  "interdits": {
+    "texte": "UEa : tout sauf constructions et installations des services publics ou d'intérêt collectif. UEb : habitation autre que celle liée aux activités autorisées, commerce, artisanat, hôtel, industrie, agriculture, entrepôts, caravanes, camping.",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "recul_voie": {
+    "regle": "UEa : alignement ou 10 m minimum ; UEb : 10 m minimum",
+    "page": 78
+  },
+  "limites_separatives": {
+    "regle": "8 m minimum des limites séparatives et des limites de zone",
+    "page": 79
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 80
+  },
+  "hauteur": {
+    "regle": "UEa : 16 m de hauteur totale ; UEb : 12 m, depuis le terrain naturel",
+    "page": 80
+  },
+  "clotures": {
+    "texte": "UEb : harmonie avec les constructions, plaques de béton nues interdites, murs en pierre conservés ; pas de hauteur fixée",
+    "page": 82
+  },
+  "vigilance": [
+    "Pas de maison neuve : UEa réservé au centre pénitentiaire ; en UEb seuls les logements liés aux activités autorisées (fonction, gardiennage).",
+    "Retrait-gonflement des argiles sur toute la zone : précautions en annexe III du règlement.",
+    "Espaces verts protégés et constructions remarquables repérés au plan de zonage : règles propres (articles 2, 11 et 13).",
+    "Pages : numéros de page du PDF (le numéro imprimé en pied de page est inférieur de 1). Texte natif, aucune page OCR. Les schémas de gabarit ne sont pas lisibles dans le texte.",
+    "L'article 13 renvoie à un « article 13 Chapitre VII du titre I » qui n'existe pas dans le sommaire du titre I (chapitres I à VI) : renvoi sans objet ou page manquante.",
+    "Le pied de page parle d'une mise en compatibilité approuvée le 19/03/2024 ; le Géoportail date le document du 01/07/2026."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "UEa : alignement ou 10 m ; UEb : 10 m minimum",
+    "limites_retrait_min_m": 8,
+    "limites": "8 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        79
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 16,
+        "pages": {
+          "hauteur_max_m": [
+            80
+          ]
+        }
+      },
+      "UEb": {
+        "hauteur_max_m": 12,
+        "recul_voie_min_m": 10,
+        "pages": {
+          "hauteur_max_m": [
+            80
+          ],
+          "recul_voie_min_m": [
+            78
+          ]
+        }
+      }
+    }
+  }
+}

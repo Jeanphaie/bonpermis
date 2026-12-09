@@ -1,0 +1,174 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (239 pages, aucune page OCR ; schémas et tableaux lus en texte). Pages = pages du PDF. Lu : chapitre de la zone (articles 1 à 7 en détail, 8 et 9 survolés). Dispositions générales (lexique, article 4 modalités, coefficients de pondération 4D, stationnement 4E) et chapitre 6 (risques) non lus en détail. idurba Géoportail 83047_PLU_20260203 (mise à jour des annexes du 03/02/2026) pour un règlement daté du 18/12/2025. Zone UZ, pages 125 à 142, secteurs UZa, UZe, UZg, UZs, UZv (lecture centrée sur les chiffres clés).",
+  "document": {
+    "nom": "PLU de La Crau, règlement écrit (révision)",
+    "partition": "DU_83047",
+    "gpu_doc_id": "e3176fea807dc7b6560cc76aa7b1d43b",
+    "fichier": "83047_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "communes": [
+      "La Crau"
+    ],
+    "idurba": "83047_PLU_20260203"
+  },
+  "zone": "UZ",
+  "commune": "La Crau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques : UZ (OAP n°1 Gavary / La Giavy), UZa dominante tertiaire, UZe économique et tertiaire, UZg commerce de gros, UZv entrée de ville (OAP n°5), UZs équipements d'intérêt collectif",
+    "page": 125
+  },
+  "destinations": {
+    "texte": "Logement interdit en UZ, UZa, UZe ; en UZs et UZg logement de fonction de 130 m² de surface de plancher au plus (le tableau p.127 vise UZv et UZs, l'article 2.2 UZs et UZg)",
+    "pages": [
+      126,
+      127,
+      128
+    ]
+  },
+  "emprise": {
+    "regle": "UZ 70 % (80 % pour protections anti-nuisances) ; UZa, UZg, UZv, UZs 60 % ; UZe 50 %",
+    "max_pct": 70,
+    "page": 130
+  },
+  "hauteur": {
+    "regle": "UZg 9 m (logement de fonction 7 m) ; UZa, UZe, UZv 12 m ; UZ et UZs 15 m ; hauteur absolue mesurée en tout point des façades du sol naturel jusqu'à l'égout du toit",
+    "max_m": 15,
+    "page": 131
+  },
+  "recul_voie": {
+    "regle": "25 m de la RD98 ; 10 m de l'axe des autres routes départementales ; 5 m de l'alignement des autres voies",
+    "min_m": 5,
+    "pages": [
+      131,
+      132
+    ]
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum ; en limite pour quais de 5 m de haut au plus et constructions jumelées",
+    "min_m": 4,
+    "page": 132
+  },
+  "clotures": {
+    "texte": "2 m maximum, murs pleins enduits admis",
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "page": 134
+  },
+  "vigilance": [
+    "OAP thématique n°7 (patrimoine naturel et paysager) opposable en compatibilité.",
+    "Zone d'activités : pas de maison individuelle.",
+    "Contradiction entre le tableau (p.127) et l'article 2.2 sur les secteurs où le logement de fonction est admis (UZv ou UZg).",
+    "Chapitre 6 (risques et nuisances, p.220 à 229) non lu : inondation, incendie de forêt, voies bruyantes, risques technologiques."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement ; 10 m de l'axe des RD ; 25 m de la RD98",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m minimum ; jumelées en limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        130
+      ],
+      "hauteur_max_m": [
+        131
+      ],
+      "recul_voie_min_m": [
+        132
+      ],
+      "limites_retrait_min_m": [
+        132
+      ],
+      "cloture_voie_max_m": [
+        134
+      ],
+      "cloture_limite_max_m": [
+        134
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ],
+          "hauteur_max_m": [
+            131
+          ]
+        }
+      },
+      "UZe": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ],
+          "hauteur_max_m": [
+            131
+          ]
+        }
+      },
+      "UZg": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 9,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ],
+          "hauteur_max_m": [
+            131
+          ]
+        }
+      },
+      "UZv": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ],
+          "hauteur_max_m": [
+            131
+          ]
+        }
+      },
+      "UZs": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ],
+          "hauteur_max_m": [
+            131
+          ]
+        }
+      }
+    }
+  }
+}

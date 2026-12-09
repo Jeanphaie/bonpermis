@@ -1,0 +1,93 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (99 pages, modifications simplifiées 1 à 4, ancienne nomenclature en 14 articles avec COS). Pages = pages du PDF. Pages lues par OCR : chiffres à recouper avec le PDF. Chapitre UE, pages 48 à 56, lu en entier (OCR).",
+  "document": {
+    "nom": "PLU de Château-Thierry, règlement écrit",
+    "partition": "DU_02168",
+    "gpu_doc_id": "e5daedba816f38aa1365bbacd11fd539",
+    "idurba": "02168_PLU_20250909",
+    "fichier": "02168_reglement_20220411.pdf",
+    "communes": [
+      "Château-Thierry"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Château-Thierry",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone résidentielle peu dense ; secteur UEa (accès interdits sur la RD 1003)",
+    "page": 48
+  },
+  "interdits": {
+    "texte": "Industrie, agriculture, carrières, camping, HLL, dépôts divers, parcs d'attractions ; abris de jardin 10 m² au plus, un par unité foncière",
+    "pages": [
+      48
+    ]
+  },
+  "vigilance": [
+    "Anciennes carrières repérées au plan : article R.111-2 (p48).",
+    "Clôtures 1,80 m, 2,60 m en fond de parcelle ; sur rue opaque 1,20 m au plus (p53, 54).",
+    "Façades blanches interdites (p53).",
+    "Maison neuve possible.",
+    "AVAP (site patrimonial remarquable) de Château-Thierry, règlement de 2025 annexé : ses prescriptions s'imposent au PLU dans son périmètre (non lue en détail ici). Vérifier si le terrain est dans le périmètre.",
+    "PPRI de la vallée de la Marne et PPR du ru (PPRICb) annexés : prescriptions supplémentaires en zone inondable (p7).",
+    "Couloirs de bruit le long des voies ferrées et routes classées (p7) ; terrains cultivés en zone urbaine repérés au plan : seuls les abris de 15 m² au plus y sont admis."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum ; moins, voire alignement, si implantation sur une limite latérale ou continuité bâtie voisine",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou L=H/2 min 4 m",
+    "entre_constructions_min_m": 6,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux versants ou à la Mansart, tuile plate ou ardoise",
+    "stationnement_logement": "moins de 120 m² : 2 places dont 1 couverte ; au-delà 1 place par 30 m² + visiteurs",
+    "emprise_texte": "30 %, 50 % si les bâtiments ne sont pas uniquement à usage d'habitation",
+    "pages": {
+      "emprise_max_pct": [
+        51
+      ],
+      "hauteur_max_m": [
+        51
+      ],
+      "annexe_hauteur_max_m": [
+        51
+      ],
+      "limites_retrait_min_m": [
+        50
+      ],
+      "entre_constructions_min_m": [
+        51
+      ],
+      "cloture_voie_max_m": [
+        53
+      ],
+      "mur_plein_max_m": [
+        54
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "precisions": "création d'accès interdite sur la RD 1003 (p49, OCR)",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

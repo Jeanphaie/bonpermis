@@ -1,0 +1,102 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (130 pages, sans OCR). Pages = pages du PDF. Lus : titre I chapitre 2 (modalités communes, p13 à 26) et les articles 1 à 7 du chapitre de la zone ; articles 8 et 9 (desserte, réseaux) survolés. OAP et plans non lus. Chapitre 1AU, pages 72 à 80. OAP n°1 Saint-Lazare non lue.",
+  "document": {
+    "nom": "PLU de Cuers, règlement écrit (modification n°3)",
+    "partition": "DU_83049",
+    "gpu_doc_id": "34b400e7949406baf0ee07dcf6b16355",
+    "idurba": "83049_PLU_20251211",
+    "fichier": "83049_reglement_20251211.pdf",
+    "communes": [
+      "Cuers"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Cuers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'urbanisation future ; secteur 1AUa (Saint-Lazare, OAP n°1)",
+    "page": 72
+  },
+  "interdits": {
+    "texte": "Commerce de gros, industrie, entrepôts, HLL, camping, dépôts de véhicules, carrières",
+    "pages": [
+      73
+    ]
+  },
+  "vigilance": [
+    "Constructions nouvelles seulement dans une opération d'aménagement d'ensemble conforme à l'OAP n°1 ; en attendant, extensions de 30 % de la surface de plancher pour les habitations d'au moins 50 m² (p72, 73).",
+    "Zone inondable d'aléa non défini identifiée dans l'OAP : étude hydraulique possible (p72).",
+    "40 % de logements sociaux pour toute opération (p14).",
+    "Hauteur mesurée à l'égout pour un toit en pente, à l'acrotère pour un toit terrasse ; excavations limitées à 2 m (p16, 17).",
+    "Piscines à 2 m minimum des voies, emprises publiques et limites séparatives, sans exception (p18). Portails en retrait de 5 m du bord de chaussée, sauf portail automatisé (p18).",
+    "Clôtures perméables à la petite faune : passages de 10 x 10 cm au moins tous les 10 m (p24). Façades : blanc interdit, tons clairs ocres imposés.",
+    "Mixité sociale : 40 % de logements sociaux pour toute opération en UA et 1AUa, au-delà de 12 logements en UB, UBb, UBls, UC, UCa, UCh, UCls ; 30 % en UBa (p14).",
+    "Secteurs inondables repérés au plan : constructions nouvelles interdites en aléa faible à modéré, extensions limitées à 20 % ; débroussaillement obligatoire à moins de 200 m des espaces boisés (p25).",
+    "Patrimoine bâti et paysager, jardins à préserver repérés au plan (p22 à 24)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 4,
+    "limites": "L=H/2 min 4 m, ou en limite si hauteur 3,50 m au plus, ou jumelé ou en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "1, 2 ou 4 pentes de 25 à 35 %, tuile canal ; toit plat non végétalisé sur 30 % de la toiture au plus",
+    "stationnement_logement": "2 places par logement + 1 place visiteur pour 3 logements",
+    "pages": {
+      "piscine_limite_min_m": [
+        18
+      ],
+      "limites_retrait_min_m": [
+        74
+      ],
+      "recul_voie_min_m": [
+        74
+      ],
+      "cloture_voie_max_m": [
+        78
+      ],
+      "cloture_limite_max_m": [
+        78
+      ]
+    },
+    "secteurs": {
+      "1AUa": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "pleine_terre_min_pct": 30,
+        "precisions": "9 m pour collectifs, commerces, services, bureaux",
+        "pages": {
+          "emprise_max_pct": [
+            74
+          ],
+          "hauteur_max_m": [
+            74
+          ],
+          "pleine_terre_min_pct": [
+            78
+          ]
+        }
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

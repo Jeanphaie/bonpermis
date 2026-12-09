@@ -1,0 +1,134 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (96 pages en deux colonnes, remises dans l'ordre ; aucune page OCR ; schémas non vus). Pages = pages du PDF. Lu : chapitre de la zone en entier, stationnement des dispositions générales (titre 16, p.22). Dispositions générales p.7-34 survolées (titres 13 eaux pluviales, 14 submersion, 20 CBS, 21 commerce non détaillés). Règlement de l'AVAP (56007_avap_reglement_20250930.pdf) seulement consulté pour les hauteurs (p.87). PLU approuvé le 27 mars 2018 (cité p.37), document en vigueur daté du 30/09/2025. Zone Ui, pages 55 à 60, secteurs Uic, Uif, Uif-a (lecture centrée sur les chiffres clés).",
+  "document": {
+    "nom": "PLU d'Auray, règlement écrit",
+    "partition": "DU_56007",
+    "gpu_doc_id": "aab5b54de5b6d74d00bc916f7dcdbc92",
+    "fichier": "56007_reglement_20250930.pdf",
+    "approbation": "2025-09-30",
+    "communes": [
+      "Auray"
+    ],
+    "idurba": "56007_PLU_20250930"
+  },
+  "zone": "Ui",
+  "commune": "Auray",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Ui activités tertiaires, artisanales et industrielles ; Uic zone commerciale (ZACOM) ; Uif et Uif-a activités ferroviaires et transports collectifs près du pôle d'échange multimodal (Uif-a dans l'AVAP)",
+    "page": 55
+  },
+  "interdits": {
+    "texte": "Habitation autre que loges de gardien ; lotissements d'habitation ; HLL",
+    "page": 55
+  },
+  "admis": {
+    "texte": "Loges de gardien, bureaux et services de 35 m² de surface de plancher au plus liés aux activités ; extension des maisons existantes limitée à 30 % de leur emprise au sol ; équipements d'intérêt collectif",
+    "page": 55
+  },
+  "recul_voie": {
+    "regle": "3 m minimum, sous réserve des marges de recul du plan",
+    "min_m": 3,
+    "page": 56
+  },
+  "limites_separatives": {
+    "regle": "ICPE déclarées : 20 m des limites des secteurs d'habitat et 50 m des habitations ; pas d'autre distance relevée",
+    "page": 56
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 56
+  },
+  "hauteur": {
+    "regle": "Ui : non réglementé ; Uif et Uif-a : 4 niveaux, 13 m à l'égout et à l'acrotère, 17 m au faîtage",
+    "page": 56
+  },
+  "clotures": {
+    "texte": "Sur voie 2 m (muret de 0,80 m maximum surmonté) ; en limite grillage de 2 m maximum ; limite ferroviaire clôture défensive de 2 m",
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "page": 58
+  },
+  "espaces_libres": {
+    "texte": "CBS Ui et Uic 0,2 ; Uif non réglementé ; 40 % du stationnement perméable ; marges de recul plantées",
+    "page": 59
+  },
+  "vigilance": [
+    "Loi Littoral : hors espace urbanisé de la bande des 100 m, constructions et extensions interdites ; en espaces proches du rivage (carte du rapport de présentation), emprise et hauteur réduites (densification limitée) et constructions de second rang interdites (annexes de moins de 12 m² et 3 m admises).",
+    "Uif-a : dans l'AVAP.",
+    "Maison neuve impossible (loge de gardien de 35 m² au plus) ; extension des maisons existantes de 30 % de l'emprise."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum, marges de recul du plan",
+    "limites_retrait_min_m": null,
+    "limites": "pas de distance générale ; ICPE à 20 m des secteurs d'habitat",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        56
+      ],
+      "cloture_voie_max_m": [
+        58
+      ],
+      "cloture_limite_max_m": [
+        58
+      ],
+      "mur_plein_max_m": [
+        58
+      ]
+    },
+    "secteurs": {
+      "Uic": {},
+      "Uif": {
+        "hauteur_max_m": 17,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 13,
+        "pages": {
+          "hauteur_max_m": [
+            56
+          ],
+          "hauteur_egout_max_m": [
+            56
+          ]
+        }
+      },
+      "Uif-a": {
+        "hauteur_max_m": 17,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 13,
+        "pages": {
+          "hauteur_max_m": [
+            56
+          ],
+          "hauteur_egout_max_m": [
+            56
+          ]
+        }
+      }
+    }
+  }
+}

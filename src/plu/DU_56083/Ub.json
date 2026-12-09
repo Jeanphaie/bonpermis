@@ -1,0 +1,134 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (121 pages, sans OCR). Pages = pages du PDF. Lus : dispositions générales G1 et G4 à G8 (p36, 46 à 52) et le chapitre de la zone. Non lus en détail : généralités p8 à 34, G2-G3, annexes. Règlement du SPR (AVAP), OAP et plans non disponibles. Chapitre Ub, pages 72 à 77, lu en entier.",
+  "document": {
+    "nom": "PLU de Hennebont, règlement écrit",
+    "partition": "DU_56083",
+    "gpu_doc_id": "433abd36063650aebfb9e017ddc9b61d",
+    "idurba": "56083_PLU_20241024",
+    "fichier": "56083_reglement_20241024.pdf",
+    "communes": [
+      "Hennebont"
+    ]
+  },
+  "zone": "Ub",
+  "commune": "Hennebont",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs agglomérés sans caractère central : Uba (patrimonial ou dense hors SPR : Kerroc'h, lotissement des cheminots), Ubb (résidentiel), Ubc (collectif dense, équipements majeurs), Ube (quartier de la gare), Ubl (loisirs)",
+    "page": 72
+  },
+  "interdits": {
+    "texte": "Carrières, résidences mobiles et HLL, caravanes hors garage mort, dépôts de véhicules, constructions agricoles, éoliennes individuelles sur mât, camping (sauf Ubl) ; Ubl : habitation",
+    "pages": [
+      73
+    ]
+  },
+  "vigilance": [
+    "Gabarit minimal de 2 niveaux pour le volume principal (p75) : une maison de plain-pied n'est pas conforme.",
+    "Clôtures sur voie 1,50 m dont 0,80 m maçonné ; autres limites 1,80 m dont 1,20 m maçonné ; clôture pleine 1,80 m sur 3 m dans le prolongement d'une construction en limite (p76).",
+    "Tableau des destinations par secteur mal restitué (p73) : en Ubc et Ube seules les occupations listées sont admises, vérifier sur le PDF.",
+    "Maison neuve possible sauf Ubl.",
+    "Hauteurs exprimées d'abord en gabarit (nombre de niveaux, environ 3 m par niveau, un niveau de plus si pente moyenne > 10 %), hauteur métrique au point le plus haut quand elle est fixée (G5, p47).",
+    "Abris de jardin : un seul par unité foncière, 15 m² et 2,50 m au plus, après la construction principale, non visible des voies sauf dissimulation (p46, 47).",
+    "Clôtures interdites : aspect PVC blanc, brise-vue, bâches, plaques béton pleines, parpaings bruts (p48). Bardages aspect ardoise ou PVC blanc interdits, croupes et pointes de diamant interdites (p47).",
+    "6 m minimum du domaine ferroviaire ; marges de recul des cours d'eau non constructibles (p46).",
+    "PPRI du Blavet aval annexé (servitude) ; OAP sectorielles et thématiques « Nature en ville » et « Densification » plus restrictives le cas échéant."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "Uba, Ubb : volume principal dans une bande de 0 à 6 m de la voie, ou sur une limite au moins si autre orientation ou second rang ; garages dans la bande de 0 à 6 m",
+    "limites_retrait_min_m": 1.5,
+    "limites": "en limite ou 1,50 m minimum ; à moins de 1,90 m, seules parois translucides fixes ou ventilations ; annexes sur une limite au moins",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "croupes et imbrications interdites ; carports et garages : toit plat ou monopente < 25°",
+    "stationnement_logement": "habitat individuel : 2 places aériennes au plus, 1 minimum (G8) ; collectif 1 minimum",
+    "emprise_texte": "pas de coefficient d'emprise dans le règlement",
+    "hauteur_texte": "gabarit minimal 2 niveaux, pas plus d'un niveau au-dessus du voisin le plus haut ; Uba 3 niveaux et 10 m, Ubb 4 niveaux et 14 m, Ubc et Ube 7 niveaux et 25 m",
+    "pages": {
+      "limites_retrait_min_m": [
+        46
+      ],
+      "annexe_hauteur_max_m": [
+        47
+      ],
+      "pleine_terre_min_pct": [
+        49
+      ],
+      "cloture_voie_max_m": [
+        76
+      ],
+      "cloture_limite_max_m": [
+        76
+      ],
+      "mur_plein_max_m": [
+        76
+      ]
+    },
+    "secteurs": {
+      "Uba": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "3 niveaux",
+        "pages": {
+          "hauteur_max_m": [
+            76
+          ]
+        }
+      },
+      "Ubb": {
+        "hauteur_max_m": 14,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "4 niveaux",
+        "pages": {
+          "hauteur_max_m": [
+            76
+          ]
+        }
+      },
+      "Ubc": {
+        "hauteur_max_m": 25,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "7 niveaux",
+        "pages": {
+          "hauteur_max_m": [
+            76
+          ]
+        }
+      },
+      "Ube": {
+        "hauteur_max_m": 25,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "7 niveaux",
+        "pages": {
+          "hauteur_max_m": [
+            76
+          ]
+        }
+      },
+      "Ubl": {
+        "habitation_neuve": "non",
+        "precisions": "loisirs, sports, hébergement de plein air ; habitation interdite",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

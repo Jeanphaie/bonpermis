@@ -1,0 +1,184 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (texte natif, aucune page OCR). Chapitre de la zone lu (destinations, volumétrie, aspect, clôtures, espaces libres, stationnement) ; règles générales survolées ; OAP non lues en détail.",
+  "document": {
+    "nom": "PLU de Fontenay-le-Comte, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_85092",
+    "gpu_doc_id": "30eec923a7f9aa7e3bc84d52db7cd6dc",
+    "idurba": "85092_PLU_20240924",
+    "fichier": "85092_reglement_20240924.pdf",
+    "approbation": "2024-09-24",
+    "communes": [
+      "Fontenay-le-Comte"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Fontenay-le-Comte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine principalement résidentielle en continuité du centre-ville ; secteurs UBc (renouvellement urbain du Moulin Liot), UBp (La Colinerie ouest, avec OAP), UBm (potentiel de mutation, servitude de gel L.151-41-5°)",
+    "page": 39
+  },
+  "secteurs": {
+    "UBc": "emprise sans objet, implantation libre, hauteur 12 m à l'égout et 15 m au faîtage",
+    "UBp": "règles de UB, OAP sectorielle La Colinerie ouest",
+    "UBm": "servitude de gel : droits à construire limités dans l'attente d'un projet d'ensemble (extensions limitées), implantation libre, hauteur de l'existant"
+  },
+  "destinations": {
+    "texte": "Logement et hébergement autorisés. Commerces et services selon les secteurs (en UBp et UBm seulement extensions limitées). Habitat démontable admis en UB.",
+    "pages": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "emprise": {
+    "regle": "80 % en UB et UBp ; UBc sans objet ; UBm limitée par la servitude de gel",
+    "pages": [
+      45
+    ]
+  },
+  "recul_voie": {
+    "regle": "UB et UBp : façade sur rue implantée en tout ou partie dans une bande de 0 à 8 m depuis l'alignement ; UBc et UBm : non réglementé",
+    "pages": [
+      46
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 20 m depuis l'alignement : sur les deux limites, sur une seule, ou en retrait L = H/2 avec 3 m minimum ; au-delà de 20 m : en limite seulement si 3,50 m de haut au plus sur 6 m de long au plus, pignon de 4,50 m au plus, ou adossement à un bâtiment voisin en limite ; UBc et UBm : non réglementé",
+    "min_m": 3,
+    "pages": [
+      47
+    ]
+  },
+  "hauteur": {
+    "max_m": 12,
+    "egout_max_m": 9,
+    "mesure": "UB et UBp : 9 m à l'égout ou acrotère et 12 m au faîtage ; UBc : 12 m et 15 m ; UBm : hauteur de l'existant ; annexes 4,50 m hors tout ; un seul niveau partiel en combles",
+    "pages": [
+      48
+    ]
+  },
+  "toiture": {
+    "texte": "Pente adaptée au matériau ; pente unique interdite sauf accolé ou annexe ; toitures terrasses autorisées ; tuile canal ou ronde ton terre cuite",
+    "pages": [
+      52
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 1.6,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "sur voie : 1,60 m maximum, partie maçonnée 1,20 m maximum, mur enduit ou mur bahut avec grille ou haie ; en limite : 2 m maximum, mur plein possible sur toute la hauteur",
+    "pages": [
+      52
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pas de coefficient de pleine terre ; espaces libres majoritairement en pleine terre",
+    "pages": [
+      54
+    ]
+  },
+  "stationnement": {
+    "texte": "UB et UBp : 2 places par logement ; UBc : 1 place jusqu'au T3, 2 à partir du T4 ; UBm sans objet ; visiteurs 0,5 place par logement dès 4 logements",
+    "pages": [
+      56
+    ]
+  },
+  "vigilance": [
+    "Maison neuve possible en UB, UBc, UBp ; en UBm servitude de gel (constructions très limitées).",
+    "Pages = pages du PDF ; la numérotation imprimée du règlement est décalée de 7 (page imprimée 12 = page PDF 19).",
+    "Zone inondable : PPRi de la Vendée et doctrine de la carte d'aléas (PAC État 2023) prioritaires (annexe 6.a3) ; implantations et hauteurs peuvent être imposées différemment.",
+    "Centre historique en Site Patrimonial Remarquable sous forme de PSMV (article 17 des règles générales) : le PLU ne s'y applique pas, vérifier le périmètre.",
+    "Espaces verts protégés au plan (L.151-19) : extensions, piscines et annexes limitées à 30 % de la surface en jardin protégé ; recul de 2 m des emprises ferroviaires.",
+    "Clôtures soumises à déclaration préalable (article 13 des règles générales)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 80,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "façade dans une bande de 0 à 8 m depuis l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : en limite ou L=H/2 min 3 m ; au-delà en limite seulement si 3,50 m de haut sur 6 m ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pente adaptée au matériau (tuile canal ou ronde) ; pente unique interdite sauf accolé ou annexe",
+    "stationnement_logement": "2 places par logement",
+    "pages": {
+      "emprise_max_pct": [
+        45
+      ],
+      "hauteur_max_m": [
+        48
+      ],
+      "hauteur_egout_max_m": [
+        48
+      ],
+      "annexe_hauteur_max_m": [
+        48
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        52
+      ],
+      "cloture_limite_max_m": [
+        52
+      ],
+      "mur_plein_max_m": [
+        52
+      ]
+    },
+    "secteurs": {
+      "UBp": {},
+      "UBc": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": 12,
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "stationnement_logement": "1 place jusqu'au T3, 2 places à partir du T4",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "hauteur_egout_max_m": [
+            48
+          ]
+        }
+      },
+      "UBm": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "stationnement_logement": "sans objet",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

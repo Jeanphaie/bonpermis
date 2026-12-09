@@ -1,0 +1,98 @@
+{
+  "_doc": "Fiche zone USP1, chapitre p.126 à 143 (articles 1, 2, 6, 7, 9, 10, 11.5 et 13 lus en détail, stationnement survolé). Pages = pages du PDF. Aucune page OCR ; pages 10 et 24 sans texte extractible (schémas probables dans les articles 6 et 10 de la zone UA). Hauteurs mesurées depuis le point le plus haut du trottoir au droit de l'unité foncière.",
+  "document": {
+    "nom": "PLU de La Garenne-Colombes, règlement écrit",
+    "partition": "DU_92035",
+    "gpu_doc_id": "b70d0a7acaba5b80a832208fa4093e46",
+    "idurba": "92035_PLU_20251209",
+    "fichier": "92035_reglement_20251209.pdf",
+    "communes": [
+      "La Garenne-Colombes"
+    ]
+  },
+  "zone": "USP1",
+  "commune": "La Garenne-Colombes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartier des Champs-Philippe, abords du boulevard National et place de Belgique ; USP1a logement social spécifique, USP1b mixte libre et social, USP1c activités, USP1d logements et commerces par tranche",
+    "page": 126
+  },
+  "vigilance": [
+    "Implantation, emprise et hauteur fixées par le document graphique du PLU (non disponible ici) : valeurs au plan.",
+    "Hors emprises opérationnelles (existant) : emprise 40 %, hauteur 12 m à l'égout et 15 m au faîtage (p.132, 133).",
+    "USP1b : clôture sur voie de 1,60 à 2,50 m, soubassement 0,20 m (p.138).",
+    "Servitudes commerciales et artisanales (document graphique 4.1) : rez-de-chaussée commerciaux imposés et changement de destination interdit."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon le document graphique",
+    "limites_retrait_min_m": 3,
+    "limites": "dans l'emprise maximale du plan, en limite ou en retrait : façade avec baies principales L au moins égale à H, 6 m minimum ; sans baie principale L au moins égale à H/2, 3 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2.6,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "30 % minimum ou Mansart ou attique",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "recul_voie"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        131
+      ],
+      "cloture_voie_max_m": [
+        137
+      ],
+      "cloture_limite_max_m": [
+        138
+      ],
+      "mur_plein_max_m": [
+        137
+      ]
+    },
+    "secteurs": {
+      "USP1a": {
+        "habitation_neuve": "non",
+        "precisions": "construction sociale, hébergement spécifique"
+      },
+      "USP1b": {
+        "cloture_voie_max_m": 2.5,
+        "mur_plein_max_m": 0.2,
+        "pages": {
+          "cloture_voie_max_m": [
+            138
+          ],
+          "mur_plein_max_m": [
+            138
+          ]
+        }
+      },
+      "USP1c": {
+        "habitation_neuve": "non",
+        "precisions": "activités économiques"
+      },
+      "USP1d": {
+        "habitation_neuve": "oui",
+        "precisions": "logements et commerces par tranche"
+      }
+    }
+  }
+}

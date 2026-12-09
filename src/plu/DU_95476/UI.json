@@ -1,0 +1,159 @@
+{
+ "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF). Plan de zonage et OAP non vus.",
+ "document": {
+  "nom": "PLU d'Osny, règlement écrit (révision, pièce n°5)",
+  "partition": "DU_95476",
+  "gpu_doc_id": "91d1ae94b6318cc0ecaae97f0478f56b",
+  "fichier": "95476_reglement_20260224.pdf",
+  "approbation": "2026-02-24",
+  "communes": [
+   "Osny"
+  ],
+  "idurba": "95476_PLU_20260224"
+ },
+ "zone": "UI",
+ "commune": "Osny",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Activités artisanales, industrielles et commerciales ; secteur UIa (activité au sein du tissu résidentiel), UIc (activité économique et commerciale), UIc2 (activité économique mixte)",
+  "pages": [
+   139
+  ]
+ },
+ "conditions": {
+  "texte": "Logements seulement pour le gardiennage ou l'accueil lié à l'activité, intégrés au volume du bâtiment, 80 m² au plus",
+  "pages": [
+   141
+  ]
+ },
+ "emprise": {
+  "max_pct": 60,
+  "regle": "60 % (80 % si stationnement en silo) ; UIa 40 %",
+  "pages": [
+   144
+  ]
+ },
+ "hauteur": {
+  "max_m": 20,
+  "egout_max_m": 17,
+  "regle": "20 m au faîtage, 17 m à l'égout ou à l'acrotère ; UIa 18 m et 15 m",
+  "pages": [
+   144,
+   145
+  ]
+ },
+ "recul_voie": {
+  "regle": "6 m minimum ; UIc2 5 m",
+  "min_m": 6,
+  "pages": [
+   146,
+   147
+  ]
+ },
+ "limites_separatives": {
+  "regle": "retrait, L = H/2 et 6 m minimum avec baies",
+  "pages": [
+   148
+  ]
+ },
+ "clotures": {
+  "max_m": 2.5,
+  "types": "sur rue 2,50 m, treillis rigide vert ou noir éventuellement doublé de haie, sans maçonnerie",
+  "pages": [
+   151
+  ]
+ },
+ "espaces_libres": {
+  "texte": "10 % de pleine terre",
+  "pages": [
+   153
+  ]
+ },
+ "vigilance": [
+  "Maison neuve impossible : logement de gardiennage intégré au bâtiment seulement (p.141).",
+  "Texte extrait en deux colonnes mêlées : lecture difficile, valeurs reprises avec soin mais à confirmer sur le PDF pour un dossier réel. Le tableau des destinations (symboles autorisé, sous conditions, interdit) n'est pas lisible dans le texte : destinations déduites des articles 1 et 2.",
+  "Clôtures soumises à déclaration préalable, démolitions à permis de démolir (p.7, 12).",
+  "Hauteur mesurée du sol existant au faîtage ou au haut de l'acrotère (HT), avec une hauteur de façade à l'égout (HF) ; terrains en pente : sections de 20 m (articles 4.2).",
+  "Risques et servitudes : anciennes carrières souterraines (périmètre valant PPR), retrait-gonflement des argiles, canalisations de matières dangereuses, servitudes aéronautiques, voie ferrée (habitation à 20 m au moins des voies ferrées), axes de ruissellement (sous-sols interdits à 10 m de l'axe) (p.11 et articles 2, 4.3).",
+  "Lotissements et divisions : règles appréciées lot par lot (p.11).",
+  "Aucune page OCR ; pages = pages du PDF."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": null,
+  "emprise_max_pct": 60,
+  "hauteur_max_m": 20,
+  "hauteur_point": "faitage",
+  "hauteur_egout_max_m": 17,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 6,
+  "recul_voie": "6 m minimum (UIc2 5 m)",
+  "limites_retrait_min_m": null,
+  "limites": "retrait, L=H/2 min 6 m avec baies",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": 10,
+  "cloture_voie_max_m": 2.5,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": "conditions",
+  "pente_toit": "pas de pente chiffrée ; une seule pente pour les petits volumes de moins de 30 m² adossés ; toiture-terrasse végétalisée ou très faible pente admise pour motifs d'intégration ou de développement durable",
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    144
+   ],
+   "hauteur_max_m": [
+    144
+   ],
+   "hauteur_egout_max_m": [
+    144
+   ],
+   "recul_voie_min_m": [
+    146
+   ],
+   "pleine_terre_min_pct": [
+    153
+   ],
+   "cloture_voie_max_m": [
+    151
+   ]
+  },
+  "secteurs": {
+   "UIa": {
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 18,
+    "hauteur_egout_max_m": 15,
+    "pages": {
+     "emprise_max_pct": [
+      144
+     ],
+     "hauteur_max_m": [
+      145
+     ],
+     "hauteur_egout_max_m": [
+      145
+     ]
+    }
+   },
+   "UIc": {
+    "pages": {}
+   },
+   "UIc2": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "pages": {
+     "recul_voie_min_m": [
+      147
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (114 pages, aucune page OCR). Pages = pages du PDF (identiques à la pagination imprimée). Lu : titre I dispositions générales (p.3 à 20) et chapitre de la zone (articles 1 à 14, articles 3 à 5 parcourus). Plans, pièce 3.2 (patrimoine) et annexes non vus.",
+  "document": {
+    "nom": "PLU de Sanary-sur-Mer, règlement (modification n°2 approuvée le 26 juin 2024)",
+    "partition": "DU_83123",
+    "gpu_doc_id": "29eeb8675e4c8cc1039ff71ff5de96e8",
+    "idurba": "83123_PLU_20240626",
+    "fichier": "83123_reglement_20240626.pdf",
+    "approbation": "2024-06-26",
+    "communes": [
+      "Sanary-sur-Mer"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Sanary-sur-Mer",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat (collectifs et maisons), services, commerces et activités en ordre discontinu (Portissol, St Roch).",
+    "page": 46
+  },
+  "interdits": {
+    "texte": "Industrie, agriculture, carrières, HLL, camping, dépôts, caravanes isolées ; interdictions des périmètres de captage ; constructions vulnérables en PPRI. 40 % de logements sociaux au-delà de 5 logements ou 700 m². Annexes : 40 m² d'emprise cumulée par logement.",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m des voies, 2 m de la voie ferrée, 15 m de l'axe des RD11 et 559 hors agglomération, 15 m sur des parties des chemins de St Roch et de la Conférence",
+    "min_m": 5,
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "limites_separatives": {
+    "regle": "H/2 minimum 4 m ; piscines à 2 m ; en limite par adossement ou parkings souterrains",
+    "min_m": 4,
+    "page": 49
+  },
+  "entre_constructions": {
+    "regle": "H/2 de la plus haute",
+    "page": 49
+  },
+  "emprise": {
+    "regle": "30 % piscine comprise ; non réglementée pour les opérations exclusives de logements sociaux",
+    "page": 49
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "hauteur mesurée du point le plus bas de la façade aval (terrain naturel ou excavé) jusqu'à l'égout du toit ; au-dessus, gabarit incliné à 35 % depuis l'égout (p.16, article 10)",
+    "page": 50
+  },
+  "toiture": {
+    "texte": "Pente proche des voisines, 35 % au plus ; terrasses pour intérêt de composition, 30 % des toitures au plus.",
+    "page": 50
+  },
+  "clotures": {
+    "max_m": 1.9,
+    "types": "Sur voie : Mur de 1 m au plus surmonté d'une grille, ou grille seule ; hauteur totale 1,90 m au plus ; murs de pierres anciens maintenus ; enduits frottassés. Limite séparative : 1,90 m au plus.",
+    "page": 51
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 40 m² de surface de plancher, au moins 1 par logement, +1 place visiteur par tranche de 5 logements ; extension de moins de 30 m² sans place.",
+    "page": 52
+  },
+  "espaces_libres": {
+    "texte": "50 % non imperméabilisé et planté, 2 arbres par 100 m² ; lotissements 15 % d'espaces verts communs.",
+    "page": 52
+  },
+  "vigilance": [
+    "Maison neuve possible.",
+    "Hauteur mesurée à l'égout du toit, et non au faîtage, depuis le pied de la façade aval (p.16) ; gabarit de toiture incliné à 35 % au-dessus de l'égout.",
+    "Portails en bordure de voie : pan coupé à 45° et recul de 5 m pour l'arrêt d'un véhicule, sauf impossibilité technique (p.19). Clôtures soumises à déclaration préalable (p.13).",
+    "Commune littorale (loi Littoral citée p.4). PPRI : secteurs rouge et bleu, constructions vulnérables interdites, aléa fort quasi inconstructible ; secteurs inondables et à risque géologique tramés au plan, article R111-2 appliqué (p.17).",
+    "Recul de 3 m minimum de la crête des ouvrages hydrauliques à l'air libre en zone urbaine (p.11). Périmètres de captage (Baou, Lançon, etc.) : prescriptions propres (p.18).",
+    "Éléments de patrimoine repérés en rouge et vert au plan (pièce 3.2) : démolition refusée, seuls rénovation et réhabilitation à l'identique (p.18). Eaux pluviales : rétention de 100 l/m² imperméabilisé, existant compris (p.19, 20).",
+    "Lotissements de moins de 10 ans ou maintenus : règles propres possibles (p.17)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de toute voie, sous-sol compris ; 15 m sur parties des chemins de St Roch et de la Conférence ; 15 m de l'axe des RD11 et 559 hors agglomération",
+    "limites_retrait_min_m": 4,
+    "limites": "H/2 minimum 4 m ; en limite seulement par adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 1.9,
+    "cloture_limite_max_m": 1.9,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "pente proche des voisines, 35 % au plus ; terrasses pour intérêt de composition, 30 % des toitures au plus",
+    "stationnement_logement": "1 place par tranche de 40 m² de surface de plancher, au moins 1 par logement, +1 place visiteur par tranche de 5 logements",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        49
+      ],
+      "hauteur_max_m": [
+        50
+      ],
+      "recul_voie_min_m": [
+        48
+      ],
+      "limites_retrait_min_m": [
+        49
+      ],
+      "pleine_terre_min_pct": [
+        52
+      ],
+      "cloture_voie_max_m": [
+        51
+      ],
+      "cloture_limite_max_m": [
+        51
+      ],
+      "piscine_limite_min_m": [
+        49
+      ]
+    },
+    "secteurs": {},
+    "precisions": "entre bâtiments non accolés : H/2 de la plus haute ; annexes 40 m² d'emprise par logement"
+  }
+}

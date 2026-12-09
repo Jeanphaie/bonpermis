@@ -1,0 +1,225 @@
+{
+ "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF). Plan de zonage et OAP non vus.",
+ "document": {
+  "nom": "PLU d'Osny, règlement écrit (révision, pièce n°5)",
+  "partition": "DU_95476",
+  "gpu_doc_id": "91d1ae94b6318cc0ecaae97f0478f56b",
+  "fichier": "95476_reglement_20260224.pdf",
+  "approbation": "2026-02-24",
+  "communes": [
+   "Osny"
+  ],
+  "idurba": "95476_PLU_20260224"
+ },
+ "zone": "AU",
+ "commune": "Osny",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone à urbaniser de la ZAC de la Demi-Lieue : AUh (logements et équipements), AUi (activités économiques, Oseraie et Croix-Saint-Siméon), AUfa (secteur Sainte-Marie) ; OAP secteur 3",
+  "pages": [
+   183
+  ]
+ },
+ "conditions": {
+  "texte": "AUh : logements admis, 30 % de logements sociaux pour 12 logements ou plus ou plus de 800 m² de surface de plancher, emprise majorée de 20 % pour les rez-de-chaussée commerciaux. AUi et AUfa : logements seulement pour le gardiennage intégré au bâtiment, 80 m²",
+  "pages": [
+   186,
+   187
+  ]
+ },
+ "emprise": {
+  "regle": "AUh 65 %, AUi 60 %, AUfa 50 %",
+  "pages": [
+   188
+  ]
+ },
+ "hauteur": {
+  "regle": "AUh 17 m au faîtage, 14 m à l'égout ou à l'acrotère ; AUi et AUfa 18 m et 15 m ; annexes 3,50 m",
+  "pages": [
+   188,
+   189
+  ]
+ },
+ "recul_voie": {
+  "regle": "marges du plan, à défaut alignement ou recul de 2 m minimum",
+  "pages": [
+   191
+  ]
+ },
+ "limites_separatives": {
+  "regle": "sur une ou plusieurs limites latérales (sans baie) ou retrait de 2,50 m sans baie, L = H/2 et 3 m minimum avec baies ; retrait obligatoire en limite de zone N ; piscines 2,50 m",
+  "min_m": 2.5,
+  "pages": [
+   192,
+   193
+  ]
+ },
+ "entre_constructions": {
+  "regle": "4 m si baies, 2,50 m si aveugles ; non réglementé en AUi",
+  "pages": [
+   193
+  ]
+ },
+ "clotures": {
+  "regle": "AUh 1,80 m ; AUi et AUfa 2,50 m",
+  "pages": [
+   196,
+   197,
+   198
+  ]
+ },
+ "espaces_libres": {
+  "texte": "pleine terre : AUh 15 %, AUi et AUfa 10 %",
+  "pages": [
+   200,
+   201
+  ]
+ },
+ "stationnement": {
+  "texte": "1 place par logement de moins de 35 m², 2 places au-delà (1 par logement près de la gare)",
+  "pages": [
+   203
+  ]
+ },
+ "vigilance": [
+  "Libellé Géoportail « AUFa » = secteur « AUfa » du règlement ; le règlement parle aussi de 1AUh, 1AUf, 1AUi (p.8).",
+  "Maison neuve : seulement en AUh, dans le cadre de la ZAC et de l'OAP ; impossible en AUi et AUfa (gardiennage seulement).",
+  "Texte extrait en deux colonnes mêlées : lecture difficile, valeurs reprises avec soin mais à confirmer sur le PDF pour un dossier réel. Le tableau des destinations (symboles autorisé, sous conditions, interdit) n'est pas lisible dans le texte : destinations déduites des articles 1 et 2.",
+  "Clôtures soumises à déclaration préalable, démolitions à permis de démolir (p.7, 12).",
+  "Hauteur mesurée du sol existant au faîtage ou au haut de l'acrotère (HT), avec une hauteur de façade à l'égout (HF) ; terrains en pente : sections de 20 m (articles 4.2).",
+  "Risques et servitudes : anciennes carrières souterraines (périmètre valant PPR), retrait-gonflement des argiles, canalisations de matières dangereuses, servitudes aéronautiques, voie ferrée (habitation à 20 m au moins des voies ferrées), axes de ruissellement (sous-sols interdits à 10 m de l'axe) (p.11 et articles 2, 4.3).",
+  "Lotissements et divisions : règles appréciées lot par lot (p.11).",
+  "Aucune page OCR ; pages = pages du PDF."
+ ],
+ "regles": {
+  "habitation_neuve": null,
+  "extension_habitation": null,
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 3.5,
+  "recul_voie_min_m": null,
+  "recul_voie": "marges du plan, à défaut alignement ou 2 m minimum",
+  "limites_retrait_min_m": 2.5,
+  "limites": "en limite latérale (sans baie) ou retrait 2,50 m sans baie, L=H/2 min 3 m avec baies",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": 2.5,
+  "toit_plat": "conditions",
+  "pente_toit": "pas de pente chiffrée ; une seule pente pour les petits volumes de moins de 30 m² adossés ; toiture-terrasse végétalisée ou très faible pente admise pour motifs d'intégration ou de développement durable",
+  "stationnement_logement": null,
+  "valeurs_au_plan": [
+   "recul_voie_min_m"
+  ],
+  "pages": {
+   "limites_retrait_min_m": [
+    192
+   ],
+   "piscine_limite_min_m": [
+    192
+   ],
+   "annexe_hauteur_max_m": [
+    189
+   ]
+  },
+  "secteurs": {
+   "AUh": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 65,
+    "hauteur_max_m": 17,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 14,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 1.8,
+    "stationnement_logement": "1 place par logement de moins de 35 m², 2 places au-delà (1 par logement près de la gare)",
+    "pages": {
+     "emprise_max_pct": [
+      188
+     ],
+     "hauteur_max_m": [
+      188
+     ],
+     "hauteur_egout_max_m": [
+      189
+     ],
+     "pleine_terre_min_pct": [
+      201
+     ],
+     "cloture_voie_max_m": [
+      196
+     ]
+    }
+   },
+   "AUi": {
+    "habitation_neuve": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 15,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "pages": {
+     "emprise_max_pct": [
+      188
+     ],
+     "hauteur_max_m": [
+      189
+     ],
+     "hauteur_egout_max_m": [
+      189
+     ],
+     "pleine_terre_min_pct": [
+      201
+     ],
+     "cloture_voie_max_m": [
+      197
+     ],
+     "cloture_limite_max_m": [
+      198
+     ]
+    }
+   },
+   "AUFa": {
+    "habitation_neuve": "non",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 15,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "pages": {
+     "emprise_max_pct": [
+      188
+     ],
+     "hauteur_max_m": [
+      189
+     ],
+     "hauteur_egout_max_m": [
+      189
+     ],
+     "pleine_terre_min_pct": [
+      201
+     ],
+     "cloture_voie_max_m": [
+      197
+     ],
+     "cloture_limite_max_m": [
+      198
+     ]
+    }
+   }
+  }
+ }
+}

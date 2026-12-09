@@ -1,0 +1,152 @@
+{
+  "_doc": "Fiche zone UD établie par Claude (agent) à partir du texte extrait du règlement écrit (185 pages, texte natif). Lu : dispositions communes (p.3 à 17, lexique survolé) et chapitre UD (p.75 à 89), articles 1 à 6 ; articles 7 et 8 (voirie, réseaux) survolés. Schémas de gabarit non vus.",
+  "document": {
+    "nom": "PLU de Maisons-Laffitte, règlement écrit (modification simplifiée n°2 du 7 juin 2021)",
+    "partition": "DU_78358",
+    "gpu_doc_id": "123a118f9c6f3ee8d51b47f1a766524d",
+    "idurba": "78358_PLU_20230313",
+    "fichier": "78358_reglement_20210607.pdf",
+    "approbation": "2023-03-13",
+    "communes": [
+      "Maisons-Laffitte"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Maisons-Laffitte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone principalement résidentielle du « Petit Parc » ; secteur UDa de transition avec le centre-ville, le Parc et le vieux Maisons ; partie en PPRI",
+    "page": 75
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas listé ; garages en annexe adossée à la maison ; annexes à usage d'habitation en limite séparative. Bureaux et commerces seulement intégrés à une habitation.",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "surface_plancher": {
+    "regle": "surface de plancher limitée à 45 % du terrain (L.151-20)",
+    "page": 76
+  },
+  "emprise": {
+    "regle": "UD : 40 % ; UDa : 25 %",
+    "page": 77
+  },
+  "hauteur": {
+    "regle": "12 m au faîtage ou à l'acrotère ; annexes non contiguës en limite : 2,50 m (toit terrasse ou pente < 6°) ; surélévation dans le périmètre de hauteur spécifique : 23 m",
+    "pages": [
+      77,
+      78
+    ]
+  },
+  "recul_voie": {
+    "regle": "4 m minimum",
+    "page": 78
+  },
+  "limites_separatives": {
+    "regle": "L = H min 8 m ; L = H/2 min 2,50 m pour les parties sans baie de pièce principale",
+    "page": 79
+  },
+  "entre_constructions": {
+    "regle": "H min 4 m ; 8 m avec baies principales (habitat)",
+    "page": 80
+  },
+  "toiture": {
+    "texte": "Couronnement en pente de 35 à 45° ; combles à la française obligatoires ; tuile brunie ou ardoise",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "clotures": {
+    "texte": "Sur voie : 2 m au plus, mur bahut de 50 à 60 cm surmonté d'une grille, occultation possible sur les deux tiers de la grille. Entre propriétés : 2 m au plus.",
+    "pages": [
+      82,
+      83
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts 40 %",
+    "page": 85
+  },
+  "stationnement": {
+    "texte": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 1,2 (40 à 60 m²), 1,5 (60 à 100 m²), 2 (100 à 200 m²), 1 par 100 m² au-delà de 200 m²",
+    "page": 86
+  },
+  "vigilance": [
+    "Double limite : 40 % d'emprise (25 % en UDa) et 45 % de surface de plancher.",
+    "Retrait de 8 m face aux baies de pièces principales.",
+    "Maison neuve possible.",
+    "Éléments de patrimoine bâti de rang 1 (démolition interdite) et de rang 2, linéaires végétalisés, EBC et espaces boisés du Parc repérés au plan de zonage (dispositions communes, p.15 à 17).",
+    "« Espaces verts » au sens du PLU : terrains sur terre végétale ou substrat (lexique p.8) ; ce n'est pas de la pleine terre, d'où pleine_terre_min_pct laissé vide et le pourcentage donné en texte.",
+    "Opération de plus de 12 logements ou 800 m² de surface de plancher : logements sociaux exigés (dispositions communes p.15).",
+    "Secteurs affectés par le bruit des infrastructures (annexe 6.e du dossier) ; plan de prévention du risque inondation (annexe 6.g) dans certaines zones.",
+    "Le texte extrait présente des « à » à la place de « a » (police du PDF) ; les chiffres ont été relus. Pages = pages du PDF. Aucune page OCR dans le règlement."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum",
+    "limites_retrait_min_m": 2.5,
+    "limites": "L = H min 8 m ; H/2 min 2,50 m sans baie principale",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "espaces verts 40 %",
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35 à 45°, combles à la française obligatoires",
+    "stationnement_logement": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 1,2 (40 à 60 m²), 1,5 (60 à 100 m²), 2 (100 à 200 m²), 1 par 100 m² au-delà de 200 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        77
+      ],
+      "hauteur_max_m": [
+        77
+      ],
+      "annexe_hauteur_max_m": [
+        78
+      ],
+      "recul_voie_min_m": [
+        78
+      ],
+      "limites_retrait_min_m": [
+        79
+      ],
+      "entre_constructions_min_m": [
+        80
+      ],
+      "cloture_voie_max_m": [
+        82
+      ],
+      "cloture_limite_max_m": [
+        83
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": 25,
+        "pages": {
+          "emprise_max_pct": [
+            77
+          ]
+        }
+      }
+    }
+  }
+}

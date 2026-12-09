@@ -1,0 +1,101 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (99 pages, modifications simplifiées 1 à 4, ancienne nomenclature en 14 articles avec COS). Pages = pages du PDF. Pages lues par OCR : chiffres à recouper avec le PDF. Chapitre 1AU, pages 70 à 78, lu en entier (OCR). OAP n°1 et n°2 : schémas sans texte extractible.",
+  "document": {
+    "nom": "PLU de Château-Thierry, règlement écrit",
+    "partition": "DU_02168",
+    "gpu_doc_id": "e5daedba816f38aa1365bbacd11fd539",
+    "idurba": "02168_PLU_20250909",
+    "fichier": "02168_reglement_20220411.pdf",
+    "communes": [
+      "Château-Thierry"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Château-Thierry",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation principale d'habitat ; secteurs 1AUc (Mare Aubry) et 1AUd (Clos des Vignes)",
+    "page": 70
+  },
+  "interdits": {
+    "texte": "Industrie, agriculture, carrières, camping, HLL, dépôts divers, parcs d'attractions ; commerces de plus de 300 m²",
+    "pages": [
+      70
+    ]
+  },
+  "vigilance": [
+    "Constructions à conformer aux orientations d'aménagement n°1 et n°2 (schémas non lus) : maison possible dans le cadre de l'OAP (p70).",
+    "Accès interdits sur les RD 1003 et 960 (p71).",
+    "Entre constructions : 6 m, ou H/2 min 4 m dans le « secteur 1AU » (p73), formulation OCR ambiguë.",
+    "Clôtures 1,80 m, 2,60 m en fond de parcelle ; sur rue opaque 1,20 m au plus (p75, 76).",
+    "Façades blanches interdites (p75).",
+    "AVAP (site patrimonial remarquable) de Château-Thierry, règlement de 2025 annexé : ses prescriptions s'imposent au PLU dans son périmètre (non lue en détail ici). Vérifier si le terrain est dans le périmètre.",
+    "PPRI de la vallée de la Marne et PPR du ru (PPRICb) annexés : prescriptions supplémentaires en zone inondable (p7).",
+    "Couloirs de bruit le long des voies ferrées et routes classées (p7) ; terrains cultivés en zone urbaine repérés au plan : seuls les abris de 15 m² au plus y sont admis."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "sur la limite d'emprise de la voie ou 3 m minimum ; secteur 1AUc(?) recul maximum 25 m et recul graphique du plan",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux versants ou à la Mansart, tuile plate ou ardoise",
+    "stationnement_logement": "moins de 120 m² : 2 places dont 1 couverte ; au-delà 1 place par 30 m² + visiteurs",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        73
+      ],
+      "hauteur_max_m": [
+        73
+      ],
+      "annexe_hauteur_max_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        72
+      ],
+      "cloture_voie_max_m": [
+        75
+      ],
+      "mur_plein_max_m": [
+        76
+      ]
+    },
+    "secteurs": {
+      "1AUd": {
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            73
+          ]
+        }
+      },
+      "1AUc": {
+        "precisions": "le texte OCR cite un « secteur 1AUe » à recul maximum de 25 m et recul graphique au plan : probablement 1AUc, à vérifier (p72)",
+        "pages": {}
+      }
+    }
+  }
+}

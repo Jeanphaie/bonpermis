@@ -1,0 +1,132 @@
+{
+  "_doc": "Fiche zone UH avec les secteurs UHa (ancienne papeterie, avenue Darblay) et UHb (La Remise du Rousset). Pages = pages du PDF (numéro imprimé = page PDF moins 1). Lu : dispositions générales p.4 à 11 et le chapitre de la zone (articles 1, 2, 6 à 13 ; articles 3, 4, 15, 16 survolés). Annexes du règlement (p.155 et suivantes, en partie OCR) non utilisées.",
+  "document": {
+    "nom": "PLU de Mennecy, règlement de zones (modification n°2)",
+    "partition": "DU_91386",
+    "gpu_doc_id": "cae30b90b736dd91eb41663564bacee4",
+    "idurba": "91386_PLU_20240315",
+    "fichier": "91386_reglement_20240315.pdf",
+    "approbation": "2024-03-15",
+    "communes": [
+      "Mennecy"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Mennecy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "UHa : habitat diversifié, équipements, activités tertiaires ; UHb : quartier durable à dominante d'habitat, toute opération avec au moins 25 % de logements sociaux.",
+    "page": 98
+  },
+  "interdits": {
+    "texte": "ICPE incompatibles, entrepôts, industrie, agriculture nouvelle ; en UHb hôtels.",
+    "page": 99
+  },
+  "recul_voie": {
+    "regle": "UHa : alignement ou retrait de 2 m minimum ; UHb : alignement ou retrait de 6 m minimum, sauf marge du plan",
+    "page": 103
+  },
+  "limites_separatives": {
+    "regle": "sur une seule limite ou en retrait : 2 m en UHa ; demi-hauteur à l'égout, 3 m minimum en UHb",
+    "page": 103
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 103
+  },
+  "hauteur": {
+    "regle": "UHa : 12 m à l'égout ou à l'acrotère (R+3+C) ; UHb : 13 m au faîtage (R+2+C) ; annexes 5 m",
+    "page": 103
+  },
+  "clotures": {
+    "texte": "Pas de hauteur générale dans le chapitre UH ; en limite des espaces naturels ou agricoles, grillage de 2 m au plus et/ou haies.",
+    "page": 104
+  },
+  "stationnement": {
+    "texte": "2 places par logement ; 1 place pour un logement social ou un logement de 25 m² au plus.",
+    "page": 104
+  },
+  "espaces_libres": {
+    "texte": "30 % du terrain en espaces verts ; 1 arbre par 200 m².",
+    "page": 106
+  },
+  "vigilance": [
+    "Maison neuve possible en UHa ; en UHb sous condition de 25 % de logements sociaux par opération.",
+    "Plan de zonage non disponible ici : hauteurs à l'égout fixées au document graphique (les libellés longs du Géoportail portent une étiquette chiffrée de hauteur, ex. « UAa 10m », qui n'est qu'une des valeurs possibles), marges de recul, cœurs d'îlot, éléments protégés, lisières de 50 m des massifs boisés (p.10).",
+    "PPRI de la vallée de l'Essonne (sous-sols interdits dans ses zones), périmètre des monuments historiques et PDA (avis conforme de l'ABF), aqueduc de la Vanne, canalisations de gaz, enveloppes d'alerte zones humides, retrait-gonflement des argiles, remontées de nappe (p.4 à 10 et article 2 des zones).",
+    "Clôtures et ravalements soumis à déclaration préalable ; démolitions soumises à permis de démolir (p.8).",
+    "Lotissement de moins de 10 ans : son règlement s'applique (p.4). Majorations de volume (logement social 50 %, performance énergétique 30 %) possibles dans les secteurs repérés au plan.",
+    "Logements neufs : surfaces minimales séjour-cuisine (23 à 31 m² du T1 au T5), hauteur sous plafond 2,50 m (article 2 des zones)."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        103
+      ]
+    },
+    "secteurs": {
+      "UHa": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+3+C",
+        "recul_voie": "alignement ou retrait de 2 m minimum",
+        "limites_retrait_min_m": 2,
+        "limites": "sur une limite ou retrait 2 m",
+        "pages": {
+          "hauteur_max_m": [
+            103
+          ],
+          "limites_retrait_min_m": [
+            103
+          ]
+        }
+      },
+      "UHb": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie": "alignement ou retrait de 6 m minimum",
+        "limites_retrait_min_m": 3,
+        "limites": "sur une limite ou retrait H/2 à l'égout min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            103
+          ],
+          "limites_retrait_min_m": [
+            103
+          ]
+        }
+      }
+    }
+  }
+}

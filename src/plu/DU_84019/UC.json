@@ -1,0 +1,130 @@
+{
+  "_doc": "Fiche générée par Claude (agent) depuis le texte OCR du règlement (78 pages, TOUTES en OCR). Pages = pages du PDF (= numéro imprimé « n/77 »). Les articles des zones UA, UB, UC et UD sont présentés en tableaux à colonnes UA | UB | UC | UD : l'OCR a conservé les croix mais pas leur colonne, l'attribution d'une règle à une zone est donc déduite (ordre des croix, logique de densité) et doit être vérifiée sur le PDF. Chiffres lus en OCR.",
+  "document": {
+    "nom": "PLU de Bollène, règlement (modification simplifiée n°1)",
+    "partition": "DU_84019",
+    "gpu_doc_id": "e0d283825044bd899437ea1a74691d56",
+    "idurba": "84019_PLU_20251027",
+    "fichier": "84019_reglement_20251027.pdf",
+    "approbation": "2025-10-27",
+    "communes": [
+      "Bollène"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone mixte de deuxième couronne, forte densité.",
+    "page": 5
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole et forestière, entrepôt (selon zones), lotissements d'activités, dépôts, ICPE non visées à l'article 2, carrières, HLL, mobil-homes, caravanes, camping, parcs d'attractions. ICPE admises si liées à la vie des habitants.",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  "emprise": {
+    "texte": "Non réglementée (article U9).",
+    "page": 10
+  },
+  "toiture": {
+    "texte": "Tuiles canal, pentes de 25 à 35 % ; toitures terrasses interdites sauf annexes ou impossibilité technique ; faîtages parallèles aux voies et aux maisons voisines.",
+    "pages": [
+      10,
+      11
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par logement de moins de 60 m², 2 places au-delà (ou 1 place par tranche de 50 m² selon la zone) ; 1 place par logement aidé ; opérations de 5 logements et plus : 1 place visiteur par logement en plus.",
+    "page": 13
+  },
+  "recul_voie": {
+    "texte": "3 m minimum des voies et emprises publiques (sauf indication graphique) ; piscines non couvertes à 2 m ; 6 m des berges.",
+    "pages": [
+      8,
+      9
+    ]
+  },
+  "limites_separatives": {
+    "texte": "L = H/2 avec un minimum de 3 m ; 6 m le long d'un fossé ou cours d'eau ; constructions de moins de 3,50 m au faîtage en limite si longueur cumulée de 10 ou 12 m au plus.",
+    "page": 9
+  },
+  "hauteur": {
+    "texte": "10 m à l'égout et 12 m au faîtage (attribution de colonne incertaine).",
+    "page": 10
+  },
+  "clotures": {
+    "texte": "2 m maximum ; mur-bahut de 0,50 m conseillé ; murs pleins traditionnels admis jusqu'à 2 m.",
+    "page": 12
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts d'au moins 15 % de l'unité foncière avec 1 arbre de tige par 50 m² (attribution UC déduite).",
+    "page": 14
+  },
+  "vigilance": [
+    "Attribution de la règle à la zone déduite de l'ordre des croix du tableau UA | UB | UC | UD, colonnes perdues à l'OCR : à vérifier sur le PDF. 15 % d'espaces verts attribués à UC et 30 % à UD (p.14).",
+    "Toutes les pages sont des pages OCR : chiffres à confirmer sur le PDF avant dépôt.",
+    "PPRi du Rhône (2000) et du Lez (2006), zone inondable du Lauzon (plancher à +0,20 m de la cote de référence, ou +0,50 m du terrain naturel si inconnue), PPRIF du massif d'Uchaux, risques technologiques (Tricastin), argiles, sismicité, ruissellement : chapitre 5, dispositions les plus restrictives (p.54 et suivantes).",
+    "Éléments bâtis et paysagers protégés (L.151-19, L.151-23) au plan : chapitre 6.",
+    "Le règlement suit le code de l'urbanisme antérieur au 1er janvier 2016 (articles 1 à 16) (p.3)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum ; piscines 2 m",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; petites constructions (< 3,50 m) en limite",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "interdit",
+    "pente_toit": "tuile canal, 25 à 35 % ; terrasse seulement pour annexes",
+    "stationnement_logement": "1 place si < 60 m², 2 places au-delà (à vérifier par zone)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        10
+      ],
+      "hauteur_egout_max_m": [
+        10
+      ],
+      "recul_voie_min_m": [
+        8
+      ],
+      "limites_retrait_min_m": [
+        9
+      ],
+      "entre_constructions_min_m": [
+        10
+      ],
+      "pleine_terre_min_pct": [
+        14
+      ],
+      "cloture_voie_max_m": [
+        12
+      ],
+      "cloture_limite_max_m": [
+        12
+      ],
+      "mur_plein_max_m": [
+        12
+      ]
+    },
+    "secteurs": {}
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "_doc": "Fiche zone UH établie par Claude (agent) à partir du texte extrait du règlement écrit (185 pages, texte natif). Lu : dispositions communes (p.3 à 17, lexique survolé) et chapitre UH (p.108 à 125), articles 1 à 6 ; articles 7 et 8 (voirie, réseaux) survolés. Schémas de gabarit non vus.",
+  "document": {
+    "nom": "PLU de Maisons-Laffitte, règlement écrit (modification simplifiée n°2 du 7 juin 2021)",
+    "partition": "DU_78358",
+    "gpu_doc_id": "123a118f9c6f3ee8d51b47f1a766524d",
+    "idurba": "78358_PLU_20230313",
+    "fichier": "78358_reglement_20210607.pdf",
+    "approbation": "2023-03-13",
+    "communes": [
+      "Maisons-Laffitte"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Maisons-Laffitte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartier nord du Parc du Château, résidentiel ; UHa terrains déjà bâtis au 1er janvier 1981 et de moins de 1 000 m² ; UHb deux grandes parcelles (AN 41 et AN 34)",
+    "page": 108
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas listé ; industrie ; ICPE ; camping ; carrières ; buttes ; dépôts de véhicules ; vitrines ; garages adossés ; annexes d'habitation en limite. Habitation, équipements, bureaux et commerces discrets, activités hippiques admis.",
+    "pages": [
+      109,
+      110
+    ]
+  },
+  "surface_plancher": {
+    "regle": "UH : 25 % ; UHa : 27 % ; UHb : 30 %",
+    "page": 111
+  },
+  "emprise": {
+    "regle": "UH : 20 % des 2 000 premiers m² plus 10 % du surplus ; UHa et UHb : 30 %",
+    "page": 111
+  },
+  "hauteur": {
+    "regle": "UH et UHb : 10 m ; UHa : 9 m, au faîtage ou à l'acrotère ; annexes non contiguës en limite 2,50 m",
+    "page": 113
+  },
+  "recul_voie": {
+    "regle": "6,50 m minimum ; plus de 9 m de haut : recul égal à la hauteur (sauf UHa)",
+    "page": 113
+  },
+  "limites_separatives": {
+    "regle": "UH et UHb : 6 m, 8 m avec baies. UHa : 500 m² au plus, 3 m ou en limite ; plus de 500 m², 4 m ; 8 m avec baies. Division : 6 m de la limite de division",
+    "page": 114
+  },
+  "entre_constructions": {
+    "regle": "au moins la différence d'altitude, min 4 m ; 12 m entre deux habitations non contiguës",
+    "page": 115
+  },
+  "clotures": {
+    "texte": "Sur voie : 2,20 m au plus, mur bahut de 0,80 m au plus surmonté d'une grille ; grillages végétalisés ou doublés d'une haie admis ; pare-vues entre 1 m et 1,90 m du sol ; portails pleins admis. Entre propriétés : 2,20 m au plus.",
+    "page": 117
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts UH 70 %, UHa et UHb 60 % ; après division, espace libre de 12 m sur 16 m en vis-à-vis",
+    "pages": [
+      119,
+      120
+    ]
+  },
+  "stationnement": {
+    "texte": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 2 (40 à 100 m²), 3 (100 à 200 ou 300 m² selon la zone), 1 par 100 m² au-delà de 300 m²",
+    "pages": [
+      121,
+      122
+    ]
+  },
+  "vigilance": [
+    "Cahier des charges du Parc de 1834.",
+    "PPRI sur une partie de la zone.",
+    "Maison neuve possible.",
+    "Éléments de patrimoine bâti de rang 1 (démolition interdite) et de rang 2, linéaires végétalisés, EBC et espaces boisés du Parc repérés au plan de zonage (dispositions communes, p.15 à 17).",
+    "« Espaces verts » au sens du PLU : terrains sur terre végétale ou substrat (lexique p.8) ; ce n'est pas de la pleine terre, d'où pleine_terre_min_pct laissé vide et le pourcentage donné en texte.",
+    "Opération de plus de 12 logements ou 800 m² de surface de plancher : logements sociaux exigés (dispositions communes p.15).",
+    "Secteurs affectés par le bruit des infrastructures (annexe 6.e du dossier) ; plan de prévention du risque inondation (annexe 6.g) dans certaines zones.",
+    "Le texte extrait présente des « à » à la place de « a » (police du PDF) ; les chiffres ont été relus. Pages = pages du PDF. Aucune page OCR dans le règlement."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": 6.5,
+    "recul_voie": "6,50 m minimum ; hauteur > 9 m : recul égal à la hauteur (hors UHa)",
+    "limites_retrait_min_m": 6,
+    "limites": "6 m minimum, 8 m avec baies de pièces principales",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "espaces verts 70 % (UHa, UHb 60 %)",
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 2 (40 à 100 m²), 3 (100 à 200 ou 300 m² selon la zone), 1 par 100 m² au-delà de 300 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        113
+      ],
+      "annexe_hauteur_max_m": [
+        113
+      ],
+      "recul_voie_min_m": [
+        113
+      ],
+      "limites_retrait_min_m": [
+        114
+      ],
+      "entre_constructions_min_m": [
+        115
+      ],
+      "cloture_voie_max_m": [
+        117
+      ],
+      "cloture_limite_max_m": [
+        117
+      ],
+      "mur_plein_max_m": [
+        117
+      ]
+    },
+    "secteurs": {
+      "UHa": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "limites_retrait_min_m": 3,
+        "limites": "terrain de 500 m² au plus : 3 m ou en limite ; plus de 500 m² : 4 m ; 8 m avec baies",
+        "pleine_terre": "espaces verts 60 %",
+        "pages": {
+          "emprise_max_pct": [
+            111
+          ],
+          "hauteur_max_m": [
+            113
+          ],
+          "limites_retrait_min_m": [
+            114
+          ]
+        }
+      },
+      "UHb": {
+        "emprise_max_pct": 30,
+        "pleine_terre": "espaces verts 60 %",
+        "pages": {
+          "emprise_max_pct": [
+            111
+          ]
+        }
+      }
+    },
+    "emprise_texte": "20 % des 2 000 premiers m² + 10 % du surplus"
+  }
+}

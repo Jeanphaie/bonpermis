@@ -1,0 +1,146 @@
+{
+  "_doc": "Fiche générée par Claude (agent) depuis le texte OCR du règlement (78 pages, TOUTES en OCR). Pages = pages du PDF (= numéro imprimé « n/77 »). Les articles des zones UA, UB, UC et UD sont présentés en tableaux à colonnes UA | UB | UC | UD : l'OCR a conservé les croix mais pas leur colonne, l'attribution d'une règle à une zone est donc déduite (ordre des croix, logique de densité) et doit être vérifiée sur le PDF. Chiffres lus en OCR.",
+  "document": {
+    "nom": "PLU de Bollène, règlement (modification simplifiée n°1)",
+    "partition": "DU_84019",
+    "gpu_doc_id": "e0d283825044bd899437ea1a74691d56",
+    "idurba": "84019_PLU_20251027",
+    "fichier": "84019_reglement_20251027.pdf",
+    "approbation": "2025-10-27",
+    "communes": [
+      "Bollène"
+    ]
+  },
+  "zone": "UZ",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC Pan Euro Parc : UZi1 logistique et activités artisanales et industrielles, UZi2 hauteur moindre et densité plus forte, UZa propriétés bâties existantes.",
+    "page": 24
+  },
+  "interdits": {
+    "texte": "UZi1, UZi2 : habitation seulement pour direction, surveillance ou gardiennage ; commerce, artisanat, bureaux non liés à la logistique interdits. UZa : aménagement et extension des habitations existantes sans nouveau logement ; transformation d'annexes sans nouveau logement.",
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "recul_voie": {
+    "texte": "5 m minimum de l'emprise des voies, sauf indication graphique.",
+    "page": 27
+  },
+  "limites_separatives": {
+    "texte": "UZi : 15 m des limites de ZAC ou de zone, 5 m minimum à l'intérieur. UZa : L = H/2, 5 m minimum.",
+    "page": 27
+  },
+  "emprise": {
+    "texte": "UZi1 50 % ; UZi2 70 % ; UZa non réglementée.",
+    "page": 27
+  },
+  "hauteur": {
+    "texte": "UZi1 20 m (30 m pour équipements techniques) ; UZi2 25 m (texte OCR « 45 25 mètres », 25 m retenu) ; UZa 7 m à l'égout pour l'habitation, 12 m pour les autres constructions.",
+    "page": 28
+  },
+  "clotures": {
+    "texte": "2 m maximum, grilles ou grillage vert.",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve : UZa seulement extension de l'existant sans nouveau logement (p.25).",
+    "UZi2 : hauteur lue « 45 25 mètres » (correction barrée probable, 25 m) en page OCR (p.28).",
+    "Toutes les pages sont des pages OCR : chiffres à confirmer sur le PDF avant dépôt.",
+    "PPRi du Rhône (2000) et du Lez (2006), zone inondable du Lauzon (plancher à +0,20 m de la cote de référence, ou +0,50 m du terrain naturel si inconnue), PPRIF du massif d'Uchaux, risques technologiques (Tricastin), argiles, sismicité, ruissellement : chapitre 5, dispositions les plus restrictives (p.54 et suivantes).",
+    "Éléments bâtis et paysagers protégés (L.151-19, L.151-23) au plan : chapitre 6.",
+    "Le règlement suit le code de l'urbanisme antérieur au 1er janvier 2016 (articles 1 à 16) (p.3)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "UZi : 15 m des limites de ZAC, 5 m sinon ; UZa : L=H/2 min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        27
+      ],
+      "limites_retrait_min_m": [
+        27
+      ],
+      "cloture_voie_max_m": [
+        28
+      ],
+      "cloture_limite_max_m": [
+        28
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "hauteur_egout_max_m": 7,
+        "hauteur_point": "egout",
+        "precisions": "habitation : 7 m à l'égout ; autres 12 m ; extension sans nouveau logement",
+        "pages": {
+          "hauteur_egout_max_m": [
+            28
+          ]
+        }
+      },
+      "UZi1": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 20,
+        "hauteur_point": "point_haut",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            27
+          ],
+          "hauteur_max_m": [
+            28
+          ],
+          "entre_constructions_min_m": [
+            27
+          ]
+        }
+      },
+      "UZi2": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 25,
+        "hauteur_point": "point_haut",
+        "entre_constructions_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            27
+          ],
+          "hauteur_max_m": [
+            28
+          ],
+          "entre_constructions_min_m": [
+            27
+          ]
+        }
+      }
+    }
+  }
+}

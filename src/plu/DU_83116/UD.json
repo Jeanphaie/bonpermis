@@ -1,0 +1,193 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement (82 pages, aucune page OCR). Pages = pages du PDF (identiques à la pagination imprimée). Lu : dispositions générales (pages 3 à 9) et chapitre de la zone (articles 1 à 9 en entier, 10 à 12 pour toitures, clôtures, stationnement, espaces libres).",
+  "document": {
+    "nom": "PLU de Saint-Maximin-la-Sainte-Baume, règlement (modification n°3, pages 53 à 59 titrées modification n°5)",
+    "partition": "DU_83116",
+    "gpu_doc_id": "f2c8506968835c94d161b54f719787c6",
+    "fichier": "83116_reglement_20240715.pdf",
+    "communes": [
+      "Saint-Maximin-la-Sainte-Baume"
+    ],
+    "idurba": "83116_PLU_20240715"
+  },
+  "zone": "UD",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs pavillonnaires de seconde couronne, vocation principale d'habitat ; UDa : opération d'aménagement achevée ; UDb et UDc : densité plus faible ; UDru : renouvellement urbain (mixité sociale type 1, 30 %)",
+    "page": 29
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole et forestière, dépôts, ICPE autres que celles de l'article 2, HLL, caravanes, camping.",
+    "page": 29
+  },
+  "conditions": {
+    "texte": "Artisanat et ICPE compatibles avec l'habitat ; affouillements liés aux constructions.",
+    "page": 29
+  },
+  "emprise": {
+    "regle": "15 % de la superficie du terrain, y compris terrains issus de division ; extension d'une construction dépassant déjà ce taux : +30 % de l'emprise initiale",
+    "max_pct": 15,
+    "pages": [
+      31
+    ]
+  },
+  "hauteur": {
+    "regle": "UD, UDa, UDb, UDc : 1 niveau, 5 m au plus ; 2 niveaux et 7 m admis sur 30 % de l'emprise au sol de la construction ; UDru : 2 niveaux, 7 m ; mesurée du point le plus bas de la base de chaque façade jusqu'à l'égout des couvertures ; au-dessus, seulement la toiture (plan incliné à 35 % au plus depuis l'égout) et les cheminées",
+    "max_m": null,
+    "point": "égout",
+    "pages": [
+      32
+    ]
+  },
+  "recul_voie": {
+    "regle": "hors espaces urbanisés : 100 m de l'axe de l'A8, 75 m de la RDN7, RD560 et RD3 ; en espace urbanisé : A8 50 m (habitation) ou 40 m, 15 m de l'axe des routes départementales, 6 m de l'axe des autres voies",
+    "min_m": null,
+    "pages": [
+      31
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L = H/2, 3,50 m minimum ; en limite si 3,20 m de haut au plus, adossement, ou jumelées ou en bande",
+    "min_m": 3.5,
+    "pages": [
+      31
+    ]
+  },
+  "toiture": {
+    "texte": "Toitures simples, généralement à deux pentes opposées ; tuiles rondes « canal » de la couleur des tuiles environnantes, tuiles plates mécaniques interdites ; débords en corniche ou génoise ; toitures terrasses admises seulement dans un projet d'ensemble garantissant l'intégration, plantées, gravillonnées ou dallées.",
+    "pages": [
+      32
+    ]
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "aussi discrètes que possible, 1,80 m au plus : haies vives éventuellement doublées d'un grillage, claires-voies, murs pleins ou murs bahut surmontés d'un grillage ; enduits identiques aux façades ; pas de gêne à la visibilité aux carrefours",
+    "pages": [
+      32
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 70 m² de surface de plancher ; 25 m² par place, accès compris ; parcs de plus de 500 m² plantés",
+    "pages": [
+      33
+    ]
+  },
+  "espaces_libres": {
+    "texte": "60 % au moins du terrain en espace non imperméabilisé et planté (1 arbre par 100 m²) ; un tiers commun dans les opérations de plus de 5 logements",
+    "pages": [
+      33
+    ]
+  },
+  "vigilance": [
+    "Hauteur UD, UDa, UDb, UDc : 5 m et un niveau, 7 m sur 30 % seulement de l'emprise : pas de valeur unique (hauteur_texte).",
+    "Pleine terre : part du terrain libre de toute construction et de toute imperméabilisation (terrasses, accès, stationnement).",
+    "UDru : secteurs d'intérêt paysager non aedificandi au plan ; mixité sociale 30 %.",
+    "Maison neuve possible, avec emprise faible (10 à 25 %).",
+    "Cônes de vue sur la Basilique au plan : notice paysagère justifiant l'intégration (dispositions générales p.6).",
+    "Canalisations de gaz et pipeline reportées au plan ; emplacements réservés inconstructibles.",
+    "Piscines : dispositif de traitement des eaux de filtration obligatoire (p.9)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 15,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "1 niveau (2 niveaux sur 30 % de l'emprise au sol) ; UDru : 2 niveaux",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "hors espaces urbanisés : 100 m de l'axe de l'A8, 75 m de la RDN7, RD560 et RD3 ; en espace urbanisé : A8 50 m (habitation) ou 40 m, 15 m de l'axe des routes départementales, 6 m de l'axe des autres voies",
+    "limites_retrait_min_m": 3.5,
+    "limites": "L = H/2, 3,50 m minimum ; en limite si 3,20 m de haut au plus, adossement, ou jumelées ou en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 60,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pentes opposées, tuile canal ; terrasse seulement en projet d'ensemble",
+    "stationnement_logement": "1 place par tranche de 70 m² de surface de plancher",
+    "hauteur_texte": "5 m à l'égout, 7 m admis sur 30 % de l'emprise au sol de la construction",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        31
+      ],
+      "pleine_terre_min_pct": [
+        33
+      ],
+      "cloture_voie_max_m": [
+        32
+      ],
+      "cloture_limite_max_m": [
+        32
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": 20,
+        "pleine_terre_min_pct": 50,
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "pleine_terre_min_pct": [
+            33
+          ]
+        }
+      },
+      "UDb": {
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "pleine_terre_min_pct": [
+            33
+          ]
+        }
+      },
+      "UDc": {
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "pleine_terre_min_pct": [
+            33
+          ]
+        }
+      },
+      "UDru": {
+        "emprise_max_pct": 25,
+        "pleine_terre_min_pct": 50,
+        "hauteur_max_m": 7,
+        "hauteur_niveaux": "2 niveaux",
+        "hauteur_texte": null,
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "pleine_terre_min_pct": [
+            33
+          ],
+          "hauteur_max_m": [
+            32
+          ]
+        }
+      }
+    }
+  }
+}

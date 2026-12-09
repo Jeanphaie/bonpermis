@@ -1,0 +1,138 @@
+{
+  "_doc": "Fiche zone UI établie par Claude (agent) à partir du texte extrait du règlement écrit (177 pages, texte natif). Lu : titre I (dispositions générales, p.4 à 8) et chapitre UI (p.89 à 109). Annexes non lues (définitions, argiles, listes).",
+  "document": {
+    "nom": "PLU de Fleury-Mérogis, règlement écrit (mise en compatibilité)",
+    "partition": "DU_91235",
+    "gpu_doc_id": "af2c07d7f8fbd69550d484acac816242",
+    "idurba": "91235_PLU_20260701",
+    "fichier": "91235_reglement_20260701.pdf",
+    "approbation": "2026-07-01",
+    "communes": [
+      "Fleury-Mérogis"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Fleury-Mérogis",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités : UIa zones industrielles et commerciales des Ciroliers et de la Croix-Blanche ; UIb zone industrielle des Radars et de l'Hôtel-Dieu",
+    "page": 89
+  },
+  "interdits": {
+    "texte": "Habitation, sauf logement intégré au volume du bâtiment d'activité et nécessaire à la surveillance ou au gardiennage",
+    "page": 90
+  },
+  "recul_voie": {
+    "regle": "3 m minimum ; marges de recul de l'A6 au plan, 20 m de la RN104 et ses bretelles, 10 m de la RD19, 3 m du TCSP en UIa",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UIa : retrait obligatoire si terrain de 2 000 m² ou plus, sinon en limite possible ; retrait H/2 min 5 m. UIb : en limite possible (sans baies) ou H/2 min 3 m",
+    "page": 97
+  },
+  "emprise": {
+    "regle": "UIa : 0,60 ; UIb : 0,65",
+    "page": 98
+  },
+  "hauteur": {
+    "regle": "UIa : 16 m ; UIb : 20 m de hauteur totale",
+    "page": 99
+  },
+  "clotures": {
+    "texte": "2 m au plus ; UIa : treillis soudé vert foncé de 2 m doublé de haie ; UIb : clôture imposée",
+    "page": 102
+  },
+  "espaces_libres": {
+    "texte": "10 % de pleine terre ; plan des espaces extérieurs joint au permis",
+    "page": 107
+  },
+  "vigilance": [
+    "Pas de maison neuve : seul un logement de gardiennage intégré au bâtiment d'activité est admis.",
+    "Retrait-gonflement des argiles sur toute la zone : précautions en annexe III du règlement.",
+    "Espaces verts protégés et constructions remarquables repérés au plan de zonage : règles propres (articles 2, 11 et 13).",
+    "Pages : numéros de page du PDF (le numéro imprimé en pied de page est inférieur de 1). Texte natif, aucune page OCR. Les schémas de gabarit ne sont pas lisibles dans le texte.",
+    "L'article 13 renvoie à un « article 13 Chapitre VII du titre I » qui n'existe pas dans le sommaire du titre I (chapitres I à VI) : renvoi sans objet ou page manquante.",
+    "Le pied de page parle d'une mise en compatibilité approuvée le 19/03/2024 ; le Géoportail date le document du 01/07/2026."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum, marges plus fortes le long de l'A6, de la RN104 et de la RD19",
+    "limites_retrait_min_m": null,
+    "limites": "UIa : H/2 min 5 m ; UIb : en limite ou H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        95
+      ],
+      "pleine_terre_min_pct": [
+        107
+      ],
+      "cloture_voie_max_m": [
+        102
+      ],
+      "cloture_limite_max_m": [
+        102
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 16,
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            98
+          ],
+          "hauteur_max_m": [
+            99
+          ],
+          "limites_retrait_min_m": [
+            97
+          ]
+        }
+      },
+      "UIb": {
+        "emprise_max_pct": 65,
+        "hauteur_max_m": 20,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            98
+          ],
+          "hauteur_max_m": [
+            99
+          ],
+          "limites_retrait_min_m": [
+            97
+          ]
+        }
+      }
+    }
+  }
+}

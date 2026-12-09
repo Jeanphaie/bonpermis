@@ -1,0 +1,112 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (99 pages, modifications simplifiées 1 à 4, ancienne nomenclature en 14 articles avec COS). Pages = pages du PDF. Chapitre UD, pages 39 à 47 (texte extrait, modification simplifiée n°3, quelques trous).",
+  "document": {
+    "nom": "PLU de Château-Thierry, règlement écrit",
+    "partition": "DU_02168",
+    "gpu_doc_id": "e5daedba816f38aa1365bbacd11fd539",
+    "idurba": "02168_PLU_20250909",
+    "fichier": "02168_reglement_20220411.pdf",
+    "communes": [
+      "Château-Thierry"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Château-Thierry",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à dominante pavillonnaire ; secteurs UDb (hauteur 9 m) et UDc (recul 3 m, 2 places par logement)",
+    "page": 39
+  },
+  "interdits": {
+    "texte": "Industrie, agriculture, carrières, camping, HLL, dépôts divers ; abris de jardin 10 m² au plus, un par unité foncière",
+    "pages": [
+      39
+    ]
+  },
+  "vigilance": [
+    "Continuité sur rue par mur ou clôture obligatoire (sauf UDc) (p41).",
+    "Clôtures 1,80 m, 2,60 m en fond de parcelle ; sur rue opaque 1,20 m au plus (p45).",
+    "Façades blanches interdites (p44).",
+    "Mur d'enceinte de la prison : constructions et arbres interdits à moins de 6 m, pas de vue directe (p42, 47).",
+    "Maison neuve possible.",
+    "AVAP (site patrimonial remarquable) de Château-Thierry, règlement de 2025 annexé : ses prescriptions s'imposent au PLU dans son périmètre (non lue en détail ici). Vérifier si le terrain est dans le périmètre.",
+    "PPRI de la vallée de la Marne et PPR du ru (PPRICb) annexés : prescriptions supplémentaires en zone inondable (p7).",
+    "Couloirs de bruit le long des voies ferrées et routes classées (p7) ; terrains cultivés en zone urbaine repérés au plan : seuls les abris de 15 m² au plus y sont admis."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum (UDc 3 m) ; moins, voire alignement, si implantation sur une limite latérale ou continuité bâtie voisine",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 min 3 m ; 6 m du mur de la prison",
+    "entre_constructions_min_m": 6,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux versants ou à la Mansart, tuile plate ou ardoise",
+    "stationnement_logement": "moins de 120 m² : 2 places dont 1 couverte ; au-delà 1 place par 30 m² + visiteurs ; UDc : 2 places par logement",
+    "pages": {
+      "emprise_max_pct": [
+        42
+      ],
+      "hauteur_max_m": [
+        42
+      ],
+      "annexe_hauteur_max_m": [
+        43
+      ],
+      "limites_retrait_min_m": [
+        42
+      ],
+      "entre_constructions_min_m": [
+        42
+      ],
+      "cloture_voie_max_m": [
+        45
+      ],
+      "mur_plein_max_m": [
+        45
+      ]
+    },
+    "secteurs": {
+      "UDb": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            42
+          ]
+        }
+      },
+      "UDc": {
+        "recul_voie_min_m": 3,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "recul_voie_min_m": [
+            41
+          ],
+          "hauteur_max_m": [
+            43
+          ]
+        }
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_doc": "Pages = pages du PDF du règlement (texte extrait, pas d'OCR ; numéro imprimé identique). Les zones IUA et IIUA du règlement correspondent aux libellés 1UA et 2UA du Géoportail. Lu : zone UX p.71 à 76.",
+  "document": {
+    "nom": "PLU de La Valette-du-Var, règlement (modification simplifiée n°6)",
+    "partition": "DU_83144",
+    "gpu_doc_id": "9d4daed5649c358cf4d5436ec11ea386",
+    "idurba": "83144_PLU_20260917",
+    "fichier": "83144_reglement_20260917.pdf",
+    "approbation": "2026-09-17",
+    "communes": [
+      "La Valette-du-Var"
+    ]
+  },
+  "zone": "UX",
+  "commune": "La Valette-du-Var",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; UXa quartier de la Coupiane ; UXc abords de l'A57, tertiaire et artisanat",
+    "page": 71
+  },
+  "interdits": {
+    "texte": "Habitation sauf gardiennage ; agricole ; dépôts ; industrie ; carrières ; HLL, caravanes, camping.",
+    "page": 71
+  },
+  "conditions": {
+    "texte": "Habitation seulement pour la surveillance et le gardiennage des établissements.",
+    "page": 71
+  },
+  "recul_voie": {
+    "regle": "A57 40 m de l'axe (50 m habitation), bretelles 25 à 35 m, RD 86 15 m, autres voies 5 m",
+    "min_m": 5,
+    "page": 73
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum et au moins la différence d'altitude moins 4 m ; en limite pour bâtiments jointifs, adossement ou 3,50 m à l'égout",
+    "min_m": 4,
+    "page": 74
+  },
+  "entre_constructions": {
+    "regle": "hauteur de la plus haute, 5 m minimum",
+    "min_m": 5,
+    "page": 74
+  },
+  "emprise": {
+    "regle": "40 % (UX et UXa), 50 % (UXc)",
+    "page": 74
+  },
+  "hauteur": {
+    "regle": "à l'égout : 8 m (UX, UXa), 9 m (UXc) ; hôtels 15 m (10 m en UXa)",
+    "page": 75
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts : 20 % en UXa, 15 % en UX et UXc.",
+    "page": 76
+  },
+  "vigilance": [
+    "PPR mouvements de terrain (1989) : report indicatif au zonage, zone rouge inconstructible, zone bleue avec prescriptions (p.6).",
+    "PPRT du site militaire de Tourris, zones de bruit, sismicité 2 (p.6, 7).",
+    "Hauteurs mesurées à l'égout des toitures, depuis le terrain existant ; relevé altimétrique obligatoire.",
+    "Maison neuve non admise (gardiennage seulement)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 8,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m ; 15 m de l'axe de la RD 86 ; 40 à 50 m de l'axe de l'A57",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m min et dénivelé moins 4 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement de fonction",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        74
+      ],
+      "hauteur_max_m": [
+        75
+      ],
+      "recul_voie_min_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        74
+      ],
+      "entre_constructions_min_m": [
+        74
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 8,
+        "pages": {
+          "emprise_max_pct": [
+            74
+          ],
+          "hauteur_max_m": [
+            75
+          ]
+        }
+      },
+      "UXc": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "pages": {
+          "emprise_max_pct": [
+            74
+          ],
+          "hauteur_max_m": [
+            75
+          ]
+        }
+      }
+    }
+  }
+}

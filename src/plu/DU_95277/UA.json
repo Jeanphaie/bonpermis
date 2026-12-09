@@ -1,0 +1,104 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (167 pages ; pages 25, 42 et 58 en OCR, presque vides). Pages = pages du PDF. Lus : présentation des zones (p5, 6), lexique par recherche ciblée, et articles 1, 2, 4 à 9, 12, 14 et 15 de la zone (recherche ciblée pour 9 à 15). OAP, plans, PEB et PSA non lus. Chapitre UA, pages 26 à 41.",
+  "document": {
+    "nom": "PLU de Gonesse, règlement écrit (modification n°5)",
+    "partition": "DU_95277",
+    "gpu_doc_id": "0a379107df390e0f86c4865e36ea4cb4",
+    "idurba": "95277_PLU_20261023",
+    "fichier": "95277_reglement_20251031.pdf",
+    "communes": [
+      "Gonesse"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Gonesse",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville ancien au nord et au sud du Croult, alignement continu ; secteur UAcdt (îlots du Contrat de développement territorial où des logements neufs sont admis en zone C du PEB)",
+    "page": 26
+  },
+  "interdits": {
+    "texte": "Agriculture, commerce de gros, hôtels, cinéma, industrie, centres de congrès, camping, caravanes et HLL, dépôts, sports motorisés, activités nuisantes",
+    "pages": [
+      26
+    ]
+  },
+  "vigilance": [
+    "Clôtures sur rue 2 m : pleines ou muret au tiers surmonté d'un barreaudage foncé (p34).",
+    "Linéaire de diversité commerciale rue de Paris : rez-de-chaussée commerciaux protégés (p28).",
+    "Maison neuve possible seulement en construction individuelle (PEB).",
+    "Plan d'exposition au bruit de Roissy-Charles-de-Gaulle (zone C) : habitations nouvelles seulement individuelles, dans des secteurs déjà urbanisés et desservis, avec faible accroissement de la population exposée ; immeubles collectifs et habitat groupé interdits hors secteurs « cdt » du Contrat de développement territorial (p11, 27) ; isolation acoustique renforcée.",
+    "Zone humide de classe 3 : vérification au-delà de 1 000 m² d'impact ; périmètres d'attente (PAPAG) pouvant limiter les constructions (p26, 28).",
+    "Ouvrages d'entrée des clôtures jusqu'à 2,50 m ; clôtures en tôle, plaques béton, canisses, toiles interdites sur l'espace public."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ; recul partiel sur 20 % de la façade, 4 m au plus ; UAcdt : alignement dans une bande de 20 m",
+    "limites_retrait_min_m": 2.5,
+    "limites": "bande de 20 m : sur les deux limites latérales si terrain de 10 m de large au plus, sinon sur une au moins ; au-delà et en fond : retrait L=H/2 (égout) min 2,50 m, L=H min 4 m avec baie ; annexes en limite ou 2 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "pentes de 35° à 45° ; pentes plus faibles ou terrasses sous conditions",
+    "stationnement_logement": "1 place par tranche de 60 m² de surface de plancher, 1,5 place par logement au plus dans le calcul",
+    "pleine_terre": "20 % de surface non imperméabilisée (UAcdt 10 %)",
+    "pages": {
+      "emprise_max_pct": [
+        31
+      ],
+      "hauteur_max_m": [
+        31
+      ],
+      "annexe_hauteur_max_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        29,
+        30
+      ],
+      "entre_constructions_min_m": [
+        30
+      ],
+      "cloture_voie_max_m": [
+        34
+      ],
+      "cloture_limite_max_m": [
+        34
+      ]
+    },
+    "secteurs": {
+      "UAcdt": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "precisions": "logements dans le cadre d'opérations du CDT ; alignement dans une bande de 20 m, second rang libre",
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "hauteur_max_m": [
+            31
+          ]
+        }
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

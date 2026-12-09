@@ -1,0 +1,104 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (121 pages, sans OCR). Pages = pages du PDF. Lus : dispositions générales G1 et G4 à G8 (p36, 46 à 52) et le chapitre de la zone. Non lus en détail : généralités p8 à 34, G2-G3, annexes. Règlement du SPR (AVAP), OAP et plans non disponibles. Chapitre Us, pages 66 à 71, lu en entier. La zone Us est couverte par le SPR (AVAP), qui fixe l'essentiel des règles de hauteur, d'implantation et d'aspect : non disponible ici.",
+  "document": {
+    "nom": "PLU de Hennebont, règlement écrit",
+    "partition": "DU_56083",
+    "gpu_doc_id": "433abd36063650aebfb9e017ddc9b61d",
+    "idurba": "56083_PLU_20241024",
+    "fichier": "56083_reglement_20241024.pdf",
+    "communes": [
+      "Hennebont"
+    ]
+  },
+  "zone": "Us",
+  "commune": "Hennebont",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs agglomérés couverts par le SPR : Usa (PA, tissu ancien dense), Usb (PB, faubourgs), Usc (PC, quartiers diffus ou lotis), Use (PE, lieux à projets : gare, ZAC Centre, Saint-Hervé), Usp (PP, portuaire et Blavet)",
+    "page": 66
+  },
+  "interdits": {
+    "texte": "Carrières, résidences mobiles et HLL, PRL, caravanes hors garage mort, constructions agricoles, éoliennes individuelles sur mât, dépôts de véhicules (sauf Usp) ; Usp : tout ce qui n'est pas lié aux activités portuaires et nautiques",
+    "pages": [
+      67
+    ]
+  },
+  "vigilance": [
+    "Zone soumise au règlement du Site Patrimonial Remarquable (AVAP) : hauteurs, implantations, toitures et clôtures (« sans objet » au PLU, p70) à lire dans le SPR.",
+    "Tableau des destinations par secteur mal restitué par l'extraction (p67) : vérifier sur le PDF ce qui est admis en Usb, Usc et Use.",
+    "Habitat léger permanent (tiny house) sur parcelles tramées au plan, hauteur 7 m (p68).",
+    "Maison neuve possible sauf Usp.",
+    "Hauteurs exprimées d'abord en gabarit (nombre de niveaux, environ 3 m par niveau, un niveau de plus si pente moyenne > 10 %), hauteur métrique au point le plus haut quand elle est fixée (G5, p47).",
+    "Abris de jardin : un seul par unité foncière, 15 m² et 2,50 m au plus, après la construction principale, non visible des voies sauf dissimulation (p46, 47).",
+    "Clôtures interdites : aspect PVC blanc, brise-vue, bâches, plaques béton pleines, parpaings bruts (p48). Bardages aspect ardoise ou PVC blanc interdits, croupes et pointes de diamant interdites (p47).",
+    "6 m minimum du domaine ferroviaire ; marges de recul des cours d'eau non constructibles (p46).",
+    "PPRI du Blavet aval annexé (servitude) ; OAP sectorielles et thématiques « Nature en ville » et « Densification » plus restrictives le cas échéant."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "règles du SPR ; Usa, Usb, Usc : garages couverts dans une bande de 0 à 6 m de la voie ; Usp : 6 m pour les activités",
+    "limites_retrait_min_m": 1.5,
+    "limites": "en limite ou 1,50 m minimum ; à moins de 1,90 m, seules parois translucides fixes ou ventilations ; annexes sur une limite au moins",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "règles du SPR ; carports et garages : toit plat ou monopente < 25°",
+    "stationnement_logement": "1 place minimum par logement ; habitat individuel : 1 place aérienne au plus (Usa, Usb, Use), 2 au plus (Usc)",
+    "emprise_texte": "pas de coefficient d'emprise dans le règlement",
+    "hauteur_texte": "fixée par le règlement du SPR ; annexes 1 niveau ; garages et carports d'habitat individuel 3 m",
+    "pages": {
+      "limites_retrait_min_m": [
+        46
+      ],
+      "annexe_hauteur_max_m": [
+        47
+      ],
+      "pleine_terre_min_pct": [
+        49
+      ]
+    },
+    "secteurs": {
+      "Usp": {
+        "habitation_neuve": "non",
+        "recul_voie_min_m": 6,
+        "precisions": "seules les constructions liées aux activités portuaires, nautiques et de plaisance, bureaux, services et équipements ; recul 6 m pour les activités",
+        "pages": {
+          "recul_voie_min_m": [
+            69
+          ]
+        }
+      },
+      "Usa": {
+        "precisions": "reconstructions à l'identique de l'implantation et du gabarit (p70)",
+        "pages": {}
+      },
+      "Usb": {
+        "pages": {}
+      },
+      "Usc": {
+        "stationnement_logement": "habitat individuel : 2 places aériennes au plus, 1 minimum",
+        "pages": {}
+      },
+      "Use": {
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

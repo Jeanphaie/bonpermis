@@ -1,0 +1,135 @@
+{
+  "_doc": "Fiche zone UB (immeubles collectifs du centre urbain). Pages = pages du PDF (numéro imprimé = page PDF moins 1). Lu : dispositions générales p.4 à 11 et le chapitre de la zone (articles 1, 2, 6 à 13 ; articles 3, 4, 15, 16 survolés). Annexes du règlement (p.155 et suivantes, en partie OCR) non utilisées.",
+  "document": {
+    "nom": "PLU de Mennecy, règlement de zones (modification n°2)",
+    "partition": "DU_91386",
+    "gpu_doc_id": "cae30b90b736dd91eb41663564bacee4",
+    "idurba": "91386_PLU_20240315",
+    "fichier": "91386_reglement_20240315.pdf",
+    "approbation": "2024-03-15",
+    "communes": [
+      "Mennecy"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Mennecy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat collectif dans un cadre d'espaces verts, équipements, commerces ; secteur Gare (avenue Darblay) sous OAP.",
+    "page": 24
+  },
+  "interdits": {
+    "texte": "Carrières, ICPE incompatibles, entrepôts, hébergement hôtelier, industrie, agriculture ; artisanat et dépôts seulement sur terrain de 1 500 m² au plus.",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "recul_voie": {
+    "regle": "retrait de 8 m minimum (4 m dans le secteur Gare) ; garages et locaux poubelles admis dans la marge sur un tiers de la façade",
+    "min_m": 8,
+    "page": 28
+  },
+  "limites_separatives": {
+    "regle": "sur une seule limite ou en retrait : 4 m sans ouverture créant des vues, 8 m avec ; secteur Gare 4 m. « ouverture créant des vues directes » : voir le lexique (annexe 1).",
+    "min_m": 4,
+    "page": 29
+  },
+  "entre_constructions": {
+    "regle": "8 m si vues directes, 4 m sinon",
+    "min_m": 4,
+    "page": 29
+  },
+  "emprise": {
+    "regle": "40 %",
+    "max_pct": 40,
+    "page": 29
+  },
+  "hauteur": {
+    "regle": "Hauteur mesurée au point le plus bas de l'égout du toit (ou à l'acrotère pour les toitures terrasses) depuis le sol naturel, plafond fixé au document graphique ; faîtage au plus 4 m au-dessus, sauf harmonie architecturale ; annexes non contiguës : 5 m de hauteur totale. Selon le plan : 15 m (R+4+c), 15 m (R+3+attique) secteur Gare, 12 m (R+3+c) ou 9 m (R+2+c).",
+    "page": 30
+  },
+  "toiture": {
+    "texte": "Pentes comprises entre 39° et 45° (vérandas au cas par cas) ; toitures terrasses autorisées ; toitures végétalisables.",
+    "page": 31
+  },
+  "clotures": {
+    "texte": "Hauteur maximale 2 m sur l'ensemble de la commune ; en limite des espaces naturels ou agricoles, grillage discret de 2 m au plus et/ou haies, perméables à la petite faune.",
+    "max_m": 2,
+    "page": 31
+  },
+  "stationnement": {
+    "texte": "2 places par logement ; 1 place pour un logement social ou un logement de 25 m² au plus.",
+    "page": 32
+  },
+  "espaces_libres": {
+    "texte": "30 % du terrain en espaces verts de pleine terre ; 1 arbre de haute tige par 200 m².",
+    "page": 33
+  },
+  "vigilance": [
+    "Maison neuve possible (zone d'immeubles collectifs).",
+    "Hauteur selon le plan (9, 12 ou 15 m à l'égout).",
+    "Plan de zonage non disponible ici : hauteurs à l'égout fixées au document graphique (les libellés longs du Géoportail portent une étiquette chiffrée de hauteur, ex. « UAa 10m », qui n'est qu'une des valeurs possibles), marges de recul, cœurs d'îlot, éléments protégés, lisières de 50 m des massifs boisés (p.10).",
+    "PPRI de la vallée de l'Essonne (sous-sols interdits dans ses zones), périmètre des monuments historiques et PDA (avis conforme de l'ABF), aqueduc de la Vanne, canalisations de gaz, enveloppes d'alerte zones humides, retrait-gonflement des argiles, remontées de nappe (p.4 à 10 et article 2 des zones).",
+    "Clôtures et ravalements soumis à déclaration préalable ; démolitions soumises à permis de démolir (p.8).",
+    "Lotissement de moins de 10 ans : son règlement s'applique (p.4). Majorations de volume (logement social 50 %, performance énergétique 30 %) possibles dans les secteurs repérés au plan.",
+    "Logements neufs : surfaces minimales séjour-cuisine (23 à 31 m² du T1 au T5), hauteur sous plafond 2,50 m (article 2 des zones)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5,
+    "recul_voie_min_m": 8,
+    "recul_voie": "8 m minimum (4 m secteur Gare)",
+    "limites_retrait_min_m": 4,
+    "limites": "sur une limite ou retrait 4 m (8 m si vues)",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "39° à 45°",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        29
+      ],
+      "annexe_hauteur_max_m": [
+        30
+      ],
+      "recul_voie_min_m": [
+        28
+      ],
+      "limites_retrait_min_m": [
+        29
+      ],
+      "entre_constructions_min_m": [
+        29
+      ],
+      "pleine_terre_min_pct": [
+        33
+      ],
+      "cloture_voie_max_m": [
+        31
+      ],
+      "cloture_limite_max_m": [
+        31
+      ]
+    },
+    "secteurs": {}
+  }
+}

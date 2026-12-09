@@ -1,0 +1,153 @@
+{
+  "_doc": "Fiche zone UE établie par Claude (agent) à partir du texte extrait du règlement écrit (185 pages, texte natif). Lu : dispositions communes (p.3 à 17, lexique survolé) et chapitre UE (p.90 à 107), articles 1 à 6 ; articles 7 et 8 (voirie, réseaux) survolés. Schémas de gabarit non vus.",
+  "document": {
+    "nom": "PLU de Maisons-Laffitte, règlement écrit (modification simplifiée n°2 du 7 juin 2021)",
+    "partition": "DU_78358",
+    "gpu_doc_id": "123a118f9c6f3ee8d51b47f1a766524d",
+    "idurba": "78358_PLU_20230313",
+    "fichier": "78358_reglement_20210607.pdf",
+    "approbation": "2023-03-13",
+    "communes": [
+      "Maisons-Laffitte"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Maisons-Laffitte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartier sud du Parc du Château, résidentiel ; secteur UEa des terrains de moins de 1 000 m² ; territoire soumis au cahier des charges du Parc du 16 février 1834",
+    "page": 90
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas listé ; ICPE ; camping ; buttes et exhaussements ; dépôts de véhicules ; vitrines ; garages adossés à la maison ; annexes d'habitation en limite. Habitation, équipements, bureaux et commerces sans perte d'aspect résidentiel admis.",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "surface_plancher": {
+    "regle": "UE : 25 % du terrain ; UEa : 30 %",
+    "page": 92
+  },
+  "emprise": {
+    "regle": "UE : 20 % des 2 000 premiers m² plus 10 % du surplus ; UEa : 30 %",
+    "page": 93
+  },
+  "hauteur": {
+    "regle": "UE : 13 m ; UEa : 11 m, au faîtage ou à l'acrotère ; annexes non contiguës en limite : 2,50 m",
+    "page": 94
+  },
+  "recul_voie": {
+    "regle": "6,50 m minimum ; hors UEa, construction de plus de 9 m de haut : recul au moins égal à la hauteur",
+    "page": 95
+  },
+  "limites_separatives": {
+    "regle": "UE : 6 m minimum, 8 m avec baies principales. UEa : terrain de 500 m² au plus, 3 m ou en limite ; plus de 500 m², 4 m ; 8 m avec baies. Division parcellaire : 6 m de la limite de division",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "entre_constructions": {
+    "regle": "au moins la différence d'altitude ; 12 m entre deux habitations non contiguës",
+    "page": 96
+  },
+  "clotures": {
+    "texte": "Sur voie : 2,20 m au plus, mur bahut de 0,80 m au plus surmonté d'une grille ; grillages végétalisés ou doublés d'une haie admis ; pare-vues entre 1 m et 1,90 m du sol ; portails pleins admis. Entre propriétés : 2,20 m au plus.",
+    "page": 98
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts UE 70 %, UEa 60 % ; après division, espace libre de 12 m sur 16 m en vis-à-vis des façades",
+    "page": 101
+  },
+  "stationnement": {
+    "texte": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 2 (40 à 100 m²), 3 (100 à 200 ou 300 m² selon la zone), 1 par 100 m² au-delà de 300 m²",
+    "page": 103
+  },
+  "vigilance": [
+    "Cahier des charges du Parc de 1834 (droit privé entre colotis) en plus du PLU.",
+    "Règles appliquées à chaque lot en cas de division ; 6 m de la limite de division ; 12 m entre habitations.",
+    "Maison neuve possible, sous les fortes contraintes de densité du Parc.",
+    "Éléments de patrimoine bâti de rang 1 (démolition interdite) et de rang 2, linéaires végétalisés, EBC et espaces boisés du Parc repérés au plan de zonage (dispositions communes, p.15 à 17).",
+    "« Espaces verts » au sens du PLU : terrains sur terre végétale ou substrat (lexique p.8) ; ce n'est pas de la pleine terre, d'où pleine_terre_min_pct laissé vide et le pourcentage donné en texte.",
+    "Opération de plus de 12 logements ou 800 m² de surface de plancher : logements sociaux exigés (dispositions communes p.15).",
+    "Secteurs affectés par le bruit des infrastructures (annexe 6.e du dossier) ; plan de prévention du risque inondation (annexe 6.g) dans certaines zones.",
+    "Le texte extrait présente des « à » à la place de « a » (police du PDF) ; les chiffres ont été relus. Pages = pages du PDF. Aucune page OCR dans le règlement."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 13,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.5,
+    "recul_voie_min_m": 6.5,
+    "recul_voie": "6,50 m minimum ; hauteur > 9 m : recul égal à la hauteur (hors UEa)",
+    "limites_retrait_min_m": 6,
+    "limites": "6 m minimum, 8 m avec baies de pièces principales",
+    "entre_constructions_min_m": 12,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "espaces verts 70 % (UEa 60 %)",
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "à moins de 500 m d'une gare ou d'un transport en site propre : 1 place par logement ; sinon 1 place (< 40 m²), 2 (40 à 100 m²), 3 (100 à 200 ou 300 m² selon la zone), 1 par 100 m² au-delà de 300 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        94
+      ],
+      "annexe_hauteur_max_m": [
+        94
+      ],
+      "recul_voie_min_m": [
+        95
+      ],
+      "limites_retrait_min_m": [
+        95
+      ],
+      "entre_constructions_min_m": [
+        96
+      ],
+      "cloture_voie_max_m": [
+        98
+      ],
+      "cloture_limite_max_m": [
+        98
+      ],
+      "mur_plein_max_m": [
+        98
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 11,
+        "limites_retrait_min_m": 3,
+        "limites": "terrain de 500 m² au plus : 3 m ou en limite ; plus de 500 m² : 4 m ; 8 m avec baies",
+        "pleine_terre": "espaces verts 60 %",
+        "pages": {
+          "emprise_max_pct": [
+            93
+          ],
+          "hauteur_max_m": [
+            94
+          ],
+          "limites_retrait_min_m": [
+            95
+          ]
+        }
+      }
+    },
+    "emprise_texte": "20 % des 2 000 premiers m² + 10 % du surplus"
+  }
+}

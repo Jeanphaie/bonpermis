@@ -1,0 +1,173 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (239 pages, aucune page OCR ; schémas et tableaux lus en texte). Pages = pages du PDF. Lu : chapitre de la zone (articles 1 à 7 en détail, 8 et 9 survolés). Dispositions générales (lexique, article 4 modalités, coefficients de pondération 4D, stationnement 4E) et chapitre 6 (risques) non lus en détail. idurba Géoportail 83047_PLU_20260203 (mise à jour des annexes du 03/02/2026) pour un règlement daté du 18/12/2025. Zone UD, pages 80 à 96, secteurs UDa, UDz, UDaz.",
+  "document": {
+    "nom": "PLU de La Crau, règlement écrit (révision)",
+    "partition": "DU_83047",
+    "gpu_doc_id": "e3176fea807dc7b6560cc76aa7b1d43b",
+    "fichier": "83047_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "communes": [
+      "La Crau"
+    ],
+    "idurba": "83047_PLU_20260203"
+  },
+  "zone": "UD",
+  "commune": "La Crau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone résidentielle à tissu aéré pour raisons paysagères ou environnementales ; UDa moins dense ; UDz et UDaz secteurs de maîtrise de l'urbanisation",
+    "page": 80
+  },
+  "destinations": {
+    "texte": "UD et UDa : logement admis ; services et bureaux intégrés au logement (20 % de sa surface au plus). UDz et UDaz : pas de construction nouvelle ; seulement extension mesurée des logements existants et annexes (30 m² d'emprise nouvelle au plus), changement de destination vers le logement, reconstruction à l'identique",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "emprise": {
+    "regle": "UD 12 % ; UDa 8 % ; UDz 12 % et UDaz 8 % sans dépasser 30 m² d'emprise nouvelle ; piscines et terrasses non couvertes non comptées",
+    "max_pct": 12,
+    "page": 85
+  },
+  "hauteur": {
+    "max_m": 7,
+    "regle": "7 m (9 m pour les équipements) ; hauteur absolue mesurée en tout point des façades du sol naturel jusqu'à l'égout du toit",
+    "page": 86
+  },
+  "recul_voie": {
+    "regle": "15 m de l'axe des routes départementales, 5 m de l'alignement des autres voies ; piscines 2 m ; abris de jardin de 2 m à l'alignement",
+    "min_m": 5,
+    "page": 86
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum ; piscines 1 m ; annexes en limite si 3,2 m à l'égout au plus (non transformables en logement)",
+    "min_m": 4,
+    "pages": [
+      86,
+      87
+    ]
+  },
+  "entre_constructions": {
+    "regle": "8 m minimum (hors piscines, abris, annexes)",
+    "min_m": 8,
+    "page": 87
+  },
+  "toiture": {
+    "texte": "Toitures à pans de 27 % à 35 % en tuiles rondes (canal ou romanes) d'aspect vieilli ; double rang de génoises ou corniche obligatoire (sauf terrasse ou simple rez-de-chaussée) ; toitures terrasses ou de faible pente limitées à 30 % de l'ensemble de la toiture (tropéziennes assimilées) ; gouttières en métal.",
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "clotures": {
+    "texte": "Clôtures sur voie et en limite : 2 m maximum par rapport au terrain naturel (ou au niveau de la voie si elle surplombe le terrain) ; murs pleins admis s'ils sont enduits sur les deux faces ; brise-vues intégrés admis, couleurs vives interdites ; recul de 1 m par rapport à un mur de soutènement sauf si l'ensemble ne dépasse pas 2 m ; portails simples d'aspect métal ou bois, coffrets intégrés au mur.",
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "page": 88
+  },
+  "espaces_libres": {
+    "texte": "Surfaces non imperméabilisées pondérées : 80 % de l'unité foncière dans toute la zone",
+    "page": 90
+  },
+  "stationnement": {
+    "texte": "1 place par 35 m² de surface de plancher de logement ; 1 place par logement social ; 1 vélo par logement ; en lotissement (UC, UCg, UD) 75 % des places accessibles depuis la voie et non closes.",
+    "page": 91
+  },
+  "vigilance": [
+    "OAP thématique n°7 (patrimoine naturel et paysager) opposable en compatibilité.",
+    "Risque incendie de forêt : en zones F1 ou F2 du document graphique 3.2.0, les règles du chapitre 6 s'ajoutent et les plus strictes s'appliquent.",
+    "Emprise très faible (12 % ou 8 %) et 80 % de surfaces non imperméabilisées.",
+    "UDz et UDaz : aucune maison neuve, extension de 30 m² d'emprise au plus.",
+    "Maison neuve possible en UD et UDa.",
+    "Chapitre 6 (risques et nuisances, p.220 à 229) non lu : inondation, incendie de forêt, voies bruyantes, risques technologiques."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 12,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement, 15 m de l'axe des routes départementales",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m minimum ; annexes en limite si 3,2 m à l'égout au plus",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 2,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "27 à 35 %, tuiles rondes ; terrasses limitées à 30 % de la toiture",
+    "stationnement_logement": "1 place par 35 m² de surface de plancher",
+    "pleine_terre": "80 % de surfaces non imperméabilisées pondérées",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        85
+      ],
+      "hauteur_max_m": [
+        86
+      ],
+      "recul_voie_min_m": [
+        86
+      ],
+      "limites_retrait_min_m": [
+        86
+      ],
+      "entre_constructions_min_m": [
+        87
+      ],
+      "cloture_voie_max_m": [
+        88
+      ],
+      "cloture_limite_max_m": [
+        88
+      ],
+      "mur_plein_max_m": [
+        88
+      ],
+      "piscine_limite_min_m": [
+        86
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": 8,
+        "pages": {
+          "emprise_max_pct": [
+            85
+          ]
+        }
+      },
+      "UDz": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 12,
+        "pages": {
+          "emprise_max_pct": [
+            85
+          ]
+        }
+      },
+      "UDaz": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 8,
+        "pages": {
+          "emprise_max_pct": [
+            85
+          ]
+        }
+      }
+    }
+  }
+}

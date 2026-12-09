@@ -1,0 +1,159 @@
+{
+  "_doc": "Fiche tirée du texte extrait du règlement (pages = pages du PDF ; croquis non vus). Pas de titre de dispositions générales : chaque zone est complète. Lexique et définitions en annexe non relus.",
+  "document": {
+    "nom": "PLU de Longjumeau, règlement écrit (approuvé le 24/09/2024)",
+    "partition": "DU_91345",
+    "gpu_doc_id": "5a5ab75197e947972c1674c9f79fa0ea",
+    "fichier": "91345_reglement_20240924.pdf",
+    "approbation": "2024-09-24",
+    "communes": [
+      "Longjumeau"
+    ],
+    "idurba": "91345_PLU_20240924"
+  },
+  "zone": "UE",
+  "commune": "Longjumeau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu d'équipements ; secteurs UEa (fond de vallée de l'Yvette), UEc (clinique de l'Yvette), UEf (ferme pédagogique), UEh (hôpital), UEs",
+    "page": 68
+  },
+  "interdits": {
+    "texte": "Logement seulement s'il est strictement nécessaire au fonctionnement ou au gardiennage",
+    "page": 69
+  },
+  "emprise": {
+    "regle": "non réglementé ; UEf : 20 %",
+    "page": 70
+  },
+  "hauteur": {
+    "regle": "UE : 12 m au point le plus haut ; UEa et UEf : 6 m à l'égout et 9,5 m au faîtage ; UEs, UEc, UEh : 18 m",
+    "page": 71
+  },
+  "recul_voie": {
+    "regle": "alignement ou retrait de 2 m minimum ; UEa et UEc : retrait de 5 m minimum",
+    "page": 72
+  },
+  "limites_separatives": {
+    "regle": "UE, UEa, UEf : retrait de 2 m minimum ; UEc : 6 m ; UEh : en limite ou 6 m ; UEs : en limite ou L = H min 6 m",
+    "page": 72
+  },
+  "espaces_libres": {
+    "texte": "Coefficient 0,3 avec 10 % de pleine terre (UE, UEa, UEs, UEc, UEh)",
+    "page": 75
+  },
+  "vigilance": [
+    "PPRI de la vallée de l'Yvette (arrêté du 26/09/2006) : servitude à vérifier selon le terrain.",
+    "Piscines enterrées de 0,60 m au plus : en limite ou à 1 m minimum ; annexes de moins de 8 m² et 2,50 m de haut : en limite ou à 1 m.",
+    "Retraits comptés sur la hauteur à l'égout ; une façade avec vues impose L = H avec 8 m minimum, sans vues L = H/2 avec 2,50 m minimum (sauf mention contraire).",
+    "Programmes de 3 logements ou plus : 70 % de T3 ou plus (sauf 50 % de logements sociaux).",
+    "Maison neuve impossible (gardiennage seul).",
+    "UEa : toitures à pentes obligatoires (p.73)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait de 2 m",
+    "limites_retrait_min_m": 2,
+    "limites": "retrait de 2 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        71
+      ],
+      "limites_retrait_min_m": [
+        72
+      ],
+      "pleine_terre_min_pct": [
+        75
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "recul_voie_min_m": 5,
+        "toit_plat": "interdit",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            72
+          ]
+        }
+      },
+      "UEc": {
+        "hauteur_max_m": 18,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 6,
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            72
+          ],
+          "limites_retrait_min_m": [
+            72
+          ]
+        }
+      },
+      "UEf": {
+        "emprise_max_pct": 20,
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            70
+          ],
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        }
+      },
+      "UEh": {
+        "hauteur_max_m": 18,
+        "limites_retrait_min_m": 6,
+        "limites": "en limite ou retrait de 6 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "limites_retrait_min_m": [
+            72
+          ]
+        }
+      }
+    }
+  }
+}

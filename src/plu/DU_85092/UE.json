@@ -1,0 +1,139 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (texte natif, aucune page OCR). Chapitre de la zone lu (destinations, volumétrie, aspect, clôtures, espaces libres, stationnement) ; règles générales survolées ; OAP non lues en détail.",
+  "document": {
+    "nom": "PLU de Fontenay-le-Comte, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_85092",
+    "gpu_doc_id": "30eec923a7f9aa7e3bc84d52db7cd6dc",
+    "idurba": "85092_PLU_20240924",
+    "fichier": "85092_reglement_20240924.pdf",
+    "approbation": "2024-09-24",
+    "communes": [
+      "Fontenay-le-Comte"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Fontenay-le-Comte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques : UEa (aérodrome), UEb1 à UEb5 (activités mixtes : Vendéopôle 1 et 2, Moulin Bertin, Saint-Médard, route de Niort, PIASV), UEc (commerciales), UEi1 à UEi4 (industrielles), UEe (photovoltaïque)",
+    "page": 67
+  },
+  "secteurs": {
+    "UEa": "voir le chapitre UE",
+    "UEb1": "voir le chapitre UE",
+    "UEb2": "voir le chapitre UE",
+    "UEb3": "voir le chapitre UE",
+    "UEb4": "voir le chapitre UE",
+    "UEb5": "voir le chapitre UE",
+    "UEc": "voir le chapitre UE",
+    "UEe": "voir le chapitre UE",
+    "UEi1": "voir le chapitre UE",
+    "UEi2": "voir le chapitre UE",
+    "UEi3": "voir le chapitre UE",
+    "UEi4": "voir le chapitre UE"
+  },
+  "destinations": {
+    "texte": "Pas de nouveau logement ; extension unique de 25 % de l'emprise des logements existants (UEb4) ou des hébergements existants (UEc). Activités selon les secteurs.",
+    "pages": [
+      67,
+      68,
+      73
+    ]
+  },
+  "recul_voie": {
+    "regle": "routes nationales et départementales : 25 m de l'axe hors agglomération, 5 m de l'alignement en agglomération ; autres voies 5 m ; reculs Loi Barnier : UEa 40 m (RD 148), UEb1 et UEb3 35 m, UEb2 50 m (RD 938 ter), UEi4 70 m (RD 148) ; 5 m des berges",
+    "min_m": 5,
+    "pages": [
+      74
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en retrait ou en limite avec mur coupe-feu",
+    "pages": [
+      75
+    ]
+  },
+  "hauteur": {
+    "regle": "15 m en UEa ; pas d'autre hauteur chiffrée",
+    "pages": [
+      75
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m maximum ; obligatoirement 2 m le long de la RD 938 ter ; teintes neutres, grillage blanc ou de couleur vive interdit",
+    "pages": [
+      77
+    ]
+  },
+  "vigilance": [
+    "Maison neuve non admise ; extension limitée des logements existants en UEb4.",
+    "UEi3 est classé en type A au Géoportail mais traité dans ce chapitre UE.",
+    "Pages = pages du PDF ; la numérotation imprimée du règlement est décalée de 7 (page imprimée 12 = page PDF 19).",
+    "Zone inondable : PPRi de la Vendée et doctrine de la carte d'aléas (PAC État 2023) prioritaires (annexe 6.a3) ; implantations et hauteurs peuvent être imposées différemment.",
+    "Centre historique en Site Patrimonial Remarquable sous forme de PSMV (article 17 des règles générales) : le PLU ne s'y applique pas, vérifier le périmètre.",
+    "Espaces verts protégés au plan (L.151-19) : extensions, piscines et annexes limitées à 30 % de la surface en jardin protégé ; recul de 2 m des emprises ferroviaires.",
+    "Clôtures soumises à déclaration préalable (article 13 des règles générales)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum, 25 m de l'axe des RN et RD hors agglomération, reculs Loi Barnier selon secteur",
+    "limites_retrait_min_m": null,
+    "limites": "en retrait ou en limite avec mur coupe-feu",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "pages": {
+      "recul_voie_min_m": [
+        74
+      ],
+      "cloture_voie_max_m": [
+        77
+      ],
+      "cloture_limite_max_m": [
+        77
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            75
+          ]
+        }
+      },
+      "UEb1": {},
+      "UEb2": {},
+      "UEb3": {},
+      "UEb4": {},
+      "UEb5": {},
+      "UEc": {},
+      "UEe": {},
+      "UEi1": {},
+      "UEi2": {},
+      "UEi3": {},
+      "UEi4": {}
+    },
+    "valeurs_au_plan": []
+  }
+}

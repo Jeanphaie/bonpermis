@@ -1,0 +1,148 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (84 pages, aucune page OCR). Pages = pages du PDF (la pagination imprimée est décalée de 1). Règlement de type ancien (articles 1 à 14). Dispositions générales lues pages 3 et 4. Plans de zonage non vus. Chapitre UC lu en entier, pages 20 à 26.",
+  "document": {
+    "nom": "PLU d'Abbeville, règlement écrit, modification 2024",
+    "partition": "DU_80001",
+    "gpu_doc_id": "0a6497e6b8f6724f306d52352d2359cf",
+    "idurba": "80001_PLU_20240412",
+    "fichier": "80001_reglement_20240412.pdf",
+    "approbation": "2024-04-12",
+    "communes": [
+      "Abbeville"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Abbeville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers résidentiels mixtes ; secteur UCc (libellé UCC au Géoportail) où l'habitat est interdit",
+    "page": 20
+  },
+  "interdits": {
+    "texte": "Industrie, agricole, forestière ; ICPE soumises à autorisation ou enregistrement ; PRL, loisirs motorisés, caravanes, dépôts de véhicules ; secteur UCc : habitat, extension et changement de destination vers l'habitat interdits ; commerces de plus de 1 000 m² interdits",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de la propriété ; non réglementé pour les extensions et services publics",
+    "page": 23
+  },
+  "hauteur": {
+    "max_m": 13,
+    "egout_max_m": 9,
+    "mesure": "13 m au faîtage, 9 m à l'égout ou à l'acrotère ; en limite séparative : faîtage au plus 2 m au-dessus de la construction principale voisine et égout au plus égal à celle-ci",
+    "page": 23
+  },
+  "recul_voie": {
+    "regle": "en limite de voie ou en retrait d'au moins 1 m ; annexes non maçonnées à 5 m au moins",
+    "page": 22
+  },
+  "limites_separatives": {
+    "regle": "dans une bande de 25 m : en limite ou en retrait ; au-delà : en limite seulement pour les parties de moins de 3,5 m ; retrait au moins 3 m et au moins égal à la hauteur si la construction dépasse 3 m (L=H) ; annexes non maçonnées à 1 m ou contre un mur de clôture",
+    "min_m": 3,
+    "page": 22
+  },
+  "entre_constructions": {
+    "regle": "4 m entre deux constructions principales",
+    "min_m": 4,
+    "page": 23
+  },
+  "toiture": {
+    "texte": "Pentes de 45° au plus ; lucarnes sur un tiers du linéaire d'égout au plus ; pas d'interdiction des toits plats",
+    "page": 24
+  },
+  "facades": {
+    "texte": "Couleurs vives interdites ; pastiche interdit ; murs en brique traditionnels conservés et non peints ; bois sans aspect rondins ; cité Lebay : façades d'unité originelle protégées",
+    "pages": [
+      23,
+      24
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Mur ou muret éventuellement surmonté de grille ou lisses, grillage sur potelets métalliques doublé d'une haie, ou haie ; murs en brique ou enduits des deux côtés ; plaques béton interdites ; lames occultantes interdites en façade sur rue ; 2 m au plus",
+    "page": 24
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 50 m² de surface de plancher ; pour les logements, seules les places non closes comptent (garages fermés non comptés)",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "espaces_libres": {
+    "texte": "20 % d'espace entièrement végétalisé ; haies : 30 % d'essences fleuries au moins, 50 % de persistantes au plus",
+    "page": 26
+  },
+  "vigilance": [
+    "Secteurs de risque d'inondation, de préservation de la ressource en eau, zones humides, risque technologique gaz, bâtiments remarquables, rues commerçantes et espaces boisés protégés : repérés aux documents graphiques (non vus), règles propres dans chaque zone. Le PPRI annexé prime sur le PLU.",
+    "Hauteur mesurée au point le plus haut considéré (faîtage, égout...) depuis le point le plus bas du sol naturel à l'aplomb (p.3).",
+    "Eaux pluviales : infiltration à la parcelle obligatoire en principe, règlement d'assainissement d'Abbeville annexé (p.4).",
+    "Secteur UCc (UCC au Géoportail) : habitat interdit, y compris extension et changement de destination.",
+    "Stationnement : les places en garage fermé ne comptent pas pour les logements (p.25)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 13,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "en limite de voie ou retrait de 1 m min ; annexes non maçonnées 5 m",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 25 m : en limite ou retrait ; au-delà en limite si moins de 3,5 m ; retrait L=H min 3 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "45° au plus",
+    "stationnement_logement": "1 place par tranche de 50 m² de surface de plancher, places non closes",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        23
+      ],
+      "hauteur_max_m": [
+        23
+      ],
+      "hauteur_egout_max_m": [
+        23
+      ],
+      "limites_retrait_min_m": [
+        22
+      ],
+      "entre_constructions_min_m": [
+        23
+      ],
+      "pleine_terre_min_pct": [
+        26
+      ],
+      "cloture_voie_max_m": [
+        24
+      ],
+      "cloture_limite_max_m": [
+        24
+      ]
+    },
+    "secteurs": {
+      "UCC": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "pages": {}
+      }
+    }
+  }
+}

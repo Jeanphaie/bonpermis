@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (130 pages, sans OCR). Pages = pages du PDF. Lus : titre I chapitre 2 (modalités communes, p13 à 26) et les articles 1 à 7 du chapitre de la zone ; articles 8 et 9 (desserte, réseaux) survolés. OAP et plans non lus. Chapitre UB, pages 37 à 45.",
+  "document": {
+    "nom": "PLU de Cuers, règlement écrit (modification n°3)",
+    "partition": "DU_83049",
+    "gpu_doc_id": "34b400e7949406baf0ee07dcf6b16355",
+    "idurba": "83049_PLU_20251211",
+    "fichier": "83049_reglement_20251211.pdf",
+    "communes": [
+      "Cuers"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Cuers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat et commerces en ordre semi-continu ou petits collectifs ; secteurs UBa (Peireguins), UBb (Pas-Redon), UBls (périmètre de mixité sociale)",
+    "page": 37
+  },
+  "interdits": {
+    "texte": "Commerce de gros, industrie, entrepôts, HLL, camping, dépôts de véhicules, garages collectifs de caravanes, carrières ; en zone inondable d'aléa faible à modéré, toute construction nouvelle",
+    "pages": [
+      38
+    ]
+  },
+  "vigilance": [
+    "+3 m sur 50 % de l'emprise pour les opérations avec 50 % de logements sociaux (p39).",
+    "Clôtures 2 m ; mur plein seulement sur limites séparatives et 3 m de part et d'autre de l'entrée, sinon mur bahut 0,60 m + barreaudage (p43).",
+    "Maison neuve possible (hors zone inondable).",
+    "Hauteur mesurée à l'égout pour un toit en pente, à l'acrotère pour un toit terrasse ; excavations limitées à 2 m (p16, 17).",
+    "Piscines à 2 m minimum des voies, emprises publiques et limites séparatives, sans exception (p18). Portails en retrait de 5 m du bord de chaussée, sauf portail automatisé (p18).",
+    "Clôtures perméables à la petite faune : passages de 10 x 10 cm au moins tous les 10 m (p24). Façades : blanc interdit, tons clairs ocres imposés.",
+    "Mixité sociale : 40 % de logements sociaux pour toute opération en UA et 1AUa, au-delà de 12 logements en UB, UBb, UBls, UC, UCa, UCh, UCls ; 30 % en UBa (p14).",
+    "Secteurs inondables repérés au plan : constructions nouvelles interdites en aléa faible à modéré, extensions limitées à 20 % ; débroussaillement obligatoire à moins de 200 m des espaces boisés (p25).",
+    "Patrimoine bâti et paysager, jardins à préserver repérés au plan (p22 à 24)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m ; 50 m de l'axe de l'A57, 20 m de l'axe de la RD97",
+    "limites_retrait_min_m": 4,
+    "limites": "L=H/2 min 4 m, ou en limite si hauteur 3,50 m au plus, ou jumelé ou en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "1, 2 ou 4 pentes de 25 à 35 %, tuile canal ; toit plat non végétalisé sur 30 % de la toiture au plus",
+    "stationnement_logement": "2 places par logement + 1 place visiteur pour 3 logements",
+    "emprise_texte": "40 % + 30 m² pour garages ou abris de 3,50 m au plus",
+    "pages": {
+      "piscine_limite_min_m": [
+        18
+      ],
+      "limites_retrait_min_m": [
+        40
+      ],
+      "emprise_max_pct": [
+        39
+      ],
+      "hauteur_max_m": [
+        39
+      ],
+      "recul_voie_min_m": [
+        40
+      ],
+      "cloture_voie_max_m": [
+        43
+      ],
+      "cloture_limite_max_m": [
+        43
+      ],
+      "pleine_terre_min_pct": [
+        44
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            39
+          ],
+          "pleine_terre_min_pct": [
+            44
+          ]
+        }
+      },
+      "UBb": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "pleine_terre_min_pct": 20,
+        "precisions": "13 m sur voie et 15 m à l'arrière sur les lignes « R+3 » du plan",
+        "pages": {
+          "hauteur_max_m": [
+            39
+          ],
+          "pleine_terre_min_pct": [
+            44
+          ]
+        }
+      },
+      "UBls": {
+        "precisions": "périmètre de mixité sociale, règles de UB ; jardins à préserver repérés",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ]
+  }
+}

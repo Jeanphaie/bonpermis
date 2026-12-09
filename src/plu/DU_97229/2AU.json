@@ -1,0 +1,93 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (99 pages ; seule la page 23, un schéma de stationnement, est en OCR et n'a pas été utilisée pour des chiffres). Pages = pages du PDF. Règlement commun à toutes les zones U (titre 3, pages 43 à 54) avec tableaux par zone ; titre 2 (dispositions générales, pages 17 à 42) lu pour la hauteur, les reculs et le stationnement. Plans de zonage et OAP non vus. Titre 4 (zone 2AU) lu, pages 55 à 61.",
+  "document": {
+    "nom": "PLU de Schœlcher, règlement écrit",
+    "partition": "DU_97229",
+    "gpu_doc_id": "50a7dc1b58d6ce7115cdc5ea5bc438fd",
+    "idurba": "97229_PLU_20211019",
+    "fichier": "97229_reglement_20211019.pdf",
+    "approbation": "2021-10-19",
+    "communes": [
+      "Schœlcher"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "Schœlcher",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Réserves foncières de la commune, ouverture conditionnée à une modification ou révision du PLU",
+    "page": 55
+  },
+  "interdits": {
+    "texte": "Tout sauf ouvrages techniques publics, constructions sous AOT du domaine public, et réhabilitation, extension et annexes de l'existant",
+    "page": 56
+  },
+  "extensions": {
+    "texte": "Extensions, annexes et piscines dans un cercle de 30 m autour de la construction principale ; +30 % de surface de plancher, 150 m² de surface de plancher et 200 m² d'emprise au sol au plus après extension ; hauteur des bâtiments existants ; annexes 3,50 m au faîtage",
+    "page": 56
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "2 m au plus (2,50 m pour les équipements publics), mur bahut 1 m au plus",
+    "page": 56
+  },
+  "vigilance": [
+    "Zone fermée : pas de maison neuve ; seules les extensions et annexes mesurées de l'existant.",
+    "Recul sur voie : le texte de l'article 2AU sur les voies renvoie aux limites séparatives (5 m), coquille probable (p.57)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m (rédaction ambiguë)",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        56
+      ],
+      "cloture_voie_max_m": [
+        56
+      ],
+      "cloture_limite_max_m": [
+        56
+      ],
+      "mur_plein_max_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        57
+      ]
+    },
+    "secteurs": {}
+  },
+  "recul_voie": {
+    "regle": "5 m (l'article sur les voies parle par erreur des « limites séparatives »)",
+    "page": 57
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum",
+    "min_m": 5,
+    "page": 57
+  }
+}

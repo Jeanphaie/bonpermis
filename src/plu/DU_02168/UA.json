@@ -1,0 +1,93 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (99 pages, modifications simplifiées 1 à 4, ancienne nomenclature en 14 articles avec COS). Pages = pages du PDF. Chapitre UA, pages 9 à 20, texte extrait avec des trous (phrases coupées) : la règle de recul (UA 6) et la hauteur maximale (UA 10) n'apparaissent pas dans le texte, à lire sur le PDF.",
+  "document": {
+    "nom": "PLU de Château-Thierry, règlement écrit",
+    "partition": "DU_02168",
+    "gpu_doc_id": "e5daedba816f38aa1365bbacd11fd539",
+    "idurba": "02168_PLU_20250909",
+    "fichier": "02168_reglement_20220411.pdf",
+    "communes": [
+      "Château-Thierry"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Château-Thierry",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville ; secteur UAa des anciens hameaux (Village Saint-Martin, Courteau, Vincelles, Buisson, les Chesneaux)",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Constructions agricoles, entrepôts, carrières, camping, HLL, dépôts ; sur les linéaires commerciaux du plan, changement de destination des commerces de rez-de-chaussée vers l'habitation",
+    "pages": [
+      9
+    ]
+  },
+  "vigilance": [
+    "Texte extrait de UA 6 et UA 10 lacunaire : recul et hauteur maximale à lire sur le PDF (p11 à 14).",
+    "Clôtures sur rue : partie opaque limitée (chiffre coupé dans le texte), partie haute ajourée ; hauts murs de pierre à conserver (p14).",
+    "Abris de jardin 3 m au faîtage, dépendances en limite 3,50 m à l'égout (p13).",
+    "Maison neuve possible.",
+    "AVAP (site patrimonial remarquable) de Château-Thierry, règlement de 2025 annexé : ses prescriptions s'imposent au PLU dans son périmètre (non lue en détail ici). Vérifier si le terrain est dans le périmètre.",
+    "PPRI de la vallée de la Marne et PPR du ru (PPRICb) annexés : prescriptions supplémentaires en zone inondable (p7).",
+    "Couloirs de bruit le long des voies ferrées et routes classées (p7) ; terrains cultivés en zone urbaine repérés au plan : seuls les abris de 15 m² au plus y sont admis."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "texte incomplet ; alignement en règle générale, recul admis dans le prolongement d'une façade contiguë ; UAa : recul plafonné à celui du bâtiment contigu le plus profond",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite ou 2 m minimum (UAa : L=H/2 min 2 m)",
+    "entre_constructions_min_m": 6,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "UAa : deux versants ou plus ; terrasses aménagées (jardin, gravier, bois)",
+    "stationnement_logement": "moins de 120 m² de surface de plancher : 1 place ; au-delà 1 place par 60 m² + visiteurs",
+    "emprise_texte": "non réglementée (p13)",
+    "hauteur_texte": "texte de UA 10 incomplet dans l'extraction ; constructions neuves : pas plus haut que la hauteur générale des constructions de la rue ; UAa : surélévations interdites sauf entre deux constructions plus hautes",
+    "pages": {
+      "annexe_hauteur_max_m": [
+        13
+      ],
+      "limites_retrait_min_m": [
+        12
+      ],
+      "entre_constructions_min_m": [
+        13
+      ],
+      "cloture_voie_max_m": [
+        14
+      ],
+      "cloture_limite_max_m": [
+        14
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "limites_retrait_min_m": 2,
+        "limites": "en limite ou L=H/2 min 2 m ; en recul de la voie, sur la même limite que le bâtiment contigu",
+        "pages": {
+          "limites_retrait_min_m": [
+            12
+          ]
+        }
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

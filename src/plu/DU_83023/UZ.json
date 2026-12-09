@@ -1,0 +1,169 @@
+{
+  "_doc": "Fiche zone UZ (zones d'activités, secteurs UZc, UZh, UZj, UZn dont UZnh, UZp), chapitre p.64 à 70. Pages = pages du PDF. Lu en entier : dispositions générales (p.4 à 21) et chapitre de la zone. Aucune page OCR. Hauteur absolue définie au règlement comme mesurée du sol naturel à l'égout du toit (p.17) ; hauteur frontale : du point le plus bas de la construction à l'égout. La zone UZ n'existe au Géoportail que par ses secteurs.",
+  "document": {
+    "nom": "PLU de Brignoles, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_83023",
+    "gpu_doc_id": "a70d52f37059765a559160dd57c909b8",
+    "idurba": "83023_PLU_20260410",
+    "fichier": "83023_reglement_20260410.pdf",
+    "communes": [
+      "Brignoles"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Brignoles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités communales : UZc Consacs (artisanat, services), UZh entrée des Censiès (logistique), UZj Saint-Jean (commerce), UZn Nicopolis (bureaux, artisanat, industrie ; UZnh hôtellerie), UZp quartier du Plan (artisanat, bureaux)",
+    "page": 64
+  },
+  "admis": {
+    "texte": "Habitation seulement pour le gardiennage et la surveillance (2.1) ; en UZh « sont autorisées les constructions à usage d'habitation » (2.6)",
+    "page": 66
+  },
+  "emprise": {
+    "regle": "60 % en UZc, UZj, UZp et UZh ; non réglementée en UZn",
+    "page": 68
+  },
+  "hauteur": {
+    "regle": "égout : 14 m en UZj et UZp, 10 m en UZc, 7 m en UZh, non réglementée en UZn",
+    "page": 68
+  },
+  "recul_voie": {
+    "regle": "5 m de l'alignement ; UZh : 75 m de l'axe de la RDN 7, de la RD 554 et de la RD 43",
+    "page": 67
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum ; UZj : en limite admis",
+    "page": 67
+  },
+  "entre_constructions": {
+    "regle": "H/2 de la plus haute, 4 m minimum",
+    "page": 68
+  },
+  "espaces_verts": {
+    "texte": "20 % de pleine terre (10 % en UZn)",
+    "page": 69
+  },
+  "vigilance": [
+    "Contradiction en UZh : l'article 2.1 limite l'habitation au gardiennage, l'article 2.6 autorise l'habitation (p.66). À faire confirmer par le service instructeur.",
+    "OAP du secteur de Nicopolis (UZn).",
+    "PPRI en projet annexé : règle la plus restrictive applicable (p.5). Périmètres gazoduc et pipeline au plan : ERP de plus de 100 personnes interdits (p.4). Zone de sismicité 2."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        67
+      ],
+      "limites_retrait_min_m": [
+        67
+      ],
+      "entre_constructions_min_m": [
+        68
+      ],
+      "pleine_terre_min_pct": [
+        69
+      ]
+    },
+    "secteurs": {
+      "UZc": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 10,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ]
+        }
+      },
+      "UZh": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 7,
+        "recul_voie_min_m": null,
+        "recul_voie": "5 m de l'alignement, 75 m de l'axe de la RDN 7, RD 554 et RD 43",
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ]
+        },
+        "precisions": "habitation autorisée par l'article 2.6, contradictoire avec 2.1"
+      },
+      "UZj": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 14,
+        "limites_retrait_min_m": null,
+        "limites": "en limite admis, sinon 4 m",
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ]
+        }
+      },
+      "UZn": {
+        "pleine_terre_min_pct": 10,
+        "precisions": "hauteur et emprise non réglementées ; OAP Nicopolis",
+        "pages": {
+          "pleine_terre_min_pct": [
+            69
+          ]
+        }
+      },
+      "UZnh": {
+        "pleine_terre_min_pct": 10,
+        "precisions": "sous-secteur de UZn, hébergement hôtelier admis",
+        "pages": {
+          "pleine_terre_min_pct": [
+            69
+          ]
+        }
+      },
+      "UZp": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 14,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ]
+        }
+      }
+    }
+  }
+}
