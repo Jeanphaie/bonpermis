@@ -25,6 +25,9 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SORTIE = os.path.join(RACINE, 'textes')
 OCR_MAX = int(os.environ.get('OCR_MAX', '600'))   # pages OCR au plus par fichier
 journal = []
+LISTE = os.environ.get('LISTE', 'a_extraire.txt')
+PART, NPARTS = int(os.environ.get('PART', '0')), int(os.environ.get('NPARTS', '1'))
+JOURNAL = 'journal.txt' if NPARTS == 1 else f'journal_{PART}.txt'
 
 
 def log(*a):
@@ -231,13 +234,15 @@ def enregistrer(message):
     """Sur GitHub Actions : commit et push au fil de l'eau, pour ne rien perdre si le job s'arrête."""
     if not os.environ.get('GITHUB_ACTIONS'):
         return
-    open(os.path.join(SORTIE, 'journal.txt'), 'w', encoding='utf-8').write('\n'.join(journal) + '\n')
+    open(os.path.join(SORTIE, JOURNAL), 'w', encoding='utf-8').write('\n'.join(journal) + '\n')
     cmd = f'git add textes inventaire 2>/dev/null; git commit -q -m "{message}" && for i in 1 2 3; do git pull -q --rebase origin plu-textes && git push -q origin HEAD:plu-textes && break; sleep 5; done'
     subprocess.run(['bash', '-c', cmd], capture_output=True, timeout=600)
 
 
 def main():
-    lignes = [l.strip() for l in open(os.path.join(RACINE, 'a_extraire.txt'), encoding='utf-8') if l.strip() and not l.lstrip().startswith('#')]
+    lignes = [l.strip() for l in open(os.path.join(RACINE, LISTE), encoding='utf-8') if l.strip() and not l.lstrip().startswith('#')]
+    if NPARTS > 1:
+        lignes = [l for i, l in enumerate(lignes) if i % NPARTS == PART]
     os.makedirs(SORTIE, exist_ok=True)
     log(f'Exécution du {datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")} UTC, {len(lignes)} ligne(s)')
     for l in lignes:
@@ -264,7 +269,8 @@ def main():
                 break
         except Exception as e:
             log(f'{l} : ERREUR {e}')
-    imager()
+    if NPARTS == 1:
+        imager()
     index = {}
     for p in sorted(os.listdir(SORTIE)):
         mp = os.path.join(SORTIE, p, 'document.json')
@@ -272,8 +278,9 @@ def main():
             m = json.load(open(mp, encoding='utf-8'))
             index[p] = {'idurba': m.get('idurba'), 'territoire': m.get('territoire'), 'extrait_le': m.get('extrait_le'),
                         'fichiers': [f['fichier'] for f in m.get('fichiers_extraits', []) if 'erreur' not in f], 'zones_U_AU': len(m.get('zones_U_AU', []))}
-    json.dump(index, open(os.path.join(SORTIE, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    open(os.path.join(SORTIE, 'journal.txt'), 'w', encoding='utf-8').write('\n'.join(journal) + '\n')
+    if NPARTS == 1:
+        json.dump(index, open(os.path.join(SORTIE, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    open(os.path.join(SORTIE, JOURNAL), 'w', encoding='utf-8').write('\n'.join(journal) + '\n')
 
 
 if __name__ == '__main__':
