@@ -1,0 +1,340 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement du PLUi-H de Toulouse Métropole. Pages = pages du PDF du règlement (510 pages ; page PDF = page imprimée + 2 jusqu'à la page 363, puis annexes 3B). Texte extrait, aucune page OCR dans ce fichier. Plans graphiques (DGR 3C1 à 3C6) non disponibles : hauteur de façade (HF), hauteur sur voie (H/V), emprise au sol (CES) et pleine terre (CEPT) sont donnés par l'étiquette du DGR 3C1, donc null ici. Lu : zones AUM ouvertes (p.259 à 264), zones UM4 (p.111 à 114), UM6 (p.141 à 144) et UM7 (p.151 à 154) pour l'implantation ; dispositions générales et communes utiles (p.20 à 26, 35 à 54, 66 à 72), lexique hauteur (p.380 à 382), annexes clôtures et piscines repérées (p.483 à 510) sans détail par commune.",
+  "document": {
+    "nom": "PLUi-H de Toulouse Métropole, règlement écrit (3A) et annexes au règlement (3B)",
+    "partition": "DU_243100518",
+    "gpu_doc_id": "e80befa51d0bc24c945e137f11dccfa7",
+    "idurba": "243100518_PLUi_20251218",
+    "fichier": "243100518_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "communes": [
+      "Aigrefeuille",
+      "Aucamville",
+      "Aussonne",
+      "Balma",
+      "Beaupuy",
+      "Beauzelle",
+      "Blagnac",
+      "Brax",
+      "Bruguières",
+      "Castelginest",
+      "Colomiers",
+      "Cornebarrieu",
+      "Cugnaux",
+      "Drémil-Lafage",
+      "Fenouillet",
+      "Flourens",
+      "Fonbeauzard",
+      "Gagnac-sur-Garonne",
+      "Gratentour",
+      "Launaguet",
+      "Lespinasse",
+      "Mondonville",
+      "Mondouzil",
+      "Mons",
+      "Montrabé",
+      "Pibrac",
+      "Pin-Balma",
+      "Quint-Fonsegrives",
+      "Saint-Alban",
+      "Saint-Jean",
+      "Saint-Jory",
+      "Saint-Orens-de-Gameville",
+      "Seilh",
+      "Toulouse",
+      "Tournefeuille",
+      "L'Union",
+      "Villeneuve-Tolosane"
+    ]
+  },
+  "zone": "AUM",
+  "commune": "toutes les communes de Toulouse Métropole (règles communes au PLUi) ; secteurs nommés : commune indiquée dans regles.secteurs",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à vocation mixte (habitat, équipements, activités), ouvertes à l'urbanisation. Elles appliquent les dispositions communes et les dispositions spécifiques de la zone U de même numéro : AUM4 -> UM4, AUM6 -> UM6, AUM7 -> UM7. Secteur à règles propres : AUM4-B-1 « Pé d'Estèbe - Belle Enseigne » (Cugnaux / Villeneuve-Tolosane).",
+    "pages": [
+      259,
+      261
+    ]
+  },
+  "ouverture": {
+    "texte": "Zones ouvertes. Indice A (ex. AUM4A) : constructions admises uniquement lors de la réalisation d'une opération d'aménagement d'ensemble. Indice B (ex. AUM4B) : constructions admises au fur et à mesure de la réalisation des équipements internes à la zone prévus par l'OAP et, le cas échéant, le règlement. Compatibilité obligatoire avec l'OAP du secteur et l'OAP échéancier d'ouverture des zones AU.",
+    "pages": [
+      26,
+      259
+    ]
+  },
+  "interdits": {
+    "texte": "UM4, UM6, UM7 et AUM4-B-1 : exploitations agricoles et forestières ; commerce de gros, industrie, entrepôt, cuisine dédiée à la vente en ligne (sauf secteur de mixité « Économie - Habitat » en UM ; en AUM4-B-1 interdits : industrie et entrepôt) ; activités nouvelles à nuisances excessives pour les habitations.",
+    "pages": [
+      111,
+      141,
+      151,
+      261
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UM4 : en limite sur toute la hauteur ou L=H/2 min 3 m. UM6 : dans la bande de 15,5 m en limite sur toute la hauteur ou L=H/2 min 3 m, au-delà en limite seulement avec HF 2,80 m (+1 m de pignon si tuiles) ou 3,50 m hors tout et 12 m par limite. UM7 : en limite seulement avec ces mêmes hauteurs basses et 12 m par limite, sinon L=H/2 min 3 m. AUM4-B-1 : en limite sur toute la hauteur ou L=H/2 min 4 m.",
+    "pages": [
+      112,
+      142,
+      143,
+      152,
+      262
+    ]
+  },
+  "recul_voie": {
+    "regle": "UM4 : alignement et/ou retrait libre. UM6 et UM7 : retrait de 4 m minimum, jusqu'à 6 m imposables. AUM4-B-1 : alignement ou retrait de 3 m minimum. Voies listées en annexe : retraits spécifiques.",
+    "pages": [
+      111,
+      142,
+      151,
+      152,
+      261
+    ]
+  },
+  "entre_constructions": {
+    "regle": "UM6 et UM7 : 4 m minimum si l'une des façades en vis-à-vis a des baies (non réglementé pour pignons aveugles, annexes, piscines) ; UM4 et AUM4-B-1 : espace suffisant, sans chiffre.",
+    "pages": [
+      112,
+      143,
+      152,
+      262
+    ]
+  },
+  "marges": {
+    "texte": "Admis dans les marges de recul et de retrait : piscines (débord de 0,60 m au plus), terrasses non couvertes de 0,60 m au plus, locaux techniques, stationnement couvert en toiture végétalisée de 1,50 m hors tout au plus, ombrières. Côté voie seulement : balcons et débords de toit de 1 m (3 m en ZAC), oriels à 5 m du sol de 1,20 m, modénatures et auvents de 0,50 m. Clôtures non considérées comme des constructions pour l'implantation.",
+    "pages": [
+      35,
+      36,
+      37
+    ]
+  },
+  "adaptations": {
+    "texte": "Implantations différentes admises ou imposées pour la trame bâtie, un élément protégé, un arbre, l'adossement à une construction voisine en limite, les terrains d'angle, cours communes ; existant non conforme : travaux sans aggraver la non-conformité, isolation extérieure de 30 cm admise ; terrains bâtis de moins de 300 m² : CES majorable jusqu'à 200 m² d'emprise et CEPT minoré de 15 points ; terrains de 3 500 m² et plus : CEPT majorable de 25 points.",
+    "pages": [
+      46,
+      47,
+      48,
+      49
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "valeur HF (hauteur de façade) et éventuellement H/V donnée par l'étiquette du DGR 3C1 ; RE = renvoi au règlement écrit, NR = non réglementé",
+    "mesure": "HF = du niveau fini de l'espace public (à défaut terrain avant travaux) jusqu'au haut des murs, hors sablière, acrotère et pignons ; au-dessus, toiture dans une hauteur complémentaire h de 3 m au plus (hauteur hors tout = HF + h). Acrotère de 0,60 m au plus (1 m sur étanchéité si justifié) non compté. Terrain en pente : majoration possible jusqu'à 1 m. Le mot « hauteur » sans précision désigne HF.",
+    "exceptions": "équipements d'intérêt collectif et services publics : hauteur et emprise supérieures à l'étiquette admises pour des raisons liées à l'équipement (p.43) ; habitat de plus de 1 000 m² SP : majoration de HF possible pour loger le stationnement en rez-de-chaussée (p.49)",
+    "pages": [
+      20,
+      41,
+      42,
+      43,
+      380,
+      381
+    ]
+  },
+  "pleine_terre": {
+    "texte": "CEPT (pleine terre minimale) donné par l'étiquette du DGR 3C1. Si le CES est NR ou entre 60 et 80 % et le CEPT inférieur à 20 % (15 % en UA/AUA) ou RE : coefficient de surface éco-aménageable (CSE) de 0,35 pour une construction neuve de 500 m² SP ou plus ; en dessous de 500 m² SP, 10 % de pleine terre minimum. CSE réductible pour les équipements publics. Un arbre de haute tige pour 70 m² de pleine terre exigée (sauf zones d'activités et équipements publics). Arbres de qualité à conserver, pleine terre autour (rayon 10 fois le diamètre du tronc, 2 m minimum).",
+    "pages": [
+      44,
+      45,
+      67
+    ]
+  },
+  "toiture": {
+    "texte": "Toiture en pente couverte de tuiles : homogénéité avec les pentes voisines recherchée et pouvant être imposée (y compris en extension). Aucune interdiction générale de toiture terrasse dans les dispositions communes. Brique et tuile en terre cuite pouvant être imposées dans les secteurs d'architecture traditionnelle du midi toulousain. Matériaux destinés à être enduits interdits à nu. Couleurs vives admises si justifiées. Climatiseurs visibles depuis l'espace public dissimulés par un cache.",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "clotures": {
+    "max_m": null,
+    "regle": "proportionnées et en harmonie avec les constructions et clôtures voisines ; soubassement exigé avec grilles ou grillages (sauf transparence écologique) ; en zones UM/AUM traitement végétalisé à privilégier. Hauteurs et matériaux fixés commune par commune dans l'annexe 3B3 (tableau de réglementation spécifique des clôtures) ; prescriptions particulières possibles le long des axes ; en zone inondable, prescriptions du PPRi.",
+    "pages": [
+      52,
+      53,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507
+    ],
+    "a_verifier": "annexe 3B3 non détaillée ici : lire la page de la commune du projet"
+  },
+  "piscines": {
+    "texte": "Admises dans les marges de recul (voies et limites) si leur débord ne dépasse pas 0,60 m au-dessus du terrain avant travaux, ainsi que les piscines hors sol, sauf distances propres à la commune dans l'annexe 3 « implantation des piscines » (de « sans objet » à 4 m selon la commune, comptés depuis la fosse).",
+    "pages": [
+      36,
+      510
+    ]
+  },
+  "stationnement": {
+    "texte": "Tableaux des dispositions communes : selon le secteur de stationnement (1 à 4, DGR) et la zone d'influence TC : logement libre de moins de 100 m² SP 1 pl/logt (2 pl/logt en secteur 4 hors zone TC) ; 100 à 300 m² SP 1 à 2 pl/logt selon secteur ; logement social 0,3 à 1 pl/logt ; vélos selon tableau commun. Extension de 50 m² SP au plus sans nouveau logement : pas de place exigée.",
+    "pages": [
+      70,
+      71,
+      72
+    ]
+  },
+  "vigilance": [
+    "Maison seule : en AUM...A (AUM4A, AUM7A) non, sauf à l'intérieur d'une opération d'aménagement d'ensemble ; en AUM...B (AUM4B, AUM4B-1, AUM6B, AUM7B) possible au fur et à mesure de la réalisation des équipements internes prévus par l'OAP, et compatible avec l'OAP.",
+    "Zones de renvoi : AUM4 -> UM4, AUM6 -> UM6, AUM7 -> UM7 (p.259). Les sous-secteurs UM (UM4-1, etc.) ne s'appliquent pas, seule la zone UM de base.",
+    "Libellés Géoportail sans tiret : AUM4B-1 = secteur AUM4-B-1 du règlement.",
+    "Mixité sociale et seuil minimal de densité (SMD) près des transports en commun : dispositions communes (p.28 à 35, 62 à 66).",
+    "Hauteur (HF et H/V), emprise (CES) et pleine terre (CEPT) sont fixées par l'étiquette du DGR 3C1 (plans non disponibles) : vérifier l'étiquette sur la parcelle avant tout chiffrage.",
+    "Clôtures : hauteurs et matériaux fixés par commune dans l'annexe 3B3 (p.483 à 507). Piscines : distances par commune dans l'annexe 3 (p.510).",
+    "Risques : PPR (dont PPRI) en annexe, ruissellement (OAP Qualité Environnementale fiche 5.4), secteurs non aedificandi, zone de multi-exposition air et bruit (DGR 3C5) où l'habitat neuf est interdit, PEB des aéroports de Blagnac, Francazal et Lasbordes (p.24, 25).",
+    "OAP : tout projet dans un périmètre d'OAP doit être compatible, ainsi qu'avec l'OAP Qualité Environnementale et l'échéancier d'ouverture des zones AU (p.26).",
+    "Éléments bâtis protégés, sites d'intérêt paysager, espaces verts protégés, retraits le long des cours d'eau et des voies listées en annexe : voir DGR et annexes (p.38, 54 et suivantes)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "emprise_texte": "CES fixé par l'étiquette du DGR 3C1 (NR = non réglementé)",
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "HF fixée par l'étiquette du DGR 3C1, mesurée en haut des murs ; toiture dans 3 m au-dessus (hors tout = HF + 3 m max)",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon la zone UM de renvoi (voir secteurs)",
+    "limites_retrait_min_m": null,
+    "limites": "selon la zone UM de renvoi (voir secteurs)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "CEPT de l'étiquette du DGR 3C1 ; si CES NR ou 60 à 80 % et CEPT < 20 % ou RE : CSE 0,35 (projet de 500 m² SP ou plus), sinon 10 % de pleine terre minimum",
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente chiffrée ; tuiles : homogénéité avec les pentes voisines pouvant être imposée",
+    "stationnement_logement": "selon le secteur de stationnement (1 à 4, DGR) et la zone d'influence TC : logement libre de moins de 100 m² SP 1 pl/logt (2 pl/logt en secteur 4 hors zone TC) ; 100 à 300 m² SP 1 à 2 pl/logt selon secteur (p.71-72)",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {},
+    "secteurs": {
+      "AUM4A": {
+        "precisions": "Zone AUM4 indice A : règles de la zone UM4 (p.111 à 114) ; constructions seulement dans une opération d'aménagement d'ensemble. Étiquette lue dans le libellé long du Géoportail : AUM4A (10-NR-40-10) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement et/ou retrait, sans minimum chiffré (règle UM4)",
+        "limites": "en limite sur toute la hauteur ou retrait L=H/2 min 3 m (règle UM4)",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "limites_retrait_min_m": [
+            112
+          ]
+        }
+      },
+      "AUM4B": {
+        "precisions": "Zone AUM4 indice B : règles de la zone UM4 (p.111 à 114) ; constructions au fur et à mesure des équipements internes prévus par l'OAP. Étiquette lue dans le libellé long du Géoportail : AUM4B (9-NR-30-50) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement et/ou retrait, sans minimum chiffré (règle UM4)",
+        "limites": "en limite sur toute la hauteur ou retrait L=H/2 min 3 m (règle UM4)",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "limites_retrait_min_m": [
+            112
+          ]
+        }
+      },
+      "AUM4B-1": {
+        "precisions": "Secteur AUM4-B-1 « Pé d'Estèbe - Belle Enseigne », Cugnaux et Villeneuve-Tolosane (p.261 à 264), règles propres : industrie et entrepôt interdits ; voies : alignement (retraits ponctuels) ou retrait de 3 m minimum ; limites : en limite sur toute la hauteur ou L=H/2 min 4 m ; balcons et débords jusqu'à 2 m à 5,20 m du sol au moins dans les marges. Étiquette lue dans le libellé long du Géoportail : AUM4B-1 (8-NR-NR-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement (retraits ponctuels) ou retrait de 3 m minimum",
+        "limites": "en limite sur toute la hauteur ou retrait L=H/2 min 4 m",
+        "limites_retrait_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            262
+          ]
+        }
+      },
+      "AUM6B": {
+        "precisions": "Zone AUM6 indice B : règles de la zone UM6 (p.141 à 144) ; constructions au fur et à mesure des équipements internes prévus par l'OAP. Étiquette lue dans le libellé long du Géoportail : AUM6B (12-NR-NR-20) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "retrait de 4 m minimum (jusqu'à 2 m de plus pouvant être imposés) (règle UM6)",
+        "limites": "dans la bande de constructibilité de 15,5 m : en limite sur toute la hauteur ou L=H/2 min 3 m ; au-delà : en limite seulement avec HF 2,80 m (+1 m de pignon si tuiles) ou 3,50 m hors tout pour les autres toitures et 12 m par limite, sinon L=H/2 min 3 m (règle UM6)",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            142,
+            143
+          ],
+          "entre_constructions_min_m": [
+            143
+          ]
+        }
+      },
+      "AUM7A": {
+        "precisions": "Zone AUM7 indice A : règles de la zone UM7 (p.151 à 154) ; constructions seulement dans une opération d'aménagement d'ensemble. Étiquette lue dans le libellé long du Géoportail : AUM7A (9-NR-40-30) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "retrait de 4 m minimum (jusqu'à 2 m de plus pouvant être imposés) (règle UM7)",
+        "limites": "en limite seulement si HF 2,80 m au plus (+1 m de pignon si tuiles) ou 3,50 m hors tout pour les autres toitures, 12 m par limite au plus ; sinon retrait L=H/2 min 3 m (règle UM7)",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            152
+          ],
+          "entre_constructions_min_m": [
+            152
+          ]
+        }
+      },
+      "AUM7B": {
+        "precisions": "Zone AUM7 indice B : règles de la zone UM7 (p.151 à 154) ; constructions au fur et à mesure des équipements internes prévus par l'OAP. Étiquette lue dans le libellé long du Géoportail : AUM7B (9-NR-50-30) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "retrait de 4 m minimum (jusqu'à 2 m de plus pouvant être imposés) (règle UM7)",
+        "limites": "en limite seulement si HF 2,80 m au plus (+1 m de pignon si tuiles) ou 3,50 m hors tout pour les autres toitures, 12 m par limite au plus ; sinon retrait L=H/2 min 3 m (règle UM7)",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            152
+          ],
+          "entre_constructions_min_m": [
+            152
+          ]
+        }
+      }
+    }
+  }
+}

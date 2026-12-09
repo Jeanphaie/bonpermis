@@ -1,0 +1,330 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement du PLUi-H de Toulouse Métropole. Pages = pages du PDF du règlement (510 pages ; page PDF = page imprimée + 2 jusqu'à la page 363, puis annexes 3B). Texte extrait, aucune page OCR dans ce fichier. Plans graphiques (DGR 3C1 à 3C6) non disponibles : hauteur de façade (HF), hauteur sur voie (H/V), emprise au sol (CES) et pleine terre (CEPT) sont donnés par l'étiquette du DGR 3C1, donc null ici. Lu : zones AUP-0, AUP-1, AUP-2 et secteurs AUP2-B-1 à AUP2-B-7 (p.287 à 324) ; dispositions générales et communes utiles (p.20 à 26, 35 à 54, 66 à 72), lexique hauteur (p.380 à 382), annexes clôtures et piscines repérées (p.483 à 510) sans détail par commune.",
+  "document": {
+    "nom": "PLUi-H de Toulouse Métropole, règlement écrit (3A) et annexes au règlement (3B)",
+    "partition": "DU_243100518",
+    "gpu_doc_id": "e80befa51d0bc24c945e137f11dccfa7",
+    "idurba": "243100518_PLUi_20251218",
+    "fichier": "243100518_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "communes": [
+      "Aigrefeuille",
+      "Aucamville",
+      "Aussonne",
+      "Balma",
+      "Beaupuy",
+      "Beauzelle",
+      "Blagnac",
+      "Brax",
+      "Bruguières",
+      "Castelginest",
+      "Colomiers",
+      "Cornebarrieu",
+      "Cugnaux",
+      "Drémil-Lafage",
+      "Fenouillet",
+      "Flourens",
+      "Fonbeauzard",
+      "Gagnac-sur-Garonne",
+      "Gratentour",
+      "Launaguet",
+      "Lespinasse",
+      "Mondonville",
+      "Mondouzil",
+      "Mons",
+      "Montrabé",
+      "Pibrac",
+      "Pin-Balma",
+      "Quint-Fonsegrives",
+      "Saint-Alban",
+      "Saint-Jean",
+      "Saint-Jory",
+      "Saint-Orens-de-Gameville",
+      "Seilh",
+      "Toulouse",
+      "Tournefeuille",
+      "L'Union",
+      "Villeneuve-Tolosane"
+    ]
+  },
+  "zone": "AUP",
+  "commune": "toutes les communes de Toulouse Métropole (règles communes au PLUi) ; secteurs nommés : commune indiquée dans regles.secteurs",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser de projet, ouvertes. AUP-0 : seules les règles de l'OAP sont opposables (compatibilité). AUP-1 : dispositions générales et communes, DGR et OAP de la zone seulement. AUP-2 : comme UP2, uniquement des secteurs de projet (ZAC) à règles propres : AUP2-B-1 Monges (Cornebarrieu), B-2 Piquepeyre (Fenouillet), B-3 Parc de l'Escalette (Pibrac), B-4 Paléficat (Toulouse), B-5 Tucard (Saint-Orens), B-6 Laubis (Seilh), B-7 Las Fonses (Villeneuve-Tolosane). Pas de zone U de renvoi : AUP1 et AUP2 ne renvoient à aucune zone UP.",
+    "pages": [
+      287
+    ]
+  },
+  "ouverture": {
+    "texte": "Zones ouvertes. Indice A (ex. AUM4A) : constructions admises uniquement lors de la réalisation d'une opération d'aménagement d'ensemble. Indice B (ex. AUM4B) : constructions admises au fur et à mesure de la réalisation des équipements internes à la zone prévus par l'OAP et, le cas échéant, le règlement. Compatibilité obligatoire avec l'OAP du secteur et l'OAP échéancier d'ouverture des zones AU.",
+    "pages": [
+      26,
+      287
+    ]
+  },
+  "interdits": {
+    "texte": "Selon le secteur : en général exploitations agricoles et forestières, industrie et entrepôt, activités nouvelles à nuisances excessives pour les habitations (voir regles.secteurs).",
+    "pages": [
+      288,
+      294,
+      300,
+      306,
+      310,
+      314,
+      319
+    ]
+  },
+  "marges": {
+    "texte": "Admis dans les marges de recul et de retrait : piscines (débord de 0,60 m au plus), terrasses non couvertes de 0,60 m au plus, locaux techniques, stationnement couvert en toiture végétalisée de 1,50 m hors tout au plus, ombrières. Côté voie seulement : balcons et débords de toit de 1 m (3 m en ZAC), oriels à 5 m du sol de 1,20 m, modénatures et auvents de 0,50 m. Clôtures non considérées comme des constructions pour l'implantation.",
+    "pages": [
+      35,
+      36,
+      37
+    ]
+  },
+  "adaptations": {
+    "texte": "Implantations différentes admises ou imposées pour la trame bâtie, un élément protégé, un arbre, l'adossement à une construction voisine en limite, les terrains d'angle, cours communes ; existant non conforme : travaux sans aggraver la non-conformité, isolation extérieure de 30 cm admise ; terrains bâtis de moins de 300 m² : CES majorable jusqu'à 200 m² d'emprise et CEPT minoré de 15 points ; terrains de 3 500 m² et plus : CEPT majorable de 25 points.",
+    "pages": [
+      46,
+      47,
+      48,
+      49
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "valeur HF (hauteur de façade) et éventuellement H/V donnée par l'étiquette du DGR 3C1 ; RE = renvoi au règlement écrit, NR = non réglementé",
+    "mesure": "HF = du niveau fini de l'espace public (à défaut terrain avant travaux) jusqu'au haut des murs, hors sablière, acrotère et pignons ; au-dessus, toiture dans une hauteur complémentaire h de 3 m au plus (hauteur hors tout = HF + h). Acrotère de 0,60 m au plus (1 m sur étanchéité si justifié) non compté. Terrain en pente : majoration possible jusqu'à 1 m. Le mot « hauteur » sans précision désigne HF.",
+    "exceptions": "équipements d'intérêt collectif et services publics : hauteur et emprise supérieures à l'étiquette admises pour des raisons liées à l'équipement (p.43) ; habitat de plus de 1 000 m² SP : majoration de HF possible pour loger le stationnement en rez-de-chaussée (p.49)",
+    "pages": [
+      20,
+      41,
+      42,
+      43,
+      380,
+      381
+    ]
+  },
+  "pleine_terre": {
+    "texte": "CEPT (pleine terre minimale) donné par l'étiquette du DGR 3C1. Si le CES est NR ou entre 60 et 80 % et le CEPT inférieur à 20 % (15 % en UA/AUA) ou RE : coefficient de surface éco-aménageable (CSE) de 0,35 pour une construction neuve de 500 m² SP ou plus ; en dessous de 500 m² SP, 10 % de pleine terre minimum. CSE réductible pour les équipements publics. Un arbre de haute tige pour 70 m² de pleine terre exigée (sauf zones d'activités et équipements publics). Arbres de qualité à conserver, pleine terre autour (rayon 10 fois le diamètre du tronc, 2 m minimum).",
+    "pages": [
+      44,
+      45,
+      67
+    ]
+  },
+  "toiture": {
+    "texte": "Toiture en pente couverte de tuiles : homogénéité avec les pentes voisines recherchée et pouvant être imposée (y compris en extension). Aucune interdiction générale de toiture terrasse dans les dispositions communes. Brique et tuile en terre cuite pouvant être imposées dans les secteurs d'architecture traditionnelle du midi toulousain. Matériaux destinés à être enduits interdits à nu. Couleurs vives admises si justifiées. Climatiseurs visibles depuis l'espace public dissimulés par un cache.",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "clotures": {
+    "max_m": null,
+    "regle": "proportionnées et en harmonie avec les constructions et clôtures voisines ; soubassement exigé avec grilles ou grillages (sauf transparence écologique) ; en zones UM/AUM traitement végétalisé à privilégier. Hauteurs et matériaux fixés commune par commune dans l'annexe 3B3 (tableau de réglementation spécifique des clôtures) ; prescriptions particulières possibles le long des axes ; en zone inondable, prescriptions du PPRi.",
+    "pages": [
+      52,
+      53,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507
+    ],
+    "a_verifier": "annexe 3B3 non détaillée ici : lire la page de la commune du projet"
+  },
+  "piscines": {
+    "texte": "Admises dans les marges de recul (voies et limites) si leur débord ne dépasse pas 0,60 m au-dessus du terrain avant travaux, ainsi que les piscines hors sol, sauf distances propres à la commune dans l'annexe 3 « implantation des piscines » (de « sans objet » à 4 m selon la commune, comptés depuis la fosse).",
+    "pages": [
+      36,
+      510
+    ]
+  },
+  "stationnement": {
+    "texte": "Tableaux des dispositions communes : selon le secteur de stationnement (1 à 4, DGR) et la zone d'influence TC : logement libre de moins de 100 m² SP 1 pl/logt (2 pl/logt en secteur 4 hors zone TC) ; 100 à 300 m² SP 1 à 2 pl/logt selon secteur ; logement social 0,3 à 1 pl/logt ; vélos selon tableau commun. Extension de 50 m² SP au plus sans nouveau logement : pas de place exigée.",
+    "pages": [
+      70,
+      71,
+      72
+    ]
+  },
+  "vigilance": [
+    "Maison seule : possible en principe (zones mixtes de projet, souvent en ZAC), mais en AUP1A seulement dans une opération d'aménagement d'ensemble, en indice B au fur et à mesure des équipements internes, et toujours compatible avec l'OAP ou le cahier de la ZAC (lots, palette végétale de la ZAC).",
+    "AUP1A et AUP1B : aucune règle écrite propre (implantation, hauteur) : tout vient des DGR et de l'OAP, non lus ici.",
+    "Libellés Géoportail sans tiret : AUP2B-1 = secteur AUP2-B-1 du règlement, etc.",
+    "Tableaux de stationnement propres aux secteurs : extraction texte des tableaux peu fiable, à relire sur le PDF avant de chiffrer.",
+    "Hauteur (HF et H/V), emprise (CES) et pleine terre (CEPT) sont fixées par l'étiquette du DGR 3C1 (plans non disponibles) : vérifier l'étiquette sur la parcelle avant tout chiffrage.",
+    "Clôtures : hauteurs et matériaux fixés par commune dans l'annexe 3B3 (p.483 à 507). Piscines : distances par commune dans l'annexe 3 (p.510).",
+    "Risques : PPR (dont PPRI) en annexe, ruissellement (OAP Qualité Environnementale fiche 5.4), secteurs non aedificandi, zone de multi-exposition air et bruit (DGR 3C5) où l'habitat neuf est interdit, PEB des aéroports de Blagnac, Francazal et Lasbordes (p.24, 25).",
+    "OAP : tout projet dans un périmètre d'OAP doit être compatible, ainsi qu'avec l'OAP Qualité Environnementale et l'échéancier d'ouverture des zones AU (p.26).",
+    "Éléments bâtis protégés, sites d'intérêt paysager, espaces verts protégés, retraits le long des cours d'eau et des voies listées en annexe : voir DGR et annexes (p.38, 54 et suivantes)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "emprise_texte": "CES fixé par l'étiquette du DGR 3C1 (NR = non réglementé)",
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "HF fixée par l'étiquette du DGR 3C1, mesurée en haut des murs ; toiture dans 3 m au-dessus (hors tout = HF + 3 m max)",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon le secteur (voir secteurs)",
+    "limites_retrait_min_m": null,
+    "limites": "selon le secteur (voir secteurs)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "CEPT de l'étiquette du DGR 3C1 ; si CES NR ou 60 à 80 % et CEPT < 20 % ou RE : CSE 0,35 (projet de 500 m² SP ou plus), sinon 10 % de pleine terre minimum",
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente chiffrée ; tuiles : homogénéité avec les pentes voisines pouvant être imposée",
+    "stationnement_logement": "selon le secteur de stationnement (1 à 4, DGR) et la zone d'influence TC : logement libre de moins de 100 m² SP 1 pl/logt (2 pl/logt en secteur 4 hors zone TC) ; 100 à 300 m² SP 1 à 2 pl/logt selon secteur (p.71-72)",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {},
+    "secteurs": {
+      "AUP1A": {
+        "precisions": "Zone AUP-1 indice A (p.287) : seules s'appliquent les dispositions générales et communes, les règles graphiques des DGR et l'OAP de la zone ; constructions seulement dans une opération d'aménagement d'ensemble. Étiquette lue dans le libellé long du Géoportail : AUP1A (9-NR-40-30) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "pas de règle écrite de zone : DGR et OAP",
+        "limites": "pas de règle écrite de zone : DGR et OAP"
+      },
+      "AUP1B": {
+        "precisions": "Zone AUP-1 indice B (p.287) : seules s'appliquent les dispositions générales et communes, les règles graphiques des DGR et l'OAP de la zone ; constructions au fur et à mesure des équipements internes prévus par l'OAP. Étiquette lue dans le libellé long du Géoportail : AUP1B (25-NR-NR-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "pas de règle écrite de zone : DGR et OAP",
+        "limites": "pas de règle écrite de zone : DGR et OAP"
+      },
+      "AUP2B-1": {
+        "precisions": "Secteur AUP2-B-1 « Monges », ZAC de Cornebarrieu (p.288 à 293) : industrie et entrepôt interdits ; voies : alignement ou retrait de 1 m min ; limites : en limite sur toute la hauteur ou L=H/2 min 3 m, 6 m min des zones UM en bordure de ZAC (règles appliquées aux lots de la ZAC) ; toitures-terrasses végétalisées ou aménagées ; stationnement hors zone TC : 1 pl par logement de moins de 55 m² SP, 2 pl au-delà dont 1 couverte. Étiquette lue dans le libellé long du Géoportail : AUP2B-1 (NR-NR-NR-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait de 1 m minimum",
+        "limites": "en limite sur toute la hauteur ou L=H/2 min 3 m ; 6 m min des zones UM en limite de ZAC",
+        "limites_retrait_min_m": 3,
+        "toit_plat": "conditions",
+        "pente_toit": "toitures en pente en volumes simples ; terrasses végétalisées ou aménagées",
+        "stationnement_logement": "hors zone TC : 1 pl/logt de moins de 55 m² SP, 2 pl/logt au-delà dont 1 couverte ; zone TC 1 pl/logt (p.292)",
+        "pages": {
+          "limites_retrait_min_m": [
+            289
+          ]
+        }
+      },
+      "AUP2B-2": {
+        "precisions": "Secteur AUP2-B-2 « Piquepeyre », ZAC de Fenouillet (p.294 à 299) : industrie, entrepôt, carrières et gravières interdits ; voies : alignement ou 1 m min ; limites : en limite sur toute la hauteur ou L=H/2 min 3 m ; porte-à-faux, balcons, auvents admis dans la bande de 0 à 1 m, saillie jusqu'à 2 m ; stationnement par tableau propre (hors zone TC environ 1 pl/70 m² SP pour un logement de 100 à 300 m² SP, lecture de tableau à confirmer). Étiquette lue dans le libellé long du Géoportail : AUP2B-2 (13.5-NR-RE-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait de 1 m minimum",
+        "limites": "en limite sur toute la hauteur ou L=H/2 min 3 m",
+        "limites_retrait_min_m": 3,
+        "stationnement_logement": "tableau propre p.297 : 1 pl/logt de moins de 100 m² SP ; environ 1 pl/70 m² SP hors zone TC entre 100 et 300 m² SP (lecture à confirmer)",
+        "pages": {
+          "limites_retrait_min_m": [
+            295
+          ]
+        }
+      },
+      "AUP2B-3": {
+        "precisions": "Secteur AUP2-B-3 « Parc de l'Escalette », ZAC de Pibrac (p.300 à 305) : agriculture et entrepôt interdits ; voies : alignement ou retrait de 3 m min, 6 m min le long d'une trame boisée ou verte de l'OAP ; limites : en limite sur toute la hauteur ou retrait L=H/2 min 3 m ; dans la bande de 0 à 3 m, bâtiments de 2,80 m au plus à la sablière ou l'acrotère et 4 m au faîtage, 20 m de long au total et 12 m par limite ; 3 m min des limites de la ZAC ; façades brique ou enduit (chaux, sable, brique crue, ocre léger), fustes et rondins interdits ; tuiles canal ou à surface courbe, pente 25 à 35 % ; stationnement hors zone TC 1 pl par tranche de 60 m² SP, min 1 pl/logt. Étiquette lue dans le libellé long du Géoportail : AUP2B-3 (12-NR-60-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait de 3 m minimum ; 6 m minimum le long d'une trame verte ou boisée de l'OAP",
+        "limites": "en limite sur toute la hauteur ou L=H/2 min 3 m ; entre 0 et 3 m seulement bâtiments de 2,80 m à l'égout et 4 m au faîtage, 12 m par limite ; 3 m min des limites de ZAC",
+        "limites_retrait_min_m": 3,
+        "pente_toit": "tuiles canal ou à surface courbe, pente de 25 à 35 %",
+        "stationnement_logement": "hors zone TC : 1 pl par tranche de 60 m² SP, minimum 1 pl/logt ; opérations d'ensemble : 0,25 pl par lot en espace collectif (p.304)",
+        "pages": {
+          "limites_retrait_min_m": [
+            301
+          ]
+        }
+      },
+      "AUP2B-4": {
+        "precisions": "Secteur AUP2-B-4 « Paléficat », ZAC de Toulouse (p.306 à 309) : voies : alignement ou retrait de 2 m min (alignement existant conservable) ; limites : en limite sur toute la hauteur ou L=H/2 min 3 m, 6 m min en limite des zones UM6-3 ; toitures-terrasses végétalisées ou aménagées ; tout arbre abattu remplacé par deux arbres de haute tige ; stationnement : dispositions communes. Étiquette lue dans le libellé long du Géoportail : AUP2B-4 (12-L-40-40) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait de 2 m minimum",
+        "limites": "en limite sur toute la hauteur ou L=H/2 min 3 m ; 6 m min en limite des zones UM6-3",
+        "limites_retrait_min_m": 3,
+        "toit_plat": "conditions",
+        "pente_toit": "toitures en pente en volumes simples ; terrasses végétalisées ou aménagées",
+        "pages": {
+          "limites_retrait_min_m": [
+            307
+          ]
+        }
+      },
+      "AUP2B-5": {
+        "precisions": "Secteur AUP2-B-5 « Tucard », ZAC de Saint-Orens-de-Gameville (p.310 à 313) : industrie et entrepôt interdits ; voies : alignement ou retrait libre ; limites : en limite sur toute la hauteur ou en retrait, sans distance chiffrée dans le secteur ; stationnement hors zone TC 2 pl/logt (logement libre jusqu'à 300 m² SP). Étiquette lue dans le libellé long du Géoportail : AUP2B-5 (17-NR-60-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait, sans minimum",
+        "limites": "en limite sur toute la hauteur ou en retrait, sans distance chiffrée",
+        "stationnement_logement": "hors zone TC 2 pl/logt (logement libre jusqu'à 300 m² SP), zone TC 1 pl/logt (p.312)"
+      },
+      "AUP2B-6": {
+        "precisions": "Secteur AUP2-B-6 « Laubis », ZAC de Seilh (p.314 à 318) : industrie, entrepôt, centre de congrès interdits ; extensions limitées à 30 % de la SP existante ; voies : alignement ou retrait libre ; limites : en limite sur au moins une limite latérale (toute la hauteur) ou L=H/2 min 3 m, L=H/2 min 3 m en limite de ZAC, annexes accolées ou sur une limite ; entre constructions avec vues principales : au moins la hauteur la plus élevée, 6 m min ; hauteur mesurée depuis la voie dans une bande de 20 m ; stationnement par tableau propre (hors zone TC environ 1 pl/60 m² SP, lecture à confirmer). Étiquette lue dans le libellé long du Géoportail : AUP2B-6 (16-NR-NR-RE) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait, sans minimum",
+        "limites": "en limite sur au moins une limite latérale ou L=H/2 min 3 m ; L=H/2 min 3 m en limite de ZAC ; annexes accolées ou en limite",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 6,
+        "stationnement_logement": "tableau propre p.317 : zone TC 1 pl/logt ; hors zone TC environ 1 pl/60 m² SP (lecture à confirmer)",
+        "pages": {
+          "limites_retrait_min_m": [
+            315
+          ],
+          "entre_constructions_min_m": [
+            315
+          ]
+        }
+      },
+      "AUP2B-7": {
+        "precisions": "Secteur AUP2-B-7 « Las Fonses », Villeneuve-Tolosane (p.319 à 324) : entrepôt interdit ; ICPE sous conditions ; voies : alignement ou retrait libre ; limites : en limite sur toute la hauteur ou en retrait, sans distance chiffrée dans le secteur ; un arbre pour 4 places de stationnement ; stationnement par tableau propre (hors zone TC environ 1 pl/75 m² SP, lecture à confirmer). Étiquette lue dans le libellé long du Géoportail : AUP2B-7 (15-NR-NR-30) (ordre HF - H/V - CES - CEPT ; NR = non réglementé, RE = renvoi au règlement écrit). Indicatif : la valeur opposable est celle de l'étiquette du DGR 3C1 sur la parcelle, non vu.",
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "recul_voie": "alignement ou retrait, sans minimum",
+        "limites": "en limite sur toute la hauteur ou en retrait, sans distance chiffrée",
+        "stationnement_logement": "tableau propre p.322 : zone TC 1 pl/logt ; hors zone TC environ 1 pl/75 m² SP avec 2 pl/logt (lecture à confirmer)"
+      }
+    }
+  }
+}

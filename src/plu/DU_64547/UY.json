@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (81 pages). Pages = pages du PDF, identiques à la pagination du sommaire. Seule la page 4 est une page OCR (titre « Dispositions générales », sans valeur chiffrée). Lu : page de garde, sommaire, fiche de synthèse et dispositions générales (p.1 à 8), chapitre de la zone en entier. Non lus : annexes du règlement (p.73 et suivantes, dont l'annexe 2 sur le patrimoine), règlement graphique, PPRI de la Nive, servitudes ; OAP lue seulement pour les hauteurs.",
+  "document": {
+    "nom": "PLU d'Ustaritz, règlement (pièce 4), modification simplifiée n°2",
+    "partition": "DU_64547",
+    "gpu_doc_id": "493c30a7547dbd56400bf133c318ea86",
+    "idurba": "64547_PLU_20260926",
+    "fichier": "64547_reglement_20260926.pdf",
+    "approbation": "2020-02-22",
+    "approbation_a_verifier": "PLU approuvé par la CAPB le 22/02/2020 ; modifications n°1 (23/03/2024) et n°2 (15/02/2025), modifications simplifiées n°1 (28/02/2026) et n°2 (26/09/2026, date de l'idurba), selon la page de garde (p.1)",
+    "communes": [
+      "Ustaritz"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Ustaritz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités ; secteurs UYa (assainissement autonome), UYisdi (installation de stockage de déchets inertes), UYc (supermarché le long de la RD 932)",
+    "page": 43
+  },
+  "interdits": {
+    "texte": "Habitation (sauf logement lié et nécessaire à l'activité), exploitation agricole ou forestière, hôtellerie ; UYisdi : tout sauf l'ISDI et l'intérêt collectif",
+    "page": 43
+  },
+  "autorises_sous_conditions": {
+    "texte": "ICPE sans atteinte au voisinage ; logement de direction ou gardiennage de 100 m² au plus dans le volume des constructions ; commerces de 250 m² au plus (sauf UYc) ; éléments de paysage en ronds verts",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m au moins de l'alignement (ou du futur alignement si emplacement réservé) ; UYisdi : pas de règle",
+    "min_m": 5,
+    "page": 46
+  },
+  "limites_separatives": {
+    "regle": "3 m au moins et L ≥ H - 5 m ; UYisdi : pas de règle",
+    "min_m": 3,
+    "page": 46
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % ; UYisdi : pas de règle",
+    "page": 46
+  },
+  "hauteur": {
+    "max_m": 8,
+    "mesure": "au faîtage ; H ≤ D par rapport à l'alignement opposé",
+    "secteur_UYc": "2 m de plus sur 50 % de l'emprise des bâtiments",
+    "exceptions": "considérations techniques, extension d'un existant plus haut, services publics ; UYisdi : insertion paysagère",
+    "page": 47
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "texte": "2 m au plus en limite et sur voie ; plus haut si justifié",
+    "page": 47
+  },
+  "stationnement": {
+    "texte": "1 place pour 100 m² de plancher ; bureaux 1 pour 30 m²",
+    "page": 47
+  },
+  "espaces_libres": {
+    "texte": "Espaces libres d'au moins 25 % de l'unité foncière traités en espace vert ; UYc : 20 % dont 10 % d'espace vert ; UYisdi : lisière boisée de 5 m",
+    "page": 48
+  },
+  "reseaux": {
+    "texte": "Assainissement autonome admis en UYa et UYisdi en l'absence de réseau",
+    "page": 45
+  },
+  "vigilance": [
+    "Pas d'habitation autre que le logement de fonction intégré au volume, 100 m² au plus (p.43).",
+    "Espaces libres en espace vert, pas en pleine terre au sens strict (p.48)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 8,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "min 3 m et L ≥ H - 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        46
+      ],
+      "hauteur_max_m": [
+        47
+      ],
+      "recul_voie_min_m": [
+        46
+      ],
+      "limites_retrait_min_m": [
+        46
+      ],
+      "cloture_voie_max_m": [
+        47
+      ],
+      "cloture_limite_max_m": [
+        47
+      ]
+    },
+    "secteurs": {
+      "UYa": {
+        "precisions": "assainissement autonome admis (p.45)"
+      },
+      "UYc": {
+        "precisions": "commerces sans plafond de 250 m² ; 2 m de hauteur en plus sur 50 % de l'emprise ; 20 % d'espaces libres (p.43, 47, 48)"
+      },
+      "UYisdi": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": null,
+        "recul_voie_min_m": null,
+        "limites_retrait_min_m": null,
+        "hauteur_max_m": null,
+        "precisions": "stockage de déchets inertes ; pas de règle d'implantation ni d'emprise (p.43, 46)"
+      }
+    }
+  }
+}
