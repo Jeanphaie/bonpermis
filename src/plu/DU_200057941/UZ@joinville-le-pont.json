@@ -1,0 +1,87 @@
+{
+ "_doc": "Fiche tirée du texte extrait du PDF du règlement écrit (branche plu-textes), sans accès réseau. Pages = pagination du PDF complet. Chapitre 5.9 zone UZ p.1543 à 1649 (préambule par commune p.1547-1548), dispositions communales par article. Lu pour cette commune : préambule, UZ.1 et UZ.2 (logement), UZ.6 à UZ.10 (extraits), clôtures de UZ.11, UZ.14. Zone de projet : OAP et plans masse prioritaires, non lus. Aucune page OCR. Secteurs UZ1 (ex UH, plan masse) et UZ2 (ex UNa) (tableau p.1546).",
+ "document": {
+  "nom": "PLUi de l'EPT Paris Est Marne&Bois, règlement écrit (approuvé le 12/12/2023, modification simplifiée n°1 du 06/05/2025, mises en compatibilité du 14/10/2025 et du 15/10/2026)",
+  "partition": "DU_200057941",
+  "gpu_doc_id": "1989b25c9689a63beb7b9b0f06a78b9b",
+  "idurba": "200057941_PLUi_20261015",
+  "fichier": "200057941_reglement_20261015.pdf",
+  "approbation": "2023-12-12",
+  "communes": [
+   "Joinville-le-Pont"
+  ]
+ },
+ "zone": "UZ",
+ "commune": "Joinville-le-Pont",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Secteurs de projet",
+  "page": 1546
+ },
+ "vigilance": [
+  "Zone de projet urbain : logement autorisé par le tableau des destinations (p.1548), sauf exceptions communales ; tout projet doit être compatible avec l'OAP du secteur.",
+  "Maison individuelle : juridiquement possible où le logement est autorisé, mais la zone vise des opérations d'ensemble (OAP, plans masse) : à apprécier au cas par cas.",
+  "UZ1 : plan masse (p.1590) non lisible en texte."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": null,
+  "limites_retrait_min_m": null,
+  "limites": null,
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [
+   "hauteur_max_m",
+   "emprise_max_pct",
+   "recul_voie"
+  ],
+  "pages": {},
+  "secteurs": {
+   "UZ1": {
+    "precisions": "implantation, emprise et hauteurs fixées par le plan masse (L.151-40) p.1589-1590 ; en limite ou retrait de 4 m",
+    "limites_retrait_min_m": 4,
+    "pages": {
+     "limites_retrait_min_m": [
+      1574
+     ]
+    }
+   },
+   "UZ2": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 20,
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "recul_voie": "alignement ou retrait d'au moins 0,80 m",
+    "precisions": "logement seulement s'il est directement lié à un équipement (UZ.2 p.1555)",
+    "pages": {
+     "emprise_max_pct": [
+      1582
+     ],
+     "hauteur_max_m": [
+      1591
+     ]
+    }
+   }
+  }
+ }
+}
