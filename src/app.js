@@ -163,11 +163,17 @@
         : v.kind==='svc' ? 'On prépare et on remplit tout. Il ne vous reste qu\'à envoyer.'
         : 'On vérifie que votre projet respecte les règles de votre commune, à l\'emplacement que vous avez choisi, et on trace tous les plans.';
       const KIND = {dp:['Déclaration de travaux','Une déclaration de travaux suffit.'], pc:['Permis de construire','Il vous faut un permis de construire.'], pd:['Permis de démolir','Il vous faudra peut-être un permis de démolir.'], svc:[v.title, v.h3]}[v.kind];
-      body.innerHTML = `<div class="verdict"><span class="kind">${S.regul?'Travaux déjà faits · ':''}${KIND[0]}</span><h3>${KIND[1]}</h3><p class="qhelp">${S.opt.concept ? 'Vous recevez une première proposition sous 5 jours. Une fois validée, votre dossier est prêt en ' + delay + '.' : (v.kind==='svc'?'Prêt':'Votre dossier est prêt') + ' en ' + delay + ' après réception de vos photos.'}</p>
+      // Écran du prix (09/12/2026) : la réponse « déclaration ou permis » passe en petit, le titre dit ce qu'on fait pour le client.
+      // Avant : le titre donnait la réponse gratuite (« Une déclaration de travaux suffit. ») et 38 visiteurs sur 47 partaient à cet écran.
+      const VENTE = v.kind !== 'svc' && !S.opt.concept;
+      const REP = {dp:'Une déclaration de travaux suffit', pc:'Il vous faut un permis de construire', pd:'Il vous faudra peut-être un permis de démolir'}[v.kind];
+      const TITRE = {dp:'Déclaration préalable : on prépare tout votre dossier.', pc:'Permis de construire : on prépare tout votre dossier.', pd:'Permis de démolir : on prépare tout votre dossier.'}[v.kind];
+      const INCLUS = c==='maison' ? 'Dossier complet à partir de vos plans, formulaire rempli, conformité au PLU de votre commune vérifiée.' : 'Plans cotés, formulaire rempli, conformité au PLU de votre commune vérifiée.';
+      body.innerHTML = `<div class="verdict"><span class="kind">${S.regul?'Travaux déjà faits · ':''}${VENTE ? REP : KIND[0]}</span><h3>${VENTE ? TITRE : KIND[1]}</h3><p class="qhelp">${VENTE ? INCLUS : S.opt.concept ? 'Vous recevez une première proposition sous 5 jours. Une fois validée, votre dossier est prêt en ' + delay + '.' : (v.kind==='svc'?'Prêt':'Votre dossier est prêt') + ' en ' + delay + ' après réception de vos photos.'}</p>
         <p class="vprix"><b>${euro(total(v))} TTC</b><span>${OFFRE ? '0 € aujourd\'hui' : 'dont ' + euro(acompte(v)) + ' d\'acompte'}</span></p>
         <button class="btn blue-btn vgo" type="button" data-next>Lancer mon dossier</button>
         <button class="btn ghost vgo vrap" type="button" data-call>Je préfère être rappelé</button>
-        <p class="small-note vgo-n">${OFFRE ? 'Vous payez seulement après avoir vu vos plans. ' : ''}Un croquis et une photo suffisent.</p>
+        <p class="small-note vgo-n">${OFFRE ? 'Vous payez seulement après avoir vu vos plans. ' : ''}${VENTE ? 'Prêt en ' + delay + ' après réception de vos photos. ' : ''}Un croquis et une photo suffisent.</p>
         <figure class="vex"><img src="${BASE}img/exemple-abri/pcmi2-plan-de-masse-p.webp" alt="Exemple de plan de masse livré pour un abri de jardin" loading="lazy" width="720" height="509"><figcaption>Un plan tiré d'un vrai dossier</figcaption></figure>
         <details class="vdetail"${S.detail ? ' open' : ''}><summary>Le détail et les options</summary>
         <div class="need"><b>Ce qu'on vous demandera</b><small>Votre projet tel que vous l'avez, même en croquis à main levée. ${OFFRE ? 'Une fois le dossier créé' : 'Après le paiement'}, depuis votre téléphone, avec un guide pas à pas.</small>
