@@ -101,7 +101,7 @@ def verifier_partition(part, err, avert):
             err.append(f'{part} : {lib} -> secteur {sect[lib]} absent de {fic}.regles.secteurs')
     for fic, j in fiches.items():
         idf = (j.get('document') or {}).get('idurba')
-        if meta.get('idurba') and idf and idf != meta['idurba']:
+        if meta.get('idurba') and idf and str(idf).lower() != str(meta['idurba']).lower():
             avert.append(f'{part}/{fic} : fiche sur {idf}, Géoportail sur {meta["idurba"]}')
     nc = [k for k, v in aff.items() if v is None]
     if nc:
