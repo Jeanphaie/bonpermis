@@ -1,0 +1,102 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales sur les zones « in » (p.13), articles 1, 2, 6 à 12 des zones UA (p.19 à 27), UB (p.29 à 37), UC (p.39 à 49), UD (p.51 à 57), AU (p.77 à 82), AUa, AUb, AUc (p.83 à 92) ; UF et UL en partie. Pages OCR du règlement (5, 112 à 126) non utilisées.",
+  "document": {
+    "nom": "PLU du Chambon-Feugerolles, règlement, modification n°2 (30/09/2021)",
+    "partition": "DU_42044",
+    "gpu_doc_id": "05c6a8c0c6eeeb34c0eae56436818acf",
+    "fichier": "42044_reglement_20210930.pdf",
+    "communes": [
+      "Le Chambon-Feugerolles"
+    ],
+    "idurba": "42044_PLU_20210930"
+  },
+  "zone": "UB",
+  "commune": "Le Chambon-Feugerolles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Continuité du centre-ville, habitat collectif de la Romière et du Bouchet, tissus mixtes ; sous-secteur UBa (ANRU)",
+    "page": 29
+  },
+  "emprise": {
+    "regle": "CES 0,6",
+    "max_pct": 60,
+    "page": 34
+  },
+  "hauteur": {
+    "max_m": 18,
+    "mesure": "hauteur totale du terrain naturel au sommet, superstructures exclues ; H inférieure ou égale à L",
+    "page": 34
+  },
+  "stationnement": {
+    "texte": "2 places par logement",
+    "pages": [
+      36
+    ]
+  },
+  "vigilance": [
+    "Hauteur absolue 18 m et hauteur relative H inférieure ou égale à L (p.34). Annexes 4 m, 5 m si pente de plus de 15 % (p.34).",
+    "Clôtures : voie 1,50 m, limites pleines 1,20 m (p.36). UBa (ANRU Romière, Le Bouchet) : terrasses et autres couvertures admises (p.35).",
+    "Indice « in » (UAin, UBin, UCin, UDin, AUain...) : zone potentiellement inondable, toute demande soumise à l'avis de la cellule hydraulique de la DDT et instruite selon les circulaires inondation de 1994 et 1996 (p.13)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 18,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; à l'alignement ou dans une bande de 0 à 5 m le long des voies désignées au plan",
+    "limites_retrait_min_m": 4,
+    "limites": "H inférieure ou égale à 2D, D min 4 m ; en limite si 3,50 m à l'égout ou 4 m au faîtage, adossement ou maisons en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans, 30 à 50 %, tuile rouge uni ; terrasses interdites sauf terrasse d'agrément contiguë couvrant le rez-de-chaussée",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        34
+      ],
+      "hauteur_max_m": [
+        34
+      ],
+      "annexe_hauteur_max_m": [
+        34
+      ],
+      "recul_voie_min_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        33
+      ],
+      "cloture_voie_max_m": [
+        36
+      ],
+      "piscine_limite_min_m": [
+        33
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "toit_plat": "conditions"
+      },
+      "UBin": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

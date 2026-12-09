@@ -1,0 +1,145 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6 à 13 des zones UA (p.10 à 27), UB (p.28 à 45), UC (p.46 à 61), UCi (p.62 à 67), AU (p.84 à 97), AU0 (p.98 à 111) ; UE (p.68 à 82) en partie. Articles 3 à 5 (voirie, réseaux) non repris. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Frouzins, règlement écrit, modification n°6",
+    "partition": "DU_31203",
+    "gpu_doc_id": "9f05a667440bf08c1f5dd69bc4a92079",
+    "fichier": "31203_reglement_20230208.pdf",
+    "communes": [
+      "Frouzins"
+    ],
+    "idurba": "31203_PLU_20230208"
+  },
+  "zone": "UA",
+  "commune": "Frouzins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre ancien et centralités secondaires, habitat dense ; secteurs UAa (centre ancien), UAb (Mailheaux-Cendère), UAc (avenue du Chêne vert)",
+    "page": 10
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts, agriculture, camping, gens du voyage, carrières, ICPE soumises à autorisation",
+    "pages": [
+      10
+    ]
+  },
+  "emprise": {
+    "regle": "néant",
+    "page": 20
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "hauteur mesurée du terrain naturel avant travaux jusqu'à la sablière (toit traditionnel) ou à l'acrotère (terrasse) ; terrain en pente : depuis le point le plus bas de l'emprise ; UAb et UAc 12 m",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "1,80 m, 2 m le long des départementales ; traitées sur les deux faces ; bande de 4 m le long du canal de Saint-Martory : haies ou claire-voie, murs bahuts proscrits",
+    "page": 22
+  },
+  "toiture": {
+    "texte": "30 à 35 %, tuile canal ; terrasse si moins de 50 % des surfaces couvertes (plus si solaire ou végétalisée)",
+    "pages": [
+      22
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 80 m² de surface de plancher, minimum 2 places par logement ; +1 place visiteur par 200 m² au-delà de 200 m²",
+    "pages": [
+      23,
+      24
+    ]
+  },
+  "vigilance": [
+    "Hauteur mesurée à la sablière ou à l'acrotère, pas au faîtage : 9 m (R+2) ; 12 m (R+3) en UAb et UAc ; 9 m dans le périmètre de l'OAP patrimoniale (p.20, 21).",
+    "OAP « Moulin » et OAP patrimoniale (implantation à l'alignement, prescriptions architecturales) (p.10, 17, 21).",
+    "Mixité sociale : 30 % de la surface de plancher en locatif social dès 5 logements ou 400 m² (p.12).",
+    "Toits terrasses interdits en UAa (p.22). Avis ABF dans les périmètres de monuments historiques (p.21).",
+    "Piscines non couvertes à 2 m minimum des voies et des limites (bassin). Recul de 4 m des crêtes de berge des ruisseaux, fossés-mères et du canal de Saint-Martory.",
+    "Clôtures : 1,80 m, portées à 2 m le long des départementales (valeur générale retenue 1,80 m)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement, ou recul égal à celui d'une construction voisine, ou selon l'OAP ; UAa : alignement ; UAb : 4 m minimum ; UAc : bande de 0 à 3 m",
+    "limites_retrait_min_m": 3,
+    "limites": "dans les 15 premiers mètres : sur une limite au moins, l'autre à H/2 min 3 m ; au-delà : en limite ou H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 35 %, tuile canal ; terrasse si moins de 50 % des surfaces couvertes (plus si solaire ou végétalisée)",
+    "stationnement_logement": "1 place par tranche de 80 m² de surface de plancher, minimum 2 places par logement ; +1 place visiteur par 200 m² au-delà de 200 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        21
+      ],
+      "limites_retrait_min_m": [
+        18,
+        19
+      ],
+      "cloture_voie_max_m": [
+        22
+      ],
+      "cloture_limite_max_m": [
+        22
+      ],
+      "piscine_limite_min_m": [
+        20
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "recul_voie": "à l'alignement",
+        "limites": "façade sur voie d'une limite latérale à l'autre ; à l'arrière en limite ou H/2 min 3 m",
+        "toit_plat": "interdit"
+      },
+      "UAb": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+3",
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum",
+        "limites": "H/2 min 3 m ; en limite si 2,80 m sous sablière et 4,50 m au faîtage, ou adossement",
+        "pages": {
+          "hauteur_max_m": [
+            21
+          ],
+          "recul_voie_min_m": [
+            17
+          ]
+        }
+      },
+      "UAc": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+3",
+        "recul_voie": "bande de 0 à 3 m (décrochements jusqu'à 6,5 m)",
+        "limites": "en limite ou H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            21
+          ]
+        }
+      }
+    }
+  }
+}

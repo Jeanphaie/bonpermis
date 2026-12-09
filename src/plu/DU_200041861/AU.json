@@ -1,0 +1,142 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : chapitres UA (p.21 à 31), UB (p.32 à 43), UE (p.44 à 49), UL (p.50 à 53), AU (p.55 à 61), AUE (p.62 à 65), AUL (p.66 à 68), hors chapitre « équipements et réseaux ». Dispositions générales (p.4 à 19) non lues en détail. Pages lues en texte natif (les pages OCR du PDF sont des annexes à partir de la p.93).",
+  "document": {
+    "nom": "PLUi de la Communauté de communes du Triangle Vert, règlement écrit",
+    "partition": "DU_200041861",
+    "gpu_doc_id": "a85e40921c03d1ada692c03dfcdeb5ce",
+    "fichier": "200041861_reglement_20260226.pdf",
+    "communes": [
+      "Abelcourt",
+      "Adelans-et-le-Val-de-Bithaine",
+      "Ailloncourt",
+      "Autrey-lès-Cerre",
+      "Betoncourt-lès-Brotte",
+      "Borey",
+      "Bouhans-lès-Lure",
+      "Calmoutier",
+      "Cerre-lès-Noroy",
+      "Châteney",
+      "Châtenois",
+      "Citers",
+      "Colombe-lès-Vesoul",
+      "Colombotte",
+      "La Creuse",
+      "Creveney",
+      "Dambenoît-lès-Colombe",
+      "Dampvalley-lès-Colombe",
+      "Éhuns",
+      "Franchevelle",
+      "Genevrey",
+      "Lantenot",
+      "Liévans",
+      "Linexert",
+      "Mailleroncourt-Charette",
+      "Meurcourt",
+      "Mollans",
+      "Montjustin-et-Velotte",
+      "Noroy-le-Bourg",
+      "Pomoy",
+      "Quers",
+      "Rignovelle",
+      "Sainte-Marie-en-Chaux",
+      "Saulx",
+      "Servigney",
+      "Vallerois-le-Bois",
+      "Velleminfroy",
+      "Velorcey",
+      "La Villedieu-en-Fontenette",
+      "Villers-le-Sec",
+      "Villers-lès-Luxeuil",
+      "Visoncourt"
+    ],
+    "idurba": "200041861_PLUi_20260226"
+  },
+  "zone": "AU",
+  "commune": "42 communes du PLUi",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à vocation principale d'habitat, ouvertes ; secteurs AUa à AUf selon les communes ; pas de zone 2AU",
+    "page": 56
+  },
+  "interdits": {
+    "texte": "Agriculture, forêt, commerce, restauration, hôtellerie, industrie, entrepôts, la plupart des équipements",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "hauteur": {
+    "max_m": 7,
+    "mesure": "7 m au faîtage (individuel), 9 m (collectif des OAP)",
+    "page": 60
+  },
+  "vigilance": [
+    "Zones AUa à AUf : mêmes règles ; seule change, commune par commune, la condition d'ouverture (au coup par coup ou opération d'ensemble) et la phase, voir tableau p.56-57 et OAP.",
+    "Constructions compatibles avec l'OAP (densité, nombre et type de logements, schéma d'ensemble) (p.58, 59).",
+    "Hauteur 7 m au faîtage pour l'individuel, 9 m pour le collectif prévu par l'OAP (p.60).",
+    "Pleine terre : 40 % de la surface non affectée aux constructions, stationnement et accès (30 % en collectif ou mitoyen) (p.61).",
+    "Clôtures, aspect et stationnement : renvoi à la zone UB (ou UA si limitrophe) sauf OAP (p.60, 61)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 7,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum sauf OAP (2 m pour sas d'entrée ou bâti perpendiculaire avec cour de stationnement)",
+    "limites_retrait_min_m": 3,
+    "limites": "selon OAP, sinon règle UB (3 m, annexes et extensions de 20 m² en limite) ; 3 m d'une zone U, 5 m d'une zone UE",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "interdit",
+    "pente_toit": "règle UB (ou UA si limitrophe) : 2 pans 34 à 50°",
+    "stationnement_logement": "règle UB sauf OAP (3 places par maison individuelle) ; plus 1 place visiteurs par tranche de 5 logements",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        60
+      ],
+      "recul_voie_min_m": [
+        60
+      ],
+      "limites_retrait_min_m": [
+        60,
+        36
+      ],
+      "cloture_voie_max_m": [
+        61,
+        42
+      ],
+      "cloture_limite_max_m": [
+        61,
+        42
+      ],
+      "mur_plein_max_m": [
+        42
+      ],
+      "piscine_limite_min_m": [
+        36
+      ]
+    },
+    "secteurs": {
+      "AUa": {},
+      "AUb": {},
+      "AUc": {},
+      "AUd": {},
+      "AUe": {},
+      "AUf": {}
+    }
+  }
+}

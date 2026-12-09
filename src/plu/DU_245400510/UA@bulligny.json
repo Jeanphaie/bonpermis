@@ -1,0 +1,153 @@
+{
+  "_doc": "Variante de la fiche UA pour la commune de Bulligny : seules les règles propres à Bulligny sont retenues dans le bloc regles (le texte descriptif reste celui de la zone, avec les règles des autres communes). Établie par Claude (agent) à partir du texte extrait du règlement écrit.",
+  "document": {
+    "nom": "PLUi-H du Pays de Colombey et du Sud Toulois, règlement écrit (modifié le 15/10/2026)",
+    "partition": "DU_245400510",
+    "gpu_doc_id": "d565d9fb83ae5e3998c2aa1728c787c2",
+    "idurba": "245400510_PLUi_20261015",
+    "fichier": "245400510_reglement_20261015.pdf",
+    "communes": [
+      "Bulligny"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Bulligny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centres anciens des bourgs (tissu lorrain traditionnel) et zones urbaines mixtes des communes rurales, principalement habitat. Secteurs UAj (jardins : annexes et piscines seulement, logements interdits) et UAi (inondable : Gémonville, Tramont-Saint-André, Courcelles).",
+    "page": 12
+  },
+  "interdits": {
+    "texte": "Toute destination non listée (industrie, entrepôts sauf stationnement de 40 m² au plus). Annexes limitées à 40 m² d'emprise par unité foncière. Colombey-les-Belles et Vicherey : rez-de-chaussée commerciaux protégés.",
+    "page": 13
+  },
+  "conditions": {
+    "texte": "UAi : extensions de logements de 20 m² d'emprise au plus, annexes, pas de sous-sol, nouveaux logements dans les volumes existants seulement avec modélisation hydraulique.",
+    "pages": [
+      13,
+      14
+    ]
+  },
+  "recul_voie": {
+    "regle": "Alignements de façades repérés au plan (ordre continu) : nu de façade raccordé aux maisons voisines. Ailleurs : à l'alignement ou en retrait de 5 m minimum, rien dans la bande de 0 à 5 m hors clôtures.",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Ordre continu au plan : de limite à limite (une limite au moins si façade de plus de 12 m, avec clôture opaque de 1,50 m minimum à l'alignement). Sinon en limite ou en retrait de 3 m (façade de plus de 8 m) ou 1 m (façade de 8 m ou moins).",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "hauteur": {
+    "texte": "Ordre continu : égout aligné sur les voisins (6 m maximum si les voisins sont à moins de 5 m). Ordre non continu : 6 m à l'égout ou à l'acrotère, 9 m au faîtage ; annexes 3 m à l'égout ; bâtiments agricoles 10 / 12 m.",
+    "pages": [
+      23,
+      24
+    ]
+  },
+  "toiture": {
+    "texte": "Deux pans, pente de 50 % (26,5°) à plus ou moins 10 %, aspect terre cuite rouge brun ; toitures terrasses, un pan ou végétalisées seulement pour les petits volumes ou liaisons, côté arrière, pas sur rue.",
+    "pages": [
+      20,
+      21,
+      22
+    ]
+  },
+  "facades": {
+    "texte": "Baies plus hautes que larges (2/3), 1,60 m de haut maximum, linteaux alignés, allège 0,90 m ; vérandas seulement à l'arrière ; nuancier en annexe ; caissons de volets roulants non visibles (sauf Colombey-les-Belles, Pulney, Uruffe, Selaincourt).",
+    "pages": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "clotures": {
+    "texte": "Sur rue : haie vive de 1,50 m, ou grille sur muret de 0,70 m minimum, ou mur plein en pierre ou maçonné ; hauteur totale 1,50 m. Limites séparatives : 1,50 m, porté à 2 m dans 24 communes (liste p.23). Bulligny : murs bahut de 1,80 m (1,50 m rue du Houdevaux et rue Saint-Vincent). Gélaucourt : pas de clôture devant l'habitation, haie et grillage de 0,80 m à partir de la façade, clôtures minérales à l'arrière de 1,50 m.",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par tranche de 80 m² de SP, minimum 1 par logement ; Mont-le-Vignoble et Bulligny : 2 places par logement.",
+    "page": 25
+  },
+  "vigilance": [
+    "Commune par commune, le règlement prévoit des règles propres (Bulligny, Gélaucourt, Mont-le-Vignoble, Ochey, Allain, Crézilles, Bagneux, Thuilley-aux-Groseilles, Colombey-les-Belles, Vicherey...) : une fiche variante <zone>@<commune> existe quand un chiffre clé change.",
+    "Cavités et chutes de blocs repérées au plan : urbanisation à justifier, étude géotechnique préconisée (schistes cartons, argiles de la Woëvre). Recul de 10 m des berges des cours d'eau. Périmètres de monuments historiques : accord de l'ABF.",
+    "UAj : ni logement ni maison, annexes et piscines seulement.",
+    "UAi : inondable, pas de maison neuve.",
+    "Alignements de façades et éléments de patrimoine (L.151-19) repérés au plan."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignements du plan : nu des voisins ; sinon à l'alignement d'une construction voisine",
+    "limites_retrait_min_m": 3,
+    "limites": "ordre continu de limite à limite ; sinon en limite ou 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pans, 50 % plus ou moins 10 %",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_egout_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        24
+      ],
+      "hauteur_egout_max_m": [
+        24
+      ],
+      "annexe_hauteur_max_m": [
+        24
+      ],
+      "limites_retrait_min_m": [
+        16
+      ],
+      "cloture_voie_max_m": [
+        22
+      ],
+      "cloture_limite_max_m": [
+        23
+      ],
+      "mur_plein_max_m": [
+        22
+      ]
+    },
+    "secteurs": {
+      "UAj": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      },
+      "UAi": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
+}

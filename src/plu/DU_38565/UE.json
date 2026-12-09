@@ -1,0 +1,85 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (sans les plans ni les schémas). Pages = pages du PDF du règlement.",
+  "document": {
+    "nom": "PLU de Voreppe, règlement écrit",
+    "partition": "DU_38565",
+    "gpu_doc_id": "998f21b7aa706834247c36b9a80c32ad",
+    "idurba": "38565_PLU_20260106",
+    "fichier": "38565_reglement_20260106.pdf",
+    "communes": [
+      "Voreppe"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Voreppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques (industrie, commerce, artisanat, bureaux, entrepôts, ICPE). Secteurs UEa0 (non constructible), UEb (artisanat), UEc (cimenterie), UEg (matériaux du sous-sol), UEm (activités mixtes).",
+    "page": 93
+  },
+  "conditions": {
+    "texte": "Logement de gardiennage de 80 m² de SP au plus, un par opération, intégré aux installations ; extension limitée des habitations existantes et annexes de 40 m².",
+    "pages": [
+      93,
+      94
+    ]
+  },
+  "emprise": {
+    "max_pct": 60,
+    "texte": "60 % ; UEc : 20 %",
+    "page": 98
+  },
+  "vigilance": [
+    "Pas de maison neuve.",
+    "UEa0 : aucune construction nouvelle."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        98
+      ]
+    },
+    "secteurs": {
+      "UEa0": {
+        "extension_habitation": "non"
+      },
+      "UEb": {},
+      "UEc": {
+        "emprise_max_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            98
+          ]
+        }
+      },
+      "UEg": {},
+      "UEm": {}
+    }
+  }
+}

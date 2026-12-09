@@ -1,0 +1,95 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales sur les zones « in » (p.13), articles 1, 2, 6 à 12 des zones UA (p.19 à 27), UB (p.29 à 37), UC (p.39 à 49), UD (p.51 à 57), AU (p.77 à 82), AUa, AUb, AUc (p.83 à 92) ; UF et UL en partie. Pages OCR du règlement (5, 112 à 126) non utilisées.",
+  "document": {
+    "nom": "PLU du Chambon-Feugerolles, règlement, modification n°2 (30/09/2021)",
+    "partition": "DU_42044",
+    "gpu_doc_id": "05c6a8c0c6eeeb34c0eae56436818acf",
+    "fichier": "42044_reglement_20210930.pdf",
+    "communes": [
+      "Le Chambon-Feugerolles"
+    ],
+    "idurba": "42044_PLU_20210930"
+  },
+  "zone": "UD",
+  "commune": "Le Chambon-Feugerolles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hameaux de faible densité en assainissement individuel",
+    "page": 51
+  },
+  "emprise": {
+    "regle": "CES 0,15",
+    "max_pct": 15,
+    "page": 54
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "hauteur totale du terrain naturel au sommet, superstructures exclues",
+    "page": 55
+  },
+  "vigilance": [
+    "Habitation admise si 280 m² de surface au plus ; habitat collectif interdit ; extension de l'existant : bâtiment de plus de 40 m², 280 m² au total, pas de logement supplémentaire au-delà d'un (p.51).",
+    "Assainissement non collectif (p.51). Abris de jardin : 15 m², 4 m de long, 3 m de haut (p.52).",
+    "Clôtures : 1,20 m dont mur bahut de moins de 0,50 m, haies ou grillage (p.56).",
+    "Indice « in » (UAin, UBin, UCin, UDin, AUain...) : zone potentiellement inondable, toute demande soumise à l'avis de la cellule hydraulique de la DDT et instruite selon les circulaires inondation de 1994 et 1996 (p.13)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 15,
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 4,
+    "limites": "H inférieure ou égale à D, D min 4 m ; en limite si 3,50 m à l'égout ou 4 m au faîtage, ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.2,
+    "cloture_limite_max_m": 1.2,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans, 30 à 50 %, tuile rouge uni ; terrasses interdites sauf terrasse d'agrément contiguë couvrant le rez-de-chaussée",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        54
+      ],
+      "hauteur_max_m": [
+        55
+      ],
+      "annexe_hauteur_max_m": [
+        55
+      ],
+      "recul_voie_min_m": [
+        54
+      ],
+      "limites_retrait_min_m": [
+        54
+      ],
+      "cloture_voie_max_m": [
+        56
+      ],
+      "cloture_limite_max_m": [
+        56
+      ],
+      "mur_plein_max_m": [
+        56
+      ]
+    },
+    "secteurs": {
+      "UDin": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6, 7, 8, 9, 10, 11 et 12 du chapitre de la zone ; dispositions générales p.5 à 9 survolées ; règles inondation (p.9 à 37) et annexe aléas non détaillées.",
+  "document": {
+    "nom": "PLU de Tournon-sur-Rhône, règlement écrit, modification n°5 (15/12/2025)",
+    "partition": "DU_07324",
+    "gpu_doc_id": "5c7a227af5284d626f02296015d9b5d9",
+    "fichier": "07324_reglement_20260311.pdf",
+    "communes": [
+      "Tournon-sur-Rhône"
+    ],
+    "idurba": "07324_PLU_20260311"
+  },
+  "zone": "UA",
+  "commune": "Tournon-sur-Rhône",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre historique, habitat dense et continu, mixité des fonctions",
+    "page": 44
+  },
+  "interdits": {
+    "texte": "Habitations légères de loisirs, camping, caravanes, carrières, dépôts, constructions agricoles, entrepôts, industrie, artisanat de plus de 200 m², logements de moins de 14 m²",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 49
+  },
+  "hauteur": {
+    "max_m": 14,
+    "mesure": "à l'égout du toit depuis le sol naturel avant travaux ; alignée sur les mitoyens dans les secteurs bâtis homogènes ; existant : +2 m au plus",
+    "pages": [
+      50
+    ]
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "aspect simple ; 1,80 m tout type ; hauteur calée sur un mur existant voisin possible ; murs enduits des deux côtés",
+    "page": 52
+  },
+  "toiture": {
+    "texte": "2 ou 4 pans de 25 à 40 %, aspect tuile ; terrasses limitées à 30 % hors pan sur rue ; ouvertures de toit 15 % de la toiture au plus",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "stationnement": {
+    "texte": "Logements neufs : 1 place par tranche entamée de 60 m² ; réhabilitation sans surface nouvelle : exonérée jusqu'à 400 m² ; extensions jusqu'à 30 m² exonérées sauf logement créé",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "vigilance": [
+    "Hauteur : 14 m à l'égout, mais dans les secteurs bâtis présentant une unité d'aspect la hauteur est alignée sur les constructions mitoyennes (p.50).",
+    "Linéaires commerciaux (rues Thiers, Gabriel Faure, Grande Rue, avenue Foch, places Jaurès et Rampon, quai Farconnet) : changement de destination des rez-de-chaussée commerciaux interdit (p.44).",
+    "Logements de moins de 14 m² interdits ; création de plusieurs logements dans un immeuble soumise à autorisation préalable en UA (p.6, 44).",
+    "Couleur blanche interdite pour les enduits ; tuiles noires, grises ou anthracite interdites sauf existant (p.50, 51). Portails en recul de 5 m minimum de la voie sauf impossibilité (p.52).",
+    "Piscines jusqu'à 0,50 m des voies (p.48).",
+    "Secteurs soumis au risque d'inondation (Rhône, Doux) : règles particulières des dispositions générales (p.9 à 37) et carte d'aléas en annexe 1, à vérifier avant tout projet."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 14,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "continuité visuelle du bâti dans une bande de 20 m : façade à l'alignement ou mur, porche ou mur bahut à l'alignement ; 2e rang seulement si le 1er rang ou un mur assure la continuité",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : sur au moins une limite latérale, façade sur au moins 2/3 de la largeur (parcelle de moins de 9 m : 3 m des autres limites) ; au-delà : 3 m minimum, ou en limite si hauteur sur limite inférieure à 4 m ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "2 ou 4 pans, 25 à 40 % ; terrasses dans la limite de 30 % et hors pan sur rue",
+    "stationnement_logement": "1 place par tranche entamée de 60 m² de surface de plancher (logements neufs)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        50
+      ],
+      "limites_retrait_min_m": [
+        48,
+        49
+      ],
+      "cloture_voie_max_m": [
+        52
+      ],
+      "cloture_limite_max_m": [
+        52
+      ],
+      "piscine_limite_min_m": [
+        49
+      ]
+    },
+    "secteurs": {}
+  }
+}

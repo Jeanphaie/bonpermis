@@ -1,0 +1,161 @@
+{
+  "_doc": "Fiche zone UE rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier texte de la branche plu-textes). Pages = pages du PDF du règlement.",
+  "document": {
+    "nom": "PLU de Porto-Vecchio (Portivechju), règlement écrit",
+    "partition": "DU_2A247",
+    "gpu_doc_id": "88e1a26cef06f3df5592d738ef5a24a5",
+    "idurba": "2A247_PLU_20260729",
+    "fichier": "2A247_reglement_20260729.pdf",
+    "approbation": "2026-07-29",
+    "communes": [
+      "Porto-Vecchio"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Porto-Vecchio",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone économique ; UEa Tenda (artisanat), UEc Puncheddu (commerce), UEm Murtone (industrie), UEv village de Precojo",
+    "page": 94
+  },
+  "destinations": {
+    "texte": "Logement interdit sauf logement de fonction (1 par activité, 70 m² de SDP au plus).",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "emprise": {
+    "texte": "50 % ; UEv 30 %.",
+    "pages": [
+      98
+    ]
+  },
+  "hauteur": {
+    "texte": "Hauteur de façade 10 m ; UEv 7 m.",
+    "pages": [
+      98
+    ]
+  },
+  "recul_voie": {
+    "texte": "5 m minimum.",
+    "pages": [
+      98
+    ]
+  },
+  "limites_separatives": {
+    "texte": "5 m minimum.",
+    "pages": [
+      98
+    ]
+  },
+  "toiture": {
+    "texte": "Un ou deux pans ou terrasses ; bac acier blanc interdit.",
+    "pages": [
+      99
+    ]
+  },
+  "clotures": {
+    "texte": "1,80 m au plus (secteur industriel et commercial).",
+    "pages": [
+      25
+    ]
+  },
+  "stationnement": {
+    "texte": "Voir UE 11.",
+    "pages": [
+      100
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre UE et UEa 20 % ; UEc 30 %.",
+    "pages": [
+      100
+    ]
+  },
+  "vigilance": [
+    "Hauteur de façade mesurée à l'égout, plafonnée par la planche graphique des hauteurs (non vue) : RDC 3,50 m à l'égout et 4 m à l'acrotère, R+1 6 m, R+2 9 m, R+3 12 m, R+4 partiel 15 m (chap. VI art. 1, p.35). Les OAP priment sur la planche. Annexes d'habitation 3 m en toutes zones (p.35).",
+    "Clôtures : 1,30 m au plus en paysage d'habitat et en bord de mer, 1,80 m en secteur industriel et commercial ; murets en pierre existants préservés ; soutènement interdit comme clôture ; guide conseil p.30 à 33 (p.25).",
+    "Piscines : une par habitation, 60 m² d'emprise et 90 m³ au plus, sur l'unité foncière de l'habitation (p.25) ; le bassin compte dans l'emprise au sol (p.47).",
+    "Commune littorale corse (loi Littoral, PADDUC) : secteurs « L » en espaces proches du rivage ; risques submersion marine, PPRi, feu de forêt reportés aux planches risques.",
+    "Pages OCR du règlement (185 à 339) : annexe des bâtiments pouvant changer de destination, non utilisée pour les zones U et AU."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        98
+      ],
+      "hauteur_max_m": [
+        98
+      ],
+      "recul_voie_min_m": [
+        98
+      ],
+      "limites_retrait_min_m": [
+        98
+      ],
+      "pleine_terre_min_pct": [
+        100
+      ],
+      "annexe_hauteur_max_m": [
+        35
+      ],
+      "cloture_voie_max_m": [
+        25
+      ],
+      "cloture_limite_max_m": [
+        25
+      ]
+    },
+    "secteurs": {
+      "UEa": {},
+      "UEc": {
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "pleine_terre_min_pct": [
+            100
+          ]
+        }
+      },
+      "UEm": {},
+      "UEv": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 7,
+        "pages": {
+          "emprise_max_pct": [
+            98
+          ],
+          "hauteur_max_m": [
+            98
+          ]
+        }
+      }
+    }
+  }
+}

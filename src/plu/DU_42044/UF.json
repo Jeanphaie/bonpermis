@@ -1,0 +1,97 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales sur les zones « in » (p.13), articles 1, 2, 6 à 12 des zones UA (p.19 à 27), UB (p.29 à 37), UC (p.39 à 49), UD (p.51 à 57), AU (p.77 à 82), AUa, AUb, AUc (p.83 à 92) ; UF et UL en partie. Pages OCR du règlement (5, 112 à 126) non utilisées.",
+  "document": {
+    "nom": "PLU du Chambon-Feugerolles, règlement, modification n°2 (30/09/2021)",
+    "partition": "DU_42044",
+    "gpu_doc_id": "05c6a8c0c6eeeb34c0eae56436818acf",
+    "fichier": "42044_reglement_20210930.pdf",
+    "communes": [
+      "Le Chambon-Feugerolles"
+    ],
+    "idurba": "42044_PLU_20210930"
+  },
+  "zone": "UF",
+  "commune": "Le Chambon-Feugerolles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités : UFa (sites divers), UFm (ZAC de Monterrad), UFb (ZAC du Bec), UFmp (ZAC de Montrambert-Pigeot)",
+    "page": 59
+  },
+  "vigilance": [
+    "Habitation seulement de gardiennage intégrée, en UFa, UFb et UFmp (p.59). UFmp : hauteurs de 9, 12 ou 15 m selon les parties (p.64).",
+    "Indice « in » (UAin, UBin, UCin, UDin, AUain...) : zone potentiellement inondable, toute demande soumise à l'avis de la cellule hydraulique de la DDT et instruite selon les circulaires inondation de 1994 et 1996 (p.13)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; ligne d'implantation du plan en UFb et UFmp",
+    "limites_retrait_min_m": null,
+    "limites": "4 m minimum en limite d'une zone d'habitation",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        63
+      ],
+      "recul_voie_min_m": [
+        61
+      ]
+    },
+    "secteurs": {
+      "UFa": {
+        "hauteur_max_m": 20,
+        "pages": {
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "UFain": {
+        "hauteur_max_m": 20,
+        "pages": {
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "UFb": {
+        "hauteur_max_m": 25,
+        "pages": {
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "UFm": {
+        "hauteur_max_m": 25,
+        "pages": {
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "UFmp": {}
+    }
+  }
+}

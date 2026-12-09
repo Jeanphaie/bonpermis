@@ -1,0 +1,113 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (sans les plans ni les schémas). Pages = pages du PDF du règlement.",
+  "document": {
+    "nom": "PLU d'Aubenas, règlement écrit (modification simplifiée n°4)",
+    "partition": "DU_07019",
+    "gpu_doc_id": "4767cc825225b84695db4f30ea11a866",
+    "idurba": "07019_PLU_20261026",
+    "fichier": "07019_reglement_20261026.pdf",
+    "communes": [
+      "Aubenas"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Aubenas",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques (Pigeonnier, Moulon, Ripotier, Bellande, Croizette, la Plaine, Saint-Pierre, Bourdary). Secteurs UE1 (eaux pluviales renforcées), UEi (îlot Chauvin Blache, hauteur propre).",
+    "page": 63
+  },
+  "interdits": {
+    "texte": "Bâtiments agricoles ; habitation hors logement de fonction ; camping, caravanes ; carrières.",
+    "page": 63
+  },
+  "conditions": {
+    "texte": "Logements de fonction ou de gardiennage seulement dans une enveloppe bâtie existante ; habitations existantes : extensions de moins de 10 % de SP et annexes (dont piscines) seulement.",
+    "page": 64
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 66
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "terrain naturel au point le plus haut, enseignes comprises",
+    "exceptions": "UEi : 14,40 m",
+    "page": 67
+  },
+  "recul_voie": {
+    "regle": "5 m minimum sauf indication du plan",
+    "min_m": 5,
+    "page": 66
+  },
+  "limites_separatives": {
+    "regle": "L = H/2 minimum 5 m ; en limite à l'intérieur de la zone avec murs coupe-feu ; 7 m en limite des zones UB, UC, UD et AUC",
+    "min_m": 5,
+    "page": 66
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Sur voie : grilles ou grillage rigide brun ou vert foncé de 2 m maximum, bande plantée de 50 cm ; limites privatives : haies ; RN102 : haie de 1,5 m.",
+    "page": 67
+  },
+  "vigilance": [
+    "Zone concernée par le PPRI d'Aubenas (annexé au PLU) : ses prescriptions s'ajoutent au règlement.",
+    "Maison neuve interdite : seul un logement de fonction dans un bâtiment existant.",
+    "Périmètre rapproché du captage Cheyron (hachuré au plan)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 min 5 m ; 7 m en limite des zones d'habitat",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        67
+      ],
+      "recul_voie_min_m": [
+        66
+      ],
+      "limites_retrait_min_m": [
+        66
+      ],
+      "cloture_voie_max_m": [
+        67
+      ]
+    },
+    "secteurs": {
+      "UE1": {},
+      "UEi": {
+        "hauteur_max_m": 14.4,
+        "pages": {
+          "hauteur_max_m": [
+            67
+          ]
+        }
+      }
+    }
+  }
+}

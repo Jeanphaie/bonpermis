@@ -1,0 +1,146 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes entre Saône et Grosne, règlement écrit (modification n°1)",
+    "partition": "DU_247103765",
+    "gpu_doc_id": "6eb3862a8c9f40c36f7712527a4b217d",
+    "idurba": "247103765_PLUi_20260311",
+    "fichier": "247103765_reglement_20260311.pdf",
+    "communes": [
+      "Beaumont-sur-Grosne",
+      "Bissy-sous-Uxelles",
+      "Boyer",
+      "Bresse-sur-Grosne",
+      "Champagny-sous-Uxelles",
+      "Chapaize",
+      "La Chapelle-de-Bragny",
+      "Cormatin",
+      "Curtil-sous-Burnand",
+      "Étrigny",
+      "Gigny-sur-Saône",
+      "Jugy",
+      "Laives",
+      "Lalheue",
+      "Malay",
+      "Mancey",
+      "Montceaux-Ragny",
+      "Nanton",
+      "Saint-Ambreuil",
+      "Saint-Cyr",
+      "Savigny-sur-Grosne",
+      "Sennecey-le-Grand",
+      "Vers"
+    ]
+  },
+  "zone": "1AUA",
+  "commune": "Communes de la CC entre Saône et Grosne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à court terme à vocation résidentielle, encadrée par les OAP",
+    "page": 135
+  },
+  "interdits": {
+    "texte": "Projets de 5 logements ou plus : opération d'aménagement d'ensemble obligatoire ; commerces 300 m² de vente, bureaux 300 m², hébergement touristique 500 m²",
+    "page": 137
+  },
+  "hauteur": {
+    "max_m": 10,
+    "mesure": "depuis le terrain existant avant travaux jusqu'à l'égout du toit ou à la base de l'acrotère (sommet de l'acrotère pour les toitures terrasses), lexique p.45",
+    "annexes_max_m": 4,
+    "page": 140
+  },
+  "emprise": {
+    "regle": "30 % du terrain libre de toute construction (soit 70 % d'emprise au plus), dont 50 % en pleine terre végétalisée (15 % du terrain)",
+    "page": 144
+  },
+  "recul_voie": {
+    "regle": "selon l'OAP, sinon à l'alignement (façade ou pignon) ou recul de 3 à 10 m avec accroche à la rue",
+    "page": 139
+  },
+  "limites_separatives": {
+    "regle": "selon l'OAP, sinon en limite ou H/2 minimum 3 m",
+    "min_m": 3,
+    "pages": [
+      139,
+      140
+    ]
+  },
+  "toiture": {
+    "texte": "Constructions principales et annexes de plus de 40 m² : toiture à 2 pans (ou combinaisons à 2 pans), pente de 35 à 45°, croupes si plus d'un niveau ; toitures terrasses et toitures à un seul pan interdites ; tuiles de teinte rouge foncé nuancé ; lucarnes capucines ou jacobines seulement",
+    "page": 141
+  },
+  "clotures": {
+    "texte": "Sur rue 1,60 m au total (mur-bahut de 0,60 m surmonté, haie ou mur plein) ; limites 1,80 m",
+    "pages": [
+      142,
+      143
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement au minimum ; 1 arbre pour 3 places",
+    "page": 144
+  },
+  "vigilance": [
+    "Dispositions communes (p.52) : annexes d'habitation en limite ou à l'alignement si 3 m au plus au droit de la limite, dans un rayon de 30 m de la maison, 50 m² d'emprise au total ; piscines : bassin de 50 m² au plus, 1,50 m de toute limite (pompe à chaleur comprise), dans un rayon de 30 m de la maison, soutènement de 1 m au plus.",
+    "Compatibilité avec l'OAP du secteur obligatoire.",
+    "Maison neuve possible (opération d'ensemble à partir de 5 logements)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "OAP, sinon alignement ou recul de 3 à 10 m",
+    "limites_retrait_min_m": 3,
+    "limites": "OAP, sinon en limite ou H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.6,
+    "piscine_limite_min_m": 1.5,
+    "toit_plat": "interdit",
+    "pente_toit": "2 pans, 35 à 45°",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        144
+      ],
+      "hauteur_max_m": [
+        140
+      ],
+      "annexe_hauteur_max_m": [
+        140
+      ],
+      "piscine_limite_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        139
+      ],
+      "pleine_terre_min_pct": [
+        144
+      ],
+      "cloture_voie_max_m": [
+        143
+      ],
+      "cloture_limite_max_m": [
+        143
+      ],
+      "mur_plein_max_m": [
+        143
+      ]
+    },
+    "secteurs": {}
+  }
+}

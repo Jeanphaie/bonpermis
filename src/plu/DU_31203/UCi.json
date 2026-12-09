@@ -1,0 +1,68 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6 à 13 des zones UA (p.10 à 27), UB (p.28 à 45), UC (p.46 à 61), UCi (p.62 à 67), AU (p.84 à 97), AU0 (p.98 à 111) ; UE (p.68 à 82) en partie. Articles 3 à 5 (voirie, réseaux) non repris. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Frouzins, règlement écrit, modification n°6",
+    "partition": "DU_31203",
+    "gpu_doc_id": "9f05a667440bf08c1f5dd69bc4a92079",
+    "fichier": "31203_reglement_20230208.pdf",
+    "communes": [
+      "Frouzins"
+    ],
+    "idurba": "31203_PLU_20230208"
+  },
+  "zone": "UCi",
+  "commune": "Frouzins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu pavillonnaire dispersé inconstructible faute de capacité des réseaux",
+    "page": 62
+  },
+  "interdits": {
+    "texte": "Toute occupation nouvelle sauf extensions limitées et annexes",
+    "pages": [
+      62
+    ]
+  },
+  "vigilance": [
+    "Zone inconstructible faute de réseaux suffisants : aucune maison neuve (p.62).",
+    "Existant : aménagement, extension et surélévation sans nouveau logement, 20 % de surface de plancher au plus dans la limite de 200 m² ; annexes (garage, piscine, abri) admises, pergolas de 28 m² au plus (p.62, 63).",
+    "Le « i » signifie ici insuffisance des réseaux, pas inondation."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "extensions et annexes de 2,40 m à l'alignement possibles",
+    "limites_retrait_min_m": null,
+    "limites": "en limite si 2,80 m sur sablière et 4,50 m au faîtage",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        67
+      ],
+      "cloture_limite_max_m": [
+        67
+      ]
+    },
+    "secteurs": {}
+  }
+}

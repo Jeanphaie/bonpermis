@@ -1,0 +1,173 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : chapitres UA (p.21 à 31), UB (p.32 à 43), UE (p.44 à 49), UL (p.50 à 53), AU (p.55 à 61), AUE (p.62 à 65), AUL (p.66 à 68), hors chapitre « équipements et réseaux ». Dispositions générales (p.4 à 19) non lues en détail. Pages lues en texte natif (les pages OCR du PDF sont des annexes à partir de la p.93).",
+  "document": {
+    "nom": "PLUi de la Communauté de communes du Triangle Vert, règlement écrit",
+    "partition": "DU_200041861",
+    "gpu_doc_id": "a85e40921c03d1ada692c03dfcdeb5ce",
+    "fichier": "200041861_reglement_20260226.pdf",
+    "communes": [
+      "Abelcourt",
+      "Adelans-et-le-Val-de-Bithaine",
+      "Ailloncourt",
+      "Autrey-lès-Cerre",
+      "Betoncourt-lès-Brotte",
+      "Borey",
+      "Bouhans-lès-Lure",
+      "Calmoutier",
+      "Cerre-lès-Noroy",
+      "Châteney",
+      "Châtenois",
+      "Citers",
+      "Colombe-lès-Vesoul",
+      "Colombotte",
+      "La Creuse",
+      "Creveney",
+      "Dambenoît-lès-Colombe",
+      "Dampvalley-lès-Colombe",
+      "Éhuns",
+      "Franchevelle",
+      "Genevrey",
+      "Lantenot",
+      "Liévans",
+      "Linexert",
+      "Mailleroncourt-Charette",
+      "Meurcourt",
+      "Mollans",
+      "Montjustin-et-Velotte",
+      "Noroy-le-Bourg",
+      "Pomoy",
+      "Quers",
+      "Rignovelle",
+      "Sainte-Marie-en-Chaux",
+      "Saulx",
+      "Servigney",
+      "Vallerois-le-Bois",
+      "Velleminfroy",
+      "Velorcey",
+      "La Villedieu-en-Fontenette",
+      "Villers-le-Sec",
+      "Villers-lès-Luxeuil",
+      "Visoncourt"
+    ],
+    "idurba": "200041861_PLUi_20260226"
+  },
+  "zone": "UA",
+  "commune": "42 communes du PLUi",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centres anciens des villages à caractère patrimonial ; secteurs UAi, UAib, UAir (inondation) et UAc (captage)",
+    "page": 21
+  },
+  "interdits": {
+    "texte": "Exploitation forestière, commerce de gros, industrie ; carrières, dépôts, éoliennes, sous-sols en zone inondable ; entrepôts de plus de 500 m² ; commerces au-delà des surfaces de l'OAP commerce",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée (25 m² dans les vergers, pré-vergers et îlots verts)",
+    "page": 25
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "12 m au faîtage, en harmonie avec les voisins ; annexes 5 m au faîtage, 3,50 m en limite",
+    "page": 25
+  },
+  "clotures": {
+    "voie_max_m": 1.5,
+    "limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "types": "non obligatoires ; sur rue 1,50 m, mur maçonné 1 m surmonté de grille ou grillage ; limites 1,80 m ; sur soutènement 2 m en tout",
+    "page": 29
+  },
+  "toiture": {
+    "texte": "2 pans 34 à 50°, croupe possible, aspect tuile rouge",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "stationnement": {
+    "texte": "Maison individuelle neuve : 2 places ; autres logements et logements créés dans l'existant : 1 place par 60 m²",
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "vigilance": [
+    "Hauteur : en harmonie avec les voisins, 12 m au faîtage au plus ; alignement à respecter au plan : pas de discontinuité de hauteur ni de volume avec les voisins (p.24, 25).",
+    "Piscines à 4 m minimum des limites séparatives (margelle) ; 5 m des berges des cours d'eau (p.24).",
+    "Toiture d'aspect tuile rouge nuancé ou flammé ; noir et gris ciment interdits ; tôle et bac acier interdits ; toit plat non prévu (p.25, 26).",
+    "Clôtures : blanc et couleurs vives interdits sur rue ; pare-vues opaques (toile, canisse, claustra) interdits ; passage petite faune (p.29).",
+    "Notice paysagère avec plans et photos exigée pour toute construction neuve (p.24). OAP densification : nombre et type de logements fixés par l'OAP (p.23).",
+    "Habitation en secteurs i et ib : le texte n'interdit pas expressément le logement neuf mais limite extensions et annexes à 25 m² ; à vérifier avec le PPRI ou l'AZI (p.23).",
+    "Vergers, pré-vergers et îlots verts repérés au plan : seulement extensions de l'existant et une annexe de 25 m² ; secteurs à risque de chute d'arbres ou feu de forêt : extensions sans nouveau logement et annexes de 25 m².",
+    "Secteurs i, ib (zone bleue PPRI) et AZI : changement de destination vers le logement interdit, extensions et annexes limitées à 25 m² cumulés avec transparence hydraulique ; secteurs ir (zone rouge PPRI) : règles du PPRI (dispositions générales).",
+    "Secteurs c : arrêté préfectoral de protection de captage (annexe du PLUi) à respecter."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5,
+    "recul_voie_min_m": null,
+    "recul_voie": "ordonnancement existant à respecter ; à défaut recul entre 0 et 6 m ; mur de clôture à l'alignement possible",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite séparative possible, 3 m minimum des autres ; annexe ou extension en limite : 5 m de long et 3,50 m de haut au plus",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "interdit",
+    "pente_toit": "2 pans (croupe ou demi-croupe possible), 34 à 50° ; monopente seulement annexes ou adossement",
+    "stationnement_logement": "2 places par logement pour une maison individuelle neuve ; sinon 1 place par tranche de 60 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        25
+      ],
+      "annexe_hauteur_max_m": [
+        25
+      ],
+      "limites_retrait_min_m": [
+        24
+      ],
+      "cloture_voie_max_m": [
+        29
+      ],
+      "cloture_limite_max_m": [
+        29
+      ],
+      "mur_plein_max_m": [
+        29
+      ],
+      "piscine_limite_min_m": [
+        24
+      ]
+    },
+    "secteurs": {
+      "UAc": {},
+      "UAi": {
+        "habitation_neuve": "conditions"
+      },
+      "UAib": {
+        "habitation_neuve": "conditions"
+      },
+      "UAir": {
+        "habitation_neuve": null,
+        "extension_habitation": null
+      }
+    }
+  }
+}

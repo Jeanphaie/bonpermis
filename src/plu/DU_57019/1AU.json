@@ -1,0 +1,99 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : division en zones (p.10 à 12), articles 1, 2, 6 à 12 des zones UA (p.21 à 32), UB (p.33 à 54), UC (p.55 à 63), 1AU (p.80 à 92) ; UE, UX, 1AUE, 1AUL, 1AUX, 1AUZ survolées (vocation et logement). Pages OCR 4, 66 et 140 non utilisées.",
+  "document": {
+    "nom": "PLU d'Amnéville, règlement écrit",
+    "partition": "DU_57019",
+    "gpu_doc_id": "cbae76f5d7e238dafeab2edcc4835585",
+    "fichier": "57019_reglement_20241003.pdf",
+    "communes": [
+      "Amnéville"
+    ],
+    "idurba": "57019_PLU_20241003"
+  },
+  "zone": "1AU",
+  "commune": "Amnéville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'extension urbaine à vocation d'habitat ; secteur 1AUr2",
+    "pages": [
+      11,
+      80
+    ]
+  },
+  "emprise": {
+    "regle": "50 %",
+    "max_pct": 50,
+    "page": 88
+  },
+  "hauteur": {
+    "max_m": null,
+    "mesure": "R+2+combles",
+    "page": 88
+  },
+  "vigilance": [
+    "Constructions compatibles avec la vocation d'habitat, sans délaissé et compatibles avec le développement ultérieur de la zone ; au coup par coup si les délaissés ont été équipés (p.83).",
+    "Hauteur R+2+combles, R+3+C le long d'espaces publics spécifiques (p.88).",
+    "1AUr2 (entrée du Snowhall) et Extension des Coteaux du Soleil : sols pollués, restrictions d'usage (p.80, 84). Chalets du Snowhall : règles propres (p.84, 87).",
+    "Clôtures : 1,60 m sur rue, 1,80 m en limite (p.90).",
+    "Aléa retrait-gonflement des argiles ; selon les secteurs : canalisations de matières dangereuses (ERP limités), aléa mouvements de terrain (zone rouge de l'Orée du Bois inconstructible, étude géotechnique en aléa faible à moyen), PPR minier (trame grisée)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m en règle générale sauf disposition graphique ; 15 m de la RD 8",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 à l'égout min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": 3,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "Maison individuelle : 3 places dont 1 close ; 1 place visiteur pour 4 lots en opération groupée",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        88
+      ],
+      "annexe_hauteur_max_m": [
+        88
+      ],
+      "recul_voie_min_m": [
+        86
+      ],
+      "limites_retrait_min_m": [
+        87
+      ],
+      "cloture_voie_max_m": [
+        90
+      ],
+      "cloture_limite_max_m": [
+        90
+      ],
+      "mur_plein_max_m": [
+        90
+      ],
+      "piscine_limite_min_m": [
+        87
+      ]
+    },
+    "secteurs": {
+      "1AUr2": {}
+    }
+  }
+}

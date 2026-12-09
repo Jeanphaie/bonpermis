@@ -1,0 +1,143 @@
+{
+  "_doc": "Fiche rédigée par Claude (agent) à partir du texte extrait du règlement écrit (24 pages, aucune page OCR, mise en page sur deux colonnes). Pages = pages du PDF. Règlement ancien (articles 1 à 14, références au PADD pour les orientations).",
+  "document": {
+    "nom": "PLU du Teil, règlement écrit (modification simplifiée 3 du 06/11/2023)",
+    "partition": "DU_07319",
+    "gpu_doc_id": "4f408e68ae745476f7bae0de3d171742",
+    "idurba": "07319_PLU_20231106",
+    "fichier": "07319_reglement_20231106.pdf",
+    "communes": [
+      "Le Teil"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Le Teil",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités industrielles existantes le long de la voie SNCF. Secteur UIa (restructuration des établissements Laville), secteurs UIb (dossier loi Barnier 2010).",
+    "page": 11
+  },
+  "interdits": {
+    "texte": "Constructions agricoles, caravanes isolées, camping, carrières. Habitation seulement pour le gardiennage, intégrée au volume du bâtiment d'activité et limitée à 50 m² de surface de plancher.",
+    "pages": [
+      11
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 12
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "depuis le terrain naturel à l'égout de toiture",
+    "secteurs": "UIa : immeubles jusqu'à R+5 ; UIb : 10 m au point le plus haut",
+    "pages": [
+      12,
+      13
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement ; 35 m de l'axe de la RD86 au nord du carrefour RN102 ; UIa 20 m de l'axe RD86 et RD486 ; UIb 45 m de l'axe RD86. Portails à 5 m de l'alignement.",
+    "min_m": 5,
+    "page": 12
+  },
+  "limites_separatives": {
+    "regle": "En limite, ou L = moitié de la différence d'altitude, 5 m minimum",
+    "min_m": 5,
+    "page": 12
+  },
+  "clotures": {
+    "texte": "Murs de clôture à l'alignement : 1 m pour les murs bahuts surmontés d'un grillage doublé d'une haie (règle générale). UIa et UIb : mur bahut 0,5 m maximum, total 2 m (2,5 m pour les aires de stockage en UIb), grillage à mailles soudées vert foncé.",
+    "pages": [
+      13,
+      14
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place jusqu'à 30 m², 2 places jusqu'à 70 m². Activités 1 place pour 20 m².",
+    "page": 14
+  },
+  "vigilance": [
+    "Pas de maison neuve : seul un logement de fonction de 50 m² intégré au bâtiment d'activité (p.11).",
+    "Zone inondable du Rhône (PSS de 1979, pas de PPR) : relevé topographique exigé ; aléa fort (plus de 1 m d'eau) inconstructible, aléa modéré constructible en zone urbanisée avec prescriptions (niveau de plancher, niveau refuge) (p.4, 5, 11).",
+    "UIb : couleurs de façade et d'huisseries imposées par RAL, acrotère obligatoire, toitures de très faible pente ou plates végétalisées (p.13, 14).",
+    "Le libellé Géoportail « Ui » correspond à la zone UI du règlement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement ; reculs depuis l'axe des RD86, RD486, RN102 selon secteur",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou L = moitié de la différence d'altitude, 5 m minimum",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        12,
+        13
+      ],
+      "recul_voie_min_m": [
+        12
+      ],
+      "limites_retrait_min_m": [
+        12
+      ],
+      "entre_constructions_min_m": [
+        12
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "hauteur_max_m": null,
+        "hauteur_niveaux": "R+5",
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 0.5,
+        "pages": {
+          "cloture_voie_max_m": [
+            13
+          ],
+          "mur_plein_max_m": [
+            13
+          ]
+        }
+      },
+      "UIb": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 0.5,
+        "toit_plat": "autorise",
+        "pages": {
+          "hauteur_max_m": [
+            13
+          ],
+          "cloture_voie_max_m": [
+            14
+          ],
+          "mur_plein_max_m": [
+            14
+          ]
+        }
+      }
+    }
+  }
+}

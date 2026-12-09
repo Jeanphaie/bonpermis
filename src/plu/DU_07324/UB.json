@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6, 7, 8, 9, 10, 11 et 12 du chapitre de la zone ; dispositions générales p.5 à 9 survolées ; règles inondation (p.9 à 37) et annexe aléas non détaillées.",
+  "document": {
+    "nom": "PLU de Tournon-sur-Rhône, règlement écrit, modification n°5 (15/12/2025)",
+    "partition": "DU_07324",
+    "gpu_doc_id": "5c7a227af5284d626f02296015d9b5d9",
+    "fichier": "07324_reglement_20260311.pdf",
+    "communes": [
+      "Tournon-sur-Rhône"
+    ],
+    "idurba": "07324_PLU_20260311"
+  },
+  "zone": "UB",
+  "commune": "Tournon-sur-Rhône",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone périphérique du centre le long des grands axes, mixte à dominante d'habitat ; secteur UBa de densification secondaire",
+    "page": 54
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles nouvelles, entrepôts, industrie, artisanat de plus de 200 m², habitations légères de loisirs, camping, caravanes, carrières, dépôts",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "emprise": {
+    "regle": "60 % ; 50 % au-delà de 15 m si servitude d'alignement ou de front bâti au plan",
+    "max_pct": 60,
+    "pages": [
+      60,
+      61
+    ]
+  },
+  "hauteur": {
+    "max_m": 14,
+    "mesure": "en tout point depuis le terrain naturel avant travaux ; UBa : 10 m ; annexes 3,50 m à l'égout",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "aspect simple, 1,80 m tout type, murs enduits des deux côtés",
+    "page": 63
+  },
+  "toiture": {
+    "texte": "2 pans ou plus, 25 à 45 % ; toits plats ou végétalisés jusqu'à 40 % de l'emprise ; plats sans limite pour l'habitat d'au moins R+2 ; plats ou monopente admis pour extensions et annexes de 40 m² au plus",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "stationnement": {
+    "texte": "Logements neufs : 1 place par tranche entamée de 60 m² ; extension sans logement nouveau : rien",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "vigilance": [
+    "Emprise UB hors UBa : avec servitude graphique d'alignement ou de front bâti au plan, emprise libre dans les 15 premiers mètres et 50 % sur le reste ; sinon 60 % (p.60).",
+    "Hauteur : 14 m (UB) ou 10 m (UBa) ; sur alignement obligatoire, hauteur calée sur la volumétrie voisine ; gabarit sur limite (12 m dans 3 m de la limite dans la bande de 15 m, 4 m au-delà, annexes 3,50 m) et H inférieure à 3 fois le recul (p.61, 62).",
+    "Annexes limitées à 3,50 m à l'égout (p.62). Couleur blanche interdite ; tuiles noires ou grises interdites sauf existant (p.62).",
+    "Linéaire commercial avenue Foch (p.54). Bâtiments patrimoniaux repérés au plan (p.55, 63).",
+    "Recul de 10 m des berges des cours d'eau et de 5 m des fossés ; recul de 4 m du drain CNR reporté au plan (p.6).",
+    "Secteurs soumis au risque d'inondation (Rhône, Doux) : règles particulières des dispositions générales (p.9 à 37) et carte d'aléas en annexe 1, à vérifier avant tout projet."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 14,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m minimum ; alignement obligatoire, alignement à préserver (7 premiers mètres) ou front bâti à créer (5 à 15 m) si indiqué au plan",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 15 m : en limite possible (obligatoire sur une limite si alignement au plan), sinon d=H/3 min 3 m ; au-delà : en limite si hauteur 4 m max sur 12 m par limite, sinon d=H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans ou plus, 25 à 45 % ; plat ou végétalisé jusqu'à 40 % de l'emprise ; plat sans limite si au moins R+2",
+    "stationnement_logement": "1 place par tranche entamée de 60 m² de surface de plancher (logements neufs)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        60,
+        61
+      ],
+      "hauteur_max_m": [
+        61,
+        62
+      ],
+      "annexe_hauteur_max_m": [
+        62
+      ],
+      "limites_retrait_min_m": [
+        58,
+        59
+      ],
+      "cloture_voie_max_m": [
+        63
+      ],
+      "cloture_limite_max_m": [
+        63
+      ],
+      "piscine_limite_min_m": [
+        59
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "emprise_max_pct": 60,
+        "limites": "d=H/2 min 3 m ; en limite si hauteur 4 m max sur 12 m par limite, ou adossement, ou projet groupé",
+        "recul_voie": "alignement ou 3 m minimum",
+        "pages": {
+          "hauteur_max_m": [
+            62
+          ],
+          "emprise_max_pct": [
+            61
+          ]
+        }
+      }
+    }
+  }
+}

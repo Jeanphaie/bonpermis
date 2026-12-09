@@ -1,0 +1,109 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6 à 13 des zones UA (p.10 à 27), UB (p.28 à 45), UC (p.46 à 61), UCi (p.62 à 67), AU (p.84 à 97), AU0 (p.98 à 111) ; UE (p.68 à 82) en partie. Articles 3 à 5 (voirie, réseaux) non repris. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Frouzins, règlement écrit, modification n°6",
+    "partition": "DU_31203",
+    "gpu_doc_id": "9f05a667440bf08c1f5dd69bc4a92079",
+    "fichier": "31203_reglement_20230208.pdf",
+    "communes": [
+      "Frouzins"
+    ],
+    "idurba": "31203_PLU_20230208"
+  },
+  "zone": "UC",
+  "commune": "Frouzins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu pavillonnaire dispersé, surtout à l'ouest du canal de Saint-Martory",
+    "page": 46
+  },
+  "emprise": {
+    "regle": "20 % de l'unité foncière",
+    "max_pct": 20,
+    "page": 55
+  },
+  "hauteur": {
+    "max_m": 6.5,
+    "mesure": "hauteur mesurée du terrain naturel avant travaux jusqu'à la sablière (toit traditionnel) ou à l'acrotère (terrasse) ; terrain en pente : depuis le point le plus bas de l'emprise",
+    "page": 55
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "1,80 m, 2 m le long des départementales ; traitées sur les deux faces ; bande de 4 m le long du canal de Saint-Martory : haies ou claire-voie, murs bahuts proscrits",
+    "page": 57
+  },
+  "toiture": {
+    "texte": "30 à 35 %, tuile canal ; terrasse si moins de 50 % des surfaces couvertes (plus si solaire ou végétalisée)",
+    "pages": [
+      56
+    ]
+  },
+  "stationnement": {
+    "texte": "Comme UB : 1 place par 80 m², minimum 2 par logement",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "vigilance": [
+    "Emprise 20 % et 40 % de pleine terre (p.55, 61). OAP « Roussimort » (p.46). Mixité sociale : 30 % en locatif social (p.48).",
+    "Commerces de plus de 300 m² de vente interdits, hôtellerie interdite (p.46).",
+    "Piscines non couvertes à 2 m minimum des voies et des limites (bassin). Recul de 4 m des crêtes de berge des ruisseaux, fossés-mères et du canal de Saint-Martory.",
+    "Clôtures : 1,80 m, portées à 2 m le long des départementales (valeur générale retenue 1,80 m)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 20,
+    "hauteur_max_m": 6.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; RD42 et RD68 : 6 m ; annexes de 2,40 m à l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m ; en limite si 2,80 m sur sablière ou acrotère et 4,50 m au faîtage, ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 40,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 35 %, tuile canal ; terrasse si moins de 50 % des surfaces couvertes (plus si solaire ou végétalisée)",
+    "stationnement_logement": "1 place par tranche de 80 m² de surface de plancher, minimum 2 places par logement ; +1 place visiteur par 200 m² au-delà de 200 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        55
+      ],
+      "hauteur_max_m": [
+        55
+      ],
+      "recul_voie_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        54
+      ],
+      "pleine_terre_min_pct": [
+        61
+      ],
+      "cloture_voie_max_m": [
+        57
+      ],
+      "cloture_limite_max_m": [
+        57
+      ],
+      "piscine_limite_min_m": [
+        54
+      ]
+    },
+    "secteurs": {}
+  }
+}

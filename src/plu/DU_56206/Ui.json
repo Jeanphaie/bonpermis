@@ -1,0 +1,113 @@
+{
+  "_doc": "Fiche zone Ui (activités économiques), sous-secteurs Uia, Uib1, Uib2, chapitre p.67 à 73. Pages = pages du PDF (texte extrait ; pages OCR du règlement : 1, 5, 130 à 132, 155, 158, 159, non utilisées pour ces fiches). Lu : dispositions générales articles 7 et 8 (p.14 à 26), définitions de la hauteur (p.28 à 34) et chapitre de la zone. Les tableaux de destinations sont lus en texte extrait, mise en page perdue.",
+  "document": {
+    "nom": "PLU de Saint-Avé, règlement écrit (révision générale)",
+    "partition": "DU_56206",
+    "gpu_doc_id": "b19c1a3e6ebc6eb2973d618fdb8a4b5b",
+    "idurba": "56206_PLU_20250521",
+    "fichier": "56206_reglement_20250521.pdf",
+    "communes": [
+      "Saint-Avé"
+    ]
+  },
+  "zone": "Ui",
+  "commune": "Saint-Avé",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; Uia commerce admis ; Uib commerce interdit sauf gros, Uib1 ZAC Poteau Nord, Uib2 autres secteurs",
+    "page": 68
+  },
+  "interdits": {
+    "texte": "Logement interdit ; Uia : industrie et entrepôts interdits",
+    "page": 68
+  },
+  "emprise": {
+    "regle": "non réglementée ; imperméabilisation Uia et Uib2 90 %, Uib1 80 %",
+    "page": 71
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "15 m au point le plus haut, plus pour impératifs techniques",
+    "page": 71
+  },
+  "recul_voie": {
+    "regle": "marges de recul graphiques le long des routes départementales ; Uib1 : 5 m minimum (3 m sur les autres voies)",
+    "page": 70
+  },
+  "limites_separatives": {
+    "regle": "en limite si voisin en Ui, jamais en limite de Uba, Ubb, Uc ; sinon 3 m (hauteur de 10 m au plus) ou 5 m",
+    "min_m": 3,
+    "page": 70
+  },
+  "clotures": {
+    "texte": "Végétales d'essences locales, doublées éventuellement d'un grillage de 2 m au plus",
+    "page": 72
+  },
+  "vigilance": [
+    "Pas de logement : maison neuve et extension d'habitation non admises.",
+    "Uib2 : assainissement non collectif dans certains secteurs.",
+    "Règles communes (p.15) : piscines et local technique à 1,5 m au moins des voies et 3 m au moins des limites séparatives ; dispositifs solaires au sol à 3 m des voies et des limites, 3,5 m de haut.",
+    "Hauteur mesurée depuis le sol fini du rez-de-chaussée, lui-même à 0,50 m au plus au-dessus du terrain naturel moyen (p.22, 28).",
+    "PPRI des bassins versants vannetais (p.14), servitudes de canalisations de gaz I1 et I3 (ERP de plus de 100 personnes, p.17 à 19), lignes à haute tension : habitation et annexes de plus de 20 m² interdites à moins de 15 m des fils et 20 m de l'axe (annexe 2).",
+    "Patrimoine d'intérêt local repéré (L.151-19) : fiches en annexe 5 ; marges de recul graphiques le long des routes départementales."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": "en limite entre parcelles Ui ; sinon 3 m (H 10 m au plus) ou 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        71
+      ],
+      "limites_retrait_min_m": [
+        70
+      ],
+      "cloture_limite_max_m": [
+        72
+      ],
+      "cloture_voie_max_m": [
+        72
+      ]
+    },
+    "secteurs": {
+      "Uia": {
+        "precisions": "commerce admis"
+      },
+      "Uib1": {
+        "recul_voie_min_m": 5,
+        "pages": {
+          "recul_voie_min_m": [
+            70
+          ]
+        },
+        "precisions": "ZAC Poteau Nord, cahier de prescriptions"
+      },
+      "Uib2": {
+        "precisions": "commerce interdit sauf gros"
+      }
+    }
+  }
+}

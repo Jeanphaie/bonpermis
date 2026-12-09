@@ -1,0 +1,143 @@
+{
+  "_doc": "Zone UE (activités : UEi industrie, UEc commerce et artisanat, UEm mixte) de Rognac, chapitre lu pages 66 à 75. Pages = pages du PDF (le numéro imprimé vaut page PDF plus 2). Texte extrait, sans OCR ; schémas non vus. Dispositions générales lues pour les risques (inondation p.6-7, feu de forêt F1/F2 p.17-18) et la loi Littoral (p.28).",
+  "document": {
+    "nom": "PLU de Rognac, règlement (modification simplifiée n°4)",
+    "partition": "DU_13081",
+    "gpu_doc_id": "bff69cd62697827013ec2fb345b4cc3d",
+    "fichier": "13081_reglement_20240222.pdf",
+    "idurba": "13081_PLU_20240222",
+    "communes": [
+      "Rognac"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Rognac",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques : UEi industrielle, UEc commerciale et artisanale (bord de l'étang de Berre), UEm mixte.",
+    "page": 66
+  },
+  "interdits": {
+    "texte": "Habitation interdite ; agricole ; camping, HLL ; carrières. UEi : aussi hôtellerie, commerce, artisanat, bureaux. UEc : industrie, entrepôt. UEm : entrepôt de plus de 10 000 m².",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 71
+  },
+  "hauteur": {
+    "regle": "à l'égout ou à l'acrotère : UEi 20 m, UEm 12 m (15 m pour l'hôtellerie), UEc 8 m",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "recul_voie": {
+    "regle": "UEi selon les besoins ; UEm 5 m minimum ; UEc à l'alignement le long de la RD 113 et recul graphique vers l'étang ; 2 m des cours d'eau",
+    "pages": [
+      70
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UEi selon les besoins ; UEm 5 m minimum ; UEc L = H",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "regle": "forme simple, 2 m de hauteur visible au plus, haie conseillée",
+    "page": 72
+  },
+  "espaces_libres": {
+    "texte": "Non imperméabilisé : 15 % en UEi et UEm, 40 % en UEc ; façades sur l'étang végétalisées en UEc.",
+    "pages": [
+      72,
+      75
+    ]
+  },
+  "vigilance": [
+    "Habitation interdite dans toute la zone : pas de maison possible.",
+    "Risques : aléa inondation fort et modéré (article 3.1 des dispositions générales, emprise limitée à 30 % de la partie inondable en aléa fort, sous-sols interdits), feux de forêt pour les zones indicées F (F2 : construction au plus près de la voie et des constructions existantes, terrain défendable, ERP sensibles proscrits ; F1 : interdiction générale sauf F1p), risque technologique (article 3.2), PPR retrait-gonflement des argiles du 26 juillet 2007."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        72
+      ],
+      "cloture_limite_max_m": [
+        72
+      ]
+    },
+    "secteurs": {
+      "UEi": {
+        "hauteur_max_m": 20,
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ]
+        }
+      },
+      "UEm": {
+        "hauteur_max_m": 12,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "entre_constructions_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            70
+          ],
+          "limites_retrait_min_m": [
+            71
+          ],
+          "entre_constructions_min_m": [
+            71
+          ]
+        }
+      },
+      "UEc": {
+        "hauteur_max_m": 8,
+        "recul_voie": "alignement le long de la RD 113",
+        "limites": "L = H",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ]
+        }
+      }
+    }
+  }
+}

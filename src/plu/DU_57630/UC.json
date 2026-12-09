@@ -1,0 +1,139 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (57630_reglement_20260209.pdf, modification n°6). Pages = pages du PDF (numéro imprimé + 1).",
+  "document": {
+    "partition": "DU_57630",
+    "gpu_doc_id": "e0f7ce051a1f8cc5fab007c8242f13e6",
+    "idurba": "57630_PLU_20260209",
+    "fichier": "57630_reglement_20260209.pdf",
+    "nom": "PLU de Sarrebourg, règlement (modification n°6 approuvée le 9 février 2026)",
+    "communes": [
+      "Sarrebourg"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Sarrebourg",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte d'extensions récentes ; UCp copropriété horizontale du Village Perkins ; UCh parcelles en seconde ligne du quartier de Hoff. Canalisation de gaz haute pression.",
+    "page": 34
+  },
+  "conditions": {
+    "texte": "Commerces de 400 m² de vente au plus ; annexes sans animaux autres que domestiques.",
+    "page": 36
+  },
+  "recul_voie": {
+    "regle": "UC et UCp : façade dans une bande de 5 à 12 m de l'alignement ; UCh : 5 m minimum ; RN4 100 m de l'axe, RD 10 m de l'emprise ; annexes en retrait de la façade (carports possibles en limite de voie)",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "limites_separatives": {
+    "regle": "recul de chaque limite H/2, 3 m minimum (UCp : en limite admis) ; annexes de 30 m² au plus en rez-de-chaussée en limite",
+    "min_m": 3,
+    "page": 39
+  },
+  "emprise": {
+    "regle": "60 %",
+    "max_pct": 60,
+    "page": 39
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "au faîtage, 6 m à l'égout ou à l'acrotère ; annexes 3 m hors tout, carports 3,50 m ; UCp aucun étage ; 8 m sous les lignes HT futures",
+    "page": 40
+  },
+  "toiture": {
+    "texte": "Un seul niveau de combles ; bardages d'aspect métallique ou plastique interdits ; UCp : deux ou quatre pans, chiens assis interdits, annexes en toit-terrasse possibles.",
+    "pages": [
+      40,
+      41,
+      42
+    ]
+  },
+  "clotures": {
+    "texte": "Sur voie : muret de 1 m au plus (potelets 1,80 m), ou mur bahut surmonté d'une claire-voie, 1,80 m au total, mur bahut à la moitié de la hauteur au plus ; murs de soutènement selon les règles des murets. En limite séparative : 1,80 m.",
+    "pages": [
+      41,
+      42
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement individuel : 2 places jusqu'à 150 m² de SDP (dont une extérieure), puis 1 par tranche de 50 m² ; collectif : 1 place par 70 m² ; places de 15 m², revêtement perméable.",
+    "page": 43
+  },
+  "vigilance": [
+    "Recul sur voie : bande de 5 à 12 m (maximum 12 m) en UC et UCp.",
+    "UCp : schéma d'aménagement annexé au règlement à respecter.",
+    "Maison neuve et extension possibles.",
+    "Risques : PPRi de la Sarre (trame grisée, rien sous la cote de référence), zones inondables de la Bièvre, axes de ruissellement et cuvettes (pas de sous-sol à moins de 10 m), retrait-gonflement des argiles. Clôtures soumises à déclaration préalable. Remblais ou excavations de 0,50 m ou plus interdits le long des voies et limites."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": "façade entre 5 et 12 m de l'alignement (UCh : 5 m min)",
+    "limites_retrait_min_m": 3,
+    "limites": "recul H/2 min 3 m de chaque limite ; annexes de 30 m² en limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places jusqu'à 150 m² de SDP, +1 par 50 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        39
+      ],
+      "hauteur_max_m": [
+        40
+      ],
+      "hauteur_egout_max_m": [
+        40
+      ],
+      "annexe_hauteur_max_m": [
+        40
+      ],
+      "recul_voie_min_m": [
+        38
+      ],
+      "limites_retrait_min_m": [
+        39
+      ],
+      "cloture_voie_max_m": [
+        42
+      ],
+      "cloture_limite_max_m": [
+        42
+      ],
+      "mur_plein_max_m": [
+        41
+      ]
+    },
+    "secteurs": {
+      "UCh": {
+        "recul_voie": "5 m minimum",
+        "pages": {}
+      },
+      "UCp": {
+        "hauteur_niveaux": "RDC",
+        "limites": "en limite admis ; annexes et reconstructions selon le schéma d'aménagement",
+        "pages": {}
+      }
+    }
+  }
+}

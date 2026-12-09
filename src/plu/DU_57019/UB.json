@@ -1,0 +1,153 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : division en zones (p.10 à 12), articles 1, 2, 6 à 12 des zones UA (p.21 à 32), UB (p.33 à 54), UC (p.55 à 63), 1AU (p.80 à 92) ; UE, UX, 1AUE, 1AUL, 1AUX, 1AUZ survolées (vocation et logement). Pages OCR 4, 66 et 140 non utilisées.",
+  "document": {
+    "nom": "PLU d'Amnéville, règlement écrit",
+    "partition": "DU_57019",
+    "gpu_doc_id": "cbae76f5d7e238dafeab2edcc4835585",
+    "fichier": "57019_reglement_20241003.pdf",
+    "communes": [
+      "Amnéville"
+    ],
+    "idurba": "57019_PLU_20241003"
+  },
+  "zone": "UB",
+  "commune": "Amnéville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'extension récente à dominante d'habitat ; secteurs UBa à UBf et UBr1 (lotissements et sites particuliers)",
+    "pages": [
+      10,
+      33
+    ]
+  },
+  "emprise": {
+    "regle": "50 % de la surface du terrain",
+    "max_pct": 50,
+    "page": 44
+  },
+  "hauteur": {
+    "max_m": null,
+    "mesure": "en niveaux selon le secteur, harmonisée aux voisins",
+    "pages": [
+      44,
+      45,
+      46
+    ]
+  },
+  "stationnement": {
+    "texte": "Maison individuelle : 3 places dont 1 close ; 1 place visiteur pour 4 lots en opération groupée ; collectif 1 à 3 places selon la surface",
+    "pages": [
+      52
+    ]
+  },
+  "vigilance": [
+    "Hauteur fixée en niveaux : R+2+combles (UB, UBc, UBf), R+3+C (UBa), R+1+C (UBb, UBd, UBe) ; lotissement du Stade 7 m à l'égout mesurés depuis la chaussée ; UBe individuel 7,50 m sous égout (8 m lots 34 à 38) (p.44 à 46).",
+    "Emprise 50 % ; abris de jardin et garages 20 m² (p.44).",
+    "Lotissements avec prescriptions propres (Roseraie, Colonie aux Bois, Terres blanches, Orée du Bois, Horticole, du Stade, Coteaux du Soleil) : radier général, plateformes, remblais à la charge du constructeur (p.35 à 38).",
+    "UBe et UBr1 : sols pollués, servitudes au Livre foncier, pas de sous-sol, pas de potager, recouvrement de 30 à 40 cm de matériaux sains (p.33, 34).",
+    "Orée du Bois : zone rouge d'aléa inconstructible, seules extensions et annexes hors zone rouge (p.33, 35).",
+    "Clôtures sur rue : haie, grillage rigide ou mur bahut de 0,60 m surmonté de claire-voie, 1,60 m au total (1,40 m à l'angle de deux voies) ; en limite : mur bahut 1,40 m surmonté de claire-voie, 1,80 m au total ; murs pleins sur la rue principale, panneaux aspect bois sur rue et barbelés interdits. (p.51)",
+    "Construction d'habitation en deuxième ligne interdite (p.35).",
+    "Aléa retrait-gonflement des argiles ; selon les secteurs : canalisations de matières dangereuses (ERP limités), aléa mouvements de terrain (zone rouge de l'Orée du Bois inconstructible, étude géotechnique en aléa faible à moyen), PPR minier (trame grisée)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement sauf disposition graphique ; annexes jamais en avant de la construction principale",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 à l'égout min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "autorise",
+    "pente_toit": "tuile béton ou terre cuite, teinte libre ; terrasses végétalisées ou gravillonnées autorisées",
+    "stationnement_logement": "Maison individuelle : 3 places dont 1 close ; 1 place visiteur pour 4 lots en opération groupée",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        44
+      ],
+      "recul_voie_min_m": [
+        41
+      ],
+      "limites_retrait_min_m": [
+        43
+      ],
+      "cloture_voie_max_m": [
+        51
+      ],
+      "cloture_limite_max_m": [
+        51
+      ],
+      "mur_plein_max_m": [
+        51
+      ],
+      "piscine_limite_min_m": [
+        43
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_niveaux": "R+3+C",
+        "annexe_hauteur_max_m": 3.5,
+        "pages": {
+          "annexe_hauteur_max_m": [
+            45
+          ]
+        }
+      },
+      "UBb": {
+        "hauteur_niveaux": "R+1+C",
+        "annexe_hauteur_max_m": 3.5,
+        "pages": {
+          "annexe_hauteur_max_m": [
+            45
+          ]
+        }
+      },
+      "UBc": {},
+      "UBd": {
+        "hauteur_niveaux": "R+1+C",
+        "annexe_hauteur_max_m": 4,
+        "pages": {
+          "annexe_hauteur_max_m": [
+            45
+          ]
+        }
+      },
+      "UBe": {
+        "hauteur_niveaux": "R+1+C",
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "egout",
+        "annexe_hauteur_max_m": 3.5,
+        "recul_voie": "10 m de l'avenue principale, 5 m des voies secondaires (habitat intermédiaire et collectif), plan de composition",
+        "pages": {
+          "hauteur_max_m": [
+            45
+          ],
+          "annexe_hauteur_max_m": [
+            45
+          ]
+        }
+      },
+      "UBf": {},
+      "UBr1": {}
+    }
+  }
+}

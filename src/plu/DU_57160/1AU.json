@@ -1,0 +1,154 @@
+{
+ "_doc": "Fiche rédigée par Claude (agent) à partir du texte extrait du règlement écrit (96 pages ; pages 3, 5 et 15 en OCR, sans règle chiffrée). Pages = pages du PDF (numéro imprimé + 1). Règlement à 14 articles (ancien code). Plan de zonage et OAP non consultés.",
+ "document": {
+  "partition": "DU_57160",
+  "gpu_doc_id": "edce327f4e1cd7d2703f7d02d3b1be25",
+  "idurba": "57160_PLU_20200224",
+  "fichier": "57160_reglement_20200224.pdf",
+  "nom": "PLU de Creutzwald, règlement écrit",
+  "communes": [
+   "Creutzwald"
+  ]
+ },
+ "zone": "1AU",
+ "commune": "Creutzwald",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone d'urbanisation future à vocation d'habitat ; secteur 1AU.s (constructions au coup par coup) et 1AU.a (habitation si les équipements sont réalisés).",
+  "pages": [
+   46
+  ]
+ },
+ "interdits": {
+  "texte": "Industrie, agriculture, camping, dépôts ; nouvel accès individuel sur RN 33, RD 23, RD 73 hors agglomération.",
+  "pages": [
+   46
+  ]
+ },
+ "admis_sous_conditions": {
+  "texte": "Opération à dominante d'habitation d'au moins 10 constructions principales, équipements réalisés, sans délaissés ; coup par coup pour les délaissés ne permettant pas 10 constructions ; 1AU.s : habitation au coup par coup si viabilité au droit du terrain ; 1AU.a : habitation si équipements réalisés.",
+  "pages": [
+   47
+  ]
+ },
+ "recul_voie": {
+  "regle": "défini par le plan de masse de l'opération ; 10 m de la RD 23 ; 1AU.s et exceptions : 5 m min",
+  "page": 49
+ },
+ "limites_separatives": {
+  "regle": "L = H/2 (hauteur sous égout), 3 m min, sauf construction en limite",
+  "page": 50
+ },
+ "entre_constructions": {
+  "regle": "voir article 8",
+  "page": 50
+ },
+ "emprise": {
+  "regle": "50 % du terrain ; annexe 12 m², garage 40 m²",
+  "page": 50
+ },
+ "hauteur": {
+  "texte": "6 m à l'égout ; 1AU.s : 6 m à l'égout et 8 m au faîtage.",
+  "pages": [
+   51
+  ]
+ },
+ "toiture": {
+  "texte": "Aspect apprécié au regard du caractère des lieux ; pas de règle chiffrée.",
+  "pages": [
+   51
+  ]
+ },
+ "clotures": {
+  "texte": "Pas de règle chiffrée (article 1 AU 11).",
+  "pages": [
+   51
+  ]
+ },
+ "stationnement": {
+  "texte": "Voir article 1 AU 12 (+1 place visiteur pour 4 logements).",
+  "pages": [
+   52
+  ]
+ },
+ "espaces_libres": {
+  "texte": "Surfaces libres plantées.",
+  "pages": [
+   52
+  ]
+ },
+ "vigilance": [
+  "Opération d'au moins 10 constructions principales exigée hors 1AU.s et 1AU.a : maison isolée seulement en 1AU.s, en 1AU.a ou sur un délaissé.",
+  "Ligne haute tension 225 kV : dans le couloir repéré, constructions limitées à 8 m au faîtage.",
+  "Périmètres de protection des captages (secteur tramé) : prescriptions de l'arrêté préfectoral annexé.",
+  "Classement sonore des voies : isolation acoustique.",
+  "Clôtures soumises à déclaration préalable."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": 50,
+  "hauteur_max_m": 6,
+  "hauteur_point": "egout",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 5,
+  "recul_voie_min_m": null,
+  "recul_voie": "défini par le plan de masse de l'opération ; 10 m de la RD 23 ; 1AU.s et exceptions : 5 m min",
+  "limites_retrait_min_m": 3,
+  "limites": "L = H/2 (hauteur sous égout), 3 m min, sauf construction en limite",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": "voir p.52",
+  "valeurs_au_plan": [],
+  "pages": {
+   "limites_retrait_min_m": [
+    50
+   ],
+   "emprise_max_pct": [
+    50
+   ],
+   "hauteur_max_m": [
+    51
+   ],
+   "annexe_hauteur_max_m": [
+    51
+   ]
+  },
+  "secteurs": {
+   "1AU.s": {
+    "habitation_neuve": "conditions",
+    "recul_voie_min_m": 5,
+    "hauteur_max_m": 8,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "pages": {
+     "recul_voie_min_m": [
+      50
+     ],
+     "hauteur_max_m": [
+      51
+     ],
+     "hauteur_egout_max_m": [
+      51
+     ]
+    }
+   },
+   "1AU.a": {
+    "habitation_neuve": "conditions"
+   }
+  },
+  "emprise_texte": "50 % du terrain ; annexe 12 m², garage 40 m²",
+  "hauteur_texte": "6 m à l'égout ; 1AU.s : 6 m à l'égout et 8 m au faîtage."
+ }
+}

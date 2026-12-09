@@ -1,0 +1,109 @@
+{
+ "_doc": "Fiche établie à partir du texte extrait du règlement écrit (98 pages PDF, aucune page OCR). Pages = pages du PDF. Les intitulés d'articles ne sont pas dans le texte extrait (en image) : l'ordre des articles 1 à 16 a été suivi (6 voies, 7 limites, 8 entre constructions, 9 emprise, 10 hauteur, 11 aspect, 12 stationnement, 13 espaces libres). Règlement ancien (version 2017, articles 1 à 16), plans de zonage et PPRI non vus.",
+ "document": {
+  "nom": "PLU de Castelnaudary, règlement écrit",
+  "partition": "DU_11076",
+  "gpu_doc_id": "13fa6c45b6668508f8e5bf3d0f8f9536",
+  "fichier": "11076_reglement_20260126.pdf",
+  "communes": [
+   "Castelnaudary"
+  ],
+  "idurba": "11076_PLU_20260126"
+ },
+ "zone": "Ux",
+ "commune": "Castelnaudary",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Activités industrielles, commerciales et artisanales ; secteurs Ux1 (commerces, services, bureaux), Ux2 (commerces, services, artisanat, sans locaux de sommeil), Uxa (assainissement non collectif)",
+  "page": 34
+ },
+ "interdits": {
+  "texte": "Habitation autre que logement de direction, surveillance ou gardiennage intégré ou accolé au bâtiment d'activité ; agricole ; industrie en Ux1 et Ux2 ; habitation et locaux de sommeil en Ux2 ; HLL",
+  "page": 34
+ },
+ "conditions": {
+  "texte": "Extension des habitations existantes en 2007 jusqu'à 250 m² de surface de plancher, sans nouveau logement ; ruissellement : premier niveau à 0,20 m au-dessus de l'axe de la rue",
+  "page": 35
+ },
+ "emprise": {
+  "regle": "non réglementé",
+  "page": 38
+ },
+ "hauteur": {
+  "regle": "non réglementée pour l'activité ; Ux2 : 9 m ; logements autorisés : 7 m (R+1) ; mesurée à l'égout",
+  "page": 38
+ },
+ "recul_voie": {
+  "regle": "H/2 à l'égout, 3 m minimum, des voies communales ; RD 6113 35/25 m de l'axe ; Ux1 25 m de l'axe des RD 6 et RD 623 ; Ux2 35 m de l'axe des RD 6313 et 623 ; 75 m de l'axe de la RD 6113 hors espaces urbanisés",
+  "page": 37
+ },
+ "limites_separatives": {
+  "regle": "en limite ou 3 m minimum",
+  "page": 38
+ },
+ "espaces_libres": {
+  "texte": "15 % minimum de l'unité foncière en espaces verts plantés ; 1 arbre pour 4 places",
+  "page": 39
+ },
+ "vigilance": [
+  "Zone d'activités : logement seulement pour direction ou gardiennage, intégré ou accolé ; interdit en Ux2. Pas de maison neuve.",
+  "Extension d'une habitation existante en 2007 : 250 m² au plus, sans nouveau logement (p.35), alors que l'article 1 interdit l'extension : contradiction interne.",
+  "Ux2 : hauteur 9 m, point de mesure à l'égout selon la règle générale (p.38)."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 3,
+  "recul_voie": "H/2 avec 3 m minimum ; reculs depuis l'axe des RD",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite ou 3 m minimum",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": 15,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {
+   "recul_voie_min_m": [
+    37
+   ],
+   "limites_retrait_min_m": [
+    38
+   ],
+   "pleine_terre_min_pct": [
+    39
+   ]
+  },
+  "secteurs": {
+   "Ux1": {
+    "pages": {}
+   },
+   "Ux2": {
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "pages": {
+     "hauteur_max_m": [
+      38
+     ]
+    }
+   },
+   "Uxa": {
+    "pages": {}
+   }
+  }
+ }
+}

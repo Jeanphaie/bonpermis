@@ -1,0 +1,108 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement littéral (44036_reglement_20230228.pdf, mention « version approuvée 12.2019 » en pied de page). Pages = pages du PDF. Dispositions générales lues sur les points utiles (gabarit p. 16, reculs des RD p. 21, clôtures p. 23).",
+  "document": {
+    "partition": "DU_44036",
+    "gpu_doc_id": "48612a24269587869052219cef15150a",
+    "idurba": "44036_PLU_20230228",
+    "fichier": "44036_reglement_20230228.pdf",
+    "nom": "PLU de Châteaubriant, règlement littéral",
+    "communes": [
+      "Châteaubriant"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Châteaubriant",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser appliquant les règles de la zone U de même indice : 1AUBa (Coteaux de la Borderie) et 1AUBb suivent UBa et UBb, 1AUi suit UI ; opération d'aménagement cohérente, équipements à la charge de l'aménageur, OAP.",
+    "page": 92
+  },
+  "conditions": {
+    "texte": "Opération d'aménagement compatible avec la vocation et les OAP ; extension mesurée et annexes de l'existant.",
+    "page": 93
+  },
+  "regles_referentes": {
+    "texte": "Implantation, hauteur, stationnement, desserte : règles de la zone référente ; emprise sans objet.",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "vigilance": [
+    "Règles reprises des zones UBa, UBb et UI (renvoi de l'article 1AU) : voir ces fiches pour le détail.",
+    "Maison neuve en 1AUBa et 1AUBb dans une opération d'aménagement compatible avec l'OAP ; non en 1AUi."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUBa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "limites_retrait_min_m": 3,
+        "recul_voie": "comme UBa",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "limites_retrait_min_m": [
+            47
+          ]
+        }
+      },
+      "1AUBb": {
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "egout",
+        "limites_retrait_min_m": 3,
+        "recul_voie": "comme UBb : alignement pour 50 % de la façade ou 4 m",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "limites_retrait_min_m": [
+            47
+          ]
+        }
+      },
+      "1AUi": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "recul_voie_min_m": 6,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "recul_voie_min_m": [
+            82
+          ],
+          "limites_retrait_min_m": [
+            82
+          ]
+        }
+      }
+    }
+  }
+}

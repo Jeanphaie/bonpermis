@@ -1,0 +1,117 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Florange, règlement écrit (révision approuvée le 10/11/2022)",
+    "partition": "DU_57221",
+    "gpu_doc_id": "f1b6d30d0ca6f6749c2cad1e6f6177bd",
+    "idurba": "57221_PLU_20221110",
+    "fichier": "57221_reglement_20221110.pdf",
+    "communes": [
+      "Florange"
+    ]
+  },
+  "zone": "Uz",
+  "commune": "Florange",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'industrie lourde et d'activités portuaires ; Uzp portuaire ; Uzsa industries de la ZAC Sainte-Agathe ; Uzsa3 espaces verts boisés",
+    "page": 71
+  },
+  "interdits": {
+    "texte": "Hors Uzsa et Uzsa3 : tout ce qui n'est pas industrie, entrepôt, commerce de gros ou admis à l'article Uz2 ; Uzsa : logements seulement pour la sécurité et la permanence de l'entreprise",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "hauteur": {
+    "regle": "Uzsa 20 m ; Uzsa3 8 m ; non chiffrée ailleurs",
+    "page": 81
+  },
+  "emprise": {
+    "regle": "Uzsa 60 % ; Uzsa3 10 % du secteur",
+    "page": 80
+  },
+  "recul_voie": {
+    "regle": "10 m des routes départementales hors agglomération",
+    "page": 79
+  },
+  "limites_separatives": {
+    "regle": "hors ZAC : H/2 minimum 5 m, implantation en limite interdite ; Uzsa 5 m ; Uzsa3 10 m",
+    "min_m": 5,
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "vigilance": [
+    "Pas d'habitation (zone industrielle et portuaire).",
+    "PPRi de la Moselle (plancher habitable au-dessus de la cote de référence + 0,30 m), zones inondables de la Fensch (aléa fort : constructions nouvelles interdites ; aléa moyen et faible : dents creuses seulement, sans sous-sol), PPRt ArcelorMittal, retrait-gonflement des argiles, bruit : vérifier le plan."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 min 5 m, pas en limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        80
+      ]
+    },
+    "secteurs": {
+      "Uzp": {
+        "pages": {}
+      },
+      "Uzsa": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 20,
+        "pages": {
+          "emprise_max_pct": [
+            80
+          ],
+          "hauteur_max_m": [
+            81
+          ]
+        }
+      },
+      "Uzsa3": {
+        "emprise_max_pct": 10,
+        "hauteur_max_m": 8,
+        "limites_retrait_min_m": 10,
+        "pages": {
+          "emprise_max_pct": [
+            80
+          ],
+          "hauteur_max_m": [
+            81
+          ],
+          "limites_retrait_min_m": [
+            80
+          ]
+        }
+      }
+    }
+  }
+}

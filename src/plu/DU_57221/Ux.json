@@ -1,0 +1,191 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Florange, règlement écrit (révision approuvée le 10/11/2022)",
+    "partition": "DU_57221",
+    "gpu_doc_id": "f1b6d30d0ca6f6749c2cad1e6f6177bd",
+    "idurba": "57221_PLU_20221110",
+    "fichier": "57221_reglement_20221110.pdf",
+    "communes": [
+      "Florange"
+    ]
+  },
+  "zone": "Ux",
+  "commune": "Florange",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques ; Uxh à réorienter vers l'habitat (habitation admise) ; Uxsa et Uxsa1 industries et artisanat de la ZAC Sainte-Agathe ; Uxsa2 artisanat à caractère urbain",
+    "page": 46
+  },
+  "interdits": {
+    "texte": "Industrie lourde ; hors Uxh, habitation seulement pour le logement de personnes dont la présence permanente est nécessaire (30 % de la surface de plancher d'activité au plus) ; Uxsa et Uxsa1 constructions à usage exclusif d'habitation interdites ; Uxsa2 seuls logements de fonction",
+    "pages": [
+      47,
+      48,
+      49
+    ]
+  },
+  "hauteur": {
+    "regle": "Uxh : 9 m à l'égout (annexes 3 m) ; ailleurs 12 m, réduits à 7 m à moins de 10 m de l'alignement ; Uxsa 15 m ; Uxsa1 10 m ; Uxsa2 12 m",
+    "mesure": "depuis le terrain fini, à l'égout ou à l'acrotère (+0,50 m)",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "emprise": {
+    "regle": "2/3 du terrain hors ZAC ; Uxsa 60 % ; Uxsa1 25 % ; Uxsa2 50 %",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "recul_voie": {
+    "regle": "hors ZAC : 5 m minimum de l'alignement, 10 m des routes départementales hors agglomération ; Uxsa : servitudes non aedificandi de la ZAC",
+    "min_m": 5,
+    "page": 56
+  },
+  "limites_separatives": {
+    "regle": "hors ZAC : en limite ou H/2 minimum 3 m ; annexes à l'habitation en limite ou à 1 m ; Uxsa, Uxsa1, Uxsa2 : 5 m (habitation et bureaux H/2 minimum 3 m)",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "clotures": {
+    "texte": "Limites 2 m ; sur rue 2 m pour les activités, 1,50 m pour l'habitat (portails 1,80 m) ; murs interdits en zone inondable",
+    "page": 64
+  },
+  "vigilance": [
+    "Maison neuve possible seulement en Uxh ; ailleurs logement de fonction uniquement.",
+    "PPRi de la Moselle (plancher habitable au-dessus de la cote de référence + 0,30 m), zones inondables de la Fensch (aléa fort : constructions nouvelles interdites ; aléa moyen et faible : dents creuses seulement, sans sous-sol), PPRt ArcelorMittal, retrait-gonflement des argiles, bruit : vérifier le plan."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min ; 10 m des RD hors agglomération",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        62
+      ],
+      "recul_voie_min_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        57
+      ],
+      "cloture_voie_max_m": [
+        64
+      ],
+      "cloture_limite_max_m": [
+        64
+      ]
+    },
+    "secteurs": {
+      "Uxh": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 9,
+        "annexe_hauteur_max_m": 3,
+        "cloture_voie_max_m": 1.5,
+        "toit_plat": "conditions",
+        "pente_toit": "tuiles rouges à brun-rouge ; terrasses de plus de 40 m² végétalisées",
+        "pages": {
+          "hauteur_max_m": [
+            61,
+            62
+          ],
+          "annexe_hauteur_max_m": [
+            61
+          ],
+          "cloture_voie_max_m": [
+            64
+          ]
+        }
+      },
+      "Uxsa": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "hauteur_point": null,
+        "recul_voie_min_m": null,
+        "recul_voie": "servitudes non aedificandi de la ZAC",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m min, jointif avec mur coupe-feu si plan masse commun",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            62
+          ],
+          "limites_retrait_min_m": [
+            58
+          ]
+        }
+      },
+      "Uxsa1": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 10,
+        "hauteur_point": null,
+        "recul_voie_min_m": null,
+        "recul_voie": "servitudes non aedificandi de la ZAC",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m min",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            62
+          ],
+          "limites_retrait_min_m": [
+            58
+          ]
+        }
+      },
+      "Uxsa2": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": null,
+        "recul_voie_min_m": null,
+        "recul_voie": "zone non aedificandi de 10 m le long de la rue Descartes",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m min",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            62
+          ],
+          "limites_retrait_min_m": [
+            58
+          ]
+        }
+      }
+    }
+  }
+}

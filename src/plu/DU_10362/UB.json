@@ -1,0 +1,148 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Sainte-Savine, règlement écrit (révision approuvée le 18/12/2025, mise à jour du 13/03/2026)",
+    "partition": "DU_10362",
+    "gpu_doc_id": "089d545fa6daccdc960e7ed5257547d1",
+    "idurba": "10362_PLU_20260313",
+    "fichier": "10362_reglement_20260313.pdf",
+    "communes": [
+      "Sainte-Savine"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Sainte-Savine",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine destinée principalement à l'habitat collectif en ordre discontinu",
+    "page": 28
+  },
+  "interdits": {
+    "texte": "Mêmes interdictions qu'en UA (commerces hors espace commercial, entrepôts, activités nuisantes, ICPE à autorisation, dépôts) ; sous-sols interdits dans les secteurs « remontées de nappes »",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "hauteur": {
+    "max_m": 18,
+    "mesure": "à l'égout du toit le plus haut (deux pans) ou à l'acrotère (toit plat), depuis le fil d'eau de la voie",
+    "pages": [
+      30
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 32
+  },
+  "recul_voie": {
+    "regle": "constructions principales à 5 m minimum de l'alignement ; 50 m de la Rocade Ouest ; piscines 3 m ; annexes non réglementées",
+    "min_m": 5,
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "limites_separatives": {
+    "regle": "distance au moins égale à la hauteur à l'égout ou à l'acrotère moins 4 m, 5 m minimum ; piscines 3 m",
+    "min_m": 5,
+    "page": 31
+  },
+  "entre_constructions": {
+    "regle": "au moins la hauteur de la plus haute, 5 m minimum (4 m si façades sans ouvertures de pièces d'habitation)",
+    "min_m": 5,
+    "page": 31
+  },
+  "toiture": {
+    "texte": "Toitures terrasses ou à un pan admises si elles accompagnent l'architecture ; règles d'extension comme en UA (acrotère sous l'égout, un pan plus de 25°)",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "clotures": {
+    "texte": "Sur emprises publiques : 2 m maximum haies comprises (piliers non réglementés, 1 m possible près des carrefours) ; composée de muret (pierre, brique ou maçonnerie enduite) de 0,80 m maximum, grillage souple ou soudé (panneaux rigides interdits), grille à barreaudage vertical, palissade bois ajourée de 1,20 m maximum, treillage ou ganivelle, haie ; murs pleins seulement en remplacement ou continuité d'un mur existant, avec couvertine. Limites séparatives : 2 m maximum haies comprises. Portail en retrait de 3 m possible ; « place de midi » conseillée.",
+    "pages": [
+      35,
+      36
+    ]
+  },
+  "espaces_libres": {
+    "texte": "30 % minimum non imperméabilisé (70 % en zone humide) ; opérations d'aménagement : 20 % d'espaces verts communs dont un de 100 m² ; 1 arbre pour 4 places",
+    "page": 37
+  },
+  "stationnement": {
+    "texte": "Annexe 1 (p.155) : habitation individuelle 2 places par logement sur la propriété ; collectif 1 place (studio, T1), 2 places (T2 à T5), 3 places (au-delà du T5), plus 1 emplacement vélo par logement ; 1 place = 25 m² accès compris",
+    "pages": [
+      37,
+      155
+    ]
+  },
+  "vigilance": [
+    "Zone d'habitat collectif mais maison individuelle non interdite.",
+    "La règle de limites (H-4 m, 5 m min) interdit l'implantation en limite séparative.",
+    "Aléa moyen de retrait-gonflement des argiles ; voies bruyantes (isolement acoustique).",
+    "Secteurs « Jardins et vergers » (L.151-19) au plan : seulement annexes et extensions, emprise 10 % de l'espace dans la limite de 30 m², 4 m à l'égout.",
+    "Zones à dominante humide DREAL au plan : emprise 30 % et 70 % non imperméabilisé ; « remontées de nappes » : sous-sols interdits.",
+    "Bâtiments protégés repérés aux plans 3E et 3F."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 18,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min ; 50 m de la Rocade Ouest ; piscine 3 m",
+    "limites_retrait_min_m": 5,
+    "limites": "retrait obligatoire : H (égout ou acrotère) moins 4 m, 5 m min",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "terrasse ou un pan si accompagne l'architecture",
+    "stationnement_logement": "2 places par logement individuel ; collectif 1 à 3 selon taille",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        32
+      ],
+      "hauteur_max_m": [
+        30
+      ],
+      "recul_voie_min_m": [
+        30
+      ],
+      "limites_retrait_min_m": [
+        31
+      ],
+      "entre_constructions_min_m": [
+        31
+      ],
+      "cloture_voie_max_m": [
+        35
+      ],
+      "cloture_limite_max_m": [
+        36
+      ],
+      "mur_plein_max_m": [
+        35
+      ],
+      "piscine_limite_min_m": [
+        31
+      ]
+    },
+    "secteurs": {},
+    "pleine_terre": "30 % non imperméabilisé minimum"
+  }
+}

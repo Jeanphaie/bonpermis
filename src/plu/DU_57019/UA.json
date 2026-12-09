@@ -1,0 +1,116 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : division en zones (p.10 à 12), articles 1, 2, 6 à 12 des zones UA (p.21 à 32), UB (p.33 à 54), UC (p.55 à 63), 1AU (p.80 à 92) ; UE, UX, 1AUE, 1AUL, 1AUX, 1AUZ survolées (vocation et logement). Pages OCR 4, 66 et 140 non utilisées.",
+  "document": {
+    "nom": "PLU d'Amnéville, règlement écrit",
+    "partition": "DU_57019",
+    "gpu_doc_id": "cbae76f5d7e238dafeab2edcc4835585",
+    "fichier": "57019_reglement_20241003.pdf",
+    "communes": [
+      "Amnéville"
+    ],
+    "idurba": "57019_PLU_20241003"
+  },
+  "zone": "UA",
+  "commune": "Amnéville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre ancien, habitat, services et activités, ordre continu ; secteur UAa (centre ancien de Malancourt-la-Montagne)",
+    "pages": [
+      10,
+      21
+    ]
+  },
+  "interdits": {
+    "texte": "Industrie, artisanat hors conditions, agriculture et élevage, habitation et commerce en 2e ligne, camping, HLL, dépôts, carrières, citernes de gaz aériennes",
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "mesure": "R+4+combles, harmonisée aux voisins ; UAa R+1+combles et 8 m sous égout",
+    "page": 27
+  },
+  "stationnement": {
+    "texte": "Maison individuelle : 3 places dont 1 close ; 1 place visiteur pour 4 lots en opération groupée ; collectif 2 places par logement",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "vigilance": [
+    "Hauteur en niveaux : R+4+combles en UA, attique interdit, harmonisée avec les voisins ; UAa : R+1+combles et 8 m sous égout (p.27).",
+    "Construction d'habitation en deuxième ligne interdite (p.22). Constructions d'habitation en un seul corps ; abris de jardin et garages isolés 20 m² (p.26).",
+    "Dalle basse à 1,20 m au moins au-dessus de l'axe de la chaussée et accès à plus ou moins 0,50 m de l'axe (p.28) : règle inhabituelle, à vérifier sur le terrain.",
+    "Clôtures sur rue : haie, grillage rigide ou mur bahut de 0,60 m surmonté de claire-voie, 1,60 m au total (1,40 m à l'angle de deux voies) ; en limite : mur bahut 1,40 m surmonté de claire-voie, 1,80 m au total ; murs pleins sur la rue principale, panneaux aspect bois sur rue et barbelés interdits. (p.29, 30)",
+    "Piscines à 3 m des limites (p.26). Recul de 6 m des berges des cours d'eau et fossés (p.25).",
+    "Jardins cultivés à protéger au plan : seulement abris de jardin (p.22)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+4+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "façade dans la bande formée par le prolongement des façades voisines les plus proches ; annexes jamais en avant de la construction principale",
+    "limites_retrait_min_m": 3,
+    "limites": "façade sur rue d'une limite latérale à l'autre ; sur une seule limite si façade de 10 m ou plus ou au-delà du bâti voisin, l'autre à H/2 sous égout min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": 3,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "Maison individuelle : 3 places dont 1 close ; 1 place visiteur pour 4 lots en opération groupée",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        25
+      ],
+      "cloture_voie_max_m": [
+        29
+      ],
+      "cloture_limite_max_m": [
+        29
+      ],
+      "mur_plein_max_m": [
+        29
+      ],
+      "piscine_limite_min_m": [
+        26
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_max_m": 8,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+1+C",
+        "annexe_hauteur_max_m": 4,
+        "recul_voie": "ordre continu : bande des façades voisines ; ordre discontinu : idem et 5 m minimum de l'alignement",
+        "limites": "ordre continu : limite à limite si façade de moins de 10 m ; discontinu : en limite ou H/2 sous égout min 3 m",
+        "toit_plat": "conditions",
+        "pente_toit": "2 pans, pente dans la moyenne des voisins ; terrasses seulement à l'arrière non visibles",
+        "stationnement_logement": "maison individuelle 2 places ; logements 1 à 3 places selon la taille",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ],
+          "annexe_hauteur_max_m": [
+            27
+          ]
+        }
+      }
+    }
+  }
+}

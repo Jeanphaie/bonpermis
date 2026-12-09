@@ -1,0 +1,125 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (33366_reglement_20190708.pdf). ATTENTION : le texte extrait est corrompu (police du PDF) : sur de nombreuses lignes, les lettres b, c, f, m, n, q, r, x, é et les CHIFFRES disparaissent. Les valeurs illisibles (hauteurs, emprises, reculs, distance des piscines) sont laissées à null ; seules les valeurs lues sur des lignes intactes sont reprises. Relecture du PDF indispensable.",
+  "document": {
+    "partition": "DU_33366",
+    "gpu_doc_id": "7f594c78adf3ddd745b321c283441275",
+    "idurba": "33366_PLU_20190708",
+    "fichier": "33366_reglement_20190708.pdf",
+    "nom": "PLU de Saint-André-de-Cubzac, règlement écrit",
+    "communes": [
+      "Saint-André-de-Cubzac"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Saint-André-de-Cubzac",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte moyennement dense ; UB1, UB4, UB5 : opération d'ensemble selon l'OAP (UB1 25 % de logements sociaux) ; UB2 : EHPAD seulement ; UB3 : 100 % de logements sociaux.",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en recul d'un minimum illisible ; reculs le long des RD (dont RD 1010) depuis l'axe : chiffres illisibles",
+    "pages": [
+      16,
+      17
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite (pignons) ou retrait H/2 au faîtage, 3 m minimum ; annexes de moins de 20 m² libres ; piscines : retrait illisible",
+    "min_m": 3,
+    "page": 17
+  },
+  "emprise": {
+    "regle": "pourcentage illisible",
+    "page": 18
+  },
+  "hauteur": {
+    "regle": "chiffres illisibles",
+    "page": 18
+  },
+  "toiture": {
+    "texte": "Pente limitée à 35 % ; toits terrasses et pentes de moins de 10 % interdits (sauf parti architectural justifié hors UA) ; toitures noires, brunes, grises, anthracite, blanches, vertes ou bleues interdites.",
+    "page": 18
+  },
+  "clotures": {
+    "texte": "2 m en limite latérale, 1,60 m sur voie.",
+    "page": 19
+  },
+  "stationnement": {
+    "texte": "Habitation : 1,5 place par logement et 1 place de plus par tranche de 100 m² au-delà de 200 m² de SDP ; logement social aidé : 1 place.",
+    "page": 20
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre : pourcentage illisible ; un cercle de 8 m de diamètre en pleine terre doit tenir sur le terrain.",
+    "page": 20
+  },
+  "vigilance": [
+    "Texte extrait corrompu : hauteurs, emprise, reculs chiffrés et distance des piscines illisibles dans cette zone ; à relire sur le PDF avant tout contrôle.",
+    "UB2 réservé à l'EHPAD ; UB3 logements sociaux seulement ; UB1, UB4, UB5 en opération d'ensemble.",
+    "Maison neuve possible en UB hors secteurs."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": "en limite (pignon) ou H/2 au faîtage min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35 % maximum, moins de 10 % interdit sauf parti architectural",
+    "stationnement_logement": "1,5 place par logement + 1 par 100 m² au-delà de 200 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        17
+      ],
+      "cloture_voie_max_m": [
+        19
+      ],
+      "cloture_limite_max_m": [
+        19
+      ]
+    },
+    "secteurs": {
+      "UB1": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      },
+      "UB2": {
+        "habitation_neuve": "non",
+        "pages": {}
+      },
+      "UB3": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      },
+      "UB4": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      },
+      "UB5": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      }
+    }
+  }
+}

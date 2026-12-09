@@ -1,0 +1,113 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Veauche, règlement (approuvé le 24/09/2024, modification simplifiée du 08/07/2026)",
+    "partition": "DU_42323",
+    "gpu_doc_id": "70675f14fc1fc2cd81211d2296e593d9",
+    "idurba": "42323_PLU_20260708",
+    "fichier": "42323_reglement_20260708.pdf",
+    "communes": [
+      "Veauche"
+    ]
+  },
+  "zone": "AUF",
+  "commune": "Veauche",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone AUf à urbaniser pour l'artisanat et l'industrie ; AUf1 activités tertiaires ; AUf2 espaces techniques et logistiques (libellés Géoportail AUF, AUF1, AUF2)",
+    "page": 84
+  },
+  "interdits": {
+    "texte": "Extensions et annexes des habitations ; usages non liés à la vocation de la zone ; show-room 25 % et 200 m² maximum ; entrepôts seulement rattachés à une activité de la zone",
+    "page": 85
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "hauteur absolue au faîtage ou au sommet de l'acrotère, depuis le terrain existant avant travaux (glossaire p.110) ; dépassement de 30 % possible pour exemplarité énergétique (DG 6, p.18)",
+    "pages": [
+      17,
+      86
+    ]
+  },
+  "recul_voie": {
+    "regle": "AUf : en recul des voies (distance non chiffrée) ; AUf1 et AUf2 : 5 m minimum",
+    "page": 86
+  },
+  "limites_separatives": {
+    "regle": "AUf : 10 m minimum le long d'une zone urbaine résidentielle, écran végétal ; AUf1 et AUf2 : en limite avec mur coupe-feu 2 h ou 5 m minimum",
+    "page": 86
+  },
+  "clotures": {
+    "texte": "2 m maximum sur voie : grille, mur-bahut surmonté d'une grille ou haie ; portails 2 m",
+    "page": 88
+  },
+  "vigilance": [
+    "Pas de maison neuve (zone économique).",
+    "Le règlement écrit dit AUf, le Géoportail AUF."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "en recul (AUf) ; 5 m min (AUf1, AUf2)",
+    "limites_retrait_min_m": null,
+    "limites": "10 m face à une zone résidentielle",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        17,
+        86
+      ],
+      "cloture_voie_max_m": [
+        88
+      ]
+    },
+    "secteurs": {
+      "AUF1": {
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "limites": "en limite avec mur coupe-feu ou 5 m min",
+        "pages": {
+          "recul_voie_min_m": [
+            86
+          ],
+          "limites_retrait_min_m": [
+            86
+          ]
+        }
+      },
+      "AUF2": {
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "limites": "en limite avec mur coupe-feu ou 5 m min",
+        "pages": {
+          "recul_voie_min_m": [
+            86
+          ],
+          "limites_retrait_min_m": [
+            86
+          ]
+        }
+      }
+    }
+  }
+}

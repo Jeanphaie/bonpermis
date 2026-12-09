@@ -1,0 +1,135 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement littéral (44036_reglement_20230228.pdf, mention « version approuvée 12.2019 » en pied de page). Pages = pages du PDF. Dispositions générales lues sur les points utiles (gabarit p. 16, reculs des RD p. 21, clôtures p. 23).",
+  "document": {
+    "partition": "DU_44036",
+    "gpu_doc_id": "48612a24269587869052219cef15150a",
+    "idurba": "44036_PLU_20230228",
+    "fichier": "44036_reglement_20230228.pdf",
+    "nom": "PLU de Châteaubriant, règlement littéral",
+    "communes": [
+      "Châteaubriant"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Châteaubriant",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine à vocation principale d'habitat ; UBa pavillonnaire dense et mixte, UBb pavillonnaire résidentiel, UBc Ville aux roses.",
+    "page": 42
+  },
+  "implantation": {
+    "texte": "Bandes de constructibilité depuis l'alignement : principale 0 à 15 m, secondaire 15 à 45 m (47 m avec tolérance), restreinte au-delà de 45 m (seulement garages et annexes hors existant) ; chemin d'accès de plus de 30 m : bandes décalées.",
+    "page": 45
+  },
+  "recul_voie": {
+    "regle": "UBa : continuité des implantations dominantes, sinon alignement pour 50 % de la façade ou recul de 4 m minimum (constructions de plus de 3,50 m) ; UBb : alignement pour 50 % de la façade ou recul de 4 m minimum ; constructions de 3,50 m au plus libres ; volumes secondaires à l'alignement ou à 3 m ; UBc : libre",
+    "page": 46
+  },
+  "limites_separatives": {
+    "regle": "UBa et UBb : bande principale en limite ou H/2 min 3 m ; secondaire en limite ou 3 m ; restreinte en limite si moins de 3,50 m, sinon 5 m. UBc : en limite ou H/2 min 3 m",
+    "min_m": 3,
+    "page": 47
+  },
+  "emprise": {
+    "regle": "sans objet",
+    "page": 48
+  },
+  "hauteur": {
+    "regle": "UBa : 9 m à l'égout ou à l'acrotère. UBb : 7,5 m en bande principale, 4 m en secondaire (4,50 m en bas de pente), 4 m total en limite séparative, 3,50 m en restreinte. UBc : insertion harmonieuse, pas de chiffre.",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "toiture": {
+    "texte": "Habitat : aspect ardoise, sauf environnement particulier ou architecture contemporaine.",
+    "page": 49
+  },
+  "clotures": {
+    "texte": "Sur voie : 1,50 m, ou mur bahut avec grille de 2 m au plus ; claustras bois interdits. Limites séparatives : 1,50 m, mur de 2 m possible sur 4 m de long dans le prolongement de la construction.",
+    "page": 50
+  },
+  "stationnement": {
+    "texte": "Logement individuel créé : 1 place en UBa et UBc ; 2 places en UBb (1 dans le périmètre ORT).",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "vigilance": [
+    "Hauteur de UBb : 7,5 m en bande principale seulement ; 4 m au-delà de 15 m.",
+    "Clôture en limite : 1,50 m, mur de 2 m sur 4 m de long au plus.",
+    "Hauteurs à l'égout ou à l'acrotère, complétées par un gabarit (toiture dans un plan à 45° depuis l'égout, schéma p. 16) ; pas de hauteur totale chiffrée.",
+    "Reculs des routes départementales depuis l'axe (p. 21) : 100 m pour l'habitation le long des RP1+ et RP1 (50 m pour les activités), 35 m le long des RP2, 25 m le long des autres RD, reportés au plan.",
+    "Maison neuve et extension possibles."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement pour 50 % de la façade ou 4 m minimum (UBa, UBb) ; libre en UBc",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 min 3 m (bande principale) ; 3 m (secondaire) ; 5 m ou limite si moins de 3,50 m (restreinte)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 1.5,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "aspect ardoise pour l'habitat",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        50
+      ],
+      "cloture_limite_max_m": [
+        50
+      ],
+      "mur_plein_max_m": [
+        50
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "stationnement_logement": "1 place par logement individuel créé",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ]
+        }
+      },
+      "UBb": {
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "egout",
+        "stationnement_logement": "2 places par logement créé (1 dans le périmètre ORT)",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ]
+        }
+      },
+      "UBc": {
+        "recul_voie": "libre",
+        "stationnement_logement": "1 place par logement individuel créé",
+        "pages": {}
+      }
+    }
+  }
+}

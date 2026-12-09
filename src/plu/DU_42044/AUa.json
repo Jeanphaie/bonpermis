@@ -1,0 +1,76 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales sur les zones « in » (p.13), articles 1, 2, 6 à 12 des zones UA (p.19 à 27), UB (p.29 à 37), UC (p.39 à 49), UD (p.51 à 57), AU (p.77 à 82), AUa, AUb, AUc (p.83 à 92) ; UF et UL en partie. Pages OCR du règlement (5, 112 à 126) non utilisées.",
+  "document": {
+    "nom": "PLU du Chambon-Feugerolles, règlement, modification n°2 (30/09/2021)",
+    "partition": "DU_42044",
+    "gpu_doc_id": "05c6a8c0c6eeeb34c0eae56436818acf",
+    "fichier": "42044_reglement_20210930.pdf",
+    "communes": [
+      "Le Chambon-Feugerolles"
+    ],
+    "idurba": "42044_PLU_20210930"
+  },
+  "zone": "AUa",
+  "commune": "Le Chambon-Feugerolles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbanisable sous conditions à vocation d'habitat, îlot des Molières",
+    "page": 83
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 84
+  },
+  "vigilance": [
+    "Opération d'ensemble compatible avec l'aménagement de toute la zone (îlot des Molières), notice justificative, réseaux à la charge de l'opérateur (p.83).",
+    "Hauteur et aspect : renvoi à la zone UA (20 m et H inférieure ou égale à L+3) ; limites : renvoi à UB (p.84, 85).",
+    "Indice « in » (UAin, UBin, UCin, UDin, AUain...) : zone potentiellement inondable, toute demande soumise à l'avis de la cellule hydraulique de la DDT et instruite selon les circulaires inondation de 1994 et 1996 (p.13)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 20,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "bande de 0 à 5 m de l'alignement",
+    "limites_retrait_min_m": 4,
+    "limites": "règles de la zone UB (H inférieure ou égale à 2D, D min 4 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "règles UA ; terrasses végétalisées ou d'agrément admises",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        24,
+        85
+      ],
+      "limites_retrait_min_m": [
+        33,
+        84
+      ],
+      "cloture_voie_max_m": [
+        26,
+        85
+      ]
+    },
+    "secteurs": {
+      "AUain": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

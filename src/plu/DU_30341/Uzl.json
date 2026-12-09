@@ -1,0 +1,161 @@
+{
+  "_doc": "Fiche rédigée par Claude (agent). ATTENTION : le texte extrait du règlement (140 pages) est presque entièrement illisible (polices à encodage personnalisé) sauf les zones Ue (p.32 à 37) et VAU (p.84 à 89). Le texte des autres zones a été déchiffré par substitution de caractères : les lettres e, l, m, t sont perdues, les chiffres sont restitués mais doivent être vérifiés sur le PDF avant tout usage. Pages = pages du PDF. Annexes non lues : prescriptions architecturales par zone (p.107 à 127), prescriptions des clôtures (p.136).",
+  "document": {
+    "nom": "PLU de Vauvert, règlement écrit (révision allégée n°1)",
+    "partition": "DU_30341",
+    "gpu_doc_id": "7e6bbd2e5beccd90cd7b8b336859723f",
+    "idurba": "30341_PLU_20250519",
+    "fichier": "30341_reglement_20250519.pdf",
+    "communes": [
+      "Vauvert"
+    ]
+  },
+  "zone": "Uzl",
+  "commune": "Vauvert",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine en ZAC : Uzla (habitat et activités), Uzlb1 (habitat groupé), Uzlb2 (pavillonnaire jumelé ou individuel), Uzlc (habitat et commerces), Uzld1 et Uzld2.",
+    "page": 48
+  },
+  "interdits": {
+    "texte": "Uzla : services publics, habitation et annexes, commerces, bureaux, stationnement, équipements scolaires et sportifs ; conditions de non-nuisance.",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "emprise": {
+    "regle": "sans objet (droits à construire fixés par la ZAC)",
+    "page": 56
+  },
+  "hauteur": {
+    "regle": "à l'égout, au pied du bâtiment ; hauteurs portées au plan, à défaut 12 m (Uzla, Uzlb1, Uzlc, Uzld1), 6 m (Uzlb2, Uzld2) ; 14 m le long de certaines voies en Uzla",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "recul_voie": {
+    "regle": "Sur la marge de recul du plan ; à défaut 4 m minimum de l'alignement.",
+    "page": 55
+  },
+  "limites_separatives": {
+    "regle": "Uzla et Uzlc : en limite ou H/2 min 3 m ; Uzlb1 et Uzld1 : en limite obligatoire en bordure de voie, au-delà en limite ou H/2 min 3 m ; fonds de parcelle selon sous-secteur (jusqu'à 7 m) ; un niveau en limite si deux constructions jumelées.",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitat individuel : 2 places par logement ; collectif : 1 place par tranche de 70 m², 1 minimum.",
+    "page": 59
+  },
+  "vigilance": [
+    "Hauteurs et reculs au plan de zonage de la ZAC (non disponible) (p.55, 57).",
+    "Maison neuve possible dans la ZAC selon le sous-secteur.",
+    "Chiffres issus d'un texte déchiffré (encodage de police défectueux) : à contrôler sur le PDF du règlement avant de conclure.",
+    "Zones inondables (Vistre, Rhône, PPRi) : secteurs S1r, S1, S2, S3 au plan ; extensions limitées à 20 m² d'emprise, planchers au-dessus de la cote de référence ou à +0,60 m (S2) ou +0,20 m (S3), clôtures en grillage transparent, piscines balisées ; constructions nouvelles interdites en S1r (articles 1 et 2 de chaque zone).",
+    "Bande de 20 m de part et d'autre de l'axe des canaux et marges de recul des cours d'eau au plan : construction, remblais et clôtures en dur interdits (p.3, 4).",
+    "Annexe I du règlement (p.107 et suivantes) : prescriptions architecturales particulières par zone (Ua, Ub Vauvert, Ub Gallician, Uc Gallician, Ue, Uz, IIAU, IVAU, VAU, A, N), non lues ; annexe 3 (p.136) sur les clôtures, non lue.",
+    "COS et taille minimale de terrain encore écrits dans certaines zones : abrogés par la loi ALUR du 24 mars 2014 (le règlement le rappelle en zone Ue et VAU)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "marge de recul au plan, à défaut 4 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 min 3 m selon sous-secteur",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "habitat individuel 2 places par logement",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        55,
+        56
+      ]
+    },
+    "secteurs": {
+      "Uzla": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            57,
+            58
+          ]
+        }
+      },
+      "Uzlb1": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            57,
+            58
+          ]
+        }
+      },
+      "Uzlb2": {
+        "hauteur_max_m": 6,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            57,
+            58
+          ]
+        }
+      },
+      "Uzlc": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            57,
+            58
+          ]
+        }
+      },
+      "Uzld1": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            57,
+            58
+          ]
+        }
+      },
+      "Uzld2": {
+        "hauteur_max_m": 6,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            57,
+            58
+          ]
+        }
+      }
+    }
+  }
+}

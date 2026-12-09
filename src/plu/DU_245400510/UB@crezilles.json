@@ -1,0 +1,120 @@
+{
+  "_doc": "Variante de la fiche UB pour la commune de Crézilles : seules les règles propres à Crézilles sont retenues dans le bloc regles (le texte descriptif reste celui de la zone, avec les règles des autres communes). Établie par Claude (agent) à partir du texte extrait du règlement écrit.",
+  "document": {
+    "nom": "PLUi-H du Pays de Colombey et du Sud Toulois, règlement écrit (modifié le 15/10/2026)",
+    "partition": "DU_245400510",
+    "gpu_doc_id": "d565d9fb83ae5e3998c2aa1728c787c2",
+    "idurba": "245400510_PLUi_20261015",
+    "fichier": "245400510_reglement_20261015.pdf",
+    "communes": [
+      "Crézilles"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Crézilles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions récentes des communes, principalement habitat. Secteurs UBj (jardins : annexes et piscines, logements interdits) et UBoap (Colombey-les-Belles, soumis à OAP).",
+    "page": 27
+  },
+  "interdits": {
+    "texte": "Destinations non listées ; entrepôts sauf stationnement de 40 m² ; annexes limitées à 40 m² d'emprise par unité foncière.",
+    "page": 28
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en retrait de 5 m minimum ; retrait obligatoire de 5 m minimum à Mont-le-Vignoble, Bulligny, Ochey et Allain ; Bulligny : constructions principales dans une bande de 5 à 25 m ; Colombey-les-Belles le long de la RD 12 : recul du plan",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait de 3 m (façade de plus de 8 m) ou 1 m (façade de 8 m ou moins) ; Bulligny et Mont-le-Vignoble : 3 m",
+    "page": 29
+  },
+  "hauteur": {
+    "max_m": 9,
+    "egout_m": 6,
+    "texte": "6 m à l'égout ou à l'acrotère, 9 m au faîtage ; annexes 3 m à l'égout ; bâtiments agricoles 10 / 12 m",
+    "page": 32
+  },
+  "toiture": {
+    "texte": "Règles de toiture seulement pour Bulligny (deux pans à 50 %, terrasses à l'arrière pour petits volumes, annexes à toit terrasse interdites), Crézilles, Thuilley-aux-Groseilles et Mont-le-Vignoble (deux pans à 50 %, terrasses pour petits volumes) et Ochey (aspect terre cuite). Ailleurs pas de règle de pente.",
+    "pages": [
+      30,
+      31,
+      32
+    ]
+  },
+  "clotures": {
+    "texte": "Sur rue : haie de 1,50 m, grille sur muret de 0,70 m minimum, ou mur plein ; 1,50 m au total. Limites séparatives : 1,50 m, 2 m dans 22 communes (liste p.30).",
+    "page": 30
+  },
+  "stationnement": {
+    "texte": "2 places par logement ; Bulligny : 3 places.",
+    "page": 33
+  },
+  "vigilance": [
+    "Commune par commune, le règlement prévoit des règles propres (Bulligny, Gélaucourt, Mont-le-Vignoble, Ochey, Allain, Crézilles, Bagneux, Thuilley-aux-Groseilles, Colombey-les-Belles, Vicherey...) : une fiche variante <zone>@<commune> existe quand un chiffre clé change.",
+    "Cavités et chutes de blocs repérées au plan : urbanisation à justifier, étude géotechnique préconisée (schistes cartons, argiles de la Woëvre). Recul de 10 m des berges des cours d'eau. Périmètres de monuments historiques : accord de l'ABF.",
+    "UBj : pas de logement.",
+    "UBoap : respecter les OAP."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m min",
+    "limites_retrait_min_m": 1,
+    "limites": "en limite ou 3 m (façade > 8 m) ou 1 m (façade <= 8 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pans, 50 % plus ou moins 10 %",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        32
+      ],
+      "hauteur_egout_max_m": [
+        32
+      ],
+      "annexe_hauteur_max_m": [
+        32
+      ],
+      "limites_retrait_min_m": [
+        29
+      ],
+      "cloture_voie_max_m": [
+        30
+      ],
+      "cloture_limite_max_m": [
+        30
+      ]
+    },
+    "secteurs": {
+      "UBj": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      },
+      "UBoap": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

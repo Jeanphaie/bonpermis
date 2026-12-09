@@ -1,0 +1,121 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Veauche, règlement (approuvé le 24/09/2024, modification simplifiée du 08/07/2026)",
+    "partition": "DU_42323",
+    "gpu_doc_id": "70675f14fc1fc2cd81211d2296e593d9",
+    "idurba": "42323_PLU_20260708",
+    "fichier": "42323_reglement_20260708.pdf",
+    "communes": [
+      "Veauche"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Veauche",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone économique industrielle et artisanale ; UF1 zone tertiaire du Planchet ; UF2 grands tènements industriels",
+    "page": 67
+  },
+  "interdits": {
+    "texte": "Extensions et annexes des habitations ; habitation admise seulement pour gardiennage d'une activité existante, intégrée au bâtiment, 50 m² de surface de plancher maximum ; show-room 25 % de la surface de plancher et 200 m² maximum",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "hauteur": {
+    "regle": "UF et UF2 15 m ; UF1 11 m",
+    "mesure": "hauteur absolue au faîtage ou au sommet de l'acrotère, depuis le terrain existant avant travaux (glossaire p.110) ; dépassement de 30 % possible pour exemplarité énergétique (DG 6, p.18)",
+    "pages": [
+      17,
+      70
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 72
+  },
+  "recul_voie": {
+    "regle": "5 m minimum",
+    "min_m": 5,
+    "page": 69
+  },
+  "limites_separatives": {
+    "regle": "en limite avec mur coupe-feu 2 h, ou retrait de 5 m minimum et au plus H/2 ; 10 m minimum le long d'une zone résidentielle ou d'une zone A ou N, avec écran végétal",
+    "pages": [
+      69,
+      70
+    ]
+  },
+  "clotures": {
+    "texte": "2 m maximum sur voie ; portails 2 m",
+    "page": 72
+  },
+  "vigilance": [
+    "Pas de maison neuve : seul un logement de gardien intégré de 50 m² est admis."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite avec mur coupe-feu ou 5 m min ; 10 m face aux zones résidentielles, A et N",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        17,
+        70
+      ],
+      "recul_voie_min_m": [
+        69
+      ],
+      "limites_retrait_min_m": [
+        69
+      ],
+      "cloture_voie_max_m": [
+        72
+      ]
+    },
+    "secteurs": {
+      "UF1": {
+        "hauteur_max_m": 11,
+        "pages": {
+          "hauteur_max_m": [
+            17,
+            70
+          ]
+        }
+      },
+      "UF2": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            17,
+            70
+          ]
+        }
+      }
+    }
+  }
+}

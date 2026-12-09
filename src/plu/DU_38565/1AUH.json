@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (sans les plans ni les schémas). Pages = pages du PDF du règlement.",
+  "document": {
+    "nom": "PLU de Voreppe, règlement écrit",
+    "partition": "DU_38565",
+    "gpu_doc_id": "998f21b7aa706834247c36b9a80c32ad",
+    "idurba": "38565_PLU_20260106",
+    "fichier": "38565_reglement_20260106.pdf",
+    "communes": [
+      "Voreppe"
+    ]
+  },
+  "zone": "1AUH",
+  "commune": "Voreppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC de l'Hoirie : habitat en 1AUHa à 1AUHg (14 600 à 14 800 m² de SP au total), bureaux intégrés en 1AUHf, commerce en 1AUHE (2 500 m² de vente maximum). Urbanisation conditionnée aux réseaux de la ZAC.",
+    "pages": [
+      151,
+      152
+    ]
+  },
+  "recul_voie": {
+    "regle": "selon le « Plan de masse - implantation du bâti et espaces libres »",
+    "page": 155
+  },
+  "limites_separatives": {
+    "regle": "selon le plan de masse",
+    "pages": [
+      155,
+      156
+    ]
+  },
+  "emprise": {
+    "regle": "résulte du plan de masse",
+    "page": 156
+  },
+  "hauteur": {
+    "regle": "selon le « Plan de masse - plan des hauteurs » (faîtage en 1AUHb et 1AUHg, acrotère ailleurs)",
+    "pages": [
+      156,
+      157
+    ]
+  },
+  "clotures": {
+    "max_m": 1.6,
+    "texte": "1AUHa à g : 1,60 m sur voie et en limite, haie de préférence ; 1AUHE : 2 m.",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitat : 1,5 place pour 70 m² de SP, dont 1 en sous-sol (1AUHa à f) ou 1 couverte (1AUHg).",
+    "page": 162
+  },
+  "espaces_libres": {
+    "texte": "25 % de pleine terre minimum (1AUHE : 5 %).",
+    "page": 163
+  },
+  "vigilance": [
+    "Tout est fixé par les plans de masse de la ZAC (implantation, emprise, hauteurs) : valeurs au plan.",
+    "Les libellés longs du Géoportail portent une étiquette de niveaux par secteur : 1AUHa R et R+1, 1AUHb R+1+C, 1AUHc R+1+A, 1AUHd R+2, 1AUHe R+2+A, 1AUHf R+3, 1AUHg R+1+C et R+1+A (reprise dans hauteur_niveaux, à confirmer sur le plan des hauteurs).",
+    "Maison individuelle seulement si prévue par la ZAC."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "plan de masse",
+    "limites_retrait_min_m": null,
+    "limites": "plan de masse",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1,5 place pour 70 m² de SP",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "pleine_terre_min_pct": [
+        163
+      ],
+      "cloture_voie_max_m": [
+        160
+      ],
+      "cloture_limite_max_m": [
+        160
+      ]
+    },
+    "secteurs": {
+      "1AUHa": {
+        "hauteur_niveaux": "R et R+1"
+      },
+      "1AUHb": {
+        "hauteur_niveaux": "R+1+C"
+      },
+      "1AUHc": {
+        "hauteur_niveaux": "R+1+A"
+      },
+      "1AUHd": {
+        "hauteur_niveaux": "R+2"
+      },
+      "1AUHe": {
+        "hauteur_niveaux": "R+2+A"
+      },
+      "1AUHf": {
+        "hauteur_niveaux": "R+3"
+      },
+      "1AUHg": {
+        "hauteur_niveaux": "R+1+C et R+1+A"
+      },
+      "1AUHE": {
+        "habitation_neuve": "non",
+        "pleine_terre_min_pct": 5,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "pleine_terre_min_pct": [
+            163
+          ],
+          "cloture_voie_max_m": [
+            161
+          ],
+          "cloture_limite_max_m": [
+            161
+          ]
+        }
+      }
+    }
+  }
+}

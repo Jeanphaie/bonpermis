@@ -1,0 +1,78 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6 à 13 des zones UA (p.10 à 27), UB (p.28 à 45), UC (p.46 à 61), UCi (p.62 à 67), AU (p.84 à 97), AU0 (p.98 à 111) ; UE (p.68 à 82) en partie. Articles 3 à 5 (voirie, réseaux) non repris. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Frouzins, règlement écrit, modification n°6",
+    "partition": "DU_31203",
+    "gpu_doc_id": "9f05a667440bf08c1f5dd69bc4a92079",
+    "fichier": "31203_reglement_20230208.pdf",
+    "communes": [
+      "Frouzins"
+    ],
+    "idurba": "31203_PLU_20230208"
+  },
+  "zone": "UE",
+  "commune": "Frouzins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités commerciales, industrielles, artisanales et de services ; secteurs UEa (Mailheaux-Cendère), UEv1 (zone artisanale de la Vache), UEv2 (équipements scolaires et activités de proximité)",
+    "page": 68
+  },
+  "vigilance": [
+    "Habitat interdit sauf cas de l'article UE2 (logement de fonction, non détaillé ici) (p.68).",
+    "UEv2 : compatibilité avec l'OAP « La Vache » (p.68). Reculs routiers à vérifier p.74-75."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 9,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "hors UEa : 6 m de la limite ; reculs depuis l'axe des routes départementales (25 m ou 20 m) ; UEa : 10 m",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 min 3 m ; UEa : 10 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        77
+      ],
+      "hauteur_max_m": [
+        77
+      ],
+      "limites_retrait_min_m": [
+        76
+      ],
+      "pleine_terre_min_pct": [
+        81
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "limites_retrait_min_m": 10,
+        "pages": {
+          "limites_retrait_min_m": [
+            76
+          ]
+        }
+      },
+      "UEv1": {},
+      "UEv2": {}
+    }
+  }
+}

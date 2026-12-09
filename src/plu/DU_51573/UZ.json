@@ -1,0 +1,149 @@
+{
+  "_doc": "Fiche établie par Claude (agent) sur le texte extrait du règlement (125 pages ; pages 120 et 122 en OCR, lexique, non utilisées). Pages = pages du PDF (numéro imprimé = page PDF moins 2). Page de garde : modification n°1 approuvée le 16/12/2021 ; le Géoportail date le document du 27/10/2025. Lu : chapitre de zone, sections 1 et 2. Hauteur mesurée depuis le terrain naturel, au milieu de la façade sur terrain en pente.",
+  "document": {
+    "nom": "PLU de Tinqueux, règlement écrit",
+    "partition": "DU_51573",
+    "gpu_doc_id": "f948968312ed5c85662f0898c7ac5fcb",
+    "fichier": "51573_reglement_20251027.pdf",
+    "approbation": "2025-10-27",
+    "communes": [
+      "Tinqueux"
+    ],
+    "idurba": "51573_PLU_20251027"
+  },
+  "zone": "UZ",
+  "commune": "Tinqueux",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'aménagement (UZa, UZb : habitat et commerce ; UZc : habitat, profession libérale sans accueil du public possible, commerces interdits).",
+    "page": 75
+  },
+  "recul_voie": {
+    "regle": "UZa, UZb : alignement ou 3 m minimum ; UZc : 3 m minimum et 5 m devant l'accès au garage",
+    "page": 77
+  },
+  "limites_separatives": {
+    "regle": "UZa, UZb : en limite ou H/2 et 3 m minimum ; UZc : constructions groupées en limite ou 3 m ; non groupées sur une seule limite, 3 m de l'autre",
+    "page": 77
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum",
+    "page": 78
+  },
+  "emprise": {
+    "regle": "UZa : non réglementée ; UZb, UZc : 60 %",
+    "page": 78
+  },
+  "hauteur": {
+    "regle": "UZa : 12 m à l'égout ou à l'acrotère (R+3+combles) ; UZb : 9 m (R+2+combles) ; UZc : 6 m (R+1+combles)",
+    "page": 78
+  },
+  "toiture": {
+    "texte": "UZa, UZb : toits en pente ou terrasses ; UZc : pentes de 20° à 45°.",
+    "page": 79
+  },
+  "espaces_libres": {
+    "texte": "UZc : 30 % d'espaces verts plantés, un arbre par 100 m².",
+    "page": 80
+  },
+  "stationnement": {
+    "texte": "2 places par logement (UZa, UZb : une extérieure ; UZc : une couverte).",
+    "page": 81
+  },
+  "vigilance": [
+    "Bruit des infrastructures (arrêtés de 2001 et 2004) : isolement acoustique dans les bandes affectées.",
+    "Cavités souterraines (arrêté du 16 mai 1991 valant PPRN) et sites pollués : périmètres au plan des servitudes.",
+    "Milieux humides et cours d'eau : travaux altérant leur fonctionnement interdits ; 15 m des rives de la Vesle et du dalot de la Muire dans certaines zones.",
+    "Espaces boisés classés dans la zone.",
+    "Clôtures : pas de hauteur trouvée dans le chapitre."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": null,
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "entre_constructions_min_m": [
+        78
+      ],
+      "limites_retrait_min_m": [
+        77
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "hauteur_max_m": 12,
+        "hauteur_niveaux": "R+3+C",
+        "recul_voie": "alignement ou 3 m",
+        "toit_plat": "autorise",
+        "pages": {
+          "hauteur_max_m": [
+            78
+          ]
+        }
+      },
+      "UZb": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 9,
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie": "alignement ou 3 m",
+        "toit_plat": "autorise",
+        "extension_habitation": "oui",
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ]
+        }
+      },
+      "UZc": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 6,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 3,
+        "limites": "une seule limite, 3 m de l'autre (non groupées)",
+        "toit_plat": "interdit",
+        "pente_toit": "20° à 45°",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ],
+          "recul_voie_min_m": [
+            77
+          ],
+          "pleine_terre_min_pct": [
+            80
+          ]
+        }
+      }
+    }
+  }
+}

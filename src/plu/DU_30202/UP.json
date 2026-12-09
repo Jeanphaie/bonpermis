@@ -1,0 +1,128 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (sans les plans ni les schémas). Pages = pages du PDF du règlement.",
+  "document": {
+    "nom": "PLU de Pont-Saint-Esprit, règlement (modification simplifiée n°2)",
+    "partition": "DU_30202",
+    "gpu_doc_id": "caec968f46be3502e966838f0b084ee4",
+    "idurba": "30202_PLU_20181220",
+    "fichier": "30202_reglement_20181220.pdf",
+    "communes": [
+      "Pont-Saint-Esprit"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Pont-Saint-Esprit",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers résidentiels à forte sensibilité paysagère, habitat individuel en ordre discontinu, assainissement autonome sauf secteur UPc (collectif). Secteur UPb : périmètre de protection rapprochée du captage de la Barandonne.",
+    "page": 69
+  },
+  "interdits": {
+    "texte": "Hébergement hôtelier, bureaux, services, commerce, artisanat, industrie, etc.",
+    "page": 70
+  },
+  "conditions": {
+    "texte": "Extensions des activités existantes : 30 % de SP une fois, 300 m² au total.",
+    "page": 71
+  },
+  "emprise": {
+    "regle": "CES 0,1 sauf indication du plan",
+    "page": 74
+  },
+  "hauteur": {
+    "max_m": 8,
+    "mesure": "Hauteur totale au point le plus haut depuis le terrain naturel ; superstructures techniques de 1,50 m au plus non comptées ; minoration de 1,50 m en cas de toiture plate.",
+    "page": 75
+  },
+  "recul_voie": {
+    "regle": "4 m minimum sauf indication du plan ; 10 m des berges des cours d'eau",
+    "min_m": 4,
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait de 3 m minimum",
+    "min_m": 3,
+    "page": 74
+  },
+  "toiture": {
+    "texte": "Toitures en pente de volume simple, pente de 25 à 35 %, tuiles canal de teinte claire ; toitures terrasses envisageables si compatibles avec les perspectives ; équipements techniques dissimulés.",
+    "page": 75
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Clôtures non végétales de 2 m maximum ; transparentes à l'eau.",
+    "page": 76
+  },
+  "stationnement": {
+    "texte": "Tableau du règlement mal extrait : en lotissement ou opération d'ensemble à partir de 2 lots ou logements, 2 places par maison individuelle ou logement créé + 1 place visiteur par tranche de 5 ; habitation collective ou non : 1 place par logement + local deux-roues ; logements sociaux : 1 place.",
+    "page": 77
+  },
+  "espaces_libres": {
+    "texte": "Espaces libres minimum : 20 % des parcelles de 200 m² et plus, 30 % à partir de 500 m², 40 % à partir de 1000 m² ; la moitié au moins de ce minimum en pleine terre.",
+    "page": 77
+  },
+  "vigilance": [
+    "Emprise au sol de 10 % seulement.",
+    "Libellés du Géoportail inversés par rapport au règlement : le Géoportail dit UPb « assainissement collectif » et UPc « assainissement autonome », le règlement dit UPb = captage de la Barandonne et UPc = assainissement collectif. Se fier au règlement et vérifier.",
+    "UPb : prescriptions du captage à vérifier (articles 1 et 2 non lus en entier).",
+    "« Sauf disposition particulière prévue aux documents graphiques » : le plan de zonage peut fixer d'autres reculs, emprises et hauteurs."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 10,
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou 3 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, tuiles canal claires",
+    "stationnement_logement": "2 par logement en lotissement ou opération d'ensemble, sinon 1 (tableau mal extrait)",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        74
+      ],
+      "hauteur_max_m": [
+        75
+      ],
+      "recul_voie_min_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        74
+      ],
+      "cloture_voie_max_m": [
+        76
+      ],
+      "cloture_limite_max_m": [
+        76
+      ]
+    },
+    "secteurs": {
+      "UPb": {},
+      "UPc": {}
+    }
+  }
+}

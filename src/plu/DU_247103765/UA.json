@@ -1,0 +1,159 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes entre Saône et Grosne, règlement écrit (modification n°1)",
+    "partition": "DU_247103765",
+    "gpu_doc_id": "6eb3862a8c9f40c36f7712527a4b217d",
+    "idurba": "247103765_PLUi_20260311",
+    "fichier": "247103765_reglement_20260311.pdf",
+    "communes": [
+      "Beaumont-sur-Grosne",
+      "Bissy-sous-Uxelles",
+      "Boyer",
+      "Bresse-sur-Grosne",
+      "Champagny-sous-Uxelles",
+      "Chapaize",
+      "La Chapelle-de-Bragny",
+      "Cormatin",
+      "Curtil-sous-Burnand",
+      "Étrigny",
+      "Gigny-sur-Saône",
+      "Jugy",
+      "Laives",
+      "Lalheue",
+      "Malay",
+      "Mancey",
+      "Montceaux-Ragny",
+      "Nanton",
+      "Saint-Ambreuil",
+      "Saint-Cyr",
+      "Savigny-sur-Grosne",
+      "Sennecey-le-Grand",
+      "Vers"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Communes de la CC entre Saône et Grosne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centres historiques des bourgs et villages : UAa centralité de pôle urbain, UAb centralité urbaine ou villageoise ; renforcer l'intensité urbaine et la vocation résidentielle",
+    "page": 63
+  },
+  "interdits": {
+    "texte": "Exploitation forestière, commerce de gros, entrepôt ; centres de congrès hors UAb (200 m²) ; commerces et services 500 m² de vente en création ; ICPE à autorisation, campings, dépôts, éoliennes de plus de 12 m",
+    "pages": [
+      64,
+      65,
+      66
+    ]
+  },
+  "hauteur": {
+    "regle": "UAa 13 m ; UAb 12 m ; annexes 4 m",
+    "mesure": "depuis le terrain existant avant travaux jusqu'à l'égout du toit ou à la base de l'acrotère (sommet de l'acrotère pour les toitures terrasses), lexique p.45",
+    "page": 70
+  },
+  "emprise": {
+    "regle": "non réglementée"
+  },
+  "recul_voie": {
+    "regle": "selon l'OAP le cas échéant, sinon selon l'ordonnancement de fait, sinon à l'alignement sur 70 % au moins du linéaire de façade (pignon possible) ; recul de 50 cm admis pour une bande plantée devant une habitation ; annexes et piscines de préférence à l'arrière",
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 25 m : UAa en limite (retrait H/2 minimum 3 m seulement en cas d'incapacité technique), UAb en limite ou H/2 minimum 3 m ; au-delà H/2 minimum 3 m",
+    "pages": [
+      69,
+      70
+    ]
+  },
+  "toiture": {
+    "texte": "Constructions principales et annexes de plus de 40 m² : toiture à 2 pans (ou combinaisons à 2 pans), pente de 35 à 45°, croupes si plus d'un niveau ; toitures terrasses et toitures à un seul pan interdites ; tuiles de teinte rouge foncé nuancé ; lucarnes capucines ou jacobines seulement ; UAb : sevron possible, 20° minimum ; terrasses tropéziennes interdites",
+    "page": 72
+  },
+  "clotures": {
+    "texte": "Sur rue : mur d'aspect pierre brute ou maçonnerie de 1,20 m minimum et 1,80 m maximum ; en UAb aussi mur-bahut de 0,80 à 1,20 m surmonté d'une grille, d'un grillage ou d'une palissade bois ; limites séparatives : haie de préférence, 1,80 m maximum",
+    "page": 73
+  },
+  "stationnement": {
+    "texte": "Pas de nombre minimal de places pour le logement en UA",
+    "page": 74
+  },
+  "vigilance": [
+    "Dispositions communes (p.52) : annexes d'habitation en limite ou à l'alignement si 3 m au plus au droit de la limite, dans un rayon de 30 m de la maison, 50 m² d'emprise au total ; piscines : bassin de 50 m² au plus, 1,50 m de toute limite (pompe à chaleur comprise), dans un rayon de 30 m de la maison, soutènement de 1 m au plus.",
+    "Secteurs de PPRI : clôtures en haie, grillage ou claire-voie ajourée à 80 % (p.54) ; règlement du PPRI de chaque commune à respecter.",
+    "Pas de libellé UA seul au Géoportail : UAa et UAb portent leurs chiffres.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "OAP, sinon ordonnancement de fait, sinon alignement sur 70 % de la façade (50 cm pour bande plantée)",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 25 m : en limite (UAb : ou H/2 min 3 m) ; au-delà H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": 1.5,
+    "toit_plat": "interdit",
+    "pente_toit": "2 pans, 35 à 45°",
+    "stationnement_logement": "pas de minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        70
+      ],
+      "piscine_limite_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        69,
+        70
+      ],
+      "cloture_voie_max_m": [
+        73
+      ],
+      "cloture_limite_max_m": [
+        73
+      ],
+      "mur_plein_max_m": [
+        73
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "hauteur_max_m": 13,
+        "limites": "bande de 25 m : en limite (retrait H/2 min 3 m si incapacité technique) ; au-delà H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ]
+        }
+      },
+      "UAb": {
+        "hauteur_max_m": 12,
+        "limites": "bande de 25 m : en limite ou H/2 min 3 m ; au-delà H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ]
+        }
+      }
+    }
+  }
+}

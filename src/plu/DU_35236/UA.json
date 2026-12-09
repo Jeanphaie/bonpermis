@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait (seule la p.2, sommaire, est en OCR et n'a pas servi). Lus : article 20 des dispositions générales (clôtures, p.27, 28), articles 1 à 4, 6, 7 de la zone, extraits ciblés des articles 8 (toitures, clôtures) et 9 (stationnement). Schémas (volume enveloppe) non vus. Pages = pages du PDF.",
+  "document": {
+    "nom": "PLU de Redon, règlement écrit",
+    "partition": "DU_35236",
+    "gpu_doc_id": "7dffec97ac8d123adfba40ca7f1a13d4",
+    "idurba": "35236_PLU_20250331",
+    "fichier": "35236_reglement_20250331.pdf",
+    "approbation": "2025-03-31",
+    "communes": [
+      "Redon"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Redon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques (artisanat, industrie, entrepôts, commerces, bureaux, services), habitat à éviter ; secteurs UAa (zones d'activités), UAb (zones commerciales), UAc (site Cargill), UAd (zone portuaire en renaturation)",
+    "page": 69
+  },
+  "admis_sous_conditions": {
+    "texte": "UAa, UAb, UAc : logement seulement pour les personnes dont la présence permanente est nécessaire ; extension des logements existants limitée à 50 m² d'emprise",
+    "pages": [
+      71,
+      73
+    ]
+  },
+  "emprise": {
+    "regle": "UAa 70 %, UAb 70 %, UAc non réglementée, UAd 30 %",
+    "page": 73
+  },
+  "hauteur": {
+    "regle": "UAa, UAb, UAc non réglementée ; UAd 9 m à l'égout ou à l'acrotère, surélévations créant de la surface interdites",
+    "page": 74
+  },
+  "recul_voie": {
+    "regle": "UAa, UAb, UAd : 5 m minimum ; UAc : alignement ou 5 m",
+    "page": 72
+  },
+  "limites_separatives": {
+    "regle": "UAa, UAb, UAd : L=H/2 avec 5 m minimum, 3 m pour les terrains de moins de 1 500 m²",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "vigilance": [
+    "Logement seulement de fonction (présence permanente nécessaire) : pas de maison ordinaire (p.71).",
+    "Secteurs inondables (article 15 des dispositions générales) et risques technologiques (article 14) au plan : à vérifier."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum (UAc alignement ou 5 m)",
+    "limites_retrait_min_m": null,
+    "limites": "L=H/2 min 5 m (3 m si terrain de moins de 1 500 m²)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UAa": {
+        "emprise_max_pct": 70,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            73
+          ],
+          "recul_voie_min_m": [
+            72
+          ]
+        }
+      },
+      "UAb": {
+        "emprise_max_pct": 70,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            73
+          ],
+          "recul_voie_min_m": [
+            72
+          ]
+        }
+      },
+      "UAc": {
+        "pages": {}
+      },
+      "UAd": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "extension_habitation": "non",
+        "pages": {
+          "emprise_max_pct": [
+            73
+          ],
+          "hauteur_max_m": [
+            74
+          ],
+          "recul_voie_min_m": [
+            72
+          ]
+        }
+      }
+    }
+  }
+}

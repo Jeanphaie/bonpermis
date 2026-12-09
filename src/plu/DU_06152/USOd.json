@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone USOD (mixte Sophia Antipolis), secteurs USOd1 à USOd3, chapitre p.103 à 109. Pages = pages du PDF (texte extrait, aucune page OCR). Lu : dispositions générales p.5 à 7, dispositions communes aux zones urbaines p.39 à 52 et chapitre de la zone. Les tableaux de destinations (article 1) sont souvent des images sans texte extractible : destinations déduites de l'article 2 et du caractère de la zone.",
+  "document": {
+    "nom": "PLU de Valbonne, règlement écrit (déclaration de projet approuvée le 02/04/2026)",
+    "partition": "DU_06152",
+    "gpu_doc_id": "1b68b29e4c0a46a341a886e17436f07d",
+    "idurba": "06152_PLU_20260402",
+    "fichier": "06152_reglement_20260402.pdf",
+    "communes": [
+      "Valbonne"
+    ]
+  },
+  "zone": "USOd",
+  "commune": "Valbonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Vocation mixte : USOD1 Nord Garbejaire, USOD2 Haut Sartoux (place Bermond), USOD3 Garbejaire Est ; principe d'un tiers minéral pour deux tiers d'espaces verts",
+    "page": 103
+  },
+  "interdits": {
+    "texte": "USOD1 : habitation seulement pour le gardiennage, résidences étudiantes ; USOD3 : hébergement étudiant ; logement : tableau partiellement lisible",
+    "page": 106
+  },
+  "emprise": {
+    "regle": "40 %, 50 % pour les bâtiments à énergie positive",
+    "max_pct": 40,
+    "page": 107
+  },
+  "hauteur": {
+    "regle": "USOD1 12 m (+3 m pour équipements et résidences étudiantes), USOD2 12 m, USOD3 9 m",
+    "page": 107
+  },
+  "recul_voie": {
+    "regle": "USOD1 et USOD3 : 5 m ; USOD2 alignement ou retrait",
+    "page": 106
+  },
+  "limites_separatives": {
+    "regle": "5 m",
+    "min_m": 5,
+    "page": 106
+  },
+  "vigilance": [
+    "Habitation non confirmée hors gardiennage et logement étudiant : maison individuelle à vérifier (tableau de destinations peu lisible).",
+    "Toute la commune est en site inscrit : consultation de l'architecte des Bâtiments de France obligatoire (p.42).",
+    "Lisières boisées : toute construction à 15 m au moins des limites avec une zone N (piscines, accès, stationnement non imperméabilisé admis dans la bande) (p.7, 40). PPR incendies de forêt de 2008 modifié en 2012 et autres risques : règle la plus restrictive (p.7).",
+    "Règles communes (p.40 à 43) : piscines à 5 m de l'alignement (sauf UA et UB), blocs techniques à 3 m de l'alignement et des limites (5 m en UD et UE), portails à 5 m en retrait, clôtures de 2 m au plus avec mur bahut de 0,50 m perméable à la petite faune, haies ou grillage à maille de 10 cm, brise-vues interdits en limite ; restanques 1,50 m, soutènements 2 m.",
+    "Hauteur mesurée du point le plus bas de chaque façade (sol naturel ou excavé) à l'égout du toit (p.41). Oliviers : abattage interdit, transplantation obligatoire (p.44)."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": 40,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        107
+      ],
+      "limites_retrait_min_m": [
+        106
+      ],
+      "cloture_voie_max_m": [
+        41
+      ],
+      "cloture_limite_max_m": [
+        41
+      ],
+      "mur_plein_max_m": [
+        41,
+        43
+      ]
+    },
+    "secteurs": {
+      "USOd1": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 12,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            107
+          ],
+          "recul_voie_min_m": [
+            106
+          ]
+        },
+        "precisions": "habitation liée au gardiennage, résidences étudiantes"
+      },
+      "USOd2": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            107
+          ]
+        }
+      },
+      "USOd3": {
+        "hauteur_max_m": 9,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            107
+          ],
+          "recul_voie_min_m": [
+            106
+          ]
+        }
+      }
+    }
+  }
+}

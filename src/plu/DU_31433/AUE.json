@@ -1,0 +1,112 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Portet-sur-Garonne, règlement écrit (3e modification approuvée le 08/09/2026)",
+    "partition": "DU_31433",
+    "gpu_doc_id": "27543851e550ad909469354d43b0dfe6",
+    "idurba": "31433_PLU_20260908",
+    "fichier": "31433_reglement_20260908.pdf",
+    "communes": [
+      "Portet-sur-Garonne"
+    ]
+  },
+  "zone": "AUE",
+  "commune": "Portet-sur-Garonne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser ouverte à vocation économique : AUE Caminoles (entrée de ville RD 120) et AUE Francazal/Bois vert (activités liées à l'aérodrome) ; OAP",
+    "page": 98
+  },
+  "interdits": {
+    "texte": "Habitat interdit dans le secteur bâti mutable de Caminoles ; logement seulement pour gardiennage, 40 m² au plus",
+    "pages": [
+      99,
+      100
+    ]
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "au point le plus haut ; 12 m en bordure des voies ferrées à Caminoles, 15 m à Francazal",
+    "page": 106
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 106
+  },
+  "recul_voie": {
+    "regle": "20 m de l'axe de la voie ferrée ; 55 m de la RD 120 à Caminoles ; RD15 à Francazal ; 10 m des autres voies",
+    "page": 105
+  },
+  "limites_separatives": {
+    "regle": "H/2 minimum 6 m",
+    "min_m": 6,
+    "page": 105
+  },
+  "clotures": {
+    "texte": "Haie vive ou grillage rigide de 2 m maximum",
+    "page": 107
+  },
+  "vigilance": [
+    "Pas de maison neuve (zone économique).",
+    "Compatibilité avec les OAP Caminoles et Francazal."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 6,
+    "limites": "H/2 min 6 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        106
+      ],
+      "hauteur_max_m": [
+        106
+      ],
+      "limites_retrait_min_m": [
+        105
+      ],
+      "cloture_voie_max_m": [
+        107
+      ],
+      "cloture_limite_max_m": [
+        107
+      ]
+    },
+    "secteurs": {
+      "AUE cam": {
+        "recul_voie": "55 m de la RD 120 ; 12 m de haut possible le long des voies ferrées",
+        "pages": {}
+      },
+      "AUE fran": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            106
+          ]
+        }
+      }
+    }
+  }
+}

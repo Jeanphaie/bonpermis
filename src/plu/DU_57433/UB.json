@@ -1,0 +1,141 @@
+{
+ "_doc": "Fiche établie à partir du texte extrait du règlement écrit (247 pages PDF, aucune page OCR). Pages = pages du PDF (le sommaire imprimé est décalé de 2 à 3 pages). Le tableau de l'article 1 (interdit / admis / sous conditions) a perdu la position de ses croix dans le texte extrait : seules les conditions écrites de l'article 2 ont été lues. Plans de zonage, schémas des cités, OAP non vus.",
+ "document": {
+  "nom": "PLU de Maizières-lès-Metz, règlement écrit",
+  "partition": "DU_57433",
+  "gpu_doc_id": "6c591180096d61ab42f144f07dceae53",
+  "fichier": "57433_reglement_20230203.pdf",
+  "communes": [
+   "Maizières-lès-Metz"
+  ],
+  "idurba": "57433_PLU_20230203"
+ },
+ "zone": "UB",
+ "commune": "Maizières-lès-Metz",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "regle": "Extensions de la ville depuis 1950 ; secteurs UBa (constructions plus hautes) et UBv (habitat collectif et groupé du Val Maidera)",
+  "page": 25
+ },
+ "interdits": {
+  "texte": "Caves et sous-sols ; jardins à préserver : seulement abris, piscine, local technique ; constructions à moins de 30 m des forêts relevant du régime forestier et des espaces boisés classés ; canalisations de matières dangereuses : IGH et ERP restreints",
+  "page": 26
+ },
+ "recul_voie": {
+  "regle": "façade sur rue à 5,50 m minimum de l'alignement (hors UBv) ; garages et annexes sur parcelle d'angle : 5,50 m d'une voie, 3 m des autres ; alignement sur une construction existante possible ; UBv : en recul, non chiffré",
+  "page": 27
+ },
+ "limites_separatives": {
+  "regle": "en limite, ou retrait au moins égal à la moitié de la hauteur à l'égout ou à l'acrotère, 3 m minimum (5 m pour l'habitat collectif) ; annexes (hors garages) en limite ou à 1 m minimum ; 6 m des berges des cours d'eau et fossés",
+  "page": 28
+ },
+ "entre_constructions": {
+  "regle": "5 m entre bâtiments d'habitat collectif non contigus",
+  "page": 28
+ },
+ "hauteur": {
+  "regle": "13 m hors tout ; UBa : 16 m hors tout ; UBv : habitat individuel 6 à 7 m à l'égout ou à l'acrotère, collectif 7 à 15 m ; annexes et garages non accolés : 3,50 m",
+  "pages": [
+   28,
+   29
+  ]
+ },
+ "emprise": {
+  "regle": "70 % du terrain (annexes et garages compris) ; annexes hors garages et piscines 20 m² par logement",
+  "page": 29
+ },
+ "clotures": {
+  "texte": "Sur rue : 1,80 m au plus",
+  "max_m": 1.8,
+  "page": 30
+ },
+ "espaces_libres": {
+  "regle": "30 % au moins de la parcelle perméable ; 2 arbres par terrain à bâtir",
+  "page": 30
+ },
+ "stationnement": {
+  "regle": "Maison individuelle : 3 emplacements par logement dont au moins 2 à l'extérieur ; logement collectif : 2 par logement dont 1 à l'extérieur, plus 1 visiteur pour 3 logements",
+  "page": 31
+ },
+ "vigilance": [
+  "Caves et sous-sols interdits dans la zone.",
+  "Hauteur mesurée depuis le terrain naturel avant remaniement ; extension limitée à la hauteur de l'existant.",
+  "Pleine terre : le texte exige 30 % de surface perméable.",
+  "UBv : hauteur de 7 m à l'égout pour l'habitat individuel (minimum 6 m) ; 15 m pour le collectif.",
+  "Recul de 30 m des forêts relevant du régime forestier et des espaces boisés classés (p.26).",
+  "Maison neuve possible."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": 70,
+  "hauteur_max_m": 13,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 3.5,
+  "recul_voie_min_m": 5.5,
+  "recul_voie": "5,50 m minimum (UBv : en recul non chiffré)",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite ou H/2 à l'égout min 3 m (5 m collectif)",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": 30,
+  "cloture_voie_max_m": 1.8,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": "Mansart et chiens-assis interdits",
+  "stationnement_logement": "3 places par maison individuelle dont 2 extérieures",
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    29
+   ],
+   "hauteur_max_m": [
+    28
+   ],
+   "annexe_hauteur_max_m": [
+    29
+   ],
+   "recul_voie_min_m": [
+    27
+   ],
+   "limites_retrait_min_m": [
+    28
+   ],
+   "pleine_terre_min_pct": [
+    30
+   ],
+   "cloture_voie_max_m": [
+    30
+   ]
+  },
+  "secteurs": {
+   "UBa": {
+    "hauteur_max_m": 16,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      28
+     ]
+    }
+   },
+   "UBv": {
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "recul_voie_min_m": null,
+    "recul_voie": "en recul des voies, distance non chiffrée",
+    "pages": {
+     "hauteur_max_m": [
+      28
+     ]
+    }
+   }
+  }
+ }
+}

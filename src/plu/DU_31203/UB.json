@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : articles 1, 2, 6 à 13 des zones UA (p.10 à 27), UB (p.28 à 45), UC (p.46 à 61), UCi (p.62 à 67), AU (p.84 à 97), AU0 (p.98 à 111) ; UE (p.68 à 82) en partie. Articles 3 à 5 (voirie, réseaux) non repris. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Frouzins, règlement écrit, modification n°6",
+    "partition": "DU_31203",
+    "gpu_doc_id": "9f05a667440bf08c1f5dd69bc4a92079",
+    "fichier": "31203_reglement_20230208.pdf",
+    "communes": [
+      "Frouzins"
+    ],
+    "idurba": "31203_PLU_20230208"
+  },
+  "zone": "UB",
+  "commune": "Frouzins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Majorité de l'espace bâti, habitat, transition entre le centre UA et les quartiers résidentiels UC",
+    "page": 28
+  },
+  "emprise": {
+    "regle": "25 % de l'unité foncière",
+    "max_pct": 25,
+    "page": 38
+  },
+  "hauteur": {
+    "max_m": 6.5,
+    "mesure": "hauteur mesurée du terrain naturel avant travaux jusqu'à la sablière (toit traditionnel) ou à l'acrotère (terrasse) ; terrain en pente : depuis le point le plus bas de l'emprise",
+    "page": 38
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "1,80 m, 2 m le long des départementales ; traitées sur les deux faces ; bande de 4 m le long du canal de Saint-Martory : haies ou claire-voie, murs bahuts proscrits",
+    "page": 40
+  },
+  "toiture": {
+    "texte": "30 à 35 %, tuile canal ; terrasse si moins de 50 % des surfaces couvertes (plus si solaire ou végétalisée)",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 80 m² de surface de plancher, minimum 2 places par logement ; +1 place visiteur par 200 m² au-delà de 200 m²",
+    "pages": [
+      42
+    ]
+  },
+  "vigilance": [
+    "Emprise 25 % ; ne s'applique pas aux annexes, extensions et aménagements de l'existant dans la limite de 30 m² de surface de plancher (p.38).",
+    "Hauteur 6,5 m à la sablière ou à l'acrotère, R+1 (p.38). 30 % de pleine terre et un arbre de haute tige par 100 m² d'espace vert (p.44). Espace vert collectif de 5 % dans les opérations (p.45).",
+    "Mixité sociale : 30 % de la surface de plancher en locatif social dès 5 logements ou 400 m² (p.30). OAP de la zone UB à respecter (p.35).",
+    "Piscines non couvertes à 2 m minimum des voies et des limites (bassin). Recul de 4 m des crêtes de berge des ruisseaux, fossés-mères et du canal de Saint-Martory.",
+    "Clôtures : 1,80 m, portées à 2 m le long des départementales (valeur générale retenue 1,80 m)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": 6.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum ; RD42 et RD68 : 6 m ; RD15 : 6 m à l'ouest, 3 m à l'est ; annexes de 2,40 m à l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m ; en limite si 2,80 m sur sablière ou acrotère et 4,50 m au faîtage (pignons et murs sous sablière), ou adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "30 à 35 %, tuile canal ; terrasse si moins de 50 % des surfaces couvertes (plus si solaire ou végétalisée)",
+    "stationnement_logement": "1 place par tranche de 80 m² de surface de plancher, minimum 2 places par logement ; +1 place visiteur par 200 m² au-delà de 200 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        38
+      ],
+      "hauteur_max_m": [
+        38
+      ],
+      "recul_voie_min_m": [
+        36
+      ],
+      "limites_retrait_min_m": [
+        37
+      ],
+      "pleine_terre_min_pct": [
+        44
+      ],
+      "cloture_voie_max_m": [
+        40
+      ],
+      "cloture_limite_max_m": [
+        40
+      ],
+      "piscine_limite_min_m": [
+        37
+      ]
+    },
+    "secteurs": {}
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales sur les zones « in » (p.13), articles 1, 2, 6 à 12 des zones UA (p.19 à 27), UB (p.29 à 37), UC (p.39 à 49), UD (p.51 à 57), AU (p.77 à 82), AUa, AUb, AUc (p.83 à 92) ; UF et UL en partie. Pages OCR du règlement (5, 112 à 126) non utilisées.",
+  "document": {
+    "nom": "PLU du Chambon-Feugerolles, règlement, modification n°2 (30/09/2021)",
+    "partition": "DU_42044",
+    "gpu_doc_id": "05c6a8c0c6eeeb34c0eae56436818acf",
+    "fichier": "42044_reglement_20210930.pdf",
+    "communes": [
+      "Le Chambon-Feugerolles"
+    ],
+    "idurba": "42044_PLU_20210930"
+  },
+  "zone": "UC",
+  "commune": "Le Chambon-Feugerolles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu à dominante d'habitat individuel au sud ; secteurs UCp (cités ouvrières patrimoniales) et UCv (gens du voyage)",
+    "page": 39
+  },
+  "emprise": {
+    "regle": "CES 0,30 (0,40 si parcelle de moins de 700 m²)",
+    "max_pct": 30,
+    "page": 44
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "hauteur totale du terrain naturel au sommet, superstructures exclues",
+    "page": 45
+  },
+  "clotures": {
+    "voie_max_m": 1.2,
+    "limite_max_m": 1.2,
+    "types": "voie : mur plein 1,20 m ou mur bahut 0,50 m + grillage, 1,20 m ; limites : pleines 1,20 m",
+    "page": 47
+  },
+  "stationnement": {
+    "texte": "2 places par logement",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "vigilance": [
+    "CES 0,30, porté à 0,40 pour les parcelles de moins de 700 m² ; non réglementé en UCp et UCv (p.44).",
+    "UCp (cités ouvrières des Trois Ponts, Malval, le Bec, Marseille, les Combes, l'Épine, Trémolin) : implantation dans la zone théorique du plan 5d, pas de surélévation, reconstruction à la hauteur d'origine, terrasses interdites (sauf annexes au Bec), clôtures sur rue mur bahut 0,50 m + claire-voie 1 m (p.39, 42 à 48).",
+    "UCv (gens du voyage, Gaffard) : hauteur 5 m (p.45).",
+    "Opérations de plus de 2 lots : 1,5 place par lot intégrée à la voirie (p.49).",
+    "Indice « in » (UAin, UBin, UCin, UDin, AUain...) : zone potentiellement inondable, toute demande soumise à l'avis de la cellule hydraulique de la DDT et instruite selon les circulaires inondation de 1994 et 1996 (p.13)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (alignement à 4 m de l'axe à défaut d'indication) ; UCp selon la zone d'implantation du plan 5d",
+    "limites_retrait_min_m": 4,
+    "limites": "H inférieure ou égale à D, D min 4 m ; en limite si 3,50 m à l'égout ou 4 m au faîtage, adossement ou maisons en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.2,
+    "cloture_limite_max_m": 1.2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans, 30 à 50 %, tuile rouge uni ; terrasse seulement 40 m² sur terrain pentu avec bâtiment enterré à 30 %",
+    "stationnement_logement": "2 places par logement (+1,5 place par lot sur voirie au-delà de 2 lots)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        44
+      ],
+      "hauteur_max_m": [
+        45
+      ],
+      "annexe_hauteur_max_m": [
+        45
+      ],
+      "recul_voie_min_m": [
+        42
+      ],
+      "limites_retrait_min_m": [
+        43
+      ],
+      "cloture_voie_max_m": [
+        47
+      ],
+      "cloture_limite_max_m": [
+        47
+      ],
+      "mur_plein_max_m": [
+        47
+      ],
+      "piscine_limite_min_m": [
+        44
+      ]
+    },
+    "secteurs": {
+      "UCin": {
+        "habitation_neuve": "conditions"
+      },
+      "UCp": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "toit_plat": "interdit",
+        "recul_voie": "zone théorique d'implantation du plan 5d",
+        "limites": "selon la cité (plan 5d)",
+        "cloture_voie_max_m": null
+      },
+      "UCpin": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "toit_plat": "interdit",
+        "habitation_neuve": "conditions",
+        "cloture_voie_max_m": null
+      },
+      "UCvin": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": null,
+        "hauteur_max_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            45
+          ]
+        }
+      }
+    }
+  }
+}

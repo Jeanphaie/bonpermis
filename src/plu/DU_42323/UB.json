@@ -1,0 +1,183 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lecture ciblée des articles d'usage, de volumétrie, d'implantation, d'aspect, de clôtures et de stationnement ; schémas non vus.",
+  "document": {
+    "nom": "PLU de Veauche, règlement (approuvé le 24/09/2024, modification simplifiée du 08/07/2026)",
+    "partition": "DU_42323",
+    "gpu_doc_id": "70675f14fc1fc2cd81211d2296e593d9",
+    "idurba": "42323_PLU_20260708",
+    "fichier": "42323_reglement_20260708.pdf",
+    "communes": [
+      "Veauche"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Veauche",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "stationnement": {
+    "texte": "DG 8 (p.20) : constructions neuves d'habitation, 1 place pour 60 m² de surface de plancher créée et au moins 1 place par logement ; visiteurs 1 place pour 5 logements collectifs, 1 pour 3 logements en opération d'ensemble individuelle ; places en surface en revêtement perméable",
+    "page": 20
+  },
+  "toiture": {
+    "texte": "Pente comprise entre 20 et 50 % ; tuile terre cuite rouge ; toitures terrasses seulement si entièrement végétalisées (éléments ponctuels non végétalisés admis s'ils sont intégrés) ; autres toitures pour piscines couvertes, vérandas, pergolas, abris de véhicules non clos"
+  },
+  "vocation": {
+    "texte": "Mixité des fonctions et des formes d'habitat ; UB1 secteurs de mutation à moyen terme, UB2 quartier Saint-Laurent, UB3 mutation à long terme, UB4 polarité",
+    "page": 40
+  },
+  "interdits": {
+    "texte": "Affouillements et exhaussements rompant l'harmonie, dépôts, ICPE, caravanes plus de 3 mois ; UB3 : artisanat seulement dans le volume des bâtiments d'activité existants, extension de 20 % ; UB4 : commerces en rez-de-chaussée sans surface de plancher nouvelle",
+    "pages": [
+      41,
+      42
+    ]
+  },
+  "hauteur": {
+    "regle": "UB 15 m (R+4 ou R+3+A) ; UB1 et UB2 13 m (R+3 ou R+2+A) ; UB3 11 m (R+2 ou R+1+A) ; UB4 hauteur et niveaux du bâtiment le plus haut de l'îlot",
+    "mesure": "hauteur absolue au faîtage ou au sommet de l'acrotère, depuis le terrain existant avant travaux (glossaire p.110) ; dépassement de 30 % possible pour exemplarité énergétique (DG 6, p.18)",
+    "pages": [
+      17,
+      44
+    ]
+  },
+  "emprise": {
+    "regle": "40 % pour les bâtiments jusqu'à R+1, 70 % à partir de R+2 (calculée sur le tènement de l'opération ; piscines non couvertes exclues)",
+    "page": 47
+  },
+  "recul_voie": {
+    "regle": "UB à l'alignement ; UB1 3 m de l'alignement avenues Paccard et Libération, 5 m minimum ailleurs ; UB2 alignement place Briand et avenue Irénée Laurent, alignement ou 3 m ailleurs ; UB3 3 m avenue Paccard, 5 m minimum ailleurs ; UB4 alignement des bâtiments existants ou retrait de 3 m au plus",
+    "page": 43
+  },
+  "limites_separatives": {
+    "regle": "UB : en limite ou 3 m minimum (d'une limite à l'autre dans une séquence de bâtiments accolés) ; UB1 et UB3 : en limite si l'immeuble voisin dépasse 10 m, sinon H/2 minimum 5 m ; UB2 : 5 m minimum (d'une limite à l'autre place Briand et avenue Irénée Laurent) ; UB4 : en limite ou 5 m ; extensions, annexes et garages : en limite si 3 m maximum à l'aplomb et 4 m dans la bande de 5 m (UB1 à UB3) ; limite avec une zone UC repérée au plan : H/2 minimum 5 m",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "entre_constructions": {
+    "regle": "non réglementé",
+    "page": 44
+  },
+  "clotures": {
+    "texte": "Facultatives ; sur voie publique ou privée 1,70 m maximum : mur plein, mur-bahut surmonté d'une grille ou haie d'au moins 3 essences locales ; limite séparative 2 m maximum ; portails 2 m maximum ; films plastiques et canisses interdits sur voie",
+    "page": 46
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de biotope 0,4 (UB, UB2) ou 0,5 (UB1, UB3, UB4)",
+    "page": 47
+  },
+  "vigilance": [
+    "DG 5 (p.15) : tout projet de création de logements de 2 à 10 logements doit comporter 100 % de logements locatifs sociaux, 60 % à partir de 11 logements : une maison seule n'est pas concernée, une division ou un projet de 2 logements l'est.",
+    "Emprise et hauteur variables selon le nombre de niveaux et le secteur.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+4",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou 3 m min ; H/2 min 5 m face à une zone UC",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.7,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.7,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "20 à 50 %, tuile terre cuite rouge ; terrasse seulement végétalisée",
+    "stationnement_logement": "1 place pour 60 m² de surface de plancher, au moins 1 par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        17,
+        44
+      ],
+      "limites_retrait_min_m": [
+        43
+      ],
+      "cloture_voie_max_m": [
+        46
+      ],
+      "cloture_limite_max_m": [
+        46
+      ],
+      "mur_plein_max_m": [
+        46
+      ]
+    },
+    "secteurs": {
+      "UB1": {
+        "hauteur_max_m": 13,
+        "hauteur_niveaux": "R+3",
+        "recul_voie": "3 m avenues Paccard et Libération, 5 m min ailleurs",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite si voisin de plus de 10 m, sinon H/2 min 5 m",
+        "pages": {
+          "hauteur_max_m": [
+            44
+          ],
+          "limites_retrait_min_m": [
+            43
+          ]
+        }
+      },
+      "UB2": {
+        "hauteur_max_m": 13,
+        "hauteur_niveaux": "R+3",
+        "recul_voie": "alignement ou 3 m (alignement place Briand et avenue Irénée Laurent)",
+        "limites_retrait_min_m": 5,
+        "limites": "retrait 5 m min (d'une limite à l'autre place Briand, avenue Irénée Laurent)",
+        "pages": {
+          "hauteur_max_m": [
+            44
+          ],
+          "limites_retrait_min_m": [
+            44
+          ]
+        }
+      },
+      "UB3": {
+        "hauteur_max_m": 11,
+        "hauteur_niveaux": "R+2",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m min (3 m avenue Paccard)",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite si voisin de plus de 10 m, sinon H/2 min 5 m",
+        "pages": {
+          "hauteur_max_m": [
+            44
+          ],
+          "recul_voie_min_m": [
+            43
+          ],
+          "limites_retrait_min_m": [
+            44
+          ]
+        }
+      },
+      "UB4": {
+        "hauteur_max_m": null,
+        "hauteur_niveaux": null,
+        "recul_voie": "alignement des bâtiments existants ou retrait de 3 m au plus",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m min",
+        "pages": {
+          "limites_retrait_min_m": [
+            44
+          ]
+        }
+      }
+    }
+  }
+}

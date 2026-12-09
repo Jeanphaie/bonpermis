@@ -1,0 +1,183 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (33366_reglement_20190708.pdf). ATTENTION : le texte extrait est corrompu (police du PDF) : sur de nombreuses lignes, les lettres b, c, f, m, n, q, r, x, é et les CHIFFRES disparaissent. Les valeurs illisibles (hauteurs, emprises, reculs, distance des piscines) sont laissées à null ; seules les valeurs lues sur des lignes intactes sont reprises. Relecture du PDF indispensable.",
+  "document": {
+    "partition": "DU_33366",
+    "gpu_doc_id": "7f594c78adf3ddd745b321c283441275",
+    "idurba": "33366_PLU_20190708",
+    "fichier": "33366_reglement_20190708.pdf",
+    "nom": "PLU de Saint-André-de-Cubzac, règlement écrit",
+    "communes": [
+      "Saint-André-de-Cubzac"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Saint-André-de-Cubzac",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser à court ou moyen terme à vocation d'habitat, secteurs 1AU1 à 1AU5 couverts par des OAP ; ouverture par opérations d'ensemble par secteur, avec part de logements sociaux et phasage (1AU4 après 1AU2, 1AU5a2 et 1AU5b2 après 1AU5a1 et 1AU5b1).",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "conditions": {
+    "texte": "Dans toute la zone : extension de l'existant de 20 % de la SDP au plus (plafond illisible) et annexes (surface illisible). 1AU1 : équipements publics et logement de gardiennage seulement.",
+    "page": 37
+  },
+  "recul_voie": {
+    "regle": "5 m minimum ; reculs le long des RD illisibles ; 100 m de l'axe d'une voie classée ; un secteur à 0 à 3 m de la place et des voies",
+    "min_m": 5,
+    "page": 40
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait H/2 au faîtage, 3 m minimum (ou retrait de 3 m minimum selon le cas) ; piscines illisible",
+    "min_m": 3,
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "emprise": {
+    "regle": "pourcentage illisible",
+    "page": 41
+  },
+  "hauteur": {
+    "regle": "hors 1AU5b et en 1AU5b : chiffres illisibles",
+    "page": 41
+  },
+  "toiture": {
+    "texte": "Pente limitée à 35 % ; toits terrasses et pentes de moins de 10 % interdits (sauf parti architectural justifié hors UA) ; toitures noires, brunes, grises, anthracite, blanches, vertes ou bleues interdites.",
+    "page": 42
+  },
+  "clotures": {
+    "texte": "Hors 1AU5 : 1,30 m sur rue, hauteur illisible en limite latérale devant la construction, 1,80 m au-delà et en fond ; 1AU5 : 0,80 m sur rue et devant la construction, 1,80 m au-delà ; murs enduits sur toutes les faces.",
+    "page": 42
+  },
+  "stationnement": {
+    "texte": "Hors 1AU5 : 1 place par logement + 1 par tranche de 50 m² de SDP ; 1AU5a : 2 places par logement (1 en logement social) ; 1AU5b : 1 place pour logements sociaux, studios, T1, T2, au-delà non lu.",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Espaces libres : pourcentage illisible.",
+    "page": 44
+  },
+  "vigilance": [
+    "Texte extrait corrompu : hauteurs, emprise, reculs chiffrés et distance des piscines illisibles dans cette zone ; à relire sur le PDF avant tout contrôle.",
+    "Libellé Géoportail « à vocation d'habitat » pour 1AU1, mais le règlement n'y admet que les équipements et le logement de gardiennage.",
+    "Maison neuve seulement dans les opérations d'ensemble prévues par les OAP (hors 1AU1)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 au faîtage min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.3,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35 % maximum, moins de 10 % interdit sauf parti architectural",
+    "stationnement_logement": "1 place par logement + 1 par 50 m² de SDP (hors 1AU5)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        40
+      ],
+      "limites_retrait_min_m": [
+        40
+      ],
+      "cloture_voie_max_m": [
+        42
+      ],
+      "cloture_limite_max_m": [
+        42
+      ]
+    },
+    "secteurs": {
+      "1AU1": {
+        "pages": {},
+        "habitation_neuve": "non"
+      },
+      "1AU2a": {
+        "pages": {}
+      },
+      "1AU2b": {
+        "pages": {}
+      },
+      "1AU3": {
+        "pages": {}
+      },
+      "1AU4a": {
+        "pages": {}
+      },
+      "1AU4b": {
+        "pages": {}
+      },
+      "1AU5a1": {
+        "pages": {
+          "cloture_voie_max_m": [
+            42
+          ],
+          "cloture_limite_max_m": [
+            42
+          ]
+        },
+        "cloture_voie_max_m": 0.8,
+        "cloture_limite_max_m": 1.8
+      },
+      "1AU5a2": {
+        "pages": {
+          "cloture_voie_max_m": [
+            42
+          ],
+          "cloture_limite_max_m": [
+            42
+          ]
+        },
+        "cloture_voie_max_m": 0.8,
+        "cloture_limite_max_m": 1.8
+      },
+      "1AU5b1": {
+        "pages": {
+          "cloture_voie_max_m": [
+            42
+          ],
+          "cloture_limite_max_m": [
+            42
+          ]
+        },
+        "cloture_voie_max_m": 0.8,
+        "cloture_limite_max_m": 1.8
+      },
+      "1AU5b2": {
+        "pages": {
+          "cloture_voie_max_m": [
+            42
+          ],
+          "cloture_limite_max_m": [
+            42
+          ]
+        },
+        "cloture_voie_max_m": 0.8,
+        "cloture_limite_max_m": 1.8
+      }
+    }
+  }
+}
