@@ -1,0 +1,114 @@
+{
+  "_doc": "Fiche zone UE rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF.",
+  "document": {
+    "nom": "PLU de Vendin-le-Vieil, règlement écrit",
+    "partition": "DU_62842",
+    "gpu_doc_id": "0a1adb41b90b221e3600c2e24bde4f81",
+    "fichier": "62842_reglement_20230706.pdf",
+    "approbation": "2023-07-06",
+    "communes": [
+      "Vendin-le-Vieil"
+    ],
+    "idurba": "62842_PLU_20230706"
+  },
+  "zone": "UE",
+  "commune": "Vendin-le-Vieil",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Sous-secteurs Ue (économique) et Uea (économique et commerciale) de la zone U ; libellés Géoportail UE et UEa",
+    "page": 7
+  },
+  "habitation": {
+    "texte": "Ue : logement seulement pour les personnes dont la présence permanente est nécessaire (direction, surveillance) ; annexes, extensions et garages liés aux habitations si 30 m² d'emprise au plus. Uea : habitation non autorisée",
+    "pages": [
+      9,
+      12
+    ]
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 15
+  },
+  "hauteur": {
+    "regle": "habitation (logement de fonction) : R+1 ou R+combles ; autres bâtiments : non réglementé en Ue et Uea (le plafond de 12 m au faîtage du tableau vaut pour Ua et Ub, la case Ue et Uea porte un tiret)",
+    "page": 15
+  },
+  "recul_voie": {
+    "regle": "10 m minimum",
+    "min_m": 10,
+    "page": 14
+  },
+  "limites_separatives": {
+    "regle": "10 m min des zones U mixtes ; sinon L=H/2 min 3 m",
+    "min_m": 3,
+    "page": 14
+  },
+  "clotures": {
+    "texte": "2 m max, grillage ou grille, sur rue et en limite",
+    "page": 17
+  },
+  "espaces_libres": {
+    "texte": "10 % de l'unité foncière en espace vert ou planté",
+    "page": 18
+  },
+  "vigilance": [
+    "Zone économique : pas de maison libre (logement de fonction en Ue seulement, rien en Uea).",
+    "Hauteur des bâtiments d'activité : non réglementée en Ue et Uea d'après la disposition du tableau de l'article U8 (p.15), correction du 09/12/2026 ; lecture de colonnes à recouper sur le PDF."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1 ou R+C (habitation)",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "10 m min des zones U mixtes ; sinon L=H/2 min 3 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        15
+      ],
+      "recul_voie_min_m": [
+        14
+      ],
+      "limites_retrait_min_m": [
+        14
+      ],
+      "entre_constructions_min_m": [
+        14,
+        15
+      ],
+      "cloture_voie_max_m": [
+        17
+      ],
+      "cloture_limite_max_m": [
+        17
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "habitation_neuve": "non",
+        "extension_habitation": null,
+        "pages": {}
+      }
+    }
+  }
+}
