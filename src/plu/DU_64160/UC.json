@@ -1,0 +1,266 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le texte extrait du règlement (aucune page OCR). Pages = pagination du PDF (page imprimée = PDF - 1). Lu : dispositions générales (p.9-14), zone UC (p.48-64). Non lu : règlement graphique (EVP, EBC, immeubles protégés, trame inondable crue 2014, emplacements réservés), PPRI du 10/03/2022, OAP (lues en survol pour les zones AU).",
+  "document": {
+    "nom": "PLU de Cambo-les-Bains, règlement écrit (pièce 4), modification de droit commun n°2 (APGL, décembre 2025)",
+    "partition": "DU_64160",
+    "gpu_doc_id": "3516f9c8a0695ff1f2dbfa7cb55a8a6c",
+    "idurba": "64160_PLU_20251206",
+    "fichier": "64160_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "communes": [
+      "Cambo-les-Bains"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Cambo-les-Bains",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone pavillonnaire et résidentielle. Secteurs : UCp (paysage urbain, moindre densité), UCt (hôtels, résidences de tourisme, résidences seniors), UCe (logements et activités au sein de la villa Lorraine)",
+    "page": 48
+  },
+  "interdits": {
+    "texte": "Industrie, exploitation agricole ou forestière, entrepôts. En UCt : habitation (sauf logements de fonction et résidences seniors), commerce (sauf lié à l'hôtellerie), artisanat. Démolition totale des constructions anciennes repérées au plan. Trame inondable crue 2014",
+    "page": 50
+  },
+  "autorises_sous_conditions": {
+    "mixite_sociale": {
+      "texte": "Opération de 4 logements et plus (neuf, réhabilitation ou transformation en plusieurs logements) : 50 % de logements aidés au moins (arrondi supérieur), dont 60 % de LLS (PLAI/PLUS) au moins ; non applicable aux opérations 100 % LLS ou 100 % accession sociale publique ; extension sans modification de l'existant : règle sur l'extension seulement",
+      "page": 50
+    },
+    "densite": {
+      "texte": "Unités foncières de 5 000 m² et plus : densité minimale de 25 logements/ha (13 logements pour 5 000 m², 25 pour 10 000 m²)",
+      "pages": [
+        50,
+        51
+      ]
+    },
+    "artisanat": {
+      "texte": "Installations artisanales compatibles avec le voisinage (hors UCt)",
+      "page": 51
+    },
+    "evp": {
+      "texte": "Espaces verts protégés (règlement graphique) : seuls accès plantés, extension de 40 m² d'emprise au sol, annexes de 25 m² au total à 15 m de l'habitation au plus, petites constructions d'intérêt général (3,50 m, 25 m²), aires de sport et piscines non couvertes, stationnement sous boisé (1 arbre pour 50 m²). Abris de jardin, garages, piscines enterrées et stationnement interdits dans les EVP bordant l'avenue de Navarre, l'allée Anne de Neubourg, l'allée Edmond Rostand et l'avenue d'Espagne (piscines hors sol possibles)",
+      "page": 51
+    },
+    "nappe": {
+      "texte": "Zones sensibles aux remontées de nappe (Géorisques) : caves, garages et ouvrages enterrés pouvant être interdits ou soumis à prescriptions",
+      "page": 51
+    },
+    "inondation": {
+      "texte": "Trame « zone inondable crue de juillet 2014 » non couverte par le PPRI : constructions interdites ; ailleurs, règlement du PPRI (approuvé le 10/03/2022) applicable",
+      "page": 50
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés à la sécurité, à l'incendie et au ramassage des déchets. Impasses seulement si parti d'aménagement justifié, avec retournement des secours. Unité foncière découpée avec constructions les unes derrière les autres : accès regroupés en un seul point (pas d'« accès en drapeau »), sauf contrainte technique ou de sécurité justifiée",
+    "page": 52
+  },
+  "emprise": {
+    "max_pct": 25,
+    "regle": "UC : 25 % ; UCp : 20 %, et 250 m² au plus par unité bâtie ; UCt : 50 % pour résidences de tourisme ou seniors, 25 % pour les autres destinations, pas de limite pour l'hôtellerie ; UCe : 70 %. Longueur des bâtiments limitée à 28 m en UC (pas pour hôtels et résidences seniors en UCt, ni en UCe)",
+    "secteurs": {
+      "UCp": 20,
+      "UCe": 70
+    },
+    "pages": [
+      56
+    ]
+  },
+  "hauteur": {
+    "max_m": 9.5,
+    "egout_max_m": 7,
+    "regle": "UC, UCp et logements en UCt : 9,50 m au faîtage, 7 m à l'égout, 3 m sur limite séparative. UCt hors logements : hôtellerie, résidences de tourisme ou seniors 14 m au faîtage et 10 m à l'égout ; autres destinations 9,50 m au faîtage et 8,50 m à l'égout. Hauteur au plus égale à la distance à l'alignement opposé",
+    "mesure": "Depuis le sol naturel pris au point le plus bas du bâtiment",
+    "exceptions": "Hauteurs supérieures « peuvent être acceptées » : bâtiments limitrophes de plus de 3 m à l'égout, extension sans dépasser l'existant, équipements publics. Angle de deux voies : 15 m au plus. Lignes électriques : 8 m",
+    "nature_exception": "Faculté du service instructeur",
+    "a_verifier": "UCe n'est pas cité à l'article 10 : la règle de la zone UC (9,50 m) s'applique a priori",
+    "page": 58
+  },
+  "recul_voie": {
+    "regle": "5 m au moins de l'alignement ; 5 m du futur alignement en cas d'emplacement réservé d'élargissement",
+    "min_m": 5,
+    "exceptions": "Implantation différente « acceptée ou imposée » : constructions qui ne sont pas des bâtiments, sauvegarde d'arbre, sécurité à l'angle (plus de 3 m), annexes techniques, sous-sols, piscines non couvertes, voisins en retrait, extension d'une habitation à moins de 5 m sans logement supplémentaire, isolation extérieure, intérêt général",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Constructions (hors annexes) en limite ou à 3 m au moins ; L ≥ H - 3 m ; hauteur sur limite 3 m",
+    "min_m": 3,
+    "exceptions": "Extension de l'existant à moins de 3 m, reconstruction à l'identique, sous-sols, piscines non couvertes, services publics, isolation extérieure",
+    "cours_eau": "6 m des berges, 10 m le long de la Nive",
+    "pages": [
+      55,
+      58
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 8,
+    "texte": "8 m entre deux constructions en UC et UCp, même reliées par une galerie ou des poutres ; non réglementé pour les annexes ; non écrit pour UCt et UCe",
+    "page": 56
+  },
+  "aspect_general": {
+    "texte": "Volumes simples adaptés à la topographie. Constructions traditionnelles : démolition d'immeubles protégés au plan pouvant être refusée ; clôtures à claire-voie existantes non occultées ; moellon enduit blanc (ocre possible pour maisons de caractère) ; pierre et pans de bois préservés ; couverture d'origine (tuile canal, pose brouillée) ; surélévation pouvant être refusée sur immeubles d'intérêt architectural ; fenêtres de toit 80 x 120 cm au plus, plus hautes que larges, dans l'axe des ouvertures",
+    "pages": [
+      58,
+      59,
+      60
+    ]
+  },
+  "toiture": {
+    "types": "Tuiles canal ou romanes en terre cuite à dominante rouge, pose brouillée ; toiture différente possible pour les abris de jardin",
+    "pente_max_pct": 35,
+    "derogation": "Pentes différentes admises pour raisons architecturales sans créer plus de surface habitable",
+    "fenetres_toit": "80 x 120 cm au plus, plus hautes que larges, dans l'axe des ouvertures",
+    "page": 60
+  },
+  "facades": {
+    "regle": "Façades enduites majoritairement blanches ; boiseries, volets, colombages rouge basque (RAL 3003, 3011) ou vert foncé (RAL 6005), bleu possible (RAL 5003, 5013) ; menuiseries de fenêtres blanches ou gris clair, découpées en 6 ou 8 carreaux ; portes rouge, vert ou bleu ; abris de jardin en bois naturel ou blancs",
+    "page": 60
+  },
+  "annexes": {
+    "regle": "Pas de hauteur ni de surface propre aux annexes hors EVP ; annexes non soumises au retrait de 3 m ni à la distance entre constructions",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "clotures": {
+    "hauteur_max_m": 1.3,
+    "sur_voie": "1,30 m au total ; murs pleins enduits, haies doublant grille ou grillage, murs bahuts surmontés de grille ou claire-voie ; dans les rues ou lotissements à murs bahuts : mur bahut de 0,60 m au plus surmonté d'une grille blanche, verte ou noire ou d'une claire-voie blanche (écartement 5 cm minimum) ; panneaux pleins, tressés, bâches et tout matériau occultant interdits (sauf murs)",
+    "limites_separatives": "1,60 m au plus (1,50 m si maçonnée ou non ajourée)",
+    "exceptions": "Hauteur supérieure « peut être acceptée » pour raisons techniques ou esthétiques (mur de soutènement, continuité avec une clôture plus haute) : faculté du service instructeur. Clôture sur mur de soutènement mesurée depuis le terrain supérieur (DG art. 13)",
+    "autorisation": "Clôtures soumises à déclaration préalable (délibération du 09/11/2009)",
+    "pages": [
+      9,
+      61
+    ]
+  },
+  "ouvrages_techniques": {
+    "texte": "Citernes non visibles de la voie ; paraboles en façade ou balcon interdites ; climatiseurs en façade visible interdits (sauf derrière élément plein ou écran végétal persistant) ; extracteur en façade seulement si impossibilité en toiture ; plages de piscines enterrées au niveau du sol naturel",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces libres non imperméabilisés : 30 % en UC, 40 % en UCp, 10 % en UCt de l'unité foncière d'origine à la date d'approbation du PLU (non écrit pour UCe). EBC et parcs à conserver au plan",
+    "page": 63
+  },
+  "stationnement": {
+    "logement": "1 place pour 80 m² de surface de plancher, 2 places par logement au moins ; visiteurs : 1 pour 2 logements ou 1 par lot ; logement aidé : 1 place",
+    "velos": "2 places vélos par logement dès 2 logements",
+    "autres": "Résidences de tourisme : 1 place pour 100 m² ; EHPAD et résidences seniors : 1 pour 2 logements ; hôtels : 1 pour 80 m², 1 par chambre au moins ; commerces et bureaux : 1 pour 30 m²",
+    "particulier": "Plus de 4 logements : 60 % des places au plus en surface ; aires à l'air libre fractionnées par 1 000 m²",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire au réseau public",
+    "eaux_pluviales": "écoulement vers le réseau ; conformité au schéma directeur pluvial, à défaut débit de fuite limité à 3 l/s/ha (pluie trentennale) ; rétention commune pour les aménagements d'ensemble",
+    "energie_telecom": "réseaux enterrés ou dissimulés en façade dans la mesure du possible",
+    "page": 53
+  },
+  "vigilance": [
+    "Articles 6 à 9 et 12 « soumis à l'application de l'article R.151-21 » : en lotissement ou division, vérifier si les règles s'appliquent lot par lot (p.54-56, 62)",
+    "UCt : habitation interdite sauf logements de fonction et résidences seniors (p.50)",
+    "UCp : emprise 20 % et 250 m² par unité bâtie (p.56)",
+    "Longueur de bâtiment limitée à 28 m (p.56)",
+    "Mixité sociale dès 4 logements et densité minimale au-delà de 5 000 m² (p.50-51)",
+    "EVP, trame inondable, immeubles protégés : règlement graphique",
+    "Maison individuelle ou extension : possibles en UC, UCp et UCe ; en UCt seulement logement de fonction ou résidence seniors"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": 9.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement (ou du futur alignement)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite (3 m de haut) ou 3 m min et L ≥ H - 3 m (hors annexes)",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "30 % d'espaces libres non imperméabilisés",
+    "cloture_voie_max_m": 1.3,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "35 % maximum, tuiles canal ou romanes rouges",
+    "stationnement_logement": "1 place pour 80 m² de surface de plancher, 2 places par logement minimum, plus visiteurs",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        56
+      ],
+      "hauteur_max_m": [
+        58
+      ],
+      "hauteur_egout_max_m": [
+        58
+      ],
+      "recul_voie_min_m": [
+        54
+      ],
+      "limites_retrait_min_m": [
+        55
+      ],
+      "entre_constructions_min_m": [
+        56
+      ],
+      "cloture_voie_max_m": [
+        61
+      ],
+      "cloture_limite_max_m": [
+        61
+      ]
+    },
+    "secteurs": {
+      "UCp": {
+        "emprise_max_pct": 20,
+        "emprise_texte": "20 % et 250 m² au plus par unité bâtie",
+        "pleine_terre": "40 % d'espaces libres non imperméabilisés",
+        "pages": {
+          "emprise_max_pct": [
+            56
+          ]
+        }
+      },
+      "UCt": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": null,
+        "emprise_texte": "50 % pour résidences de tourisme ou seniors, 25 % autres destinations, pas de limite pour l'hôtellerie",
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_texte": "logements 9,50 m faîtage et 7 m égout ; hôtels et résidences 14 m et 10 m ; autres 9,50 m et 8,50 m",
+        "entre_constructions_min_m": null,
+        "pleine_terre": "10 % d'espaces libres non imperméabilisés"
+      },
+      "UCe": {
+        "emprise_max_pct": 70,
+        "entre_constructions_min_m": null,
+        "pleine_terre": null,
+        "pages": {
+          "emprise_max_pct": [
+            56
+          ]
+        }
+      }
+    }
+  }
+}

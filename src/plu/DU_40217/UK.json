@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le texte extrait du règlement. Pages = pagination du PDF (seule la page 5, titre du Titre I, est en OCR : aucune valeur n'en vient). Lu : dispositions générales (p.7-10), zone UK (p.73-82). Non lu : règlement graphique (espaces proches du rivage, EBC, éléments L.151-19, emplacements réservés), cahier de préconisations architecturales en annexe 1 (p.179-201) sauf l'objet, OAP, atlas du risque incendie, PEB de l'aérodrome.",
+  "document": {
+    "nom": "PLU de Parentis-en-Born, règlement d'urbanisme, modification n°2",
+    "partition": "DU_40217",
+    "gpu_doc_id": "ac96542a57b221781d1ee0036d9eb895",
+    "idurba": "40217_PLU_20250320",
+    "fichier": "40217_reglement_20250320.pdf",
+    "approbation": "2025-03-20",
+    "communes": [
+      "Parentis-en-Born"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Parentis-en-Born",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hébergement touristique (article L.146-5) : terrains de camping et caravanage, villages de vacances, PRL et leurs équipements. Secteur UKa : résidences et villages résidentiels de tourisme",
+    "page": 73
+  },
+  "interdits": {
+    "texte": "Bureaux, artisanat, industrie, exploitation agricole ou forestière, entrepôts, habitation hors gardiennage ; caravanes à usage d'habitat permanent",
+    "page": 73
+  },
+  "autorises_sous_conditions": {
+    "UK": {
+      "texte": "Campings, villages de vacances, PRL ; logements de gardiennage et de fonction, commerces, restauration et équipements liés à l'exploitation",
+      "page": 74
+    },
+    "UKa": {
+      "texte": "Seulement résidences et villages résidentiels de tourisme avec leurs services",
+      "page": 74
+    },
+    "incendie": {
+      "texte": "Zones d'aléa fort ou d'interface de l'atlas départemental du risque incendie de forêt : bande inconstructible de 12 m entre constructions et espace forestier (piscines non couvertes et assainissement autonome admis dedans), accessible aux secours, accès au massif tous les 500 m ; obligation de débroussaillement (DG art. 3)",
+      "page": 74
+    }
+  },
+  "emprise": {
+    "max_pct": 10,
+    "regle": "UK : 10 % ; UKa : 20 %",
+    "page": 78
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Le long de la « route des campings » : 4,50 m à l'égout, 6 m au faîtage. Reste de la zone : 6,50 m à l'égout, 9 m au faîtage ; annexes isolées 4 m en tout point ; équipements sportifs jusqu'à 15 m au faîtage",
+    "page": 79
+  },
+  "recul_voie": {
+    "regle": "10 m au moins de l'alignement (et, en UKa, des voies privées) ; le long de la route des campings, mesuré depuis la limite de la bande littorale des 100 m ; 3 m des voies internes des campings en UK",
+    "min_m": null,
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H/2, 5 m au moins (UK et UKa)",
+    "min_m": 5,
+    "pages": [
+      77
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 5,
+    "texte": "Au moins la hauteur à l'égout de la plus haute, 5 m au moins",
+    "page": 78
+  },
+  "clotures": {
+    "sur_voie": "Mur bahut de 0,60 m surmonté d'une claire-voie, 1,50 m au plus ; ou treillage ou claire-voie doublé de haies rustiques, 1,80 m au plus",
+    "limites_separatives": "2 m au plus, treillage doublé de haie ou claire-voie",
+    "page": 81
+  },
+  "espaces_libres": {
+    "texte": "Façades des hébergements ne représentant pas plus d'un tiers de ce qui est visible depuis l'extérieur en été ; 1 arbre pour 4 places",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "vigilance": [
+    "Loi Littoral : bande des 100 m et espaces proches du rivage (UK, UKa) (p.9, 76)",
+    "Habitation limitée au gardiennage et aux logements de fonction en UK, exclue en UKa (p.74)",
+    "Hauteur différente le long de la route des campings (p.79)",
+    "Maison individuelle : non"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 10,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m minimum (depuis la bande des 100 m le long de la route des campings) ; 3 m des voies internes",
+    "limites_retrait_min_m": 5,
+    "limites": "L ≥ H/2, minimum 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "35 à 45 % hors toiture terrasse (30 à 45 % pour les HLL), tuiles rouges",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        78
+      ],
+      "annexe_hauteur_max_m": [
+        79
+      ],
+      "limites_retrait_min_m": [
+        77
+      ],
+      "entre_constructions_min_m": [
+        78
+      ],
+      "cloture_limite_max_m": [
+        81
+      ]
+    },
+    "secteurs": {
+      "UKa": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ]
+        }
+      }
+    }
+  }
+}

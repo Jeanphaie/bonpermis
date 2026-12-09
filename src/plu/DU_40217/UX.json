@@ -1,0 +1,172 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le texte extrait du règlement. Pages = pagination du PDF (seule la page 5, titre du Titre I, est en OCR : aucune valeur n'en vient). Lu : dispositions générales (p.7-10), zone UX (p.83-92). Non lu : règlement graphique (espaces proches du rivage, EBC, éléments L.151-19, emplacements réservés), cahier de préconisations architecturales en annexe 1 (p.179-201) sauf l'objet, OAP, atlas du risque incendie, PEB de l'aérodrome.",
+  "document": {
+    "nom": "PLU de Parentis-en-Born, règlement d'urbanisme, modification n°2",
+    "partition": "DU_40217",
+    "gpu_doc_id": "ac96542a57b221781d1ee0036d9eb895",
+    "idurba": "40217_PLU_20250320",
+    "fichier": "40217_reglement_20250320.pdf",
+    "approbation": "2025-03-20",
+    "communes": [
+      "Parentis-en-Born"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Parentis-en-Born",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques : UXa (artisanat, zone de La Calle), UXc (commerce : La Calle, Super U, Intermarché, ex-terrains DRT), UXi (industrie : usine CECA, Vermilion aux Codures et son port)",
+    "page": 83
+  },
+  "interdits": {
+    "texte": "UXa : hôtels et commerces (sauf ludiques et locaux intégrés). UXc : artisanat, industrie, agriculture, entrepôts. UXi : hôtels, commerce, artisanat, agriculture. Partout : campings, HLL, piscines, carrières",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "autorises_sous_conditions": {
+    "logement": {
+      "texte": "Habitation nécessaire aux activités, 100 m² de surface de plancher au plus, intégrée au volume du bâtiment d'activité",
+      "page": 84
+    },
+    "icpe": {
+      "texte": "ICPE nécessaires aux activités, hors Seveso",
+      "page": 84
+    },
+    "incendie": {
+      "texte": "Zones d'aléa fort ou d'interface de l'atlas départemental du risque incendie de forêt : bande inconstructible de 12 m entre constructions et espace forestier (piscines non couvertes et assainissement autonome admis dedans), accessible aux secours, accès au massif tous les 500 m ; obligation de débroussaillement (DG art. 3). Reculs majorés à 20 m (industrie) et 30 m (ICPE à risque) de la zone d'aléa fort",
+      "pages": [
+        84,
+        87,
+        88
+      ]
+    }
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % de l'unité foncière",
+    "page": 88
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "UXc : 13 m au faîtage, 12 m à l'acrotère ; UXa : 12 m au faîtage ; UXi : non réglementé",
+    "page": 89
+  },
+  "recul_voie": {
+    "regle": "5 m au moins de l'alignement des voies (le texte dit « des autres voies » sans préciser les premières)",
+    "min_m": 5,
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H/2, 5 m au moins ; UXc : L ≥ H/2, ou moins de 5 m, ou sur la limite ; 10 m au moins en limite de zone au contact des zones UB et UC",
+    "min_m": 5,
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 5,
+    "texte": "Au moins la hauteur à l'égout de la plus haute, 5 m au moins",
+    "page": 88
+  },
+  "aspect_general": {
+    "texte": "Intégration dans l'environnement ; façades en enduit teinté, bardage bois, métallique laqué ou plastique, tout verre admis ; couleurs vives interdites ; tous matériaux de couverture, teintes vives interdites",
+    "page": 90
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "texte": "Treillage métallique doublé de haies rustiques ou claire-voie, 2 m au plus sur voie et en limite",
+    "page": 90
+  },
+  "vigilance": [
+    "Espaces proches du rivage pour UXi (DG p.9)",
+    "Logement de fonction intégré au bâtiment d'activité, 100 m² au plus (p.84)",
+    "Recul de 10 m en limite des zones UB et UC (p.87)",
+    "UXc : règle de limites séparatives incohérente (« inférieur à 5 m ») (p.87)",
+    "Piscines interdites (p.84)",
+    "Maison individuelle : non"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement",
+    "limites_retrait_min_m": 5,
+    "limites": "L ≥ H/2, minimum 5 m ; 10 m au contact des zones UB et UC",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        88
+      ],
+      "recul_voie_min_m": [
+        86
+      ],
+      "limites_retrait_min_m": [
+        87
+      ],
+      "entre_constructions_min_m": [
+        88
+      ],
+      "cloture_voie_max_m": [
+        90
+      ],
+      "cloture_limite_max_m": [
+        90
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ]
+        }
+      },
+      "UXc": {
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 12,
+        "limites_retrait_min_m": null,
+        "limites": "L ≥ H/2, ou moins de 5 m, ou en limite ; 10 m au contact des zones UB et UC",
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ],
+          "hauteur_egout_max_m": [
+            89
+          ]
+        }
+      },
+      "UXi": {
+        "hauteur_max_m": null,
+        "hauteur_texte": "non réglementé"
+      }
+    }
+  }
+}

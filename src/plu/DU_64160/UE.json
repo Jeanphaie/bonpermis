@@ -1,0 +1,247 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le texte extrait du règlement (aucune page OCR). Pages = pagination du PDF (page imprimée = PDF - 1). Lu : dispositions générales (p.9-14), zone UE (p.65-77). Non lu : règlement graphique (EVP, EBC, immeubles protégés, trame inondable crue 2014, emplacements réservés), PPRI du 10/03/2022, OAP (lues en survol pour les zones AU).",
+  "document": {
+    "nom": "PLU de Cambo-les-Bains, règlement écrit (pièce 4), modification de droit commun n°2 (APGL, décembre 2025)",
+    "partition": "DU_64160",
+    "gpu_doc_id": "3516f9c8a0695ff1f2dbfa7cb55a8a6c",
+    "idurba": "64160_PLU_20251206",
+    "fichier": "64160_reglement_20251206.pdf",
+    "approbation": "2025-12-06",
+    "communes": [
+      "Cambo-les-Bains"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Cambo-les-Bains",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'équipements. Secteurs : UEa (hébergement de loisirs), UEe (équipements publics, alignement possible), UEb (accueil de personnes âgées, hôtels, résidences ; absent du Géoportail), UEth (activités thermales)",
+    "page": 65
+  },
+  "interdits": {
+    "texte": "Habitation (sauf article 2), industrie, exploitation agricole ou forestière, entrepôts ; hébergement hôtelier en UEe. Trame inondable crue 2014",
+    "page": 67
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Services publics ou d'intérêt collectif (scolaire, social, sanitaire, culturel, sportif, administratif) et annexes",
+      "page": 67
+    },
+    "logement_gardien": {
+      "texte": "Logements de direction, surveillance, gardiennage ou personnel médical : 130 m² de surface de plancher au plus par unité foncière, dans l'emprise de la construction à surveiller",
+      "page": 67
+    },
+    "UEa": {
+      "texte": "HLL et équipements de loisirs liés à l'équipement autorisé",
+      "page": 67
+    },
+    "UEth": {
+      "texte": "Hôtels et résidences hôtelières ou de tourisme liés au thermalisme et à la santé",
+      "page": 67
+    },
+    "evp": {
+      "texte": "Espaces verts protégés (règlement graphique) : seuls accès plantés, extension de 40 m² d'emprise au sol, annexes de 25 m² au total à 15 m de l'habitation au plus, petites constructions d'intérêt général (3,50 m, 25 m²), aires de sport et piscines non couvertes, stationnement sous boisé (1 arbre pour 50 m²). Abris de jardin, garages, piscines enterrées et stationnement interdits dans les EVP bordant l'avenue de Navarre, l'allée Anne de Neubourg, l'allée Edmond Rostand et l'avenue d'Espagne (piscines hors sol possibles)",
+      "pages": [
+        67,
+        68
+      ]
+    },
+    "nappe": {
+      "texte": "Zones sensibles aux remontées de nappe (Géorisques) : caves, garages et ouvrages enterrés pouvant être interdits ou soumis à prescriptions",
+      "page": 68
+    }
+  },
+  "acces": {
+    "regle": "Accès adaptés à la sécurité, à l'incendie et au ramassage des déchets. Impasses seulement si parti d'aménagement justifié, avec retournement des secours. Unité foncière découpée avec constructions les unes derrière les autres : accès regroupés en un seul point (pas d'« accès en drapeau »), sauf contrainte technique ou de sécurité justifiée",
+    "page": 69
+  },
+  "emprise": {
+    "max_pct": null,
+    "regle": "Sans objet",
+    "page": 72
+  },
+  "hauteur": {
+    "max_m": 17,
+    "egout_max_m": 12,
+    "regle": "UE sauf UEa et UEb : 17 m au faîtage, 12 m à l'égout. UEa : 7 m au faîtage, 3 m à l'égout. UEb et UEth : 15 m au faîtage, 9 m (à l'égout a priori) ou, pour UEth, 48 m NGF au plancher bas du dernier étage. H au plus égale à la distance à l'alignement opposé",
+    "mesure": "Depuis le sol naturel au point le plus bas du bâtiment",
+    "exceptions": "Moyenne des façades adjacentes, équipements publics, extension sans dépasser l'existant ; lignes électriques 8 m",
+    "a_verifier": "UEth relève à la fois de « UE sauf UEa et UEb » (17 m) et de « UEb et UEth » (15 m) ; la règle spéciale UEth (15 m, 48 m NGF) prévaut a priori",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "recul_voie": {
+    "regle": "UE (sauf UEe et UEth) : 5 m au moins. UEe et UEth : à l'alignement ou à plus de 5 m. 5 m du futur alignement en cas d'emplacement réservé (si intérêt général)",
+    "min_m": 5,
+    "exceptions": "Sauvegarde d'arbre (3 m), sécurité, annexes techniques, sous-sols, piscines, voisins en retrait ; bâtiments scolaires et sociaux admis dans la marge",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "limites_separatives": {
+    "regle": "3 m au moins et L ≥ H - 3 m",
+    "min_m": 3,
+    "exceptions": "Sous-sols, piscines non couvertes, services publics si contraintes techniques",
+    "cours_eau": "6 m des berges, 10 m le long de la Nive",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "entre_constructions": {
+    "min_m": null,
+    "texte": "Il n'est pas fixé de règle",
+    "page": 72
+  },
+  "aspect_general": {
+    "texte": "Mêmes règles qu'en UA et UB (volumes simples, constructions traditionnelles, couleurs)",
+    "pages": [
+      73,
+      74,
+      75
+    ]
+  },
+  "toiture": {
+    "types": "Tuiles canal ou romanes en terre cuite à dominante rouge, pose brouillée ; toiture différente possible pour les abris de jardin",
+    "pente_max_pct": 35,
+    "derogation": "Pentes différentes admises pour raisons architecturales sans créer plus de surface habitable",
+    "fenetres_toit": "80 x 120 cm au plus, plus hautes que larges, dans l'axe des ouvertures",
+    "page": 74
+  },
+  "facades": {
+    "regle": "Façades enduites majoritairement blanches ; boiseries, volets, colombages rouge basque (RAL 3003, 3011) ou vert foncé (RAL 6005), bleu possible (RAL 5003, 5013) ; menuiseries de fenêtres blanches ou gris clair, découpées en 6 ou 8 carreaux ; portes rouge, vert ou bleu ; abris de jardin en bois naturel ou blancs",
+    "page": 75
+  },
+  "annexes": {
+    "regle": "Pas de règle chiffrée hors EVP",
+    "page": 68
+  },
+  "clotures": {
+    "hauteur_max_m": 1.3,
+    "sur_voie": "1,30 m au total ; murs pleins enduits, haies doublant grille ou grillage, murs bahuts surmontés de grille ou claire-voie ; dans les rues ou lotissements à murs bahuts : mur bahut de 0,60 m au plus surmonté d'une grille blanche, verte ou noire ou d'une claire-voie blanche (écartement 5 cm minimum) ; panneaux pleins, tressés, bâches et tout matériau occultant interdits (sauf murs)",
+    "limites_separatives": "1,60 m au plus (1,50 m si maçonnée ou non ajourée)",
+    "exceptions": "Hauteur supérieure « peut être acceptée » pour raisons techniques ou esthétiques (mur de soutènement, continuité avec une clôture plus haute) : faculté du service instructeur. Clôture sur mur de soutènement mesurée depuis le terrain supérieur (DG art. 13)",
+    "autorisation": "Clôtures soumises à déclaration préalable (délibération du 09/11/2009)",
+    "pages": [
+      9,
+      75,
+      76
+    ]
+  },
+  "ouvrages_techniques": {
+    "texte": "Citernes non visibles de la voie ; paraboles en façade ou balcon interdites ; climatiseurs en façade visible interdits (sauf derrière élément plein ou écran végétal persistant) ; extracteur en façade seulement si impossibilité en toiture ; plages de piscines enterrées au niveau du sol naturel",
+    "page": 76
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": null,
+    "texte": "Espaces libres non imperméabilisés : 10 % au moins de l'unité foncière d'origine",
+    "page": 77
+  },
+  "stationnement": {
+    "logement": "Habitations, hôtels, résidences : 1 place pour 80 m², 1,5 place par logement au moins ou 1 par chambre d'hôtel ; logement aidé 1 place",
+    "autres": "Commerces, bureaux 1 pour 30 m² ; équipements 1 pour 50 m² ; santé 1 pour 60 m² (sur l'unité foncière) ; EHPAD 1 pour 5 chambres ; résidences seniors 1 pour 2 logements",
+    "page": 76
+  },
+  "reseaux": {
+    "eau_potable": "raccordement obligatoire",
+    "eaux_usees": "raccordement obligatoire au réseau public",
+    "eaux_pluviales": "écoulement vers le réseau ; conformité au schéma directeur pluvial, à défaut débit de fuite limité à 3 l/s/ha (pluie trentennale) ; rétention commune pour les aménagements d'ensemble",
+    "energie_telecom": "réseaux enterrés ou dissimulés en façade dans la mesure du possible",
+    "page": 69
+  },
+  "vigilance": [
+    "Habitation interdite sauf logement de gardien ou de personnel médical (130 m², dans l'emprise du bâtiment surveillé) (p.67)",
+    "Hauteur UEth ambiguë (17 m ou 15 m, et 48 m NGF au plancher bas du dernier étage) (p.72)",
+    "Secteur UEb décrit au règlement mais absent du Géoportail",
+    "Maison individuelle : non ; extension d'un logement existant : seulement s'il s'agit d'un logement admis à l'article 2"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 17,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 12,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m min et L ≥ H - 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "10 % d'espaces libres non imperméabilisés",
+    "cloture_voie_max_m": 1.3,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "35 % maximum, tuiles canal ou romanes rouges",
+    "stationnement_logement": "1 place pour 80 m², 1,5 place par logement minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        72
+      ],
+      "hauteur_egout_max_m": [
+        72
+      ],
+      "recul_voie_min_m": [
+        70
+      ],
+      "limites_retrait_min_m": [
+        71
+      ],
+      "cloture_voie_max_m": [
+        75
+      ],
+      "cloture_limite_max_m": [
+        75
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 7,
+        "hauteur_egout_max_m": 3,
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ],
+          "hauteur_egout_max_m": [
+            72
+          ]
+        }
+      },
+      "UEb": {
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": 9,
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ],
+          "hauteur_egout_max_m": [
+            72
+          ]
+        }
+      },
+      "UEe": {
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement ou à plus de 5 m"
+      },
+      "UEth": {
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "hauteur_texte": "15 m au faîtage et 48 m NGF au plancher bas du dernier étage (règle UEth) ; le texte cite aussi UEth dans la règle générale de 17 m",
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement ou à plus de 5 m"
+      }
+    }
+  }
+}

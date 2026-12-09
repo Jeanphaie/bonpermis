@@ -1,0 +1,128 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) depuis le texte extrait du règlement. Pages = pagination du PDF (seule la page 5, titre du Titre I, est en OCR : aucune valeur n'en vient). Lu : dispositions générales (p.7-10), zone 1AUX (p.109-118). Non lu : règlement graphique (espaces proches du rivage, EBC, éléments L.151-19, emplacements réservés), cahier de préconisations architecturales en annexe 1 (p.179-201) sauf l'objet, OAP, atlas du risque incendie, PEB de l'aérodrome.",
+  "document": {
+    "nom": "PLU de Parentis-en-Born, règlement d'urbanisme, modification n°2",
+    "partition": "DU_40217",
+    "gpu_doc_id": "ac96542a57b221781d1ee0036d9eb895",
+    "idurba": "40217_PLU_20250320",
+    "fichier": "40217_reglement_20250320.pdf",
+    "approbation": "2025-03-20",
+    "communes": [
+      "Parentis-en-Born"
+    ]
+  },
+  "zone": "1AUX",
+  "commune": "Parentis-en-Born",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser d'activités artisanales, bureaux, services et entrepôts (La Calle et extension à l'est de la RD 140)",
+    "page": 109
+  },
+  "interdits": {
+    "texte": "Commerce, exploitation agricole ou forestière ; piscines",
+    "pages": [
+      109,
+      110
+    ]
+  },
+  "autorises_sous_conditions": {
+    "oap": {
+      "texte": "Respect des conditions d'aménagement des OAP",
+      "page": 110
+    },
+    "logement": {
+      "texte": "Habitation nécessaire aux activités, 100 m² au plus, intégrée au bâtiment d'activité",
+      "page": 110
+    },
+    "commerce": {
+      "texte": "Locaux commerciaux nécessaires aux activités, intégrés au bâtiment",
+      "page": 110
+    }
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 %",
+    "page": 114
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m au faîtage",
+    "page": 114
+  },
+  "recul_voie": {
+    "regle": "15 m de l'axe de la RD 140 hors agglomération ; 5 m de l'alignement des autres voies",
+    "min_m": null,
+    "pages": [
+      111,
+      112
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H/2, 5 m au moins ; bande forestière de 12 m",
+    "min_m": 5,
+    "page": 113
+  },
+  "entre_constructions": {
+    "min_m": 5,
+    "texte": "Au moins la hauteur à l'égout, 5 m au moins",
+    "page": 114
+  },
+  "clotures": {
+    "hauteur_max_m": 2,
+    "texte": "Treillage doublé de haies ou claire-voie, 2 m au plus",
+    "page": 115
+  },
+  "vigilance": [
+    "Logement intégré au bâtiment d'activité seulement (p.110)",
+    "Recul de 15 m de l'axe de la RD 140 (p.111)",
+    "Maison individuelle : non"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum ; 15 m de l'axe de la RD 140 hors agglomération",
+    "limites_retrait_min_m": 5,
+    "limites": "L ≥ H/2, minimum 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        114
+      ],
+      "hauteur_max_m": [
+        114
+      ],
+      "limites_retrait_min_m": [
+        113
+      ],
+      "entre_constructions_min_m": [
+        114
+      ],
+      "cloture_voie_max_m": [
+        115
+      ],
+      "cloture_limite_max_m": [
+        115
+      ]
+    }
+  }
+}
