@@ -1,0 +1,219 @@
+{
+  "_doc": "Fiche zone AUS du PLU de Matoury (chapitre AUS, page 99 du PDF), qui renvoie aux règles de la zone US (pages 65 à 73), reprises ici avec les règles propres à US4 et US5 pour AUs4 et AUs5. Pages = pages du PDF compilé (le règlement de 2005 commence page 23 ; ses numéros imprimés sont décalés de 22). Lu : dispositions générales p.26 à 35 (la page 25, titre seul, est en OCR). Les plans de zonage, plans d'épannelage et cahiers de ZAC ne sont pas dans les textes.",
+  "document": {
+    "nom": "PLU de Matoury, règlement écrit (version compilée : mise en compatibilité OIN 8 Sud Bourg de 2021 et règlement de 2005 modifié en février 2013)",
+    "partition": "DU_97307",
+    "gpu_doc_id": "503d8f3ad860ece7793f46076eb34c37",
+    "fichier": "97307_reglement_20240712.pdf",
+    "approbation": "2024-07-12",
+    "communes": [
+      "Matoury"
+    ],
+    "idurba": "97307_PLU_20240712"
+  },
+  "zone": "AUs",
+  "commune": "Matoury",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vigilance": [
+    "Zone à urbaniser d'activités : urbanisation seulement dans l'aménagement préconisé par la collectivité et selon les accès autorisés (p.99).",
+    "AUs4 (Park Way) et AUs5 (Terca) : orientations d'aménagement propres (OAP Terca dans le fichier OAP).",
+    "Habitation interdite sauf logement nécessaire à l'activité (AUs4 : interdite).",
+    "Règlement ancien (2005, version février 2013) : les superficies minimales de terrain (article 5) et les COS (article 14) ont été supprimés par la loi ALUR de 2014 ; le règlement les cite encore. Le chapitre AUbd le rappelle (p.8). À traiter comme non opposables, sauf avis contraire du service.",
+    "Hauteur mesurée depuis le sol naturel avant travaux (p.34).",
+    "Retrait des limites séparatives mesuré depuis la projection du toit au sol, débords compris, sauf mention « hors débords de toiture » (p.34). Emprise au sol comptée toiture comprise (p.34).",
+    "Assainissement non collectif : épandage à 5 m de la construction, 3 m des limites et des arbres, 35 m d'un puits ou forage ; notice jointe au permis (article 4, par exemple p.38).",
+    "Servitudes d'utilité publique (aéroport de Rochambeau notamment) et risques en annexe du PLU, non lus ici.",
+    "Commune littorale : la loi Littoral peut s'appliquer ; le règlement ne la mentionne pas."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 2.8,
+    "recul_voie_min_m": null,
+    "recul_voie": "7,50 m minimum de l'alignement des voies ; 40 m de l'axe de la nationale en agglomération, 75 m hors agglomération",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum dans tous les cas",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "logements nécessaires à l'activité : 2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        71
+      ],
+      "limites_retrait_min_m": [
+        68
+      ],
+      "annexe_hauteur_max_m": [
+        71
+      ],
+      "cloture_voie_max_m": [
+        71
+      ],
+      "cloture_limite_max_m": [
+        71
+      ],
+      "mur_plein_max_m": [
+        72
+      ]
+    },
+    "secteurs": {
+      "AUs1": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 7.5,
+        "precisions": "activités industrielles et artisanales",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            68
+          ]
+        }
+      },
+      "AUs2": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 7.5,
+        "precisions": "activités artisanales, commerciales, de services et d'hôtellerie ; industrie lourde interdite ; autour du PROGT : artisanat touristique seulement, 30 m de l'axe PROGT-Chaumière et 10 m de l'espace public, 25 % des espaces libres plantés",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            68
+          ]
+        }
+      },
+      "AUs3": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 7.5,
+        "precisions": "commerces, bureaux, services ; artisanat, dépôts et industrie lourde interdits",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            68
+          ]
+        }
+      },
+      "AUs4": {
+        "hauteur_max_m": 11,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2",
+        "recul_voie_min_m": null,
+        "recul_voie": "40 m de l'axe de la RN1 ; 12 m minimum de l'axe de la voie de desserte interne ; accès direct à la RN1 interdit",
+        "limites": "5 m minimum et bande de constructibilité du plan 2 de l'orientation Park Way",
+        "entre_constructions_min_m": 4,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 1.6,
+        "mur_plein_max_m": 0.3,
+        "toit_plat": "autorise",
+        "pente_toit": "pente de 5 % au plus ou toiture inversée ; teintes grises",
+        "precisions": "bureaux et services (Park Way) ; commerce, artisanat et habitation interdits",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "entre_constructions_min_m": [
+            69
+          ],
+          "cloture_voie_max_m": [
+            72
+          ],
+          "cloture_limite_max_m": [
+            72
+          ],
+          "mur_plein_max_m": [
+            72
+          ]
+        }
+      },
+      "AUs5": {
+        "hauteur_max_m": 14,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2",
+        "recul_voie_min_m": 7.5,
+        "recul_voie": "50 m de l'axe de la nationale ; 7,50 m de la limite d'emprise des voies de desserte",
+        "cloture_limite_max_m": 2,
+        "precisions": "zone commerciale de Terca (OAP Terca) ; clôtures mitoyennes pleines possibles sur 2 m ; espaces libres en espaces verts, boisements sur 50 % de la surface restante",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "recul_voie_min_m": [
+            68
+          ],
+          "cloture_limite_max_m": [
+            72
+          ]
+        }
+      }
+    }
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser destinée aux activités, avec les règles de la zone US : AUs1 industrie et artisanat, AUs2 artisanat, commerce et services, AUs3 commerces, bureaux et services, AUs4 bureaux et services (Park Way), AUs5 zone commerciale de Terca.",
+    "page": 99
+  },
+  "interdits": {
+    "texte": "Habitation autre que strictement nécessaire à l'activité ; lotissements d'habitation ; camping ; carrières ; dépôts et décharges. Us2 : industrie lourde. Us3 : industrie lourde, artisanat et dépôts.",
+    "page": 65
+  },
+  "conditions": {
+    "texte": "Lotissements d'activités ; équipements ; locaux annexes (poubelles, poste de sécurité) de 20 m² de SHOB ou 12 m² de SHON au plus.",
+    "page": 66
+  },
+  "emprise": {
+    "regle": "70 % de l'unité foncière au plus, appliqué à chaque lot issu d'une division.",
+    "max_pct": 70,
+    "page": 71
+  },
+  "hauteur": {
+    "regle": "Us1 : 15 m à l'égout ; Us2 et Us3 : 9 m à l'égout ; locaux annexes : 2,80 m.",
+    "page": 71
+  },
+  "recul_voie": {
+    "regle": "40 m de l'axe de la nationale en agglomération, 75 m hors agglomération ; 7,50 m minimum de l'alignement des autres voies ; équipements non concernés.",
+    "page": 68
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum dans tous les cas.",
+    "min_m": 5,
+    "page": 68
+  },
+  "clotures": {
+    "voie_max_m": 1.8,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "types": "1,80 m sur façade, 2 m en limite ; soubassement de 0,60 m au plus, le reste en grilles ou panneaux grillagés galvanisés ou rilsanisés ; tôle interdite.",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement de fonction ; bureaux et équipements 1 place pour 30 m² de SHON ; commerces 1 place pour 25 m² de surface de vente.",
+    "pages": [
+      72,
+      73
+    ]
+  }
+}

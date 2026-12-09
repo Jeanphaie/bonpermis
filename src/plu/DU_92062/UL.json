@@ -1,0 +1,143 @@
+{
+  "_doc": "Fiche zone UL du PLU de Puteaux, lue dans le texte extrait du règlement (chapitre 5, pages 70 à 81). Lu : dispositions générales p.3 à 11 et définitions (annexe A, p.125 à 135). Texte extrait du PDF (seule la page de garde est en OCR). Les documents graphiques (plan de zonage, plans des zones UPM et UZ, annexe D p.168 à 173) n'ont pas de texte lisible : les valeurs qu'ils fixent sont inconnues ici.",
+  "document": {
+    "nom": "PLU de Puteaux, règlement écrit, modification n°5",
+    "partition": "DU_92062",
+    "gpu_doc_id": "e3f85039554c9fee36bc4fb0b8586571",
+    "fichier": "92062_reglement_20231207.pdf",
+    "approbation": "2023-12-07",
+    "communes": [
+      "Puteaux"
+    ],
+    "idurba": "92062_PLU_20231207"
+  },
+  "zone": "UL",
+  "commune": "Puteaux",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Parcs, jardins, cimetières, talus ferroviaires, espaces de sport et de loisirs, berges et île de Puteaux. Secteurs ULf (pointe amont de l'île, Service de la navigation de la Seine) et ULa (espaces de loisirs ouverts et végétalisés).",
+    "page": 70
+  },
+  "interdits": {
+    "texte": "Hébergement hôtelier ; bureaux ; industrie (sauf ferroviaire) ; exploitation agricole ou forestière ; entrepôt ; affouillements non liés à une construction ; dépôts.",
+    "page": 70
+  },
+  "conditions": {
+    "texte": "Équipements publics ; constructions et extensions conformes au caractère de la zone ; ULf : seulement pour le Service de la navigation ; logement seulement pour les personnes dont la présence permanente est nécessaire à la surveillance et au gardiennage ; commerces et artisanat compatibles (300 m² par unité, 500 m² au total) ; bateaux-logements sur le domaine fluvial ; hors ULa et ULf, articles 3 à 16 non applicables aux équipements publics.",
+    "page": 71
+  },
+  "emprise": {
+    "regle": "50 % du terrain au plus, terrains de sport et annexes compris.",
+    "max_pct": 50,
+    "page": 75
+  },
+  "hauteur": {
+    "max_m": 10,
+    "mesure": "au faîtage ou à l'acrotère depuis le niveau fini du trottoir",
+    "exceptions": "extension mesurée d'un bâtiment plus haut : jusqu'à sa hauteur",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "recul_voie": {
+    "regle": "En limite ou en retrait d'au moins 1 m.",
+    "page": 74
+  },
+  "limites_separatives": {
+    "regle": "Retrait obligatoire d'au moins 1 m (sauf équipements publics).",
+    "min_m": 1,
+    "page": 74
+  },
+  "entre_constructions": {
+    "regle": "12 m si une façade a des ouvertures, 10 m sinon ; annexes de moins de 10 m² et 3 m : 0,50 m.",
+    "min_m": 10,
+    "page": 75
+  },
+  "toiture": {
+    "texte": "Deux pentes symétriques ou toiture terrasse ; terrasse admise si inaccessible et entièrement végétalisée ; tropéziennes interdites ; panneaux solaires en retrait de 1 m, 3 m de haut.",
+    "page": 77
+  },
+  "clotures": {
+    "voie_max_m": 3,
+    "limite_max_m": 3,
+    "types": "3 m au plus (3,50 m de hauteur moyenne en pente) ; en limite, identiques à celles sur rue ou ajourées.",
+    "page": 77
+  },
+  "stationnement": {
+    "texte": "Tableau identique aux autres zones pour l'habitation de plus de 1 000 m² de SDP (1 place par logement de plus de 25 m²).",
+    "page": 79
+  },
+  "espaces_libres": {
+    "texte": "Construction neuve en UL, ULa et ULf : 50 % du terrain au moins en espace vert (pleine terre selon la définition de l'annexe A) et un arbre par 200 m².",
+    "page": 80
+  },
+  "vigilance": [
+    "Habitation seulement pour le gardiennage ou la surveillance : pas de maison neuve (p.71).",
+    "Berges de Seine : PPRI et passage public à ménager le long du fleuve (p.71).",
+    "PPRI de la Seine (arrêté du 11 juillet 2022) : règle la plus restrictive entre PPRI et PLU (p.6).",
+    "Anciennes carrières (périmètre valant PPR mouvement de terrain, 1985) : avis de l'Inspection générale des carrières pour tout projet situé dans le périmètre (p.6).",
+    "Canalisation de gaz haute pression : règles de sécurité dans les zones de danger (p.11)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "en limite ou retrait de 1 m minimum",
+    "limites_retrait_min_m": 1,
+    "limites": "retrait obligatoire de 1 m minimum (sauf équipements publics)",
+    "entre_constructions_min_m": 10,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 3,
+    "cloture_limite_max_m": 3,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pentes symétriques ou terrasse inaccessible entièrement végétalisée",
+    "stationnement_logement": "1 place par logement de plus de 25 m² (habitation de plus de 1 000 m² de SDP)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        75
+      ],
+      "hauteur_max_m": [
+        76
+      ],
+      "limites_retrait_min_m": [
+        74
+      ],
+      "entre_constructions_min_m": [
+        75
+      ],
+      "pleine_terre_min_pct": [
+        80
+      ],
+      "cloture_voie_max_m": [
+        77
+      ],
+      "cloture_limite_max_m": [
+        77
+      ]
+    },
+    "secteurs": {
+      "ULa": {
+        "precisions": "espaces de loisirs ouverts et végétalisés ; les articles 3 à 16 s'appliquent aussi aux équipements publics",
+        "pages": {}
+      },
+      "ULf": {
+        "precisions": "constructions seulement pour les équipements et activités du Service de la navigation de la Seine",
+        "pages": {}
+      }
+    }
+  }
+}

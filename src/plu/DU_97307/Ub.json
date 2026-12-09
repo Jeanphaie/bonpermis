@@ -1,0 +1,265 @@
+{
+  "_doc": "Fiche zone UB du PLU de Matoury, lue dans le texte extrait (chapitre UB, pages 42 à 53 du PDF). Pages = pages du PDF compilé (le règlement de 2005 commence page 23 ; ses numéros imprimés sont décalés de 22). Lu : dispositions générales p.26 à 35 (la page 25, titre seul, est en OCR). Les plans de zonage, plans d'épannelage et cahiers de ZAC ne sont pas dans les textes.",
+  "document": {
+    "nom": "PLU de Matoury, règlement écrit (version compilée : mise en compatibilité OIN 8 Sud Bourg de 2021 et règlement de 2005 modifié en février 2013)",
+    "partition": "DU_97307",
+    "gpu_doc_id": "503d8f3ad860ece7793f46076eb34c37",
+    "fichier": "97307_reglement_20240712.pdf",
+    "approbation": "2024-07-12",
+    "communes": [
+      "Matoury"
+    ],
+    "idurba": "97307_PLU_20240712"
+  },
+  "zone": "Ub",
+  "commune": "Matoury",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vigilance": [
+    "Recul sur voie compris entre 3 et 10 m (recul maximal) et 7 m minimum depuis l'axe (p.46).",
+    "Ubc et Ubd : ZAC de Concorde Nord et de Copaya ; cahiers de recommandations, fiches d'îlots et plans d'épannelage non disponibles ici.",
+    "Ubr : emprise en m² (250 m² pour une maison) et non en pourcentage (p.48).",
+    "Règlement ancien (2005, version février 2013) : les superficies minimales de terrain (article 5) et les COS (article 14) ont été supprimés par la loi ALUR de 2014 ; le règlement les cite encore. Le chapitre AUbd le rappelle (p.8). À traiter comme non opposables, sauf avis contraire du service.",
+    "Hauteur mesurée depuis le sol naturel avant travaux (p.34).",
+    "Retrait des limites séparatives mesuré depuis la projection du toit au sol, débords compris, sauf mention « hors débords de toiture » (p.34). Emprise au sol comptée toiture comprise (p.34).",
+    "Assainissement non collectif : épandage à 5 m de la construction, 3 m des limites et des arbres, 35 m d'un puits ou forage ; notice jointe au permis (article 4, par exemple p.38).",
+    "Servitudes d'utilité publique (aéroport de Rochambeau notamment) et risques en annexe du PLU, non lus ici.",
+    "Commune littorale : la loi Littoral peut s'appliquer ; le règlement ne la mentionne pas."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "entre 3 et 10 m de l'alignement et jamais à moins de 7 m de l'axe de la voie ; 20 m de l'axe des routes nationales en agglomération (75 m hors agglomération) pour l'habitation",
+    "limites_retrait_min_m": 3,
+    "limites": "pignons aveugles en limite (une ou deux) sur 15 m de profondeur depuis l'alignement ; sinon 3 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "interdit",
+    "pente_toit": "deux pans minimum de pente identique, débords de 1,20 m minimum",
+    "stationnement_logement": "2 places par logement (25 m² par place), sur la parcelle",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        48
+      ],
+      "hauteur_max_m": [
+        49
+      ],
+      "hauteur_egout_max_m": [
+        49
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "entre_constructions_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        49
+      ],
+      "cloture_limite_max_m": [
+        50
+      ],
+      "mur_plein_max_m": [
+        49
+      ]
+    },
+    "secteurs": {
+      "Ubr": {
+        "habitation_neuve": "conditions",
+        "recul_voie_min_m": 3,
+        "recul_voie": "3 m minimum de l'alignement, sauf plan d'alignement",
+        "limites": "pignons aveugles en limite sur les limites aboutissant aux voies ; sinon 3 m minimum en tout point (hors débords de toiture)",
+        "emprise_max_pct": null,
+        "emprise_texte": "habitation : 250 m² d'emprise au plus, dont un tiers en R+1 ; autres destinations : 450 m²",
+        "hauteur_egout_max_m": null,
+        "hauteur_texte": "égout 7 m pour les collectifs et immeubles avec commerces en pied, 6 m pour les autres ; point le plus haut 12 m (règle UB)",
+        "stationnement_logement": "1 place par logement minimum",
+        "precisions": "constructions conformes au plan de composition des orientations d'aménagement ; hôtels et parkings interdits ; voies de desserte de 4 m de chaussée",
+        "pages": {
+          "recul_voie_min_m": [
+            46
+          ]
+        }
+      },
+      "Ubc": {
+        "recul_voie_min_m": null,
+        "recul_voie": "3 m minimum, commerces, activités et services à l'alignement ; implantation précisée par les fiches d'îlots de la ZAC Concorde Nord",
+        "limites_retrait_min_m": 2.5,
+        "limites": "pignons aveugles en limite sur 25 m de linéaire au plus ; sinon 2,50 m minimum hors débords ; 4 m du fond de parcelle sur le front extérieur de la ZAC (sauf sud de la crique Concorde)",
+        "hauteur_max_m": null,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": null,
+        "hauteur_texte": "maisons isolées, accolées ou en bande : 7,50 m à l'égout et 11 m au faîtage ; collectifs et maisons superposées : 11,50 m et 14,50 m ; plan d'épannelage de la ZAC",
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "toit_plat": "autorise",
+        "pente_toit": "pente moyenne de 10° à 30°, pans simples largement débordants ; terrasses autorisées",
+        "stationnement_logement": "1 place par logement sur le lot ; besoins globaux : 2 places par maison individuelle, 1 par 60 m² de SHON en collectif",
+        "valeurs_au_plan": [
+          "hauteur_max_m"
+        ],
+        "precisions": "ZAC de Concorde Nord : cahier de recommandations et fiches d'îlots",
+        "pages": {
+          "limites_retrait_min_m": [
+            47
+          ],
+          "cloture_voie_max_m": [
+            50
+          ],
+          "cloture_limite_max_m": [
+            50
+          ],
+          "mur_plein_max_m": [
+            50
+          ]
+        }
+      },
+      "Ubd": {
+        "recul_voie_min_m": null,
+        "recul_voie": "2,50 m minimum (commerces en limite) ; maisons individuelles : 6 m minimum sur au moins la moitié de la largeur de la parcelle ; fiches d'îlots de la ZAC Copaya",
+        "limites_retrait_min_m": 3,
+        "limites": "L ≥ H/2 avec 3 m minimum (hors débords) ; mitoyenneté si les deux parcelles reçoivent la même typologie de logements",
+        "hauteur_max_m": null,
+        "hauteur_point": "egout",
+        "hauteur_egout_max_m": null,
+        "hauteur_texte": "égout 9 m pour les maisons isolées, accolées ou en bande, 13 m pour les collectifs et maisons superposées ; plan d'épannelage de la ZAC",
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 0.6,
+        "toit_plat": "autorise",
+        "pente_toit": "pente moyenne de 10° à 30°, pans simples largement débordants ; terrasses autorisées",
+        "stationnement_logement": "1 place par logement sur le lot",
+        "valeurs_au_plan": [
+          "hauteur_max_m"
+        ],
+        "precisions": "ZAC de Copaya : cahier de recommandations et fiches d'îlots ; briques et bardage bois sur ossature bois admis",
+        "pages": {
+          "limites_retrait_min_m": [
+            47
+          ],
+          "cloture_voie_max_m": [
+            50
+          ],
+          "cloture_limite_max_m": [
+            50
+          ],
+          "mur_plein_max_m": [
+            50
+          ]
+        }
+      }
+    }
+  },
+  "vocation": {
+    "texte": "Périphérie proche du centre-ville et secteurs d'urbanisation récente dense : habitat à forte densité avec commerces et services. Secteurs Ubr (zones restructurées, ZAC 1 de Cogneau Lamirande, ZAC de la Cotonnière), Ubc (ZAC de Concorde Nord) et Ubd (ZAC de Copaya).",
+    "page": 42
+  },
+  "interdits": {
+    "texte": "Toute construction non visée à l'article 2, notamment carrières, activités industrielles et artisanales, camping, dépôts. En Ubr : en plus, hôtels et parcs de stationnement ; artisanat seulement sans nuisance.",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "conditions": {
+    "texte": "Admis : lotissements, habitation, hôtels, commerces, services, équipements ; artisanat ou dépôts attenants à un commerce de détail ; parkings plantés. En Ubr : constructions conformes au plan de composition des orientations d'aménagement.",
+    "page": 43
+  },
+  "acces": {
+    "texte": "Permission de voirie pour tout accès. Voies nouvelles : 5 m d'emprise pour un seul logement, 10 m au-delà. Ubr : chaussée de 4 m pour la desserte. Ubc et Ubd : plans de voirie des ZAC.",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "terrain": {
+    "texte": "Assainissement autonome seul possible : 800 m² minimum (règle supprimée par la loi ALUR).",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "emprise": {
+    "regle": "60 % de la parcelle au plus, toitures et saillies comprises. Ubr : 250 m² pour l'habitation (un tiers en R+1), 450 m² pour les autres destinations.",
+    "max_pct": 60,
+    "page": 48
+  },
+  "hauteur": {
+    "max_m": 12,
+    "egout_max_m": 6,
+    "regle": "6 m à l'égout, 12 m au point le plus haut ; Ubr : égout 7 m pour collectifs et immeubles avec commerces en pied, 6 m sinon ; Ubc : maisons 7,50 m à l'égout et 11 m au faîtage, collectifs 11,50 m et 14,50 m ; Ubd : égout 9 m pour les maisons, 13 m pour les collectifs.",
+    "page": 49
+  },
+  "recul_voie": {
+    "regle": "Habitation à 75 m de l'axe des routes nationales hors agglomération, 20 m en agglomération ; autres voies : recul de 3 à 10 m de l'alignement, jamais à moins de 7 m de l'axe ; équipements libres. Ubr : 3 m minimum. Ubc : 3 m minimum, commerces à l'alignement. Ubd : 2,50 m minimum, maisons 6 m sur la moitié au moins de la largeur de parcelle.",
+    "page": 46
+  },
+  "limites_separatives": {
+    "regle": "Pignons aveugles en limite (l'une, l'autre ou les deux) sur 15 m de profondeur depuis l'alignement ; en retrait : 3 m minimum. Ubr : 3 m en tout point hors débords. Ubc : linéaire en limite de 25 m, retrait de 2,50 m hors débords, 4 m du fond sur le front extérieur de la ZAC. Ubd : L ≥ H/2 ≥ 3 m, mitoyenneté si même typologie.",
+    "min_m": 3,
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m au moins entre deux constructions, au nu extérieur des murs.",
+    "min_m": 4,
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "aspect": {
+    "texte": "Saillies sur rue de 1,20 m au plus à partir de 3 m ; climatiseurs intégrés ; paraboles sur cour ; façades finies à dominante claire, matériaux peints ou collés et carrelage interdits. Ubc et Ubd : cahier de recommandations de la ZAC, maçonnerie enduite ou parement noble, teintes de tôle rouges ou froides, verre miroir proscrit.",
+    "pages": [
+      49,
+      50,
+      51
+    ]
+  },
+  "toiture": {
+    "texte": "Deux pans minimum de pente identique, débords de 1,20 m minimum, gouttières, teinte fixée à l'instruction. Ubc et Ubd : toits largement débordants à pente moyenne de 10° à 30°, pans simples, toitures terrasses autorisées, shingle interdit.",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 1.8,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "types": "Sur façade 1,80 m (0,60 m de soubassement, le reste ajouré) ; 2 m en limite séparative ou mitoyenneté ; tôle et récupération interdites. Ubc et Ubd : obligatoires sur l'espace public, muret de 0,60 m et dispositif ajouré, 1,80 m au plus ; en limite séparative pleines ou ajourées doublées de plantations, 1,60 à 1,80 m.",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "stationnement": {
+    "texte": "Sur la parcelle, 25 m² par place ; 2 places par logement ; commerce 1 place pour 20 m² de SHON. Ubr : 1 place par logement. Ubc et Ubd : 1 place par logement sur le lot, compléments sur l'espace public (maisons : 2 places en Ubc, 1 en Ubd).",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Surfaces libres et parkings plantés (un arbre de haute tige pour deux places).",
+    "page": 52
+  }
+}
