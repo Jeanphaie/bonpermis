@@ -1,0 +1,119 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF). Lu : chapitre UE pages 40 à 50 (pages 40, 41, 43 à 45 sans texte)",
+  "document": {
+    "nom": "PLU d'Orchies, règlement écrit (modification 2025)",
+    "partition": "DU_59449",
+    "gpu_doc_id": "fe5723e65ea53c40b4bf0b2775ac3447",
+    "fichier": "59449_reglement_20251215.pdf",
+    "communes": [
+      "Orchies"
+    ],
+    "idurba": "59449_PLU_20251215"
+  },
+  "zone": "UE",
+  "commune": "Orchies",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine à vocation économique ; secteur UEa (proximité de l'A23 et de la RD549) et secteur UEb.",
+    "page": 42
+  },
+  "interdits": {
+    "texte": "Habitation seulement pour le logement des personnes nécessaires à la surveillance ou au gardiennage ; extensions des habitations existantes et annexes de 20 m² et 4 m au faîtage admises sous condition ; hôtellerie hors UEb. Article UE 1 non lu (page 41 sans texte).",
+    "page": 42
+  },
+  "recul_voie": {
+    "regle": "10 m minimum ; 15 m de la RD938, 25 m de l'axe de la RD549, 50 m de l'axe de l'A23 ; UEa : 50 m de l'A23, 30 m stricts de la RD549, 5 m de la voie à créer",
+    "page": 46
+  },
+  "limites_separatives": {
+    "regle": "en limite dans une bande de 35 m ; en retrait L = H/2 à l'égout, 5 m minimum ; UEa : 10 m de la limite avec une parcelle d'habitation",
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "emprise": {
+    "regle": "80 % ; UEa 60 %",
+    "page": 47
+  },
+  "hauteur": {
+    "regle": "UEa 12 m au point le plus haut ; reste de la zone : 20 m à l'égout pour l'industrie, 15 m au point le plus haut pour les autres activités ; habitations R+1+C",
+    "page": 48
+  },
+  "espaces_libres": {
+    "texte": "10 % minimum de la surface du terrain en espaces verts.",
+    "page": 50
+  },
+  "vigilance": [
+    "Maison neuve non : logement de gardiennage seulement ; extensions et annexes des habitations existantes admises.",
+    "Le PDF contient de nombreuses pages image sans texte extrait (seul le tampon préfecture est lisible) : pages 16, 24, 26, 27, 29 à 32, 40, 41, 43 à 45, 51 à 56, 58 à 65, 67. Les règles qui y figurent sont inconnues de cette fiche : à lire sur le PDF avant tout dossier."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 80,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum ; 15 m de la RD938, 25 m de l'axe RD549, 50 m de l'axe A23",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite dans une bande de 35 m ; sinon L=H/2 à l'égout min 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        47
+      ],
+      "annexe_hauteur_max_m": [
+        42
+      ],
+      "recul_voie_min_m": [
+        46
+      ],
+      "limites_retrait_min_m": [
+        46
+      ],
+      "entre_constructions_min_m": [
+        47
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "recul_voie_min_m": null,
+        "recul_voie": "50 m de l'axe A23, 30 m stricts de l'axe RD549, 5 m de la voie à créer",
+        "limites_retrait_min_m": 5,
+        "limites": "L=H/2 min 5 m, 10 m de la limite avec une parcelle d'habitation",
+        "pages": {
+          "emprise_max_pct": [
+            47
+          ],
+          "hauteur_max_m": [
+            48
+          ],
+          "limites_retrait_min_m": [
+            46
+          ]
+        }
+      },
+      "UEb": {}
+    }
+  }
+}

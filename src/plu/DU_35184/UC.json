@@ -1,0 +1,120 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF). Lu : zone UC pages 29 à 40",
+  "document": {
+    "nom": "PLU de Montauban-de-Bretagne, règlement littéral (approuvé le 8 janvier 2026)",
+    "partition": "DU_35184",
+    "gpu_doc_id": "fa3ffdfe1405a86780b463f9d50466f4",
+    "fichier": "35184_reglement_20260108.pdf",
+    "communes": [
+      "Montauban-de-Bretagne"
+    ],
+    "idurba": "35184_PLU_20260108"
+  },
+  "zone": "UC",
+  "commune": "Montauban-de-Bretagne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville, secteur mixte à dominante d'habitat dense avec constructions anciennes ; sous-secteur UC1 (stationnement réduit) et UC2 (densité et mixité, absent du Géoportail).",
+    "page": 29
+  },
+  "interdits": {
+    "texte": "Activités incompatibles avec l'habitat ; ICPE à périmètre de protection ; campings et caravanes. Logement autorisé ; deux annexes au plus par logement ; commerces seulement dans la centralité commerciale du plan. Hors OAP : 15 % de logements sociaux dès 5 logements, plus 5 % d'accession aidée dès 10.",
+    "pages": [
+      29,
+      30,
+      31
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement sauf indication graphique ; retrait admis ou imposé (élément protégé, haie, extension, alignement voisin particulier, garage accolé) ; terrain en drapeau : 1 m minimum ; voies piétonnes et parcs : alignement ou 2,5 m",
+    "page": 31
+  },
+  "limites_separatives": {
+    "regle": "en limite séparative ou retrait de 1,90 m minimum ; 0 à 1,90 m admis pour continuité ou isolation par l'extérieur",
+    "page": 32
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "façade principale 9 m, construction inscrite dans deux plans à 45° partant des façades, faîtage 15 m ; annexes 3,5 m au faîtage",
+    "page": 32
+  },
+  "toiture": {
+    "texte": "Ardoise naturelle, pentes 35° à 45° ; toits terrasses ou faible pente (3 % max) sur 50 % au plus de l'emprise, masqués par acrotère ; tuile rouge et bac acier proscrits pour l'habitation.",
+    "page": 34
+  },
+  "clotures": {
+    "texte": "Sur voie : mur prolongeant le bâti, ou mur bahut de 0,50 m en moyenne surmonté d'une grille ou claire-voie (doublée d'une haie possible) ; 1,50 m au total. En limite séparative : 2 m maximum, mur bahut de 0,30 m au plus surmonté de claire-voie ou panneaux bois, ou claire-voie seule, ou mur prolongeant le bâti ; plaques et poteaux béton exclus.",
+    "page": 35
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de biotope par surface (CBS) minimal 0,1.",
+    "page": 35
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 70 m² de surface de plancher, 1 minimum par logement ; UC1 : 0,60 place par logement ; logement aidé : 1 place.",
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "vigilance": [
+    "Le CBS n'est pas un pourcentage de pleine terre (pondération des surfaces).",
+    "Dispositions générales (pages 4 à 27) à croiser : zones humides, zones inondables, risque industriel (UA, 1AUA, A, N), PAPAG (servitude de projet de 5 ans, extensions de 40 m² au plus), haies et EBC (5 m du tronc), cours d'eau (10 m de la berge).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement sauf indication graphique ou cas de retrait listés",
+    "limites_retrait_min_m": 1.9,
+    "limites": "en limite séparative ou retrait de 1,90 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "ardoise, 35° à 45° ; terrasse sur 50 % de l'emprise au plus",
+    "stationnement_logement": "1 place par 70 m² de surface de plancher, 1 minimum par logement",
+    "valeurs_au_plan": [
+      "recul_voie"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        32
+      ],
+      "hauteur_egout_max_m": [
+        32
+      ],
+      "annexe_hauteur_max_m": [
+        32
+      ],
+      "limites_retrait_min_m": [
+        32
+      ],
+      "cloture_voie_max_m": [
+        35
+      ],
+      "cloture_limite_max_m": [
+        35
+      ]
+    },
+    "secteurs": {
+      "UC1": {
+        "stationnement_logement": "0,60 place par logement"
+      }
+    }
+  }
+}

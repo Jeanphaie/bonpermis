@@ -1,0 +1,136 @@
+{
+ "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Lu : sommaire et chapitres des zones U et AU (pages 9 à 131), en ciblant les articles 1, 2, 6, 7, 8, 9, 10, 11 (toitures, clôtures) et 12. Pages OCR 152 à 158 (annexes) non utilisées. Le règlement du PPRI (60509_reglement_ppri) n'a pas été lu.",
+ "document": {
+  "nom": "PLU de Pont-Sainte-Maxence, règlement écrit (modification n°3 et mises à jour, version du 08/10/2025)",
+  "partition": "DU_60509",
+  "gpu_doc_id": "90c33b50b6dac50d4f2c5f6947fef89c",
+  "fichier": "60509_reglement_20251008.pdf",
+  "approbation": "2025-10-08",
+  "communes": [
+   "Pont-Sainte-Maxence"
+  ],
+  "idurba": "60509_PLU_20251008"
+ },
+ "zone": "UD",
+ "commune": "Pont-Sainte-Maxence",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Habitat pavillonnaire ; secteur UDe (îlot d'activité rue d'Halatte) ; secteur UDdj (lotissement des Jonquilles, prescriptions d'aspect propres)",
+  "page": 42
+ },
+ "interdits": {
+  "texte": "ICPE, industrie, entrepôts (hors UDe), nuisances, dépôts, agricole, camping, HLL, carrières",
+  "pages": [
+   42
+  ]
+ },
+ "recul_voie": {
+  "regle": "Retrait de 5 m minimum ; habitation dans une bande de 25 m depuis la voie publique",
+  "pages": [
+   45
+  ]
+ },
+ "limites_separatives": {
+  "regle": "En limite autorisé ; sinon 3 m minimum",
+  "pages": [
+   46
+  ]
+ },
+ "entre_constructions": {
+  "regle": "4 m si non accolées",
+  "page": 46
+ },
+ "emprise": {
+  "regle": "30 % pour l'habitation et ses annexes (100 m² minimum sur un terrain déjà bâti) ; UDdj et UDe non réglementé",
+  "page": 46
+ },
+ "hauteur": {
+  "regle": "10 m au faîtage (R+C ou R+1)",
+  "pages": [
+   47
+  ]
+ },
+ "toiture": {
+  "texte": "Habitations : pente de 40 à 45° (30° minimum pour les constructions en R+2) ; toits terrasses et vérandas exceptés",
+  "page": 48
+ },
+ "clotures": {
+  "texte": "Sur rue : 1,50 m maximum, minérale ou végétale ; en limite séparative : 2 m maximum",
+  "page": 49
+ },
+ "stationnement": {
+  "texte": "1 place par tranche de 50 m² de surface de plancher, minimum 2 places par logement (1 par logement aidé)",
+  "page": 49
+ },
+ "vigilance": [
+  "PPRI de l'Oise : règlement séparé (60509_reglement_ppri), à vérifier pour tout terrain en zone inondable.",
+  "Périmètres de protection des monuments historiques (avis de l'ABF) et éléments bâtis ou naturels protégés au plan.",
+  "Dépassement de hauteur admis pour raisons techniques ; extension d'un bâtiment plus haut limitée à sa hauteur.",
+  "Opérations de 2 logements et plus : 1 stationnement vélo sécurisé par logement.",
+  "Maison neuve possible (zone pavillonnaire), dans la bande de 25 m.",
+  "UDdj : vérandas de 25 m² au plus et prescriptions d'aspect propres (volets, enduits).",
+  "UDe : secteur d'activité ; l'article 2 vise les logements de surveillance mais n'interdit pas l'habitation : à confirmer."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": 30,
+  "hauteur_max_m": 10,
+  "hauteur_point": "faitage",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": "R+1+C",
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 5,
+  "recul_voie": "5 m minimum ; bande constructible de 25 m",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite ou 3 m minimum",
+  "entre_constructions_min_m": 4,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 1.5,
+  "cloture_limite_max_m": 2,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": "autorise",
+  "pente_toit": "40 à 45° (30° minimum en R+2)",
+  "stationnement_logement": "1 place par tranche de 50 m² de surface de plancher, minimum 2 places par logement (1 par logement aidé)",
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    46
+   ],
+   "hauteur_max_m": [
+    47
+   ],
+   "recul_voie_min_m": [
+    45
+   ],
+   "limites_retrait_min_m": [
+    46
+   ],
+   "entre_constructions_min_m": [
+    46
+   ],
+   "cloture_voie_max_m": [
+    49
+   ],
+   "cloture_limite_max_m": [
+    49
+   ]
+  },
+  "secteurs": {
+   "UDdj": {
+    "emprise_max_pct": null,
+    "pages": {}
+   },
+   "UDe": {
+    "emprise_max_pct": null,
+    "habitation_neuve": "conditions",
+    "pages": {}
+   }
+  }
+ }
+}

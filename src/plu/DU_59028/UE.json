@@ -1,0 +1,162 @@
+{
+  "_doc": "Fiche zone UE rédigée par Claude (agent) à partir du texte extrait du règlement (59028_reglement_20251016.pdf). Pages = pages du PDF. Lu : lexique (p.2 et 3) et la section de la zone en entier, sous-section 3 (réseaux) survolée. Page 1 (garde) en OCR, sans règle.",
+  "document": {
+    "nom": "PLU d'Auby, règlement écrit (version du 16/10/2025, PLU approuvé le 17/12/2018)",
+    "partition": "DU_59028",
+    "gpu_doc_id": "45cfc22b3d242898d0efa7961997c4d2",
+    "fichier": "59028_reglement_20251016.pdf",
+    "communes": [
+      "Auby"
+    ],
+    "idurba": "59028_PLU_20251016",
+    "approbation": "2025-10-16"
+  },
+  "zone": "UE",
+  "commune": "Auby",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine économique et ses secteurs UEa (Prés Loribes), UEm, UEu, UEub2, UEuR, UEur1, UEur2, UEur3 (site Nyrstar Umicore et PPRT), UEupv (parc photovoltaïque)",
+    "page": 16
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière, hébergement hôtelier, logement sauf logement de fonction",
+    "pages": [
+      16,
+      17
+    ]
+  },
+  "admis_sous_conditions": {
+    "texte": "Logement et extension de logement seulement pour les personnes nécessaires à la direction, au gardiennage ou à la surveillance ; ICPE en UE et UEa ; UEu et secteurs du PPRT : installations liées à Umicore, travaux de réduction du risque seulement en UEuR, UEur1, UEur2, UEur3 ; UEupv : centrales photovoltaïques seulement",
+    "pages": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 23
+  },
+  "hauteur": {
+    "max_m": 20,
+    "mesure": "à l'égout du toit",
+    "exceptions": "UEupv : 3 m ; Sous les couloirs de lignes EDF : 8 m au plus en tout point.",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "recul_voie": {
+    "regle": "15 m de l'alignement de la déviation RD 120 ; 5 m de la limite d'emprise des autres voies ; 10 m du canal et des voies ferrées",
+    "min_m": 5,
+    "page": 23
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum des limites de zone ; des limites de parcelle L = H/2 (égout), 5 m minimum, ou en limite avec adossement et mur coupe-feu",
+    "min_m": 5,
+    "page": 23
+  },
+  "entre_constructions": {
+    "regle": "H/2 du moins élevé, 4 m minimum",
+    "min_m": 4,
+    "page": 24
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "2 m au plus sauf nécessité de l'activité ; UEupv : passages à faune",
+    "page": 25
+  },
+  "espaces_libres": {
+    "texte": "10 % d'espaces verts par parcelle ; 1 arbre pour 50 m² d'espace libre",
+    "page": 25
+  },
+  "vigilance": [
+    "Zone d'activités : pas de maison, logement de fonction seulement.",
+    "Secteurs du PPRT Nyrstar (UEuR, UEur1 à 3, UEub2) : constructions très limitées et attestation de vulnérabilité exigée.",
+    "Gonflement des argiles : prescriptions constructives (fondations de 0,80 à 1,20 m, chaînages) dans tout le règlement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 20,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'emprise ; 15 m de la déviation RD 120",
+    "limites_retrait_min_m": 5,
+    "limites": "L=H/2 min 5 m, ou en limite avec adossement",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        22
+      ],
+      "recul_voie_min_m": [
+        23
+      ],
+      "limites_retrait_min_m": [
+        23
+      ],
+      "entre_constructions_min_m": [
+        24
+      ],
+      "cloture_voie_max_m": [
+        25
+      ],
+      "cloture_limite_max_m": [
+        25
+      ]
+    },
+    "secteurs": {
+      "UEa": {},
+      "UEm": {},
+      "UEu": {},
+      "UEub2": {
+        "precisions": "PPRT : renforcement contre la surpression"
+      },
+      "UEuR": {
+        "extension_habitation": "non",
+        "precisions": "PPRT zone R : seulement travaux liés à l'établissement à risque, clôtures, mise aux normes"
+      },
+      "UEur1": {
+        "extension_habitation": "non",
+        "precisions": "PPRT r1 : réduction du risque, ouvrages techniques"
+      },
+      "UEur2": {
+        "extension_habitation": "non",
+        "precisions": "PPRT r2 : réduction du risque, équipements"
+      },
+      "UEur3": {
+        "extension_habitation": "non",
+        "precisions": "PPRT r3 : réduction du risque, équipements, mise aux normes"
+      },
+      "UEupv": {
+        "hauteur_max_m": 3,
+        "extension_habitation": "non",
+        "pages": {
+          "hauteur_max_m": [
+            23
+          ]
+        },
+        "precisions": "centrales photovoltaïques au sol seulement"
+      }
+    }
+  }
+}
