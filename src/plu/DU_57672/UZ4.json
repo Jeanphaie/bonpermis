@@ -1,0 +1,143 @@
+{
+  "_doc": "Règlement entièrement scanné : toutes les pages sont des pages [OCR] (chiffres relus, mais à confirmer sur le PDF). Lu : chapitre UZ4 p. 108 à 122 (p. 115 à 122 croquis et liste d'essences).",
+  "document": {
+    "nom": "PLU de Thionville, règlement écrit (à jour de la modification n° 6)",
+    "partition": "DU_57672",
+    "gpu_doc_id": "5af7209d8965c19f431341c2f3c20a64",
+    "fichier": "57672_reglement_20260428.pdf",
+    "approbation": "2026-04-28",
+    "communes": [
+      "Thionville"
+    ],
+    "idurba": "57672_PLU_20260428"
+  },
+  "zone": "UZ4",
+  "commune": "Thionville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC de Cormontaigne : ZC équipements universitaires et de formation, ZD berges du canal et voies.",
+    "page": 108
+  },
+  "interdits": {
+    "texte": "Habitation ; artisanat, industrie, commerce, agriculture ; entrepôts ; HLL ; campings ; dépôts ; étangs et carrières ; ZD : tout ce qui n'est pas cité",
+    "pages": [
+      108,
+      109
+    ]
+  },
+  "admis_sous_conditions": {
+    "texte": "ZC : enseignement, recherche, logements du personnel, chambres d'hôtes et résidences hôtelières, loisirs liés. ZD : constructions publiques, parkings publics.",
+    "page": 109
+  },
+  "emprise": {
+    "regle": "ZC 60 % (70 % pour un plan masse commun) ; ZD sans prescription",
+    "page": 112
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "ZC 22 m hors tout depuis le terrain naturel (R+5), minimum 12 m ; ZD sans prescription",
+    "page": 112
+  },
+  "recul_voie": {
+    "regle": "selon les indications du document graphique",
+    "page": 111
+  },
+  "limites_separatives": {
+    "regle": "L = H/2, 3 m minimum ; jointif si plan masse commun",
+    "min_m": 3,
+    "page": 111
+  },
+  "entre_constructions": {
+    "regle": "4 m si baies",
+    "page": 111
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "types": "déconseillées ; sur voies muret 0,60 m et grille, 2 m au total",
+    "page": 113
+  },
+  "aspect": {
+    "texte": "Toitures non visibles en général ; peinture sur parement brut interdite.",
+    "pages": [
+      112,
+      113
+    ]
+  },
+  "stationnement": {
+    "texte": "Stationnement non visible des voies, regroupé sur l'esplanade.",
+    "page": 113
+  },
+  "espaces_libres": {
+    "texte": "25 % d'espaces paysagers, 1 arbre pour 100 m²",
+    "page": 113
+  },
+  "vigilance": [
+    "Habitation interdite (logements du personnel en ZC seulement).",
+    "Implantation sur voie fixée par le document graphique.",
+    "PLU ancien format (articles 1 à 16). Hauteur mesurée en principe du niveau moyen du terrain d'assiette au point le plus haut (faîtage ou acrotère), lexique p. 9, sauf règle propre à la zone.",
+    "Petite construction (lexique p. 12) : emprise inférieure à 40 m² et hauteur au plus 3,50 m hors tout.",
+    "Secteurs inondables : PPRI à vérifier. Aléa retrait-gonflement des argiles et sismique signalés au caractère de plusieurs zones."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon le document graphique",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2, 3 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        111
+      ],
+      "cloture_voie_max_m": [
+        113
+      ],
+      "mur_plein_max_m": [
+        113
+      ]
+    },
+    "secteurs": {
+      "UZ4-ZC": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 22,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            112
+          ],
+          "hauteur_max_m": [
+            112
+          ]
+        }
+      },
+      "UZ4-ZD": {
+        "limites_retrait_min_m": null,
+        "limites": "sans prescription",
+        "pages": {}
+      }
+    }
+  }
+}
