@@ -1,0 +1,362 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement écrit du Géoportail (97422_reglement_20230811.pdf, 137 pages ; seule la page 117, schéma de l'annexe, est en OCR et n'a pas servi). Pages = pages du PDF (pagination imprimée = page PDF moins 2). Lu en entier : titre I (p.5-9), chapitres Ua, Ub, Uc, Ud, Ue (p.11-83, comparés ligne à ligne), zone AU indicée (p.85-89), annexe (p.118-137 : dégagements de visibilité, servitude des ravines, liste des voies). Non lus : règlement graphique, PPRN et PPRT, OAP sauf leur liste. Règlement à l'ancienne (articles 1 à 14).",
+  "document": {
+    "nom": "PLU du Tampon, règlement écrit",
+    "partition": "DU_97422",
+    "gpu_doc_id": "3bd1b9d43addd334e64405c82343c405",
+    "idurba": "97422_PLU_20230811",
+    "fichier": "97422_reglement_20230811.pdf",
+    "approbation": "2023-08-11",
+    "approbation_initiale": "2018-12-08",
+    "approbation_a_verifier": "la page de garde du règlement (p.1) ne mentionne que l'approbation du 08/12/2018 ; la date du 11/08/2023 vient de l'idurba du Géoportail (procédure postérieure non nommée dans le texte)",
+    "communes": [
+      "Le Tampon"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Le Tampon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'urbanisation prioritaire du SAR, à aménager avant toute nouvelle extension. Constructions admises lors d'une opération d'aménagement d'ensemble ou au fur et à mesure des équipements internes. Le règlement applicable est celui de la zone U indiquée par l'indice (a = Ua, b = Ub, c = Uc, d = Ud, e = Ue ; to et cto = secteur Ucto)",
+    "pages": [
+      7,
+      85
+    ]
+  },
+  "autorises_sous_conditions": {
+    "texte": "Occupations admises par la zone U de l'indice, à condition de réaliser les infrastructures de desserte (voirie, réseaux, incendie), de respecter les OAP, et les densités minimales : 1AUa/2AUa 50 log/ha ; b et c : 50 log/ha au pôle secondaire, 30 en ville relais ; c : 20 log/ha ; d : 10 log/ha",
+    "pages": [
+      86,
+      87
+    ]
+  },
+  "regle_renvoi": {
+    "texte": "Articles 1 et 3 à 14 : se reporter au règlement de la zone U indiquée en indice et aux OAP ; zone AUto : règlement du secteur Ucto",
+    "pages": [
+      86,
+      87,
+      88,
+      89
+    ]
+  },
+  "oap": {
+    "texte": "OAP sectorielles (Bérive, Bourg Murat, Bois Court, 23e km, Pont d'Yves, Trois Mares, chemin Isautier, ZAC Paul Badré-Université, Terrain Fleury, 19e km, belvédère de Bois Court) fixant notamment des densités de 20 à 50 logements par hectare",
+    "pages_oap": [
+      4
+    ]
+  },
+  "vigilance": [
+    "PPRN inondation et mouvement de terrain (20/10/2017) et PPRT du dépôt de munitions de la Plaine des Cafres (31/10/2016) s'imposent au PLU (p.9 et article 1 de la zone).",
+    "Aléa inondation du STPC repéré au plan : plancher bas à +1 m du point haut du terrain naturel, sous-sols interdits ; hauteur alors mesurée depuis le plancher bas.",
+    "Ravines et cours d'eau : construction interdite dans les 10 m du bord des ravines (servitude de passage, p.6 et schéma p.118).",
+    "Hors agglomération repérée au plan : recul de 75 m de l'axe des routes concernées (L.111-6).",
+    "Article R.151-21 alinéa 3 écarté : en lotissement ou division, les règles s'apprécient lot par lot (p.9).",
+    "Clôtures soumises à déclaration préalable (délibération du 26/07/2014).",
+    "Terrain d'angle : dégagement de visibilité imposé aux clôtures et constructions (schéma p.118).",
+    "Les valeurs des secteurs reprennent celles de la zone U de l'indice ; vérifier l'OAP du secteur, qui peut imposer voies, densité et formes.",
+    "Maison neuve : sous conditions (desserte, compatibilité OAP, densité minimale qui rend la maison isolée difficile en a, b, c) ; non en AUe et dans les secteurs touristiques to et cto."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon la zone U de l'indice",
+    "limites_retrait_min_m": null,
+    "limites": "selon la zone U de l'indice",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUa": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 25,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 21,
+        "recul_voie": "à l'alignement ou à 4 m minimum de l'emprise de la voie (ou de l'emplacement réservé) ; RD3 entre la RN3 et la Ravine Blanche : 10,50 m de l'axe",
+        "limites_retrait_min_m": 3,
+        "limites": "sur deux limites, une seule ou en retrait de 3 m minimum ; 18 m de profondeur au plus sur la limite ; angle de deux limites interdit (3 m libres) ; étages en retrait à 3 m ; dans une bande de 3,60 m le long des limites séparatives : 18 m au plus (Uav : 13 m)",
+        "entre_constructions_min_m": 3,
+        "pleine_terre_min_pct": 15,
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 1,
+        "toit_plat": "conditions",
+        "pente_toit": "30 % à 100 % sur au moins 60 % de l'emprise ; terrasse possible sur le reste",
+        "stationnement_logement": "maison individuelle : 1 place par logement ; collectif : 0,5 par chambre ou studio, 1 par 2 pièces, 1,5 par 3 pièces et plus ; lotissement ou opération de plus de 5 lots ou logements : 1,5 par logement dont 0,5 hors espaces privatifs ; logement aidé : 1 place au plus",
+        "pages": {
+          "hauteur_max_m": [
+            18
+          ],
+          "hauteur_egout_max_m": [
+            18
+          ],
+          "limites_retrait_min_m": [
+            16,
+            17
+          ],
+          "entre_constructions_min_m": [
+            17
+          ],
+          "pleine_terre_min_pct": [
+            24,
+            25
+          ],
+          "cloture_voie_max_m": [
+            21
+          ],
+          "mur_plein_max_m": [
+            21
+          ]
+        },
+        "precisions": "règles de la zone Ua ; densité minimale : 50 logements par hectare minimum"
+      },
+      "1AUb": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 17,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 13,
+        "annexe_hauteur_max_m": 3.5,
+        "recul_voie": "à l'alignement ou à 4 m minimum de l'emprise de la voie (ou de l'emplacement réservé)",
+        "limites_retrait_min_m": 3,
+        "limites": "sur deux limites, une seule ou en retrait de 3 m minimum ; 18 m de profondeur au plus sur la limite ; angle de deux limites interdit (3 m libres) ; étages en retrait à 3 m ; dans une bande de 3,60 m le long des limites latérales : 10 m au plus",
+        "entre_constructions_min_m": 3,
+        "pleine_terre_min_pct": 25,
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 1,
+        "toit_plat": "conditions",
+        "pente_toit": "30 % à 100 % sur au moins 60 % de l'emprise ; terrasse possible sur le reste",
+        "stationnement_logement": "maison individuelle : 1 place par logement ; collectif : 0,5 par chambre ou studio, 1 par 2 pièces, 1,5 par 3 pièces et plus ; lotissement ou opération de plus de 5 lots ou logements : 1,5 par logement dont 0,5 hors espaces privatifs ; logement aidé : 1 place au plus",
+        "pages": {
+          "hauteur_max_m": [
+            33
+          ],
+          "hauteur_egout_max_m": [
+            33
+          ],
+          "limites_retrait_min_m": [
+            31,
+            32
+          ],
+          "entre_constructions_min_m": [
+            32
+          ],
+          "pleine_terre_min_pct": [
+            39,
+            40
+          ],
+          "cloture_voie_max_m": [
+            36
+          ],
+          "mur_plein_max_m": [
+            36
+          ],
+          "annexe_hauteur_max_m": [
+            33
+          ]
+        },
+        "precisions": "règles de la zone Ub ; densité minimale : 50 log/ha au pôle secondaire, 30 log/ha en ville relais"
+      },
+      "1AUc": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "annexe_hauteur_max_m": 3.5,
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum de l'emprise de la voie (ou de l'emplacement réservé)",
+        "limites_retrait_min_m": 3,
+        "limites": "sur deux limites, une seule ou en retrait de 3 m minimum ; 18 m de profondeur au plus sur la limite ; angle de deux limites interdit (3 m libres) ; étages en retrait à 3 m ; dans une bande de 3,60 m le long des limites latérales : 6 m au plus",
+        "entre_constructions_min_m": 3,
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 1,
+        "toit_plat": "conditions",
+        "pente_toit": "30 % à 100 % sur au moins 60 % de l'emprise ; terrasse possible sur le reste",
+        "stationnement_logement": "maison individuelle : 1 place par logement ; collectif : 0,5 par chambre ou studio, 1 par 2 pièces, 1,5 par 3 pièces et plus ; lotissement ou opération de plus de 5 lots ou logements : 1,5 par logement dont 0,5 hors espaces privatifs ; logement aidé : 1 place au plus",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "hauteur_egout_max_m": [
+            48
+          ],
+          "limites_retrait_min_m": [
+            46
+          ],
+          "entre_constructions_min_m": [
+            47
+          ],
+          "pleine_terre_min_pct": [
+            54,
+            55
+          ],
+          "cloture_voie_max_m": [
+            51
+          ],
+          "mur_plein_max_m": [
+            51
+          ],
+          "annexe_hauteur_max_m": [
+            48
+          ],
+          "recul_voie_min_m": [
+            45
+          ]
+        },
+        "precisions": "règles de la zone Uc ; densité minimale : 50 log/ha au pôle secondaire, 30 en ville relais, 20 ailleurs (le texte liste les trois cas)"
+      },
+      "1AUcto": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "annexe_hauteur_max_m": 3.5,
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum de l'emprise de la voie (ou de l'emplacement réservé)",
+        "limites_retrait_min_m": 3,
+        "limites": "sur deux limites, une seule ou en retrait de 3 m minimum ; 18 m de profondeur au plus sur la limite ; angle de deux limites interdit (3 m libres) ; étages en retrait à 3 m ; dans une bande de 3,60 m le long des limites latérales : 6 m au plus",
+        "entre_constructions_min_m": 3,
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 1,
+        "toit_plat": "conditions",
+        "pente_toit": "30 % à 100 % sur au moins 60 % de l'emprise ; terrasse possible sur le reste",
+        "stationnement_logement": "maison individuelle : 1 place par logement ; collectif : 0,5 par chambre ou studio, 1 par 2 pièces, 1,5 par 3 pièces et plus ; lotissement ou opération de plus de 5 lots ou logements : 1,5 par logement dont 0,5 hors espaces privatifs ; logement aidé : 1 place au plus",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "hauteur_egout_max_m": [
+            48
+          ],
+          "limites_retrait_min_m": [
+            46
+          ],
+          "entre_constructions_min_m": [
+            47
+          ],
+          "pleine_terre_min_pct": [
+            54,
+            55
+          ],
+          "cloture_voie_max_m": [
+            51
+          ],
+          "mur_plein_max_m": [
+            51
+          ],
+          "annexe_hauteur_max_m": [
+            48
+          ],
+          "recul_voie_min_m": [
+            45
+          ]
+        },
+        "precisions": "règles du secteur Ucto : tourisme et loisirs seulement, logement de gardien de 100 m² au plus"
+      },
+      "1AUe": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum",
+        "limites_retrait_min_m": 3,
+        "limites": "sur deux limites possible, sinon 3 m minimum",
+        "entre_constructions_min_m": 3,
+        "cloture_voie_max_m": 2,
+        "toit_plat": "conditions",
+        "pente_toit": "30 % à 100 % sur 60 % de l'emprise, sauf bâtiments d'activité de plus de 200 m²",
+        "pages": {
+          "hauteur_max_m": [
+            77
+          ],
+          "recul_voie_min_m": [
+            75
+          ],
+          "limites_retrait_min_m": [
+            76
+          ],
+          "entre_constructions_min_m": [
+            76
+          ],
+          "cloture_voie_max_m": [
+            80
+          ]
+        },
+        "precisions": "règles de la zone Ue ; densité minimale : sans objet (activités)"
+      },
+      "1AUto": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 9,
+        "annexe_hauteur_max_m": 3.5,
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum de l'emprise de la voie (ou de l'emplacement réservé)",
+        "limites_retrait_min_m": 3,
+        "limites": "sur deux limites, une seule ou en retrait de 3 m minimum ; 18 m de profondeur au plus sur la limite ; angle de deux limites interdit (3 m libres) ; étages en retrait à 3 m ; dans une bande de 3,60 m le long des limites latérales : 6 m au plus",
+        "entre_constructions_min_m": 3,
+        "pleine_terre_min_pct": 30,
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 1,
+        "toit_plat": "conditions",
+        "pente_toit": "30 % à 100 % sur au moins 60 % de l'emprise ; terrasse possible sur le reste",
+        "stationnement_logement": "maison individuelle : 1 place par logement ; collectif : 0,5 par chambre ou studio, 1 par 2 pièces, 1,5 par 3 pièces et plus ; lotissement ou opération de plus de 5 lots ou logements : 1,5 par logement dont 0,5 hors espaces privatifs ; logement aidé : 1 place au plus",
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "hauteur_egout_max_m": [
+            48
+          ],
+          "limites_retrait_min_m": [
+            46
+          ],
+          "entre_constructions_min_m": [
+            47
+          ],
+          "pleine_terre_min_pct": [
+            54,
+            55
+          ],
+          "cloture_voie_max_m": [
+            51
+          ],
+          "mur_plein_max_m": [
+            51
+          ],
+          "annexe_hauteur_max_m": [
+            48
+          ],
+          "recul_voie_min_m": [
+            45
+          ]
+        },
+        "precisions": "règles du secteur Ucto : tourisme et loisirs seulement, logement de gardien de 100 m² au plus"
+      }
+    }
+  }
+}
