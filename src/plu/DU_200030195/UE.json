@@ -1,0 +1,773 @@
+{
+  "_doc": "Fiche zone UE du PLUi de la Métropole Nice Côte d'Azur, établie par Claude (agent) à partir du texte extrait du règlement écrit (200030195_reglement_20260727, 1 867 pages, sans page OCR). Lu : articles 2.1 de chaque sous-zone, et de façon ciblée 1.1-1.2 (destinations), 2.2 (clôtures), 2.4 (espaces verts), 2.5 (stationnement). Pages 577 à 720 et suivantes.",
+  "document": {
+    "nom": "PLUi Métropole Nice Côte d'Azur (PLUm), règlement écrit, modification simplifiée n°3",
+    "partition": "DU_200030195",
+    "gpu_doc_id": "9182e7f5d0c8c23c96dbf6d54afffaae",
+    "idurba": "200030195_PLUi_20260727",
+    "fichier": "200030195_reglement_20260727.pdf",
+    "communes": [
+      "Aspremont",
+      "Bairols",
+      "Beaulieu-sur-Mer",
+      "Belvédère",
+      "La Bollène-Vésubie",
+      "Bonson",
+      "Le Broc",
+      "Cagnes-sur-Mer",
+      "Cap-d'Ail",
+      "Carros",
+      "Castagniers",
+      "Châteauneuf-Villevieille",
+      "Clans",
+      "Colomars",
+      "Drap",
+      "Duranus",
+      "Èze",
+      "Falicon",
+      "Gattières",
+      "La Gaude",
+      "Gilette",
+      "Ilonse",
+      "Isola",
+      "Lantosque",
+      "Levens",
+      "Marie",
+      "Nice",
+      "Rimplas",
+      "Roquebillière",
+      "La Roquette-sur-Var",
+      "Roubion",
+      "Roure",
+      "Saint-André-de-la-Roche",
+      "Saint-Blaise",
+      "Saint-Dalmas-le-Selvage",
+      "Saint-Étienne-de-Tinée",
+      "Saint-Jean-Cap-Ferrat",
+      "Saint-Jeannet",
+      "Saint-Laurent-du-Var",
+      "Saint-Martin-du-Var",
+      "Saint-Martin-Vésubie",
+      "Saint-Sauveur-sur-Tinée",
+      "La Tour",
+      "Tournefort",
+      "Tourrette-Levens",
+      "La Trinité",
+      "Utelle",
+      "Valdeblore",
+      "Venanson",
+      "Vence",
+      "Villefranche-sur-Mer"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Métropole Nice Côte d'Azur (51 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Équipements d'intérêt collectif et services publics (UEa à UEv)",
+    "page": 6
+  },
+  "sous_zones": {
+    "UEa": 577,
+    "UEb": 590,
+    "UEc": 598,
+    "UEd": 606,
+    "UEe": 617,
+    "UEf": 625,
+    "UEg": 633,
+    "UEh": 641,
+    "UEi": 649,
+    "UEj": 657,
+    "UEk": 666,
+    "UEl": 676,
+    "UEm": 686,
+    "UEn": 695,
+    "UEp": 703,
+    "UEq": 711,
+    "UEr": 720,
+    "UEk1": 666,
+    "UEm1": 686
+  },
+  "vigilance": [
+    "PLUi métropolitain : chaque article donne une règle générale puis des « spécificités locales » propres à certaines communes, qui se substituent à la règle générale (dispositions générales, article 2, p.5). Les valeurs chiffrées des secteurs sont celles de la règle générale ; les écarts communaux principaux sont dans emprise_texte, hauteur_texte, recul_voie, limites et precisions, mais pas tous : relire la sous-zone pour la commune du projet.",
+    "Règles de toiture, façades et menuiseries (article 2.2) différentes selon que la commune est du Littoral, du Moyen-Pays ou du Haut-Pays (dispositions générales, article 40) ; cahier de prescriptions architecturales et nuancier métropolitain applicables.",
+    "Trame verte et bleue (document n°5) : en zone 4, mur-bahut des clôtures 0,50 m maximum avec passages pour la petite faune ; recul de 5 m de l'axe et 3 m des berges des cours d'eau ; vallons repérés : bande non aedificandi de 2,50 m de part et d'autre de l'axe.",
+    "Risques : dans les périmètres des PPR (inondation, mouvements de terrain, incendie de forêt, séisme) le PPR s'impose ; nombreux PPR annexés selon la commune. Plan d'exposition au bruit (aéroport) : conditions d'isolation.",
+    "Piscines : 3 m minimum des voies et des limites séparatives comptés depuis le bassin (règle générale ; 5 m des voies à Saint-Laurent-du-Var).",
+    "Le Vieux-Nice (secteur sauvegardé, PSMV) n'est pas couvert par ce règlement. L'AVAP/SPR de Nice et les abords de monuments historiques s'ajoutent (avis de l'architecte des Bâtiments de France).",
+    "Mixité sociale : secteurs à pourcentage de logements sociaux et emplacements réservés pour logement (document n°7). Majoration de stationnement visiteur dans plusieurs communes.",
+    "Loi Littoral et loi Montagne applicables selon la commune (DTA des Alpes-Maritimes).",
+    "Lecture automatique d'un document de 1 867 pages : les pages citées sont celles du PDF du règlement ; schémas non vus."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon la sous-zone, voir secteurs",
+    "limites_retrait_min_m": null,
+    "limites": "selon la sous-zone, voir secteurs",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "variable selon la sous-zone et la commune (article 2.5 de chaque sous-zone)",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UEa": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé ; Cap-d'Ail, Saint-André-de-la-Roche 50 % ; La Gaude 15 %",
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "hauteur_texte": "15 m à l'égout ; La Gaude 17 m ; Colomars frontale 12 m",
+        "recul_voie": "à l'alignement ou 5 m minimum ; Colomars 3 m ; Saint-André-de-la-Roche 8 m",
+        "limites_retrait_min_m": 4,
+        "limites": "sur une ou deux limites, sinon H/2 min 4 m ; Saint-Laurent-du-Var 5 m",
+        "pleine_terre_min_pct": 15,
+        "pleine_terre": "15% au moins de la superficie du terrain doit être aménagé en espaces verts de pleine terre. 60% des espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.585)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Nice : les murs-bahuts sont limités à 0.80 m. - Saint-Jeannet : les murs-bahuts sont limités à 0,70 m. - Saint-Laurent du Var : les murs-bahuts sont limités à 0.60 m et les clôtures pleines sont autorisées si elles répondent au caractère spécifique",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            577
+          ],
+          "limites_retrait_min_m": [
+            580
+          ],
+          "pleine_terre_min_pct": [
+            584
+          ],
+          "cloture_voie_max_m": [
+            583
+          ],
+          "cloture_limite_max_m": [
+            583
+          ],
+          "mur_plein_max_m": [
+            583
+          ],
+          "piscine_limite_min_m": [
+            580
+          ]
+        }
+      },
+      "UEb": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 13.5,
+        "hauteur_point": "egout",
+        "recul_voie": "9 m des voies communales, 8 m des voies privées, 4 m des chemins piétons et cycles",
+        "limites_retrait_min_m": 4,
+        "limites": "sur une ou deux limites, sinon 4 m minimum",
+        "pleine_terre": "50% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.594)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            590
+          ],
+          "hauteur_max_m": [
+            590
+          ],
+          "limites_retrait_min_m": [
+            590
+          ],
+          "cloture_voie_max_m": [
+            592
+          ],
+          "cloture_limite_max_m": [
+            592
+          ],
+          "mur_plein_max_m": [
+            592
+          ],
+          "piscine_limite_min_m": [
+            590
+          ]
+        }
+      },
+      "UEc": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 50,
+        "emprise_texte": "50 % ; Eze non réglementé",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_texte": "12 m à l'égout ; Eze 10,50 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m ; Cap-d'Ail non réglementé",
+        "limites_retrait_min_m": 4,
+        "limites": "H/2 min 4 m",
+        "pleine_terre": "15% au moins de la superficie du terrain doit être aménagé en espaces verts de pleine terre. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.602)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            598
+          ],
+          "hauteur_max_m": [
+            598
+          ],
+          "recul_voie_min_m": [
+            598
+          ],
+          "limites_retrait_min_m": [
+            599
+          ],
+          "cloture_voie_max_m": [
+            600
+          ],
+          "cloture_limite_max_m": [
+            600
+          ],
+          "mur_plein_max_m": [
+            600
+          ],
+          "piscine_limite_min_m": [
+            599
+          ]
+        }
+      },
+      "UEd": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_texte": "12 m à l'égout ; Tourrette-Levens 10 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "pleine_terre": "50% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.613)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Nice : les murs-bahuts sont limités à une hauteur de 0.80 m. - Tourrette-Levens : si la clôture est constituée d’un grillage, il ne devra pas être doublé d’arbustes. L’espace entre le sol et le bas de cette clôture devra être de 25 cm. Les murs de",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            606
+          ],
+          "hauteur_max_m": [
+            606
+          ],
+          "recul_voie_min_m": [
+            607
+          ],
+          "limites_retrait_min_m": [
+            608
+          ],
+          "cloture_voie_max_m": [
+            611
+          ],
+          "cloture_limite_max_m": [
+            611
+          ],
+          "mur_plein_max_m": [
+            611
+          ],
+          "piscine_limite_min_m": [
+            608
+          ]
+        }
+      },
+      "UEe": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "pleine_terre": "60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.621)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Levens : les clôtures occultantes sont autorisées. - Valdeblore : le mur-bahut est limité à 0.30 m et la clôture à une hauteur totale d’1.50m (grillage et mur-bahut).",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            617
+          ],
+          "recul_voie_min_m": [
+            617
+          ],
+          "limites_retrait_min_m": [
+            618
+          ],
+          "cloture_voie_max_m": [
+            620
+          ],
+          "cloture_limite_max_m": [
+            620
+          ],
+          "mur_plein_max_m": [
+            620
+          ],
+          "piscine_limite_min_m": [
+            618
+          ]
+        }
+      },
+      "UEf": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie": "à l'alignement possible",
+        "limites": "en limites séparatives possible",
+        "pleine_terre": "30% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.629)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            625
+          ],
+          "cloture_voie_max_m": [
+            627
+          ],
+          "cloture_limite_max_m": [
+            627
+          ],
+          "mur_plein_max_m": [
+            627
+          ],
+          "piscine_limite_min_m": [
+            625
+          ]
+        }
+      },
+      "UEg": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé ; La Trinité 30 %",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie": "non réglementé",
+        "limites": "non réglementé",
+        "pleine_terre": "30% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.637)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            633
+          ],
+          "cloture_voie_max_m": [
+            636
+          ],
+          "cloture_limite_max_m": [
+            636
+          ],
+          "mur_plein_max_m": [
+            636
+          ],
+          "piscine_limite_min_m": [
+            634
+          ]
+        }
+      },
+      "UEh": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m ; Carros 5 m",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m minimum ; Carros 5 m",
+        "pleine_terre": "60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.645)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            641
+          ],
+          "recul_voie_min_m": [
+            641
+          ],
+          "limites_retrait_min_m": [
+            642
+          ],
+          "cloture_voie_max_m": [
+            644
+          ],
+          "cloture_limite_max_m": [
+            644
+          ],
+          "mur_plein_max_m": [
+            644
+          ],
+          "piscine_limite_min_m": [
+            642
+          ]
+        }
+      },
+      "UEi": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "hauteur_texte": "7 m à l'égout ; Saint-Jeannet frontale 10 m",
+        "recul_voie": "à l'alignement ou 5 m minimum",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.653)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            649
+          ],
+          "limites_retrait_min_m": [
+            649
+          ],
+          "cloture_voie_max_m": [
+            651
+          ],
+          "cloture_limite_max_m": [
+            651
+          ],
+          "mur_plein_max_m": [
+            651
+          ],
+          "piscine_limite_min_m": [
+            649
+          ]
+        }
+      },
+      "UEj": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_texte": "alignement sur la hauteur du bâtiment limitrophe le plus élevé",
+        "recul_voie": "non réglementé",
+        "limites": "non réglementé",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.661)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "cloture_voie_max_m": [
+            659
+          ],
+          "cloture_limite_max_m": [
+            659
+          ],
+          "mur_plein_max_m": [
+            659
+          ],
+          "piscine_limite_min_m": [
+            657
+          ]
+        }
+      },
+      "UEk": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_texte": "non réglementé",
+        "recul_voie": "non réglementé (Nice : règles propres)",
+        "limites": "non réglementé (Nice : règles propres)",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.671)",
+        "precisions": "Clôtures : spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "piscine_limite_min_m": [
+            668
+          ]
+        }
+      },
+      "UEl": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 21.5,
+        "hauteur_point": "egout",
+        "hauteur_texte": "21,5 m à l'égout ; Nice 30 m pour certains équipements",
+        "recul_voie": "non réglementé",
+        "limites": "non réglementé",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.681)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            676
+          ],
+          "piscine_limite_min_m": [
+            678
+          ]
+        }
+      },
+      "UEm": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_texte": "non réglementé hors UEm1",
+        "recul_voie": "non réglementé",
+        "limites": "non réglementé",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.691)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "piscine_limite_min_m": [
+            688
+          ]
+        }
+      },
+      "UEn": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie": "à l'alignement ou 5 m minimum",
+        "limites_retrait_min_m": 4,
+        "limites": "H/2 min 4 m",
+        "pleine_terre": "15% au moins de la superficie du terrain doit être aménagé en espaces verts de pleine terre. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.699)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            695
+          ],
+          "limites_retrait_min_m": [
+            696
+          ],
+          "cloture_voie_max_m": [
+            698
+          ],
+          "cloture_limite_max_m": [
+            698
+          ],
+          "mur_plein_max_m": [
+            698
+          ],
+          "piscine_limite_min_m": [
+            696
+          ]
+        }
+      },
+      "UEp": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie": "à l'alignement",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.707)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            703
+          ],
+          "limites_retrait_min_m": [
+            703
+          ],
+          "cloture_voie_max_m": [
+            705
+          ],
+          "cloture_limite_max_m": [
+            705
+          ],
+          "mur_plein_max_m": [
+            705
+          ],
+          "piscine_limite_min_m": [
+            703
+          ]
+        }
+      },
+      "UEq": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_texte": "10 m à l'égout ; La Gaude 4 m",
+        "recul_voie": "à l'alignement ou 5 m minimum",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "pleine_terre": "60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.716)",
+        "precisions": "Habitation admise seulement sous forme de terrains familiaux locatifs. Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Nice : les murs-bahuts sont limités à une hauteur de 0.80 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            711
+          ],
+          "limites_retrait_min_m": [
+            712
+          ],
+          "cloture_voie_max_m": [
+            714
+          ],
+          "cloture_limite_max_m": [
+            714
+          ],
+          "mur_plein_max_m": [
+            714
+          ],
+          "piscine_limite_min_m": [
+            712
+          ]
+        }
+      },
+      "UEr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "recul_voie": "à l'alignement ou 5 m minimum",
+        "limites_retrait_min_m": 4,
+        "limites": "H/2 min 4 m",
+        "pleine_terre": "15% au moins de la superficie du terrain doit être aménagé en espaces verts de pleine terre. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.724)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            720
+          ],
+          "limites_retrait_min_m": [
+            720
+          ],
+          "cloture_voie_max_m": [
+            722
+          ],
+          "cloture_limite_max_m": [
+            722
+          ],
+          "mur_plein_max_m": [
+            722
+          ],
+          "piscine_limite_min_m": [
+            720
+          ]
+        }
+      },
+      "UEk1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_texte": "non réglementé",
+        "recul_voie": "non réglementé (Nice : règles propres)",
+        "limites": "non réglementé (Nice : règles propres)",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.671)",
+        "precisions": "Secteur UEk1 : dispositions propres (surplomb admis), voir p.664 à 668. Clôtures : spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "piscine_limite_min_m": [
+            668
+          ]
+        }
+      },
+      "UEm1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "oui",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 28,
+        "hauteur_point": null,
+        "hauteur_texte": "28 m à l'égout (secteur de la partie couverte du Paillon)",
+        "recul_voie": "non réglementé",
+        "limites": "non réglementé",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.691)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            686
+          ],
+          "piscine_limite_min_m": [
+            688
+          ]
+        }
+      }
+    }
+  }
+}

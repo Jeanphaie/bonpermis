@@ -1,0 +1,986 @@
+{
+  "_doc": "Fiche zone UZ du PLUi de la Métropole Nice Côte d'Azur, établie par Claude (agent) à partir du texte extrait du règlement écrit (200030195_reglement_20260727, 1 867 pages, sans page OCR). Lu : articles 2.1 de chaque sous-zone, et de façon ciblée 1.1-1.2 (destinations), 2.2 (clôtures), 2.4 (espaces verts), 2.5 (stationnement). Pages 1414 à 1622 et suivantes.",
+  "document": {
+    "nom": "PLUi Métropole Nice Côte d'Azur (PLUm), règlement écrit, modification simplifiée n°3",
+    "partition": "DU_200030195",
+    "gpu_doc_id": "9182e7f5d0c8c23c96dbf6d54afffaae",
+    "idurba": "200030195_PLUi_20260727",
+    "fichier": "200030195_reglement_20260727.pdf",
+    "communes": [
+      "Aspremont",
+      "Bairols",
+      "Beaulieu-sur-Mer",
+      "Belvédère",
+      "La Bollène-Vésubie",
+      "Bonson",
+      "Le Broc",
+      "Cagnes-sur-Mer",
+      "Cap-d'Ail",
+      "Carros",
+      "Castagniers",
+      "Châteauneuf-Villevieille",
+      "Clans",
+      "Colomars",
+      "Drap",
+      "Duranus",
+      "Èze",
+      "Falicon",
+      "Gattières",
+      "La Gaude",
+      "Gilette",
+      "Ilonse",
+      "Isola",
+      "Lantosque",
+      "Levens",
+      "Marie",
+      "Nice",
+      "Rimplas",
+      "Roquebillière",
+      "La Roquette-sur-Var",
+      "Roubion",
+      "Roure",
+      "Saint-André-de-la-Roche",
+      "Saint-Blaise",
+      "Saint-Dalmas-le-Selvage",
+      "Saint-Étienne-de-Tinée",
+      "Saint-Jean-Cap-Ferrat",
+      "Saint-Jeannet",
+      "Saint-Laurent-du-Var",
+      "Saint-Martin-du-Var",
+      "Saint-Martin-Vésubie",
+      "Saint-Sauveur-sur-Tinée",
+      "La Tour",
+      "Tournefort",
+      "Tourrette-Levens",
+      "La Trinité",
+      "Utelle",
+      "Valdeblore",
+      "Venanson",
+      "Vence",
+      "Villefranche-sur-Mer"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Métropole Nice Côte d'Azur (51 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques : UZa mixte, UZb industrielle et artisanale, UZc tertiaire, UZd commerciale, UZe carrières",
+    "page": 6
+  },
+  "sous_zones": {
+    "UZa1": 1414,
+    "UZa2": 1424,
+    "UZa3": 1435,
+    "UZa4": 1444,
+    "UZa5": 1455,
+    "UZa6": 1465,
+    "UZa7": 1475,
+    "UZa8": 1485,
+    "UZa9": 1494,
+    "UZb1": 1503,
+    "UZb2": 1511,
+    "UZb3": 1521,
+    "UZb4": 1530,
+    "UZb5": 1541,
+    "UZb6": 1551,
+    "UZb7": 1561,
+    "UZc": 1571,
+    "UZd1": 1581,
+    "UZd2": 1592,
+    "UZd3": 1603,
+    "UZd4": 1613,
+    "UZe": 1622
+  },
+  "vigilance": [
+    "Zones d'activités : habitation seulement pour le gardiennage (80 m² de surface de plancher au plus).",
+    "PLUi métropolitain : chaque article donne une règle générale puis des « spécificités locales » propres à certaines communes, qui se substituent à la règle générale (dispositions générales, article 2, p.5). Les valeurs chiffrées des secteurs sont celles de la règle générale ; les écarts communaux principaux sont dans emprise_texte, hauteur_texte, recul_voie, limites et precisions, mais pas tous : relire la sous-zone pour la commune du projet.",
+    "Règles de toiture, façades et menuiseries (article 2.2) différentes selon que la commune est du Littoral, du Moyen-Pays ou du Haut-Pays (dispositions générales, article 40) ; cahier de prescriptions architecturales et nuancier métropolitain applicables.",
+    "Trame verte et bleue (document n°5) : en zone 4, mur-bahut des clôtures 0,50 m maximum avec passages pour la petite faune ; recul de 5 m de l'axe et 3 m des berges des cours d'eau ; vallons repérés : bande non aedificandi de 2,50 m de part et d'autre de l'axe.",
+    "Risques : dans les périmètres des PPR (inondation, mouvements de terrain, incendie de forêt, séisme) le PPR s'impose ; nombreux PPR annexés selon la commune. Plan d'exposition au bruit (aéroport) : conditions d'isolation.",
+    "Piscines : 3 m minimum des voies et des limites séparatives comptés depuis le bassin (règle générale ; 5 m des voies à Saint-Laurent-du-Var).",
+    "Le Vieux-Nice (secteur sauvegardé, PSMV) n'est pas couvert par ce règlement. L'AVAP/SPR de Nice et les abords de monuments historiques s'ajoutent (avis de l'architecte des Bâtiments de France).",
+    "Mixité sociale : secteurs à pourcentage de logements sociaux et emplacements réservés pour logement (document n°7). Majoration de stationnement visiteur dans plusieurs communes.",
+    "Loi Littoral et loi Montagne applicables selon la commune (DTA des Alpes-Maritimes).",
+    "Lecture automatique d'un document de 1 867 pages : les pages citées sont celles du PDF du règlement ; schémas non vus."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon la sous-zone, voir secteurs",
+    "limites_retrait_min_m": null,
+    "limites": "selon la sous-zone, voir secteurs",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "variable selon la sous-zone et la commune (article 2.5 de chaque sous-zone)",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {},
+    "secteurs": {
+      "UZa1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 21.5,
+        "hauteur_point": "egout",
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": 6,
+        "limites": "en limite ou 6 m minimum ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "pleine_terre": "15% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1419)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1414
+          ],
+          "limites_retrait_min_m": [
+            1416
+          ],
+          "piscine_limite_min_m": [
+            1416
+          ]
+        }
+      },
+      "UZa2": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé ; Saint-Laurent-du-Var 75 %",
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "hauteur_texte": "18 m à l'égout ; La Gaude 17 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "pleine_terre": "10% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1430)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Laurent du Var : les murs-bahuts sont limités à 0.60 m et les clôtures pleines sont autorisées si elles répondent au caractère spécifique des constructions édifiées sur le terrain ou à une utilité tenant à la nature de l’occupation.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1424
+          ],
+          "recul_voie_min_m": [
+            1425
+          ],
+          "limites_retrait_min_m": [
+            1426
+          ],
+          "cloture_voie_max_m": [
+            1429
+          ],
+          "cloture_limite_max_m": [
+            1429
+          ],
+          "mur_plein_max_m": [
+            1429
+          ],
+          "piscine_limite_min_m": [
+            1426
+          ]
+        }
+      },
+      "UZa3": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé ; Saint-Jeannet 70 %",
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 8,
+        "recul_voie": "8 m ; Saint-Jeannet polygones",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m ; Saint-André-de-la-Roche 4 m",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1439)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1435
+          ],
+          "recul_voie_min_m": [
+            1435
+          ],
+          "limites_retrait_min_m": [
+            1436
+          ],
+          "cloture_voie_max_m": [
+            1438
+          ],
+          "cloture_limite_max_m": [
+            1438
+          ],
+          "mur_plein_max_m": [
+            1438
+          ],
+          "piscine_limite_min_m": [
+            1436
+          ]
+        }
+      },
+      "UZa4": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 50,
+        "emprise_texte": "50 % ; La Trinité 70 %",
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "hauteur_texte": "15 m à l'égout ; Vence 10 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1449)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1444
+          ],
+          "hauteur_max_m": [
+            1444
+          ],
+          "recul_voie_min_m": [
+            1445
+          ],
+          "limites_retrait_min_m": [
+            1446
+          ],
+          "cloture_voie_max_m": [
+            1448
+          ],
+          "cloture_limite_max_m": [
+            1448
+          ],
+          "mur_plein_max_m": [
+            1448
+          ]
+        }
+      },
+      "UZa5": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 50,
+        "emprise_texte": "50 % ; Gattières, Gilette, La Trinité non réglementé ; La Tour 75 % ; Roquebillière 60 %",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_texte": "12 m à l'égout ; Roquebillière 9,50 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m",
+        "pleine_terre": "60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1460)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1455
+          ],
+          "hauteur_max_m": [
+            1455
+          ],
+          "recul_voie_min_m": [
+            1456
+          ],
+          "limites_retrait_min_m": [
+            1456
+          ],
+          "cloture_voie_max_m": [
+            1458
+          ],
+          "cloture_limite_max_m": [
+            1458
+          ],
+          "mur_plein_max_m": [
+            1458
+          ]
+        }
+      },
+      "UZa6": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 30,
+        "emprise_texte": "30 % ; Levens non réglementé ; Saint-Étienne-de-Tinée 50 % ; Cagnes-sur-Mer polygones",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m",
+        "pleine_terre": "40% au moins de la superficie du terrain doit être aménagé en espaces verts de pleine terre. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1470)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1465
+          ],
+          "hauteur_max_m": [
+            1465
+          ],
+          "recul_voie_min_m": [
+            1465
+          ],
+          "limites_retrait_min_m": [
+            1466
+          ],
+          "cloture_voie_max_m": [
+            1468
+          ],
+          "cloture_limite_max_m": [
+            1468
+          ],
+          "mur_plein_max_m": [
+            1468
+          ],
+          "piscine_limite_min_m": [
+            1466
+          ]
+        }
+      },
+      "UZa7": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé ; Cap-d'Ail 30 % ; Saint-Laurent-du-Var 70 ou 40 %",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_texte": "9 m à l'égout ; Saint-Martin-Vésubie 10 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites": "en limite ou H/2",
+        "pleine_terre": "60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1480)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Laurent du Var : les murs-bahuts sont limités à 0.60 m et les clôtures pleines sont autorisées si elles répondent au caractère spécifique des constructions édifiées sur le terrain ou à une utilité tenant à la nature de l’occupation.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1475
+          ],
+          "recul_voie_min_m": [
+            1476
+          ],
+          "cloture_voie_max_m": [
+            1478
+          ],
+          "cloture_limite_max_m": [
+            1478
+          ],
+          "mur_plein_max_m": [
+            1478
+          ],
+          "piscine_limite_min_m": [
+            1476
+          ]
+        }
+      },
+      "UZa8": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 8,
+        "recul_voie": "8 m ; La Gaude 5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1489)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1485
+          ],
+          "hauteur_max_m": [
+            1485
+          ],
+          "recul_voie_min_m": [
+            1485
+          ],
+          "limites_retrait_min_m": [
+            1486
+          ],
+          "cloture_voie_max_m": [
+            1487
+          ],
+          "cloture_limite_max_m": [
+            1487
+          ],
+          "mur_plein_max_m": [
+            1487
+          ],
+          "piscine_limite_min_m": [
+            1486
+          ]
+        }
+      },
+      "UZa9": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 20,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 4,
+        "limites": "4 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1498)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1494
+          ],
+          "hauteur_max_m": [
+            1494
+          ],
+          "recul_voie_min_m": [
+            1494
+          ],
+          "limites_retrait_min_m": [
+            1494
+          ],
+          "cloture_voie_max_m": [
+            1496
+          ],
+          "cloture_limite_max_m": [
+            1496
+          ],
+          "mur_plein_max_m": [
+            1496
+          ],
+          "piscine_limite_min_m": [
+            1494
+          ]
+        }
+      },
+      "UZb1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé",
+        "hauteur_texte": "non réglementé",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1506)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "recul_voie_min_m": [
+            1503
+          ],
+          "limites_retrait_min_m": [
+            1503
+          ],
+          "cloture_voie_max_m": [
+            1505
+          ],
+          "cloture_limite_max_m": [
+            1505
+          ],
+          "mur_plein_max_m": [
+            1505
+          ],
+          "piscine_limite_min_m": [
+            1503
+          ]
+        }
+      },
+      "UZb2": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 21.5,
+        "hauteur_point": "egout",
+        "recul_voie": "non réglementé (Nice : règles propres)",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1516)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1511
+          ],
+          "limites_retrait_min_m": [
+            1513
+          ],
+          "cloture_voie_max_m": [
+            1515
+          ],
+          "cloture_limite_max_m": [
+            1515
+          ],
+          "mur_plein_max_m": [
+            1515
+          ],
+          "piscine_limite_min_m": [
+            1513
+          ]
+        }
+      },
+      "UZb3": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "pleine_terre": "20% au moins de la superficie du terrain doit être aménagé en espaces verts. 60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1525)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1521
+          ],
+          "recul_voie_min_m": [
+            1521
+          ],
+          "limites_retrait_min_m": [
+            1522
+          ],
+          "cloture_voie_max_m": [
+            1524
+          ],
+          "cloture_limite_max_m": [
+            1524
+          ],
+          "mur_plein_max_m": [
+            1524
+          ],
+          "piscine_limite_min_m": [
+            1522
+          ]
+        }
+      },
+      "UZb4": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 75,
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "hauteur_texte": "18 m à l'égout ; Vence 9 m (frontale 12 m)",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1535)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1530
+          ],
+          "hauteur_max_m": [
+            1530
+          ],
+          "recul_voie_min_m": [
+            1531
+          ],
+          "limites_retrait_min_m": [
+            1532
+          ],
+          "piscine_limite_min_m": [
+            1532
+          ]
+        }
+      },
+      "UZb5": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 50,
+        "emprise_texte": "50 % ; La Trinité non réglementé",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 8,
+        "recul_voie": "8 m ; La Trinité 5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1545)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1541
+          ],
+          "hauteur_max_m": [
+            1541
+          ],
+          "recul_voie_min_m": [
+            1541
+          ],
+          "limites_retrait_min_m": [
+            1542
+          ],
+          "cloture_voie_max_m": [
+            1544
+          ],
+          "cloture_limite_max_m": [
+            1544
+          ],
+          "mur_plein_max_m": [
+            1544
+          ]
+        }
+      },
+      "UZb6": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 60,
+        "emprise_texte": "60 % ; Saint-Laurent-du-Var 70 % (industrie) ou 40 %",
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m",
+        "pleine_terre": "60% de ces espaces verts doivent être traités en pleine terre.",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1556)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Laurent du Var : les murs-bahuts sont limités à 0.60 m et les clôtures pleines sont autorisées si elles répondent au caractère spécifique des constructions édifiées sur le terrain ou à une utilité tenant à la nature de l’occupation.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1551
+          ],
+          "hauteur_max_m": [
+            1551
+          ],
+          "recul_voie_min_m": [
+            1551
+          ],
+          "limites_retrait_min_m": [
+            1552
+          ],
+          "cloture_voie_max_m": [
+            1554
+          ],
+          "cloture_limite_max_m": [
+            1554
+          ],
+          "mur_plein_max_m": [
+            1554
+          ],
+          "piscine_limite_min_m": [
+            1552
+          ]
+        }
+      },
+      "UZb7": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_texte": "9 m à l'égout ; Saint-Blaise 12 m",
+        "recul_voie_min_m": 8,
+        "recul_voie": "8 m",
+        "limites": "en limite ou H/2 ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1565)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1561
+          ],
+          "recul_voie_min_m": [
+            1562
+          ],
+          "piscine_limite_min_m": [
+            1563
+          ]
+        }
+      },
+      "UZc": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé ; Cagnes-sur-Mer 35 %",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_texte": "12 m à l'égout ; Cagnes-sur-Mer 13 m (R+3)",
+        "recul_voie": "non réglementé ; Cagnes-sur-Mer 5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "en limite ou 5 m",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1576)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Cagnes-sur-Mer : Les clôtures composées d’un mur-bahut surmonté d’un grillage auront un mur-bahut d’une hauteur maximale de 0.50 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "hauteur_max_m": [
+            1571
+          ],
+          "limites_retrait_min_m": [
+            1572
+          ],
+          "cloture_voie_max_m": [
+            1574
+          ],
+          "cloture_limite_max_m": [
+            1574
+          ],
+          "mur_plein_max_m": [
+            1574
+          ],
+          "piscine_limite_min_m": [
+            1572
+          ]
+        }
+      },
+      "UZd1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_texte": "non réglementé",
+        "hauteur_texte": "hauteur à l'égout précisée au plan de zonage",
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites": "non réglementé ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1587)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m",
+        "valeurs_au_plan": [
+          "hauteur_max_m"
+        ],
+        "pages": {
+          "cloture_voie_max_m": [
+            1585
+          ],
+          "cloture_limite_max_m": [
+            1585
+          ],
+          "mur_plein_max_m": [
+            1585
+          ],
+          "piscine_limite_min_m": [
+            1583
+          ]
+        }
+      },
+      "UZd2": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 75,
+        "emprise_texte": "75 % ; Cagnes-sur-Mer non réglementé",
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "hauteur_texte": "18 m à l'égout ; La Trinité 12 m",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m ; Cagnes-sur-Mer 25 m de l'axe",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum ; Nice : bande continue, au-delà de 6 m à l'égout retrait de 6 m",
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1597)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1592
+          ],
+          "hauteur_max_m": [
+            1592
+          ],
+          "recul_voie_min_m": [
+            1593
+          ],
+          "limites_retrait_min_m": [
+            1594
+          ]
+        }
+      },
+      "UZd3": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 40,
+        "emprise_texte": "40 % ; Saint-Laurent-du-Var 75 %",
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_texte": "12 m à l'égout ; Saint-Laurent-du-Var 18 à 23 m selon les polygones",
+        "recul_voie_min_m": 8,
+        "recul_voie": "8 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1607)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m. - Saint-Laurent du Var : les murs-bahuts sont limités à 0.60 m et les clôtures pleines sont autorisées si elles répondent au caractère spécifique des constructions édifiées sur le terrain ou à",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1603
+          ],
+          "hauteur_max_m": [
+            1603
+          ],
+          "recul_voie_min_m": [
+            1604
+          ],
+          "limites_retrait_min_m": [
+            1604
+          ],
+          "cloture_voie_max_m": [
+            1606
+          ],
+          "cloture_limite_max_m": [
+            1606
+          ],
+          "mur_plein_max_m": [
+            1606
+          ],
+          "piscine_limite_min_m": [
+            1604
+          ]
+        }
+      },
+      "UZd4": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "hauteur_texte": "7 m à l'égout, 9 m sur 50 % de l'emprise",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "cloture_voie_max_m": 2.0,
+        "cloture_limite_max_m": 2.0,
+        "mur_plein_max_m": 0.5,
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1617)",
+        "precisions": "Clôtures : total 2 m, mur-bahut 0,5 m, portail 2,50 m ; spécificités : - Saint-Jeannet : les murs bahuts sont limités à 0,70 m.",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1613
+          ],
+          "hauteur_max_m": [
+            1613
+          ],
+          "recul_voie_min_m": [
+            1613
+          ],
+          "limites_retrait_min_m": [
+            1613
+          ],
+          "cloture_voie_max_m": [
+            1615
+          ],
+          "cloture_limite_max_m": [
+            1615
+          ],
+          "mur_plein_max_m": [
+            1615
+          ],
+          "piscine_limite_min_m": [
+            1613
+          ]
+        }
+      },
+      "UZe": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 10,
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m",
+        "limites_retrait_min_m": 5,
+        "limites": "5 m minimum",
+        "piscine_limite_min_m": 3,
+        "stationnement_logement": "variable selon la commune, voir article 2.5 (p.1623)",
+        "valeurs_au_plan": [],
+        "pages": {
+          "emprise_max_pct": [
+            1622
+          ],
+          "hauteur_max_m": [
+            1622
+          ],
+          "recul_voie_min_m": [
+            1622
+          ],
+          "limites_retrait_min_m": [
+            1622
+          ],
+          "piscine_limite_min_m": [
+            1622
+          ]
+        }
+      }
+    }
+  }
+}

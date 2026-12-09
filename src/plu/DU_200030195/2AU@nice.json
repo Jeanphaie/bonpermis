@@ -1,0 +1,113 @@
+{
+  "_doc": "Fiche zone PLU préparée par Claude (agent) à partir du texte extrait du règlement écrit du PLUm Nice Côte d'Azur. Pages = pages du PDF 200030195_reglement_20260727.pdf (1867 pages, texte extrait, aucune page OCR), pas la pagination imprimée du Tome 3 (« Page x / 610 »). Dispositions générales lues : définitions des zones AU (p.7), articles 13 à 15 (p.14 à 22 : équipements, piscines, stationnement), 19, 23 (p.35, 38) et 37 (calcul des hauteurs, p.43 à 45). OAP sectorielles (200030195_orientations_amenagement_18_03_20250711.pdf) parcourues seulement pour situer les zones. Cahier de prescriptions architecturales et plans de zonage non disponibles. Variante pour Nice.",
+  "document": {
+    "nom": "PLU métropolitain Nice Côte d'Azur (PLUm), règlement écrit : dispositions générales et Tome 3 (zones 1AU et 2AU), modification simplifiée n°3",
+    "partition": "DU_200030195",
+    "gpu_doc_id": "9182e7f5d0c8c23c96dbf6d54afffaae",
+    "idurba": "200030195_PLUi_20260727",
+    "fichier": "200030195_reglement_20260727.pdf",
+    "approbation": "2026-07-27",
+    "communes": [
+      "Nice"
+    ]
+  },
+  "zone": "2AU",
+  "commune": "Nice",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser fermée (stricte), ouverte à l'urbanisation seulement par modification ou révision du PLUm. 35 polygones (ex. Le Broc La Pinée, Saint-Blaise Les Gagères, Le Broc Plan de l'Estéron d'après les OAP). Libellé long Géoportail « Zone 2AU : zone à urbaniser bloquée ».",
+    "pages": [
+      7,
+      1673
+    ]
+  },
+  "interdits": {
+    "texte": "Tout, sauf ce qui est admis à l'article 1.2 ; affouillements de plus de 3 m le long des voies repérées ; bande de 2,50 m des vallons.",
+    "page": 1673
+  },
+  "autorises_sous_conditions": {
+    "texte": "Locaux techniques et industriels des administrations publiques ; aménagements liés à la gestion du Var et des cours d'eau ou aux infrastructures de transport du PDU (échangeur de La Baronne) ; affouillements liés à une opération autorisée ; extensions mesurées des constructions d'habitation ; annexes aux habitations sans atteinte aux espaces naturels et paysages. Èze : extensions de 30 % de la SDP existante à l'approbation du PLUm pour l'habitation, dans la limite de 200 m² de SDP totale (25 % pour les autres destinations). La Gaude et Nice : travaux d'entretien et de confortement, constructions liées aux parcs et jardins de 100 m² de SDP au plus ; Nice : ICPE de tri et collecte des déchets, et en périmètre SR7 locaux administratifs de 300 m² au plus et serres. Saint-Martin-Vésubie : changement de destination, constructions légères au Boréon.",
+    "pages": [
+      1673,
+      1674
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 1675
+  },
+  "hauteur": {
+    "regle": "non réglementé, sauf hauteur précisée au plan de zonage",
+    "page": 1675
+  },
+  "recul_voie": {
+    "regle": "non réglementé ; 10 m minimum de l'emprise de l'autoroute A8 et de ses bretelles",
+    "specificites": "Cagnes-sur-Mer : hors emprises des voies et marges de recul du plan, à défaut 5 m minimum ; Èze et Saint-Laurent-du-Var : locaux techniques publics à l'alignement possible",
+    "page": 1675
+  },
+  "limites_separatives": {
+    "regle": "non réglementé",
+    "specificites": "Cagnes-sur-Mer : 5 m minimum (autre implantation possible pour l'habitation existante ; retrait imposable pour éviter les pignons) ; Nice : 6 m minimum ; Èze et Saint-Laurent-du-Var : locaux techniques publics en limite possible",
+    "page": 1675
+  },
+  "aspect": {
+    "texte": "Non réglementé.",
+    "page": 1676
+  },
+  "espaces_libres": {
+    "texte": "Compostage pour l'habitation. Cagnes-sur-Mer : secteurs du plan où le permis peut être subordonné à la démolition (corridors de la trame verte et bleue).",
+    "page": 1676
+  },
+  "stationnement": {
+    "texte": "Non réglementé. Le Broc : 2 places par logement ; bureaux, commerces, services 1 place par 40 m².",
+    "page": 1676
+  },
+  "reseaux": {
+    "texte": "Eau potable et assainissement : raccordement, ou autonome conforme si impossible ; eaux pluviales : règlement d'assainissement métropolitain.",
+    "page": 1677
+  },
+  "vigilance": [
+    "Maison neuve : non. Zone fermée à l'urbanisation ; seules les extensions mesurées et annexes des habitations existantes sont admises (p.1674). « Mesurée » n'est chiffré qu'à Èze (30 %, 200 m² de SDP au total).",
+    "Variantes écrites pour Cagnes-sur-Mer (reculs 5 m) et Nice (limites 6 m) : 2AU@cagnes-sur-mer.json et 2AU@nice.json.",
+    "Hauteur éventuellement fixée au plan de zonage (p.1675).",
+    "Aucune règle de clôture, d'aspect ni de piscine propre à la zone : seules les dispositions générales s'appliquent."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "non réglementé ; 10 m de l'A8 et de ses bretelles",
+    "limites_retrait_min_m": 6,
+    "limites": "6 m minimum des limites séparatives",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "non réglementé",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        1675
+      ]
+    },
+    "secteurs": {},
+    "emprise_texte": "non réglementé",
+    "hauteur_texte": "non réglementé, sauf hauteur au plan de zonage"
+  }
+}
