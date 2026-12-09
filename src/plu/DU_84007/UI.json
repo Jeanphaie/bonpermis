@@ -1,0 +1,149 @@
+{
+ "_doc": "Fiche zone UI (équipements et infrastructures) du PLU d'Avignon, secteurs UIa (aérodrome) et UIa1 (technopôle Pégase), UIf (domaine CNR), UIg (gare TGV), UIp (parkings), analysée par Claude (agent) à partir du texte extrait du règlement écrit. Lu : zone UI p.257-266. La zone n'existe que sous forme de secteurs.",
+ "document": {
+  "nom": "PLU d'Avignon, règlement écrit (pièce 4.1)",
+  "partition": "DU_84007",
+  "gpu_doc_id": "feca1bd8add61b7abeaf7101a01a852d",
+  "fichier": "84007_reglement_20260316.pdf",
+  "approbation": "2026-03-16",
+  "communes": [
+   "Avignon"
+  ],
+  "idurba": "84007_PLU_20260316"
+ },
+ "zone": "UI",
+ "commune": "Avignon",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Grands équipements publics et infrastructures à vocation technique",
+  "pages": [
+   257,
+   258
+  ]
+ },
+ "interdits": {
+  "texte": "Exploitation agricole et forestière ; HABITATION ; commerce et activités de service sauf conditions ; carrières, camping, parcs résidentiels de loisirs, HLL, caravanes ; dépôts de véhicules (hors tramway)",
+  "page": 259
+ },
+ "conditions": {
+  "texte": "UIa : constructions liées à l'aérodrome ; UIa1 : activités tertiaires et aéronautiques ; UIf : constructions de la CNR, industrie et artisanat liés à la voie d'eau, ouvrages hydrauliques, panneaux solaires ; UIg : service public ferroviaire ; UIp : stationnement ouvert au public, transports collectifs, panneaux solaires",
+  "pages": [
+   259,
+   260
+  ]
+ },
+ "emprise": {
+  "regle": "Non réglementé, sauf UIa1 : CES 75 %",
+  "page": 261
+ },
+ "hauteur": {
+  "regle": "UIp : 9 m ; UIa, UIf, UIg : non réglementé ; UIa1 : non cité",
+  "page": 262
+ },
+ "recul_voie": {
+  "regle": "non réglementé",
+  "page": 261
+ },
+ "limites_separatives": {
+  "regle": "UIg et UIp : 6 m minimum (sauf constructions du service public imposées par la technique) ; UIa et UIf : non réglementé",
+  "page": 261
+ },
+ "entre_constructions": {
+  "regle": "UIg et UIp : 4 m entre constructions autres que de service public ; UIa et UIf : non réglementé",
+  "page": 261
+ },
+ "espaces_libres": {
+  "texte": "CBS 0,2 sans pleine terre imposée ; UIa1 : CBS 0,3 et pleine terre 15 %",
+  "page": 263
+ },
+ "toiture": {
+  "texte": "UIg : aspect selon l'article 4 de la zone urbaine ou naturelle la plus proche ; ailleurs non réglementé",
+  "page": 265
+ },
+ "stationnement": {
+  "texte": "Logement : 1 place minimum par logement dans les périmètres d'attractivité des transports en commun (zones 1 et 2) ; hors périmètres (zone 3) 1 place pour 60 m² de surface de plancher, minimum 1 par logement, pas plus de 2 exigées, et 1 place visiteur pour 10 logements en opération d'aménagement. Logement locatif social : 0,5 place en zone 1 dès 2 logements, 1 ailleurs. Pas de norme si l'extension ne dépasse pas 40 m² sans nouveau logement. Vélos : local de 5 m² minimum et 3 % de la surface de plancher (1,5 m² par logement au moins) au-delà de 2 logements (p.36-41)",
+  "pages": [
+   36,
+   38
+  ]
+ },
+ "vigilance": [
+  "Habitation interdite dans toute la zone UI : ni maison neuve ni extension d'habitation (p.259).",
+  "PEB de l'aéroport (servitude) autour de UIa et UIa1 (p.54).",
+  "OAP Technopôle (p.258)."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "non",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "non réglementé",
+  "limites_retrait_min_m": null,
+  "limites": "UIg, UIp : 6 m ; UIa, UIf : non réglementé",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {},
+  "secteurs": {
+   "UIa": {},
+   "UIa1": {
+    "emprise_max_pct": 75,
+    "pleine_terre_min_pct": 15,
+    "pages": {
+     "emprise_max_pct": [
+      261
+     ],
+     "pleine_terre_min_pct": [
+      263
+     ]
+    }
+   },
+   "UIf": {},
+   "UIg": {
+    "limites_retrait_min_m": 6,
+    "entre_constructions_min_m": 4,
+    "pages": {
+     "limites_retrait_min_m": [
+      261
+     ],
+     "entre_constructions_min_m": [
+      261
+     ]
+    }
+   },
+   "UIp": {
+    "hauteur_max_m": 9,
+    "hauteur_point": "egout",
+    "limites_retrait_min_m": 6,
+    "entre_constructions_min_m": 4,
+    "pages": {
+     "hauteur_max_m": [
+      262
+     ],
+     "limites_retrait_min_m": [
+      261
+     ],
+     "entre_constructions_min_m": [
+      261
+     ]
+    }
+   }
+  }
+ }
+}
