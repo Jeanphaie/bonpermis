@@ -1,0 +1,112 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (460 pages, texte natif ; seules les annexes p.438 à 460 sont en OCR, non utilisées ici). Pages = pages du PDF. Le règlement a un chapitre par libellé de zone (appelé « secteur »), structuré en articles I-1 à III-2. Lu : sommaire (p.2-4), définitions (p.7-10), secteurs (p.22-27), dispositions graphiques (p.28-33) et le chapitre de la zone. Non lus : plans de zonage, OAP, annexes (plantes invasives, submersion marine, risques technologiques), PPRi, règlement du SPR de Landerneau.",
+  "document": {
+    "nom": "PLUi du Pays de Landerneau-Daoulas (CAPLD), règlement écrit, modifications n°1 et n°2",
+    "partition": "DU_242900801",
+    "gpu_doc_id": "70299a07e5dfdd46b23bc6b294069da6",
+    "idurba": "242900801_PLUi_20240926",
+    "fichier": "242900801_reglement_20240926.pdf",
+    "approbation": "2024-09-26",
+    "approbation_initiale": "2020-02-28",
+    "communes": [
+      "Daoulas",
+      "Dirinon",
+      "La Forest-Landerneau",
+      "Hanvec",
+      "Hôpital-Camfrout",
+      "Irvillac",
+      "Landerneau",
+      "Lanneuffret",
+      "Logonna-Daoulas",
+      "Loperhet",
+      "La Martyre",
+      "Pencran",
+      "Ploudiry",
+      "Plouédern",
+      "La Roche-Maurice",
+      "Saint-Divy",
+      "Saint-Eloy",
+      "Saint-Thonan",
+      "Saint-Urbain",
+      "Tréflévénez",
+      "Le Tréhou",
+      "Trémaouézan"
+    ]
+  },
+  "zone": "UHn",
+  "commune": "Toutes les communes de la CAPLD où le libellé existe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine d'habitat en commune littorale où seules les extensions des constructions existantes et leurs annexes sont admises",
+    "page": 111
+  },
+  "interdits": {
+    "texte": "Toute construction neuve hors extension, annexe (30 m² d'emprise au sol créée au plus depuis l'approbation du PLUi), restauration, rénovation et changement de destination de l'existant ; dans la bande des 100 m du rivage hors espaces urbanisés, toute construction sauf services publics ou activités exigeant la proximité de l'eau",
+    "pages": [
+      112,
+      113
+    ]
+  },
+  "vigilance": [
+    "Maison neuve impossible : seules les extensions, les annexes (30 m² d'emprise au sol au total créés depuis l'approbation du PLUi) et la rénovation ou le changement de destination de l'existant sont admis (loi Littoral, p.113).",
+    "Bande des 100 m du rivage : inconstructible hors espaces urbanisés (p.113).",
+    "Extensions : pas plus hautes que le bâtiment existant (p.117).",
+    "Clôture sur voie 1,80 m si perméable à la vue, 1,60 m si pleine ; limite 1,80 m ; interdits : murs en agglomérés non enduits, plaques d'aspect béton préfabriquées (même à claire-voie), grillages sans végétation, matériaux de fortune (tôle ondulée), plantes invasives de l'annexe 1 (p.118).",
+    "Règle des routes départementales hors agglomération : recul minimum de 10 m de la limite du domaine public départemental pour les constructions nouvelles ; nouvel accès direct interdit hors agglomération (délibération du Département du 25 mai 1984).",
+    "Hors espaces urbanisés : bande inconstructible de 100 m de l'axe des RN12 et RN165 et de 75 m de l'axe des RD770 et RD712 (loi Barnier), sauf dérogations portées au plan.",
+    "Éléments repérés au plan : haies et arbres protégés (recul de 3 m des constructions), EBC (recul de 5 m), cours d'eau (bande inconstructible de 5 m), zones humides, patrimoine bâti, cônes de vue (p.28-32).",
+    "Deux PPRi : Landerneau, Pencran, Plouédern, La Roche-Maurice (2005) et Daoulas ; risque de submersion marine et risques technologiques (Cobrena, EDF Cetac) traités en annexe du règlement (p.19-20, 32-33).",
+    "Piscines : comptées comme annexes (définition p.7), aucune distance propre aux limites.",
+    "Eaux pluviales : ouvrage de gestion obligatoire pour toute nouvelle emprise ou surface imperméabilisée de plus de 40 m² (article III-2)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5.5,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum de l'alignement ; extensions et annexes accolées dans le prolongement de l'existant ; abris de jardin isolés en fond de parcelle",
+    "limites_retrait_min_m": 1.9,
+    "limites": "extensions et annexes en limite ou à 1,90 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "pas de ratio chiffré : places selon les besoins, hors des voies",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        117
+      ],
+      "recul_voie_min_m": [
+        115
+      ],
+      "limites_retrait_min_m": [
+        116
+      ],
+      "cloture_voie_max_m": [
+        118
+      ],
+      "cloture_limite_max_m": [
+        118
+      ],
+      "mur_plein_max_m": [
+        118
+      ]
+    },
+    "secteurs": {},
+    "hauteur_texte": "reconstructions, rénovations et extensions dans les hauteurs et volumes des bâtiments existants, sans les dépasser"
+  }
+}
