@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche zone UA rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Le PLUi comporte un règlement écrit par commune (fichiers SECT01 à SECT13) ; lu par recherche ciblée des alinéas de la section 2 (implantation, hauteur, toitures, clôtures, stationnement) et du tableau des destinations. Aucune page OCR utilisée.",
+  "document": {
+    "nom": "PLUi du Pays de Niederbronn-les-Bains, règlement écrit du secteur de Windstein",
+    "partition": "DU_246701098",
+    "gpu_doc_id": "ba8ecda8633ca34e6cee1c405f237a46",
+    "fichier": "246701098_reglement_SECT12_20261019.pdf",
+    "approbation": "2026-10-19",
+    "communes": [
+      "Windstein"
+    ],
+    "idurba": "246701098_PLUi_20261019"
+  },
+  "zone": "UA",
+  "commune": "Windstein",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur UAp de Jaegerthal (chapitre UAp du règlement de Windstein) : constructibilité limitée à l'existant.",
+    "page": 26
+  },
+  "interdits": {
+    "texte": "Logement seulement en extension ou annexe d'une construction existante.",
+    "page": 26
+  },
+  "recul_voie": {
+    "regle": "10 m minimum de l'alignement",
+    "min_m": 10,
+    "page": 28
+  },
+  "limites_separatives": {
+    "regle": "sur limite ou 0,80 m minimum",
+    "min_m": 0.8,
+    "page": 28
+  },
+  "emprise": {
+    "regle": "extensions 50 m² et annexes 30 m² cumulés par unité foncière",
+    "page": 28
+  },
+  "hauteur": {
+    "max_m": 4,
+    "page": 29
+  },
+  "clotures": {
+    "texte": "2,00 m dont 0,80 m de mur plein max.",
+    "page": 29
+  },
+  "stationnement": {
+    "texte": "2 places par logement minimum.",
+    "page": 29
+  },
+  "vigilance": [
+    "Pas de maison neuve (logement seulement en extension ou annexe).",
+    "Recul de 6 m des berges des cours d'eau (alinéa 2.1.1 de chaque zone) ; PPRi de la Moder pour les communes concernées (règlement annexé).",
+    "Modalités de calcul des hauteurs et des reculs dans les dispositions générales du règlement de la commune."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 4,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum",
+    "limites_retrait_min_m": 0.8,
+    "limites": "sur limite ou 0,80 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        29
+      ],
+      "recul_voie_min_m": [
+        28
+      ],
+      "limites_retrait_min_m": [
+        28
+      ],
+      "cloture_voie_max_m": [
+        29
+      ],
+      "cloture_limite_max_m": [
+        29
+      ],
+      "mur_plein_max_m": [
+        29
+      ]
+    },
+    "secteurs": {
+      "UAp": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
+}

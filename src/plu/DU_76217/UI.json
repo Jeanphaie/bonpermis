@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.3 à 7), zone AU (p.14 à 16), zones U (p.25 à 88), articles 1, 2, 6, 7, 9, 10, 11 (clôtures), 12. Le PDF contient une seconde copie quasi identique du règlement (p.96 à 167, écarts de puces seulement) : pages citées dans la première copie. Aucune page OCR. Plans de zonage, plan des risques (cavités, falaises) et règlement de la ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Dieppe, règlement",
+    "partition": "DU_76217",
+    "gpu_doc_id": "0f84b292d6f8f9482ecaedc2cca2d3a8",
+    "fichier": "76217_reglement_20230525.pdf",
+    "idurba": "76217_PLU_20230525",
+    "communes": [
+      "Dieppe"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Dieppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; secteurs UIc (commerce), UIa (industrie), UIm (mixte), UIp (portuaire, sous-secteur UIpa), UIf (emprises ferrées), UIe (ZAC Eurochannel)",
+    "page": 67
+  },
+  "interdits": {
+    "texte": "Habitations (sauf logement nécessaire au gardiennage), carrières, camping, agricole ; commerce hors UIc et UIm",
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "recul_voie": {
+    "regle": "alignement ou 5 m min (UIm et UIe : règles propres)",
+    "page": 70
+  },
+  "limites_separatives": {
+    "regle": "en limite possible (sauf UIe) ; retrait L = H/2 min 5 m, obligatoire au contact des zones UA, UB, UC, UM, A, N",
+    "min_m": 5,
+    "page": 71
+  },
+  "emprise": {
+    "max_pct": 60,
+    "texte": "non limitée en UIp et UIpa",
+    "page": 72
+  },
+  "hauteur": {
+    "texte": "UIa, UIc, UIm, UIf, UIpa : non réglementée ; UIp : 15 m ; UIe : 19 m ; UIa avenue Vauban : 6 m de façade, 9 m",
+    "page": 72
+  },
+  "clotures": {
+    "texte": "1,80 m sur voie, parties pleines au plus sur un tiers ; 2 m en limite",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "vigilance": [
+    "Cavités souterraines et falaises : périmètres de sécurité (60 m autour des marnières, 35 m pour les autres indices) où toute construction nouvelle est interdite sans étude (p.4, 5).",
+    "PPRI et plan d'aléa inondation : caves et sous-sols interdits sur les axes de ruissellement en aléa fort (p.5).",
+    "Clôtures soumises à déclaration (p.3). Possible application de R.111-2 près des silos.",
+    "Maison neuve impossible : logement de gardiennage seulement (p.68)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        72
+      ],
+      "limites_retrait_min_m": [
+        71
+      ],
+      "cloture_voie_max_m": [
+        73
+      ],
+      "cloture_limite_max_m": [
+        74
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "pages": {}
+      },
+      "UIc": {
+        "pages": {}
+      },
+      "UIe": {
+        "hauteur_max_m": 19,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ]
+        }
+      },
+      "UIf": {
+        "pages": {}
+      },
+      "UIm": {
+        "pages": {}
+      },
+      "UIp": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            72
+          ]
+        }
+      },
+      "UIpa": {
+        "emprise_max_pct": null,
+        "pages": {}
+      }
+    }
+  }
+}

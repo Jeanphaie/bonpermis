@@ -1,0 +1,119 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.3 à 7), zone AU (p.14 à 16), zones U (p.25 à 88), articles 1, 2, 6, 7, 9, 10, 11 (clôtures), 12. Le PDF contient une seconde copie quasi identique du règlement (p.96 à 167, écarts de puces seulement) : pages citées dans la première copie. Aucune page OCR. Plans de zonage, plan des risques (cavités, falaises) et règlement de la ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Dieppe, règlement",
+    "partition": "DU_76217",
+    "gpu_doc_id": "0f84b292d6f8f9482ecaedc2cca2d3a8",
+    "fichier": "76217_reglement_20230525.pdf",
+    "idurba": "76217_PLU_20230525",
+    "communes": [
+      "Dieppe"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Dieppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone résidentielle à dominante d'habitat collectif",
+    "page": 45
+  },
+  "interdits": {
+    "texte": "ICPE, carrières, dépôts, camping, entrepôts, agricole",
+    "page": 45
+  },
+  "recul_voie": {
+    "regle": "en retrait : 3 m min si la hauteur est inférieure à 9 m, 5 m min au-delà",
+    "page": 48
+  },
+  "limites_separatives": {
+    "regle": "retrait obligatoire L = H/2 min 5 m",
+    "min_m": 5,
+    "page": 49
+  },
+  "entre_constructions": {
+    "regle": "H/2 du plus haut, 6 m min",
+    "min_m": 6,
+    "page": 49
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 49
+  },
+  "hauteur": {
+    "texte": "corps de bâtiment 15 m, couronnement 21 m",
+    "page": 50
+  },
+  "clotures": {
+    "texte": "1,80 m au plus sur voie et en limite (depuis le trottoir ou le sol naturel) ; en limite : haies, grilles ou grillages avec mur bahut de la moitié de la hauteur au plus, ou murs pleins enduits ton pierre ; plaques béton et modules préfabriqués interdits",
+    "max_m": 1.8,
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 70 m² de SDP à partir de 40 m²",
+    "page": 52
+  },
+  "vigilance": [
+    "Cavités souterraines et falaises : périmètres de sécurité (60 m autour des marnières, 35 m pour les autres indices) où toute construction nouvelle est interdite sans étude (p.4, 5).",
+    "PPRI et plan d'aléa inondation : caves et sous-sols interdits sur les axes de ruissellement en aléa fort (p.5).",
+    "Clôtures soumises à déclaration (p.3). Possible application de R.111-2 près des silos.",
+    "Maison neuve possible, mais zone de collectifs : retrait de 5 m min des limites."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 21,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 15,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m min (5 m si plus de 9 m de haut)",
+    "limites_retrait_min_m": 5,
+    "limites": "retrait obligatoire H/2 min 5 m",
+    "entre_constructions_min_m": 6,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 70 m² de SDP dès 40 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        49
+      ],
+      "hauteur_max_m": [
+        50
+      ],
+      "hauteur_egout_max_m": [
+        50
+      ],
+      "recul_voie_min_m": [
+        48
+      ],
+      "limites_retrait_min_m": [
+        49
+      ],
+      "entre_constructions_min_m": [
+        49
+      ],
+      "cloture_voie_max_m": [
+        51
+      ],
+      "cloture_limite_max_m": [
+        51
+      ]
+    },
+    "secteurs": {}
+  }
+}

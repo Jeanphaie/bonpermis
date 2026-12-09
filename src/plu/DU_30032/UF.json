@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche zone UF (secteurs UFa, UFb, UFp, UFs) du PLU de Beaucaire. Pages = pages du PDF du règlement (texte extrait, pas d'OCR ; ligatures « ti » abîmées et lignes dupliquées dans l'extraction). Lu : dispositions générales p.3 à 6, chapitre 6 (PPRi) p.68 et le chapitre de la zone. Chapitre UF p.39 à 43.",
+  "document": {
+    "nom": "PLU de Beaucaire, règlement (modification n°2)",
+    "partition": "DU_30032",
+    "gpu_doc_id": "e2730c01310e4b671976baa2b5c14916",
+    "idurba": "30032_PLU_20210727",
+    "fichier": "30032_reglement_20210727.pdf",
+    "approbation": "2021-07-27",
+    "communes": [
+      "Beaucaire"
+    ]
+  },
+  "zone": "UF",
+  "vocation": {
+    "texte": "Zones d'activités ou d'équipements non nuisants : UFa artisanat et industrie, UFb bureaux et commerces (Milliaires), UFp industrialo-portuaire, UFs sécurité de l'usine de pâte à papier.",
+    "page": 39
+  },
+  "destinations": {
+    "texte": "Habitation seulement pour la direction, la surveillance ou le gardiennage.",
+    "pages": [
+      39
+    ]
+  },
+  "emprise": {
+    "texte": "70 % en UFb, UFp, UFs ; non réglementée en UFa.",
+    "pages": [
+      41
+    ]
+  },
+  "hauteur": {
+    "texte": "UFa et UFb : 15 m à l'égout ou à l'acrotère ; ailleurs non réglementée.",
+    "pages": [
+      42
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve (logement de gardiennage seulement).",
+    "PPRi du Rhône (13/07/2012) en servitude : sur un terrain inondable, la règle la plus restrictive entre PLU et PPRi s'applique (p.68). Vérifier la zone PPRi avant tout projet."
+  ],
+  "communes": [
+    "Beaucaire"
+  ],
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'emprise et 8 m de l'axe ; alignement possible rue Pasteur en UFa",
+    "limites_retrait_min_m": 5,
+    "limites": "L = H/2, 5 m minimum ; constructions de 3,50 m à l'égout ou 4 m au faîtage en limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        41
+      ],
+      "limites_retrait_min_m": [
+        41
+      ],
+      "cloture_voie_max_m": [
+        42
+      ],
+      "cloture_limite_max_m": [
+        42
+      ]
+    },
+    "secteurs": {
+      "UFa": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            42
+          ]
+        }
+      },
+      "UFb": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "emprise_max_pct": [
+            41
+          ],
+          "hauteur_max_m": [
+            42
+          ]
+        }
+      },
+      "UFp": {
+        "emprise_max_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            41
+          ]
+        }
+      },
+      "UFs": {
+        "emprise_max_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            41
+          ]
+        }
+      }
+    }
+  }
+}

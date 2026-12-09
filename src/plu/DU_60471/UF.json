@@ -1,0 +1,142 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (145 pages ; pages OCR 4, 119, 134, 136, 141 hors chapitres de zone U et AU). Pages = pages du PDF. Règlement ancien format (14 articles, COS encore écrit mais sans effet depuis la loi ALUR). Plans de zonage, dossier des cônes de vue (p129 à 135, photos) et règlement de la ZPPAUP non vus. Chapitre UF lu en entier, pages 77 à 87. La zone n'existe au plan que par ses secteurs UFa à UFe.",
+  "document": {
+    "nom": "PLU de Noyon, règlement écrit (révision approuvée en 2014)",
+    "partition": "DU_60471",
+    "gpu_doc_id": "1927fef816e4a0756ffac4241fa13c83",
+    "fichier": "60471_reglement_20140221.pdf",
+    "approbation": "2014-02-21",
+    "communes": [
+      "Noyon"
+    ],
+    "idurba": "60471_PLU_20140221"
+  },
+  "zone": "UF",
+  "commune": "Noyon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Sites d'activités : UFa activités diverses, UFb activités liées au transport fluvial, UFc petit artisanat ou dépôts, UFd commerces, UFe mixte activités et enseignement ou formation.",
+    "page": 6
+  },
+  "interdits": {
+    "texte": "Habitation sauf article 2 ; agriculture et élevage neufs ; camping, caravanes ; habitations légères de loisirs ; carrières ; industrie en UFc, UFd et UFe ; en UFb toute activité non liée au canal.",
+    "page": 77
+  },
+  "conditions": {
+    "texte": "Logements de direction, gardiennage ou surveillance (et hébergement en UFe) ; faible extension de ces logements sans logement supplémentaire ; UFb : activités liées au canal ; secteur UFc de Maigremont : maisons individuelles selon les règles du secteur UDa (articles UD3 à UD14).",
+    "pages": [
+      77,
+      78
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée sauf UFa : 80 %",
+    "page": 81
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m à l'égout du toit ; dépassements techniques admis ; cônes de vue",
+    "page": 82
+  },
+  "recul_voie": {
+    "regle": "10 m minimum de l'alignement des voies ; sans recul sur l'alignement du canal du Nord ; postes de gardien à l'alignement possibles",
+    "min_m": 10,
+    "page": 80
+  },
+  "limites_separatives": {
+    "regle": "activités et dépôts : 5 m minimum ; autres constructions non en limite : 3 m minimum",
+    "min_m": 3,
+    "page": 81
+  },
+  "entre_constructions": {
+    "regle": "5 m minimum",
+    "min_m": 5,
+    "page": 81
+  },
+  "toiture": {
+    "texte": "Pente maximale 45° ; toits-terrasses autorisés.",
+    "page": 82
+  },
+  "clotures": {
+    "texte": "Muret d'au moins 0,50 m surmonté d'une grille sombre ou d'un grillage vert sombre, ou grillage vert sombre doublé ou non d'une haie ; hauteur totale entre 1,50 m et 2,50 m ; plaques béton de plus de 0,50 m interdites en façade.",
+    "page": 83
+  },
+  "vigilance": [
+    "ZPPAUP (aujourd'hui SPR) sur tout le territoire communal : ses prescriptions s'imposent au PLU et le permis de démolir est exigé partout ; avis de l'Architecte des Bâtiments de France à prévoir.",
+    "Cônes de vue sur la cathédrale : hauteurs réduites si le projet dépasse le plafond défini dans le dossier annexé (p129 à 135) ; arbres de haute tige ne devant pas masquer la vue.",
+    "COS écrit à l'article 14 : sans effet depuis la loi ALUR (2014).",
+    "Pas de maison neuve sauf dans le secteur UFc de Maigremont (règles UDa : 8 m au faîtage, 4 m à l'égout, emprise 40 %) ; ailleurs, seul le logement de gardiennage est admis.",
+    "La variante UFc renvoie au secteur UDa : vérifier si le terrain est bien dans le secteur UFc de Maigremont (plan non vu)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum ; alignement du canal du Nord sans recul",
+    "limites_retrait_min_m": 3,
+    "limites": "activités 5 m ; autres 3 m si non en limite",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "45° maximum",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        82
+      ],
+      "recul_voie_min_m": [
+        80
+      ],
+      "limites_retrait_min_m": [
+        81
+      ],
+      "entre_constructions_min_m": [
+        81
+      ],
+      "cloture_voie_max_m": [
+        83
+      ],
+      "cloture_limite_max_m": [
+        83
+      ]
+    },
+    "secteurs": {
+      "UFa": {
+        "emprise_max_pct": 80,
+        "pages": {
+          "emprise_max_pct": [
+            81
+          ]
+        }
+      },
+      "UFb": {
+        "precisions": "activités liées au canal seulement"
+      },
+      "UFc": {
+        "habitation_neuve": "conditions",
+        "precisions": "à Maigremont, maisons individuelles admises selon les règles UD3 à UD14 du secteur UDa (8 m au faîtage, 4 m à l'égout, emprise 40 %, alignement ou 5 m)"
+      },
+      "UFd": {
+        "precisions": "activités commerciales, industrie interdite"
+      },
+      "UFe": {
+        "precisions": "activités, enseignement et formation, hébergement admis"
+      }
+    }
+  }
+}

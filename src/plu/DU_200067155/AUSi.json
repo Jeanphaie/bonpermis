@@ -1,0 +1,136 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : règles communes à toutes les zones (p.63 à 72) et chapitres U et AU (p.73 à 139). Dispositions générales p.24 à 62 parcourues par mots-clés seulement. Aucune page OCR dans le règlement. Plans des règles graphiques (implantation, niveaux, imperméabilisation, pleine terre, typologie, aspect) non disponibles.",
+  "document": {
+    "nom": "PLUi du Saint-Affricain, Roquefort, 7 Vallons, règles écrites (modification n°1 et révisions allégées du 16/10/2025)",
+    "partition": "DU_200067155",
+    "gpu_doc_id": "1b3a381321099d8cbd3a5ff2fa4f3c86",
+    "fichier": "200067155_reglement_20251016.pdf",
+    "idurba": "200067155_PLUi_20251016",
+    "communes": [
+      "Calmels-et-le-Viala",
+      "Coupiac",
+      "Martrin",
+      "Plaisance",
+      "Roquefort-sur-Soulzon",
+      "Saint-Affrique",
+      "Saint-Félix-de-Sorgues",
+      "Saint-Izaire",
+      "Saint-Jean-d'Alcapiès",
+      "Saint-Juéry",
+      "Saint-Rome-de-Cernon",
+      "Tournemire",
+      "Vabres-l'Abbaye",
+      "Versols-et-Lapeyre"
+    ]
+  },
+  "zone": "AUSi",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à deux typologies au plan : zone économique mixte et zone résidentielle",
+    "pages": [
+      128,
+      129
+    ]
+  },
+  "interdits": {
+    "texte": "Zone économique : logement de fonction seulement, artisanat sans nuisance, coopératives agricoles (CUMA) ; zone résidentielle : logement et hébergement admis, commerce interdit",
+    "pages": [
+      128,
+      129,
+      130
+    ]
+  },
+  "recul_voie": {
+    "regle": "selon le plan des règles graphiques",
+    "page": 130
+  },
+  "limites_separatives": {
+    "regle": "selon le plan ; en recul L = H/2 min 3 m ; piscines libres ; 5 m des limites bordant une autre voie publique",
+    "min_m": 3,
+    "page": 131
+  },
+  "hauteur": {
+    "texte": "niveaux au plan : R+1 7 m à l'égout (7,5 m acrotère), R+2 10 m (10,5 m) ; annexes 3,50 m",
+    "page": 132
+  },
+  "toiture": {
+    "texte": "Plates ou deux pans minimum ; annexes de moins de 40 m² un pan, 25 % max",
+    "pages": [
+      133,
+      134
+    ]
+  },
+  "clotures": {
+    "texte": "1,50 m au plus, haie doublée ou non d'un grillage ; 1,80 m en limite mitoyenne en zone économique",
+    "max_m": 1.5,
+    "pages": [
+      133,
+      134
+    ]
+  },
+  "pleine_terre": {
+    "regle": "au plan des règles graphiques",
+    "page": 134
+  },
+  "stationnement": {
+    "texte": "logement individuel ou jumelé : 2 places ; en bande, intermédiaire ou collectif : 1 place ; opérations d'ensemble : + 0,5 place visiteur par logement",
+    "page": 135
+  },
+  "vigilance": [
+    "Règles communes (p.63 à 67) : hors agglomération, recul de 25 m de l'axe des RD de catégorie A et B, 15 m pour C, D, E ; 5 m du haut d'un talus ou d'un ravin en limite ; architecture étrangère à la région interdite ; blanc pur, noir et couleurs vives interdits en façade et clôture ; terrassements limités au strict nécessaire.",
+    "Dispositions générales non détaillées ici : RD999 classée à grande circulation, PPRi, secteurs bruyants, éboulis du Combalou à Roquefort, patrimoine L.151-19 (p.24 à 62).",
+    "Libellé Géoportail AUSi (une seule zone) : localisation non donnée par le texte lu.",
+    "Maison neuve seulement dans la partie « zone résidentielle » (au plan)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "au plan des règles graphiques",
+    "limites_retrait_min_m": 3,
+    "limites": "au plan ; en recul H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "plat ou deux pans ; annexes 25 % max",
+    "stationnement_logement": "2 places par logement individuel",
+    "valeurs_au_plan": [
+      "hauteur_niveaux",
+      "recul_voie_min_m",
+      "limites_retrait_min_m",
+      "pleine_terre_min_pct"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        132
+      ],
+      "limites_retrait_min_m": [
+        131
+      ],
+      "cloture_voie_max_m": [
+        133,
+        134
+      ],
+      "cloture_limite_max_m": [
+        133,
+        134
+      ]
+    },
+    "secteurs": {},
+    "hauteur_texte": "R+1 7 m, R+2 10 m à l'égout selon le plan"
+  }
+}

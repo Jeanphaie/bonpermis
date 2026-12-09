@@ -1,0 +1,195 @@
+{
+  "_doc": "Fiche zone UE établie par Claude (agent) à partir du texte extrait du règlement écrit (pas de lecture des plans de zonage). Lu : Dispositions générales p.19 à 44 (lexique, définition de la hauteur p.40 env.) et dispositions communes p.45 à 55, chapitre UE p.122 à 128.",
+  "document": {
+    "nom": "PLUi Mâconnais-Tournugeois, règlement écrit",
+    "partition": "DU_200069698",
+    "gpu_doc_id": "520cc725de7cd6659e03c8498eb68bda",
+    "fichier": "200069698_reglement_20260324.pdf",
+    "idurba": "200069698_PLUi_20260324",
+    "communes": [
+      "Bissy-la-Mâconnaise",
+      "Burgy",
+      "La Chapelle-sous-Brancion",
+      "Chardonnay",
+      "Clessé",
+      "Cruzille",
+      "Farges-lès-Mâcon",
+      "Grevilly",
+      "Lacrost",
+      "Lugny",
+      "Martailly-lès-Brancion",
+      "Montbellet",
+      "Ozenay",
+      "Plottes",
+      "Préty",
+      "Royer",
+      "Saint-Albain",
+      "Saint-Gengoux-de-Scissé",
+      "Tournus",
+      "La Truchère",
+      "Uchizy",
+      "Le Villars",
+      "Viré",
+      "Fleurville"
+    ]
+  },
+  "zone": "UE",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques ou d'équipements : UE1 zones artisanales et industrielles, UE2 Pas Fleury à Tournus (mixité), UE3 équipements près de l'autoroute à Tournus, UE4 aire d'autoroute de Saint-Albain",
+    "page": 13
+  },
+  "interdits": {
+    "texte": "Logement sauf logement lié à l'activité (gardiennage) de 60 m² au plus en UE1, UE2, UE4 ; interdit en UE3 ; hébergement ; destinations selon le tableau par sous-secteur",
+    "pages": [
+      123,
+      124
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé ; UE1 : 30 % du terrain libre dont la moitié perméable ou végétalisée",
+    "page": 128
+  },
+  "hauteur": {
+    "max_m": 18,
+    "egout_max_m": 15,
+    "mesure": "15 m à l'égout ou à l'acrotère, 18 m au faîtage ; majoration jusqu'à 30 m dans un secteur repéré au plan de Tournus",
+    "page": 125
+  },
+  "recul_voie": {
+    "regle": "UE1 : 5 m minimum ; UE2 : 5 m maximum ; UE3 et UE4 : non réglementé",
+    "page": 124
+  },
+  "limites_separatives": {
+    "regle": "UE1, UE2, UE3 : 5 m minimum ; UE4 : en limite ou H/2 min 3 m ; 10 m minimum le long d'une zone résidentielle",
+    "pages": [
+      124,
+      125
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "mur bahut de 0,60 m surmonté d'une grille (2 m au total) ou haie vive avec grillage de 2 m ; jusqu'à 3 m pour raison de sécurité",
+    "page": 127
+  },
+  "espaces_libres": {
+    "texte": "1 arbre de haute tige pour 4 places de stationnement ; espace entre voie et façade végétalisé",
+    "page": 128
+  },
+  "annexes": {
+    "texte": "annexes de 40 m² d'emprise au plus : règles de la zone, ou en limite (alignement ou limite séparative) si 3 m au plus à l'égout au droit de la limite (p.46)",
+    "page": 46
+  },
+  "piscines": {
+    "texte": "piscines (margelles et plages comprises) à 1,5 m au moins de toute limite de la parcelle, dans un rayon de 30 m de la construction principale, soutènements de 1 m au plus (dispositions communes p.47)",
+    "page": 47
+  },
+  "stationnement": {
+    "texte": "Selon le tableau des dispositions communes",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "vigilance": [
+    "Les dispositions communes (p.45 à 55) s'ajoutent à la zone : annexes, piscines, adaptation à la pente (soutènements de 1 m au plus si pente > 15 %), stationnement, conifères (thuya, cyprès) interdits.",
+    "Exception de hauteur de plus ou moins 2 m pour une construction adossée à un bâtiment voisin en limite (p.48).",
+    "Le texte extrait mêle les étiquettes de navigation des marges (UA UB UC...) au texte : relire le PDF pour toute valeur décisive.",
+    "OAP sectorielles, OAP Commerce et OAP Patrimoine (Brancion) non lues ; risques et servitudes au plan et en annexes.",
+    "Pas de maison neuve : seul un logement de 60 m² au plus lié à l'activité.",
+    "Libellés Géoportail UE1 à UE4 : pas de libellé UE seul."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 15,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": "UE1 à UE3 : 5 m min ; UE4 : limite ou H/2 min 3 m ; 10 m le long d'une zone résidentielle",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1.5,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        125
+      ],
+      "hauteur_egout_max_m": [
+        125
+      ],
+      "cloture_voie_max_m": [
+        127
+      ],
+      "cloture_limite_max_m": [
+        127
+      ],
+      "piscine_limite_min_m": [
+        47
+      ]
+    },
+    "secteurs": {
+      "UE1": {
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "recul_voie_min_m": [
+            124
+          ],
+          "limites_retrait_min_m": [
+            124
+          ]
+        }
+      },
+      "UE2": {
+        "recul_voie": "5 m maximum",
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "limites_retrait_min_m": [
+            124
+          ]
+        }
+      },
+      "UE3": {
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "limites_retrait_min_m": [
+            124
+          ]
+        }
+      },
+      "UE4": {
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou H/2 min 3 m",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            125
+          ],
+          "entre_constructions_min_m": [
+            125
+          ]
+        }
+      }
+    }
+  }
+}

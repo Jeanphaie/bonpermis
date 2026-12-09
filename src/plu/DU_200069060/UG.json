@@ -1,0 +1,104 @@
+{
+  "_doc": "Fiche zone UG rédigée à partir du texte extrait du règlement (pages 107 à 114 ; pages OCR 195 et 198 non utilisées). Tableau de destinations lu d'après la position des croix. Plans de zonage et OAP non consultés. Pas de règle d'emprise au sol dans cette zone ; le coefficient de biotope (CBS) en tient lieu.",
+  "document": {
+    "nom": "PLUi des Vosges du Sud, règlement écrit",
+    "partition": "DU_200069060",
+    "gpu_doc_id": "1853295f98a07bfc395d8f56e9c2322a",
+    "idurba": "200069060_PLUi_20251104",
+    "fichier": "200069060_reglement_20251104.pdf",
+    "approbation": "2025-11-04",
+    "communes": [
+      "Anjoutey",
+      "Auxelles-Bas",
+      "Auxelles-Haut",
+      "Bourg-sous-Châtelet",
+      "Chaux",
+      "Étueffont",
+      "Felon",
+      "Giromagny",
+      "Grosmagny",
+      "Lachapelle-sous-Chaux",
+      "Lachapelle-sous-Rougemont",
+      "Lamadeleine-Val-des-Anges",
+      "Lepuix",
+      "Leval",
+      "Petitefontaine",
+      "Petitmagny",
+      "Riervescemont",
+      "Romagny-sous-Rougemont",
+      "Rougegoutte",
+      "Rougemont-le-Château",
+      "Saint-Germain-le-Châtelet",
+      "Vescemont"
+    ]
+  },
+  "zone": "UG",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Équipements (UGa), casernes de Giromagny (UGc), gendarmerie (UGg), loisirs (UGl)",
+    "page": 107
+  },
+  "conditions": {
+    "texte": "Logement seulement pour le gardiennage ou le fonctionnement, intégré et limité à 90 m² ; UGg logements liés à la gendarmerie ; UGl logement lié à une activité touristique (gîtes, chambres d'hôtes)",
+    "page": 107
+  },
+  "vigilance": [
+    "Maison neuve impossible hors logement de fonction ou d'activité touristique."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 2,
+    "recul_voie": "2 m minimum ; UGc jusqu'au bord des voies",
+    "limites_retrait_min_m": null,
+    "limites": "en limite ; UGa et UGl R = H min 3 m en limite des secteurs d'habitat ; UGg H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        109
+      ]
+    },
+    "secteurs": {
+      "UGa": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            110
+          ]
+        }
+      },
+      "UGc": {
+        "recul_voie_min_m": null,
+        "pages": {}
+      },
+      "UGg": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      },
+      "UGl": {
+        "habitation_neuve": "conditions",
+        "pages": {}
+      }
+    }
+  }
+}

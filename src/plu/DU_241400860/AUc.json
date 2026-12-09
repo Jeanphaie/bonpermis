@@ -1,0 +1,128 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Règlement thématique commun aux zones U (p.73 à 136) : lus I.1 (p.77 à 93), II.1 implantation, emprise, hauteurs (p.94 à 113), toitures et clôtures (p.119 à 126) ; stationnement (p.128 à 136) parcouru par mots-clés ; zones AU p.137 à 142 ; dispositions générales p.17 à 72 parcourues par mots-clés. Seule la page 254 est en OCR (hors zones U et AU). Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLUi Cœur de Nacre, règlement écrit (version pour approbation, février 2026)",
+    "partition": "DU_241400860",
+    "gpu_doc_id": "666be04ada4b3f4e273760d9c527330d",
+    "fichier": "241400860_reglement_20260226.pdf",
+    "idurba": "241400860_PLUi_20260226",
+    "communes": [
+      "Colomby-Anguerny",
+      "Anisy",
+      "Basly",
+      "Bény-sur-Mer",
+      "Bernières-sur-Mer",
+      "Courseulles-sur-Mer",
+      "Cresserons",
+      "Douvres-la-Délivrande",
+      "Langrune-sur-Mer",
+      "Luc-sur-Mer",
+      "Plumetot",
+      "Reviers",
+      "Saint-Aubin-sur-Mer"
+    ]
+  },
+  "zone": "AUc",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone ouverte à l'urbanisation à dominante d'habitat ; caractéristiques architecturales et urbaines de la zone UC",
+    "page": 137
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière, industrie, entrepôt, centre de congrès, cuisine dédiée ; commerces et services sous conditions ; ICPE, dépôts, camping",
+    "pages": [
+      137,
+      140
+    ]
+  },
+  "renvoi": {
+    "texte": "Partie II (implantation, hauteur, emprise, aspect, clôtures, stationnement) : dispositions de la zone UC",
+    "page": 142
+  },
+  "recul_voie": {
+    "regle": "comme UC : 3 m min",
+    "page": 95
+  },
+  "limites_separatives": {
+    "regle": "comme UC : en limite (5 m faîtage / 3,5 m droit dans la bande de 3 m) ou 3 m min",
+    "min_m": 3,
+    "page": 102
+  },
+  "hauteur": {
+    "texte": "comme UC : 11 m au faîtage, 7 m droit ; annexes 5 m / 4 m",
+    "page": 109
+  },
+  "pleine_terre": {
+    "regle": "comme UC : 30 %",
+    "page": 105
+  },
+  "vigilance": [
+    "Distance minimale de toute construction principale : 10 m d'une zone A, 5 m d'une zone N (3 m pour les annexes), 5 m d'un alignement d'arbres ou boisement protégé ; ne s'applique pas en UA1, UA2, UA3, UB2 et UT1 (p.89).",
+    "Mixité : toute opération d'au moins 5 logements comporte 10 % de logements sociaux ou intermédiaires (p.93).",
+    "Secteurs reportés au règlement graphique où les logements neufs sont réservés à la résidence principale (pas de meublé de tourisme) (p.58, 59).",
+    "Communes littorales : loi Littoral, bande des 100 m, espaces proches du rivage ; PPRL du Bessin (submersion marine), ruissellement, remontée de nappe, cavités (p.51 à 57). Hauteurs mesurées depuis le premier plancher imposé par le PPRL le cas échéant (p.105).",
+    "Bernières-sur-Mer : Site patrimonial remarquable (AVAP), la règle la plus contraignante s'applique (p.25).",
+    "Clôtures soumises à déclaration préalable ; plaques béton interdites ; chaperons obligatoires sur les murs (p.66).",
+    "Compatibilité avec l'OAP du secteur (document 5D).",
+    "Construction principale à 10 m au moins d'une zone A, 5 m d'une zone N et 15 m d'un boisement protégé (p.140).",
+    "Maison neuve possible dans le cadre de l'OAP."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 11,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m min (règles UC)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite si 5 m faîtage / 3,5 m droit dans la bande de 3 m ; sinon 3 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "35° à 50° (règles UC)",
+    "stationnement_logement": "2 places non closes par logement ; opérations de 2 logements ou plus : + 0,5 place visiteur par logement",
+    "valeurs_au_plan": [
+      "mur_plein_max_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        109,
+        142
+      ],
+      "hauteur_egout_max_m": [
+        109
+      ],
+      "annexe_hauteur_max_m": [
+        109
+      ],
+      "recul_voie_min_m": [
+        95
+      ],
+      "limites_retrait_min_m": [
+        102
+      ],
+      "pleine_terre_min_pct": [
+        105
+      ],
+      "cloture_limite_max_m": [
+        125
+      ],
+      "mur_plein_max_m": [
+        124
+      ]
+    },
+    "secteurs": {}
+  }
+}

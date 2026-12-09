@@ -1,0 +1,138 @@
+{
+  "_doc": "Fiche zone UE établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLUi de la Baie du Cotentin, règlement écrit (déclaration de projet valant mise en compatibilité n°1)",
+    "partition": "DU_200042729",
+    "gpu_doc_id": "dee03173465bc85402e46d870c82956f",
+    "idurba": "200042729_PLUi_20260128",
+    "fichier": "200042729_reglement_20260128.pdf",
+    "communes": [
+      "Appeville",
+      "Audouville-la-Hubert",
+      "Auvers",
+      "Baupte",
+      "Beuzeville-la-Bastille",
+      "Blosville",
+      "Boutteville",
+      "Carentan-les-Marais",
+      "Étienville",
+      "Hiesville",
+      "Liesville-sur-Douve",
+      "Méautis",
+      "Neuville-au-Plain",
+      "Picauville",
+      "Saint-André-de-Bohon",
+      "Saint-Germain-de-Varreville",
+      "Sainte-Marie-du-Mont",
+      "Saint-Martin-de-Varreville",
+      "Sainte-Mère-Église",
+      "Terre-et-Marais",
+      "Sébeville",
+      "Tribehou",
+      "Turqueville"
+    ]
+  },
+  "zone": "UE",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'équipements et services publics ou d'intérêt collectif. Secteurs UEx (aires de stationnement, petites installations) et UEv (espaces peu bâtis, trame verte, jardins familiaux).",
+    "page": 23
+  },
+  "interdits": {
+    "texte": "Logements et hébergements (sauf local accessoire de gardiennage intégré, hors UEv et UEx) ; commerces, bureaux, activités.",
+    "page": 24
+  },
+  "recul_voie": {
+    "regle": "alignement ou 3 m minimum ; 75 m de l'axe de la RD971, 100 m de l'axe de la RN13 ; berges 3 m (5 m en lisière)",
+    "page": 25
+  },
+  "limites_separatives": {
+    "regle": "L=H min 3 m face aux quartiers d'habitat ; ailleurs L=H/2 min 3 m ; en limite interne à la zone si adossement ou hauteur totale inférieure à 6 m",
+    "min_m": 3,
+    "page": 25
+  },
+  "emprise": {
+    "regle": "UEx et UEv : 2 % du secteur ; ailleurs non limitée",
+    "page": 26
+  },
+  "hauteur": {
+    "regle": "non réglementée, sauf constructions des jardins familiaux 3 m",
+    "page": 25
+  },
+  "clotures": {
+    "texte": "2 m maximum ; haies bocagères ou lisses normandes en limite d'espace agricole ou naturel.",
+    "max_m": 2,
+    "page": 26
+  },
+  "vigilance": [
+    "Règlement en deux colonnes : texte extrait relu par colonne, vérifier la page en cas de doute.",
+    "Règles communes (p.12 à 21) : zones inondables ou submersibles hors PPRL (tableau p.13-14 : cote de premier plancher NMER + 0,20 m, sous-sols et piscines enterrées interdits dans certains secteurs, clôtures transparentes à l'eau) ; PPRL de Carentan et Saint-Hilaire-Petitville (zones rouges inconstructibles).",
+    "Prescriptions graphiques (atlas 3c à 3e) : reculs, patrimoine L151-19, haies protégées, secteurs de valorisation paysagère ; OAP sectorielles et thématiques opposables en compatibilité.",
+    "Loi Littoral dans les communes ou communes déléguées : Audouville-la-Hubert, Angoville-au-Plain, Brévands, Brucheville, Foucarville, Les Veys, Ravenoville, Saint-Côme-du-Mont, Saint-Germain-de-Varreville, Saint-Martin-de-Varreville, Sainte-Marie-du-Mont, Vierville (p.27).",
+    "Maison neuve impossible : seul un local de gardiennage intégré à un équipement est admis (hors UEv et UEx)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m minimum ; 75 m RD971, 100 m RN13",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m (L=H face à l'habitat) ; en limite interne si moins de 6 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        25
+      ],
+      "cloture_voie_max_m": [
+        26
+      ],
+      "cloture_limite_max_m": [
+        26
+      ]
+    },
+    "secteurs": {
+      "UEv": {
+        "emprise_max_pct": 2,
+        "pleine_terre_min_pct": 80,
+        "pages": {
+          "emprise_max_pct": [
+            26
+          ],
+          "pleine_terre_min_pct": [
+            26
+          ]
+        }
+      },
+      "UEx": {
+        "emprise_max_pct": 2,
+        "pages": {
+          "emprise_max_pct": [
+            26
+          ]
+        }
+      }
+    }
+  }
+}

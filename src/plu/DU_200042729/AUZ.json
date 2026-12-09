@@ -1,0 +1,152 @@
+{
+  "_doc": "Fiche zone AUZ établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLUi de la Baie du Cotentin, règlement écrit (déclaration de projet valant mise en compatibilité n°1)",
+    "partition": "DU_200042729",
+    "gpu_doc_id": "dee03173465bc85402e46d870c82956f",
+    "idurba": "200042729_PLUi_20260128",
+    "fichier": "200042729_reglement_20260128.pdf",
+    "communes": [
+      "Appeville",
+      "Audouville-la-Hubert",
+      "Auvers",
+      "Baupte",
+      "Beuzeville-la-Bastille",
+      "Blosville",
+      "Boutteville",
+      "Carentan-les-Marais",
+      "Étienville",
+      "Hiesville",
+      "Liesville-sur-Douve",
+      "Méautis",
+      "Neuville-au-Plain",
+      "Picauville",
+      "Saint-André-de-Bohon",
+      "Saint-Germain-de-Varreville",
+      "Sainte-Marie-du-Mont",
+      "Saint-Martin-de-Varreville",
+      "Sainte-Mère-Église",
+      "Terre-et-Marais",
+      "Sébeville",
+      "Tribehou",
+      "Turqueville"
+    ]
+  },
+  "zone": "AUZ",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser pour les activités économiques. AUZgp (grand projet, non ouvert) et AUZgpv (zones humides à préserver) ; 1AUZa/2AUZa (industrie, artisanat), 1AUZb/2AUZb (activités diverses), 1AUZc (large gamme dont commerces).",
+    "page": 52
+  },
+  "interdits": {
+    "texte": "Logements interdits ; seul un local accessoire de gardiennage ou de personnel indispensable à l'activité est admis.",
+    "pages": [
+      53,
+      54
+    ]
+  },
+  "hauteur": {
+    "regle": "1AUZa/2AUZa : non réglementée ; 1AUZb/2AUZb et 1AUZc : 12 m à l'égout ou à l'acrotère et 15 m au total",
+    "page": 54
+  },
+  "recul_voie": {
+    "regle": "selon le règlement graphique ; berges 3 m (5 m en lisière) ; voies ferrées et chemins 2 m",
+    "page": 54
+  },
+  "limites_separatives": {
+    "regle": "L=H min 3 m face aux quartiers d'habitat ; ailleurs L=H/2 min 3 m",
+    "min_m": 3,
+    "page": 55
+  },
+  "emprise": {
+    "regle": "pas de disposition",
+    "page": 55
+  },
+  "clotures": {
+    "texte": "2 m maximum.",
+    "max_m": 2,
+    "page": 56
+  },
+  "vigilance": [
+    "Règlement en deux colonnes : texte extrait relu par colonne, vérifier la page en cas de doute.",
+    "Règles communes (p.12 à 21) : zones inondables ou submersibles hors PPRL (tableau p.13-14 : cote de premier plancher NMER + 0,20 m, sous-sols et piscines enterrées interdits dans certains secteurs, clôtures transparentes à l'eau) ; PPRL de Carentan et Saint-Hilaire-Petitville (zones rouges inconstructibles).",
+    "Prescriptions graphiques (atlas 3c à 3e) : reculs, patrimoine L151-19, haies protégées, secteurs de valorisation paysagère ; OAP sectorielles et thématiques opposables en compatibilité.",
+    "Loi Littoral dans les communes ou communes déléguées : Audouville-la-Hubert, Angoville-au-Plain, Brévands, Brucheville, Foucarville, Les Veys, Ravenoville, Saint-Côme-du-Mont, Saint-Germain-de-Varreville, Saint-Martin-de-Varreville, Sainte-Marie-du-Mont, Vierville (p.27).",
+    "Maison neuve impossible.",
+    "Libellés AUz et 2AUz du Géoportail : en minuscule, non décrits tels quels par le règlement (rattachés à la zone AUZ)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m (L=H face à l'habitat)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        55
+      ],
+      "cloture_voie_max_m": [
+        56
+      ],
+      "cloture_limite_max_m": [
+        56
+      ]
+    },
+    "secteurs": {
+      "1AUZa": {},
+      "2AUZa": {},
+      "1AUZb": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            54
+          ],
+          "hauteur_egout_max_m": [
+            54
+          ]
+        }
+      },
+      "1AUZc": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            54
+          ],
+          "hauteur_egout_max_m": [
+            54
+          ]
+        }
+      },
+      "AUZgp": {},
+      "AUZgpv": {}
+    }
+  }
+}

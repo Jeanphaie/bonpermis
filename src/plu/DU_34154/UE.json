@@ -1,0 +1,130 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (197 pages, sans page OCR). Pages = pages du PDF. Dispositions générales applicables à toutes les zones lues (p7 à 39). Règlement du PPRI (60 pages OCR) non exploité ; OAP (1AUE2 et AUF) en images illisibles ; plans non vus. Chapitre UE lu en entier : le PDF contient deux versions du chapitre (pages 86 à 94, puis pages 96 à 111 avec les sous-secteurs UE2A et UE2B et un coefficient de biotope) ; la fiche suit la seconde, plus récente.",
+  "document": {
+    "nom": "PLU de Mauguio-Carnon, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_34154",
+    "gpu_doc_id": "0dfed728b6d76fd27e6f916b8508bc2a",
+    "fichier": "34154_reglement_20240624.pdf",
+    "approbation": "2024-06-24",
+    "communes": [
+      "Mauguio"
+    ],
+    "idurba": "34154_PLU_20240624"
+  },
+  "zone": "UE",
+  "commune": "Mauguio",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités : UE1 la Louvade (sous-secteurs UE1ZA, UE1ZB, UE1ZE), UE2 Fréjorgues Est et Ouest (UE2A production et transformation, UE2B commerces et services).",
+    "page": 96
+  },
+  "interdits": {
+    "texte": "Agriculture ; UE2 : cinéma, équipements sportifs ; ICPE à autorisation ; habitations isolées.",
+    "page": 97
+  },
+  "conditions": {
+    "texte": "Aménagement et agrandissement des habitations existantes sans nouveau logement, pour mise aux normes, surface de plancher totale après extension de 150 m² au plus. UE2A et UE2B : parts maximales de bureaux, commerces et services par construction.",
+    "pages": [
+      97,
+      98
+    ]
+  },
+  "emprise": {
+    "regle": "UE1 : 50 % ; UE2 : non réglementée",
+    "page": 102
+  },
+  "hauteur": {
+    "regle": "UE1 : 13 m (UE1ZA, UE1ZB), 8,50 m (UE1ZE) ; UE2 : 8,50 m habitation, 13 m activités",
+    "page": 102
+  },
+  "recul_voie": {
+    "regle": "UE1 : 6 m de la RD189E, 5 m des autres voies, 3 m des chemins piétons ; UE2 : 25 m de l'axe de la RD66, 15 m de l'axe des autres RD, 5 m des autres emprises",
+    "min_m": 5,
+    "page": 101
+  },
+  "limites_separatives": {
+    "regle": "en limite (murs coupe-feu) ou en recul de 3 m minimum (première version : L=H/2 minimum 5 m)",
+    "min_m": 3,
+    "page": 101
+  },
+  "clotures": {
+    "texte": "Limites entre lots marquées par des végétaux ; clôture grillagée ou mur bahut jusqu'à 2 m (première version, p90).",
+    "page": 90
+  },
+  "vigilance": [
+    "Pas de maison neuve : habitations isolées interdites, seule l'extension limitée de l'existant est admise.",
+    "Deux versions du chapitre UE dans le PDF : règle des limites divergente (3 m contre L=H/2 min 5 m).",
+    "Coefficient de biotope (p107 à 111) non détaillé ici."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m ; 6 m RD189E ; 25 m de l'axe RD66",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite avec mur coupe-feu ou 3 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        101
+      ],
+      "limites_retrait_min_m": [
+        101
+      ],
+      "entre_constructions_min_m": [
+        101
+      ],
+      "cloture_limite_max_m": [
+        90
+      ]
+    },
+    "secteurs": {
+      "UE1": {
+        "emprise_max_pct": 50,
+        "hauteur_texte": "13 m (UE1ZA, UE1ZB), 8,50 m (UE1ZE)",
+        "pages": {
+          "emprise_max_pct": [
+            102
+          ]
+        }
+      },
+      "UE2A": {
+        "hauteur_max_m": 13,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            102
+          ]
+        }
+      },
+      "UE2B": {
+        "hauteur_max_m": 13,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            102
+          ]
+        }
+      }
+    }
+  }
+}

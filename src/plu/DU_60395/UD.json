@@ -1,0 +1,148 @@
+{
+  "_doc": "Fiche zone UD établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLU de Méru, règlement écrit (modification n°1)",
+    "partition": "DU_60395",
+    "gpu_doc_id": "4b34521061d5202f59ec375758f0f9ef",
+    "idurba": "60395_PLU_20260209",
+    "fichier": "60395_reglement_20260209.pdf",
+    "communes": [
+      "Méru"
+    ]
+  },
+  "zone": "UD",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions récentes, habitat pavillonnaire en opérations groupées ou lotissements. Secteurs UDa (requalification de la ferme de la Gallardière) et UDb (maisons de ville basses en bande).",
+    "page": 43
+  },
+  "interdits": {
+    "texte": "Activités nuisantes, camping, HLL (liste p.43) ; bureaux seulement dans une partie de l'habitation.",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "recul_voie": {
+    "regle": "7 m minimum de l'alignement ; UDb : alignement ou 7 m minimum ; habitations dans une bande de 25 m depuis l'alignement (sauf UDa)",
+    "min_m": 7,
+    "pages": [
+      46,
+      47
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou 3 m minimum ; 4 m des berges des rus",
+    "min_m": 3,
+    "page": 47
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum (sauf locaux techniques)",
+    "min_m": 3,
+    "page": 47
+  },
+  "emprise": {
+    "regle": "30 % ; UDa 15 % ; UDb 50 %",
+    "max_pct": 30,
+    "page": 48
+  },
+  "hauteur": {
+    "regle": "9 m au faîtage depuis la cote la plus défavorable du terrain",
+    "max_m": 9,
+    "page": 48
+  },
+  "toiture": {
+    "texte": "Habitations à deux versants, 40° minimum ; toits terrasses interdits sauf développement durable ou élément architectonique ; chiens assis interdits ; petites tuiles plates ou équivalent.",
+    "page": 50
+  },
+  "clotures": {
+    "texte": "Sur rue : murs bahuts de 0,90 m maximum surmontés d'une grille ou claire-voie, clôtures végétales recommandées ; 1,80 m pour les habitations ; plaques béton entre poteaux interdites sur rue ; limites séparatives : grillage ou muret de 0,25 m, 2,00 m.",
+    "page": 52
+  },
+  "stationnement": {
+    "texte": "2 places par logement ; visiteurs 1 pour 2 logements au-delà de 4.",
+    "page": 53
+  },
+  "vigilance": [
+    "Retrait-gonflement des argiles (carte en annexe) : étude géotechnique recommandée.",
+    "Secteurs affectés par le bruit des infrastructures : isolation acoustique.",
+    "Règles appliquées à chaque lot issu d'une division (art. 10 des dispositions générales, p.5). OAP opposables (art. 11).",
+    "Cours d'eau : aucune construction à moins de 4 m.",
+    "Recul de 7 m et bande de 25 m depuis la voie pour les habitations (pas de maison en fond de parcelle).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 7,
+    "recul_voie": "7 m minimum ; habitations dans une bande de 25 m",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou 3 m minimum",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.9,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "2 versants, 40° minimum",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        48
+      ],
+      "hauteur_max_m": [
+        48
+      ],
+      "recul_voie_min_m": [
+        46
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "entre_constructions_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        52
+      ],
+      "cloture_limite_max_m": [
+        52
+      ],
+      "mur_plein_max_m": [
+        52
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": 15,
+        "pages": {
+          "emprise_max_pct": [
+            48
+          ]
+        }
+      },
+      "UDb": {
+        "emprise_max_pct": 50,
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 7 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            48
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone UB du PLU de Nevers. Pages = pages du PDF du règlement. Le texte extrait est codé (police à identifiants de glyphes) : il a été décodé par table de correspondance avant lecture ; quelques symboles (≤, ≥) reconstitués. Page 65 (début de la zone UE) lue en OCR. Lu : dispositions générales des zones urbaines p.13 à 17 et le chapitre de la zone. Chapitre UB p.30 à 41.",
+  "document": {
+    "nom": "PLU de Nevers, règlement écrit",
+    "partition": "DU_58194",
+    "gpu_doc_id": "22395f420df43755d772062b2aa84532",
+    "idurba": "58194_PLU_20221213",
+    "fichier": "58194_reglement_20221213.pdf",
+    "approbation": "2022-12-13",
+    "communes": [
+      "Nevers"
+    ]
+  },
+  "zone": "UB",
+  "vocation": {
+    "texte": "Zone urbaine UB.",
+    "page": 30
+  },
+  "interdits": {
+    "texte": "Agriculture, commerce de gros, industrie, entrepôts, camping, HLL, dépôts de véhicules ; aucune construction à moins de 6 m du mur d'enceinte de l'établissement pénitentiaire.",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "pages": [
+      31
+    ]
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "du sol naturel à l'égout du toit, et H ≤ D (distance à l'alignement opposé) ; annexes 3 m",
+    "pages": [
+      32
+    ]
+  },
+  "recul_voie": {
+    "regle": "libre, sauf « limite d'alignement » au plan : 50 % de la façade dessus",
+    "pages": [
+      33
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 15 m : libre ; au-delà : 7 m ou plus de haut en retrait D ≥ H/2 min 3 m, plus bas et 12 m de long ou plus D ≥ H/2 min 3 m, sinon libre",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "entre_constructions": {
+    "regle": "D ≥ 2/3 H avec baie, 1/3 H sinon, 3 m minimum",
+    "pages": [
+      34
+    ]
+  },
+  "espaces_libres": {
+    "texte": "30 % d'espaces verts dont 20 % de pleine terre (hors équipements publics) ; zone PHEC : part renforcée.",
+    "pages": [
+      37
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement : à plus de 500 m d'une gare structurante : 1 place pour un logement de 60 m² de surface de plancher ou moins, 2 places au-delà ; à moins de 500 m : 1 place par logement ; logement social 1 place (0,5 près d'une gare).",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "vigilance": [
+    "Implantation sur voie libre sauf « limite d'alignement » au plan (p.33).",
+    "Hauteur : 15 m à l'égout et H ≤ D (p.32).",
+    "PPRi Loire du 17/12/2001 applicable : en zone inondable ses règles s'ajoutent au PLU ; à moins de 19,50 m du pied des levées, le préfet instruit (p.13). Dans la zone PHEC repérée au plan, part d'espaces verts renforcée (article 4.2.3).",
+    "Pas de hauteur de clôture fixée dans le règlement écrit.",
+    "Toitures terrasses des constructions neuves à fonctionnaliser (énergie renouvelable, végétalisation, jardin, eaux pluviales) (p.14).",
+    "Vérifier au plan : espaces verts protégés (90 % de pleine terre), cœurs d'îlot inconstructibles, jardins cultivés, berges (5 m inconstructibles), linéaires commerciaux."
+  ],
+  "communes": [
+    "Nevers"
+  ],
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "libre, sauf « limite d'alignement » au plan : 50 % de la façade dessus",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 15 m : libre ; au-delà : 7 m ou plus de haut en retrait D ≥ H/2 min 3 m, plus bas et 12 m de long ou plus D ≥ H/2 min 3 m, sinon libre",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "à plus de 500 m d'une gare structurante : 1 place pour un logement de 60 m² de surface de plancher ou moins, 2 places au-delà ; à moins de 500 m : 1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        32
+      ],
+      "limites_retrait_min_m": [
+        33,
+        34
+      ],
+      "entre_constructions_min_m": [
+        34
+      ],
+      "pleine_terre_min_pct": [
+        37
+      ],
+      "hauteur_max_m": [
+        32
+      ],
+      "emprise_max_pct": [
+        31
+      ]
+    },
+    "secteurs": {}
+  }
+}

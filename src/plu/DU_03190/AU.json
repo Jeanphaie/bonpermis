@@ -1,0 +1,107 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF). Schémas et plans non vus.",
+  "document": {
+    "nom": "PLU de Moulins, règlement écrit (modification n°5)",
+    "partition": "DU_03190",
+    "gpu_doc_id": "375e14107fe7c5ba9b27ee53a9318ba4",
+    "fichier": "03190_reglement_20230623.pdf",
+    "approbation": "2023-06-23",
+    "communes": [
+      "Moulins"
+    ],
+    "idurba": "03190_PLU_20230623"
+  },
+  "zone": "AU",
+  "commune": "Moulins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser fermée (ouverture par modification ou révision du PLU) ; secteur AUmu : emprises d'équipements ou d'activités appelées à muter",
+    "pages": [
+      33
+    ]
+  },
+  "interdits": {
+    "texte": "Tout sauf : locaux techniques publics ; rénovation et extension limitée des habitations existantes sans nouveau logement ; une annexe par unité foncière ; un abri de jardin ou serre ; piscines ; en AUmu reconstruction et extension limitée des activités existantes",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m de l'alignement de la rue de l'Oridelle ; ailleurs alignement ou retrait",
+    "pages": [
+      34
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait L = H/2 à l'égout, 3 m minimum",
+    "min_m": 3,
+    "pages": [
+      34
+    ]
+  },
+  "emprise": {
+    "regle": "extensions 50 % de l'emprise existante au plus ; annexes et abris 30 m² au plus",
+    "pages": [
+      35
+    ]
+  },
+  "hauteur": {
+    "regle": "plan des hauteurs ; extension pas plus haute que l'existant ; annexes 4 m",
+    "annexes_max_m": 4,
+    "pages": [
+      35
+    ]
+  },
+  "vigilance": [
+    "Hauteur maximale fixée par le plan des hauteurs (pièce 1.4), non disponible ici : hauteur mesurée du sol existant au point le plus élevé (acrotère, faîtage), sections de 15 m au plus en pente (DP 3, p.11).",
+    "Annexes et piscines : 3 m minimum de l'alignement même là où l'alignement est imposé ; piscines soumises aux règles des annexes (DP 1 p.10, DG5 p.8).",
+    "Clôtures soumises à autorisation sur toute la commune ; démolitions soumises à permis de démolir (p.8).",
+    "Secteurs inondables hachurés au plan : PPRNPI prioritaire (emprise, constructibilité) ; indice cp (captage) : construction nouvelle interdite ; indice r (digues, îles) : construction interdite (p.7, 9, 19).",
+    "Retrait-gonflement des argiles faible à moyen, sismicité 2 (p.9).",
+    "Zone fermée : aucune construction neuve d'habitation ; seules extensions limitées et une annexe (p.33-35)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m rue de l'Oridelle, ailleurs alignement ou retrait",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 égout min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        35
+      ],
+      "limites_retrait_min_m": [
+        34
+      ]
+    },
+    "secteurs": {
+      "AUmu": {
+        "habitation_neuve": "non"
+      }
+    }
+  }
+}

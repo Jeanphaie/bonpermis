@@ -1,0 +1,131 @@
+{
+ "_doc": "Fiche établie par Claude (agent) le 09/12/2026 à partir du texte extrait du règlement écrit de 2011 (seul règlement publié sur le Géoportail pour le document 19272_PLU_20200225 ; la modification de 2020 n'a ajouté qu'une OAP). Pages = pages du PDF. Schémas et plans non vus. Page 2 en OCR (page de titre, non utilisée).",
+ "document": {
+  "nom": "PLU de Tulle, règlement écrit (approuvé le 27/09/2011, document en vigueur 19272_PLU_20200225)",
+  "partition": "DU_19272",
+  "gpu_doc_id": "9c9346f4a915956034d107d49990bb29",
+  "idurba": "19272_PLU_20200225",
+  "fichier": "19272_reglement_20110927.pdf",
+  "communes": [
+   "Tulle"
+  ]
+ },
+ "zone": "UA",
+ "commune": "Tulle",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Centre ancien et centre récent de Tulle (habitat, commerces, services, équipements). Il n'y a pas de zone Ua seule : secteurs Uap et Uaap, tous deux dans la ZPPAUP.",
+  "pages": [
+   7
+  ]
+ },
+ "interdits": {
+  "texte": "Industrie, entrepôts non liés au commerce de détail, exploitations agricoles ou forestières, dépôts, carrières, camping, caravanes isolées, résidences mobiles et parcs résidentiels de loisirs, garages de réparation, stations-service.",
+  "pages": [
+   8
+  ]
+ },
+ "recul_voie": {
+  "texte": "À l'alignement. Autre implantation admise ou imposée (mur protégé, espace vert protégé, prolongement d'un bâtiment en retrait, topographie, sécurité, risque, équipements). Annexes possibles en fond de parcelle.",
+  "pages": [
+   12
+  ]
+ },
+ "limites_separatives": {
+  "texte": "En limite, ou en retrait L = H/2 (différence d'altitude) avec 3 m minimum. Annexes en limite : rez-de-chaussée seul, 5 m de hauteur totale au plus.",
+  "pages": [
+   12
+  ]
+ },
+ "emprise": {
+  "texte": "Non réglementée (PPRI dans les zones inondables).",
+  "pages": [
+   12
+  ]
+ },
+ "hauteur": {
+  "texte": "Quais de la Corrèze et avenue de la Bastille : 23 m en tout point depuis le sol existant, façades sur rue 18 m. Reste de la zone : 17 m, façades sur rue 12 m. Secteur Uaap : 24 m. Pas de règle pour les équipements d'intérêt collectif.",
+  "pages": [
+   12,
+   13
+  ]
+ },
+ "aspect": {
+  "texte": "Dispositions de la ZPPAUP pour les immeubles. Architecture contemporaine non exclue.",
+  "pages": [
+   13,
+   14
+  ]
+ },
+ "clotures": {
+  "texte": "Dispositions de la ZPPAUP ; clôtures neuves : 2 m au plus en limite séparative et sur l'espace public.",
+  "pages": [
+   14
+  ]
+ },
+ "stationnement": {
+  "texte": "Habitation : 1 place par tranche de 60 m² de SHON, au minimum 1 place par logement ; pas de place nouvelle pour un agrandissement de moins de 100 m². Vélos : 1 emplacement par logement en réhabilitation.",
+  "pages": [
+   14,
+   15
+  ]
+ },
+ "vigilance": [
+  "Périmètre de la ZPPAUP (devenue SPR) : son règlement et son plan, annexés au PLU, s'appliquent en plus et priment sur l'aspect, les clôtures et les démolitions ; avis de l'ABF.",
+  "Zones inondables (trame bleue, PPRI) et secteur de mouvement de terrain (étude géologique exigée) ; jardins protégés (trame de ronds verts : constructions limitées, extension 10 % et 40 m² max, abris 25 m² et 3,50 m) ; points de vue à préserver ; secteurs de bruit.",
+  "La hauteur générale dépend de la localisation (quais 23 m, reste 17 m) : vérifier sur le plan.",
+  "Libellés Géoportail : UA.p = Uap, UA.ap = Uaap."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "à l'alignement (autres implantations admises ou imposées)",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite ou L=H/2 min 3 m ; annexes en limite 5 m de haut au plus",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 2,
+  "cloture_limite_max_m": 2,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": "règles de la ZPPAUP",
+  "stationnement_logement": "1 place par 60 m² de SHON, minimum 1 par logement",
+  "valeurs_au_plan": [],
+  "pages": {
+   "limites_retrait_min_m": [
+    12
+   ],
+   "cloture_voie_max_m": [
+    14
+   ],
+   "cloture_limite_max_m": [
+    14
+   ]
+  },
+  "secteurs": {
+   "UA.p": {},
+   "UA.ap": {
+    "hauteur_max_m": 24,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      13
+     ]
+    }
+   }
+  },
+  "hauteur_texte": "23 m (façade 18 m) en bordure des quais de la Corrèze et avenue de la Bastille ; 17 m (façade 12 m) ailleurs ; 24 m en Uaap"
+ }
+}

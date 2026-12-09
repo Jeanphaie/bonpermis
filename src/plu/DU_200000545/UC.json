@@ -1,0 +1,157 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : titre I (p.3 à 15) et chapitres des zones U et AU (p.15 à 98). Aucune page OCR. Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLUi des Portes de Romilly-sur-Seine, règlement écrit (modifications n°1 et n°2)",
+    "partition": "DU_200000545",
+    "gpu_doc_id": "7b7a4998cbb6511b52a043c019de9810",
+    "fichier": "200000545_reglement_20241120.pdf",
+    "idurba": "200000545_PLUi_20241120",
+    "communes": [
+      "Crancey",
+      "Gélannes",
+      "Maizières-la-Grande-Paroisse",
+      "Pars-lès-Romilly",
+      "Romilly-sur-Seine",
+      "Saint-Hilaire-sous-Romilly"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte principalement d'habitat ; secteur UCj de jardins et vergers",
+    "page": 33
+  },
+  "interdits": {
+    "texte": "Exploitation forestière, commerce de gros, centre de congrès. Agricole, industrie, entrepôt seulement liés à une activité existante. En UCj : tout sauf annexes (garage, atelier, abri de jardin).",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "hauteur": {
+    "texte": "maisons individuelles R+1+combles, 9 m au faîtage ; collectifs R+2+combles, 10 m au faîtage ; commerces et activités 10 m ; annexes 5 m au point le plus haut ; UCj 5 m",
+    "page": 34
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou à 3 m minimum ; 8 m de la RD 619 ; 3 m de l'emprise SNCF, 10 m des voies ferrées ; 10 m des berges du ruisseau de Pars",
+    "page": 35
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait L = H/2 min 3 m ; UCj : en limite ou 1 m min",
+    "min_m": 3,
+    "page": 35
+  },
+  "entre_constructions": {
+    "regle": "entre deux habitations non contiguës : H/2 de la plus haute, 3 m min",
+    "min_m": 3,
+    "page": 35
+  },
+  "emprise": {
+    "regle": "non réglementé ; UCj : 60 m² au total par unité foncière",
+    "page": 36
+  },
+  "toiture": {
+    "texte": "Constructions principales : deux pans minimum, 30° à 45° ; extensions un pan possible ; toit terrasse admis pour les extensions ou la construction principale si le parti architectural l'exige. Plancher bas à 1 m au plus au-dessus du sol. Couvertures rouge flammé à brun ou anthracite ; tuiles canal interdites.",
+    "pages": [
+      36,
+      37,
+      38
+    ]
+  },
+  "clotures": {
+    "max_voie_m": 1.8,
+    "max_limite_m": 2,
+    "muret_max_m": 0.9,
+    "texte": "sur rue 1,80 m au plus, muret 0,90 m au plus ; en limite séparative 2 m au plus ; mesure depuis le sol naturel jusqu'au point le plus haut ; prolongement d'une clôture existante plus haute admis ; murs bahut et murs pleins interdits en zone inondable du PPRi",
+    "page": 38
+  },
+  "pleine_terre": {
+    "regle": "20 % de l'unité foncière en espaces verts ou perméables",
+    "page": 39
+  },
+  "stationnement": {
+    "texte": "Maison individuelle : 2 places par maison ; collectif : 1 place par 60 m² de surface de plancher, 1 place par logement au minimum",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "vigilance": [
+    "Risques cités par le règlement : zones humides DREAL, retrait-gonflement des argiles (aléa faible), secteurs affectés par le bruit (RD et voies ferrées) ; PPRi du bassin aval de la Seine dans certaines zones (murs bahut et murs pleins interdits en zone inondable).",
+    "Éléments de patrimoine et de paysage repérés au plan (L.151-19 et L.151-23, liste au titre VIII) : permis de démolir requis (p.12).",
+    "Secteur UCj : seules les annexes sont admises (60 m² d'emprise totale, 5 m de haut), pas de maison (p.34, 36).",
+    "Hauteur différente selon maison (9 m) ou collectif (10 m) : seule la valeur maison est utile pour un projet individuel.",
+    "Maison neuve et extension possibles hors UCj."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m min ; 8 m de la RD 619 ; 10 m des voies ferrées et du ruisseau de Pars",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 min 3 m",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.9,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pans 30° à 45° ; terrasse pour extensions ou si le parti architectural l'exige",
+    "stationnement_logement": "2 places par maison",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        34
+      ],
+      "limites_retrait_min_m": [
+        35
+      ],
+      "entre_constructions_min_m": [
+        35
+      ],
+      "pleine_terre_min_pct": [
+        39
+      ],
+      "cloture_voie_max_m": [
+        38
+      ],
+      "cloture_limite_max_m": [
+        38
+      ],
+      "mur_plein_max_m": [
+        38
+      ]
+    },
+    "secteurs": {
+      "UCj": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 5,
+        "hauteur_point": "point_haut",
+        "limites_retrait_min_m": 1,
+        "limites": "en limite ou 1 m min",
+        "recul_voie": "alignement ou 3 m min",
+        "pages": {
+          "hauteur_max_m": [
+            34
+          ],
+          "limites_retrait_min_m": [
+            35
+          ]
+        }
+      }
+    },
+    "hauteur_texte": "maisons R+1+C 9 m au faîtage ; collectifs 10 m ; activités 10 m"
+  }
+}

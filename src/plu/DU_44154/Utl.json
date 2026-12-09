@@ -1,0 +1,104 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.10 à 17), chapitres U (p.19 à 98) et AU (p.99 à 121), articles 1, 2, 6, 7, 9, 10, 11 (clôtures, toitures), 12 ; articles 3 à 5 et 13 survolés. Pages OCR du document (152 à 183) hors zones U et AU, non utilisées. Plans de zonage et plan du SPR non consultés.",
+  "document": {
+    "nom": "PLU de Saint-Brevin-les-Pins, règlement (déclaration de projet valant mise en compatibilité n°2, 27/11/2025)",
+    "partition": "DU_44154",
+    "gpu_doc_id": "ef858a277300cc3bbcbecc2f4443c653",
+    "fichier": "44154_reglement_20251127.pdf",
+    "idurba": "44154_PLU_20251127",
+    "communes": [
+      "Saint-Brevin-les-Pins"
+    ]
+  },
+  "zone": "Utl",
+  "commune": "Saint-Brevin-les-Pins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hébergement touristique : Utl1 campings, caravanes et résidences mobiles de loisirs ; Utl2 habitats de loisirs",
+    "page": 89
+  },
+  "interdits": {
+    "texte": "Tout sauf installations des campings (Utl1) ou habitats de loisirs (Utl2), équipements, commerces liés ; logement seulement pour la direction ou le gardiennage",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m min de l'alignement ; RD 213 : 50 m de l'axe",
+    "min_m": 5,
+    "page": 92
+  },
+  "limites_separatives": {
+    "regle": "H/2 (égout) min 3 m",
+    "min_m": 3,
+    "page": 92
+  },
+  "emprise": {
+    "max_pct": 20,
+    "page": 92
+  },
+  "hauteur": {
+    "texte": "6 m à l'égout, 2 niveaux",
+    "page": 93
+  },
+  "vigilance": [
+    "PPRL de la Côte de Jade (12/02/2019) : ses règles s'imposent ; en zone d'aléa, clôtures transparentes hydrauliquement (2/3 de la hauteur ajourés) et hauteur mesurée depuis la cote Xynthia + 60 cm (p.17).",
+    "Site patrimonial remarquable (SPR) sur une partie de la commune : règles de clôtures propres dans les zones balnéaires (p.28, 50).",
+    "Clôtures soumises à déclaration préalable (p.15).",
+    "Commune littorale (loi Littoral).",
+    "Maison neuve impossible : logement de gardiennage seulement (p.91)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 20,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        92
+      ],
+      "hauteur_max_m": [
+        93
+      ],
+      "recul_voie_min_m": [
+        92
+      ],
+      "limites_retrait_min_m": [
+        92
+      ]
+    },
+    "secteurs": {
+      "Utl1": {
+        "habitation_neuve": "non",
+        "pages": {}
+      },
+      "Utl2": {
+        "habitation_neuve": "non",
+        "pages": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF.",
+  "document": {
+    "nom": "PLU de Fos-sur-Mer, règlement écrit (Tome 1, pièce 4.1)",
+    "partition": "DU_13039",
+    "gpu_doc_id": "8f5de587980d4063b9c64a442b474b7f",
+    "idurba": "13039_PLU_20250227",
+    "fichier": "13039_reglement_20250227.pdf",
+    "communes": [
+      "Fos-sur-Mer"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Fos-sur-Mer",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extension à densité normale, secteurs UCa, UCb, UCc.",
+    "page": 117
+  },
+  "emprise": {
+    "regle": "UCa et UCc 45 % ; UCb 50 %",
+    "page": 118
+  },
+  "hauteur": {
+    "regle": "UCa R+2, 8 m à l'égout ; UCb et UCc R+1, 7 m à l'égout",
+    "page": 118
+  },
+  "recul_voie": {
+    "regle": "alignement, ou alignement des façades mitoyennes à plus ou moins 3 m, à 5 m maximum de la voie",
+    "page": 119
+  },
+  "limites_separatives": {
+    "regle": "UCa, UCb : ordre continu obligatoire ; UCc : limite à limite ou 3 m",
+    "page": 119
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "2 m maximum (piliers et portails compris) sur voie comme en limite : mur bahut de 0,80 m surmonté d'une grille ou d'un grillage, grille, haie, ou mur plein ; parties maçonnées enduites ; occultation par bâches ou palissades interdite",
+    "pages": [
+      121,
+      122
+    ]
+  },
+  "espaces_libres": {
+    "texte": "10 % de pleine terre pour toute construction ou extension de plus de 40 m² d'emprise",
+    "page": 122
+  },
+  "stationnement": {
+    "texte": "2 places par logement dont 1 non close accessible de la voie ; + 1 place visiteur par logement au-delà de 2 logements, 2 au-delà de 4",
+    "page": 123
+  },
+  "vigilance": [
+    "UCa et UCb : implantation obligatoire d'une limite séparative à l'autre (p.119).",
+    "Risques du Titre I article 3 : risques technologiques (PPRT de la zone industrialo-portuaire), inondation et submersion marine (clôtures transparentes), séisme, argiles, carrières antiques, feu de forêt, canalisations de matières dangereuses, bruit routier et PEB de l'aérodrome d'Istres (p.13-31).",
+    "Commune littorale : loi Littoral.",
+    "Aucune construction ni clôture à moins de 4 m de la berge d'un fossé ou canal (ou de l'axe d'un canal busé).",
+    "Marges de recul reportées au plan de zonage prioritaires.",
+    "Mixité sociale : 30 % de logements sociaux dès 800 m² de surface de plancher d'habitation."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou alignement des façades mitoyennes à 3 m près, 5 m maximum de la voie",
+    "limites_retrait_min_m": null,
+    "limites": "UCa et UCb : d'une limite séparative à l'autre ; UCc : en limite ou 3 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "toitures inclinées 25 à 35 %, tuiles rondes ou canal",
+    "stationnement_logement": "2 places par logement dont 1 non close accessible de la voie ; + 1 place visiteur par logement au-delà de 2 logements, 2 au-delà de 4",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        121
+      ],
+      "cloture_limite_max_m": [
+        122
+      ],
+      "mur_plein_max_m": [
+        121
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": 45,
+        "hauteur_max_m": 8,
+        "hauteur_niveaux": "R+2",
+        "pages": {
+          "emprise_max_pct": [
+            118
+          ],
+          "hauteur_max_m": [
+            118
+          ]
+        }
+      },
+      "UCb": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 7,
+        "hauteur_niveaux": "R+1",
+        "pages": {
+          "emprise_max_pct": [
+            118
+          ],
+          "hauteur_max_m": [
+            118
+          ]
+        }
+      },
+      "UCc": {
+        "emprise_max_pct": 45,
+        "hauteur_max_m": 7,
+        "hauteur_niveaux": "R+1",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            118
+          ],
+          "hauteur_max_m": [
+            118
+          ],
+          "limites_retrait_min_m": [
+            119
+          ]
+        }
+      }
+    }
+  }
+}

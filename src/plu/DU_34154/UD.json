@@ -1,0 +1,138 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (197 pages, sans page OCR). Pages = pages du PDF. Dispositions générales applicables à toutes les zones lues (p7 à 39). Règlement du PPRI (60 pages OCR) non exploité ; OAP (1AUE2 et AUF) en images illisibles ; plans non vus. Chapitre UD lu en entier, pages 78 à 85 (page 79 doublon de la page 78).",
+  "document": {
+    "nom": "PLU de Mauguio-Carnon, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_34154",
+    "gpu_doc_id": "0dfed728b6d76fd27e6f916b8508bc2a",
+    "fichier": "34154_reglement_20240624.pdf",
+    "approbation": "2024-06-24",
+    "communes": [
+      "Mauguio"
+    ],
+    "idurba": "34154_PLU_20240624"
+  },
+  "zone": "UD",
+  "commune": "Mauguio",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Développement urbain récent de Mauguio-ville, lotissements à dominante d'habitat individuel.",
+    "page": 78
+  },
+  "interdits": {
+    "texte": "Hébergement hôtelier, industrie, entrepôts, agriculture ; ICPE à autorisation.",
+    "page": 81
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % ; 40 % dans les secteurs RU et BU du PPRI",
+    "page": 83
+  },
+  "hauteur": {
+    "max_m": 8.5,
+    "regle": "8,50 m et deux niveaux habitables ; 11 m pour opérations groupées ou collectif sur terrain d'au moins 3 000 m² (niveau supérieur 20 % du niveau inférieur) ; à l'alignement : H=L",
+    "page": 83
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement ; RD189 : 25 m de l'axe pour l'habitation ; autre implantation possible (voisin, opération d'ensemble, voie de moins de 8 m)",
+    "min_m": 5,
+    "page": 82
+  },
+  "limites_separatives": {
+    "regle": "L=H/2 minimum 3 m ; en limite si 4 m de haut et 8 m de longueur mitoyenne totale, adossement, ou opération d'ensemble",
+    "min_m": 3,
+    "page": 82
+  },
+  "entre_constructions": {
+    "regle": "hauteur de la plus haute (moitié sans ouverture), 4 m minimum",
+    "min_m": 4,
+    "pages": [
+      82,
+      83
+    ]
+  },
+  "toiture": {
+    "texte": "Tuile canal claire ; terrasses sur 50 % maximum de l'emprise de la construction principale, totalité pour les annexes.",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "clotures": {
+    "texte": "Mur bahut surmonté ou non de grillage ou lisses bois, haies vives ou claires-voies ; 2 m maximum (depuis la voie sur domaine public, depuis le terrain naturel en limite) ; grillage, plastique et canisse interdits sur le domaine public ; crépi obligatoire côté public. Hauteurs de mur bahut adaptables à la pente.",
+    "page": 84
+  },
+  "stationnement": {
+    "texte": "au moins 1 place par logement de moins de 60 m² de surface de plancher, 2 au-delà.",
+    "page": 85
+  },
+  "espaces_verts": {
+    "texte": "Espaces libres : 50 % minimum du terrain, dont 40 % d'espaces verts en pleine terre (lecture : 40 % du terrain ou 40 % des espaces libres, ambigu).",
+    "page": 85
+  },
+  "vigilance": [
+    "PPRI du bassin de l'Étang de l'Or (2001) : zones R, B, L1, L2 au plan ; plancher habitable calé à la cote PHE + 0,40 m, levé topographique NGF exigé (p13, p14).",
+    "Bandes non aedificandi le long des cours d'eau (10 à 50 m selon le cours d'eau, clôtures comprises) et accès libre de 4 m le long des fossés (p16).",
+    "Commune littorale (loi Littoral) : espaces remarquables et proches du rivage à vérifier pour Carnon.",
+    "Règles générales : piscines à 1 m minimum de l'alignement et des limites, local technique à 3 m des limites (p27) ; hauteur mesurée depuis la voie ou le sol existant jusqu'au sommet (p34) ; toitures en tuiles pente de 30 à 33 % (p35) ; garages, abris voiture et pergolas de 3 m et 20 m² maximum admis en limite d'emprise publique (p33).",
+    "Zones RU et BU du PPRI : emprise ramenée à 40 %.",
+    "Pleine terre : formule ambiguë, laissée en texte.",
+    "Maison possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 8.5,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; RD189 25 m de l'axe",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; en limite si 4 m et 8 m de long au total",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "tuile canal ; terrasse sur 50 % de l'emprise au plus",
+    "stationnement_logement": "au moins 1 place par logement de moins de 60 m² de surface de plancher, 2 au-delà",
+    "valeurs_au_plan": [],
+    "pages": {
+      "piscine_limite_min_m": [
+        27
+      ],
+      "emprise_max_pct": [
+        83
+      ],
+      "hauteur_max_m": [
+        83
+      ],
+      "recul_voie_min_m": [
+        82
+      ],
+      "limites_retrait_min_m": [
+        82
+      ],
+      "entre_constructions_min_m": [
+        83
+      ],
+      "cloture_voie_max_m": [
+        84
+      ],
+      "cloture_limite_max_m": [
+        84
+      ]
+    },
+    "secteurs": {},
+    "pleine_terre": "50 % d'espaces libres dont 40 % de pleine terre",
+    "emprise_texte": "50 %, 40 % en zones RU et BU du PPRI"
+  }
+}

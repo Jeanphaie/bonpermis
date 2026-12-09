@@ -1,0 +1,116 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : titre I p.6-10, chapitres UA à 1AUX p.11-197, articles 1, 2, 6 à 13 (articles 3, 4, 11 détaillés survolés). Pages 2 et 4 en OCR (pages de garde, sans règle). Plusieurs pages ne contiennent que des schémas (ex. p.14-15, 20), non vus. Plan de zonage n°2, plans de masse d'OAP et annexes non lus.",
+  "document": {
+    "nom": "PLU de Saint-Cyr-sur-Loire, règlement littéral (modification simplifiée n°2)",
+    "partition": "DU_37214",
+    "gpu_doc_id": "ce5cabb5e455f8255681dc1f79e5076b",
+    "fichier": "37214_reglement_20250224.pdf",
+    "approbation": "2025-02-24",
+    "communes": [
+      "Saint-Cyr-sur-Loire"
+    ],
+    "idurba": "37214_PLU_20250507"
+  },
+  "zone": "UX",
+  "commune": "Saint-Cyr-sur-Loire",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques (pôle commercial, industrie, artisanat, bureaux) et grands équipements ; secteurs UXa (site industriel SKF), UXb (Charles de Gaulle et la Lande, parcellaire resserré), UXc (ZAC Ménardière-Lande-Pinauderie)",
+    "page": 123
+  },
+  "interdits": {
+    "texte": "Habitations neuves sauf logement de gardiennage ; reconstruction après démolition et extension des habitations ; piscines liées à l'habitat",
+    "pages": [
+      123,
+      124
+    ]
+  },
+  "occupations_conditions": {
+    "texte": "Logement de gardiennage ; restauration des habitations existantes dans leur gabarit ; une annexe aux habitations existantes.",
+    "page": 124
+  },
+  "emprise": {
+    "regle": "UX et UXb : 70 % (habitation 25 %) ; UXa sans objet ; UXc 70 %",
+    "page": 130
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m, dépassement possible au regard des constructions voisines ; règles propres à UXa",
+    "page": 131
+  },
+  "recul_voie": {
+    "regle": "10 m minimum en règle générale (alignement sur un voisin possible) ; 6 m le long du boulevard André Georges Voisin et de la rue Guy Baillereau ; 2 m du domaine ferroviaire",
+    "page": 127
+  },
+  "limites_separatives": {
+    "regle": "15 m des limites contiguës à des habitations ou espaces verts (60 m en UXa) ; règles propres à UXa, UXb, UXc",
+    "page": 129
+  },
+  "clotures": {
+    "texte": "Murs de 1,75 m au plus ; grille barreaudée de 2 m doublée d'une haie.",
+    "page": 136
+  },
+  "vigilance": [
+    "Règles très différentes selon le nombre de logements (moins de 3, ou 3 et plus) et la taille du terrain (seuils de 300 et 700 m²) : vérifier le cas du projet.",
+    "PPRI de la Loire annexé : en zone inondable, ses règles s'ajoutent et la plus contraignante s'applique (p.9).",
+    "Périmètre UNESCO Val de Loire, monuments historiques, éléments protégés L.151-19 : intégration renforcée et avis ABF le cas échéant.",
+    "Termites (arrêté préfectoral), argiles, cavités souterraines signalés par le règlement.",
+    "Logements sociaux : 25 % dès 10 logements dans la plupart des zones.",
+    "Pas de maison : seul un logement de gardiennage est admis ; extension des habitations existantes interdite (p.123-124)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m minimum ; 6 m bd André Georges Voisin et rue Guy Baillereau",
+    "limites_retrait_min_m": null,
+    "limites": "15 m des limites contiguës à de l'habitat (60 m en UXa)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        131
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "hauteur_max_m": null,
+        "precisions": "site SKF : emprise sans objet, 60 m des limites contiguës à de l'habitat, hauteur propre au secteur"
+      },
+      "UXb": {
+        "emprise_max_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ]
+        }
+      },
+      "UXc": {
+        "emprise_max_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            130
+          ]
+        }
+      }
+    }
+  }
+}

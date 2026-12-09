@@ -1,0 +1,120 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.3 à 7), zone AU (p.14 à 16), zones U (p.25 à 88), articles 1, 2, 6, 7, 9, 10, 11 (clôtures), 12. Le PDF contient une seconde copie quasi identique du règlement (p.96 à 167, écarts de puces seulement) : pages citées dans la première copie. Aucune page OCR. Plans de zonage, plan des risques (cavités, falaises) et règlement de la ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Dieppe, règlement",
+    "partition": "DU_76217",
+    "gpu_doc_id": "0f84b292d6f8f9482ecaedc2cca2d3a8",
+    "fichier": "76217_reglement_20230525.pdf",
+    "idurba": "76217_PLU_20230525",
+    "communes": [
+      "Dieppe"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Dieppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat et activités compatibles en abords du centre-ville ; secteur UBa (tête nord de la ZAC Dieppe Sud)",
+    "page": 33
+  },
+  "interdits": {
+    "texte": "ICPE industrielles, carrières, dépôts, camping, entrepôts, agricole",
+    "page": 33
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ; UBa : alignement ou retrait de 3 m min",
+    "page": 36
+  },
+  "limites_separatives": {
+    "regle": "bande de 20 m : jusqu'aux deux limites ; au-delà en retrait (sauf UBa) ; retrait L = H/2 min 3 m",
+    "min_m": 3,
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "texte": "100 % si rez-de-chaussée commercial",
+    "page": 38
+  },
+  "hauteur": {
+    "texte": "gabarit : façade 15 m, plafond 22 m, couronnement à 45° ; UBa : 25 m avec étages de couronnement limités",
+    "page": 39
+  },
+  "clotures": {
+    "texte": "1,80 m au plus sur voie et en limite (depuis le trottoir ou le sol naturel) ; en limite : haies, grilles ou grillages avec mur bahut de la moitié de la hauteur au plus, ou murs pleins enduits ton pierre ; plaques béton et modules préfabriqués interdits",
+    "max_m": 1.8,
+    "page": 41
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 80 m² de SDP à partir de 40 m² ; 1 place par logement aidé",
+    "page": 41
+  },
+  "vigilance": [
+    "Cavités souterraines et falaises : périmètres de sécurité (60 m autour des marnières, 35 m pour les autres indices) où toute construction nouvelle est interdite sans étude (p.4, 5).",
+    "PPRI et plan d'aléa inondation : caves et sous-sols interdits sur les axes de ruissellement en aléa fort (p.5).",
+    "Clôtures soumises à déclaration (p.3). Possible application de R.111-2 près des silos.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 22,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 15,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : en limite possible ; au-delà retrait H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 80 m² de SDP dès 40 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        38
+      ],
+      "hauteur_max_m": [
+        39
+      ],
+      "hauteur_egout_max_m": [
+        39
+      ],
+      "limites_retrait_min_m": [
+        37
+      ],
+      "cloture_voie_max_m": [
+        41
+      ],
+      "cloture_limite_max_m": [
+        41
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 25,
+        "hauteur_egout_max_m": null,
+        "recul_voie": "alignement ou 3 m min",
+        "pages": {
+          "hauteur_max_m": [
+            39
+          ]
+        }
+      }
+    }
+  }
+}

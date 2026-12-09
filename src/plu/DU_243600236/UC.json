@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) à partir du texte extrait du règlement écrit (pas de lecture des plans de zonage). Lu : Dispositions générales p.4 à 8 ; pages = pages du PDF (numéro imprimé = page PDF moins 1) ; texte en deux colonnes remis en ordre par script, chapitre UC p.26 à 33.",
+  "document": {
+    "nom": "PLUi du Pays d'Issoudun, règlement écrit",
+    "partition": "DU_243600236",
+    "gpu_doc_id": "e514662895c59ce0c794770104e130df",
+    "fichier": "243600236_reglement_20240627.pdf",
+    "idurba": "243600236_PLUi_20240627",
+    "communes": [
+      "Chârost",
+      "Chezal-Benoît",
+      "Saint-Ambroix",
+      "Les Bordes",
+      "Diou",
+      "Issoudun",
+      "Migny",
+      "Paudy",
+      "Reuilly",
+      "Saint-Georges-sur-Arnon",
+      "Sainte-Lizaigne",
+      "Ségry"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions contemporaines d'Issoudun, Chârost, Chezal-Benoît et Reuilly ; UCc à Issoudun (hauteurs plus fortes) ; UCi inondable",
+    "page": 26
+  },
+  "interdits": {
+    "texte": "Camping et caravanes, dépôts ; commerces et services limités à 100 m² ; exploitation agricole liée à une exploitation existante ; entrepôts liés",
+    "page": 27
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % hors UCi (PPRi)",
+    "page": 28
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "9 m au faîtage (toits à pans), 10 m à l'acrotère (terrasses) ; UCc : 15 m au faîtage, 16 m à l'acrotère",
+    "annexes_max_m": 3.5,
+    "page": 29
+  },
+  "recul_voie": {
+    "regle": "retrait de 5 m minimum hors SPR et hors routes départementales du schéma ; annexes de moins de 50 m² et piscines libres",
+    "page": 28
+  },
+  "limites_separatives": {
+    "regle": "en contiguïté ou D = H/2 min 3 m ; en limite de zone A ou N : D = H/2 min 5 m",
+    "page": 28
+  },
+  "toiture": {
+    "texte": "Couleur ocre-brun à rouge vieilli ou gris ardoise ; le texte interdit les pentes « comprises entre 15° et 35° » pour les toits à plusieurs pans ; annexes de moins de 50 m², extensions, vérandas libres",
+    "page": 29
+  },
+  "clotures": {
+    "voie_max_m": 1.8,
+    "limite_max_m": 2,
+    "types": "sur rue : mur plein enduit, grillage doublé d'une haie, ou muret de 1 m au plus surmonté ; en limite de zone A ou N haie vive de 1,60 m au plus imposée",
+    "page": 31
+  },
+  "pleine_terre": {
+    "min_pct": 20,
+    "page": 31
+  },
+  "stationnement": {
+    "texte": "1 place par logement sur le terrain (pas d'obligation pour logement aidé, changement de destination, extension) ; opérations de plus de 10 logements : en plus 1 place pour 2 logements en parking groupé",
+    "page": 32
+  },
+  "vigilance": [
+    "Mares repérées : inconstructible dans un rayon de 5 m ; alignements végétaux et haies repérés à préserver.",
+    "Risques industriels et PPRi : voir plans et annexes.",
+    "Maison neuve possible.",
+    "Règle de pente ambiguë (pentes entre 15° et 35° interdites) : à faire confirmer.",
+    "Secteur indicé i : constructions de la zone admises sous réserve du PPRi (Théols ou Arnon), emprise au sol fixée par le PPRi ; clôtures transparentes hydrauliquement"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (hors SPR et routes départementales du schéma)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou D=H/2 min 3 m ; 5 m min en limite de zone A/N",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes entre 15° et 35° interdites (toits à plusieurs pans)",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        28
+      ],
+      "hauteur_max_m": [
+        29
+      ],
+      "annexe_hauteur_max_m": [
+        29
+      ],
+      "recul_voie_min_m": [
+        28
+      ],
+      "limites_retrait_min_m": [
+        28
+      ],
+      "pleine_terre_min_pct": [
+        31
+      ],
+      "cloture_voie_max_m": [
+        31
+      ],
+      "cloture_limite_max_m": [
+        31
+      ],
+      "mur_plein_max_m": [
+        31
+      ]
+    },
+    "secteurs": {
+      "UCc": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            29
+          ]
+        },
+        "precisions": "16 m à l'acrotère pour une toiture terrasse"
+      },
+      "UCi": {
+        "emprise_max_pct": null,
+        "precisions": "inondable, emprise fixée par le PPRi"
+      }
+    }
+  }
+}

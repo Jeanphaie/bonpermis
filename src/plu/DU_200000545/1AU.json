@@ -1,0 +1,188 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : titre I (p.3 à 15) et chapitres des zones U et AU (p.15 à 98). Aucune page OCR. Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLUi des Portes de Romilly-sur-Seine, règlement écrit (modifications n°1 et n°2)",
+    "partition": "DU_200000545",
+    "gpu_doc_id": "7b7a4998cbb6511b52a043c019de9810",
+    "fichier": "200000545_reglement_20241120.pdf",
+    "idurba": "200000545_PLUi_20241120",
+    "communes": [
+      "Crancey",
+      "Gélannes",
+      "Maizières-la-Grande-Paroisse",
+      "Pars-lès-Romilly",
+      "Romilly-sur-Seine",
+      "Saint-Hilaire-sous-Romilly"
+    ]
+  },
+  "zone": "1AU",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'urbanisation future ouverte par opération(s) d'aménagement d'ensemble, selon les OAP ; secteurs 1AUa (mixte à dominante d'habitat), 1AUd (gens du voyage), 1AUl (tourisme et loisirs), 1AUj (jardins)",
+    "page": 76
+  },
+  "interdits": {
+    "texte": "1AUa : agricole et forestier, commerce de gros, industrie, entrepôt, autres ERP, centre de congrès. 1AUd et 1AUj : tout sauf ce que l'article I-2 admet. 1AUl : commerce de gros, services avec clientèle, cinéma, bureaux publics, enseignement et santé, spectacles, autres activités.",
+    "page": 76
+  },
+  "conditions": {
+    "texte": "1AUd : équipements recevant du public et locaux techniques. 1AUl : logement de gardiennage seulement. 1AUj : un abri (bois, jardin) par unité foncière.",
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "hauteur": {
+    "texte": "1AUa : maisons R+1+combles 9 m au faîtage, collectifs R+2+combles 10 m, annexes 5 m ; 1AUj : abris de jardin 3 m",
+    "page": 77
+  },
+  "recul_voie": {
+    "regle": "1AUa et 1AUj : alignement ou 3 m min ; 1AUd : 3 m min",
+    "page": 78
+  },
+  "limites_separatives": {
+    "regle": "1AUa et 1AUd : en limite ou L = H/2 min 3 m ; 1AUl et 1AUj : en limite ou 1 m min",
+    "page": 78
+  },
+  "entre_constructions": {
+    "regle": "1AUa : entre habitations non contiguës H/2 de la plus haute, 3 m min",
+    "page": 79
+  },
+  "emprise": {
+    "regle": "1AUl : 50 % ; 1AUj : abris de jardin 20 m² ; ailleurs non réglementé",
+    "page": 79
+  },
+  "toiture": {
+    "texte": "1AUa : deux pans 30° à 45°, terrasse pour extensions ou si le parti architectural l'exige, plancher bas à moins de 1 m du sol naturel ; 1AUl : toits terrasses interdits sauf extensions et équipements",
+    "page": 80
+  },
+  "clotures": {
+    "max_voie_m": 1.8,
+    "max_limite_m": 2,
+    "muret_max_m": 0.9,
+    "texte": "sur rue 1,80 m au plus, muret 0,90 m au plus ; en limite séparative 2 m au plus ; mesure depuis le sol naturel jusqu'au point le plus haut ; prolongement d'une clôture existante plus haute admis ; murs bahut et murs pleins interdits en zone inondable du PPRi",
+    "page": 81
+  },
+  "pleine_terre": {
+    "regle": "20 % de l'unité foncière en espaces verts ou perméables",
+    "page": 81
+  },
+  "stationnement": {
+    "texte": "Maison individuelle : 2 places par maison ; collectif : 1 place par 60 m² de surface de plancher, 1 place par logement au minimum",
+    "page": 82
+  },
+  "vigilance": [
+    "Constructions admises seulement lors d'opérations d'aménagement d'ensemble, compatibles avec les OAP (p.76).",
+    "Seul le secteur 1AUa permet des maisons ; 1AUd, 1AUl et 1AUj non.",
+    "Risques cités par le règlement : zones humides DREAL, retrait-gonflement des argiles (aléa faible), secteurs affectés par le bruit (RD et voies ferrées) ; PPRi du bassin aval de la Seine dans certaines zones (murs bahut et murs pleins interdits en zone inondable)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.9,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par maison",
+    "valeurs_au_plan": [],
+    "pages": {
+      "pleine_terre_min_pct": [
+        81
+      ],
+      "cloture_voie_max_m": [
+        81
+      ],
+      "cloture_limite_max_m": [
+        81
+      ],
+      "mur_plein_max_m": [
+        81
+      ]
+    },
+    "secteurs": {
+      "1AUa": {
+        "habitation_neuve": "conditions",
+        "annexe_hauteur_max_m": 5,
+        "recul_voie": "alignement ou 3 m min",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou H/2 min 3 m",
+        "entre_constructions_min_m": 3,
+        "toit_plat": "conditions",
+        "pente_toit": "deux pans 30° à 45°",
+        "pages": {
+          "annexe_hauteur_max_m": [
+            77
+          ],
+          "limites_retrait_min_m": [
+            78
+          ],
+          "entre_constructions_min_m": [
+            79
+          ]
+        }
+      },
+      "1AUd": {
+        "habitation_neuve": "non",
+        "recul_voie_min_m": 3,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "recul_voie_min_m": [
+            78
+          ],
+          "limites_retrait_min_m": [
+            78
+          ]
+        }
+      },
+      "1AUl": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 50,
+        "limites_retrait_min_m": 1,
+        "toit_plat": "conditions",
+        "pages": {
+          "emprise_max_pct": [
+            79
+          ],
+          "limites_retrait_min_m": [
+            78
+          ]
+        }
+      },
+      "1AUj": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 3,
+        "hauteur_point": "point_haut",
+        "recul_voie": "alignement ou 3 m min",
+        "limites_retrait_min_m": 1,
+        "pages": {
+          "hauteur_max_m": [
+            77
+          ],
+          "limites_retrait_min_m": [
+            78
+          ]
+        }
+      }
+    },
+    "hauteur_texte": "1AUa : maisons 9 m au faîtage, collectifs 10 m ; 1AUj 3 m"
+  }
+}

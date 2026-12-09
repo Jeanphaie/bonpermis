@@ -1,0 +1,107 @@
+{
+  "_doc": "Fiche zone UE (secteurs UEa, UEb, UEc) du PLU de Beaucaire. Pages = pages du PDF du règlement (texte extrait, pas d'OCR ; ligatures « ti » abîmées et lignes dupliquées dans l'extraction). Lu : dispositions générales p.3 à 6, chapitre 6 (PPRi) p.68 et le chapitre de la zone. Chapitre UE p.34 à 38.",
+  "document": {
+    "nom": "PLU de Beaucaire, règlement (modification n°2)",
+    "partition": "DU_30032",
+    "gpu_doc_id": "e2730c01310e4b671976baa2b5c14916",
+    "idurba": "30032_PLU_20210727",
+    "fichier": "30032_reglement_20210727.pdf",
+    "approbation": "2021-07-27",
+    "communes": [
+      "Beaucaire"
+    ]
+  },
+  "zone": "UE",
+  "vocation": {
+    "texte": "Zone d'activités Domitia et sites d'activités nuisantes : UEa activités classées dangereuses, UEb activités non nuisantes, UEc cimenterie.",
+    "page": 34
+  },
+  "destinations": {
+    "texte": "Habitation interdite en UEa ; en UEb seulement logement de direction ou gardiennage de 80 m² au plus, un seul, dans le volume de l'activité ; en UEa et UEc locaux de gardiennage. Extension des habitations existantes de 80 m² minimum, limitée à 20 m² de surface de plancher, avec accord de la DREAL.",
+    "pages": [
+      34,
+      35
+    ]
+  },
+  "hauteur": {
+    "texte": "UEa : hauteur au plus double de la distance à la limite la plus proche ; 40 m industrie, 25 m entrepôts, 15 m autres bâtiments. UEb : 21 m bureaux et hôtels, 15 m activités, 7 m habitat, à l'égout ou à l'acrotère. UEc : non réglementée.",
+    "pages": [
+      37
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve (logement de fonction intégré seulement).",
+    "Valeur UEa retenue : 15 m pour les « autres bâtiments » (40 m industrie, 25 m entrepôts).",
+    "PPRi du Rhône (13/07/2012) en servitude : sur un terrain inondable, la règle la plus restrictive entre PLU et PPRi s'applique (p.68). Vérifier la zone PPRi avant tout projet."
+  ],
+  "communes": [
+    "Beaucaire"
+  ],
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'emprise et 8 m de l'axe ; RD 90 : 35 m (75 m pour les logements de fonction)",
+    "limites_retrait_min_m": 5,
+    "limites": "L = H/2, 5 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        37
+      ],
+      "recul_voie_min_m": [
+        36
+      ],
+      "limites_retrait_min_m": [
+        37
+      ],
+      "pleine_terre_min_pct": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        37
+      ],
+      "cloture_limite_max_m": [
+        37
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            37
+          ]
+        }
+      },
+      "UEb": {
+        "hauteur_max_m": null,
+        "pages": {}
+      },
+      "UEc": {
+        "pages": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) à partir du texte extrait du règlement écrit (pas de lecture des plans de zonage). Lu : Titre 1 dispositions générales et définitions p.5 à 27, chapitre UC p.78 à 101.",
+  "document": {
+    "nom": "PLU de Villeparisis, règlement",
+    "partition": "DU_77514",
+    "gpu_doc_id": "1f6e7fe2e7e07b0d025df1ba0cb237fc",
+    "fichier": "77514_reglement_20240305.pdf",
+    "idurba": "77514_PLU_20240305",
+    "communes": [
+      "Villeparisis"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers pavillonnaires avec jardins ; secteurs UCa (lotissements plus denses et mitoyens) ; secteur UCb (équipements, angle Alsace-Lorraine / Général de Gaulle)",
+    "page": 78
+  },
+  "interdits": {
+    "texte": "Hôtels, industrie, commerce de gros, centres de congrès, exploitations agricoles et forestières ; activités nuisantes ; ERP de plus de 100 personnes en zone permanente d'interdiction des canalisations de gaz ; commerces et services limités à 150 m²",
+    "pages": [
+      78,
+      79
+    ]
+  },
+  "emprise": {
+    "max_pct": 35,
+    "texte": "hors annexes ; annexes hors piscine 25 m²",
+    "page": 81
+  },
+  "hauteur": {
+    "max_m": 10,
+    "egout_max_m": 7,
+    "mesure": "7 m à l'égout, 7,50 m à l'acrotère (terrasse végétalisée), 10 m au faîtage",
+    "annexes_max_m": 3.5,
+    "page": 86
+  },
+  "recul_voie": {
+    "regle": "bande de constructibilité de 20 m (pas depuis une voie privée nouvelle) ; recul de 4 m au moins, 6 m pour la partie avec accès voiture à portail coulissant, 8 m avec portail à battants ; au-delà de 20 m seulement annexes, piscines et terrasses de moins de 30 m²",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 20 m : retrait ou sur une seule limite latérale (UCa : une ou deux) ; au-delà annexes seules en limite. Façade avec baie L = H, 8 m minimum (UCa 4 m) ; sans baie 3 m (latérale) et 6 m (fond, UCa 3 m) ; pare-vues de 1,70 m pour les terrasses à moins de 8 m",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "entre_constructions": {
+    "regle": "avec baie H, 8 m min ; sans baie H/2, 4 m min",
+    "page": 85
+  },
+  "toiture": {
+    "texte": "terrasses seulement végétalisées (substrat de 0,10 m au moins) ; pentes de 25° à 45° ; toitures à la Mansart interdites ; tôle, fibrociment, bacs acier interdits ; façade de 16 m au plus sans rupture",
+    "pages": [
+      87,
+      88
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 1.8,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "à l'alignement : mur bahut de 1,20 m au plus surmonté d'un dispositif ajouré, 1,80 m au total (2 m pour les piliers), occultations, persiennes, gabions interdits, 3 matériaux au plus, nuancier annexe 14 ; en limite séparative : 2 m, matériaux libres",
+    "page": 88,
+    "petite_faune": "ouverture de 10 x 10 cm au sol dans chaque clôture séparative"
+  },
+  "pleine_terre": {
+    "min_pct": 50,
+    "page": 92
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de surface de plancher, 2 places par logement au moins ; logement aidé 1 place",
+    "page": 95
+  },
+  "vigilance": [
+    "Risques : gypse (dissolution), retrait-gonflement des argiles, sites pollués (BASIAS, SIS), voies bruyantes, canalisations de gaz haute pression (zones d'interdiction ERP), zones humides à prospecter : voir annexes.",
+    "Recul de 5 m le long des cours d'eau et mares repérés ; Espaces verts à protéger (EVP) et arbres remarquables au plan.",
+    "Arbres : 1 par 100 m² d'espace vert ; espèces invasives et fortement allergisantes interdites.",
+    "Lecture ciblée des articles 1 à 9 pour les zones d'activités et d'équipements (UE à AUe) ; articles 10 à 13 (énergie, réseaux) non détaillés.",
+    "Maison neuve possible (zone pavillonnaire).",
+    "Canalisation de gaz haute pression : ERP et IGH limités selon les zones d'effets."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m min (6 ou 8 m devant l'accès voiture), dans une bande de 20 m",
+    "limites_retrait_min_m": 3,
+    "limites": "une limite latérale au plus ou retrait ; sans baie 3 m (latéral) / 6 m (fond) ; avec baie H min 8 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25° à 45°, Mansart interdit",
+    "stationnement_logement": "2 places par logement minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        81
+      ],
+      "hauteur_max_m": [
+        86
+      ],
+      "hauteur_egout_max_m": [
+        86
+      ],
+      "annexe_hauteur_max_m": [
+        86
+      ],
+      "recul_voie_min_m": [
+        82
+      ],
+      "limites_retrait_min_m": [
+        84
+      ],
+      "entre_constructions_min_m": [
+        85
+      ],
+      "pleine_terre_min_pct": [
+        92
+      ],
+      "cloture_voie_max_m": [
+        88
+      ],
+      "cloture_limite_max_m": [
+        89
+      ],
+      "mur_plein_max_m": [
+        88
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "limites": "une ou deux limites latérales ; retrait avec baie H min 4 m, sans baie 3 m",
+        "pages": {}
+      }
+    }
+  }
+}

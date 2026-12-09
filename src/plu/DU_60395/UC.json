@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLU de Méru, règlement écrit (modification n°1)",
+    "partition": "DU_60395",
+    "gpu_doc_id": "4b34521061d5202f59ec375758f0f9ef",
+    "idurba": "60395_PLU_20260209",
+    "fichier": "60395_reglement_20260209.pdf",
+    "communes": [
+      "Méru"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartier de la Nacre : collectifs, grands équipements et centres commerciaux (secteur UCc).",
+    "page": 32
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas listé : hors UCc habitation, annexes, commerces, bureaux, ERP ; en UCc commerces et logement de surveillance intégré seulement.",
+    "page": 32
+  },
+  "recul_voie": {
+    "regle": "10 m de l'emprise des routes départementales, 5 m des autres emprises publiques ; 3 m du domaine ferroviaire",
+    "min_m": 5,
+    "page": 35
+  },
+  "limites_separatives": {
+    "regle": "en limite si 7 m au faîtage au plus ; au-delà sur une seule limite ; sinon 3 m minimum",
+    "min_m": 3,
+    "page": 35
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum, plus règle de prospect à 45°",
+    "min_m": 3,
+    "page": 36
+  },
+  "emprise": {
+    "regle": "habitation 40 % ; commerces, bureaux, activités 50 %",
+    "max_pct": 40,
+    "page": 36
+  },
+  "hauteur": {
+    "regle": "habitation 9 m au faîtage ; annexes 5,50 m ; commerces 9 m",
+    "max_m": 9,
+    "page": 36
+  },
+  "toiture": {
+    "texte": "Habitations neuves à deux versants de 40° minimum, sauf toitures terrasses végétalisées.",
+    "page": 38
+  },
+  "clotures": {
+    "texte": "Sur rue : murs pleins ou murs bahuts surmontés de grilles ; 1,80 m pour les habitations, 2,00 m pour les autres constructions ; en limite séparative : grillage, éventuellement sur muret ou plaque de 0,25 m, 2,00 m au total ; perméabilité recommandée.",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement.",
+    "page": 40
+  },
+  "vigilance": [
+    "Retrait-gonflement des argiles (carte en annexe) : étude géotechnique recommandée.",
+    "Secteurs affectés par le bruit des infrastructures : isolation acoustique.",
+    "Règles appliquées à chaque lot issu d'une division (art. 10 des dispositions générales, p.5). OAP opposables (art. 11).",
+    "Cours d'eau : aucune construction à moins de 4 m.",
+    "UCc : maison neuve impossible (logement de surveillance intégré seulement).",
+    "Maison neuve possible dans le reste de la zone."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 5.5,
+    "recul_voie_min_m": 5,
+    "recul_voie": "10 m des RD, 5 m des autres emprises",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite si 7 m au faîtage au plus ; sinon 3 m",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "2 versants, 40° minimum ; terrasse végétalisée admise",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        36
+      ],
+      "hauteur_max_m": [
+        36
+      ],
+      "annexe_hauteur_max_m": [
+        36
+      ],
+      "recul_voie_min_m": [
+        35
+      ],
+      "limites_retrait_min_m": [
+        35
+      ],
+      "entre_constructions_min_m": [
+        36
+      ],
+      "cloture_voie_max_m": [
+        39
+      ],
+      "cloture_limite_max_m": [
+        40
+      ]
+    },
+    "secteurs": {
+      "UCc": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 50,
+        "pages": {
+          "emprise_max_pct": [
+            36
+          ]
+        }
+      }
+    }
+  }
+}

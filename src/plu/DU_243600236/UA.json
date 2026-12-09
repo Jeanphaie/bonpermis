@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone UA établie par Claude (agent) à partir du texte extrait du règlement écrit (pas de lecture des plans de zonage). Lu : Dispositions générales p.4 à 8 ; pages = pages du PDF (numéro imprimé = page PDF moins 1) ; texte en deux colonnes remis en ordre par script, chapitre UA p.9 à 16.",
+  "document": {
+    "nom": "PLUi du Pays d'Issoudun, règlement écrit",
+    "partition": "DU_243600236",
+    "gpu_doc_id": "e514662895c59ce0c794770104e130df",
+    "fichier": "243600236_reglement_20240627.pdf",
+    "idurba": "243600236_PLUi_20240627",
+    "communes": [
+      "Chârost",
+      "Chezal-Benoît",
+      "Saint-Ambroix",
+      "Les Bordes",
+      "Diou",
+      "Issoudun",
+      "Migny",
+      "Paudy",
+      "Reuilly",
+      "Saint-Georges-sur-Arnon",
+      "Sainte-Lizaigne",
+      "Ségry"
+    ]
+  },
+  "zone": "UA",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville patrimonial d'Issoudun et centres historiques de Chârost, Chezal-Benoît et Reuilly ; secteur UAi inondable",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Camping, caravanes, parcs résidentiels de loisirs, commerce de gros, centres de congrès, carrières, dépôts ; exploitation agricole seulement liée à une exploitation existante ; entrepôts liés à une destination autorisée ; changement de destination des rez-de-chaussée commerciaux repérés interdit",
+    "page": 10
+  },
+  "emprise": {
+    "regle": "non réglementé (UAi : PPRi)",
+    "page": 12
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "du sol naturel au faîtage, 4 niveaux au plus (R+2+combles), hors périmètre du SPR",
+    "annexes_max_m": 3.5,
+    "exceptions": "dépassement possible pour la continuité avec une construction voisine",
+    "page": 12
+  },
+  "recul_voie": {
+    "regle": "dans le SPR d'Issoudun : règlement du SPR ; ailleurs à l'alignement actuel ou futur (retrait identique imposable si la rue est en retrait) ; annexes et piscines libres",
+    "page": 11
+  },
+  "limites_separatives": {
+    "regle": "SPR : règlement du SPR ; ailleurs sur une ou plusieurs limites ou en retrait D = H/2 min 3 m ; fond de parcelle 3 m minimum ; annexes et piscines libres",
+    "page": 11
+  },
+  "toiture": {
+    "texte": "Deux pans de 45° au moins, teintes rouge-brun ou gris ardoise ; châssis encastrés ou lucarnes à deux pans ; annexes à un pan de plus de 20° ou terrasse ; extensions et vérandas libres",
+    "page": 12
+  },
+  "facades": {
+    "texte": "Enduits sable ou beige soutenu, blanc pur interdit (aussi menuiseries, volets, portails, clôtures), matériaux brillants interdits ; pierre de taille conservée ; baies plus hautes que larges",
+    "pages": [
+      13
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 1.6,
+    "limite_max_m": 2,
+    "types": "sur rue : mur plein enduit, grillage doublé d'une haie, ou muret de 1 m au plus surmonté ; panneaux préfabriqués, béton, grillage soudé et brise-vues interdits",
+    "page": 14
+  },
+  "stationnement": {
+    "texte": "1 place par logement sur le terrain (pas d'obligation pour logement aidé, changement de destination, extension)",
+    "page": 15
+  },
+  "vigilance": [
+    "Mares repérées : inconstructible dans un rayon de 5 m ; alignements végétaux et haies repérés à préserver.",
+    "Risques industriels et PPRi : voir plans et annexes.",
+    "Maison neuve possible.",
+    "Dans le Site patrimonial remarquable d'Issoudun, le règlement du SPR remplace les règles d'implantation et de hauteur (non lu).",
+    "Secteur indicé i : constructions de la zone admises sous réserve du PPRi (Théols ou Arnon), emprise au sol fixée par le PPRi ; clôtures transparentes hydrauliquement"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+combles",
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement (hors SPR)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou D=H/2 min 3 m ; fond de parcelle 3 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pans de 45° minimum",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        12
+      ],
+      "annexe_hauteur_max_m": [
+        12
+      ],
+      "limites_retrait_min_m": [
+        11
+      ],
+      "cloture_voie_max_m": [
+        14
+      ],
+      "cloture_limite_max_m": [
+        14
+      ],
+      "mur_plein_max_m": [
+        14
+      ]
+    },
+    "secteurs": {
+      "UAi": {
+        "precisions": "inondable, PPRi"
+      }
+    }
+  }
+}

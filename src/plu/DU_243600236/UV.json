@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone UV établie par Claude (agent) à partir du texte extrait du règlement écrit (pas de lecture des plans de zonage). Lu : Dispositions générales p.4 à 8 ; pages = pages du PDF (numéro imprimé = page PDF moins 1) ; texte en deux colonnes remis en ordre par script, chapitre UV p.34 à 41.",
+  "document": {
+    "nom": "PLUi du Pays d'Issoudun, règlement écrit",
+    "partition": "DU_243600236",
+    "gpu_doc_id": "e514662895c59ce0c794770104e130df",
+    "fichier": "243600236_reglement_20240627.pdf",
+    "idurba": "243600236_PLUi_20240627",
+    "communes": [
+      "Chârost",
+      "Chezal-Benoît",
+      "Saint-Ambroix",
+      "Les Bordes",
+      "Diou",
+      "Issoudun",
+      "Migny",
+      "Paudy",
+      "Reuilly",
+      "Saint-Georges-sur-Arnon",
+      "Sainte-Lizaigne",
+      "Ségry"
+    ]
+  },
+  "zone": "UV",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Bourgs et villages hors pôle urbain (tissus anciens et extensions) ; secteur UVi inondable",
+    "page": 34
+  },
+  "interdits": {
+    "texte": "Commerce de gros, carrières, dépôts ; commerces limités à 300 m² ; ICPE seulement pour les besoins domestiques des habitants ; entrepôts liés",
+    "page": 35
+  },
+  "emprise": {
+    "regle": "non réglementé hors UVi (PPRi)",
+    "page": 36
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "9 m au faîtage (toits à pans), 7 m à l'acrotère (terrasses)",
+    "page": 37
+  },
+  "recul_voie": {
+    "regle": "en limite de voie ou en retrait de 5 m au moins, en harmonie avec les constructions voisines ; le long des routes départementales de 2e et 3e catégorie, reculs du schéma directeur routier départemental (annexe 3, non lue)",
+    "page": 36
+  },
+  "limites_separatives": {
+    "regle": "en contiguïté ou D = H/2 min 3 m ; en limite de zone A ou N : 5 m minimum",
+    "page": 36
+  },
+  "toiture": {
+    "texte": "Pentes entre 15° et 35° interdites pour les toits à plusieurs pans (texte) ; annexes de moins de 50 m² libres",
+    "page": 37
+  },
+  "clotures": {
+    "voie_max_m": 1.8,
+    "limite_max_m": 2,
+    "types": "sur rue : mur plein enduit, grillage doublé d'une haie, muret de 1 m surmonté ; haie de 1,60 m en limite de zone A ou N",
+    "page": 39
+  },
+  "pleine_terre": {
+    "min_pct": 20,
+    "page": 39
+  },
+  "stationnement": {
+    "texte": "1 place par logement sur le terrain (pas d'obligation pour logement aidé, changement de destination, extension) ; plus de 10 logements : 1 place pour 2 logements en plus",
+    "page": 40
+  },
+  "vigilance": [
+    "Mares repérées : inconstructible dans un rayon de 5 m ; alignements végétaux et haies repérés à préserver.",
+    "Risques industriels et PPRi : voir plans et annexes.",
+    "Maison neuve possible.",
+    "Secteur indicé i : constructions de la zone admises sous réserve du PPRi (Théols ou Arnon), emprise au sol fixée par le PPRi ; clôtures transparentes hydrauliquement"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou retrait de 5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou D=H/2 min 3 m ; 5 m min en limite de zone A/N",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes entre 15° et 35° interdites (toits à plusieurs pans)",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        37
+      ],
+      "hauteur_egout_max_m": [
+        37
+      ],
+      "limites_retrait_min_m": [
+        36
+      ],
+      "pleine_terre_min_pct": [
+        39
+      ],
+      "cloture_voie_max_m": [
+        39
+      ],
+      "cloture_limite_max_m": [
+        39
+      ],
+      "mur_plein_max_m": [
+        39
+      ]
+    },
+    "secteurs": {
+      "UVi": {
+        "precisions": "inondable, PPRi"
+      }
+    }
+  }
+}

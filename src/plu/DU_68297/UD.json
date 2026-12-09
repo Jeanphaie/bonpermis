@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche zone UD rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Lu par articles (4 emprise, 5 hauteur, 6 voies, 7 limites, 9 toitures et clôtures, 12 espaces libres) dans le texte extrait ; annexe n°1 (normes de stationnement) non lue. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Saint-Louis, règlement écrit",
+    "partition": "DU_68297",
+    "gpu_doc_id": "9a56c279f39fa1d9ad2fa75e3eee84b3",
+    "fichier": "68297_reglement_20260129.pdf",
+    "approbation": "2026-01-29",
+    "communes": [
+      "Saint-Louis"
+    ],
+    "idurba": "68297_PLU_20260129"
+  },
+  "zone": "UD",
+  "commune": "Saint-Louis",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers pavillonnaires de faible densité ; secteur UDa en zone C du plan d'exposition au bruit.",
+    "page": 91
+  },
+  "emprise": {
+    "regle": "un tiers de la superficie du terrain",
+    "max_pct": 33.3,
+    "page": 94
+  },
+  "hauteur": {
+    "regle": "R+1 à l'égout (hors comble ou attique, un niveau d'attique) et 12 m au point le plus haut, sauf plan n°3.c ; OAP Fernet Branca",
+    "page": 94
+  },
+  "recul_voie": {
+    "regle": "3 m minimum (4 m de l'A35) ; carports de 3 m de haut et 25 m² entre 0 et 3 m ; piscines à 3 m",
+    "min_m": 3,
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "limites_separatives": {
+    "regle": "H/2 minimum 4 m ; adossement à un bâtiment voisin en limite ; au-delà de 20 m de l'alignement, sur limite si 3 m à l'égout et 7 m de long (14 m sur deux côtés), gabarit à 45° ; abris de jardin de 10 m² libres ; piscines à 3 m",
+    "min_m": 4,
+    "page": 97
+  },
+  "toiture": {
+    "texte": "Constructions neuves (hors annexes, extensions, garages, vérandas) : pente de 30° à 60° ; moins de 30° ou toiture terrasse seulement si végétalisée.",
+    "page": 99
+  },
+  "clotures": {
+    "texte": "Limites séparatives : mur plein, grillage ou claire-voie, 2 m max. Domaine public : mur plein, grillage ou claire-voie sur mur bahut de 0,50 m max, 2 m max ramenés à 1,50 m pour un mur plein. Déclaration préalable obligatoire.",
+    "max_m": 2,
+    "page": 100
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre 40 % minimum ; remblais 60 cm max.",
+    "pages": [
+      100,
+      105
+    ]
+  },
+  "vigilance": [
+    "Maison neuve possible ; en UDa (zone C du PEB), les règles d'urbanisme du PEB limitent les logements nouveaux (code de l'urbanisme, art. L112-10).",
+    "Deux portes de garage au plus par façade sur rue (p. 100).",
+    "Hauteurs et implantations : sauf indications contraires du règlement graphique n°3.c (valeurs au plan).",
+    "OAP thématiques et de secteur opposables (documents 4) ; coefficient de biotope par surface (annexe n°5) ; performances énergétiques renforcées (article 11).",
+    "Contraintes aéronautiques (EuroAirport) et plan d'exposition au bruit ; recul de 5 m des cours d'eau.",
+    "Stationnement : normes de l'annexe n°1 du règlement (non reprises)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 33.3,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum (4 m de l'A35)",
+    "limites_retrait_min_m": 4,
+    "limites": "H/2 min 4 m ; sur limite par adossement ou au-delà de 20 m si 3 m à l'égout",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 40,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "30° à 60°, terrasse végétalisée",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_niveaux",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        94
+      ],
+      "hauteur_max_m": [
+        94
+      ],
+      "recul_voie_min_m": [
+        95
+      ],
+      "limites_retrait_min_m": [
+        97
+      ],
+      "piscine_limite_min_m": [
+        97
+      ],
+      "pleine_terre_min_pct": [
+        105
+      ],
+      "cloture_voie_max_m": [
+        100
+      ],
+      "cloture_limite_max_m": [
+        100
+      ],
+      "mur_plein_max_m": [
+        100
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

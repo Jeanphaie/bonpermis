@@ -1,0 +1,107 @@
+{
+  "_doc": "Fiche zone UP établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLU de Méru, règlement écrit (modification n°1)",
+    "partition": "DU_60395",
+    "gpu_doc_id": "4b34521061d5202f59ec375758f0f9ef",
+    "idurba": "60395_PLU_20260209",
+    "fichier": "60395_reglement_20260209.pdf",
+    "communes": [
+      "Méru"
+    ]
+  },
+  "zone": "UP",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Équipements d'intérêt général ; secteur UPc où commerces, services et bureaux sont autorisés.",
+    "page": 95
+  },
+  "interdits": {
+    "texte": "Habitation sauf logements de fonction liés aux équipements et logements de surveillance.",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum ; UPc : alignement ou 5 m",
+    "min_m": 5,
+    "page": 97
+  },
+  "limites_separatives": {
+    "regle": "en limite autorisé ; UPc : activités à 3 m si non contiguës",
+    "page": 98
+  },
+  "hauteur": {
+    "regle": "non réglementé ; UPc : activités 10 m au faîtage",
+    "page": 99
+  },
+  "clotures": {
+    "texte": "2 m maximum.",
+    "max_m": 2,
+    "page": 101
+  },
+  "vigilance": [
+    "Retrait-gonflement des argiles (carte en annexe) : étude géotechnique recommandée.",
+    "Secteurs affectés par le bruit des infrastructures : isolation acoustique.",
+    "Règles appliquées à chaque lot issu d'une division (art. 10 des dispositions générales, p.5). OAP opposables (art. 11).",
+    "Cours d'eau : aucune construction à moins de 4 m.",
+    "Maison neuve impossible (logement de fonction seulement)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (UPc : alignement ou 5 m)",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        97
+      ],
+      "cloture_voie_max_m": [
+        101
+      ],
+      "cloture_limite_max_m": [
+        101
+      ]
+    },
+    "secteurs": {
+      "UPc": {
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 5 m",
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "pages": {
+          "emprise_max_pct": [
+            98
+          ],
+          "hauteur_max_m": [
+            99
+          ]
+        }
+      }
+    }
+  }
+}

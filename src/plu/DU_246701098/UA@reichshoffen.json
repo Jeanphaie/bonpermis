@@ -1,0 +1,100 @@
+{
+  "_doc": "Fiche zone UA rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Le PLUi comporte un règlement écrit par commune (fichiers SECT01 à SECT13) ; lu par recherche ciblée des alinéas de la section 2 (implantation, hauteur, toitures, clôtures, stationnement) et du tableau des destinations. Aucune page OCR utilisée.",
+  "document": {
+    "nom": "PLUi du Pays de Niederbronn-les-Bains, règlement écrit du secteur de Reichshoffen",
+    "partition": "DU_246701098",
+    "gpu_doc_id": "ba8ecda8633ca34e6cee1c405f237a46",
+    "fichier": "246701098_reglement_SECT09_20261019.pdf",
+    "approbation": "2026-10-19",
+    "communes": [
+      "Reichshoffen"
+    ],
+    "idurba": "246701098_PLUi_20261019"
+  },
+  "zone": "UA",
+  "commune": "Reichshoffen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre ancien (zone UA du règlement du secteur de Reichshoffen).",
+    "page": 27
+  },
+  "interdits": {
+    "texte": "Secteur UAz (fossés et remparts, zone B de la ZPPAUP) : toute construction nouvelle et tout changement de destination interdits ; extensions admises pour logement, bureau ou équipement.",
+    "page": 27
+  },
+  "recul_voie": {
+    "regle": "sauf ZPPAUP, recul au moins égal à celui des façades voisines, au plus près de l'alignement",
+    "page": 29
+  },
+  "limites_separatives": {
+    "regle": "sauf ZPPAUP : à 0,80 m de la limite ou distance selon la hauteur (voir p. 30)",
+    "page": 30
+  },
+  "emprise": {
+    "regle": "réglementée par la ZPPAUP",
+    "page": 30
+  },
+  "hauteur": {
+    "regle": "réglementée par la ZPPAUP",
+    "page": 30
+  },
+  "clotures": {
+    "texte": "2,00 m max ; caractéristiques fixées par la ZPPAUP.",
+    "page": 31
+  },
+  "stationnement": {
+    "texte": "Normes annexées au règlement.",
+    "page": 31
+  },
+  "vigilance": [
+    "Maison neuve possible (sauf secteurs à constructibilité limitée UAp, UAr, UAz, zone de glissement).",
+    "ZPPAUP (site patrimonial remarquable) : emprise, hauteur, toitures et clôtures fixées par son règlement ; avis de l'ABF.",
+    "Recul de 6 m des berges des cours d'eau (alinéa 2.1.1 de chaque zone) ; PPRi de la Moder pour les communes concernées (règlement annexé).",
+    "Modalités de calcul des hauteurs et des reculs dans les dispositions générales du règlement de la commune."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "au moins le recul des façades voisines (sauf ZPPAUP)",
+    "limites_retrait_min_m": null,
+    "limites": "0,80 m ou selon la hauteur (sauf ZPPAUP)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        31
+      ],
+      "cloture_limite_max_m": [
+        31
+      ]
+    },
+    "secteurs": {
+      "UAz": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions"
+      }
+    }
+  }
+}

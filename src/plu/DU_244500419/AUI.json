@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit du PLUi (113 pages, sans OCR, pas de titre de dispositions générales : chaque zone est autonome). Pages = pages du PDF. Règles communes aux 20 communes, sauf marges de recul au plan (Treilles, Préfontaines) et secteurs nommés (UIaf à Fontenay-sur-Loing, AUIf à Ferrières-en-Gâtinais). Plans, AVAP de Ferrières, PPRI du Loing aval et OAP non lus. Chapitre AUI lu en entier, pages 63 à 72.",
+  "document": {
+    "nom": "PLUi des Quatre Vallées, règlement écrit",
+    "partition": "DU_244500419",
+    "gpu_doc_id": "38a13e934f82fc7b4110521f7540ad74",
+    "fichier": "244500419_reglement_20260313.pdf",
+    "approbation": "2026-03-13",
+    "communes": [
+      "Le Bignon-Mirabeau",
+      "Bordeaux-en-Gâtinais",
+      "Chevannes",
+      "Chevry-sous-le-Bignon",
+      "Corbeilles",
+      "Courtempierre",
+      "Dordives",
+      "Ferrières-en-Gâtinais",
+      "Fontenay-sur-Loing",
+      "Girolles",
+      "Gondreville",
+      "Griselles",
+      "Mignères",
+      "Mignerette",
+      "Nargis",
+      "Préfontaines",
+      "Rozoy-le-Vieil",
+      "Sceaux-du-Gâtinais",
+      "Treilles-en-Gâtinais",
+      "Villevoques"
+    ],
+    "idurba": "244500419_PLUi_20260313"
+  },
+  "zone": "AUI",
+  "commune": "Le Bignon-Mirabeau, Bordeaux-en-Gâtinais, Chevannes, Chevry-sous-le-Bignon, Corbeilles, Courtempierre, Dordives, Ferrières-en-Gâtinais, Fontenay-sur-Loing, Girolles, Gondreville, Griselles, Mignères, Mignerette, Nargis, Préfontaines, Rozoy-le-Vieil, Sceaux-du-Gâtinais, Treilles-en-Gâtinais, Villevoques",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser d'activités : AUI, AUIc (extension du Moulin Chevalier à Corbeilles, commerces), AUIf (Écoparc du Gâtinais à Ferrières).",
+    "page": 63
+  },
+  "conditions": {
+    "texte": "Logement seulement pour la surveillance, intégré aux constructions d'activité ; AUIc : commerces de plus de 300 m².",
+    "page": 64
+  },
+  "emprise": {
+    "max_pct": 70,
+    "regle": "70 % ; AUIf 60 %",
+    "page": 65
+  },
+  "hauteur": {
+    "regle": "AUI et AUIf 25 m, AUIc 15 m",
+    "page": 65
+  },
+  "recul_voie": {
+    "regle": "7 m minimum (postes de garde à l'alignement) ; AUIf : règles propres",
+    "min_m": 7,
+    "page": 66
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum, 10 m contre une zone d'habitat",
+    "min_m": 5,
+    "page": 66
+  },
+  "vigilance": [
+    "PPRI du Loing aval (révisé le 5 décembre 2023) à Dordives, Nargis, Ferrières-en-Gâtinais, Fontenay-sur-Loing et Girolles ; atlas des zones inondées de la Cléry et du Fusain ; zone d'expansion des crues du Loing.",
+    "AVAP de Ferrières-en-Gâtinais (SPR) qui s'impose au PLUi ; monuments historiques dans plusieurs communes.",
+    "Retrait-gonflement des argiles : étude géotechnique recommandée.",
+    "Pas de maison neuve."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 25,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 7,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "5 m, 10 m contre une zone d'habitat",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        65
+      ],
+      "hauteur_max_m": [
+        65
+      ],
+      "recul_voie_min_m": [
+        66
+      ],
+      "limites_retrait_min_m": [
+        66
+      ],
+      "cloture_voie_max_m": [
+        67
+      ],
+      "cloture_limite_max_m": [
+        67
+      ]
+    },
+    "secteurs": {
+      "AUIc": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            65
+          ]
+        }
+      },
+      "AUIf": {
+        "emprise_max_pct": 60,
+        "precisions": "Écoparc du Gâtinais, règles d'implantation propres (p66)",
+        "pages": {
+          "emprise_max_pct": [
+            65
+          ]
+        }
+      }
+    },
+    "pleine_terre": "coefficient de biotope 0,2"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.3 à 7), zone AU (p.14 à 16), zones U (p.25 à 88), articles 1, 2, 6, 7, 9, 10, 11 (clôtures), 12. Le PDF contient une seconde copie quasi identique du règlement (p.96 à 167, écarts de puces seulement) : pages citées dans la première copie. Aucune page OCR. Plans de zonage, plan des risques (cavités, falaises) et règlement de la ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Dieppe, règlement",
+    "partition": "DU_76217",
+    "gpu_doc_id": "0f84b292d6f8f9482ecaedc2cca2d3a8",
+    "fichier": "76217_reglement_20230525.pdf",
+    "idurba": "76217_PLU_20230525",
+    "communes": [
+      "Dieppe"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Dieppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extension future de la ville (Val d'Arquet 2, Coteaux), opération d'aménagement d'ensemble ; règles de la zone UM",
+    "page": 14
+  },
+  "conditions": {
+    "texte": "Opération d'aménagement d'ensemble couvrant au moins un quart du secteur, réseaux suffisants",
+    "page": 14
+  },
+  "renvoi": {
+    "texte": "Articles 6 à 13 : dispositions de la zone UM",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "vigilance": [
+    "Cavités souterraines et falaises : périmètres de sécurité (60 m autour des marnières, 35 m pour les autres indices) où toute construction nouvelle est interdite sans étude (p.4, 5).",
+    "PPRI et plan d'aléa inondation : caves et sous-sols interdits sur les axes de ruissellement en aléa fort (p.5).",
+    "Clôtures soumises à déclaration (p.3). Possible application de R.111-2 près des silos.",
+    "Maison neuve seulement dans une opération d'aménagement d'ensemble (p.14)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 13,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 4,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        15,
+        60
+      ],
+      "hauteur_max_m": [
+        16,
+        61
+      ],
+      "hauteur_egout_max_m": [
+        61
+      ],
+      "recul_voie_min_m": [
+        15,
+        58
+      ],
+      "limites_retrait_min_m": [
+        15,
+        59
+      ],
+      "cloture_voie_max_m": [
+        62
+      ],
+      "cloture_limite_max_m": [
+        62
+      ]
+    },
+    "secteurs": {}
+  }
+}

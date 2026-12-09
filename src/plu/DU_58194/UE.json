@@ -1,0 +1,120 @@
+{
+  "_doc": "Fiche zone UE (secteurs UE1, UE1a, UE2, UE3) du PLU de Nevers. Pages = pages du PDF du règlement. Le texte extrait est codé (police à identifiants de glyphes) : il a été décodé par table de correspondance avant lecture ; quelques symboles (≤, ≥) reconstitués. Page 65 (début de la zone UE) lue en OCR. Lu : dispositions générales des zones urbaines p.13 à 17 et le chapitre de la zone. Chapitre UE p.65 à 77 (p.65 en OCR).",
+  "document": {
+    "nom": "PLU de Nevers, règlement écrit",
+    "partition": "DU_58194",
+    "gpu_doc_id": "22395f420df43755d772062b2aa84532",
+    "idurba": "58194_PLU_20221213",
+    "fichier": "58194_reglement_20221213.pdf",
+    "approbation": "2022-12-13",
+    "communes": [
+      "Nevers"
+    ]
+  },
+  "zone": "UE",
+  "vocation": {
+    "texte": "Zone d'activités économiques (commerce et activités de service), secteurs UE1, UE1a, UE2, UE3.",
+    "page": 65
+  },
+  "destinations": {
+    "texte": "Habitation seulement pour le logement de direction, surveillance ou sécurité, intégré aux constructions d'activité. UE3 : commerces et services de moins de 300 m² interdits. ICPE en UE1a, UE2, UE3 sous conditions.",
+    "pages": [
+      65,
+      66
+    ]
+  },
+  "emprise": {
+    "texte": "UE1 et UE2 non réglementée ; UE3 70 % ; UE1a non cité.",
+    "pages": [
+      66
+    ]
+  },
+  "hauteur": {
+    "texte": "H ≤ D partout, à l'égout ; UE2 et UE3 15 m ; annexes 3 m.",
+    "pages": [
+      67
+    ]
+  },
+  "espaces_libres": {
+    "texte": "20 % d'espaces verts dont 15 % de pleine terre.",
+    "pages": [
+      71
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve (logement de fonction intégré seulement, p.65, page OCR).",
+    "UE1a absent de l'article emprise (p.66).",
+    "PPRi Loire du 17/12/2001 applicable : en zone inondable ses règles s'ajoutent au PLU ; à moins de 19,50 m du pied des levées, le préfet instruit (p.13). Dans la zone PHEC repérée au plan, part d'espaces verts renforcée (article 4.2.3)."
+  ],
+  "communes": [
+    "Nevers"
+  ],
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": "retrait de 5 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "à plus de 500 m d'une gare structurante : 1 place pour un logement de 60 m² de surface de plancher ou moins, 2 places au-delà ; à moins de 500 m : 1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        67
+      ],
+      "recul_voie_min_m": [
+        67
+      ],
+      "pleine_terre_min_pct": [
+        71
+      ]
+    },
+    "secteurs": {
+      "UE1": {
+        "pages": {}
+      },
+      "UE1a": {
+        "pages": {}
+      },
+      "UE2": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            67
+          ]
+        }
+      },
+      "UE3": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 15,
+        "pages": {
+          "emprise_max_pct": [
+            66
+          ],
+          "hauteur_max_m": [
+            67
+          ]
+        }
+      }
+    }
+  }
+}

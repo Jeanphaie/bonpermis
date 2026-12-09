@@ -1,0 +1,117 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : chapitres des zones U et AU (p.4 à 105, articles 1, 2, 6 à 13 ; articles 3 à 5 réseaux survolés), chapitre 5 du titre V aspect extérieur (p.146 à 151), annexe 2 stationnement par mots-clés. Titre V chapitres 1 à 4 (risques, trame verte et bleue, patrimoine, routes) non détaillés. Aucune page OCR. Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLUi des Sources du Lac d'Annecy, règlement écrit (modification n°2 du 05/06/2025)",
+    "partition": "DU_247400773",
+    "gpu_doc_id": "e43e76a67f2aedc1ec733027b08269f2",
+    "fichier": "247400773_reglement_20250605.pdf",
+    "idurba": "247400773_PLUi_20250605",
+    "communes": [
+      "Chevaline",
+      "Doussard",
+      "Faverges-Seythenex",
+      "Giez",
+      "Lathuile",
+      "Val de Chaise",
+      "Saint-Ferréol"
+    ]
+  },
+  "zone": "1AUx",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser pour activités industrielles, artisanales, commerciales (Boucheroz à Faverges, Pierrailles à Giez, La Pralaz à Marlens) ; secteur 1AUx(a) Val de Chaise et 1AUx(a)i* en zone inondable",
+    "page": 89
+  },
+  "conditions": {
+    "texte": "Commerce, artisanat, industrie de 300 m² de SDP ou plus ; ICPE peu gênantes ; pas de logement mentionné",
+    "page": 90
+  },
+  "recul_voie": {
+    "regle": "25 m de l'axe de la RD 1508 ; 4 m min des autres voies ; 1AUx(a) : OAP F5",
+    "min_m": 4,
+    "page": 94
+  },
+  "limites_separatives": {
+    "regle": "4 m min ; 1AUx(a) : 3 m min ou sur une seule limite (60 %, 20 m d'un seul tenant)",
+    "page": 95
+  },
+  "hauteur": {
+    "texte": "10 m à la sablière ou à l'acrotère, 13 m au faîtage (hors 1AUx(a))",
+    "page": 96
+  },
+  "vigilance": [
+    "Plans de prévention des risques : constructions interdites en aléa fort, prescriptions du titre V chapitre 1 (p.138).",
+    "Trame verte et bleue, éléments paysagers et patrimoniaux repérés au plan, nuisances des RD 1508 et RD 2508 : prescriptions du titre V (p.140 à 145).",
+    "Terrassements : déblais ou remblais de 2 m au plus, talus 1 pour 3 (p.147). Charte du Parc naturel régional du massif des Bauges pour les communes concernées (p.146).",
+    "Mixité sociale : programmes de 400 m² de SDP ou 20 logements, 25 % de logements locatifs sociaux (35 % à Doussard), hors permis d'aménager d'habitat individuel.",
+    "Libellés Géoportail en majuscules (1AUX, 1AUX(a), 1AUX(a)i*) pour la zone 1AUx du règlement.",
+    "Règles propres au secteur 1AUx(a) (hauteur, emprise) non relevées en détail : voir p.96 à 99 et OAP F5.",
+    "Maison neuve impossible."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 13,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": null,
+    "limites_retrait_min_m": 4,
+    "limites": "4 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        96
+      ],
+      "hauteur_egout_max_m": [
+        96
+      ],
+      "recul_voie_min_m": [
+        94
+      ],
+      "limites_retrait_min_m": [
+        95
+      ]
+    },
+    "secteurs": {
+      "1AUX(a)": {
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "limites_retrait_min_m": 3,
+        "limites": "3 m min ou sur une seule limite",
+        "pages": {
+          "limites_retrait_min_m": [
+            95
+          ]
+        }
+      },
+      "1AUX(a)i*": {
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "limites_retrait_min_m": 3,
+        "limites": "3 m min ou sur une seule limite ; risque d'inondation",
+        "pages": {
+          "limites_retrait_min_m": [
+            95
+          ]
+        }
+      }
+    }
+  }
+}

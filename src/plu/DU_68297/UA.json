@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone UA rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Lu par articles (4 emprise, 5 hauteur, 6 voies, 7 limites, 9 toitures et clôtures, 12 espaces libres) dans le texte extrait ; annexe n°1 (normes de stationnement) non lue. Aucune page OCR.",
+  "document": {
+    "nom": "PLU de Saint-Louis, règlement écrit",
+    "partition": "DU_68297",
+    "gpu_doc_id": "9a56c279f39fa1d9ad2fa75e3eee84b3",
+    "fichier": "68297_reglement_20260129.pdf",
+    "approbation": "2026-01-29",
+    "communes": [
+      "Saint-Louis"
+    ],
+    "idurba": "68297_PLU_20260129"
+  },
+  "zone": "UA",
+  "commune": "Saint-Louis",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers du centre de Saint-Louis ; UAa (OAP Archipel 3F, quartier Hess) et UAb (OAP Sterling, parc des Acacias) : anciens sites industriels en renouvellement, chapitres propres.",
+    "pages": [
+      12,
+      33,
+      44
+    ]
+  },
+  "mixite": {
+    "texte": "Logements locatifs sociaux exigés au-delà d'un seuil de programme (12 logements, tableau p. 15).",
+    "page": 15
+  },
+  "emprise": {
+    "max_pct": 90,
+    "page": 16
+  },
+  "hauteur": {
+    "regle": "R+5 à l'égout (hors comble ou attique) et 25 m au point le plus haut, sauf plan n°3.c",
+    "page": 16
+  },
+  "recul_voie": {
+    "regle": "alignement obligatoire ou recul de 3 m selon le plan n°3.c ; sinon à l'alignement architectural de la rue",
+    "page": 17
+  },
+  "limites_separatives": {
+    "regle": "dans les 20 premiers mètres : ordre continu ou sur une limite ; au-delà : H/2 minimum 3 m, sur limite sous conditions",
+    "min_m": 3,
+    "pages": [
+      19,
+      20
+    ]
+  },
+  "clotures": {
+    "texte": "Limites séparatives : mur plein, grillage ou claire-voie, 2 m max. Domaine public : mur plein, grillage ou claire-voie sur mur bahut de 0,50 m max, 2 m max ramenés à 1,50 m pour un mur plein. Déclaration préalable obligatoire.",
+    "max_m": 2,
+    "page": 22
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre 10 % du terrain minimum.",
+    "page": 28
+  },
+  "vigilance": [
+    "Maison neuve possible (zone de centre dense).",
+    "UAa et UAb : règles renvoyées aux OAP (emprise, hauteur, implantations).",
+    "Hauteurs et implantations : sauf indications contraires du règlement graphique n°3.c (valeurs au plan).",
+    "OAP thématiques et de secteur opposables (documents 4) ; coefficient de biotope par surface (annexe n°5) ; performances énergétiques renforcées (article 11).",
+    "Contraintes aéronautiques (EuroAirport) et plan d'exposition au bruit ; recul de 5 m des cours d'eau.",
+    "Stationnement : normes de l'annexe n°1 du règlement (non reprises)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 90,
+    "hauteur_max_m": 25,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+5",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement obligatoire ou recul selon le plan n°3.c, sinon alignement architectural",
+    "limites_retrait_min_m": 3,
+    "limites": "0 à 20 m : continu ou sur une limite ; au-delà H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 10,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "hauteur_niveaux",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        16
+      ],
+      "hauteur_max_m": [
+        16
+      ],
+      "limites_retrait_min_m": [
+        20
+      ],
+      "pleine_terre_min_pct": [
+        28
+      ],
+      "cloture_voie_max_m": [
+        22
+      ],
+      "cloture_limite_max_m": [
+        22
+      ],
+      "mur_plein_max_m": [
+        22
+      ]
+    },
+    "secteurs": {
+      "UAa": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_niveaux": null,
+        "limites_retrait_min_m": null,
+        "pleine_terre_min_pct": null,
+        "hauteur_texte": "compatible avec l'OAP Archipel 3F, quartier Hess"
+      },
+      "UAb": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_niveaux": null,
+        "limites_retrait_min_m": null,
+        "pleine_terre_min_pct": null,
+        "hauteur_texte": "compatible avec l'OAP Sterling, parc des Acacias"
+      }
+    }
+  }
+}

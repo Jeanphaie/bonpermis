@@ -1,0 +1,123 @@
+{
+  "_doc": "Fiche zone UB rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Le PLUi comporte un règlement écrit par commune (fichiers SECT01 à SECT13) ; lu par recherche ciblée des alinéas de la section 2 (implantation, hauteur, toitures, clôtures, stationnement) et du tableau des destinations. Aucune page OCR utilisée.",
+  "document": {
+    "nom": "PLUi du Pays de Niederbronn-les-Bains, règlement écrit du secteur de Niederbronn-les-Bains",
+    "partition": "DU_246701098",
+    "gpu_doc_id": "ba8ecda8633ca34e6cee1c405f237a46",
+    "fichier": "246701098_reglement_SECT06_20261019.pdf",
+    "approbation": "2026-10-19",
+    "communes": [
+      "Niederbronn-les-Bains"
+    ],
+    "idurba": "246701098_PLUi_20261019"
+  },
+  "zone": "UB",
+  "commune": "Niederbronn-les-Bains",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions récentes (zone UB du règlement du secteur de Niederbronn-les-Bains).",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Logement interdit dans le sous-secteur UB2 (activités près de la gare).",
+    "page": 35
+  },
+  "recul_voie": {
+    "regle": "5 m minimum (sauf si les façades voisines sont à moins de 5 m) ; UB2 : ligne de construction du plan ou alignement ; 15 m de la RD1062 rue de la Concorde",
+    "pages": [
+      37,
+      38
+    ]
+  },
+  "limites_separatives": {
+    "regle": "au moins un point de façade sur limite ou à 0,50 m minimum",
+    "min_m": 0.5,
+    "page": 38
+  },
+  "hauteur": {
+    "regle": "12 m au faîtage, 7 m à l'acrotère et à l'égout ; UB1 : 18 m au sommet, 12 m à l'égout",
+    "page": 39
+  },
+  "clotures": {
+    "texte": "1,80 m dont 1 m de mur plein.",
+    "page": 39
+  },
+  "stationnement": {
+    "texte": "1 place par 75 m² entamés, 2 par logement minimum (hors UB2).",
+    "page": 40
+  },
+  "vigilance": [
+    "Maison neuve possible (sauf sous-secteur UB2).",
+    "Recul de 6 m des berges des cours d'eau (alinéa 2.1.1 de chaque zone) ; PPRi de la Moder pour les communes concernées (règlement annexé).",
+    "Modalités de calcul des hauteurs et des reculs dans les dispositions générales du règlement de la commune."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m minimum sauf voisins plus proches",
+    "limites_retrait_min_m": 0.5,
+    "limites": "sur limite ou 0,50 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 75 m², 2 par logement minimum",
+    "valeurs_au_plan": [
+      "recul_voie"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        39
+      ],
+      "hauteur_egout_max_m": [
+        39
+      ],
+      "limites_retrait_min_m": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        39
+      ],
+      "cloture_limite_max_m": [
+        39
+      ],
+      "mur_plein_max_m": [
+        39
+      ]
+    },
+    "secteurs": {
+      "UB1": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            39
+          ],
+          "hauteur_egout_max_m": [
+            39
+          ]
+        }
+      },
+      "UB2": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

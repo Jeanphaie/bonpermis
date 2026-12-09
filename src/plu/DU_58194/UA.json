@@ -1,0 +1,134 @@
+{
+  "_doc": "Fiche zone UA du PLU de Nevers. Pages = pages du PDF du règlement. Le texte extrait est codé (police à identifiants de glyphes) : il a été décodé par table de correspondance avant lecture ; quelques symboles (≤, ≥) reconstitués. Page 65 (début de la zone UE) lue en OCR. Lu : dispositions générales des zones urbaines p.13 à 17 et le chapitre de la zone. Chapitre UA p.18 à 29.",
+  "document": {
+    "nom": "PLU de Nevers, règlement écrit",
+    "partition": "DU_58194",
+    "gpu_doc_id": "22395f420df43755d772062b2aa84532",
+    "idurba": "58194_PLU_20221213",
+    "fichier": "58194_reglement_20221213.pdf",
+    "approbation": "2022-12-13",
+    "communes": [
+      "Nevers"
+    ]
+  },
+  "zone": "UA",
+  "vocation": {
+    "texte": "Centre-ville (zone UA, impactée par le PPRi Loire).",
+    "page": 18
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, commerce de gros, industrie, entrepôts, stations-service, dépôts de véhicules hors d'usage ; ICPE seulement utiles aux habitants sans nuisances.",
+    "pages": [
+      18,
+      19
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "texte": "70 % ; rez-de-chaussée commercial jusqu'à 100 % (étages 70 %).",
+    "pages": [
+      19
+    ]
+  },
+  "hauteur": {
+    "texte": "Mesurée du sol naturel au faîtage ou à l'acrotère : pas plus que la moyenne des hauteurs des constructions de l'unité foncière ou des terrains voisins, et H ≤ 2 x D (distance à l'alignement opposé) ; +1 m si commerce en rez-de-chaussée ; annexes 3 m.",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ; terrain d'angle à l'alignement de la voie principale ; second front admis",
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "limites_separatives": {
+    "regle": "bande de 15 m depuis l'alignement : sur les deux limites latérales ; au-delà : constructions de 6 m à l'égout ou plus en retrait D ≥ H/2, minimum 3 m ; plus basses libres, ou D ≥ H/2 min 3 m en retrait",
+    "pages": [
+      22
+    ]
+  },
+  "entre_constructions": {
+    "regle": "D ≥ 2/3 H avec baie, 1/3 H sinon, 3 m minimum",
+    "pages": [
+      23
+    ]
+  },
+  "facades": {
+    "texte": "Unité d'aspect avec le centre-ville ; teintes selon le nuancier annexé.",
+    "pages": [
+      23
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Terrains de 400 m² et plus : 25 % d'espaces verts dont 20 % de pleine terre (non applicable avec commerce en rez-de-chaussée) ; 1 arbre par 1000 m² de pleine terre ; 1 arbre pour 4 places.",
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place par logement (logement social 0,5 près d'une gare) ; places de 25 m² accès compris.",
+    "pages": [
+      26,
+      27
+    ]
+  },
+  "vigilance": [
+    "Pas de hauteur maximale chiffrée : moyenne des voisins et H ≤ 2 x D (p.20).",
+    "PPRi Loire du 17/12/2001 applicable : en zone inondable ses règles s'ajoutent au PLU ; à moins de 19,50 m du pied des levées, le préfet instruit (p.13). Dans la zone PHEC repérée au plan, part d'espaces verts renforcée (article 4.2.3).",
+    "Pas de hauteur de clôture fixée dans le règlement écrit.",
+    "Toitures terrasses des constructions neuves à fonctionnaliser (énergie renouvelable, végétalisation, jardin, eaux pluviales) (p.14).",
+    "Vérifier au plan : espaces verts protégés (90 % de pleine terre), cœurs d'îlot inconstructibles, jardins cultivés, berges (5 m inconstructibles), linéaires commerciaux."
+  ],
+  "communes": [
+    "Nevers"
+  ],
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement (annexes et second front libres)",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 15 m : sur les deux limites latérales ; au-delà : 6 m à l'égout ou plus en retrait D ≥ H/2 min 3 m, moins de 6 m libre ou D ≥ H/2 min 3 m",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "1 place par logement (0,5 pour logement social à moins de 500 m d'une gare)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        19
+      ],
+      "annexe_hauteur_max_m": [
+        20
+      ],
+      "limites_retrait_min_m": [
+        22
+      ],
+      "entre_constructions_min_m": [
+        23
+      ]
+    },
+    "secteurs": {},
+    "pleine_terre": "terrains de 400 m² et plus : 25 % d'espaces verts dont 20 % de pleine terre ; zone PHEC : 25 % de pleine terre"
+  }
+}

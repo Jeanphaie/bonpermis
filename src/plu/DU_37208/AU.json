@@ -1,0 +1,82 @@
+{
+  "_doc": "Fiche zone AU établie par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF.",
+  "document": {
+    "nom": "PLU de Saint-Avertin, règlement écrit (modification simplifiée n°1, délibération métropolitaine du 25 mars 2024)",
+    "partition": "DU_37208",
+    "gpu_doc_id": "73b07f1a17fc4bdf0fb3a316e65e42c4",
+    "idurba": "37208_PLU_20260408",
+    "fichier": "37208_reglement_20240325.pdf",
+    "communes": [
+      "Saint-Avertin"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Saint-Avertin",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser fermée (ouverture par modification ou révision). Secteur AUe : futur cimetière paysager.",
+    "page": 103
+  },
+  "interdits": {
+    "texte": "Tout sauf services publics ; en AU, restauration, reconstruction et extension limitée des habitations existantes, annexes et piscines.",
+    "page": 104
+  },
+  "emprise": {
+    "regle": "extensions limitées à 50 % de l'emprise existante, emprise bâtie totale 40 % au plus ; annexes 30 m²",
+    "page": 106
+  },
+  "hauteur": {
+    "regle": "extensions pas plus hautes que l'existant ; annexes 3 m à l'égout",
+    "page": 106
+  },
+  "vigilance": [
+    "Zone fermée : aucune construction neuve d'habitation (p.104).",
+    "PPRi Val de Cher : dans les secteurs inondables, les règles du PPRi s'ajoutent et les plus contraignantes s'appliquent (avertissement de chaque zone).",
+    "Risques de mouvements de terrain (coteau, cavités) et retrait-gonflement des argiles : étude de sol recommandée.",
+    "Périmètres de monuments historiques : prescriptions de l'ABF possibles."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": "extensions en limite sur un côté dans le prolongement de l'existant ; annexes de 15 m² au plus en limite ou à 1 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "piscine_limite_min_m": [
+        105
+      ],
+      "annexe_hauteur_max_m": [
+        106
+      ]
+    },
+    "secteurs": {
+      "AU": {
+        "extension_habitation": "conditions"
+      },
+      "AUe": {
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.3 à 7), zone AU (p.14 à 16), zones U (p.25 à 88), articles 1, 2, 6, 7, 9, 10, 11 (clôtures), 12. Le PDF contient une seconde copie quasi identique du règlement (p.96 à 167, écarts de puces seulement) : pages citées dans la première copie. Aucune page OCR. Plans de zonage, plan des risques (cavités, falaises) et règlement de la ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Dieppe, règlement",
+    "partition": "DU_76217",
+    "gpu_doc_id": "0f84b292d6f8f9482ecaedc2cca2d3a8",
+    "fichier": "76217_reglement_20230525.pdf",
+    "idurba": "76217_PLU_20230525",
+    "communes": [
+      "Dieppe"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Dieppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre ancien de Dieppe, fonctions mixtes ; secteur UAm en front de mer ; toute la zone en ZPPAUP",
+    "page": 25
+  },
+  "interdits": {
+    "texte": "ICPE industrielles, carrières, dépôts, camping, entrepôts, agricole",
+    "page": 25
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ; UAm : alignement ou retrait de 4 m min",
+    "page": 28
+  },
+  "limites_separatives": {
+    "regle": "bande de 20 m : sur les limites possible ; au-delà en retrait sauf adossement ou construction de moins de 3,50 m ; retrait L = H/2 min 3 m",
+    "min_m": 3,
+    "page": 29
+  },
+  "emprise": {
+    "regle": "néant (non réglementée)",
+    "page": 30
+  },
+  "hauteur": {
+    "texte": "15 m de façade, 22 m de hauteur maximale ; UAm : 23 m",
+    "page": 30
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 90 m² de SDP à partir de 40 m² ; pas d'obligation en réhabilitation",
+    "page": 31
+  },
+  "vigilance": [
+    "Cavités souterraines et falaises : périmètres de sécurité (60 m autour des marnières, 35 m pour les autres indices) où toute construction nouvelle est interdite sans étude (p.4, 5).",
+    "PPRI et plan d'aléa inondation : caves et sous-sols interdits sur les axes de ruissellement en aléa fort (p.5).",
+    "Clôtures soumises à déclaration (p.3). Possible application de R.111-2 près des silos.",
+    "Zone entièrement en ZPPAUP (devenue SPR) : règlement patrimonial et avis de l'architecte des Bâtiments de France, non lus ici (p.25).",
+    "Maison neuve possible (zone d'habitat dense)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 22,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 15,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement (UAm : alignement ou 4 m min)",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : en limite possible ; au-delà retrait H/2 min 3 m sauf moins de 3,50 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 90 m² de SDP dès 40 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        30
+      ],
+      "hauteur_egout_max_m": [
+        30
+      ],
+      "limites_retrait_min_m": [
+        29
+      ]
+    },
+    "secteurs": {
+      "UAm": {
+        "hauteur_max_m": 23,
+        "hauteur_egout_max_m": null,
+        "recul_voie": "alignement ou 4 m min",
+        "pages": {
+          "hauteur_max_m": [
+            30
+          ]
+        }
+      }
+    }
+  }
+}

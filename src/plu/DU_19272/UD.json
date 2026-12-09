@@ -1,0 +1,173 @@
+{
+ "_doc": "Fiche établie par Claude (agent) le 09/12/2026 à partir du texte extrait du règlement écrit de 2011 (seul règlement publié sur le Géoportail pour le document 19272_PLU_20200225 ; la modification de 2020 n'a ajouté qu'une OAP). Pages = pages du PDF. Schémas et plans non vus. Page 2 en OCR (page de titre, non utilisée).",
+ "document": {
+  "nom": "PLU de Tulle, règlement écrit (approuvé le 27/09/2011, document en vigueur 19272_PLU_20200225)",
+  "partition": "DU_19272",
+  "gpu_doc_id": "9c9346f4a915956034d107d49990bb29",
+  "idurba": "19272_PLU_20200225",
+  "fichier": "19272_reglement_20110927.pdf",
+  "communes": [
+   "Tulle"
+  ]
+ },
+ "zone": "UD",
+ "commune": "Tulle",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone pavillonnaire d'habitat individuel isolé ou en bande avec jardin, villages et écarts. Secteurs UDa et UDap (écarts en assainissement autonome), UDb et UDbp (Bois Manger), UDcp (sommets des collines, 6,50 m), secteurs en p dans la ZPPAUP.",
+  "pages": [
+   38
+  ]
+ },
+ "recul_voie": {
+  "texte": "À l'alignement ou en recul de 3 m minimum ; front bâti à l'alignement sans retrait aux étages ; piscines à 3 m au moins de l'alignement ; annexes en fond de parcelle possibles.",
+  "pages": [
+   42
+  ]
+ },
+ "limites_separatives": {
+  "texte": "En limite, ou retrait L = H/2 avec 3 m minimum. Annexes en limite : rez-de-chaussée seul, 5 m au plus.",
+  "pages": [
+   42,
+   43
+  ]
+ },
+ "entre_constructions": {
+  "texte": "Contigus ou H/2 avec 5 m minimum.",
+  "pages": [
+   43
+  ]
+ },
+ "emprise": {
+  "texte": "Habitation : 50 % en UD et UDp ; 30 % en UDa, UDap, UDb, UDbp et UDcp.",
+  "pages": [
+   43
+  ]
+ },
+ "hauteur": {
+  "texte": "11 m en tout point depuis le sol existant, 6,50 m en UDcp. À l'alignement : 11 m au faîtage et 6 m à l'égout (pentes), 7 m à l'acrotère (terrasse).",
+  "pages": [
+   43,
+   44
+  ]
+ },
+ "toiture": {
+  "texte": "Deux versants à 35° (70 %) minimum sauf projet contemporain de qualité ; toitures terrasses interdites sur toute la surface de la construction (sauf équipement public) ; ardoise ou aspect plat teinte ardoisée.",
+  "pages": [
+   45
+  ]
+ },
+ "clotures": {
+  "texte": "Interdits : clôtures d'aspect plastique (PVC), béton moulé, matériaux à enduire laissés nus. Pas de hauteur fixée. ZPPAUP dans les secteurs en p.",
+  "pages": [
+   45
+  ]
+ },
+ "stationnement": {
+  "texte": "2 places par tranche de 75 m² de SHON pour une habitation neuve (environ 2 places par logement) ; pas de place exigée pour le logement locatif social",
+  "pages": [
+   46
+  ]
+ },
+ "vigilance": [
+  "Périmètre de la ZPPAUP (devenue SPR) : son règlement et son plan, annexés au PLU, s'appliquent en plus et priment sur l'aspect, les clôtures et les démolitions ; avis de l'ABF. (UDp, UDap, UDbp, UDcp)",
+  "Zones inondables (trame bleue, PPRI) et secteur de mouvement de terrain (étude géologique exigée) ; jardins protégés (trame de ronds verts : constructions limitées, extension 10 % et 40 m² max, abris 25 m² et 3,50 m) ; points de vue à préserver ; secteurs de bruit.",
+  "Le chapeau de zone annonce pour UDa et UDap une hauteur maximale de 9 m, alors que l'article UD 10 ne fixe que 11 m (6,50 m en UDcp) : hauteur laissée à null pour UD.a et UD.ap, retenir 9 m par prudence.",
+  "UDa et UDap : assainissement autonome."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": 50,
+  "hauteur_max_m": 11,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": 6,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "à l'alignement ou 3 m minimum",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite ou L=H/2 min 3 m",
+  "entre_constructions_min_m": 5,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": "conditions",
+  "pente_toit": "deux versants 35° (70 %) minimum ; toiture terrasse partielle seulement",
+  "stationnement_logement": "2 places par 75 m² de SHON (environ 2 par logement)",
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    43
+   ],
+   "hauteur_max_m": [
+    43
+   ],
+   "hauteur_egout_max_m": [
+    43
+   ],
+   "limites_retrait_min_m": [
+    43
+   ],
+   "entre_constructions_min_m": [
+    43
+   ]
+  },
+  "secteurs": {
+   "UD.p": {},
+   "UD.a": {
+    "emprise_max_pct": 30,
+    "hauteur_max_m": null,
+    "pages": {
+     "emprise_max_pct": [
+      43
+     ]
+    }
+   },
+   "UD.ap": {
+    "emprise_max_pct": 30,
+    "hauteur_max_m": null,
+    "pages": {
+     "emprise_max_pct": [
+      43
+     ]
+    }
+   },
+   "UD.b": {
+    "emprise_max_pct": 30,
+    "pages": {
+     "emprise_max_pct": [
+      43
+     ]
+    }
+   },
+   "UD.bp": {
+    "emprise_max_pct": 30,
+    "pages": {
+     "emprise_max_pct": [
+      43
+     ]
+    }
+   },
+   "UD.cp": {
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 6.5,
+    "hauteur_egout_max_m": null,
+    "pages": {
+     "emprise_max_pct": [
+      43
+     ],
+     "hauteur_max_m": [
+      43
+     ]
+    }
+   }
+  }
+ }
+}

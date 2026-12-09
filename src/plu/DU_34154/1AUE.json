@@ -1,0 +1,99 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (197 pages, sans page OCR). Pages = pages du PDF. Dispositions générales applicables à toutes les zones lues (p7 à 39). Règlement du PPRI (60 pages OCR) non exploité ; OAP (1AUE2 et AUF) en images illisibles ; plans non vus. Chapitre 1AUE lu en entier, pages 148 à 155.",
+  "document": {
+    "nom": "PLU de Mauguio-Carnon, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_34154",
+    "gpu_doc_id": "0dfed728b6d76fd27e6f916b8508bc2a",
+    "fichier": "34154_reglement_20240624.pdf",
+    "approbation": "2024-06-24",
+    "communes": [
+      "Mauguio"
+    ],
+    "idurba": "34154_PLU_20240624"
+  },
+  "zone": "1AUE",
+  "commune": "Mauguio",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Développement économique : 1AUE1 prolongement de la Louvade ; 1AUE2 extension de Fréjorgues Est, ZAC des Portes de l'Aéroport (OAP).",
+    "page": 148
+  },
+  "interdits": {
+    "texte": "1AUE1 : hébergement hôtelier ; 1AUE2 : habitations nouvelles, agriculture ; partout constructions hors opération d'ensemble, ICPE à autorisation.",
+    "page": 149
+  },
+  "conditions": {
+    "texte": "Aménagement et agrandissement des habitations existantes sans nouveau logement, pour mise aux normes, surface de plancher totale après extension de 150 m² au plus. 1AUE1 : logement de saisonniers agricoles réversible ; 1AUE2 : extension de 20 % de l'existant.",
+    "pages": [
+      150,
+      151
+    ]
+  },
+  "hauteur": {
+    "regle": "8,50 m habitation, 13 m activités",
+    "page": 152
+  },
+  "recul_voie": {
+    "regle": "1AUE1 : 6 m RD189E, 5 m autres voies ; 1AUE2 : 25 m de l'axe RD66, 15 m autres RD, 5 m de l'axe des autres voies",
+    "page": 151
+  },
+  "limites_separatives": {
+    "regle": "L=H/2 minimum 5 m ; en limite dans un plan de masse de lotissement (coupe-feu)",
+    "min_m": 5,
+    "pages": [
+      151,
+      152
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve.",
+    "1AUE2 : PPRI et périmètres de captage (AS1) ; OAP en image illisible."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "L=H/2 min 5 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        152
+      ],
+      "entre_constructions_min_m": [
+        152
+      ]
+    },
+    "secteurs": {
+      "1AUE1": {
+        "recul_voie_min_m": 5,
+        "pages": {
+          "recul_voie_min_m": [
+            151
+          ]
+        }
+      },
+      "1AUE2": {}
+    }
+  }
+}

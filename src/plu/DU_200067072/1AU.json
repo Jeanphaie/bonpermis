@@ -1,0 +1,189 @@
+{
+ "_doc": "Fiche établie par Claude (agent) le 09/12/2026 à partir du texte extrait du règlement écrit (pages = pages du PDF, identiques à la numérotation imprimée). Pages OCR (18, 168 à 185 : garde et annexes submersion) non utilisées pour les chiffres. Tableaux de hauteur lus dans le texte extrait (colonnes : égout ou aplomb des façades et faîtage pour les toitures à 2 pentes, acrotère pour les toitures terrasses, faîtage pour les autres toitures).",
+ "document": {
+  "nom": "PLUi-H de Haut-Léon Communauté, règlement écrit (approuvé le 01/07/2026)",
+  "partition": "DU_200067072",
+  "gpu_doc_id": "a4488e30bd5e8566fca870e01617268b",
+  "idurba": "200067072_PLUi_20260701",
+  "fichier": "200067072_reglement_20260701.pdf",
+  "communes": [
+   "Cléder",
+   "Île-de-Batz",
+   "Lanhouarneau",
+   "Mespaul",
+   "Plouénan",
+   "Plouescat",
+   "Plougoulm",
+   "Plounévez-Lochrist",
+   "Roscoff",
+   "Saint-Pol-de-Léon",
+   "Santec",
+   "Sibiril",
+   "Tréflaouénan",
+   "Tréflez"
+  ]
+ },
+ "zone": "1AU",
+ "commune": "Cléder, Île-de-Batz, Lanhouarneau, Mespaul, Plouénan, Plouescat, Plougoulm, Plounévez-Lochrist, Roscoff, Saint-Pol-de-Léon, Santec, Sibiril, Tréflaouénan, Tréflez",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Urbanisation future résidentielle : 1AUB (moyennement dense), 1AUBb (hauteur limitée), 1AUC (peu dense). Opérations d'aménagement d'ensemble obligatoires ; zones de long terme (2031-2040) conditionnées au bilan de sobriété foncière.",
+  "pages": [
+   99,
+   100
+  ]
+ },
+ "destinations": {
+  "texte": "Logement ; dans les zones signalées au plan, résidence principale exclusive (L151-14-1).",
+  "pages": [
+   101,
+   102
+  ]
+ },
+ "regles_renvoi": {
+  "texte": "Caractéristiques urbaines et architecturales : renvoi à la zone UB (1AUB, 1AUBb assimilé à UBb) ou UC (1AUC).",
+  "pages": [
+   103
+  ]
+ },
+ "vigilance": [
+  "Opération d'ensemble et OAP obligatoires.",
+  "Résidence principale imposée dans certaines zones AU (plan).",
+  "Valeurs de 1AUBb reprises du secteur UBb par analogie de libellé (hauteur limitée) : à confirmer.",
+  "Loi Littoral dans les communes littorales du Haut-Léon : espaces proches du rivage, bande des 100 m, secteurs déjà urbanisés (SDU) où seule la densification de l'enveloppe bâtie est possible.",
+  "Risque de submersion marine (annexe 3, cartes et exemples en OCR) : application de l'article R111-2.",
+  "Linéaires de diversité commerciale, patrimoine (L151-19), zones humides et cours d'eau reportés au règlement graphique.",
+  "Règlement identique pour les 14 communes ; les règles ne varient que par zone et secteur."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": null,
+  "limites_retrait_min_m": null,
+  "limites": null,
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": "autorise",
+  "pente_toit": null,
+  "stationnement_logement": "2 places par logement",
+  "valeurs_au_plan": [],
+  "pages": {},
+  "secteurs": {
+   "1AUB": {
+    "hauteur_max_m": 11,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "pages": {
+     "hauteur_max_m": [
+      56,
+      103
+     ],
+     "hauteur_egout_max_m": [
+      56
+     ],
+     "limites_retrait_min_m": [
+      55
+     ],
+     "pleine_terre_min_pct": [
+      57
+     ],
+     "cloture_voie_max_m": [
+      57
+     ],
+     "cloture_limite_max_m": [
+      34
+     ]
+    },
+    "recul_voie": "entre 0 et 10 m (règles UB)",
+    "limites_retrait_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 1.8
+   },
+   "1AUBb": {
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "pages": {
+     "hauteur_max_m": [
+      56,
+      103
+     ],
+     "hauteur_egout_max_m": [
+      56
+     ],
+     "limites_retrait_min_m": [
+      55
+     ],
+     "pleine_terre_min_pct": [
+      57
+     ],
+     "cloture_voie_max_m": [
+      57
+     ],
+     "cloture_limite_max_m": [
+      34
+     ]
+    },
+    "recul_voie": "à l'alignement (règles UBb)",
+    "limites_retrait_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 1.8
+   },
+   "1AUC": {
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "pages": {
+     "hauteur_max_m": [
+      64,
+      103
+     ],
+     "hauteur_egout_max_m": [
+      64
+     ],
+     "recul_voie_min_m": [
+      62
+     ],
+     "limites_retrait_min_m": [
+      63
+     ],
+     "pleine_terre_min_pct": [
+      65
+     ],
+     "cloture_voie_max_m": [
+      65
+     ],
+     "cloture_limite_max_m": [
+      34
+     ],
+     "mur_plein_max_m": [
+      65
+     ]
+    },
+    "recul_voie_min_m": 3,
+    "limites_retrait_min_m": 3,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1
+   }
+  }
+ }
+}

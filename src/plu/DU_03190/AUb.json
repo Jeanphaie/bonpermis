@@ -1,0 +1,154 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages du PDF). Schémas et plans non vus.",
+  "document": {
+    "nom": "PLU de Moulins, règlement écrit (modification n°5)",
+    "partition": "DU_03190",
+    "gpu_doc_id": "375e14107fe7c5ba9b27ee53a9318ba4",
+    "fichier": "03190_reglement_20230623.pdf",
+    "approbation": "2023-06-23",
+    "communes": [
+      "Moulins"
+    ],
+    "idurba": "03190_PLU_20230623"
+  },
+  "zone": "AUb",
+  "commune": "Moulins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser dans le tissu urbain, soumise aux OAP : 1AUb au fur et à mesure des équipements, 2AUb (et 2AUb1 Murière, 2AUb2 Bretins, 2AUb3 Tacot) par opération d'ensemble sur tout le secteur",
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "interdits": {
+    "texte": "Agricole, industrie, entrepôt, hébergement hôtelier et touristique ; habitation et services seulement dans les conditions d'ouverture",
+    "pages": [
+      36
+    ]
+  },
+  "conditions": {
+    "texte": "Habitation, services, bureaux, équipements, artisanat sans nuisances, commerces de moins de 300 m² de vente : 1AUb après réalisation des viabilités et sans compromettre l'aménagement d'ensemble ; 2AUb par opération sur l'ensemble du secteur (hors parcelles bâties). Existant : extension limitée, annexes, un abri",
+    "pages": [
+      37
+    ]
+  },
+  "recul_voie": {
+    "regle": "indications du plan et de l'OAP ; sinon alignement ou 2 m minimum",
+    "pages": [
+      38
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou retrait L = H/2 à l'égout, 3 m minimum",
+    "min_m": 3,
+    "pages": [
+      38
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 % de la surface de chaque secteur à aménager, constructions dans les polygones de l'OAP ; extensions 50 % de l'existant ; annexes 30 m²",
+    "pages": [
+      38
+    ]
+  },
+  "hauteur": {
+    "regle": "plan des hauteurs ; annexes, abris et serres 4 m",
+    "annexes_max_m": 4,
+    "pages": [
+      38
+    ]
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "mur_plein_max_m": 1.0,
+    "types": "facultatives : muret de 1 m au plus doublé d'une haie de 1,80 m au plus (muret 1,50 m au droit des entrées), ou haie doublée d'un grillage, grille ou claire-voie, 1,80 m au plus ; haie obligatoire le long des espaces verts collectifs",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de biotope 0,50 sur l'opération ; un espace collectif par secteur",
+    "pages": [
+      39
+    ]
+  },
+  "stationnement": {
+    "texte": "habitat individuel 2 places par logement ; collectif 1 place par logement de moins de 70 m² de SDP, 1,5 au-delà ; logement social 1 place ; une borne de recharge par secteur",
+    "pages": [
+      14,
+      39
+    ]
+  },
+  "vigilance": [
+    "Hauteur maximale fixée par le plan des hauteurs (pièce 1.4), non disponible ici : hauteur mesurée du sol existant au point le plus élevé (acrotère, faîtage), sections de 15 m au plus en pente (DP 3, p.11).",
+    "Annexes et piscines : 3 m minimum de l'alignement même là où l'alignement est imposé ; piscines soumises aux règles des annexes (DP 1 p.10, DG5 p.8).",
+    "Clôtures soumises à autorisation sur toute la commune ; démolitions soumises à permis de démolir (p.8).",
+    "Secteurs inondables hachurés au plan : PPRNPI prioritaire (emprise, constructibilité) ; indice cp (captage) : construction nouvelle interdite ; indice r (digues, îles) : construction interdite (p.7, 9, 19).",
+    "Retrait-gonflement des argiles faible à moyen, sismicité 2 (p.9).",
+    "Emprise de 50 % calculée sur le secteur à aménager, pas sur le lot (p.38).",
+    "Piscines : règles des bâtiments, pas celles des annexes (p.37).",
+    "2AUb : maison isolée impossible hors opération d'ensemble couvrant tout le secteur."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "plan et OAP, sinon alignement ou 2 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 égout min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.0,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "habitat individuel 2 places par logement ; collectif 1 place par logement de moins de 70 m² de SDP, 1,5 au-delà ; logement social 1 place",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        38
+      ],
+      "annexe_hauteur_max_m": [
+        38
+      ],
+      "limites_retrait_min_m": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        38
+      ],
+      "cloture_limite_max_m": [
+        38,
+        39
+      ],
+      "mur_plein_max_m": [
+        38
+      ]
+    },
+    "secteurs": {
+      "1AUb": {},
+      "2AUb": {},
+      "2AUb1": {},
+      "2AUb2": {},
+      "2AUb3": {}
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_doc": "Fiche zone UB établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLU de Sedan, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_08409",
+    "gpu_doc_id": "6ffb2f1b40940b6f078a0a69e8b2844e",
+    "idurba": "08409_PLU_20240930",
+    "fichier": "08409_reglement_20240930.pdf",
+    "communes": [
+      "Sedan"
+    ]
+  },
+  "zone": "UB",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte générale (extensions fin XIXe et XXe). Secteurs UBc (cités ouvrières à l'unité préservée), UBr (grands ensembles ANRU Torcy-cités et Lac), UBp (renouvellement urbain : Tapis Point de Sedan, Fabert, Macdonald).",
+    "page": 24
+  },
+  "interdits": {
+    "texte": "Comme UA : industrie nouvelle, agricole, entrepôts non liés, carrières, camping, dépôts, éoliennes. UBr : tout projet non compatible avec les projets ANRU. UBc : extensions et annexes interdites.",
+    "page": 25
+  },
+  "recul_voie": {
+    "regle": "alignement de fait des constructions riveraines, à défaut recul de 5 m minimum ; alignement ou recul pouvant être imposé ; exceptions (continuité, adossement, opérations d'ensemble, terrain atypique, annexes, équipements, bioclimatique) ; UBr et UBp : autres implantations en opération d'ensemble de renouvellement urbain ; 20 m des remparts",
+    "page": 29
+  },
+  "limites_separatives": {
+    "regle": "bande de 15 m : en limite possible, obligatoire d'un mitoyen à l'autre si parcelle de 8 m de large ou moins (habitat, commerce, bureaux) ; au-delà : en limite si hauteur totale inférieure à 3,50 m ; retrait 3 m minimum",
+    "min_m": 3,
+    "page": 30
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 31
+  },
+  "hauteur": {
+    "regle": "15 m à l'égout de toiture ou à l'acrotère ; autres hauteurs admises ou imposées pour la continuité bâtie",
+    "max_m": 15,
+    "page": 31
+  },
+  "toiture": {
+    "texte": "Pentes voisines de celles des constructions existantes ; toitures terrasses revêtues (pas simple étanchéité). Teinte schiste privilégiée (UBc Cités des Forges : tuile rouge). UBc : châssis de toit et nouvelles lucarnes interdits.",
+    "pages": [
+      32,
+      33
+    ]
+  },
+  "clotures": {
+    "texte": "Clôtures sur rue : modèle simple, 2,50 m maximum, murs en pierre de pays, murs anciens conservés, plaques béton interdites. UBc (cités jardins) : clôtures interdites hors réflexion globale.",
+    "max_m": 2.5,
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par habitation individuelle ; 1,5 place par logement collectif (1 pour logement social aidé).",
+    "page": 37
+  },
+  "espaces_libres": {
+    "texte": "Espaces non bâtis végétalisés ; parkings de surface végétalisés à 15 % ; UBp : ripisylve, arbres et haies en bord de Meuse préservés.",
+    "page": 39
+  },
+  "vigilance": [
+    "Le règlement ne s'applique pas dans le secteur sauvegardé (PSMV approuvé le 29 juin 2007), qui a son propre règlement (p.4).",
+    "PPRi Meuse amont 1 : en secteur inondable, seules les constructions admises par le PPRi sont possibles.",
+    "Champ de visibilité des monuments historiques : avis de l'ABF, déclaration préalable pour clôtures et murs.",
+    "Permis de démolir institué sur la zone.",
+    "Secteur UBc : extensions et annexes interdites (p.25), châssis de toit et lucarnes nouvelles interdits, clôtures interdites dans les cités jardins.",
+    "Secteur UBr : projet compatible avec le projet ANRU exigé.",
+    "Maison neuve possible en UB, UBp et UBr (sous compatibilité ANRU)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement de fait, à défaut 5 m minimum ; 20 m des remparts",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite dans une bande de 15 m (obligatoire si parcelle de 8 m de large ou moins) ; au-delà en limite si moins de 3,50 m de haut ; sinon 3 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "voisine des constructions existantes ; terrasses revêtues",
+    "stationnement_logement": "1 place par maison ; 1,5 par logement collectif",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        30
+      ],
+      "cloture_voie_max_m": [
+        36
+      ]
+    },
+    "secteurs": {
+      "UBc": {
+        "extension_habitation": "non",
+        "pages": {}
+      },
+      "UBp": {},
+      "UBr": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

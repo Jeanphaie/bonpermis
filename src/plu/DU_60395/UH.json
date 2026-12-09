@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche zone UH établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLU de Méru, règlement écrit (modification n°1)",
+    "partition": "DU_60395",
+    "gpu_doc_id": "4b34521061d5202f59ec375758f0f9ef",
+    "idurba": "60395_PLU_20260209",
+    "fichier": "60395_reglement_20260209.pdf",
+    "communes": [
+      "Méru"
+    ]
+  },
+  "zone": "UH",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Hameau de Lardières : bâti ancien à l'alignement et lotissements pavillonnaires.",
+    "page": 64
+  },
+  "conditions": {
+    "texte": "Admis : habitations, transformation d'immeubles existants en logements, extensions, activités compatibles.",
+    "page": 64
+  },
+  "recul_voie": {
+    "regle": "alignement si le terrain est entre deux constructions à l'alignement, sinon 5 m minimum ; habitations dans une bande de 30 m ; 5 m de la voie SNCF",
+    "min_m": 5,
+    "page": 67
+  },
+  "limites_separatives": {
+    "regle": "en limite autorisé, mais habitation sur une seule limite ; sinon 3 m minimum ; annexes en limite ou accolées (sauf abris de moins de 5 m² et piscines) ; activités H/2 min 5 m ; 4 m des rus",
+    "min_m": 3,
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum",
+    "min_m": 4,
+    "page": 68
+  },
+  "emprise": {
+    "regle": "habitation et annexes 25 % ; activités 40 %",
+    "max_pct": 25,
+    "page": 68
+  },
+  "hauteur": {
+    "regle": "habitation 9 m au faîtage (R+1+C) ; annexes non contiguës 5,50 m ; activités 11 m",
+    "max_m": 9,
+    "page": 68
+  },
+  "toiture": {
+    "texte": "Habitations à deux versants, 40° minimum ; 4 pans 35° ; toits terrasses interdits sauf exceptions ; chiens assis interdits.",
+    "page": 71
+  },
+  "clotures": {
+    "texte": "Sur rue : 1,80 m pour les habitations, 2,00 m pour les autres ; végétales ou murs pleins ou murs bahuts ; murs anciens conservés ; portails 1,80 m.",
+    "pages": [
+      73,
+      74
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement.",
+    "page": 74
+  },
+  "vigilance": [
+    "Retrait-gonflement des argiles (carte en annexe) : étude géotechnique recommandée.",
+    "Secteurs affectés par le bruit des infrastructures : isolation acoustique.",
+    "Règles appliquées à chaque lot issu d'une division (art. 10 des dispositions générales, p.5). OAP opposables (art. 11).",
+    "Cours d'eau : aucune construction à moins de 4 m.",
+    "Annexes obligatoirement en limite séparative ou accolées (p.67).",
+    "Bande de 30 m depuis la voie pour les habitations.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 5.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement entre deux constructions alignées, sinon 5 m ; bande de 30 m",
+    "limites_retrait_min_m": 3,
+    "limites": "habitation sur une seule limite ou 3 m ; annexes en limite ou accolées",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "2 versants, 40° minimum",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        68
+      ],
+      "hauteur_max_m": [
+        68
+      ],
+      "annexe_hauteur_max_m": [
+        68
+      ],
+      "limites_retrait_min_m": [
+        67
+      ],
+      "entre_constructions_min_m": [
+        68
+      ],
+      "cloture_voie_max_m": [
+        73
+      ]
+    },
+    "secteurs": {}
+  }
+}

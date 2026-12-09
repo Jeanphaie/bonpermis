@@ -1,0 +1,125 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : titre I p.6-10, chapitres UA à 1AUX p.11-197, articles 1, 2, 6 à 13 (articles 3, 4, 11 détaillés survolés). Pages 2 et 4 en OCR (pages de garde, sans règle). Plusieurs pages ne contiennent que des schémas (ex. p.14-15, 20), non vus. Plan de zonage n°2, plans de masse d'OAP et annexes non lus.",
+  "document": {
+    "nom": "PLU de Saint-Cyr-sur-Loire, règlement littéral (modification simplifiée n°2)",
+    "partition": "DU_37214",
+    "gpu_doc_id": "ce5cabb5e455f8255681dc1f79e5076b",
+    "fichier": "37214_reglement_20250224.pdf",
+    "approbation": "2025-02-24",
+    "communes": [
+      "Saint-Cyr-sur-Loire"
+    ],
+    "idurba": "37214_PLU_20250507"
+  },
+  "zone": "UP",
+  "commune": "Saint-Cyr-sur-Loire",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat patrimonial : grandes propriétés (Vau Ardau, villas des bords de Loire, rue Bretonneau, la Gruette...) à faible densité, évolution strictement limitée, en périmètre de monuments historiques",
+    "page": 100
+  },
+  "occupations_conditions": {
+    "texte": "Seulement restauration et réhabilitation, extensions et annexes de l'existant ; habitations neuves seulement dans les zones repérées au plan de zonage n°2 ; piscines enterrées ; changement de destination vers l'hébergement hôtelier ; panneaux solaires seulement sur les annexes.",
+    "pages": [
+      100,
+      101
+    ]
+  },
+  "emprise": {
+    "max_pct": 25,
+    "page": 105
+  },
+  "hauteur": {
+    "regle": "moyenne des deux constructions voisines ; extension pas plus haute que la principale ; annexes 3,60 m",
+    "page": 106
+  },
+  "recul_voie": {
+    "regle": "selon l'ordonnancement de la rue (alignement ou recul, ex. quai des Maisons Blanches en recul)",
+    "page": 104
+  },
+  "limites_separatives": {
+    "regle": "selon l'environnement : d'une limite à l'autre, sur une limite, ou L=H/2 min 3 m ; annexes de moins de 20 m² libres ; piscines à 3 m",
+    "min_m": 3,
+    "page": 105
+  },
+  "toiture": {
+    "texte": "Toit pentu ; toit plat seulement pour l'extension ou l'annexe d'une construction à toit plat.",
+    "page": 108
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 1.75,
+    "texte": "Haie privilégiée. Sur voie : grille barreaudée de 2 m au plus doublée d'une haie, haie et grillage de 2 m au plus, mur plein de 1,75 m au plus chapeau compris, mur bahut de 60 à 80 cm surmonté d'une grille (2 m au total) ; piliers de 2,30 m au plus ; mêmes modes en limite séparative ; canisses et toiles brise-vue interdites ; couleurs imposées (gris anthracite, vert anglais, blanc cassé, grège).",
+    "page": 116
+  },
+  "stationnement": {
+    "texte": "Habitation de 1 ou 2 logements : 2 places minimum par logement ; 3 logements et plus : 1 place (T1) ou 2 places (T2 et plus) plus 10 % de places visiteurs ; logement social 1 place ; places de 25 m² accès compris ; rien d'exigé pour extension ou annexe sans nouveau logement.",
+    "page": 119
+  },
+  "espaces_libres": {
+    "texte": "Maison : 30 à 55 % d'espaces verts selon la taille du terrain ; 3 logements et plus : 50 %.",
+    "page": 121
+  },
+  "vigilance": [
+    "Règles très différentes selon le nombre de logements (moins de 3, ou 3 et plus) et la taille du terrain (seuils de 300 et 700 m²) : vérifier le cas du projet.",
+    "PPRI de la Loire annexé : en zone inondable, ses règles s'ajoutent et la plus contraignante s'applique (p.9).",
+    "Périmètre UNESCO Val de Loire, monuments historiques, éléments protégés L.151-19 : intégration renforcée et avis ABF le cas échéant.",
+    "Termites (arrêté préfectoral), argiles, cavités souterraines signalés par le règlement.",
+    "Logements sociaux : 25 % dès 10 logements dans la plupart des zones.",
+    "Maison neuve seulement dans les périmètres du plan de zonage n°2, non consulté (p.100).",
+    "Périmètre de monuments historiques sur toute la zone : avis de l'ABF."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.6,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon l'ordonnancement de la rue",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 min 3 m selon l'environnement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.75,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "toit pentu ; toit plat seulement pour extension ou annexe d'une construction à toit plat",
+    "stationnement_logement": "2 places par logement (1 ou 2 logements)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        105
+      ],
+      "annexe_hauteur_max_m": [
+        106
+      ],
+      "limites_retrait_min_m": [
+        105
+      ],
+      "piscine_limite_min_m": [
+        105
+      ],
+      "cloture_voie_max_m": [
+        116
+      ],
+      "cloture_limite_max_m": [
+        116
+      ],
+      "mur_plein_max_m": [
+        116
+      ]
+    },
+    "secteurs": {},
+    "hauteur_texte": "moyenne des deux constructions voisines"
+  }
+}

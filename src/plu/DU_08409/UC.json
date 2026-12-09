@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement écrit (pages = pages du PDF).",
+  "document": {
+    "nom": "PLU de Sedan, règlement écrit (modification simplifiée n°1)",
+    "partition": "DU_08409",
+    "gpu_doc_id": "6ffb2f1b40940b6f078a0a69e8b2844e",
+    "idurba": "08409_PLU_20240930",
+    "fichier": "08409_reglement_20240930.pdf",
+    "communes": [
+      "Sedan"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones urbaines périphériques à faible densité, habitat individuel dominant. Secteur UCb : secteurs à accessibilité ou desserte complexes (hauteurs de Sedan, prairie de Balan, rue de la Budille vers Glaire).",
+    "page": 40
+  },
+  "interdits": {
+    "texte": "Industrie nouvelle, agricole, entrepôts non liés, carrières, camping, dépôts, ICPE (sauf art. 2), éoliennes. UCb : constructions nouvelles le long de ruelles sans défense incendie suffisante.",
+    "pages": [
+      40,
+      41,
+      42
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement ; UCb : alignement possible ; alignement ou recul pouvant être imposé ; exceptions (continuité, adossement, opérations d'ensemble, terrain atypique, annexes, équipements, bioclimatique)",
+    "min_m": 5,
+    "page": 45
+  },
+  "limites_separatives": {
+    "regle": "retrait au moins égal à la différence d'altitude jusqu'à l'égout (L=H), 3 m minimum ; L=H/2 min 3 m si mur sans baies de pièces principales ; en limite pour les bâtiments de moins de 3 m à l'égout",
+    "min_m": 3,
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 46
+  },
+  "hauteur": {
+    "regle": "habitat individuel : 7 m, soit R+1 ; habitat collectif : R+2 ; alignement sur la ligne générale du bâti en cas d'alignement de rue ; point de mesure non précisé",
+    "max_m": 7,
+    "page": 46
+  },
+  "toiture": {
+    "texte": "Couverture harmonisée avec le type dominant ; toitures terrasses revêtues (type jardin privilégié). Pas de pente chiffrée.",
+    "page": 47
+  },
+  "clotures": {
+    "texte": "Clôtures sur rue : modèle simple, hauteur totale 2,00 m maximum ; murs anciens conservés ; plaques béton entre poteaux interdites. Rien sur les limites séparatives.",
+    "max_m": 2,
+    "page": 48
+  },
+  "stationnement": {
+    "texte": "1 place par habitation individuelle ; 1,5 place par logement collectif (1 pour logement social aidé).",
+    "page": 49
+  },
+  "espaces_libres": {
+    "texte": "Espaces non bâtis végétalisés ; parkings de surface végétalisés sur 15 %.",
+    "page": 49
+  },
+  "vigilance": [
+    "Le règlement ne s'applique pas dans le secteur sauvegardé (PSMV), p.4.",
+    "PPRi Meuse amont 1 : en secteur inondable, seules les constructions admises par le PPRi sont possibles.",
+    "Abords de monuments historiques : avis de l'ABF ; permis de démolir institué.",
+    "Hauteur de 7 m sans point de mesure précisé (R+1).",
+    "UCb : construction le long des ruelles subordonnée à la défense incendie ; annexes sous réserve d'accessibilité.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 7,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (UCb : alignement possible)",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H à l'égout min 3 m (H/2 si mur aveugle) ; en limite si moins de 3 m à l'égout",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente chiffrée ; terrasses revêtues",
+    "stationnement_logement": "1 place par maison ; 1,5 par logement collectif",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        46
+      ],
+      "recul_voie_min_m": [
+        45
+      ],
+      "limites_retrait_min_m": [
+        45
+      ],
+      "cloture_voie_max_m": [
+        48
+      ]
+    },
+    "secteurs": {
+      "UCb": {
+        "habitation_neuve": "conditions",
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement possible ou 5 m",
+        "pages": {}
+      }
+    }
+  }
+}

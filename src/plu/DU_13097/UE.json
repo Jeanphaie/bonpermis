@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone UE rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Lu : sommaire, définitions (p. 12 à 22 par recherche ciblée), chapitre de la zone en entier ou par articles clés. Texte extrait, pas de page OCR.",
+  "document": {
+    "nom": "PLU de Saint-Martin-de-Crau, règlement écrit (modification n°1)",
+    "partition": "DU_13097",
+    "gpu_doc_id": "ebc2e34d5780e47125887f160ac9ea8c",
+    "fichier": "13097_reglement_20240222.pdf",
+    "approbation": "2024-02-22",
+    "communes": [
+      "Saint-Martin-de-Crau"
+    ],
+    "idurba": "13097_PLU_20240222"
+  },
+  "zone": "UE",
+  "commune": "Saint-Martin-de-Crau",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques ; secteur UEa (commerce, artisanat, services) et sous-secteur UEa1 (services et équipements, ZA de la Chapelette).",
+    "page": 64
+  },
+  "interdits": {
+    "texte": "Habitation interdite en UE et UEa ; en UEa seulement, logement de gardiennage intégré au bâtiment d'activité d'au moins 150 m².",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "recul_voie": {
+    "regle": "4 m minimum des voies et emprises publiques",
+    "min_m": 4,
+    "page": 66
+  },
+  "limites_separatives": {
+    "regle": "UE : 4 m minimum, 10 m si la parcelle voisine n'est pas en UE ; UEa : en limite ou 4 m minimum",
+    "min_m": 4,
+    "page": 66
+  },
+  "emprise": {
+    "max_pct": 55,
+    "page": 66
+  },
+  "hauteur": {
+    "regle": "UE : 20 m de hauteur totale ; UEa : 8 m ; UEa1 : 8 m (9 m à l'égout pour les équipements sportifs)",
+    "page": 67
+  },
+  "clotures": {
+    "texte": "1,80 m max (sauf sécurité de l'établissement).",
+    "max_m": 1.8,
+    "page": 68
+  },
+  "espaces_libres": {
+    "texte": "UE : 10 % du terrain dont 50 % d'espaces verts ; UEa : 30 %.",
+    "page": 69
+  },
+  "vigilance": [
+    "Pas de maison neuve : habitation interdite (logement de fonction intégré seulement en UEa).",
+    "Risques : sismique, retrait-gonflement des argiles, inondation (et feux de forêt en UA) : en zone inondable, surfaces imperméabilisées limitées à 40 % de la partie inondable du terrain ; plancher bas à 60 cm max du terrain naturel hors zone inondable (définitions p. 19).",
+    "Cours d'eau, canaux, fossés : aucune construction, clôture ni végétation à moins de 4 m du pied de berge des canaux (2 m pour les filioles), article 10 des dispositions générales.",
+    "Éléments protégés L151-19 / L151-23 (annexe 3) et linéaires commerciaux au plan de zonage."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 55,
+    "hauteur_max_m": 20,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum",
+    "limites_retrait_min_m": 4,
+    "limites": "UE 4 m min (10 m si voisin hors UE) ; UEa en limite ou 4 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        66
+      ],
+      "recul_voie_min_m": [
+        66
+      ],
+      "limites_retrait_min_m": [
+        66
+      ],
+      "cloture_voie_max_m": [
+        68
+      ],
+      "cloture_limite_max_m": [
+        68
+      ],
+      "hauteur_max_m": [
+        67
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 8,
+        "hauteur_point": "point_haut",
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            67
+          ]
+        }
+      },
+      "UEa1": {
+        "hauteur_max_m": 8,
+        "hauteur_point": "point_haut",
+        "habitation_neuve": "conditions",
+        "pages": {
+          "hauteur_max_m": [
+            67
+          ]
+        }
+      }
+    }
+  }
+}

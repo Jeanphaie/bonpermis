@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche zone UA rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Le PLUi comporte un règlement écrit par commune (fichiers SECT01 à SECT13) ; lu par recherche ciblée des alinéas de la section 2 (implantation, hauteur, toitures, clôtures, stationnement) et du tableau des destinations. Aucune page OCR utilisée.",
+  "document": {
+    "nom": "PLUi du Pays de Niederbronn-les-Bains, règlement écrit du secteur de Rothbach",
+    "partition": "DU_246701098",
+    "gpu_doc_id": "ba8ecda8633ca34e6cee1c405f237a46",
+    "fichier": "246701098_reglement_SECT10_20261019.pdf",
+    "approbation": "2026-10-19",
+    "communes": [
+      "Rothbach"
+    ],
+    "idurba": "246701098_PLUi_20261019"
+  },
+  "zone": "UA",
+  "commune": "Rothbach",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre ancien (zone UA du règlement du secteur de Rothbach).",
+    "page": 27
+  },
+  "interdits": {
+    "texte": "UAr : seulement aménagement de l'existant, annexes d'habitation (20 m², 3 m de haut), reconstruction après sinistre. Zone de risque de glissement : aucune construction nouvelle ni augmentation d'emprise.",
+    "pages": [
+      28,
+      31
+    ]
+  },
+  "recul_voie": {
+    "regle": "bâtiment principal dans la bande des façades voisines majorée de 3 m ; sans voisin, 3 m maximum de l'alignement ; autres constructions idem ou 3 m minimum",
+    "page": 30
+  },
+  "limites_separatives": {
+    "regle": "sur limite ou 0,80 m minimum",
+    "min_m": 0.8,
+    "page": 30
+  },
+  "hauteur": {
+    "regle": "12 m au faîtage, 7 m à l'acrotère",
+    "page": 31
+  },
+  "toiture": {
+    "texte": "Pente de 40 à 52° ; moins de 20° sur 50 % de l'emprise hors contact avec le domaine public.",
+    "page": 32
+  },
+  "clotures": {
+    "texte": "1,80 m à l'alignement, 2,00 m en limite.",
+    "page": 32
+  },
+  "stationnement": {
+    "texte": "2 places par logement minimum.",
+    "page": 32
+  },
+  "vigilance": [
+    "Maison neuve possible (sauf secteurs à constructibilité limitée UAp, UAr, UAz, zone de glissement).",
+    "Recul de 6 m des berges des cours d'eau (alinéa 2.1.1 de chaque zone) ; PPRi de la Moder pour les communes concernées (règlement annexé).",
+    "Modalités de calcul des hauteurs et des reculs dans les dispositions générales du règlement de la commune."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "bâtiment principal dans la bande des façades voisines majorée de 3 m ; sans voisin, 3 m maximum de l'alignement",
+    "limites_retrait_min_m": 0.8,
+    "limites": "sur limite ou 0,80 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "40 à 52°",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        31
+      ],
+      "hauteur_egout_max_m": [
+        31
+      ],
+      "limites_retrait_min_m": [
+        30
+      ],
+      "cloture_voie_max_m": [
+        32
+      ],
+      "cloture_limite_max_m": [
+        32
+      ]
+    },
+    "secteurs": {
+      "UAr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "annexe_hauteur_max_m": 3,
+        "pages": {
+          "annexe_hauteur_max_m": [
+            31
+          ]
+        }
+      }
+    }
+  }
+}

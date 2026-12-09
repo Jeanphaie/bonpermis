@@ -1,0 +1,299 @@
+{
+ "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (140 pages, aucune page OCR). Pages = pages du PDF. Règlement graphique non consulté. Lu : chapitre UX (p.60 à 71). Tableau des hauteurs p.65 relu par position des colonnes dans le texte extrait.",
+ "document": {
+  "nom": "PLUi du Kochersberg et de l'Ackerland, règlement écrit (modification n°2 approuvée le 18/09/2025)",
+  "partition": "DU_200034635",
+  "gpu_doc_id": "274e0297eee8a3b4d7650c9c8d2c950f",
+  "idurba": "200034635_PLUi_20251211",
+  "fichier": "200034635_reglement_20251211.pdf",
+  "communes": [
+   "Berstett",
+   "Dingsheim",
+   "Dossenheim-Kochersberg",
+   "Durningen",
+   "Fessenheim-le-Bas",
+   "Furdenheim",
+   "Gougenheim",
+   "Griesheim-sur-Souffel",
+   "Handschuheim",
+   "Hurtigheim",
+   "Ittenheim",
+   "Neugartheim-Ittlenheim",
+   "Kienheim",
+   "Kuttolsheim",
+   "Pfulgriesheim",
+   "Quatzenheim",
+   "Rohr",
+   "Schnersheim",
+   "Stutzheim-Offenheim",
+   "Truchtersheim",
+   "Willgottheim",
+   "Wintzenheim-Kochersberg",
+   "Wiwersheim"
+  ]
+ },
+ "zone": "UX",
+ "commune": "PLUi (23 communes)",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zones d'activités économiques, en secteurs UXa à UXl (voir libellés du Géoportail)",
+  "page": 61
+ },
+ "interdits": {
+  "texte": "Agriculture, hébergement, cinéma, centres de congrès ; ICPE à périmètre de protection (sauf UXd et UXc1) ; UXi, UXj, UXk, UXl : tout sauf l'article 1.2",
+  "page": 61
+ },
+ "conditions": {
+  "texte": "Un logement de fonction par établissement (sauf UXi à UXl), intégré ou attenant, 150 m² de plancher max et 30 % du bâtiment d'activité, construit après ou avec l'activité ; pas de piscine.",
+  "page": 62
+ },
+ "recul_voie": {
+  "regle": "5 m minimum de l'alignement (UXa1 non réglementé). Recul de 6 m des cours d'eau, 8 m de la Souffel et du Rohrbach.",
+  "min_m": 5,
+  "page": 64
+ },
+ "limites_separatives": {
+  "regle": "sur limite ou L=H/2 min 3 m ; interdit sur une limite de zone ; annexes de 3,50 m et 40 m² sur limite ou à 1 m",
+  "min_m": 3,
+  "pages": [
+   64,
+   65
+  ]
+ },
+ "emprise": {
+  "regle": "non réglementée ; 70 % en UXc1, UXc2, UXc3",
+  "page": 65
+ },
+ "hauteur": {
+  "regle": "selon secteur : UXa, UXa1, UXk, UXl 10 m hors tout ; UXb, UXe 12 m au faîtage et 8 m à l'acrotère ou l'égout ; UXc1, UXc2, UXc3, UXd 14 m au faîtage, 12 m à l'acrotère, 15 m hors tout ; UXf, UXj, UXi 8 m ; UXg 12 m ; UXh 20 m hors tout. Logement de fonction : 10 m au faîtage, 7 m à l'égout, 7,50 m à l'acrotère.",
+  "page": 65
+ },
+ "clotures": {
+  "texte": "Sur rue 2 m maximum, pouvant être surmontés de grilles sans limite de hauteur.",
+  "pages": [
+   66,
+   67
+  ]
+ },
+ "stationnement": {
+  "texte": "3 places par logement.",
+  "page": 69
+ },
+ "vigilance": [
+  "Zone d'activités : maison seulement comme logement de fonction (p.62).",
+  "Tableau des hauteurs p.65 mal aligné dans le texte : colonnes reconstruites, vérifier sur le PDF (surtout UXc et UXd, 15 m hors tout).",
+  "UXi et UXk : risque de coulées d'eaux boueuses (p.63).",
+  "Secteurs à risque d'inondation ou de coulées d'eaux boueuses repérés au plan (4 niveaux d'aléa) : sous-sols interdits, dalle du rez-de-chaussée surélevée (+0,30 m à +0,50 m selon l'aléa), clôtures à 25 % de vide en partie basse, constructions nouvelles interdites en rouge et rouge foncé (p.13 à 16)."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 5,
+  "recul_voie": "5 m min de l'alignement",
+  "limites_retrait_min_m": 3,
+  "limites": "sur limite (sauf limite de zone) ou L=H/2 min 3 m",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": "3 places par logement",
+  "valeurs_au_plan": [],
+  "pages": {
+   "recul_voie_min_m": [
+    64
+   ],
+   "limites_retrait_min_m": [
+    64
+   ]
+  },
+  "secteurs": {
+   "UXa": {
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   },
+   "UXa1": {
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    },
+    "recul_voie": "non réglementé"
+   },
+   "UXk": {
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    },
+    "extension_habitation": "conditions"
+   },
+   "UXl": {
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   },
+   "UXb": {
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 8,
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ],
+     "hauteur_egout_max_m": [
+      65
+     ]
+    }
+   },
+   "UXe": {
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 8,
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ],
+     "hauteur_egout_max_m": [
+      65
+     ]
+    }
+   },
+   "UXc1": {
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 12,
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ],
+     "hauteur_egout_max_m": [
+      65
+     ],
+     "emprise_max_pct": [
+      65
+     ]
+    },
+    "emprise_max_pct": 70
+   },
+   "UXc2": {
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 12,
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ],
+     "hauteur_egout_max_m": [
+      65
+     ],
+     "emprise_max_pct": [
+      65
+     ]
+    },
+    "emprise_max_pct": 70
+   },
+   "UXc3": {
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 12,
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ],
+     "hauteur_egout_max_m": [
+      65
+     ],
+     "emprise_max_pct": [
+      65
+     ]
+    },
+    "emprise_max_pct": 70
+   },
+   "UXd": {
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 12,
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ],
+     "hauteur_egout_max_m": [
+      65
+     ]
+    }
+   },
+   "UXf": {
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   },
+   "UXj": {
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   },
+   "UXi": {
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   },
+   "UXg": {
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   },
+   "UXh": {
+    "hauteur_max_m": 20,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      65
+     ]
+    }
+   }
+  }
+ }
+}

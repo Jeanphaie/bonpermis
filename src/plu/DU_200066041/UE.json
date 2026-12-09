@@ -1,0 +1,114 @@
+{
+  "_doc": "Fiche zone UE rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Lu par articles (recherche ciblée dans le texte extrait) : chapitre de la zone, sections 1 et 2, stationnement. Pas de page OCR dans le règlement. Le règlement couvre 6 communes (secteur d'Altkirch).",
+  "document": {
+    "nom": "PLUi Sundgau, secteur d'Altkirch, règlement écrit (modification n°1)",
+    "partition": "DU_200066041",
+    "gpu_doc_id": "30e1c75e55879780c0a5e94b560797b9",
+    "fichier": "200066041_reglement_20250619.pdf",
+    "approbation": "2025-06-19",
+    "communes": [
+      "Altkirch",
+      "Aspach",
+      "Carspach",
+      "Heimersdorf",
+      "Hirsingue",
+      "Hirtzbach"
+    ],
+    "idurba": "200066041_PLUi_20250619"
+  },
+  "zone": "UE",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; secteurs UEa (Carspach), UEb (hauteur plus importante), UEc (scierie).",
+    "page": 56
+  },
+  "interdits": {
+    "texte": "Logement seulement de fonction ou de gardiennage, un par établissement, intégré ou attenant au bâtiment d'activité, 100 m² et 30 % de la surface de plancher du bâtiment max.",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "recul_voie": {
+    "regle": "3 m minimum de l'alignement ; 6 m des cours d'eau",
+    "min_m": 3,
+    "page": 59
+  },
+  "limites_separatives": {
+    "regle": "H/2 minimum 3 m (6 m dans certains cas, voir p. 59) ; annexes de 3,5 m et 40 m² sur limite ou à 1 m",
+    "min_m": 3,
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 60
+  },
+  "hauteur": {
+    "regle": "12 m au faîtage ou à l'acrotère ; UEb 18 m",
+    "page": 60
+  },
+  "clotures": {
+    "texte": "Sur rue : 2,10 m max, pouvant être surmontée de grilles ou grillages sans limite de hauteur.",
+    "page": 61
+  },
+  "vigilance": [
+    "Pas de maison neuve (logement de fonction seulement).",
+    "Trames du plan de zonage : PPRI de l'Ill (règlement annexé), atlas des zones inondables, porter à connaissance mouvement de terrain d'Altkirch, captages : règles propres à vérifier.",
+    "Éléments patrimoniaux L151-19 et paysagers L151-23 (vergers, haies, zones humides) au plan, titre II.",
+    "Hauteurs : des hauteurs inférieures ou exceptionnellement supérieures peuvent être imposées pour l'intégration à la séquence bâtie."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m (6 m dans certains cas)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        60
+      ],
+      "recul_voie_min_m": [
+        59
+      ],
+      "limites_retrait_min_m": [
+        59
+      ]
+    },
+    "secteurs": {
+      "UEa": {},
+      "UEb": {
+        "hauteur_max_m": 18,
+        "pages": {
+          "hauteur_max_m": [
+            60
+          ]
+        }
+      },
+      "UEc": {}
+    }
+  }
+}

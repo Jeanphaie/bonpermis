@@ -1,0 +1,170 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : titre I p.18-22, zones UA à AUH p.25-110 (articles 1, 2, 6, 7, 8 à 13 ; articles 3 à 5 et 14 survolés). Lexique p.9-16 et annexes (risques 6.1.2, 6.9, 6.12) non lus. Schémas de calcul de hauteur non vus.",
+  "document": {
+    "nom": "PLU de Port-de-Bouc, règlement écrit",
+    "partition": "DU_13077",
+    "gpu_doc_id": "d84782de998f63461c824e05ddc623fa",
+    "fichier": "13077_reglement_20250630.pdf",
+    "approbation": "2025-06-30",
+    "communes": [
+      "Port-de-Bouc"
+    ],
+    "idurba": "13077_PLU_20250630"
+  },
+  "zone": "UC",
+  "commune": "Port-de-Bouc",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers d'habitat résidentiel dense ; secteur UC1 moins dense ; secteur UC2 (Caronte, ancien site industriel et ferroviaire, terres polluées)",
+    "page": 48
+  },
+  "interdits": {
+    "texte": "Exploitation agricole ou forestière, industrie et activités nuisantes ; installations classées hors cas admis ; dépôts de ferrailles et déchets ; abris précaires et HLL ; carrières ; camping, caravanes isolées, PRL ; en UC2 : habitat individuel avec jardin ou pleine terre, et jardins de pleine terre sans étude de qualité des sols ; secteur UC des Arcades : inconstructible dans la zone inondable par ruissellement",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "occupations_conditions": {
+    "texte": "UC2 : 39 000 m² de plancher au plus, habitat individuel seulement sans jardin. UC des Arcades et UC2 : 20 % de logements aidés au-delà de 20 logements ou 1400 m².",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "40 % ; UC1 25 % ; UC2 60 %",
+    "pages": [
+      53,
+      54
+    ]
+  },
+  "hauteur": {
+    "egout_max_m": 11,
+    "total_max_m": 13,
+    "mesure": "sensiblement égale à la moyenne des deux voisins ; constructions en limite 7 m à l'égout et 9 m au total",
+    "page": 54
+  },
+  "recul_voie": {
+    "regle": "4 m minimum sauf indication graphique ; dans la bande de 4 m : annexes de 2 m de haut au plus cachées par la clôture, piscines (couverture de moins de 1,80 m), cas d'ordonnancement listés",
+    "min_m": 4,
+    "page": 52
+  },
+  "limites_separatives": {
+    "regle": "en limite admis sauf opérations de plus de 2 logements (7 m à l'égout, 9 m au total en limite) ; sinon L=H/2 min 3 m ; piscines admises dans la marge de 3 m",
+    "min_m": 3,
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "entre_constructions": {
+    "regle": "règle des 45° pour les baies, 4 m minimum pour les parties sans baies",
+    "page": 52
+  },
+  "toiture": {
+    "texte": "Couverture de teinte terre cuite ; toiture en pente entre 25 % et 33 %, tuile canal ou cuivre, zinc ; autres types admis pour un intérêt architectural ou technique, une démarche HQE ou une opération d'ensemble ; toitures terrasses accessibles interdites en limite séparative.",
+    "page": 55
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Clôtures et portails de forme simple, hauteur visible 2 m au plus (mesurée depuis le trottoir ou la chaussée sur voie) ; mur plein enduit, mur bahut enduit avec grillage, claire-voie ou grillage ; matériaux précaires interdits ; retrait ou hauteur moindre imposables pour la sécurité ; clôtures soumises à déclaration préalable (p.21).",
+    "page": 55
+  },
+  "stationnement": {
+    "texte": "Habitat : 1 place par tranche de 65 m² de surface de plancher entamée, minimum 1 place par logement (40 m² en réhabilitation) ; logement social 1 place ; places visiteurs dans les opérations de plus de 5 logements ; habitat individuel : aire deux-roues de 8 m² au plus.",
+    "page": 56
+  },
+  "espaces_libres": {
+    "texte": "Hors UC2 : 30 % de l'unité foncière en jardin planté de pleine terre avec un arbre de haute tige pour 100 m² (réductible pour opérations d'ensemble, équipements, travaux sur l'existant). UC2 : stockage masqué sans plantations de pleine terre.",
+    "pages": [
+      57,
+      58
+    ]
+  },
+  "vigilance": [
+    "Toute la commune en zone de sismicité 3 : attestation de contrôleur technique pour les cas de l'article R.111-38 du CCH.",
+    "Canalisations de matières dangereuses (annexe 6.9) et PPRN retrait-gonflement des argiles (annexe 6.1.2) : règles en annexe à vérifier selon la parcelle.",
+    "Éléments de patrimoine repérés au plan (L.123-1-5.7°) : projet refusable s'il leur porte atteinte.",
+    "Clôtures et ravalements soumis à déclaration préalable sur toute la commune (p.21).",
+    "Secteur UC des Arcades : zone inondable par ruissellement inconstructible (document graphique 4.5) (p.49).",
+    "Risque mouvements de terrain (chute de blocs, glissements, annexe 6.12) : études de stabilité exigées (p.49).",
+    "UC2 : sols pollués, pas de maison avec jardin (p.48-49)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 13,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 11,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; annexes de 2 m et piscines admises dans la bande",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite (sauf plus de 2 logements, 9 m au total en limite) ou L=H/2 min 3 m ; piscines admises dans la marge",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "25 % à 33 % en tuile canal ; autres toitures pour intérêt architectural, HQE ou opération d'ensemble",
+    "stationnement_logement": "1 place par 65 m² de plancher, minimum 1 par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        53
+      ],
+      "hauteur_max_m": [
+        54
+      ],
+      "hauteur_egout_max_m": [
+        54
+      ],
+      "recul_voie_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        52
+      ],
+      "pleine_terre_min_pct": [
+        58
+      ],
+      "cloture_voie_max_m": [
+        55
+      ],
+      "cloture_limite_max_m": [
+        55
+      ]
+    },
+    "secteurs": {
+      "UC1": {
+        "emprise_max_pct": 25,
+        "pages": {
+          "emprise_max_pct": [
+            53
+          ]
+        }
+      },
+      "UC2": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 60,
+        "pleine_terre_min_pct": null,
+        "precisions": "sols pollués : habitat individuel sans jardin seulement, 39 000 m² de plancher au plus, 20 % de logements aidés",
+        "pages": {
+          "emprise_max_pct": [
+            54
+          ]
+        }
+      }
+    }
+  }
+}

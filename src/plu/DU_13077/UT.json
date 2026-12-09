@@ -1,0 +1,151 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : titre I p.18-22, zones UA à AUH p.25-110 (articles 1, 2, 6, 7, 8 à 13 ; articles 3 à 5 et 14 survolés). Lexique p.9-16 et annexes (risques 6.1.2, 6.9, 6.12) non lus. Schémas de calcul de hauteur non vus.",
+  "document": {
+    "nom": "PLU de Port-de-Bouc, règlement écrit",
+    "partition": "DU_13077",
+    "gpu_doc_id": "d84782de998f63461c824e05ddc623fa",
+    "fichier": "13077_reglement_20250630.pdf",
+    "approbation": "2025-06-30",
+    "communes": [
+      "Port-de-Bouc"
+    ],
+    "idurba": "13077_PLU_20250630"
+  },
+  "zone": "UT",
+  "commune": "Port-de-Bouc",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine à vocation touristique : UT1 hébergement léger (camping-caravanage), UT2 développement touristique, sous-secteur UT2a Bottai Sud",
+    "page": 82
+  },
+  "occupations_conditions": {
+    "texte": "Logement de surveillance lié à l'activité, 70 m² de plancher au plus. UT1 : camping, PRL, stationnement. UT2 : hôtels, commerces, loisirs, tourisme, sports.",
+    "page": 83
+  },
+  "emprise": {
+    "regle": "UT1 et UT2a : 15 % ; UT2 : 25 %",
+    "page": 87
+  },
+  "hauteur": {
+    "regle": "UT1 : unités d'hébergement 3 m au total (équipements 6 m) ; UT2 : 15 m au total ; UT2a : 7 m à l'égout et 9 m au total",
+    "page": 87
+  },
+  "recul_voie": {
+    "regle": "4 m minimum sauf indication graphique ; piscines à 2 m de l'alignement",
+    "min_m": 4,
+    "page": 85
+  },
+  "limites_separatives": {
+    "regle": "L=H/2 min 3 m ; en limite latérale par adossement, projet commun, ou 4 m de haut et 10 m de long au plus ; piscines non réglementées",
+    "min_m": 3,
+    "page": 86
+  },
+  "toiture": {
+    "texte": "Toiture en pente entre 25 % et 33 %, tuile canal ou cuivre, zinc.",
+    "page": 88
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Clôtures et portails de forme simple, hauteur visible 2 m au plus (mesurée depuis le trottoir ou la chaussée sur voie) ; mur plein enduit, mur bahut enduit avec grillage, claire-voie ou grillage ; matériaux précaires interdits ; retrait ou hauteur moindre imposables pour la sécurité ; clôtures soumises à déclaration préalable (p.21).",
+    "page": 89
+  },
+  "espaces_libres": {
+    "texte": "30 % de l'unité foncière en espaces verts (50 % en UT2a).",
+    "page": 90
+  },
+  "vigilance": [
+    "Toute la commune en zone de sismicité 3 : attestation de contrôleur technique pour les cas de l'article R.111-38 du CCH.",
+    "Canalisations de matières dangereuses (annexe 6.9) et PPRN retrait-gonflement des argiles (annexe 6.1.2) : règles en annexe à vérifier selon la parcelle.",
+    "Éléments de patrimoine repérés au plan (L.123-1-5.7°) : projet refusable s'il leur porte atteinte.",
+    "Clôtures et ravalements soumis à déclaration préalable sur toute la commune (p.21).",
+    "Pas de maison : seulement un logement de surveillance de 70 m² au plus lié à l'activité touristique (p.83)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; piscines à 2 m",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; en limite si 4 m de haut et 10 m de long au plus, adossement ou projet commun",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "25 % à 33 % pour les toitures en pente",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        85
+      ],
+      "limites_retrait_min_m": [
+        86
+      ],
+      "cloture_voie_max_m": [
+        89
+      ],
+      "cloture_limite_max_m": [
+        89
+      ]
+    },
+    "secteurs": {
+      "UT1": {
+        "emprise_max_pct": 15,
+        "hauteur_max_m": 3,
+        "hauteur_point": "point_haut",
+        "precisions": "équipements collectifs 6 m",
+        "pages": {
+          "emprise_max_pct": [
+            87
+          ],
+          "hauteur_max_m": [
+            87
+          ]
+        }
+      },
+      "UT2": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            87
+          ],
+          "hauteur_max_m": [
+            87
+          ]
+        }
+      },
+      "UT2a": {
+        "emprise_max_pct": 15,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "pages": {
+          "emprise_max_pct": [
+            87
+          ],
+          "hauteur_max_m": [
+            87
+          ],
+          "hauteur_egout_max_m": [
+            87
+          ]
+        }
+      }
+    }
+  }
+}

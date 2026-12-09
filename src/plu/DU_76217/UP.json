@@ -1,0 +1,116 @@
+{
+  "_doc": "Fiche zone établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Lu : dispositions générales (p.3 à 7), zone AU (p.14 à 16), zones U (p.25 à 88), articles 1, 2, 6, 7, 9, 10, 11 (clôtures), 12. Le PDF contient une seconde copie quasi identique du règlement (p.96 à 167, écarts de puces seulement) : pages citées dans la première copie. Aucune page OCR. Plans de zonage, plan des risques (cavités, falaises) et règlement de la ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Dieppe, règlement",
+    "partition": "DU_76217",
+    "gpu_doc_id": "0f84b292d6f8f9482ecaedc2cca2d3a8",
+    "fichier": "76217_reglement_20230525.pdf",
+    "idurba": "76217_PLU_20230525",
+    "communes": [
+      "Dieppe"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Dieppe",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat et activités compatibles au hameau du Puys et à Neuville en flanc de coteau, caractère paysager",
+    "page": 78
+  },
+  "interdits": {
+    "texte": "Industrie, artisanat, carrières, dépôts, camping, entrepôts ; commerces de moins de 300 m² seulement",
+    "page": 78
+  },
+  "recul_voie": {
+    "regle": "5 m min de l'alignement",
+    "min_m": 5,
+    "page": 81
+  },
+  "limites_separatives": {
+    "regle": "bande de 18 m : sur une limite possible ; au-delà en retrait ; retrait L = H min 8 m avec baies principales, L = H/2 min 4 m sans baies",
+    "min_m": 4,
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "emprise": {
+    "max_pct": 30,
+    "page": 83
+  },
+  "hauteur": {
+    "texte": "gabarit : façade 13 m, plafond 15 m, couronnement à 45° ; lucarnes et chiens-assis sur 20 % de la toiture au plus",
+    "page": 83
+  },
+  "clotures": {
+    "texte": "1,80 m au plus sur voie et en limite (depuis le trottoir ou le sol naturel) ; en limite : haies, grilles ou grillages avec mur bahut de la moitié de la hauteur au plus, ou murs pleins enduits ton pierre ; plaques béton et modules préfabriqués interdits",
+    "max_m": 1.8,
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 70 m² de SDP à partir de 40 m²",
+    "page": 86
+  },
+  "vigilance": [
+    "Cavités souterraines et falaises : périmètres de sécurité (60 m autour des marnières, 35 m pour les autres indices) où toute construction nouvelle est interdite sans étude (p.4, 5).",
+    "PPRI et plan d'aléa inondation : caves et sous-sols interdits sur les axes de ruissellement en aléa fort (p.5).",
+    "Clôtures soumises à déclaration (p.3). Possible application de R.111-2 près des silos.",
+    "Retrait de 8 m min des limites si la façade a des baies principales (p.81, 82).",
+    "Maison neuve et extension possibles."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 13,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 4,
+    "limites": "bande de 18 m : en limite possible ; retrait H min 8 m avec baies, H/2 min 4 m sans baies",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 70 m² de SDP dès 40 m²",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        83
+      ],
+      "hauteur_max_m": [
+        83
+      ],
+      "hauteur_egout_max_m": [
+        83
+      ],
+      "recul_voie_min_m": [
+        81
+      ],
+      "limites_retrait_min_m": [
+        82
+      ],
+      "cloture_voie_max_m": [
+        84
+      ],
+      "cloture_limite_max_m": [
+        84
+      ]
+    },
+    "secteurs": {}
+  }
+}

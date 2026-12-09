@@ -1,0 +1,230 @@
+{
+  "_doc": "Fiche zone UC rédigée à partir du texte extrait du règlement (pages 35 à 47, aucune page OCR). Les tableaux de destinations de l'article 1 (cases grisées) ne sont pas lisibles dans le texte : destinations déduites de l'article 2 et de la vocation. Plans de zonage et OAP non consultés.",
+  "document": {
+    "nom": "PLUi du Gâtinais en Bourgogne, règlement écrit, modification simplifiée n°2",
+    "partition": "DU_248900748",
+    "gpu_doc_id": "88b84ce570b5b482d400b571c9895384",
+    "idurba": "248900748_PLUi_20260629",
+    "fichier": "248900748_reglement_20260629.pdf",
+    "approbation": "2026-06-29",
+    "communes": [
+      "La Belliole",
+      "Brannay",
+      "Bussy-le-Repos",
+      "Chaumot",
+      "Chéroy",
+      "Cornant",
+      "Courtoin",
+      "Dollot",
+      "Domats",
+      "Égriselles-le-Bocage",
+      "Fouchères",
+      "Jouy",
+      "Lixy",
+      "Montacher-Villegardin",
+      "Nailly",
+      "Piffonds",
+      "Saint-Agnan",
+      "Saint-Valérien",
+      "Savigny-sur-Clairis",
+      "Subligny",
+      "Vallery",
+      "Vernoy",
+      "Villebougis",
+      "Villeneuve-la-Dondagre",
+      "Villeroy",
+      "Villethierry"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones urbanisées des domaines : UCb (domaine de Brannay), UCs (domaine de Savigny-sur-Clairis) avec sous-secteurs UCsr (ranch), UCsc (cottage), UCsd (duplex) ; en UCb tout agrandissement requiert l'aval de l'ASL avant dépôt",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Dépôts ; sous-sols et garages enterrés en UCs ; vérandas et serres en UCsr, UCsc, UCsd ; annexes à usage de garage en UCb (auvents de 10 m² et 3 m admis)",
+    "page": 36
+  },
+  "implantation": {
+    "texte": "UCb : en limite si façade aveugle, sinon 1,90 m ; UCs : habitation à 5 m de l'alignement, en limite si façade aveugle, sinon 3 m ; annexes isolées à 1 m de toutes les limites",
+    "page": 36
+  },
+  "hauteur": {
+    "texte": "UCb : 4,50 m minimum et 7,50 m au faîtage, annexes 2,80 m (4,50 m accolées) ; UCsr, UCsc, UCsd : 5,30 m au faîtage, égout 2,10 à 3,10 m (3,60 m en UCsd) ; reste de UCs 20 m ; annexes UCs 2,50 m",
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "emprise": {
+    "texte": "UCb : 30 % toutes constructions comprises ; UCsc : 300 m² dont 215 m² bâtis ; UCsr : 380 m² dont 215 m² bâtis ; annexes UCs 15 m², un carport de 27,5 m²",
+    "page": 37
+  },
+  "clotures": {
+    "texte": "Haies vives seulement, plantées à 50 cm de la limite ; grillage de 1,80 m au plus noyé dans la haie",
+    "page": 38
+  },
+  "vigilance": [
+    "Domaines à règles architecturales très détaillées (ranch, cottage, duplex : teintes, lambris, coursives), pages 38 à 45 non résumées.",
+    "UCb : aval de l'ASL obligatoire avant tout dépôt.",
+    "Maison neuve : possible sous conditions de forme imposées ; destinations exactes au tableau de l'article UC 1 non lisible."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_limite_max_m": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        38
+      ]
+    },
+    "secteurs": {
+      "UCb": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 7.5,
+        "hauteur_point": "faitage",
+        "annexe_hauteur_max_m": 2.8,
+        "limites_retrait_min_m": 1.9,
+        "limites": "en limite si façade aveugle, sinon 1,90 m",
+        "pages": {
+          "emprise_max_pct": [
+            37
+          ],
+          "hauteur_max_m": [
+            36
+          ],
+          "annexe_hauteur_max_m": [
+            37
+          ],
+          "limites_retrait_min_m": [
+            36
+          ]
+        }
+      },
+      "UCs": {
+        "hauteur_max_m": 20,
+        "hauteur_point": "faitage",
+        "annexe_hauteur_max_m": 2.5,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 3,
+        "limites": "en limite si façade aveugle, sinon 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            37
+          ],
+          "annexe_hauteur_max_m": [
+            37
+          ],
+          "recul_voie_min_m": [
+            36
+          ],
+          "limites_retrait_min_m": [
+            36
+          ]
+        }
+      },
+      "UCsr": {
+        "hauteur_max_m": 5.3,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 3.1,
+        "annexe_hauteur_max_m": 2.5,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "hauteur_max_m": [
+            37
+          ],
+          "hauteur_egout_max_m": [
+            37
+          ],
+          "annexe_hauteur_max_m": [
+            37
+          ],
+          "recul_voie_min_m": [
+            36
+          ],
+          "limites_retrait_min_m": [
+            36
+          ]
+        }
+      },
+      "UCsc": {
+        "hauteur_max_m": 5.3,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 3.1,
+        "annexe_hauteur_max_m": 2.5,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "hauteur_max_m": [
+            37
+          ],
+          "hauteur_egout_max_m": [
+            37
+          ],
+          "annexe_hauteur_max_m": [
+            37
+          ],
+          "recul_voie_min_m": [
+            36
+          ],
+          "limites_retrait_min_m": [
+            36
+          ]
+        }
+      },
+      "UCsd": {
+        "hauteur_max_m": 5.3,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 3.6,
+        "annexe_hauteur_max_m": 2.5,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "hauteur_max_m": [
+            37
+          ],
+          "hauteur_egout_max_m": [
+            37
+          ],
+          "annexe_hauteur_max_m": [
+            37
+          ],
+          "recul_voie_min_m": [
+            36
+          ],
+          "limites_retrait_min_m": [
+            36
+          ]
+        }
+      }
+    }
+  }
+}

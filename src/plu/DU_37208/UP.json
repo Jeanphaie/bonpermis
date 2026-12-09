@@ -1,0 +1,121 @@
+{
+  "_doc": "Fiche zone UP établie par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF.",
+  "document": {
+    "nom": "PLU de Saint-Avertin, règlement écrit (modification simplifiée n°1, délibération métropolitaine du 25 mars 2024)",
+    "partition": "DU_37208",
+    "gpu_doc_id": "73b07f1a17fc4bdf0fb3a316e65e42c4",
+    "idurba": "37208_PLU_20260408",
+    "fichier": "37208_reglement_20240325.pdf",
+    "communes": [
+      "Saint-Avertin"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Saint-Avertin",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone patrimoniale : UPa grandes propriétés remarquables, UPb hameaux anciens, UPe équipements d'intérêt collectif (vallon).",
+    "page": 53
+  },
+  "interdits": {
+    "texte": "UPa : constructions nouvelles d'habitation interdites ; seuls travaux et extensions de l'existant, changement de destination en hébergement touristique, annexes, piscines enterrées. UPe : habitation seulement pour le personnel nécessaire.",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "emprise": {
+    "regle": "UPa : bâti total limité à 10 % de l'unité foncière (+25 m² pour l'habitabilité), annexes 30 m² ; UPb : annexes 30 m² ; UPe non réglementé",
+    "pages": [
+      60,
+      61
+    ]
+  },
+  "hauteur": {
+    "regle": "UPa et UPe : pas plus haut que les bâtiments existants sur l'unité foncière, annexes 3 m à l'égout ; UPb : pas plus haut que l'existant aux abords, annexes 3 m (plus de 15 m²) ou 2,30 m",
+    "page": 61
+  },
+  "clotures": {
+    "max_m": 1.5,
+    "texte": "1,50 m maximum, 2 m sur justification ; murs traditionnels à conserver",
+    "page": 65
+  },
+  "vigilance": [
+    "UPa : aucune maison neuve, seulement l'existant, ses extensions et annexes (p.55-56).",
+    "UPe : logement seulement s'il est nécessaire aux établissements (p.56).",
+    "Hauteur non chiffrée : référence aux bâtiments existants (p.61).",
+    "Bâtiments protégés L.151-19 : extensions à l'arrière, non visibles de la rue (p.56).",
+    "PPRi Val de Cher : dans les secteurs inondables, les règles du PPRi s'ajoutent et les plus contraignantes s'appliquent (avertissement de chaque zone).",
+    "Risques de mouvements de terrain (coteau, cavités) et retrait-gonflement des argiles : étude de sol recommandée.",
+    "Périmètres de monuments historiques : prescriptions de l'ABF possibles."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "UPb : bande de 0 à 6 m de l'alignement ; UPa et UPe : respect du bâti existant",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L=H/2 min 3 m ; UPb en limite possible dans l'esprit du hameau ; annexes de moins de 15 m² en limite ou à 1 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "Habitat collectif : 1 place par logement social, 1,2 jusqu'au T3, 1,5 pour T4, 2 au-delà",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        59
+      ],
+      "cloture_voie_max_m": [
+        65
+      ],
+      "piscine_limite_min_m": [
+        60
+      ]
+    },
+    "secteurs": {
+      "UPa": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_texte": "extensions jusqu'à 10 % de l'unité foncière (+25 m² pour l'habitabilité), annexes 30 m²",
+        "annexe_hauteur_max_m": 3,
+        "hauteur_texte": "pas plus haut que les bâtiments existants sur l'unité foncière",
+        "pages": {
+          "annexe_hauteur_max_m": [
+            61
+          ]
+        }
+      },
+      "UPb": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "hauteur_texte": "pas plus haut que les constructions existantes aux abords",
+        "emprise_texte": "annexes limitées à 30 m² au total"
+      },
+      "UPe": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "annexe_hauteur_max_m": 3,
+        "pages": {
+          "annexe_hauteur_max_m": [
+            61
+          ]
+        }
+      }
+    }
+  }
+}

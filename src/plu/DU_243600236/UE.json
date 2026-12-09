@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche zone UE établie par Claude (agent) à partir du texte extrait du règlement écrit (pas de lecture des plans de zonage). Lu : Dispositions générales p.4 à 8 ; pages = pages du PDF (numéro imprimé = page PDF moins 1) ; texte en deux colonnes remis en ordre par script, chapitre UE p.42 à 48.",
+  "document": {
+    "nom": "PLUi du Pays d'Issoudun, règlement écrit",
+    "partition": "DU_243600236",
+    "gpu_doc_id": "e514662895c59ce0c794770104e130df",
+    "fichier": "243600236_reglement_20240627.pdf",
+    "idurba": "243600236_PLUi_20240627",
+    "communes": [
+      "Chârost",
+      "Chezal-Benoît",
+      "Saint-Ambroix",
+      "Les Bordes",
+      "Diou",
+      "Issoudun",
+      "Migny",
+      "Paudy",
+      "Reuilly",
+      "Saint-Georges-sur-Arnon",
+      "Sainte-Lizaigne",
+      "Ségry"
+    ]
+  },
+  "zone": "UE",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques (industrie, artisanat, tertiaire, commerce) ; UEv chais et activités vini-viticoles ; UEi inondable",
+    "page": 42
+  },
+  "interdits": {
+    "texte": "Équipements publics sauf locaux techniques, cinémas, carrières ; logement seulement pour gardiennage, intégré au bâtiment d'activité, 50 % de sa surface et 110 m² au plus",
+    "page": 43
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 44
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "du sol naturel au sommet (faîtage ou acrotère) ; plus haut possible pour exigences techniques",
+    "page": 45
+  },
+  "recul_voie": {
+    "regle": "5 m minimum depuis l'alignement ; RD918 : 75 m de l'axe hors espaces urbanisés ; le long des routes départementales de 2e et 3e catégorie, reculs du schéma directeur routier départemental (annexe 3, non lue)",
+    "page": 44
+  },
+  "limites_separatives": {
+    "regle": "D = H/2, 5 m minimum",
+    "page": 44
+  },
+  "clotures": {
+    "voie_max_m": 2.5,
+    "texte": "éléments pleins interdits (sauf végétaux)",
+    "page": 46
+  },
+  "pleine_terre": {
+    "texte": "20 % du terrain en surfaces d'infiltration (pleine terre ou perméable)",
+    "page": 46
+  },
+  "vigilance": [
+    "Mares repérées : inconstructible dans un rayon de 5 m ; alignements végétaux et haies repérés à préserver.",
+    "Risques industriels et PPRi : voir plans et annexes.",
+    "Pas de maison neuve : logement de gardiennage intégré seulement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min ; RD918 : 75 m de l'axe hors espaces urbanisés",
+    "limites_retrait_min_m": 5,
+    "limites": "D=H/2 min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        45
+      ],
+      "recul_voie_min_m": [
+        44
+      ],
+      "limites_retrait_min_m": [
+        44
+      ],
+      "cloture_voie_max_m": [
+        46
+      ]
+    },
+    "secteurs": {
+      "UEi": {
+        "precisions": "inondable, PPRi"
+      },
+      "UEv": {
+        "precisions": "seules les constructions liées à la vini-viticulture (chais)"
+      }
+    }
+  }
+}

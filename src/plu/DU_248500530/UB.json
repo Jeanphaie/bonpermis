@@ -1,0 +1,123 @@
+{
+  "_doc": "Fiche rédigée par Claude (agent) le 2026-12-09 à partir du texte extrait du règlement (70 pages, presque toutes en OCR sur une mise en page à deux colonnes : texte souvent mélangé, chiffres à vérifier sur le PDF). Pages = pages du PDF (le numéro imprimé en pied de page est inférieur de 1). Lus : dispositions générales p.13-18, zones U p.21-33, zones AU p.34-38. Règles communes à toutes les communes du PLUi.",
+  "document": {
+    "nom": "PLUi-H du Pays des Achards, règlement écrit (modification simplifiée n°3)",
+    "partition": "DU_248500530",
+    "gpu_doc_id": "8f7b13af401312d112d5b84bdaea644e",
+    "idurba": "248500530_PLUi_20260923",
+    "fichier": "248500530_reglement_20260923.pdf",
+    "approbation": "2026-09-23",
+    "communes": [
+      "Beaulieu-sous-la-Roche",
+      "La Chapelle-Hermier",
+      "Le Girouard",
+      "Martinet",
+      "Les Achards",
+      "Nieul-le-Dolent",
+      "Sainte-Flaive-des-Loups",
+      "Saint-Georges-de-Pointindoux",
+      "Saint-Julien-des-Landes"
+    ]
+  },
+  "zone": "UB",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions récentes des bourgs, lotissements de maisons individuelles ; secteur UBa (extensions de la Mothe-Achard, plus denses)",
+    "page": 23
+  },
+  "interdits": {
+    "texte": "Commerce de gros, cinéma (hors UA), habitat léger permanent, stationnement isolé de caravanes ou HLL plus de 3 mois, carrières, dépôts de ferraille et de déchets, camping à la ferme ; hébergement de plein air interdit ; commerce de détail si surface de vente inférieure à 300 m² [OCR]",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "clotures": {
+    "texte": "Sur voie et en limite jusqu'au droit de la construction : clôture minérale de 0,20 à 1,00 m, pouvant être complétée d'une claire-voie, 1,50 m au total ; clôture végétale 1,50 m max. En limites séparatives : minérale 1,80 m, végétale 2,00 m ; mur séparatif de 2 m sur 5 m de profondeur dans le prolongement de la construction. Grillages doublés d'une haie vive ; plaques béton interdites sauf soubassement de grillage rigide ; clôture végétale en limite de parcelle agricole ou naturelle ; murs en pierre refaits à l'identique. [OCR]",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "toiture": {
+    "texte": "Habitations et annexes : toitures traditionnelles à deux pans de 30 à 35 % de pente, ou contemporaines (terrasse, un pan, plat, arrondi) ; tuile de tons mêlés à dominante rouge hors ardoise et hors zone UB (matériau libre en UB). [OCR]",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "hauteur": {
+    "texte": "Hauteur à l'égout ou à l'acrotère (tableau p.26 lu en OCR) : UA 9 m (R+2), UAa 12 m (R+2+attique), UB 6 m (R+1), UBa 9 m (R+2), UC 6 m (R+1) ; dépassement possible jusqu'à la hauteur de façade d'une construction voisine ; annexes 3,50 m à l'égout et 4 m au faîtage ; équipements publics libres.",
+    "pages": [
+      27,
+      28
+    ]
+  },
+  "vigilance": [
+    "Recul maximal de 5 m depuis l'alignement aussi en UB selon le texte OCR (p.28) : à confirmer sur le PDF, inhabituel pour un tissu pavillonnaire.",
+    "Matériau de toiture libre en UB (p.15).",
+    "Toutes les valeurs viennent de pages OCR à deux colonnes : relire les chiffres sur le PDF avant de conclure.",
+    "Coefficient de pleine terre par zone (p.16) illisible dans le texte OCR : pleine_terre_min_pct laissé à null.",
+    "Hors agglomération : recul de 35 m de l'axe du réseau départemental structurant et de l'alignement du réseau primaire et secondaire (p.29)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement (partiel ou total) ou recul de 5 m maximum ; alignement des voisins à respecter ; garages à l'alignement ou à 5 m minimum ; annexes libres, abris de jardin adossés ou en fond de parcelle",
+    "limites_retrait_min_m": 2,
+    "limites": "en limite, ou sur une limite avec 2 m min des autres, ou 2 m min de toutes les limites ; annexes libres",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "deux pans de 30 à 35 % ou toiture contemporaine (terrasse, un pan, arrondie)",
+    "stationnement_logement": "selon les besoins de l'opération, sans ratio chiffré lisible",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        15
+      ],
+      "cloture_limite_max_m": [
+        16
+      ],
+      "mur_plein_max_m": [
+        15
+      ],
+      "hauteur_max_m": [
+        27
+      ],
+      "annexe_hauteur_max_m": [
+        28
+      ],
+      "limites_retrait_min_m": [
+        29
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ]
+        }
+      }
+    }
+  }
+}

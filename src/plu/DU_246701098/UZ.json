@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche zone UZ rédigée par Claude (agent) à partir du texte extrait du règlement écrit (fichier .txt de la branche plu-textes). Le PLUi comporte un règlement écrit par commune (fichiers SECT01 à SECT13) ; lu par recherche ciblée des alinéas de la section 2 (implantation, hauteur, toitures, clôtures, stationnement) et du tableau des destinations. Aucune page OCR utilisée.",
+  "document": {
+    "nom": "PLUi du Pays de Niederbronn-les-Bains, règlement écrit du secteur de Gundershoffen",
+    "partition": "DU_246701098",
+    "gpu_doc_id": "ba8ecda8633ca34e6cee1c405f237a46",
+    "fichier": "246701098_reglement_SECT03_20261019.pdf",
+    "approbation": "2026-10-19",
+    "communes": [
+      "Gundershoffen"
+    ],
+    "idurba": "246701098_PLUi_20261019"
+  },
+  "zone": "UZ",
+  "commune": "Gundershoffen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC Dreieck-Hardtgaerten (Gundershoffen), activités ; UZ1 partie Nord, UZ2 site du Hardtgaerten.",
+    "page": 57
+  },
+  "interdits": {
+    "texte": "Logement et hébergement interdits.",
+    "page": 57
+  },
+  "recul_voie": {
+    "regle": "4 m minimum (UZ2 5 m ; 12 m des RD242 et RD1062)",
+    "page": 59
+  },
+  "emprise": {
+    "regle": "65 % hors UZ2",
+    "page": 59
+  },
+  "hauteur": {
+    "regle": "12 m ; UZ1 10 m ; UZ2 14 m",
+    "page": 59
+  },
+  "clotures": {
+    "texte": "2 m, treillis soudé gris clair.",
+    "page": 60
+  },
+  "vigilance": [
+    "Pas de maison neuve.",
+    "Recul de 6 m des berges des cours d'eau (alinéa 2.1.1 de chaque zone) ; PPRi de la Moder pour les communes concernées (règlement annexé).",
+    "Modalités de calcul des hauteurs et des reculs dans les dispositions générales du règlement de la commune."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        59
+      ],
+      "recul_voie_min_m": [
+        59
+      ],
+      "cloture_voie_max_m": [
+        60
+      ],
+      "cloture_limite_max_m": [
+        60
+      ]
+    },
+    "secteurs": {
+      "UZ1": {
+        "hauteur_max_m": 10,
+        "pages": {
+          "hauteur_max_m": [
+            59
+          ]
+        }
+      },
+      "UZ2": {
+        "hauteur_max_m": 14,
+        "recul_voie_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            59
+          ],
+          "recul_voie_min_m": [
+            59
+          ]
+        }
+      }
+    }
+  }
+}
