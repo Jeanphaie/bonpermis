@@ -72,8 +72,13 @@ function trouver(zone, commune, insee) {
     else if (doc.zones.some(z => norm(z) === n)) { out.fichier = doc.zones.find(z => norm(z) === n); out.correspondance = 'approchee'; }
   }
   if (!out.fichier) { out.raison = `Zone ${libelle} pas encore traitée pour ce document.`; return out; }
-  // PLUi aux règles propres à chaque commune : variante <zone>@<insee>.json quand elle existe.
-  if (insee && /^\d[\dAB]\d{3}$/.test(String(insee)) && lire(part, out.fichier + '@' + insee)) { out.fichier = out.fichier + '@' + insee; out.varianteCommune = true; }
+  // PLUi aux règles propres à une commune ou à un groupe de communes : variante <zone>@<groupe>.json, le groupe étant donné
+  // par _document.json (groupes : {nom: [communes ou codes INSEE]}), ou <zone>@<insee>.json.
+  const grp = (doc.meta && doc.meta.groupes) || {};
+  const groupe = Object.keys(grp).find(k => Array.isArray(grp[k]) && grp[k].some(c => (commune && simple(c) === simple(commune)) || (insee && String(c) === String(insee))));
+  for (const suffixe of [groupe, insee && /^\d[\dAB]\d{3}$/.test(String(insee)) ? String(insee) : null]) {
+    if (suffixe && lire(part, out.fichier + '@' + suffixe)) { out.fichier = out.fichier + '@' + suffixe; out.varianteCommune = true; break; }
+  }
   out.fiche = lire(part, out.fichier);
   if (!out.fiche) { out.raison = 'Fiche illisible.'; out.fichier = null; return out; }
   if (!out.secteur && out.fiche.regles && out.fiche.regles.secteurs && out.fiche.regles.secteurs[libelle]) out.secteur = libelle;
@@ -81,7 +86,9 @@ function trouver(zone, commune, insee) {
   out.aJour = idFiche ? String(idFiche).toLowerCase() === String(zone.document).toLowerCase() : null;
   out.regles = reglesEffectives(out.fiche, out.secteur);
   // PLUi dont les fiches ne valent que pour certaines communes (règles propres à une commune, ou second règlement non lu).
-  const cf = doc.meta && Array.isArray(doc.meta.communes_fiches) && doc.meta.communes_fiches;
+  // communes_par_fiche : {fichier: [communes]} pour une fiche propre à un groupe (zone qui n'existe que dans un second règlement).
+  const cpf = doc.meta && doc.meta.communes_par_fiche && doc.meta.communes_par_fiche[out.fichier];
+  const cf = Array.isArray(cpf) ? cpf : doc.meta && Array.isArray(doc.meta.communes_fiches) && doc.meta.communes_fiches;
   if (cf && cf.length && commune && !out.varianteCommune && !cf.some(c => simple(c) === simple(commune))) {
     out.horsCommune = true; out.regles = null;
     out.raison = `Fiche rédigée pour ${cf.join(', ')} : à ${commune}, les règles du même PLUi peuvent différer. Lire le règlement.`;

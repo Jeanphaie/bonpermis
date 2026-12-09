@@ -1,0 +1,217 @@
+{
+  "_doc": "Fiche zone PLUi écrite par Claude (agent) à partir du texte extrait du règlement écrit (fichier 200067254_reglement_20241219.txt, sans accès réseau), règlement des communes périurbaines. Pages = pagination du PDF. Lu : lexique (p.295-315), dispositions générales (p.316-323), zone UY périurbaine en entier (p.388-401). Page OCR consultée : p.320 (liste des zones). Non lus : plan de zonage, plan des hauteurs, OAP, annexes du PLUi.",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (4.1.2 règlement des communes périurbaines)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.292). document.json du Géoportail écrit l'idurba « 200067254_PLUi_20241219 » (i minuscule) ; la casse des fiches Coeur de Pays et du WFS (PLUI) est conservée",
+    "pages_reglement": "règlement périurbain p.292 à 533 du PDF (page PDF = numéro imprimé + 291)",
+    "communes": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Communes périurbaines (22 communes listées dans document.communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques (industrie, artisanat, commerce, bureaux et services) ; habitation limitée au gardiennage. Secteurs : UYzacom (zones d'aménagement commercial), UYa (activités agroalimentaires), UYb (bureaux et services)",
+    "page": 388
+  },
+  "interdits": {
+    "texte": "Constructions agricoles et forestières ; villages de tourisme, campings, HLL, stationnement de caravanes de plus de 3 mois ; habitation nouvelle hors article UY 2 ; cinémas ; centres de congrès et d'exposition. Hors UYzacom et UYa : artisanat et commerce de détail. Hors UYb : bureaux et services avec accueil de clientèle. En UYa : hébergement hôtelier et touristique. Hors zone d'activités de Poey-de-Lescar : activités privées de sports et loisirs (trampoline, bowling...)",
+    "page": 389
+  },
+  "autorises_sous_conditions": {
+    "logement": {
+      "texte": "Habitation de 100 m² d'emprise au plus, exclusivement pour le gardiennage, si l'activité nécessite une présence sur place, intégrée au volume du bâtiment d'activité (sauf raison de sécurité)",
+      "page": 389
+    },
+    "extensions_habitation": {
+      "texte": "Extensions des habitations existantes : 30 % au plus de l'emprise de la construction principale, dans la limite de 50 m²",
+      "page": 390
+    },
+    "extensions_activites": {
+      "texte": "Extensions des activités existantes compatibles ; extensions de locaux de destination non admise : 40 % au plus de l'emprise existante ; reprise d'activité avec maintien de la destination ; comptoir de vente de 50 m² au plus accessoire à une production (hors commerces de bouche)",
+      "pages": [
+        389,
+        390
+      ]
+    },
+    "UYzacom": {
+      "texte": "Pour les habitations existantes : annexes de moins de 39 m² ; annexes non accolées (piscines) à moins de 30 m de l'habitation, 39 m² extensions comprises",
+      "page": 390
+    },
+    "evp": {
+      "texte": "EVP libres sur l'essentiel de leur étendue ; extensions dans la limite de 15 % de l'EVP",
+      "pages": [
+        390,
+        391
+      ]
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage aménagé ; impasse de plus de 100 m avec aire de retournement ; circulations douces jamais en impasse ; fourreaux numériques dans les voies nouvelles",
+    "pages": [
+      396,
+      397
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 393
+  },
+  "hauteur": {
+    "max_m": null,
+    "niveaux": "R+3 sauf prescription du plan de zonage",
+    "depassement": "construction contiguë ou extension d'un bâtiment existant au PLUi de 2020 plus haut : jusqu'à sa hauteur ; installations de grand élancement non concernées ; dépassement « peut être autorisé » pour une meilleure architecture",
+    "rehausse_plancher": "rehausse du plancher pouvant être demandée",
+    "page": 393
+  },
+  "recul_voie": {
+    "regle": "Indications graphiques d'abord. À défaut : à l'alignement, ou à 3 m au moins, ou selon l'implantation dominante du même côté de la voie. Constructions de 20 m² au plus (accueil, kiosque de gardien) admises dans la marge de recul",
+    "min_m": null,
+    "exceptions": "élément végétal ou patrimonial, sécurité ; pour l'existant seulement : extension en continuité ou en recul, motifs bioclimatiques ou véranda",
+    "pages": [
+      391,
+      392
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Sauf indication graphique : en limite ou à 3 m au moins ; en limite des zones UBr, D = H - 3",
+    "min_m": 3,
+    "exceptions": "implantations différentes « peuvent être autorisées » (végétal, patrimoine, sécurité, extension, bioclimatique, équipements)",
+    "page": 392
+  },
+  "entre_constructions": {
+    "texte": "selon les règles de sécurité en vigueur, pas de distance chiffrée",
+    "min_m": null,
+    "page": 393
+  },
+  "aspect_general": {
+    "texte": "Intégration au paysage ; architecture contemporaine et HQE admises ; dispositifs techniques discrets ; aires de stockage masquées ; rythme des grands volumes ; façades latérales et arrière soignées ; couleurs vives jamais dominantes",
+    "pages": [
+      393,
+      394
+    ]
+  },
+  "toiture": {
+    "texte": "aucune règle de pente ni de matériau",
+    "pages": [
+      393,
+      394
+    ]
+  },
+  "clotures": {
+    "texte": "pas de hauteur fixée ; clôtures, murs et portails intégrés au paysage ; haies vives possibles sur voie ; plaques type fibro-ciment et parpaings nus interdits ; haie d'au moins trois essences locales ; dispositions différentes possibles (angle, dénivelé, sécurité, acoustique)",
+    "pages": [
+      394,
+      395
+    ]
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Coefficient de pleine terre : 0,15 minimum du terrain d'assiette. Opérations d'ensemble : espaces libres d'au moins 10 % de l'unité foncière, pleine terre 0,5 minimum des espaces libres",
+    "pages": [
+      395,
+      396
+    ]
+  },
+  "reseaux": {
+    "texte": "eau potable raccordée ; raccordement à l'assainissement collectif pour les parcelles desservies ou détachées d'une parcelle desservie ; maîtrise des eaux pluviales ; raccordement souterrain aux télécommunications pour les constructions principales nouvelles",
+    "pages": [
+      397,
+      398,
+      399,
+      401
+    ]
+  },
+  "stationnement": {
+    "habitation": "2 places par logement",
+    "activites": "commerces, services et bureaux : 1 place pour 35 m² de surface de plancher ; activités : 1 place pour 100 m²",
+    "regles_generales": "hors voies publiques ; 25 m² par place ; recul de manoeuvre 5 m ; PMR 3 % ; vélos selon l'arrêté du 30 juin 2022",
+    "pages": [
+      399,
+      400,
+      401
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : pas de maison neuve, logement de gardien de 100 m² d'emprise au plus intégré au bâtiment d'activité (p.389) ; extension d'une habitation existante limitée à 30 % et 50 m² (p.390)",
+    "Hauteur en niveaux (R+3), pas en mètres ; plan des hauteurs à vérifier (p.393)",
+    "Règle propre à une commune : sports et loisirs privés admis seulement dans la zone d'activités de Poey-de-Lescar (p.389)",
+    "Le texte limite les annexes des habitations existantes en UYzacom seulement (p.390) ; ailleurs en UY, rien n'est dit",
+    "Le D = H - 3 ne joue qu'en limite des zones UBr (p.392)",
+    "Fiche valable seulement pour les 22 communes périurbaines (règlement 4.1.2). Pour Billère, Bizanos, Gan, Gelos, Idron, Jurançon, Lescar, Lons et Pau, c'est le règlement Coeur de Pays qui s'applique",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.322). Toutes les nouvelles opérations d'habitation doivent suivre l'OAP thématique « Qualité des locaux à usage d'habitation »",
+    "Risque inondation : PPRI de la commune ou règlement des zones inondables hors PPRI (p.483-517, glossaire en pages OCR p.485-492 ; études hydrauliques notamment sur Aussevielle et Sendets, Ousse des bois, Neez, Baïse, Lagoin) : ces règles s'imposent au règlement de zone",
+    "Plan de zonage : indications graphiques d'implantation, espaces verts protégés (trame de ronds évidés), EBC, éléments de patrimoine et de paysage L.151-19 et L.151-23, emplacements réservés, reculs le long des routes à grande circulation (p.322)",
+    "Plan des hauteurs (pièce 4.2.3) : peut fixer d'autres hauteurs que le règlement écrit (p.322), non lu",
+    "PEB de l'aéroport Pau-Pyrénées (zone C) : seules des maisons individuelles non groupées, 8 logements/ha au plus (lexique p.313). Servitudes d'utilité publique (monuments historiques, captages, canalisations) dans les annexes du PLUi, non lues",
+    "Isolation par surélévation des toitures : 30 cm au-dessus de la hauteur maximale admis (lexique p.315)"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m minimum, ou implantation dominante du même côté de la voie (sauf indication graphique)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum ; D ≥ H - 3 en limite des zones UBr",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée",
+    "stationnement_logement": "2 places par logement (gardiennage)",
+    "valeurs_au_plan": [
+      "hauteur_niveaux",
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        392
+      ],
+      "pleine_terre_min_pct": [
+        395
+      ]
+    },
+    "secteurs": {}
+  }
+}

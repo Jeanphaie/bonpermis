@@ -1,0 +1,200 @@
+{
+  "_doc": "Fiche zone PLUi écrite par Claude (agent) à partir du texte extrait du règlement écrit (fichier 200067254_reglement_20241219.txt, sans accès réseau), règlement des communes périurbaines. Pages = pagination du PDF. Lu : lexique (p.295-315), dispositions générales (p.316-323), zone UE périurbaine en entier (p.377-387). Page OCR consultée : p.320 (liste des zones). Non lus : plan de zonage, plan des hauteurs, OAP, annexes du PLUi.",
+  "document": {
+    "nom": "PLUi Communauté d'agglomération Pau Béarn Pyrénées, règlement écrit (4.1.2 règlement des communes périurbaines)",
+    "partition": "DU_200067254",
+    "gpu_doc_id": "702a5ac1aa1d3cc718bf7ed2512196c8",
+    "idurba": "200067254_PLUI_20241219",
+    "fichier": "200067254_reglement_20241219.pdf",
+    "approbation": "2019-12-19",
+    "approbation_a_verifier": "PLUi approuvé le 19/12/2019 ; dernières évolutions : modifications n°3 et n°4 du 19/12/2024 (page de garde p.292). document.json du Géoportail écrit l'idurba « 200067254_PLUi_20241219 » (i minuscule) ; la casse des fiches Coeur de Pays et du WFS (PLUI) est conservée",
+    "pages_reglement": "règlement périurbain p.292 à 533 du PDF (page PDF = numéro imprimé + 291)",
+    "communes": [
+      "Arbus",
+      "Aressy",
+      "Artigueloutan",
+      "Artiguelouve",
+      "Aubertin",
+      "Aussevielle",
+      "Beyrie-en-Béarn",
+      "Bosdarros",
+      "Bougarber",
+      "Denguin",
+      "Laroin",
+      "Lée",
+      "Mazères-Lezons",
+      "Meillon",
+      "Ousse",
+      "Poey-de-Lescar",
+      "Rontignon",
+      "Saint-Faust",
+      "Sendets",
+      "Siros",
+      "Uzein",
+      "Uzos"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Communes périurbaines (22 communes listées dans document.communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Sites d'équipements collectifs structurants et activités associées. Secteurs : UEh (périmètre de dégagement de l'hélistation), UEq (activités équestres). Le secteur UEl (loisirs) du Géoportail n'est pas cité dans ce règlement",
+    "page": 377
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas mentionné à l'article UE 2",
+    "page": 378
+  },
+  "autorises_sous_conditions": {
+    "equipements": {
+      "texte": "Équipements publics ou privés d'intérêt collectif et leurs extensions ; services publics y compris production d'énergie et valorisation des déchets ; services avec accueil de clientèle, artisanat, entrepôt, commerce de détail et restauration seulement s'ils sont complémentaires des équipements ; aires de camping-cars ; ouvrages publics d'accueil des gens du voyage",
+      "page": 378
+    },
+    "logement": {
+      "texte": "Habitation exclusivement pour le gardiennage, logement intégré dans le même volume (sauf impossibilité pour raison de sécurité)",
+      "page": 378
+    },
+    "secteur_UEq": {
+      "texte": "Écuries, manèges et fonctions liées ; habitations des personnes dont la présence permanente est nécessaire et logements d'accompagnement des activités équestres",
+      "page": 378
+    },
+    "evp": {
+      "texte": "EVP libres sur l'essentiel de leur étendue ; construction partielle possible pour les équipements avec compensation écologique",
+      "page": 379
+    }
+  },
+  "acces": {
+    "regle": "Accès à une voie publique ou privée, directement ou par passage aménagé sur fonds voisin ; voies suffisamment dimensionnées ; sécurité, incendie, ordures ménagères ; fourreaux pour les communications électroniques dans les voies nouvelles",
+    "pages": [
+      383,
+      384
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 381
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "non réglementé, sauf secteur UEh où la hauteur peut être limitée par la zone de dégagement de l'hélistation (sans valeur chiffrée)",
+    "rehausse_plancher": "rehausse du plancher pouvant être demandée",
+    "page": 381
+  },
+  "recul_voie": {
+    "regle": "Indications graphiques d'abord. À défaut : à l'alignement, ou à 3 m au moins, ou selon l'implantation dominante du même côté de la voie",
+    "min_m": null,
+    "exceptions": "équipements, extensions dans la marge, emplacement réservé, voies non ouvertes, élément végétal ou patrimonial, sécurité, piscines, extension en continuité, motifs bioclimatiques",
+    "pages": [
+      379,
+      380
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Sauf indication graphique : en limite ou à 3 m au moins",
+    "min_m": 3,
+    "prospect": "D = H - 3",
+    "pignon_en_limite": "1 m de dépassement « peut être accepté »",
+    "exceptions": "implantations différentes « peuvent être autorisées » (végétal, patrimoine, sécurité, extension, bioclimatique, équipements)",
+    "pages": [
+      380,
+      381
+    ]
+  },
+  "entre_constructions": {
+    "texte": "non réglementé",
+    "min_m": null,
+    "page": 381
+  },
+  "aspect_general": {
+    "texte": "Intégration au paysage ; harmonie des volumes, formes et couleurs avec les constructions existantes (matériaux, pente de toits) ; architecture contemporaine admise si insertion harmonieuse ; solaire inséré avec soin",
+    "pages": [
+      381,
+      382
+    ]
+  },
+  "toiture": {
+    "texte": "pas de règle chiffrée : pente de toits en accord avec les constructions existantes",
+    "page": 382
+  },
+  "clotures": {
+    "texte": "aucune règle propre (hauteur, nature) : seulement l'intégration des murs et clôtures au paysage",
+    "page": 382
+  },
+  "espaces_libres": {
+    "pleine_terre_min_pct": 15,
+    "texte": "Coefficient de pleine terre : 0,15 minimum du terrain d'assiette. Opérations d'ensemble : espaces libres d'au moins 10 % de l'unité foncière, pleine terre 0,5 minimum des espaces libres",
+    "pages": [
+      382,
+      383
+    ]
+  },
+  "reseaux": {
+    "texte": "eau potable raccordée ; eaux usées en séparatif ou autonome selon le zonage ; maîtrise des eaux pluviales ; raccordement souterrain aux télécommunications jusqu'en limite du domaine public pour les constructions principales nouvelles",
+    "pages": [
+      384,
+      385,
+      387
+    ]
+  },
+  "stationnement": {
+    "habitation": "2 places par logement",
+    "regles_generales": "hors voies publiques ; 25 m² par place ; recul de manoeuvre 5 m ; PMR 3 % ; nombre adapté pour les ERP ; vélos selon l'arrêté du 30 juin 2022",
+    "pages": [
+      385,
+      386,
+      387
+    ]
+  },
+  "vigilance": [
+    "Zone d'équipements : pas de maison neuve, logement de gardien seulement, intégré au volume (p.378) ; en UEq, logements liés aux activités équestres",
+    "Hauteur, emprise et distance entre constructions non réglementées (p.381) ; en UEh, hauteur pouvant être limitée par le dégagement de l'hélistation",
+    "Secteur UEl présent au Géoportail mais absent du règlement périurbain (seuls h et q y sont définis, p.377)",
+    "Fiche valable seulement pour les 22 communes périurbaines (règlement 4.1.2). Pour Billère, Bizanos, Gan, Gelos, Idron, Jurançon, Lescar, Lons et Pau, c'est le règlement Coeur de Pays qui s'applique",
+    "OAP : elles s'appliquent en priorité sur le règlement (p.322). Toutes les nouvelles opérations d'habitation doivent suivre l'OAP thématique « Qualité des locaux à usage d'habitation »",
+    "Risque inondation : PPRI de la commune ou règlement des zones inondables hors PPRI (p.483-517, glossaire en pages OCR p.485-492 ; études hydrauliques notamment sur Aussevielle et Sendets, Ousse des bois, Neez, Baïse, Lagoin) : ces règles s'imposent au règlement de zone",
+    "Plan de zonage : indications graphiques d'implantation, espaces verts protégés (trame de ronds évidés), EBC, éléments de patrimoine et de paysage L.151-19 et L.151-23, emplacements réservés, reculs le long des routes à grande circulation (p.322)",
+    "Plan des hauteurs (pièce 4.2.3) : peut fixer d'autres hauteurs que le règlement écrit (p.322), non lu",
+    "PEB de l'aéroport Pau-Pyrénées (zone C) : seules des maisons individuelles non groupées, 8 logements/ha au plus (lexique p.313). Servitudes d'utilité publique (monuments historiques, captages, canalisations) dans les annexes du PLUi, non lues",
+    "Isolation par surélévation des toitures : 30 cm au-dessus de la hauteur maximale admis (lexique p.315)"
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m minimum, ou implantation dominante du même côté de la voie (sauf indication graphique)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou à 3 m minimum, avec D ≥ H - 3 (sauf indication graphique)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "en accord avec les constructions existantes",
+    "stationnement_logement": "2 places par logement (gardiennage)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        380
+      ],
+      "pleine_terre_min_pct": [
+        382
+      ]
+    },
+    "secteurs": {}
+  }
+}
