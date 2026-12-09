@@ -102,7 +102,7 @@ const communeDe = t => (t && t.parcelle && t.parcelle.commune) || (t && t.commun
 const inseeDe = t => (t && t.parcelle && t.parcelle.insee) || (t && t.commune && t.commune.insee) || null;
 async function routeEquipe(req, res, url) {
   const C = require('./comptes');
-  if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
+  if (!C.lectureEquipe(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
   if (url.searchParams.get('liste')) return repondre(res, 200, {documents: couverture()});
   const lon = +url.searchParams.get('lon'), lat = +url.searchParams.get('lat');
   if (!Number.isFinite(lon) || !Number.isFinite(lat)) return repondre(res, 400, {erreur: 'Coordonnées invalides.'});

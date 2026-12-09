@@ -158,6 +158,49 @@ function sessionAdmin(req) {
   const [u, email, exp] = corps.split('|');
   return u === 'a' && +exp > Date.now() / 1000 && CONF.admins.includes(email) ? email : null;
 }
+// ---------- clé de lecture (accès sans navigateur, lecture seule) ----------
+// Pour les relevés faits sans le navigateur de l'équipe (Claude depuis le cloud, points du matin).
+// La clé n'est montrée qu'une fois, à sa création ; le serveur n'en garde que l'empreinte SHA-256.
+// Elle n'ouvre que quelques routes GET (voir lectureEquipe dans server.js, dossiers.js, bord.js, visites.js, plu.js) :
+// aucun envoi, aucune modification, aucun fichier. Valable 90 jours, trois clés au plus, supprimable dans l'espace équipe.
+const CLE_RE = /^bpk_[A-Za-z0-9_-]{43}$/, CLE_JOURS = 90, CLE_MAX = 3;
+const empreinteCle = c => crypto.createHash('sha256').update(c).digest('hex');
+const lireCles = () => (lire('cles', 'lecture.json') || []).filter(k => k && k.hash && k.exp > Date.now());
+function cleLecture(req) {
+  if (req.method !== 'GET') return null;
+  const m = /^Bearer (\S+)$/.exec(req.headers.authorization || ''); if (!m) return null;
+  if (trop('cle:' + ip(req), 120)) return null;
+  if (!CLE_RE.test(m[1])) return null;
+  const h = empreinteCle(m[1]), L = lireCles(), k = L.find(x => egal(x.hash, h));
+  if (!k) { journal('clé de lecture refusée', ip(req)); return null; }
+  const t = Date.now();
+  if (!k.dernier || t - k.dernier > 3600e3) { k.dernier = t; ecrire(L, 'cles', 'lecture.json'); journal('clé de lecture utilisée', k.id, ip(req)); }
+  return 'cle:' + k.id;
+}
+// Lecture seule : session de l'équipe, ou clé de lecture. À n'utiliser que sur des routes GET sans effet.
+const lectureEquipe = req => sessionAdmin(req) || cleLecture(req);
+const vueCle = k => ({id: k.id, cree: k.cree, par: k.par, exp: new Date(k.exp).toISOString(), dernier: k.dernier ? new Date(k.dernier).toISOString() : null});
+function cleListe(req, res) {
+  if (!sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
+  repondre(res, 200, {cles: lireCles().map(vueCle), jours: CLE_JOURS, max: CLE_MAX});
+}
+function cleCreer(req, res) {
+  req.resume();
+  const qui = sessionAdmin(req); if (!qui) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
+  const L = lireCles(); if (L.length >= CLE_MAX) return repondre(res, 400, {erreur: `${CLE_MAX} clés au plus : supprimez-en une d'abord.`});
+  const cle = 'bpk_' + crypto.randomBytes(32).toString('base64url');
+  const k = {id: B.id(6), hash: empreinteCle(cle), cree: new Date().toISOString(), par: qui, exp: Date.now() + CLE_JOURS * JOUR * 1000, dernier: null};
+  L.push(k); ecrire(L, 'cles', 'lecture.json'); journal('clé de lecture créée', k.id, 'par', qui);
+  repondre(res, 200, {cle, ...vueCle(k)});
+}
+async function cleSupprimer(req, res) {
+  const qui = sessionAdmin(req); if (!qui) { req.resume(); return repondre(res, 401, {erreur: 'Connexion équipe requise.'}); }
+  const d = await lireJson(req) || {}, id = texte(d.id, 20), L = lireCles(), R = L.filter(k => k.id !== id);
+  if (R.length === L.length) return repondre(res, 404, {erreur: 'Clé introuvable.'});
+  ecrire(R, 'cles', 'lecture.json'); journal('clé de lecture supprimée', id, 'par', qui);
+  repondre(res, 200, {cles: R.map(vueCle)});
+}
+
 const codesAdmin = new Map(); // email -> {code (empreinte), exp, essais}
 
 const lienConnexion = (u, suite = '/espace/') => `${CONF.site}/api/compte/lien?j=${jeton('l', u.id, u.version, 30 * 60)}&suite=${encodeURIComponent(suite)}`;
@@ -337,6 +380,6 @@ function adminDeconnexion(req, res) {
 module.exports = {
   nouveauCode, prendreCode,
   _t: {refusMdp, verifierAncien, aRefaire, hacher},
-  purgerInactifs, lireUser, ecrireUser, userParMail, creerUser, sessionClient, sessionAdmin, ouvrirSession, lienConnexion, lienLong, vue,
+  purgerInactifs, lireUser, ecrireUser, userParMail, creerUser, sessionClient, sessionAdmin, lectureEquipe, cleListe, cleCreer, cleSupprimer, ouvrirSession, lienConnexion, lienLong, vue,
   inscription, demanderCode, verifierCodeRoute, connexion, demanderLien, suivreLien, changerMdp, premierMdp, deconnexion, adminCode, adminConnexion, adminDeconnexion
 };

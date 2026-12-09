@@ -15,6 +15,7 @@ const {repondre, lireJson} = B;
 const jourParis = d => new Date(d).toLocaleDateString('fr-CA', {timeZone: 'Europe/Paris'});
 const r2 = n => Math.round(n * 100) / 100;
 const equipe = (req, res) => C.sessionAdmin(req) ? true : (repondre(res, 401, {erreur: 'Connexion équipe requise.'}), false);
+const lecteur = (req, res) => C.lectureEquipe(req) ? true : (repondre(res, 401, {erreur: 'Connexion équipe requise.'}), false); // session ou clé de lecture
 
 const commandes = () => B.liste('commandes').filter(f => /^BP-\w{6}\.json$/.test(f)).map(f => D.lireCmd(f.slice(0, -5))).filter(Boolean);
 const plansPayes = () => B.liste('plans').filter(f => f.endsWith('.json')).map(f => B.lire('plans', f)).filter(b => b && b.paye);
@@ -34,7 +35,7 @@ function encaissements(cmds, plans) {
 }
 
 function bord(req, res, url) {
-  if (!equipe(req, res)) return;
+  if (!lecteur(req, res)) return;
   const n = Math.min(Math.max(parseInt(url.searchParams.get('jours'), 10) || 30, 1), 365);
   const jours = []; for (let i = n - 1; i >= 0; i--) jours.push(jourParis(Date.now() - i * 86400e3));
   const debut = jours[0], avant = jourParis(Date.now() - (2 * n - 1) * 86400e3);
@@ -109,7 +110,7 @@ function clients(req, res) {
 
 const RAPPEL_RE = /^[\w-]{10,60}\.json$/;
 function rappels(req, res) {
-  if (!equipe(req, res)) return;
+  if (!lecteur(req, res)) return;
   const L = B.liste('rappels').filter(f => RAPPEL_RE.test(f)).map(f => ({id: f.slice(0, -5), ...(B.lire('rappels', f) || {})})).filter(x => x.date)
     .map(x => ({id: x.id, date: x.date, tel: x.tel, projet: x.projet, motif: x.motif, adresse: x.adresse, traite: x.traite || null}))
     .sort((a, b) => b.date.localeCompare(a.date));

@@ -748,7 +748,7 @@ function clientTelecharger(req, res, url) {
 
 // ---------- équipe ----------
 function equipeListe(req, res) {
-  if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
+  if (!C.lectureEquipe(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
   const cmds = B.liste('commandes').filter(f => /^BP-\w{6}\.json$/.test(f)).map(f => lireCmd(f.slice(0, -5))).filter(Boolean)
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   const tous = cmds.map(resume), L = tous.filter(x => !x.archive && x.statut !== 'brouillon'), mois = new Date().toISOString().slice(0, 7);
@@ -851,7 +851,7 @@ function aFaire(cmd) {
 // Fiche PLU de la zone (api/plu.js) : fiche, secteur, règles retenues, à jour ou non.
 function fichePlu(t) { const P = require('./plu'); return t && t.zone ? P.trouver(t.zone, P.communeDe(t), P.inseeDe(t)) : null; }
 async function equipeBrief(req, res, url) {
-  if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
+  if (!C.lectureEquipe(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
   const ref = url.searchParams.get('ref');
   if (!ref) {
     const L = B.liste('commandes').filter(f => /^BP-\w{6}\.json$/.test(f)).map(f => lireCmd(f.slice(0, -5))).filter(Boolean)

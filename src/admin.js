@@ -55,6 +55,7 @@
       <a href="#promos" class="${actif === 'promos' ? 'on' : ''}">Codes promo</a>
       <a href="#relances" class="${actif === 'relances' ? 'on' : ''}">Relances</a>
       <a href="#mails" class="${actif === 'mails' ? 'on' : ''}">E-mails envoyés</a>
+      <a href="#cles" class="${actif === 'cles' ? 'on' : ''}">Accès par clé</a>
       <a href="https://dashboard.stripe.com/payments" target="_blank" rel="noopener">Paiements (Stripe)</a>
       <button type="button" data-out>Se déconnecter</button></nav>
       <main class="bo-main">${contenu}</main></div>`;
@@ -713,9 +714,37 @@
     }));
   }
 
+  // ---------- clés de lecture (accès sans navigateur, lecture seule) ----------
+  async function vueCles(nouvelle, msg) {
+    const r = await api('GET', '/cles');
+    if (r.s === 401) return connexion();
+    const d = r.j || {}, L = d.cles || [];
+    const dt = s => s ? new Date(s).toLocaleString('fr-FR', {day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit'}) : 'jamais';
+    el.innerHTML = cadre(`<h1>Accès par clé</h1>
+      <p class="note">Une clé permet de consulter l'espace équipe sans navigateur : liste des dossiers, fiche d'un dossier, tableau de bord, demandes de rappel, visites, fiches PLU.
+      Elle est en lecture seule : elle ne peut rien envoyer, rien modifier, rien supprimer. Elle est valable ${esc(d.jours || 90)} jours. Qui a la clé voit les coordonnées des clients : ne la donnez qu'à l'outil qui en a besoin, et supprimez-la au moindre doute.</p>
+      ${nouvelle ? `<div class="carte" style="margin:16px 0;border-color:#1B7F4B;background:#F3FBF6"><p style="margin:0 0 8px"><b style="font-weight:500">Votre nouvelle clé. Copiez-la maintenant : elle ne sera plus jamais affichée.</b></p>
+        <p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:14px;word-break:break-all;user-select:all">${esc(nouvelle)}</p></div>` : ''}
+      ${msg ? `<p class="${msg.ok ? 'ok-msg' : 'form-err'}">${esc(msg.t)}</p>` : ''}
+      <p style="margin:16px 0"><button class="btn blue-btn petit" type="button" id="kc">Créer une clé</button></p>
+      <div class="tbl"><table><thead><tr><th>Clé</th><th>Créée le</th><th>Par</th><th>Expire le</th><th>Dernier usage</th><th></th></tr></thead><tbody>
+      ${L.length ? L.map(k => `<tr><td>${esc(k.id)}</td><td><small>${dt(k.cree)}</small></td><td>${esc(k.par)}</td><td><small>${dt(k.exp)}</small></td><td><small>${dt(k.dernier)}</small></td>
+        <td><button class="btn petit" type="button" data-ks="${esc(k.id)}">Supprimer</button></td></tr>`).join('') : '<tr><td colspan="6">Aucune clé active.</td></tr>'}
+      </tbody></table></div>`, 'cles');
+    brancherCadre();
+    el.querySelector('#kc').addEventListener('click', async () => {
+      const c = await api('POST', '/cles', {});
+      vueCles(c.ok ? c.j.cle : null, c.ok ? null : {ok: false, t: (c.j && c.j.erreur) || 'La clé n\'a pas pu être créée.'});
+    });
+    el.querySelectorAll('[data-ks]').forEach(b => b.addEventListener('click', async () => {
+      const c = await api('POST', '/cles/supprimer', {id: b.dataset.ks});
+      vueCles(null, c.ok ? {ok: true, t: 'Clé supprimée : elle ne fonctionne plus.'} : {ok: false, t: (c.j && c.j.erreur) || 'Suppression impossible.'});
+    }));
+  }
+
   function route() {
     const h = decodeURIComponent(location.hash.slice(1));
-    if (h === 'promos') vuePromos(); else if (h === 'relances') vueRelances(); else if (h === 'visites') vueVisites(); else if (h === 'bord') vueBord(); else if (h === 'clients') vueClients(); else if (h === 'plans') vuePlans(); else if (h === 'rappels') vueRappels(); else if (h === 'mails') vueMails(); else if (/^BP-[A-Z0-9]{6}$/.test(h)) vueDossier(h); else vueListe();
+    if (h === 'promos') vuePromos(); else if (h === 'relances') vueRelances(); else if (h === 'visites') vueVisites(); else if (h === 'bord') vueBord(); else if (h === 'clients') vueClients(); else if (h === 'plans') vuePlans(); else if (h === 'rappels') vueRappels(); else if (h === 'mails') vueMails(); else if (h === 'cles') vueCles(); else if (/^BP-[A-Z0-9]{6}$/.test(h)) vueDossier(h); else vueListe();
   }
   window.addEventListener('hashchange', route);
   route();

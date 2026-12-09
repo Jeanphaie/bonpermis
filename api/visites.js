@@ -127,7 +127,7 @@ function origineDetail(req) {
 // ---------- lecture par l'équipe ----------
 const jourDe = iso => iso ? jourParis(new Date(iso)) : null;
 function lecture(req, res, url) {
-  if (!C.sessionAdmin(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
+  if (!C.lectureEquipe(req)) return repondre(res, 401, {erreur: 'Connexion équipe requise.'});
   const n = Math.min(Math.max(parseInt(url.searchParams.get('jours'), 10) || 30, 1), 365);
   charger(); enregistrer(true);
   const jours = [];
