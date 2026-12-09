@@ -1,0 +1,320 @@
+{
+  "_doc": "Fiche zone PLU de Paris, faite par Claude (agent) le 09/12/2026 à partir du texte extrait du règlement écrit tome 1 (250 pages, aucune page OCR). Pages = pages du PDF. Lu : sommaire et parties 1 et 2 (p.1 à 36), chapitre UG p.38 à 121 (UG.8 survolé). Non lus : tome 2 (annexes), atlas graphiques (plans de hauteurs, filets, ECM, protections), figures (partie 4), OAP.",
+  "document": {
+    "nom": "PLU de Paris (dit bioclimatique), règlement tome 1, version issue de la modification simplifiée n°2",
+    "partition": "DU_75056",
+    "gpu_doc_id": "ab895285a1be6ca045127a6bb628cfaa",
+    "fichier": "75056_reglement_20260616.pdf",
+    "approbation": "2026-06-16",
+    "communes": [
+      "Paris"
+    ],
+    "idurba": "75056_PLU_20260616"
+  },
+  "zone": "UG",
+  "commune": "Paris",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine générale couvrant la majeure partie de Paris hors bois de Boulogne et de Vincennes : diversité des fonctions, mixité sociale, pleine terre et végétal, préservation des formes urbaines et du patrimoine. Secteurs au plan : développement de l'habitation, encadrement des hébergements touristiques et du commerce de gros, mixité sociale (3 zones), renforcement du végétal, ceinture verte et sportive, abords du périphérique, secteurs de Maisons et villas (SMV), Bâtiments et ensembles modernes, Montmartre, secteurs de projet.",
+    "pages": [
+      18,
+      39,
+      40
+    ]
+  },
+  "interdits": {
+    "texte": "ICPE Seveso III ou dangereuses ; dépôts non couverts de ferraille et combustibles. En SMV : destination Autres activités des secteurs primaire, secondaire, tertiaire (bureaux, industrie, entrepôt) interdite, sauf activités productives urbaines en SMV 10-01, 20-17, 20-18. Montmartre : création de restauration, commerces, services interdite hors commerce artisanal de proximité sur une liste de voies. Entrepôt, industrie, cuisine dédiée à la vente en ligne seulement sur terrain sans habitation (sauf gardien) ou cas listés ; changement en entrepôt ou cuisine en ligne d'un rez-de-chaussée sur rue interdit. Autres hébergements touristiques (dont meublés de tourisme hors résidence principale) : interdits en construction neuve, extension, surélévation sur un terrain avec habitation, et toute création interdite dans le secteur d'encadrement des hébergements touristiques.",
+    "pages": [
+      41,
+      42,
+      43
+    ]
+  },
+  "changement_destination": {
+    "texte": "Protection de l'habitation sur tout terrain : la surface d'habitation et d'équipements (SPH) finale doit être au moins égale à l'initiale (transformation de logement en bureau, commerce, etc. en principe interdite). Secteur de développement de l'habitation : surfaces d'activité (SPE) non augmentables (sauf +10 % avec création d'habitation), et obligation d'habitation au-delà de 4 500 m² de SPE. Linéaires commerciaux protégés au plan C : rez-de-chaussée sur rue commerciaux ne peuvent changer de sous-destination (protection simple, artisanale, culturelle). Hors règles d'urbanisme, le changement d'usage (L.631-7 CCH) reste soumis à autorisation. Locaux de plus de 10 ans non conformes aux distances de vues : changement de destination admis si hygiène, éclairement et logement décent.",
+    "pages": [
+      12,
+      43,
+      44,
+      45,
+      46,
+      47,
+      64
+    ]
+  },
+  "mixite_sociale": {
+    "texte": "Programme d'habitation créé, restructuré ou transformé de 500 m² de surface de plancher ou plus : 30 % de BRS en zone non déficitaire, 35 % de logement locatif social en zone de déficit, 50 % en zone d'hyper-déficit (plan D). Non applicable sous 500 m².",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée en général ; seule l'emprise constructible maximale (ECM) au plan peut porter un coefficient. La densité est encadrée par la surface minimale d'espaces libres (SELC) et les gabarits. SMV 16-31 : emprise géométrique au plus 1/3 du terrain s'il dépasse 300 m². SMV 17-04 : emprise géométrique au plus 30 % des surfaces hors ELPV et EAL. Secteur des abords du périphérique inconstructible (sauf sans surface de plancher).",
+    "pages": [
+      62,
+      68
+    ]
+  },
+  "hauteur": {
+    "regle": "Cumul de : hauteur plafond du Plan général des hauteurs (plan E, mesurée depuis la surface de nivellement d'îlot) ou HMC au plan ; fuseaux de protection (plan F) ; gabarits-enveloppes ; ECM ; insertion dans la séquence urbaine (une hauteur plus faible peut être exigée).",
+    "au_dela_bande": "au-delà de la bande de constructibilité principale de 18 m depuis la voie : 15 m maximum (sauf équipements publics, terrains de plus de 4 000 m², secteur des Bâtiments et ensembles modernes) ; adossement à un bâtiment voisin en limite : jusqu'à sa hauteur sur 9 m de profondeur",
+    "gabarit_voie": "voie sans filet de couleur : verticale H = P + 25 % de P (P = largeur entre façades, prospect), 28 m maximum, puis quart de cercle de rayon 25 % de P (3 à 7 m) et horizontale. Voie avec filet de couleur : verticale selon le filet (kaki 7 m, vert 10, orange 12, violet 15, bleu clair 18, noir 20, gris 23, bleu marine 25, marron = hauteur existante) puis couronnement selon le trait (horizontal, 1/3, 1/2, 1/1, 2/1)",
+    "gabarit_limite": "au-delà de la bande de 18 m : verticale égale à la hauteur admise (15 m en général) puis horizontale ; terrains de plus de 4 000 m² : oblique 1/1 depuis H' = D + 3",
+    "vis_a_vis_meme_terrain": "devant des baies principales : H = P + 4 puis oblique 1/1",
+    "depassements": "panneaux solaires, toitures végétalisées, pompes à chaleur, ITE et rehaussement de couverture pour isolation : jusqu'à 3 m au-dessus ; garde-corps à claire-voie 1,20 m ; pare-vues 1,90 m ; souches 1,50 m au-dessus du faîtage ; édicules d'escalier ou ascenseur de moins de 3,50 m et moins de 4 m au-dessus du dernier plancher (ascenseur dans existant : 1 m au-dessus de la couverture) ; serres agricoles 4 m ; création de surface de plancher dans le volume existant (bâti de plus de 10 ans) admise",
+    "pages": [
+      25,
+      68,
+      69,
+      72,
+      73,
+      74,
+      77,
+      80,
+      82,
+      83,
+      85,
+      87
+    ]
+  },
+  "surelevation": {
+    "texte": "Régime propre aux surélévations exclusivement d'habitation (UG.3.3.3), en bordure des voies de plus de 12 m sans filet de couleur, dans la bande de 18 m : gabarit élargi (verticale H = P + 25 % de P, 28 m max, quart de cercle de rayon 25 % de P + 3 m, 6 à 10 m). Bâtiment existant au 1er janvier 2025 hors gabarit : surélévation d'habitation d'un niveau et 3 m au plus au-dessus du point haut de la couverture (ou du dernier plancher fini si terrasse), en retrait de 2 m minimum de la façade sur voie, dans la limite de la hauteur plafond. Peut dépasser le gabarit en vis-à-vis sur le terrain si l'habitabilité voisine n'est pas gravement atteinte. Si le bâtiment ne respecte pas la SELC, la surélévation doit améliorer la conformité. Non applicable en SMV et à Montmartre. Secteur des Bâtiments et ensembles modernes : jusqu'à 3 niveaux et 10 m au-dessus de l'existant. Ailleurs (voies de 12 m ou moins, voies à filet, au-delà de 18 m), la surélévation reste dans les gabarits généraux. Une surélévation doit atteindre un IVB de 1,5 (2,5 en secteur de renforcement du végétal) et conserver les dispositifs de ventilation naturelle (courettes, souches).",
+    "pages": [
+      84,
+      85,
+      101,
+      106
+    ]
+  },
+  "recul_voie": {
+    "regle": "façade à la limite de la voie ou sur le filet de couleur ; retrait admis (espaces libres, végétalisation, insertion, recherche architecturale) avec clôture à l'alignement ; retrait imposable selon les voisins, le long du périphérique, ou à 3 m de l'axe sur les voies de moins de 6 m. ECM au plan : implantation dans l'ECM. ECB : constructions basses 4,50 m (7 m si R+1 au plan). Secteur des Bâtiments et ensembles modernes : alignement ou retrait.",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "limites_separatives": {
+    "regle": "dans la bande de 18 m : en principe en limite ; au-delà : limite et adossement privilégiés ; retrait admis. Façade avec baie principale (pièce principale) : 6 m de la limite au droit de la baie sur 4 m de large. Façade avec baies secondaires : 3 m. Façade aveugle : en limite (jours de souffrance admis) ou 3 m minimum. Un vis-à-vis de 6 m entre façades peut être imposé face à des baies voisines. Cour commune : limite à 2 m au moins, ou servitude contractuelle sans minimum. Limite avec parc, jardin, cimetière ou stade (hauteur majorée) : 6 m. Bâtiments et ensembles modernes : limite ou retrait de 3 m.",
+    "min_m": 3,
+    "pages": [
+      63,
+      64,
+      65
+    ]
+  },
+  "entre_constructions": {
+    "regle": "même terrain (et façades d'un même bâtiment autour d'une cour) : 6 m entre façades dont l'une porte une baie principale (sur 4 m de large) ; 3 m pour baies secondaires ; aucun minimum entre façades aveugles (sauf exigence d'insertion)",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "facades": {
+    "texte": "Insertion dans la séquence urbaine sans pastiche, architecture contemporaine admise. Rez-de-chaussée neuf de 3,50 m minimum (3,20 m sous poutre). Pierre calcaire et plâtre dominants, matériaux biosourcés à privilégier, teintes claires (albédo) encouragées. Murs en limite traités comme des façades. Devantures dans le plan de façade ou en feuillure de 10 à 20 cm, coffres et grilles à l'intérieur.",
+    "ravalement": "améliorer l'aspect et l'état sanitaire ; peinture de la pierre de taille interdite ; mortier de ciment gris proscrit (y compris souches) ; modénatures, menuiseries, balcons, volets et persiennes d'origine maintenus, restitués ou améliorés ; ITE admise si aspect satisfaisant, en saillie de 0,30 m sur voie et 0,50 m sur cour ; un ravalement doit tendre vers R 5 m².K/W sur murs, Uw 1,4 fenêtres, et prévoir des protections solaires extérieures sur les façades exposées",
+    "pages": [
+      52,
+      53,
+      56,
+      57,
+      58,
+      88,
+      92,
+      108,
+      109
+    ]
+  },
+  "toiture": {
+    "texte": "Pas de pente ni de matériau imposés. Lucarnes, prolongements de façade, vérandas admis seulement s'ils s'intègrent à la composition d'ensemble. Lucarnes en dépassement du couronnement du gabarit : largeur cumulée au plus 40 % de la longueur de façade par niveau (non cumulable avec les prolongements de façade). Panneaux solaires et toitures biosolaires intégrés au volume des toitures (neuf) ou avec intégration soignée (existant). Édicules techniques et climatiseurs regroupés, peu visibles ; antennes en retrait des façades. Toiture-terrasse : en réhabilitation avec renouvellement de la majorité de la couverture pour créer une terrasse de plus de 150 m², végétalisation pérenne obligatoire ; accès d'entretien à prévoir (ni lanterneau ni échelle). Réfection de toiture : tendre vers R 10 m².K/W, fenêtres de toit Uw 1,5.",
+    "pages": [
+      57,
+      58,
+      59,
+      90,
+      92,
+      102,
+      108,
+      109
+    ]
+  },
+  "saillies": {
+    "texte": "Sur voie : balcons, jardins d'hiver, oriels jusqu'à 1,20 m, à 3,20 m de haut au moins, surface au plus 50 % de la façade (hors jardins d'hiver sur existant) ; saillies décoratives 0,20 m (0,35 m si voie de 8 m ou plus) ; marquises 3 m ; 0,60 m des limites séparatives. Sur cour : saillies jusqu'à 3 m, à 3 m des limites et 6 m des façades à baies principales. Création de balcons rapportés sur l'existant encouragée.",
+    "pages": [
+      56,
+      88,
+      89,
+      91,
+      92
+    ]
+  },
+  "epaississement": {
+    "texte": "Épaississement : agrandissement horizontal de 2,50 m au plus depuis le nu de façade, pour l'habitabilité ou la performance ; ce n'est pas une extension. Admis en dépassement des gabarits dans le secteur des Bâtiments et ensembles modernes.",
+    "pages": [
+      31,
+      87
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 2.1,
+    "limite_max_m": 3.2,
+    "types": "sur voie : soubassement surmonté d'un dispositif laissant voir les espaces libres, passages pour la petite faune en partie basse, 2,10 m maximum depuis le trottoir ; clôture pleine ou plus haute admise ou imposée pour le caractère de la voie ou la sûreté. En limite : 3,20 m maximum depuis le sol le plus haut, passages petite faune, à claire-voie le long d'un EVP ou ELPV, et entre bâtiments à prospects contractuels (parties pleines au plus 1/5). Abords du parc Monceau, du bois de Boulogne, du Champ de Mars, des Champs-Élysées, de l'avenue Foch : clôtures de jardinets conformes au modèle d'origine.",
+    "mur_plein": "pas de hauteur chiffrée du soubassement",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Construction neuve, extension ou épaississement : surface minimale d'espaces libres (SELC) selon la surface du terrain ST : moins de 150 m², aucune ; 150 à 1 000 m², ST x 0,26 - 10 ; 1 000 à 3 500 m², ST x 0,67 - 420 ; 3 500 m² et plus, ST x 0,55. En secteur de renforcement du végétal ou ceinture verte : ST x 0,32 - 20, ST x 0,72 - 420, ST x 0,60. Espaces libres en pleine terre, végétalisés, d'un seul tenant si possible ; terrasses, platelages, abris vélos légers admis de façon limitée. Plantation : 30 unités pour 100 m² de SELC (grand arbre 48, moyen 16, petit 6, arbuste 3) et un arbre moyen si 100 à 150 m² ; 50 % d'espèces régionales ; arbres conservés ou remplacés (proportion double en sous-secteur de déficit et ceinture verte) ; aucune construction à moins de 4 fois la circonférence du tronc. Indice de végétalisation du bâti (IVB) : 3 en neuf et extension, 1,5 en surélévation et restructuration lourde (4 et 2,5 en secteur de renforcement du végétal ou ceinture verte) ; substrat 25 cm en neuf, 15 cm sur existant. EVP et ELPV au plan : inconstructibles (hors aménagements légers, terrasses de 10 % et 50 m² au plus en EVP). Jardins partagés protégés, espaces à libérer, arbres remarquables : voir plan et annexes.",
+    "pages": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ]
+  },
+  "bioclimatique": {
+    "texte": "Neuf, extension, surélévation : principes bioclimatiques, ventilation naturelle existante conservée, protections solaires extérieures sur les vitrages exposés, baies ouvrantes, climatisation individuelle en dernier recours, hauteur sous plafond de 2,70 m à privilégier, énergies renouvelables sauf impossibilité, matériaux biosourcés ou de réemploi. Logement collectif RE 2020 : Bbio -15 %, DH 625, Cep,nr -10 %, Ic construction 580 kg CO2/m². Rénovation globale logement : 104 kWhep/m².an (160 si chauffage électrique).",
+    "pages": [
+      106,
+      107,
+      108
+    ]
+  },
+  "stationnement": {
+    "texte": "Voitures : aucune place exigée pour le logement (non réglementé) ; plafond pour activités (1 place pour 1 000 m² dans les 1er à 11e, 1 pour 500 m² dans les 12e à 20e) ; création de places interdite si le terrain n'a aucun linéaire sur voie de plus de 10 m ou sur les voies du plan I. Vélos : construction neuve de plus de 150 m² de surface de plancher : 7 % de la surface de plancher ou 1 place par 25 m² avec 2 places par logement minimum, 10 m² de local au moins, 50 % en local clos et couvert ; extension de plus de 150 m² : même norme sur l'extension ; surélévation, réhabilitation, changement de destination : amélioration recherchée seulement.",
+    "pages": [
+      114,
+      115,
+      117,
+      118,
+      119
+    ]
+  },
+  "externalites": {
+    "texte": "Construction neuve ou restructuration lourde de plus de 150 m² : au moins 3 critères de performance sur 2 thèmes (2 si non soumise à la RE 2020) ; extension ou surélévation de plus de 150 m² soumise à la RE 2020 : 1 critère (espaces libres + 5 %, IVB majoré, récupération d'eau de pluie, mixité, etc.).",
+    "pages": [
+      120,
+      121
+    ]
+  },
+  "patrimoine": {
+    "texte": "Bâtiments protégés et éléments particuliers protégés (plans, annexe X) : conservation, travaux d'amélioration thermique, d'habitabilité et changement de destination admis sans altérer leurs caractéristiques ; démolition exceptionnelle. Volumétrie existante à conserver (VEC) : adaptations limitées (fenêtres ou lucarnes de toit, garde-corps, édicules, souches). Parcelle signalée : simple information.",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "vigilance": [
+    "Le PLU ne s'applique pas dans les SPR du Marais (PSMV, parties des 3e et 4e) et du 7e arrondissement (PSMV), ni au jardin du Luxembourg (p.7). Vérifier d'abord que le terrain n'y est pas.",
+    "Les plans (atlas 1 à 3, non lus) fixent l'essentiel des chiffres : Plan général des hauteurs (hauteur plafond), fuseaux de protection, filets de couleur, ECM, HMC, ECB, VEC, bâtiments et éléments protégés, EVP, ELPV, EAL, linéaires commerciaux, plan de sectorisation végétale. Les prescriptions graphiques prévalent sur le texte (p.61). Annexes du tome 2 (secteurs, protections patrimoniales par adresse, EVP, arbres remarquables) non lues.",
+    "Abords de monuments historiques et sites inscrits ou classés sur une grande partie de Paris : avis de l'architecte des Bâtiments de France en plus du PLU (p.10, 12).",
+    "Servitudes et risques cités : PPRI de la Seine, anciennes carrières et gypse antéludien (conditions de l'Inspection générale des carrières), sources du Nord (19e, 20e), PEB de l'héliport d'Issy, plomb sur tout Paris (p.10, 11, 41, 42).",
+    "Pas de hauteur unique : hauteur plafond au plan E, gabarits selon la largeur de voie et les filets de couleur, 15 m au-delà de la bande de 18 m. Toujours lire le plan de la feuille au 1/2 000 de l'atlas 2.",
+    "Surélévation d'habitation : régime favorable seulement sur voie de plus de 12 m sans filet de couleur (UG.3.3.3) ; exclu en secteurs de Maisons et villas et à Montmartre ; retrait de 2 m sur rue et 1 niveau / 3 m au-dessus de l'existant si le bâtiment dépasse déjà le gabarit.",
+    "Lucarnes et fenêtres de toit : pas de dimension chiffrée hors gabarit ; au-dessus du couronnement, lucarnes au plus 40 % de la longueur de façade par niveau (UG.3.3.8 et UG.3.3.9) ; intégration à la composition et souvent avis ABF.",
+    "Extension sur cour : SELC à respecter sur tout le terrain (dès 150 m²), distances de 6 m aux baies principales, arbres existants (4 fois la circonférence), IVB 3. Une extension plus grande que l'existant suit les règles du neuf.",
+    "Changement de destination : protection de l'habitation (SPH), linéaires commerciaux, meublés de tourisme ; hors PLU, autorisation de changement d'usage de la Ville.",
+    "Maison neuve possible en droit (habitation admise), mais terrain avec linéaire sur voie, SELC, gabarits et mixité sociale dès 500 m².",
+    "Secteurs de Maisons et villas : prescriptions graphiques au 1/1 000 (atlas 3) non lues ; Montmartre : gabarits par planche d'îlot (cotes NGF) non lues."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "emprise_texte": "non réglementée hors ECM au plan ; SELC minimale selon la surface du terrain",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "hauteur plafond au Plan général des hauteurs ; gabarit sur voie H = P + 25 % P (28 m max) + quart de cercle, ou selon filet de couleur ; 15 m au-delà de la bande de 18 m",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou au filet de couleur ; retrait admis ou imposé (3 m de l'axe si voie de moins de 6 m) ; ECM au plan",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite dans la bande de 18 m ; retrait : 6 m devant baie principale, 3 m devant baies secondaires ou façade aveugle",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "SELC en pleine terre : ST x 0,26 - 10 (150 à 1 000 m²), ST x 0,67 - 420 (1 000 à 3 500 m²), ST x 0,55 au-delà ; plus en secteur de renforcement du végétal",
+    "cloture_voie_max_m": 2.1,
+    "cloture_limite_max_m": 3.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "aucune pente imposée ; couronnement dans le gabarit ; lucarnes au plus 40 % de la façade par niveau au-dessus du gabarit",
+    "stationnement_logement": "aucune place voiture exigée ; vélos si plus de 150 m² : 7 % de la SDP ou 1 place/25 m², 2 par logement min",
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        64
+      ],
+      "cloture_voie_max_m": [
+        54
+      ],
+      "cloture_limite_max_m": [
+        55
+      ]
+    },
+    "secteurs": {
+      "Secteurs de Maisons et villas (SMV)": {
+        "precisions": "prescriptions graphiques au 1/1 000 (atlas 3) ; bureaux, industrie, entrepôt interdits ; régime de surélévation UG.3.3.3 1° non applicable ; gabarit sur voie appliqué aux seules parties en ECM",
+        "hauteur_texte": "selon ECM et planches de l'atlas 3",
+        "pages": {}
+      },
+      "SMV 16-31 Villa de Montmorency": {
+        "emprise_texte": "emprise géométrique au plus 1/3 du terrain s'il dépasse 300 m²",
+        "pleine_terre": "espaces libres en pleine terre sur 70 % au moins ; pas de SELC chiffrée",
+        "limites": "règles générales de retrait (6 m, 3 m) ; gabarit H = P + 3 puis 1/1 au-delà de 18 m",
+        "pages": {}
+      },
+      "SMV 17-04 Villa des Ternes": {
+        "emprise_texte": "emprise géométrique au plus 30 % des surfaces hors ELPV et EAL",
+        "pleine_terre": "espaces libres en pleine terre sur 70 % au moins ; pas de SELC chiffrée",
+        "limites": "règles générales de retrait (6 m, 3 m) ; gabarit H = P + 3 puis 1/1 au-delà de 18 m",
+        "pages": {}
+      },
+      "Secteur de Montmartre": {
+        "hauteur_texte": "verticale jusqu'à la cote NGF des planches d'îlot, retraits de 3 m de haut et 0,40 m de profondeur, couronnement selon symbole (0 à 70°) ; au-delà de 18 m : H = P + 3 puis oblique 1/1",
+        "precisions": "surélévation UG.3.3.3 1° non applicable ; création de commerces, restaurants et services interdite hors commerce artisanal de proximité sur voies listées",
+        "pages": {}
+      },
+      "Secteur des Bâtiments et ensembles modernes": {
+        "recul_voie": "alignement ou retrait",
+        "limites": "en limite ou retrait de 3 m minimum",
+        "limites_retrait_min_m": 3,
+        "hauteur_texte": "gabarit H = P + 4 + R puis 1/1 sur tout le terrain, hauteur plafond ; surélévation d'habitation jusqu'à 3 niveaux et 10 m au-dessus de l'existant",
+        "pages": {
+          "limites_retrait_min_m": [
+            65
+          ]
+        }
+      },
+      "Secteur de renforcement du végétal et secteur de la ceinture verte et sportive": {
+        "pleine_terre": "SELC ST x 0,32 - 20 (150 à 1 000 m²), ST x 0,72 - 420 (1 000 à 3 500 m²), ST x 0,60 au-delà ; IVB 4 (neuf) et 2,5 (surélévation) ; remplacement des arbres abattus en proportion double (déficit et ceinture verte)",
+        "pages": {}
+      },
+      "Secteur des abords du boulevard périphérique": {
+        "precisions": "aucune construction dans le secteur, hors ouvrages sous le périphérique et aménagements sans surface de plancher",
+        "pages": {}
+      }
+    }
+  }
+}
