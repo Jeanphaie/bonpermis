@@ -1,0 +1,95 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (116 pages, aucune page OCR). Pages = pages du PDF (pagination imprimée + 1). Règlement ancien format (articles 1 à 16). La page de garde mentionne la délibération du 15/12/2023 alors que l'idurba est daté du 29/06/2026 : une procédure plus récente a pu modifier le texte sans changer la page de garde. Zone UX : articles 1, 2, 6, 7, 9, 10 lus (p.43 à 49).",
+  "document": {
+    "nom": "PLU de Saintes, pièce 3.1 règlement écrit (modifications n° 4 et 5 du 15/12/2023)",
+    "partition": "DU_17415",
+    "gpu_doc_id": "0bbd62ac2f2674224a78c926621070ea",
+    "idurba": "17415_PLU_20260629",
+    "fichier": "17415_reglement_20260629.pdf",
+    "communes": [
+      "Saintes"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Saintes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; secteurs UXf (pôle ferroviaire), UXy (industrie, artisanat, logistique), UXt (tertiaire)",
+    "page": 43
+  },
+  "destinations": {
+    "texte": "Habitation interdite sauf logement de fonction de 60 m² au plus intégré au bâtiment, et réhabilitation ou extension des logements existants avec annexes.",
+    "pages": [
+      43,
+      44
+    ]
+  },
+  "vigilance": [
+    "PPR inondation (Charente) et PPR anciennes carrières souterraines sur une partie de la ville : vérifier les annexes.",
+    "Pas de maison neuve.",
+    "Clôtures 2,20 m maximum (p.50)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (UXf libre)",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m minimum, 10 m en limite d'une autre zone (UXf libre)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        49
+      ],
+      "recul_voie_min_m": [
+        47
+      ],
+      "limites_retrait_min_m": [
+        48
+      ],
+      "cloture_voie_max_m": [
+        50
+      ],
+      "cloture_limite_max_m": [
+        50
+      ]
+    },
+    "secteurs": {
+      "UXf": {
+        "recul_voie_min_m": null,
+        "limites_retrait_min_m": null,
+        "pages": {}
+      },
+      "UXt": {
+        "pages": {}
+      },
+      "UXy": {
+        "hauteur_max_m": 18,
+        "pages": {
+          "hauteur_max_m": [
+            49
+          ]
+        }
+      }
+    }
+  }
+}

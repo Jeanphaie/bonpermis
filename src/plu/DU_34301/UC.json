@@ -1,0 +1,395 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (156 pages, aucune page OCR). Pages = pages du PDF (identiques à la pagination imprimée). Hauteurs : HF = hauteur de façade (égout du toit, ou sommet de l'acrotère pour un toit plat ou de pente inférieure à 10 %), HT = hauteur totale au point le plus haut, depuis le terrain naturel avant travaux, au milieu de la façade sur terrain en pente (lexique p.146). Ici hauteur_max_m = HT et hauteur_egout_max_m = HF. Majoration de 1 m possible si une cote de seuil PPRI est imposée. Zone UC lue p.78 à 88 (articles 1, 2, 6, 7, 9, 10, extrait 13).",
+  "document": {
+    "nom": "PLU de Sète, règlement (version modification n° 5, septembre 2025, approuvée le 15/12/2025)",
+    "partition": "DU_34301",
+    "gpu_doc_id": "f612ef0bbbd56e033bc88e5f79ab08e5",
+    "idurba": "34301_PLU_20251215",
+    "fichier": "34301_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "communes": [
+      "Sète"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Sète",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Dominante d'habitat et d'équipements collectifs, résidences touristiques : UC1 IFREMER, UC2 équipements et loisirs, UC3, UC4a, UC4b groupes d'habitations et petits collectifs, UC4c et UC4d collectifs denses, UC4e hôtellerie, UC5 hôpital ; sous-secteurs v",
+    "page": 78
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement ; 8 m le long du boulevard Joliot Curie",
+    "page": 82,
+    "min_m": 5
+  },
+  "limites_separatives": {
+    "regle": "retrait L=H/2 minimum 4 m ; parcelles de moins de 500 m² : en limite sur 15 m linéaires au total ; piscines à 3 m",
+    "page": 82,
+    "min_m": 4
+  },
+  "emprise": {
+    "regle": "UC1 50 %, UC2 45 %, UC3 85 %, UC4a à UC4c et UC5 50 %, UC4d et UC4e 75 %, secteurs v 10 %",
+    "page": 83
+  },
+  "hauteur": {
+    "regle": "UC1 HT 13 ; UC2 HF 10,5 / HT 12,5 ; UC3 12 / 14 ; UC4a 13 / 15 ; UC4b et UC4c 16 / 19 ; UC4d HT 18 ; UC4e 13 / 15 ; UC5 HT 25 ; hébergement hôtelier 16 / 18",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "espaces_verts": {
+    "texte": "pleine terre : 40 % en UC1, UC2, UC4a, UC4b, UC4c, UC5 ; 10 % en UC3, UC4d, UC4e ; 85 % en secteurs v",
+    "page": 87
+  },
+  "vigilance": [
+    "PPRI de Sète (annexe du PLU) : ses interdictions et conditions s'ajoutent au règlement.",
+    "Site Patrimonial Remarquable (SPR, servitude) sur une grande partie de la ville : règlement du SPR en annexe 6.1, avis ABF.",
+    "Secteurs indicés « v » = espaces verts protégés : emprise réduite (8 à 10 %) et 85 % de pleine terre.",
+    "Mixité sociale : 30 % de logements sociaux ou abordables de 10 à 19 logements, 50 % à partir de 20 ; plus de 7 logements : 30 % de T4 et plus.",
+    "Loi Littoral (commune littorale) et hauteurs particulières possibles au document graphique."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (8 m boulevard Joliot Curie)",
+    "limites_retrait_min_m": 4,
+    "limites": "L=H/2 minimum 4 m ; en limite sur 15 m au total si parcelle de moins de 500 m²",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        82
+      ],
+      "limites_retrait_min_m": [
+        82
+      ],
+      "piscine_limite_min_m": [
+        82
+      ]
+    },
+    "secteurs": {
+      "UC1": {
+        "hauteur_max_m": 13,
+        "hauteur_point": "point_haut",
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC2": {
+        "hauteur_max_m": 12.5,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 10.5,
+        "emprise_max_pct": 45,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC2v": {
+        "hauteur_max_m": 12.5,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 10.5,
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 85,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC3": {
+        "hauteur_max_m": 14,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 12,
+        "emprise_max_pct": 85,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC3v": {
+        "hauteur_max_m": 14,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 12,
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 85,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4a": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 13,
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4av": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 13,
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 85,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4b": {
+        "hauteur_max_m": 19,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 16,
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4bv": {
+        "hauteur_max_m": 19,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 16,
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 85,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4c": {
+        "hauteur_max_m": 19,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 16,
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4cv": {
+        "hauteur_max_m": 19,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 16,
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 85,
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ],
+          "hauteur_egout_max_m": [
+            83
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4d": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "point_haut",
+        "emprise_max_pct": 75,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4dv": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "point_haut",
+        "emprise_max_pct": 10,
+        "pleine_terre_min_pct": 85,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC4e": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 13,
+        "emprise_max_pct": 75,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ],
+          "hauteur_egout_max_m": [
+            84
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      },
+      "UC5": {
+        "hauteur_max_m": 25,
+        "hauteur_point": "point_haut",
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 40,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ],
+          "emprise_max_pct": [
+            83
+          ],
+          "pleine_terre_min_pct": [
+            87
+          ]
+        }
+      }
+    }
+  }
+}

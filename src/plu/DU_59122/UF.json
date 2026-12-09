@@ -1,0 +1,139 @@
+{
+ "_doc": "Fiche établie depuis le texte extrait du règlement écrit (123 pages ; seule la page de garde, p.1, est en OCR et n'a pas servi). Pages = pages du PDF. Règlement sans titre de dispositions générales : chaque zone a son préambule (rappels) et ses 14 articles. Document de modification n°1 (délibération du 05/10/2022) : le texte extrait juxtapose parfois l'ancienne et la nouvelle valeur (« 2 m 1,50 m », « 10% 20% ») ; la seconde est retenue comme valeur modifiée (cohérente avec les exceptions voisines), à vérifier sur le PDF. Plans de zonage, fiches du patrimoine protégé et OAP (45 pages) non vus. Lu : zone UF, p.66 à 75.",
+ "document": {
+  "nom": "PLU de Cambrai, règlement écrit, modification n°1",
+  "partition": "DU_59122",
+  "gpu_doc_id": "7a75262e52555ccf20c8ea72f6823ff2",
+  "idurba": "59122_PLU_20221005",
+  "fichier": "59122_reglement_20221005.pdf",
+  "communes": [
+   "Cambrai"
+  ]
+ },
+ "zone": "UF",
+ "commune": "Cambrai",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone d'équipements : UFh médical et social, UFu pôle universitaire, UFl loisirs, tourisme et sport, UFp détente et loisirs ; périmètre (m2).",
+  "page": 66
+ },
+ "interdits": {
+  "texte": "Tout ce qui n'est pas admis à l'article 2.",
+  "page": 67
+ },
+ "destinations": {
+  "texte": "Équipements propres à chaque secteur ; UFu : enseignement, foyers, résidences universitaires et logements étudiants, services ; partout : habitations liées aux activités autorisées.",
+  "page": 67
+ },
+ "emprise": {
+  "regle": "80 % ; UFp 20 %",
+  "page": 71
+ },
+ "hauteur": {
+  "max_m": null,
+  "texte": "habitat R+2 ou R+1+combles ; autres constructions : UFp 9 m, UFh 30 m, UFl et UFu 17 m au point le plus haut",
+  "page": 72
+ },
+ "recul_voie": {
+  "regle": "à la limite d'emprise, au recul d'une construction voisine ou à 5 m minimum",
+  "min_m": null,
+  "page": 69
+ },
+ "limites_separatives": {
+  "regle": "L ≥ H/2 à l'égout, 3 m minimum",
+  "min_m": 3,
+  "page": 70
+ },
+ "entre_constructions": {
+  "regle": "4 m minimum",
+  "min_m": 4,
+  "page": 71
+ },
+ "vigilance": [
+  "Zone d'équipements : seule une habitation liée à l'équipement est admise (logements étudiants en UFu) (p.67).",
+  "Le libellé long du Géoportail est « UFu » : un seul libellé « UF » pour tous les secteurs.",
+  "Périmètres (m1) et (m2) : risques de mouvements de terrain, constructions sous réserve de mise en sécurité ; en (m2) infiltration des eaux pluviales interdite, rejet limité à 2 l/s/ha.",
+  "Éléments de patrimoine bâti et végétal repérés au plan (L.123-1-5 7°) : démolition soumise à déclaration ou permis de démolir, hauteur et gabarit non modifiables, façades d'origine à respecter ; arbres protégés à remplacer."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": 80,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": "R+2 ou R+1+C",
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "alignement, recul d'un voisin ou 5 m minimum",
+  "limites_retrait_min_m": 3,
+  "limites": "L ≥ H/2 à l'égout, 3 m minimum",
+  "entre_constructions_min_m": 4,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": "2 places par logement (1 en résidence universitaire)",
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    71
+   ],
+   "limites_retrait_min_m": [
+    70
+   ],
+   "entre_constructions_min_m": [
+    71
+   ]
+  },
+  "secteurs": {
+   "UFp": {
+    "emprise_max_pct": 20,
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "emprise_max_pct": [
+      71
+     ],
+     "hauteur_max_m": [
+      72
+     ]
+    }
+   },
+   "UFh": {
+    "hauteur_max_m": 30,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      72
+     ]
+    }
+   },
+   "UFl": {
+    "hauteur_max_m": 17,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      72
+     ]
+    }
+   },
+   "UFu": {
+    "hauteur_max_m": 17,
+    "hauteur_point": "point_haut",
+    "pages": {
+     "hauteur_max_m": [
+      72
+     ]
+    }
+   }
+  }
+ }
+}

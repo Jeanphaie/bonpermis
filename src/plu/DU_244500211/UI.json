@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement (105 pages, aucune page OCR, pas de dispositions générales séparées), sans plans de zonage ni OAP. Pages = pages du PDF (identiques à la pagination imprimée). Page de garde : le document ne prend pas en compte la modification simplifiée n°3 menée en parallèle.",
+  "document": {
+    "nom": "PLUi de la Communauté des Communes Giennoises, règlement (modification n°5)",
+    "partition": "DU_244500211",
+    "gpu_doc_id": "aa78dbb5ad934b38aae5e2e29ff5f5be",
+    "idurba": "244500211_PLUi_20260923",
+    "fichier": "244500211_reglement_20260923.pdf",
+    "approbation": "2026-09-23",
+    "communes": [
+      "Boismorand",
+      "Les Choux",
+      "Coullons",
+      "Gien",
+      "Langesse",
+      "Le Moulinet-sur-Solin",
+      "Nevoy",
+      "Poilly-lez-Gien",
+      "Saint-Brisson-sur-Loire",
+      "Saint-Gondon",
+      "Saint-Martin-sur-Ocre"
+    ]
+  },
+  "zone": "UI",
+  "commune": "PLUi des Giennoises (11 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités : UI et UIi (zones structurantes de Gien), UIa (artisanat, zones de proximité), UIc (zones commerciales, ZACOM du SCOT), UIm (méthaniseur).",
+    "page": 41
+  },
+  "interdits": {
+    "texte": "Habitations (sauf gardiennage intégré), exploitations agricoles hors UIm, nouveaux commerces hors UIc, cinémas, salles de spectacle, équipements sportifs, centres de congrès ; UIa : nouvelles industries et nouveaux entrepôts.",
+    "page": 42
+  },
+  "hauteur": {
+    "regle": "UI : 15 m, 49 m pour besoins exceptionnels ; UIa et UIc : 12 m",
+    "page": 43
+  },
+  "recul_voie": {
+    "regle": "10 m minimum de l'alignement",
+    "page": 44
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum, 10 m en limite d'une zone d'habitation",
+    "page": 44
+  },
+  "clotures": {
+    "texte": "2,50 m max ; grillage doublé d'une haie, soubassement de 30 cm possible.",
+    "page": 46
+  },
+  "espaces_libres": {
+    "texte": "Coefficient de biotope 0,4.",
+    "page": 47
+  },
+  "vigilance": [
+    "Pas de maison : seul un logement de gardien intégré au bâtiment d'activité est admis.",
+    "PPRI du Val de Loire (servitude) à Nevoy, Gien, Saint-Brisson-sur-Loire, Saint-Martin-sur-Ocre, Poilly-lez-Gien et Saint-Gondon : secteurs en « i » (UAai, UAbi, UAji, UBbi, UBei, UBhi, UBji, UIi) régis d'abord par le règlement du PPRI, qui peut réduire emprise, hauteur et clôtures."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum de l'alignement",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum, 10 m en limite d'une zone d'habitation",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": 0.3,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        44
+      ],
+      "limites_retrait_min_m": [
+        44
+      ],
+      "cloture_voie_max_m": [
+        46
+      ],
+      "cloture_limite_max_m": [
+        46
+      ],
+      "mur_plein_max_m": [
+        46
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            43
+          ]
+        }
+      },
+      "UIc": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            43
+          ]
+        }
+      },
+      "UIi": {
+        "hauteur_texte": "15 m (49 m pour besoins exceptionnels) ; PPRI prioritaire"
+      },
+      "UIm": {}
+    },
+    "hauteur_texte": "15 m ; 49 m pour des parties de bâtiments à besoins exceptionnels"
+  }
+}

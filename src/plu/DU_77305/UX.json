@@ -1,0 +1,154 @@
+{
+ "_doc": "Fiche établie le 09/12/2026 à partir du texte extrait du règlement écrit (85 pages ; seule la page de garde est en OCR ; pages citées = pages du PDF, décalées d'environ 2 par rapport à la pagination imprimée). Règlement ancien (articles 1 à 14, SHON, COS) : le COS (article 14) et la superficie minimale (article 5) ne sont plus applicables depuis la loi ALUR. Lus : vocation et articles 1, 2, 6 à 13 de la zone. Non lus : annexes (PPRI, Seveso, bruit, archéologie), documents graphiques.",
+ "document": {
+  "nom": "PLU de Montereau-Fault-Yonne, règlement écrit (élaboration 2007, modification 2008)",
+  "partition": "DU_77305",
+  "gpu_doc_id": "97785c5bca0b22151d23881cb771f956",
+  "idurba": "77305_PLU_20071217",
+  "fichier": "77305_reglement_20071217.pdf",
+  "approbation": "2007-12-17",
+  "communes": [
+   "Montereau-Fault-Yonne"
+  ]
+ },
+ "zone": "UX",
+ "commune": "Montereau-Fault-Yonne",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Activités : UXa et UXa1 terrains industriels (port), UXb tissu mixte dont l'extension est admise, UXc grands bâtiments industriels, UXd ancienne ZAC de la Sucrerie (commerces)",
+  "page": 43
+ },
+ "conditions": {
+  "texte": "habitation réservée au gardiennage, sauf en UXb où elle n'est pas limitée ; extension mesurée des habitations existantes",
+  "pages": [
+   44,
+   45
+  ]
+ },
+ "hauteur": {
+  "texte": "UXa, UXa1, UXc 20 m (12 m le long de la RD403) ; UXb et UXd 12 m",
+  "page": 49
+ },
+ "vigilance": [
+  "PPRI de la Seine et de l'Yonne (approuvé le 31/12/2002) : il prime ; il limite notamment l'emprise au sol par zone de couleur (rappels en nota des articles 9).",
+  "Règlement de 2007 modifié en 2008 encore en vigueur au Géoportail : vérifier qu'aucune procédure plus récente (modification, PLUi) ne s'applique.",
+  "Les règles d'implantation distinguent les façades avec baies principales (8 m) et les façades aveugles ou à jours (3 m).",
+  "Aucune hauteur de clôture fixée dans cette zone (sauf mention) : clôtures soumises à déclaration préalable.",
+  "Périmètres Seveso (Butagaz, Francengrais) sur une partie de la zone : habitation interdite en zone 1.",
+  "UXb : habitation admise sans condition de gardiennage (p.45) : maison possible ; ailleurs gardien seulement."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": null,
+  "limites_retrait_min_m": null,
+  "limites": null,
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {},
+  "secteurs": {
+   "UXa": {
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 20,
+    "recul_voie_min_m": 5,
+    "limites_retrait_min_m": 6,
+    "pages": {
+     "emprise_max_pct": [
+      48
+     ],
+     "hauteur_max_m": [
+      49
+     ],
+     "recul_voie_min_m": [
+      47
+     ],
+     "limites_retrait_min_m": [
+      47
+     ]
+    }
+   },
+   "UXa1": {
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 20,
+    "recul_voie_min_m": 5,
+    "limites_retrait_min_m": 6,
+    "pages": {
+     "emprise_max_pct": [
+      48
+     ],
+     "hauteur_max_m": [
+      49
+     ],
+     "recul_voie_min_m": [
+      47
+     ],
+     "limites_retrait_min_m": [
+      47
+     ]
+    }
+   },
+   "UXb": {
+    "habitation_neuve": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 12,
+    "limites_retrait_min_m": 2.5,
+    "recul_voie": "prolongement des constructions de la rue",
+    "pages": {
+     "emprise_max_pct": [
+      48
+     ],
+     "hauteur_max_m": [
+      49
+     ],
+     "limites_retrait_min_m": [
+      47
+     ]
+    }
+   },
+   "UXc": {
+    "hauteur_max_m": 20,
+    "limites_retrait_min_m": 2.5,
+    "pages": {
+     "hauteur_max_m": [
+      49
+     ],
+     "limites_retrait_min_m": [
+      47
+     ]
+    }
+   },
+   "UXd": {
+    "hauteur_max_m": 12,
+    "limites_retrait_min_m": 4,
+    "pages": {
+     "hauteur_max_m": [
+      49
+     ],
+     "limites_retrait_min_m": [
+      47,
+      48
+     ]
+    }
+   }
+  }
+ }
+}

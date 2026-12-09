@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (116 pages, aucune page OCR). Pages = pages du PDF (pagination imprimée + 1). Règlement ancien format (articles 1 à 16). La page de garde mentionne la délibération du 15/12/2023 alors que l'idurba est daté du 29/06/2026 : une procédure plus récente a pu modifier le texte sans changer la page de garde. Zone UB lue p.22 à 33.",
+  "document": {
+    "nom": "PLU de Saintes, pièce 3.1 règlement écrit (modifications n° 4 et 5 du 15/12/2023)",
+    "partition": "DU_17415",
+    "gpu_doc_id": "0bbd62ac2f2674224a78c926621070ea",
+    "idurba": "17415_PLU_20260629",
+    "fichier": "17415_reglement_20260629.pdf",
+    "communes": [
+      "Saintes"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Saintes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat, commerces et services en ordre continu ou discontinu. Secteurs : UBa (pavillonnaire cheminot), UBb (pavillonnaire d'après-guerre), UBc (pavillonnaire récent), UBh (extensions des hameaux)",
+    "page": 22
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation (sauf art. 2), carrières, camping et caravanes, HLL et PRL, démolition des éléments bâtis repérés",
+    "page": 22
+  },
+  "recul_voie": {
+    "regle": "marges graphiques ; à défaut à l'alignement ou à 5 m minimum ; alignement sur une construction voisine admis ; extensions dans l'alignement de l'existant ; pas de recul pour les piscines ; UBa : mur de clôture sur rue si retrait",
+    "page": 26
+  },
+  "limites_separatives": {
+    "regle": "en limite, ou retrait au moins égal à la moitié de la différence d'altitude (L=H/2), 3 m minimum ; UBa : sur au moins une limite aboutissant à la voie ; piscines non couvertes et abris de jardin libres",
+    "page": 27,
+    "min_m": 3
+  },
+  "emprise": {
+    "regle": "non réglementée (seulement réduction en corridor écologique)",
+    "page": 27
+  },
+  "hauteur": {
+    "regle": "UBa et UBh 7 m, UBb 12 m, UBc 9 m à l'égout ; pas plus de 3 m au-dessus de la construction adjacente la plus haute",
+    "mesure": "mesurée du niveau moyen du terrain naturel aux extrémités de la construction jusqu'à l'égout du toit ; terrain en contrebas de la voie, façade dans une bande de 10 m : mesurée depuis le niveau de la voie",
+    "page": 28
+  },
+  "toiture": {
+    "texte": "constructions neuves d'habitation : toit à un ou deux versants d'environ 30 %, tuiles creuses de terre cuite, rives à la saintongeaise ; architecture contemporaine admise avec d'autres dispositions si elle ne porte pas atteinte aux lieux",
+    "pages": [
+      29,
+      31
+    ]
+  },
+  "clotures": {
+    "texte": "murs et portails anciens conservés ; clôtures en harmonie avec les clôtures voisines, passages pour la petite faune ; pas de hauteur chiffrée",
+    "page": 30
+  },
+  "stationnement": {
+    "texte": "non chiffré : stationnement adapté aux besoins, hors voies (vélos 0,75 à 1,5 m² par logement)",
+    "page": 32
+  },
+  "vigilance": [
+    "PPR inondation (Charente) et PPR anciennes carrières souterraines sur une partie de la ville : vérifier les annexes.",
+    "Secteurs de corridors écologiques (trame graphique) : emprise réduite d'un tiers si un coefficient existe, clôtures perméables, haies à moins de 5 m des zones N.",
+    "Prescriptions archéologiques possibles (arrêté en annexe).",
+    "Aucune hauteur de clôture chiffrée en zones d'habitat : clôtures « en harmonie » avec l'environnement, appréciation du service instructeur.",
+    "Pas d'emprise maximale : seuls hauteur et retraits limitent la densité."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m minimum (ou alignement d'un voisin)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 minimum 3 m ; UBa sur au moins une limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "1 ou 2 versants d'environ 30 %, tuiles creuses ; contemporain admis",
+    "stationnement_logement": "non chiffré : stationnement adapté aux besoins, hors voies (vélos 0,75 à 1,5 m² par logement)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        27
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            28
+          ]
+        }
+      },
+      "UBb": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            28
+          ]
+        }
+      },
+      "UBc": {
+        "hauteur_max_m": 9,
+        "pages": {
+          "hauteur_max_m": [
+            28
+          ]
+        }
+      },
+      "UBh": {
+        "hauteur_max_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            28
+          ]
+        }
+      }
+    }
+  }
+}

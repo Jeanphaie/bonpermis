@@ -1,0 +1,154 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (233 pages, pages OCR 186 à 188 seulement, annexes non utilisées). Pages = pages du PDF (la pagination imprimée vaut page PDF + 2). Lus : article de la zone 1, 2, 4, extraits de 5 (toitures, clôtures), 6 (surfaces perméables), 7 (normes logement). Zone UD lue p.70 à 80.",
+  "document": {
+    "nom": "PLU de Menton, règlement écrit (révision, septembre 2025)",
+    "partition": "DU_06083",
+    "gpu_doc_id": "7f1b48b1cfb1cbe76ff6a3a1e4a6fc2a",
+    "idurba": "06083_PLU_20260122",
+    "fichier": "06083_reglement_20260122.pdf",
+    "approbation": "2026-01-22",
+    "communes": [
+      "Menton"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Menton",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat pavillonnaire de faible densité à valeur paysagère ; secteur UDp = secteur déjà urbanisé (loi ELAN), non densifiable en l'absence de SCoT",
+    "page": 70
+  },
+  "destinations": {
+    "texte": "UD : logement autorisé sans condition. UDp : logement sous condition, sans logement supplémentaire : surélévation dans la limite des hauteurs, extension si l'habitation existante dépasse 40 m² de SDP, extension inférieure à 30 % de la SDP existante et 120 m² de SDP au total après travaux, annexes si l'habitation dépasse 70 m².",
+    "pages": [
+      71,
+      72,
+      73
+    ]
+  },
+  "restanques": {
+    "texte": "Sur les sites de restanques : terrassements au strict minimum, dénivelés en terrasses et murs de même échelle, piscines intégrées dans une planche de restanque, mur de soutènement 2 m maximum",
+    "page": 72
+  },
+  "recul_voie": {
+    "regle": "3 m minimum ; annexes à l'alignement admises (pans coupés) ; piscines à 3 m",
+    "page": 74,
+    "min_m": 3
+  },
+  "limites_separatives": {
+    "regle": "constructions principales, balcons compris, à 5 m minimum ; annexes en limite ; piscines à 4 m",
+    "page": 74,
+    "min_m": 5
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum (sauf entre deux annexes)",
+    "page": 75,
+    "min_m": 4
+  },
+  "emprise": {
+    "regle": "15 % de l'unité foncière",
+    "page": 75,
+    "max_pct": 15
+  },
+  "hauteur": {
+    "regle": "7 m de hauteur frontale à l'égout ou sous acrotère, R+1+combles",
+    "mesure": "hauteur frontale (différence entre point le plus haut et point le plus bas de la construction, murs de soutènement attenants compris) mesurée depuis le terrain naturel apparent ou excavé jusqu'à l'égout du toit ou sous l'acrotère (lexique p.172)",
+    "max_m": 7,
+    "annexes_max_m": 3,
+    "page": 75
+  },
+  "toiture": {
+    "texte": "toitures à pans : 2 pans minimum, pente 30 % maximum, tuiles ; terrasses tropéziennes interdites ; toitures terrasses végétalisées ou portant des panneaux sur 50 % au moins, teinte claire ou tuile ; annexes : 1 pente ou terrasse accessible admises",
+    "page": 77
+  },
+  "clotures": {
+    "texte": "2 m maximum sur voie et en limite ; sur voie : haie vive, barreaudage à claire-voie vertical ou mur bahut de 0,50 m maximum surmonté d'une claire-voie ; en limite : idem ou grillage à larges mailles ; pan coupé de 5 m à l'angle de deux voies",
+    "page": 77
+  },
+  "espaces_verts": {
+    "texte": "75 % de surfaces perméables dont deux tiers en pleine terre (soit 50 % du terrain)",
+    "page": 78
+  },
+  "stationnement": {
+    "texte": "1 place par 50 m² de surface de plancher (1 place par logement aidé L.151-34)",
+    "page": 80
+  },
+  "vigilance": [
+    "Menton est commune littorale (loi Littoral) et couverte par la DTA des Alpes-Maritimes.",
+    "PPR mouvements de terrain (2001, PAC 2014 et carte d'aléas 2016) et PPR sismique (2025), porter à connaissance submersion marine 2017 : vérifier les annexes risques (p.9).",
+    "Hauteur exprimée en hauteur frontale à l'égout ou sous l'acrotère, murs de soutènement attenants compris : sur terrain en pente la contrainte est forte.",
+    "Arbres : tout abattage d'arbre interdit sauf état sanitaire ou danger, remplacement obligatoire (olivier ou agrumier remplacé à l'identique).",
+    "Secteur UDp : aucune maison neuve, extension plafonnée à 120 m² de SDP au total.",
+    "Restanques : contraintes de terrassement et de piscine (p.72)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 15,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum, annexes à l'alignement admises",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum pour les constructions principales, annexes en limite admises",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 50,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "conditions",
+    "pente_toit": "2 pans minimum, 30 % maximum, tuiles ; terrasse végétalisée ou solaire sur 50 %",
+    "stationnement_logement": "1 place par 50 m² de surface de plancher (1 place par logement aidé L.151-34)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        75
+      ],
+      "hauteur_max_m": [
+        75
+      ],
+      "annexe_hauteur_max_m": [
+        75
+      ],
+      "recul_voie_min_m": [
+        74
+      ],
+      "limites_retrait_min_m": [
+        74
+      ],
+      "entre_constructions_min_m": [
+        75
+      ],
+      "pleine_terre_min_pct": [
+        78
+      ],
+      "cloture_voie_max_m": [
+        77
+      ],
+      "cloture_limite_max_m": [
+        77
+      ],
+      "mur_plein_max_m": [
+        77
+      ],
+      "piscine_limite_min_m": [
+        74
+      ]
+    },
+    "secteurs": {
+      "UDp": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "pages": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (233 pages, pages OCR 186 à 188 seulement, annexes non utilisées). Pages = pages du PDF (la pagination imprimée vaut page PDF + 2). Lus : article de la zone 1, 2, 4, extraits de 5 (toitures, clôtures), 6 (surfaces perméables), 7 (normes logement). Zone UZ : lus articles 1, 2 et 4 (p.134 à 137).",
+  "document": {
+    "nom": "PLU de Menton, règlement écrit (révision, septembre 2025)",
+    "partition": "DU_06083",
+    "gpu_doc_id": "7f1b48b1cfb1cbe76ff6a3a1e4a6fc2a",
+    "idurba": "06083_PLU_20260122",
+    "fichier": "06083_reglement_20260122.pdf",
+    "approbation": "2026-01-22",
+    "communes": [
+      "Menton"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Menton",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités : UZa zone artisanale de Saint-Roman, UZb activités du Haut-Careï, UZc zone commerciale du Haut-Careï",
+    "page": 133
+  },
+  "destinations": {
+    "texte": "Logement seulement en UZa et UZb pour un gardiennage permanent, intégré au bâtiment d'activité, 100 m² maximum ; interdit en UZc.",
+    "pages": [
+      134,
+      135,
+      136,
+      137
+    ]
+  },
+  "hauteur_mesure": "hauteur frontale (différence entre point le plus haut et point le plus bas de la construction, murs de soutènement attenants compris) mesurée depuis le terrain naturel apparent ou excavé jusqu'à l'égout du toit ou sous l'acrotère (lexique p.172)",
+  "vigilance": [
+    "Menton est commune littorale (loi Littoral) et couverte par la DTA des Alpes-Maritimes.",
+    "PPR mouvements de terrain (2001, PAC 2014 et carte d'aléas 2016) et PPR sismique (2025), porter à connaissance submersion marine 2017 : vérifier les annexes risques (p.9).",
+    "UZc : emprise non réglementée, hauteur 28,50 m, pas de surélévation des bâtiments existants (p.137)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum ; piscines 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        136
+      ],
+      "piscine_limite_min_m": [
+        136
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            137
+          ],
+          "hauteur_max_m": [
+            137
+          ],
+          "recul_voie_min_m": [
+            136
+          ]
+        }
+      },
+      "UZb": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            137
+          ],
+          "hauteur_max_m": [
+            137
+          ],
+          "recul_voie_min_m": [
+            136
+          ]
+        }
+      },
+      "UZc": {
+        "hauteur_max_m": 28.5,
+        "pages": {
+          "hauteur_max_m": [
+            137
+          ]
+        }
+      }
+    }
+  }
+}

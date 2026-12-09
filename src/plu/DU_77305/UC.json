@@ -1,0 +1,117 @@
+{
+ "_doc": "Fiche établie le 09/12/2026 à partir du texte extrait du règlement écrit (85 pages ; seule la page de garde est en OCR ; pages citées = pages du PDF, décalées d'environ 2 par rapport à la pagination imprimée). Règlement ancien (articles 1 à 14, SHON, COS) : le COS (article 14) et la superficie minimale (article 5) ne sont plus applicables depuis la loi ALUR. Lus : vocation et articles 1, 2, 6 à 13 de la zone. Non lus : annexes (PPRI, Seveso, bruit, archéologie), documents graphiques.",
+ "document": {
+  "nom": "PLU de Montereau-Fault-Yonne, règlement écrit (élaboration 2007, modification 2008)",
+  "partition": "DU_77305",
+  "gpu_doc_id": "97785c5bca0b22151d23881cb771f956",
+  "idurba": "77305_PLU_20071217",
+  "fichier": "77305_reglement_20071217.pdf",
+  "approbation": "2007-12-17",
+  "communes": [
+   "Montereau-Fault-Yonne"
+  ]
+ },
+ "zone": "UC",
+ "commune": "Montereau-Fault-Yonne",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Habitat individuel discontinu (lotissements) ; UCa activités mêlées à l'habitat (zone rouge du PPRI), UCb Surville, UCc Prieuré Saint-Martin (architecture à préserver), UCd et UCe anciennes zones NA",
+  "page": 22
+ },
+ "interdits": {
+  "texte": "UCa, UCb : carrières, bâtiments agricoles, camping, installations classées ; UCc, UCd, UCe : tout ce qui n'est pas admis à l'article 2",
+  "page": 22
+ },
+ "conditions": {
+  "texte": "activités de 200 m² de SHON au plus (sauf commerces en UCb)",
+  "page": 23
+ },
+ "emprise": {
+  "regle": "30 % (40 % avec locaux commerciaux ou artisanaux)",
+  "page": 25
+ },
+ "hauteur": {
+  "texte": "10 m au total, R+1+combles ; rez-de-chaussée à 0,60 m max au-dessus du point haut du terrain naturel",
+  "page": 25
+ },
+ "clotures": {
+  "texte": "UCc seulement : 1 m sur rue (muret enduit ou haie) et entre parcelles (grillage) ; ailleurs pas de hauteur fixée",
+  "page": 26
+ },
+ "espaces_libres": {
+  "texte": "1 arbre de haute tige par 100 m² non construit ; 12 % d'espaces verts communs dans les opérations de plus de 5 logements",
+  "page": 28
+ },
+ "stationnement": {
+  "texte": "2 places par logement, 1 si logement social aidé",
+  "page": 27
+ },
+ "vigilance": [
+  "PPRI de la Seine et de l'Yonne (approuvé le 31/12/2002) : il prime ; il limite notamment l'emprise au sol par zone de couleur (rappels en nota des articles 9).",
+  "Règlement de 2007 modifié en 2008 encore en vigueur au Géoportail : vérifier qu'aucune procédure plus récente (modification, PLUi) ne s'applique.",
+  "Les règles d'implantation distinguent les façades avec baies principales (8 m) et les façades aveugles ou à jours (3 m).",
+  "Aucune hauteur de clôture fixée dans cette zone (sauf mention) : clôtures soumises à déclaration préalable.",
+  "Maison neuve possible ; secteur UCa en zone rouge du PPRI (constructions très limitées)."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": 30,
+  "hauteur_max_m": 10,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": "R+1+C",
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 5,
+  "recul_voie": "5 m minimum, marge traitée en jardin",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite (façade aveugle ou à jours) ou en retrait de 8 m si baies principales, 3 m sinon",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": "interdit",
+  "pente_toit": "habitation individuelle : versants de 35° à 45° (UCc : 2 versants à 45°), débord de 30 cm max",
+  "stationnement_logement": "2 places par logement (1 si logement social aidé)",
+  "valeurs_au_plan": [],
+  "pages": {
+   "emprise_max_pct": [
+    25
+   ],
+   "hauteur_max_m": [
+    25
+   ],
+   "recul_voie_min_m": [
+    24
+   ],
+   "limites_retrait_min_m": [
+    24
+   ]
+  },
+  "secteurs": {
+   "UCa": {},
+   "UCb": {},
+   "UCc": {
+    "cloture_voie_max_m": 1,
+    "cloture_limite_max_m": 1,
+    "pente_toit": "2 versants à 45°, petite tuile plate, sans débord sur pignon",
+    "pages": {
+     "cloture_voie_max_m": [
+      26
+     ],
+     "cloture_limite_max_m": [
+      26
+     ]
+    }
+   },
+   "UCd": {},
+   "UCe": {}
+  }
+ }
+}

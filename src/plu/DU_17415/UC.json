@@ -1,0 +1,99 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (116 pages, aucune page OCR). Pages = pages du PDF (pagination imprimée + 1). Règlement ancien format (articles 1 à 16). La page de garde mentionne la délibération du 15/12/2023 alors que l'idurba est daté du 29/06/2026 : une procédure plus récente a pu modifier le texte sans changer la page de garde. Zone UC lue p.34 à 42.",
+  "document": {
+    "nom": "PLU de Saintes, pièce 3.1 règlement écrit (modifications n° 4 et 5 du 15/12/2023)",
+    "partition": "DU_17415",
+    "gpu_doc_id": "0bbd62ac2f2674224a78c926621070ea",
+    "idurba": "17415_PLU_20260629",
+    "fichier": "17415_reglement_20260629.pdf",
+    "communes": [
+      "Saintes"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Saintes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat collectif et individuel groupé, commerces et services. UCa : grands ensembles (rénovation urbaine) ; UCb : maisons de ville et habitat intermédiaire en continu",
+    "page": 34
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation (sauf art. 2), constructions agricoles, carrières, camping et caravanes, HLL et PRL",
+    "page": 34
+  },
+  "recul_voie": {
+    "regle": "marges graphiques ; à défaut alignement ou 5 m minimum ; alignement sur un voisin admis ; pas de recul pour les piscines",
+    "page": 38
+  },
+  "limites_separatives": {
+    "regle": "en limite ou L=H/2 minimum 3 m ; UCb : sur au moins une limite aboutissant à la voie ; piscines non couvertes et abris libres",
+    "page": 39,
+    "min_m": 3
+  },
+  "emprise": {
+    "regle": "UCb : 50 % maximum sauf terrains de moins de 250 m² ; UCa non réglementée",
+    "page": 39
+  },
+  "hauteur": {
+    "regle": "UCa : inférieure aux plus hautes constructions existantes de la zone ; UCb : 3 m au plus au-dessus de la construction proche la plus haute, 9 m à l'égout maximum",
+    "mesure": "mesurée du niveau moyen du terrain naturel aux extrémités de la construction jusqu'à l'égout du toit ; terrain en contrebas de la voie, façade dans une bande de 10 m : mesurée depuis le niveau de la voie",
+    "page": 40
+  },
+  "stationnement": {
+    "texte": "non chiffré : stationnement adapté aux besoins, hors voies (vélos 0,75 à 1,5 m² par logement)",
+    "page": 41
+  },
+  "vigilance": [
+    "PPR inondation (Charente) et PPR anciennes carrières souterraines sur une partie de la ville : vérifier les annexes.",
+    "Secteurs de corridors écologiques (trame graphique) : emprise réduite d'un tiers si un coefficient existe, clôtures perméables, haies à moins de 5 m des zones N.",
+    "Prescriptions archéologiques possibles (arrêté en annexe).",
+    "Aucune hauteur de clôture chiffrée en zones d'habitat : clôtures « en harmonie » avec l'environnement, appréciation du service instructeur."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L=H/2 minimum 3 m ; UCb sur au moins une limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "1 ou 2 versants d'environ 30 %, tuiles creuses ; contemporain admis",
+    "stationnement_logement": "non chiffré : stationnement adapté aux besoins, hors voies (vélos 0,75 à 1,5 m² par logement)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        39
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "pages": {}
+      },
+      "UCb": {
+        "hauteur_max_m": 9,
+        "emprise_texte": "50 % maximum, sauf terrains de moins de 250 m²",
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "_doc": "Fiche zone Ui du PLU de Ploemeur. Secteurs Uia, Uib (Uiba), Uip. Texte extrait (sans OCR) : dispositions générales p.4 à 33 en partie (densité, loi Littoral, submersion, coefficient de biotope), chapitre de la zone articles 1, 2, 5 à 13 (articles 3, 4, 14 à 16 non lus), annexe 1 stationnement p.149. Non lus : annexes 2 (protection architecturale des secteurs indicés p) et 3 (préconisations clôtures), OAP, règlement du PPRL (annexe OCR).",
+  "document": {
+    "nom": "PLU de Ploemeur, règlement écrit (modification du 27/05/2025)",
+    "partition": "DU_56162",
+    "gpu_doc_id": "0435b7b6b6a9155835d47eee977fd4b2",
+    "idurba": "56162_PLU_20250527",
+    "fichier": "56162_reglement_20250527.pdf",
+    "approbation": "2025-05-27",
+    "communes": [
+      "Ploemeur"
+    ]
+  },
+  "zone": "Ui",
+  "commune": "Ploemeur",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques ; Uib et Uiba zones d'activités en mutation pouvant accueillir des logements ; Uip activités portuaires",
+    "page": 64
+  },
+  "interdits": {
+    "texte": "Hors Uib : habitation sauf logement de fonction de 35 m² intégré au bâtiment d'activités ; Uip : constructions non portuaires",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m de l'emprise (15 m pour ICPE à autorisation) ou marge portée au plan ; Uib : habitations, bureaux, commerces possibles en limite",
+    "page": 67
+  },
+  "limites_separatives": {
+    "regle": "H/2 au point le plus haut, 5 m minimum (2 m avec mur coupe-feu) ; ICPE 20 ou 50 m des zones d'habitat",
+    "min_m": 5,
+    "page": 68
+  },
+  "emprise": {
+    "regle": "Uia et Uib 70 % ; Uip 25 %",
+    "page": 68
+  },
+  "hauteur": {
+    "regle": "Uia : selon les besoins ; Uib 15 m (R+3+attique) ; Uiba 10 m ; Uip 12 m",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "clotures": {
+    "texte": "Uia et Uip : barreaudage ou grillage de 1,80 m doublé de haies ; Uib : comme les zones d'habitat (1,50 m sur voie, 1,80 m en limite)",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "vigilance": [
+    "Commune littorale : bande des 100 m inconstructible hors espaces urbanisés, extension limitée dans les espaces proches du rivage (dispositions générales 21, p.18-19).",
+    "Submersion marine : zones basses cartographiées (annexe 4) et PPRL annexé ; projets refusables ou soumis à prescriptions (R111-2) (p.13-18).",
+    "Uib et Uiba : logements admis (opérations mixtes) ; Uia et Uip : pas de maison."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "5 m de l'emprise (15 m pour ICPE à autorisation) ou marge du plan",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 min 5 m (2 m avec mur coupe-feu)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        68
+      ],
+      "cloture_voie_max_m": [
+        70
+      ],
+      "cloture_limite_max_m": [
+        70
+      ]
+    },
+    "secteurs": {
+      "Uia": {
+        "emprise_max_pct": 70,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ]
+        }
+      },
+      "Uip": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ]
+        }
+      },
+      "Uib": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+3+attique",
+        "recul_voie": "habitation, bureaux, commerces : en limite d'emprise possible",
+        "pleine_terre_min_pct": 7.5,
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 1.0,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ],
+          "pleine_terre_min_pct": [
+            27
+          ],
+          "cloture_voie_max_m": [
+            70
+          ],
+          "cloture_limite_max_m": [
+            71
+          ],
+          "mur_plein_max_m": [
+            70
+          ]
+        }
+      },
+      "Uiba": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "recul_voie": "habitation, bureaux, commerces : en limite d'emprise possible",
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.8,
+        "mur_plein_max_m": 1.0,
+        "pages": {
+          "emprise_max_pct": [
+            68
+          ],
+          "hauteur_max_m": [
+            68
+          ],
+          "cloture_voie_max_m": [
+            70
+          ],
+          "cloture_limite_max_m": [
+            71
+          ],
+          "mur_plein_max_m": [
+            70
+          ]
+        }
+      }
+    }
+  }
+}

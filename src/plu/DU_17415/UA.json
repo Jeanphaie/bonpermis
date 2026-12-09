@@ -1,0 +1,121 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (116 pages, aucune page OCR). Pages = pages du PDF (pagination imprimée + 1). Règlement ancien format (articles 1 à 16). La page de garde mentionne la délibération du 15/12/2023 alors que l'idurba est daté du 29/06/2026 : une procédure plus récente a pu modifier le texte sans changer la page de garde. Zone UA lue p.11 à 21.",
+  "document": {
+    "nom": "PLU de Saintes, pièce 3.1 règlement écrit (modifications n° 4 et 5 du 15/12/2023)",
+    "partition": "DU_17415",
+    "gpu_doc_id": "0bbd62ac2f2674224a78c926621070ea",
+    "idurba": "17415_PLU_20260629",
+    "fichier": "17415_reglement_20260629.pdf",
+    "communes": [
+      "Saintes"
+    ]
+  },
+  "zone": "UA",
+  "commune": "Saintes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu historique à vocation d'habitat, petit artisanat, commerce et services, en ordre continu. Secteurs : UAa (règlement du PSMV), UAb (centre historique élargi), UAc (faubourgs), UAh (cœurs historiques des hameaux)",
+    "page": 11
+  },
+  "interdits": {
+    "texte": "ICPE soumises à autorisation (sauf art. 2), constructions agricoles en UAa et UAb, carrières, camping et caravanes, HLL et PRL, démolition des éléments bâtis repérés",
+    "page": 11
+  },
+  "recul_voie": {
+    "regle": "marges des documents graphiques ; à défaut, constructions principales à l'alignement pour tous leurs niveaux, ou alignées sur une construction voisine en retrait ; libre pour annexes, piscines, opérations d'îlot",
+    "page": 15
+  },
+  "limites_separatives": {
+    "regle": "sur au moins une limite séparative aboutissant à la voie ; extensions dans le prolongement du retrait existant ; piscines non couvertes et abris de jardin libres",
+    "page": 15
+  },
+  "emprise": {
+    "regle": "non réglementée (seulement réduction en corridor écologique)",
+    "page": 16
+  },
+  "hauteur": {
+    "regle": "UAb : 15 m à l'égout si la distance à l'alignement opposé dépasse 15 m, sinon 12 m ; UAc 9 m ; UAh 6 m ; jamais plus de 3 m au-dessus de la construction adjacente la plus haute",
+    "mesure": "mesurée du niveau moyen du terrain naturel aux extrémités de la construction jusqu'à l'égout du toit ; terrain en contrebas de la voie, façade dans une bande de 10 m : mesurée depuis le niveau de la voie",
+    "page": 16
+  },
+  "toiture": {
+    "texte": "respect de la couverture initiale (matériaux, pentes), rives à la saintongeaise ; toiture végétalisée admise",
+    "pages": [
+      17,
+      18
+    ]
+  },
+  "clotures": {
+    "texte": "murs et portails anciens conservés ; clôtures en harmonie avec l'environnement, teintes foncées pour les éléments peints ; pas de hauteur chiffrée",
+    "pages": [
+      18,
+      19
+    ]
+  },
+  "stationnement": {
+    "texte": "non chiffré : stationnement adapté aux besoins, hors voies (vélos 0,75 à 1,5 m² par logement)",
+    "page": 20
+  },
+  "vigilance": [
+    "PPR inondation (Charente) et PPR anciennes carrières souterraines sur une partie de la ville : vérifier les annexes.",
+    "Secteurs de corridors écologiques (trame graphique) : emprise réduite d'un tiers si un coefficient existe, clôtures perméables, haies à moins de 5 m des zones N.",
+    "Prescriptions archéologiques possibles (arrêté en annexe).",
+    "Aucune hauteur de clôture chiffrée en zones d'habitat : clôtures « en harmonie » avec l'environnement, appréciation du service instructeur.",
+    "UAa : c'est le règlement du PSMV (Site Patrimonial Remarquable) qui s'applique, non fourni ici : avis ABF obligatoire.",
+    "UAh : bande végétalisée de 5 m au contact des zones A ou N (p.21)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement obligatoire (ou alignement d'un voisin en retrait)",
+    "limites_retrait_min_m": null,
+    "limites": "sur au moins une limite séparative aboutissant à la voie",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "respect des pentes existantes, tuiles, rives saintongeaises",
+    "stationnement_logement": "non chiffré : stationnement adapté aux besoins, hors voies (vélos 0,75 à 1,5 m² par logement)",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UAa": {
+        "pages": {}
+      },
+      "UAb": {
+        "hauteur_max_m": null,
+        "pages": {}
+      },
+      "UAc": {
+        "hauteur_max_m": 9,
+        "pages": {
+          "hauteur_max_m": [
+            16
+          ]
+        }
+      },
+      "UAh": {
+        "hauteur_max_m": 6,
+        "pages": {
+          "hauteur_max_m": [
+            16
+          ]
+        }
+      }
+    }
+  }
+}

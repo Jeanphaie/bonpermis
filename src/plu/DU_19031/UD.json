@@ -1,0 +1,121 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (152 pages). Le texte extrait était encodé (police à glyphes décalés) : il a été décodé par script, les chiffres et mots se lisent bien mais quelques accents restent faux ; aucune page OCR. Pages = pages du PDF (pagination imprimée + 1). Hauteur : mesurée depuis le terrain naturel avant travaux, à l'égout du toit, en tout point de chaque façade sur terrain en pente (p.14). L'idurba (09/10/2025) est postérieur au fichier (02/04/2025) : une procédure plus récente a pu modifier le texte. Zone UD lue p.55 à 65 (articles 1, 6, 7, 9, 10, extraits 11 et 13).",
+  "document": {
+    "nom": "PLU de Brive-la-Gaillarde, règlement écrit (modification n° 2, télétransmis le 07/04/2025)",
+    "partition": "DU_19031",
+    "gpu_doc_id": "92d9ee55ef8de4a93f5f3730ae7da2f4",
+    "idurba": "19031_PLU_20251009",
+    "fichier": "19031_reglement_20250402.pdf",
+    "communes": [
+      "Brive-la-Gaillarde"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Brive-la-Gaillarde",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extensions de la seconde moitié du XXe siècle : collectifs, commerces, surtout pavillonnaire ; sous-secteur UDsc où le commerce est interdit",
+    "page": 55
+  },
+  "recul_voie": {
+    "regle": "alignement des voisins, recul de 20 m au plus ; hors agglomération : 35 m (habitations) des RD1089, RD38, RD920, 10 m des RD de 2e catégorie",
+    "page": 58
+  },
+  "limites_separatives": {
+    "regle": "en limite latérale ou L=H/2 minimum 3 m ; fond 3,50 m en limite, sinon L=H/2 minimum 3 m ; piscines 1 m",
+    "pages": [
+      58,
+      59
+    ]
+  },
+  "emprise": {
+    "regle": "65 % (75 % pour les équipements)",
+    "page": 60,
+    "max_pct": 65
+  },
+  "hauteur": {
+    "regle": "12 m à l'égout (R+3+combles) ; 9 m en limite séparative sauf voisin plus haut ; terrain en pente : plafond parallèle à la pente à 12 m",
+    "page": 60,
+    "max_m": 12
+  },
+  "toiture": {
+    "texte": "pentes symétriques de 35° minimum (70 %), tuiles ou couverture métallique ; toitures terrasses admises si accessibles ou plantées ; annexes avec pente plus faible",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "clotures": {
+    "texte": "sur rue : grille sur mur bahut de 0,50 à 0,80 m doublée d'une haie ; murs en limite en moellons ou enduits deux faces, 2 m maximum ; clôtures 2 m maximum",
+    "page": 62
+  },
+  "espaces_verts": {
+    "texte": "30 % d'espaces verts",
+    "page": 64
+  },
+  "vigilance": [
+    "PPR inondation (Corrèze) sur une partie de la ville ; aléa mouvement de terrain sans PPR, préconisations p.14 ; déblais et remblais limités à 1 m en aléa mouvement de terrain dans certaines zones.",
+    "Construction en fond de parcelle : 3,50 m maximum au faîtage ou à l'acrotère si elle jouxte la limite de fond, sinon L=H/2 minimum 3 m.",
+    "Piscines de plein air : bassin à 1 m minimum des limites séparatives.",
+    "Éléments de patrimoine ou de paysage identifiés au plan (L.123-1-5) : déclaration préalable ou permis de démolir.",
+    "UDsc : mêmes règles, commerce interdit (p.55)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 65,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement des voisins, recul de 20 m maximum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite latérale ou L=H/2 minimum 3 m ; fond 3,50 m de haut en limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "35° minimum (70 %), terrasses accessibles ou plantées",
+    "stationnement_logement": "1 place par habitation individuelle ; 1 place par logement aidé ; collectif : local deux-roues de 2 % de la SDP",
+    "hauteur_texte": "12 m, 9 m si en limite séparative",
+    "pleine_terre": "30 % d'espaces verts",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        60
+      ],
+      "hauteur_max_m": [
+        60
+      ],
+      "limites_retrait_min_m": [
+        58
+      ],
+      "cloture_voie_max_m": [
+        62
+      ],
+      "cloture_limite_max_m": [
+        62
+      ],
+      "mur_plein_max_m": [
+        62
+      ],
+      "piscine_limite_min_m": [
+        59
+      ]
+    },
+    "secteurs": {
+      "UDsc": {
+        "pages": {}
+      }
+    }
+  }
+}

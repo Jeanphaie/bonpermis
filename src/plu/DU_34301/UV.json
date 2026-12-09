@@ -1,0 +1,200 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (156 pages, aucune page OCR). Pages = pages du PDF (identiques à la pagination imprimée). Hauteurs : HF = hauteur de façade (égout du toit, ou sommet de l'acrotère pour un toit plat ou de pente inférieure à 10 %), HT = hauteur totale au point le plus haut, depuis le terrain naturel avant travaux, au milieu de la façade sur terrain en pente (lexique p.146). Ici hauteur_max_m = HT et hauteur_egout_max_m = HF. Majoration de 1 m possible si une cote de seuil PPRI est imposée. Zone UV lue p.102 à 112 (articles 1, 6, 7, 9, 10, clôtures, extrait 13).",
+  "document": {
+    "nom": "PLU de Sète, règlement (version modification n° 5, septembre 2025, approuvée le 15/12/2025)",
+    "partition": "DU_34301",
+    "gpu_doc_id": "f612ef0bbbd56e033bc88e5f79ab08e5",
+    "idurba": "34301_PLU_20251215",
+    "fichier": "34301_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "communes": [
+      "Sète"
+    ]
+  },
+  "zone": "UV",
+  "commune": "Sète",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Entrée de ville Ouest : ZAC de Villeroy (UV1 collectifs, UV2 pavillonnaire groupé, UV3 et UV3a pavillonnaire libre) et ZAC Entrée Ouest (UV4)",
+    "page": 102
+  },
+  "destinations": {
+    "texte": "Habitation admise ; en UV3a toute construction interdite sauf piscines et annexes de 20 m² et 4 m de haut au plus.",
+    "page": 102
+  },
+  "recul_voie": {
+    "regle": "UV1, UV2 : 5 m minimum ; UV3, UV3a : 3 m (25 m de l'axe de la route d'Agde, garages exemptés) ; UV4 : zones d'emprise du plan de ZAC",
+    "page": 106
+  },
+  "limites_separatives": {
+    "regle": "UV1, UV2 : en limite ou L=H/2 minimum 3 m ; UV3 : retrait L=H/2 minimum 3 m, annexes de 4 m de haut au plus en limite sur 10 m au total ; UV3a : retrait L=H/2 min 3 m ; UV4 : plan de ZAC",
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "emprise": {
+    "regle": "UV1 à UV3 : 40 % ; UV4 : plan de la ZAC",
+    "page": 107
+  },
+  "hauteur": {
+    "regle": "cotes NGF : UV1 15,70 m NGF, UV2 12 m NGF, UV3 10 m NGF, UV3a 3 m NGF (superstructures comprises) ; UV4 : 18,50 m depuis le sol naturel",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "clotures": {
+    "texte": "UV1 : grillage rigide doublé d'une haie, 1,50 m, murs bahuts interdits ; UV2, UV3, UV3a : grillage doublé d'une haie, 1,80 m, murs bahuts interdits",
+    "page": 110
+  },
+  "espaces_verts": {
+    "texte": "30 % de pleine terre (secteurs concernés à vérifier p.111)",
+    "page": 111
+  },
+  "vigilance": [
+    "PPRI de Sète (annexe du PLU) : ses interdictions et conditions s'ajoutent au règlement.",
+    "Site Patrimonial Remarquable (SPR, servitude) sur une grande partie de la ville : règlement du SPR en annexe 6.1, avis ABF.",
+    "Hauteurs de UV1 à UV3a exprimées en altitude NGF, pas en hauteur au-dessus du terrain : hauteur_max_m laissé vide.",
+    "UV3a : pas de maison, seulement piscines et annexes."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "mur_plein_max_m": [
+        110
+      ]
+    },
+    "secteurs": {
+      "UV1": {
+        "emprise_max_pct": 40,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 3,
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 1.5,
+        "hauteur_texte": "15,70 m NGF",
+        "pages": {
+          "emprise_max_pct": [
+            107
+          ],
+          "recul_voie_min_m": [
+            106
+          ],
+          "limites_retrait_min_m": [
+            106
+          ],
+          "cloture_voie_max_m": [
+            110
+          ],
+          "cloture_limite_max_m": [
+            110
+          ]
+        }
+      },
+      "UV2": {
+        "emprise_max_pct": 40,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 3,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "hauteur_texte": "12 m NGF",
+        "pages": {
+          "emprise_max_pct": [
+            107
+          ],
+          "recul_voie_min_m": [
+            106
+          ],
+          "limites_retrait_min_m": [
+            106
+          ],
+          "cloture_voie_max_m": [
+            110
+          ],
+          "cloture_limite_max_m": [
+            110
+          ]
+        }
+      },
+      "UV3": {
+        "emprise_max_pct": 40,
+        "recul_voie_min_m": 3,
+        "limites_retrait_min_m": 3,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "hauteur_texte": "10 m NGF",
+        "pages": {
+          "emprise_max_pct": [
+            107
+          ],
+          "recul_voie_min_m": [
+            106
+          ],
+          "limites_retrait_min_m": [
+            106
+          ],
+          "cloture_voie_max_m": [
+            110
+          ],
+          "cloture_limite_max_m": [
+            110
+          ]
+        }
+      },
+      "UV3a": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_texte": "3 m NGF",
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "pages": {
+          "cloture_voie_max_m": [
+            110
+          ],
+          "cloture_limite_max_m": [
+            110
+          ]
+        }
+      },
+      "UV4": {
+        "hauteur_max_m": 18.5,
+        "hauteur_point": "point_haut",
+        "recul_voie": "zones d'emprise du plan de ZAC",
+        "pages": {
+          "hauteur_max_m": [
+            108
+          ]
+        }
+      }
+    }
+  }
+}

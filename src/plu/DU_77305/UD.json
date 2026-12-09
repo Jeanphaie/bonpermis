@@ -1,0 +1,121 @@
+{
+ "_doc": "Fiche établie le 09/12/2026 à partir du texte extrait du règlement écrit (85 pages ; seule la page de garde est en OCR ; pages citées = pages du PDF, décalées d'environ 2 par rapport à la pagination imprimée). Règlement ancien (articles 1 à 14, SHON, COS) : le COS (article 14) et la superficie minimale (article 5) ne sont plus applicables depuis la loi ALUR. Lus : vocation et articles 1, 2, 6 à 13 de la zone. Non lus : annexes (PPRI, Seveso, bruit, archéologie), documents graphiques.",
+ "document": {
+  "nom": "PLU de Montereau-Fault-Yonne, règlement écrit (élaboration 2007, modification 2008)",
+  "partition": "DU_77305",
+  "gpu_doc_id": "97785c5bca0b22151d23881cb771f956",
+  "idurba": "77305_PLU_20071217",
+  "fichier": "77305_reglement_20071217.pdf",
+  "approbation": "2007-12-17",
+  "communes": [
+   "Montereau-Fault-Yonne"
+  ]
+ },
+ "zone": "UD",
+ "commune": "Montereau-Fault-Yonne",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Quartier de Surville (ancienne ZUP) en restructuration ; UDa collectif, UDb logements collectifs ou individuels, UDc logements individuels",
+  "pages": [
+   29,
+   30
+  ]
+ },
+ "conditions": {
+  "texte": "seules les occupations listées à l'article 2 : habitat (lotissements, maisons de ville, petits collectifs), équipements, commerces et activités non nuisants",
+  "page": 30
+ },
+ "hauteur": {
+  "texte": "UDa 15 m (R+4), UDb 15 m depuis le point haut du terrain (R+3 ou R+2+C), UDc 10 m (R+1 ou R+C)",
+  "page": 33
+ },
+ "emprise": {
+  "regle": "UDa non réglementée, UDb 40 %, UDc 60 %",
+  "page": 33
+ },
+ "stationnement": {
+  "texte": "individuel non aidé : 2 places par logement",
+  "page": 34
+ },
+ "vigilance": [
+  "PPRI de la Seine et de l'Yonne (approuvé le 31/12/2002) : il prime ; il limite notamment l'emprise au sol par zone de couleur (rappels en nota des articles 9).",
+  "Règlement de 2007 modifié en 2008 encore en vigueur au Géoportail : vérifier qu'aucune procédure plus récente (modification, PLUi) ne s'applique.",
+  "Les règles d'implantation distinguent les façades avec baies principales (8 m) et les façades aveugles ou à jours (3 m).",
+  "Aucune hauteur de clôture fixée dans cette zone (sauf mention) : clôtures soumises à déclaration préalable.",
+  "Espaces boisés classés au plan.",
+  "Maison neuve possible, surtout en UDc."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": "point_haut",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": null,
+  "limites_retrait_min_m": 3,
+  "limites": "UDa : en limite ou 3 m ; UDb : retrait de 3 m ; UDc : en limite ou 3 m des limites latérales, 4 m (8 m si à l'alignement) des autres",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": "autorise",
+  "pente_toit": "terrasse ou versants de 45° au plus",
+  "stationnement_logement": "individuel : 2 places par logement (+50 % au-delà de 20 logements) ; collectif : 1 à 1,5 place",
+  "valeurs_au_plan": [],
+  "pages": {
+   "limites_retrait_min_m": [
+    31,
+    32
+   ]
+  },
+  "secteurs": {
+   "UDa": {
+    "hauteur_max_m": 15,
+    "hauteur_niveaux": "R+4",
+    "pages": {
+     "hauteur_max_m": [
+      33
+     ]
+    }
+   },
+   "UDb": {
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 15,
+    "hauteur_niveaux": "R+3 ou R+2+C",
+    "recul_voie": "en retrait, distance à l'alignement opposé au moins égale à la hauteur",
+    "pages": {
+     "emprise_max_pct": [
+      33
+     ],
+     "hauteur_max_m": [
+      33
+     ]
+    }
+   },
+   "UDc": {
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_niveaux": "R+1 ou R+C",
+    "recul_voie": "alignement ou retrait",
+    "pages": {
+     "emprise_max_pct": [
+      33
+     ],
+     "hauteur_max_m": [
+      33
+     ]
+    }
+   }
+  }
+ }
+}

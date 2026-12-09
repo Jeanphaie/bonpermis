@@ -1,0 +1,95 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (233 pages, pages OCR 186 à 188 seulement, annexes non utilisées). Pages = pages du PDF (la pagination imprimée vaut page PDF + 2). Lus : article de la zone 1, 2, 4, extraits de 5 (toitures, clôtures), 6 (surfaces perméables), 7 (normes logement). Zone UT : lus articles 1, 2 et 4 (p.124 à 127).",
+  "document": {
+    "nom": "PLU de Menton, règlement écrit (révision, septembre 2025)",
+    "partition": "DU_06083",
+    "gpu_doc_id": "7f1b48b1cfb1cbe76ff6a3a1e4a6fc2a",
+    "idurba": "06083_PLU_20260122",
+    "fichier": "06083_reglement_20260122.pdf",
+    "approbation": "2026-01-22",
+    "communes": [
+      "Menton"
+    ]
+  },
+  "zone": "UT",
+  "commune": "Menton",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités et équipements touristiques : UT1 camping Saint-Michel, UT2 partie Ouest de l'ancien centre de vacances Roger Latournerie",
+    "page": 123
+  },
+  "destinations": {
+    "texte": "Logement seulement pour le gardiennage (moins de 150 m²) ou, en UT2, par changement de destination de l'existant dans la limite de 50 % de la SDP.",
+    "pages": [
+      124,
+      125,
+      126,
+      127
+    ]
+  },
+  "hauteur_mesure": "hauteur frontale (différence entre point le plus haut et point le plus bas de la construction, murs de soutènement attenants compris) mesurée depuis le terrain naturel apparent ou excavé jusqu'à l'égout du toit ou sous l'acrotère (lexique p.172)",
+  "vigilance": [
+    "Menton est commune littorale (loi Littoral) et couverte par la DTA des Alpes-Maritimes.",
+    "PPR mouvements de terrain (2001, PAC 2014 et carte d'aléas 2016) et PPR sismique (2025), porter à connaissance submersion marine 2017 : vérifier les annexes risques (p.9).",
+    "UT2 : hauteur limitée à celle de la villa des frères Cernuschi existante, R+3+combles au plus (p.127)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "non réglementé",
+    "limites_retrait_min_m": null,
+    "limites": "non réglementé, piscines 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        127
+      ],
+      "piscine_limite_min_m": [
+        126
+      ]
+    },
+    "secteurs": {
+      "UT1": {
+        "emprise_max_pct": 20,
+        "hauteur_max_m": 7,
+        "pages": {
+          "emprise_max_pct": [
+            126
+          ],
+          "hauteur_max_m": [
+            127
+          ]
+        }
+      },
+      "UT2": {
+        "emprise_max_pct": 30,
+        "hauteur_niveaux": "R+3+C",
+        "pages": {
+          "emprise_max_pct": [
+            126
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "_doc": "Fiche faite à partir du texte extrait du règlement (233 pages, pages OCR 186 à 188 seulement, annexes non utilisées). Pages = pages du PDF (la pagination imprimée vaut page PDF + 2). Lus : article de la zone 1, 2, 4, extraits de 5 (toitures, clôtures), 6 (surfaces perméables), 7 (normes logement). Zone UM lue p.98 à 108 (articles 1, 2, 4, extraits 5 et 6).",
+  "document": {
+    "nom": "PLU de Menton, règlement écrit (révision, septembre 2025)",
+    "partition": "DU_06083",
+    "gpu_doc_id": "7f1b48b1cfb1cbe76ff6a3a1e4a6fc2a",
+    "idurba": "06083_PLU_20260122",
+    "fichier": "06083_reglement_20260122.pdf",
+    "approbation": "2026-01-22",
+    "communes": [
+      "Menton"
+    ]
+  },
+  "zone": "UM",
+  "commune": "Menton",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs à plan de masse : UMa (partie Est de l'ancien centre de vacances Roger Latournerie), UMb (propriété Rosmarino), UMc (îlot Nord des Sœurs Munet)",
+    "page": 98
+  },
+  "destinations": {
+    "texte": "Logement autorisé sans condition dans les trois secteurs (dans les polygones du plan de masse).",
+    "page": 99
+  },
+  "implantation": {
+    "regle": "implantations, emprise et hauteur fixées par les polygones et cotes du plan de masse ; piscines à 4 m des voies et des limites",
+    "pages": [
+      101,
+      102
+    ]
+  },
+  "hauteur": {
+    "regle": "hauteur à l'égout fixée au plan de masse ; UMb : 2 niveaux sur sous-sol semi-enterré pour le résidentiel ; annexes 3 m",
+    "page": 102
+  },
+  "clotures": {
+    "texte": "2 m maximum sur voie et en limite ; sur voie : haie vive, barreaudage à claire-voie vertical ou mur bahut de 0,50 m maximum surmonté d'une claire-voie ; en limite : idem ou grillage à larges mailles ; pan coupé de 5 m à l'angle de deux voies",
+    "page": 104
+  },
+  "espaces_verts": {
+    "texte": "hors polygones d'emprise, espaces libres perméables dont la moitié au moins en pleine terre",
+    "page": 104
+  },
+  "vigilance": [
+    "Menton est commune littorale (loi Littoral) et couverte par la DTA des Alpes-Maritimes.",
+    "PPR mouvements de terrain (2001, PAC 2014 et carte d'aléas 2016) et PPR sismique (2025), porter à connaissance submersion marine 2017 : vérifier les annexes risques (p.9).",
+    "Hauteur exprimée en hauteur frontale à l'égout ou sous l'acrotère, murs de soutènement attenants compris : sur terrain en pente la contrainte est forte.",
+    "Arbres : tout abattage d'arbre interdit sauf état sanitaire ou danger, remplacement obligatoire (olivier ou agrumier remplacé à l'identique).",
+    "Tout dépend du plan de masse (document graphique) non disponible ici : maison possible seulement dans un polygone d'emprise."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "polygones du plan de masse",
+    "limites_retrait_min_m": null,
+    "limites": "polygones du plan de masse ; piscines 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": 4,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 50 m² de surface de plancher (1 place par logement aidé L.151-34)",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "hauteur_max_m",
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        102
+      ],
+      "cloture_voie_max_m": [
+        104
+      ],
+      "cloture_limite_max_m": [
+        104
+      ],
+      "mur_plein_max_m": [
+        104
+      ],
+      "piscine_limite_min_m": [
+        101
+      ]
+    },
+    "secteurs": {
+      "UMa": {
+        "pages": {}
+      },
+      "UMb": {
+        "hauteur_niveaux": "R+1 sur sous-sol semi-enterré",
+        "pages": {}
+      },
+      "UMc": {
+        "pages": {}
+      }
+    }
+  }
+}
