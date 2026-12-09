@@ -1,0 +1,105 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (420 pages, aucune page OCR). Pages = pages du PDF. ",
+  "document": {
+    "nom": "PLU de Besançon, règlement écrit (modifications n°13 et n°14 du 11 décembre 2025, mise à jour n°24 du 9 mars 2026)",
+    "partition": "DU_25056",
+    "gpu_doc_id": "a5214bac115e8bc61ce49267f62b9d28",
+    "fichier": "25056_reglement_20260309.pdf",
+    "approbation": "2026-03-09",
+    "communes": [
+      "Besançon"
+    ],
+    "idurba": "25056_PLU_20260309"
+  },
+  "zone": "UZP",
+  "commune": "Besançon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de l'ancienne ZAC de Planoise (créée en 1979, clôturée en 2011) : UZPA centre (tertiaire, commerces, équipements, habitat collectif, rues piétonnes), UZPB habitat collectif, intermédiaire et individuel avec activités compatibles.",
+    "page": 204
+  },
+  "interdits": {
+    "texte": "UZPA : industrie, artisanat, hébergement hôtelier, entrepôts, lotissements, carrières, HLL, garages collectifs de caravanes",
+    "page": 204
+  },
+  "clotures": {
+    "regle": "UZPA : clôtures végétales, grillage possible ; pas de hauteur chiffrée",
+    "page": 209
+  },
+  "vigilance": [
+    "UZP-A : lotissements interdits, vocation d'habitat collectif ; maison individuelle peu compatible mais pas interdite en tant que telle.",
+    "UZP-B : habitat individuel admis.",
+    "Hauteur mesurée jusqu'à l'acrotère ou la rive basse de toiture (égout), depuis le sol fini.",
+    "Zone d'aménagement concerté : le cahier des ZAC et les documents graphiques de la ZAC précisent implantations et zones non aedificandi ; certaines ZAC sont clôturées mais leur règlement reste celui du PLU.",
+    "Article 6 du titre I : en zone UZ, la définition générale des voies ne s'applique pas (p.8).",
+    "Le PLU ne couvre pas les deux secteurs sauvegardés (PSMV Battant / Quai Vauban et PSMV Centre-Ancien), qui ont leur propre règlement (p.6).",
+    "Zones indicées « i » au plan des risques 3.2.2 : renvoi au PPRi, servitude qui prime sur le PLU. Périmètres g1, g2 (sensibilité géologique) : justification de l'implantation et des solutions constructives à la charge du pétitionnaire ; g3 (chute de blocs) : restrictions selon la zone.",
+    "Secteurs S1 et S2 du plan 3.2.3 : 10 % (S1) ou 20 % (S2) de logements sociaux pour les programmes d'au moins 10 logements ou de plus de 800 m² de surface de plancher ; sans effet pour une maison seule.",
+    "Clôtures et ravalements soumis à déclaration préalable sur tout le territoire (délibérations du 30 septembre 2010 et du 22 mai 2014).",
+    "Article 8 : règle des masques (cône de 90° en plan et 45° en coupe) pour les pièces principales d'habitation entre deux constructions d'une même propriété (titre I p.11).",
+    "Éléments et zones de bâti protégés (L151-19), EBC, espaces verts protégés et milieux humides repérés aux plans : dispositions différentes ou inconstructibilité possibles.",
+    "Plans graphiques non disponibles ici : implantations, reculs ou hauteurs « définis au document graphique » non vérifiés."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "logement individuel : 2 places dont 1 couverte ; collectif : 1 place par 45 m² de surface de plancher, 1 minimum et 2,5 maximum par logement",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UZP-A": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 26,
+        "hauteur_point": "egout",
+        "recul_voie": "alignement le long des voies et places piétonnes ; ailleurs dans une bande de 4 m depuis l'alignement",
+        "limites": "en limite, ou recul H/2 avec gabarit 45° au-dessus de 4 m dans les 4 premiers mètres",
+        "emprise_texte": "non réglementée",
+        "hauteur_texte": "26 m maximum, moyenne de 20 m sur la zone, jusqu'à l'acrotère ou la rive basse de toiture depuis le sol fini",
+        "pages": {
+          "hauteur_max_m": [
+            208
+          ]
+        }
+      },
+      "UZP-B": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "recul_voie": "alignement possible sur le domaine public, constructions pouvant enjamber les espaces publics",
+        "limites": "en limite (façade aveugle) ou sans prescription hors règles d'ensoleillement des logements (article 8)",
+        "emprise_texte": "non réglementée",
+        "hauteur_texte": "18 m à l'acrotère ou à la rive basse depuis le sol fini, 21 m avec équipements en partie basse ; R+1 entre le rond-point Russel et la rue Monet",
+        "pages": {
+          "hauteur_max_m": [
+            215,
+            216
+          ]
+        }
+      }
+    }
+  }
+}

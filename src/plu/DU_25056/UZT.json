@@ -1,0 +1,246 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (420 pages, aucune page OCR). Pages = pages du PDF. ",
+  "document": {
+    "nom": "PLU de Besançon, règlement écrit (modifications n°13 et n°14 du 11 décembre 2025, mise à jour n°24 du 9 mars 2026)",
+    "partition": "DU_25056",
+    "gpu_doc_id": "a5214bac115e8bc61ce49267f62b9d28",
+    "fichier": "25056_reglement_20260309.pdf",
+    "approbation": "2026-03-09",
+    "communes": [
+      "Besançon"
+    ],
+    "idurba": "25056_PLU_20260309"
+  },
+  "zone": "UZT",
+  "commune": "Besançon",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC TEMIS, parc scientifique et industriel : UZTA centre du parc, UZTB (Ba, Bb) recherche et production, UZTC transfert et production, UZTD équipements, UZTE (Ea, Eb) tertiaire, habitat collectif et intermédiaire, hôtels. Le libellé Géoportail « UZT » seul (espaces publics) n'a pas de chapitre propre.",
+    "page": 254
+  },
+  "habitation": {
+    "regle": "UZTA à UZTD : logement de gardiennage seulement, 170 m² par unité ; UZTE : habitat collectif et intermédiaire",
+    "pages": [
+      254,
+      262,
+      270,
+      278,
+      286
+    ]
+  },
+  "hauteur": {
+    "regle": "22 m depuis le terrain naturel (point de mesure non précisé) ; pas de hauteur pour les équipements collectifs en UZTE",
+    "pages": [
+      257,
+      265,
+      273,
+      281,
+      288
+    ]
+  },
+  "clotures": {
+    "regle": "si nécessaires, panneaux grillagés à maille rigide de teinte sombre ; pas de hauteur chiffrée",
+    "pages": [
+      257,
+      265,
+      273,
+      281,
+      289
+    ]
+  },
+  "vigilance": [
+    "Maison individuelle impossible : logement de gardiennage seulement en UZT-A à D, habitat collectif ou intermédiaire en UZT-Ea et Eb.",
+    "Libellé « UZT » (espaces publics) : aucune règle propre, rattaché à cette fiche sans valeurs.",
+    "Reculs : 5 m ou zones non aedificandi et alignements du document graphique.",
+    "Zone d'aménagement concerté : le cahier des ZAC et les documents graphiques de la ZAC précisent implantations et zones non aedificandi ; certaines ZAC sont clôturées mais leur règlement reste celui du PLU.",
+    "Article 6 du titre I : en zone UZ, la définition générale des voies ne s'applique pas (p.8).",
+    "Le PLU ne couvre pas les deux secteurs sauvegardés (PSMV Battant / Quai Vauban et PSMV Centre-Ancien), qui ont leur propre règlement (p.6).",
+    "Zones indicées « i » au plan des risques 3.2.2 : renvoi au PPRi, servitude qui prime sur le PLU. Périmètres g1, g2 (sensibilité géologique) : justification de l'implantation et des solutions constructives à la charge du pétitionnaire ; g3 (chute de blocs) : restrictions selon la zone.",
+    "Secteurs S1 et S2 du plan 3.2.3 : 10 % (S1) ou 20 % (S2) de logements sociaux pour les programmes d'au moins 10 logements ou de plus de 800 m² de surface de plancher ; sans effet pour une maison seule.",
+    "Clôtures et ravalements soumis à déclaration préalable sur tout le territoire (délibérations du 30 septembre 2010 et du 22 mai 2014).",
+    "Article 8 : règle des masques (cône de 90° en plan et 45° en coupe) pour les pièces principales d'habitation entre deux constructions d'une même propriété (titre I p.11).",
+    "Éléments et zones de bâti protégés (L151-19), EBC, espaces verts protégés et milieux humides repérés aux plans : dispositions différentes ou inconstructibilité possibles.",
+    "Plans graphiques non disponibles ici : implantations, reculs ou hauteurs « définis au document graphique » non vérifiés."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "logement individuel : 2 places dont 1 couverte ; collectif : 1 place par 45 m² de surface de plancher, 1 minimum et 2,5 maximum par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {},
+    "secteurs": {
+      "UZT-A": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 22,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 4,
+        "limites": "prospect L=H/2 minimum 4 m, ou implantation en limite selon le schéma du règlement",
+        "pages": {
+          "emprise_max_pct": [
+            257
+          ],
+          "hauteur_max_m": [
+            257
+          ],
+          "recul_voie_min_m": [
+            256
+          ],
+          "limites_retrait_min_m": [
+            256
+          ]
+        }
+      },
+      "UZT-Ba": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 22,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 6,
+        "limites": "prospect L=H/2 minimum 6 m, ou implantation en limite selon le schéma du règlement",
+        "emprise_texte": "60 %, possibilité de 80 % dans le « futur secteur UZTB-a »",
+        "pages": {
+          "hauteur_max_m": [
+            265
+          ],
+          "recul_voie_min_m": [
+            263
+          ],
+          "limites_retrait_min_m": [
+            264
+          ]
+        }
+      },
+      "UZT-Bb": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 22,
+        "hauteur_niveaux": "épannelage moyen R à R+3",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 6,
+        "limites": "prospect L=H/2 minimum 6 m, ou implantation en limite selon le schéma du règlement",
+        "pages": {
+          "emprise_max_pct": [
+            265
+          ],
+          "hauteur_max_m": [
+            265
+          ],
+          "recul_voie_min_m": [
+            263
+          ],
+          "limites_retrait_min_m": [
+            264
+          ]
+        }
+      },
+      "UZT-C": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 22,
+        "hauteur_niveaux": "épannelage moyen R à R+3",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 6,
+        "limites": "prospect L=H/2 minimum 6 m, ou implantation en limite selon le schéma du règlement",
+        "pages": {
+          "emprise_max_pct": [
+            273
+          ],
+          "hauteur_max_m": [
+            273
+          ],
+          "recul_voie_min_m": [
+            271
+          ],
+          "limites_retrait_min_m": [
+            272
+          ]
+        }
+      },
+      "UZT-D": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 22,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 6,
+        "limites": "prospect L=H/2 minimum 6 m, ou implantation en limite selon le schéma du règlement",
+        "pages": {
+          "emprise_max_pct": [
+            280
+          ],
+          "hauteur_max_m": [
+            281
+          ],
+          "recul_voie_min_m": [
+            279
+          ],
+          "limites_retrait_min_m": [
+            280
+          ]
+        }
+      },
+      "UZT-Ea": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 22,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 4,
+        "limites": "prospect L=H/2 minimum 4 m, ou implantation en limite selon le schéma du règlement",
+        "emprise_texte": "60 % tertiaire, 45 % habitat collectif et intermédiaire",
+        "pages": {
+          "hauteur_max_m": [
+            288
+          ],
+          "recul_voie_min_m": [
+            287
+          ],
+          "limites_retrait_min_m": [
+            288
+          ]
+        }
+      },
+      "UZT-Eb": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 22,
+        "hauteur_niveaux": "épannelage moyen R+2+attique pour l'habitat",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 4,
+        "limites": "prospect L=H/2 minimum 4 m, ou implantation en limite selon le schéma du règlement",
+        "emprise_texte": "60 % tertiaire, 45 % habitat collectif et intermédiaire",
+        "pages": {
+          "hauteur_max_m": [
+            288
+          ],
+          "recul_voie_min_m": [
+            287
+          ],
+          "limites_retrait_min_m": [
+            288
+          ]
+        }
+      }
+    }
+  }
+}
