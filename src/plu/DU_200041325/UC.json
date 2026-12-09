@@ -1,0 +1,475 @@
+{
+  "_doc": "Fiche zone UC du PLUi du Pays Rhénan rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pas de page OCR). Pages = pages du PDF (numéro imprimé + 6). Lu : titre II p.15 à 31, chapitre UC p.63 à 76. Hauteurs et implantations propres à chaque secteur dans regles.secteurs.",
+  "document": {
+    "nom": "PLUi du Pays Rhénan, règlement écrit (déclaration de projet emportant mise en compatibilité n°1, septembre 2025)",
+    "partition": "DU_200041325",
+    "gpu_doc_id": "b5ae1da72ed7f5ecf4aa179df33e1076",
+    "fichier": "200041325_reglement_20250929.pdf",
+    "approbation": "2025-09-29",
+    "idurba": "200041325_PLUi_20250929",
+    "communes": [
+      "Dalhunden",
+      "Drusenheim",
+      "Forstfeld",
+      "Fort-Louis",
+      "Gambsheim",
+      "Herrlisheim",
+      "Kauffenheim",
+      "Kilstett",
+      "Leutenheim",
+      "Neuhaeusel",
+      "Offendorf",
+      "Rœschwoog",
+      "Roppenheim",
+      "Rountzenheim-Auenheim",
+      "Sessenheim",
+      "Soufflenheim",
+      "Stattmatten"
+    ]
+  },
+  "zone": "UC",
+  "commune": "PLUi (17 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte à dominante d'habitat individuel organisé (lotissements) ; secteurs UC1 à UC7, sous-secteurs « t » aux toitures libres, sous-secteurs UC1.1t à UC1.4t aux règles d'implantation particulières.",
+    "page": 63
+  },
+  "interdits": {
+    "texte": "Activités incompatibles avec l'habitat ; toute construction agricole ou forestière ; habitations légères de loisirs ; camping, caravanage, parcs résidentiels de loisirs ; garages collectifs de caravanes ; dépôts à ciel ouvert ; véhicules hors d'usage ; carrières, étangs et plans d'eau sauf gestion des eaux pluviales.",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "admis_sous_conditions": {
+    "texte": "Commerces, services et activités sans nuisance ; entrepôts liés à une activité existante sur l'unité foncière ; stockage de matières dangereuses lié à une occupation admise.",
+    "pages": [
+      64
+    ]
+  },
+  "emprise": {
+    "regle": "50 % de l'unité foncière et 250 m² d'un seul tenant pour un bâtiment de logement (plafond non réglementé en UC1.3t et UC1.4t ; 80 m² par logement en cas de logements individuels accolés) ; UC5 : 30 %, 200 m² pour le logement seul, 250 m² si mixte ; non réglementée sous 300 m² de terrain",
+    "pages": [
+      69
+    ]
+  },
+  "hauteur": {
+    "par_secteur": "UC1t, UC1.1t, UC1.2t, UC1.3t : dans la bande de 30 m, 10 m au faîtage, 6 m à l'égout, 6,5 m à l'attique ou l'acrotère ; au-delà 10 m au faîtage, 6 m à l'attique, 5 m à l'égout et à l'acrotère. UC1.4t : 13 m au faîtage, 8 m à l'égout ou à l'acrotère. UC2t : bande de 40 m 12 m au faîtage, 10 m attique, 7 m égout, 8 m acrotère ; au-delà 10 m, 8 m, 5 m, 6 m. UC3, UC3t, UC4 : 12 m faîtage, 10 m attique, 7 m égout, 8 m acrotère. UC5 : 11 m faîtage, 10 m attique, 7 m égout, 8 m acrotère. UC6, UC6t, UC7, UC7t : 10 m hors tout, 7 m égout, 8 m acrotère.",
+    "longueur": "UC1t et sous-secteurs : bâtiments d'habitation de 20 m de long au plus",
+    "pages": [
+      70,
+      71
+    ]
+  },
+  "recul_voie": {
+    "regle": "3 m minimum des voies existantes, à modifier ou à créer, sauf indication graphique ; UC1.4t : 8 m maximum ; ordonnancement imposable ; non applicable en second rang et derrière un bâtiment principal existant",
+    "min_m": 3,
+    "piscines": "1 m des voies (3 m en UC1t et ses sous-secteurs)",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "limites_separatives": {
+    "regle": "par secteur (regles.secteurs.limites) ; L=H si façade de plus de 70 m² face à la limite ; longueur sur limite ou en léger recul : 15 m d'un seul tenant, 25 m cumulés ; hors UC1.1t, constructions accolées ou voisin en limite : en limite admis ; constructions de moins de 10 m² et 3,5 m libres",
+    "min_m": 3,
+    "piscines": "1 m des limites (3 m en UC1t et sous-secteurs) ; couverture à moins de 3 m : 3,5 m max",
+    "pages": [
+      65,
+      66,
+      67,
+      68
+    ]
+  },
+  "toiture": {
+    "texte": "Pente 52° max pour les volumes principaux des logements ; attiques dans un gabarit à 45°. UC3, UC5, UC6, UC7 (hors UC3t, UC6t, UC7t) : plusieurs pans de 30 à 52° pour les volumes principaux des logements (sauf non-logement, constructions de 25 m² et 3,5 m max, parties de 40 m² au plus). UC1, UC2t, UC4 et sous-secteurs t : seule la pente maximale s'applique.",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 1.4,
+    "limite_max_m": 1.8,
+    "texte": "Facultatives, limite matérialisée par des matériaux durs sur fondation continue ; sur rue 1,40 m max (1,60 m en UC1t et sous-secteurs) ; en limite 1,80 m max (2 m en UC1t et sous-secteurs) ; 3 m de l'axe des chemins ruraux ; pas de hauteur de mur plein fixée.",
+    "pages": [
+      73
+    ]
+  },
+  "espaces_libres": {
+    "texte": "25 % de l'unité foncière en espaces plantés perméables, hors stationnement ; sauf terrains de moins de 300 m², réhabilitation, reconstruction à l'identique ; toiture végétalisée 2 pour 1 ; composteur pour plus de 10 logements.",
+    "pages": [
+      74
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement (3 en UC5) ou 1 par tranche de 50 m² (2 en UC5), non closes ; + 1 place visiteur pour 3 logements.",
+    "pages": [
+      75
+    ]
+  },
+  "vigilance": [
+    "UC4 n'est pas soumis aux deux pans (texte C.2 1.2 cite UC3, UC5, UC6, UC7) : toit plat possible en UC4.",
+    "UC1.1t : recul de 10 m de la limite de fond sur le Kreuzrhein.",
+    "UC1.2t : implantation obligatoire sur une limite latérale.",
+    "Hauteurs au faîtage en UC1 à UC5, hors tout en UC6 et UC7.",
+    "Titre II (dispositions applicables à toutes les zones, p.15 à 31) s'applique en plus : reculs de 6 m des berges des cours d'eau et canaux et 3 m des fossés (p.20), recul hors agglomération le long des RD (35/25/15 m de l'axe selon catégorie, p.21), 2 m du domaine ferroviaire et 5 m de l'axe des chemins ruraux (p.22), marges de recul, lignes de construction et bandes d'implantation portées au règlement graphique (p.19).",
+    "Zones inondables du SAGEECE de la Sauer : plancher du rez-de-chaussée à +0,30 m au-dessus des plus hautes eaux et pas de sous-sol en zone urbanisée (p.18) ; PPRI de la Zorn et du Landgraben, de la Moder et de Gambsheim-Kilstett : servitude à vérifier en annexe (p.18).",
+    "Secteur d'assainissement autonome repéré au plan : emprise au sol cumulée limitée à 40 % (p.23). Canalisations de transport de matières dangereuses et risques technologiques (De Rijke à Herrlisheim) : p.15 et 16.",
+    "Bâtiments remarquables, petit patrimoine et arbres repérés au plan : démolition ou abattage interdits (p.25 et 26) ; OAP patrimoniales à respecter (p.26).",
+    "Accès carrossable de 4 m de large minimum (3 à 4 m dans certains cas), p.28 et 29. Vélos : 2 places par logement dans les constructions d'au moins deux logements (p.26)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "emprise_texte": "50 % (30 % en UC5) et 250 m² d'un seul tenant pour un bâtiment de logement ; non réglementée sous 300 m² de terrain",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "10 à 13 m selon secteur",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum (8 m maximum en UC1.4t) ; piscines 1 m (3 m en UC1)",
+    "limites_retrait_min_m": 3,
+    "limites": "selon secteur : sur limite ou léger recul sous conditions de hauteur, sinon L=H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": 1.4,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "52° max ; plusieurs pans de 30 à 52° en UC3, UC5, UC6, UC7",
+    "stationnement_logement": "2 places par logement (3 en UC5), non closes, + 1 visiteur pour 3 logements",
+    "valeurs_au_plan": [
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        69
+      ],
+      "recul_voie_min_m": [
+        64
+      ],
+      "limites_retrait_min_m": [
+        66,
+        67,
+        68
+      ],
+      "pleine_terre_min_pct": [
+        74
+      ],
+      "cloture_voie_max_m": [
+        73
+      ],
+      "cloture_limite_max_m": [
+        73
+      ],
+      "piscine_limite_min_m": [
+        68
+      ]
+    },
+    "secteurs": {
+      "UC1t": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "limites": "sur limite si 3,5 m de haut max (gabarit 45°), sinon recul de 3 m minimum",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ],
+          "hauteur_egout_max_m": [
+            70
+          ],
+          "piscine_limite_min_m": [
+            68
+          ],
+          "cloture_voie_max_m": [
+            73
+          ],
+          "cloture_limite_max_m": [
+            73
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements",
+        "piscine_limite_min_m": 3,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 2
+      },
+      "UC1.1t": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "limites": "sur limite si 3,5 m de haut max (gabarit 45°), sinon recul de 3 m minimum ; 10 m minimum de la limite de fond donnant sur le Kreuzrhein et la zone naturelle (3 m pour les piscines enterrées non couvertes)",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ],
+          "hauteur_egout_max_m": [
+            70
+          ],
+          "piscine_limite_min_m": [
+            68
+          ],
+          "cloture_voie_max_m": [
+            73
+          ],
+          "cloture_limite_max_m": [
+            73
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements",
+        "piscine_limite_min_m": 3,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 2
+      },
+      "UC1.2t": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "limites": "sur l'une des limites latérales obligatoirement, H/2 min 3 m de l'autre ; maisons en bande en permis groupé : sur les deux limites",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ],
+          "hauteur_egout_max_m": [
+            70
+          ],
+          "piscine_limite_min_m": [
+            68
+          ],
+          "cloture_voie_max_m": [
+            73
+          ],
+          "cloture_limite_max_m": [
+            73
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements",
+        "piscine_limite_min_m": 3,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 2
+      },
+      "UC1.3t": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 6,
+        "limites": "H/2 minimum 3 m de toutes les limites ; locaux poubelles, pergolas et abris non clos sur limite si 2,50 m max",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ],
+          "hauteur_egout_max_m": [
+            70
+          ],
+          "piscine_limite_min_m": [
+            68
+          ],
+          "cloture_voie_max_m": [
+            73
+          ],
+          "cloture_limite_max_m": [
+            73
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements",
+        "piscine_limite_min_m": 3,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 2,
+        "emprise_texte": "50 %, pas de plafond de 250 m² par bâtiment de logement"
+      },
+      "UC1.4t": {
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 8,
+        "limites": "constructions principales sur la limite nord dans un gabarit de 3,60 m puis 45°, ou H/2 min 3 m de chaque limite ; annexes et abris sur limite si 3,2 m max",
+        "pages": {
+          "hauteur_max_m": [
+            70
+          ],
+          "hauteur_egout_max_m": [
+            70
+          ],
+          "piscine_limite_min_m": [
+            68
+          ],
+          "cloture_voie_max_m": [
+            73
+          ],
+          "cloture_limite_max_m": [
+            73
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements",
+        "piscine_limite_min_m": 3,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 2,
+        "recul_voie": "3 m minimum et 8 m maximum des voies",
+        "emprise_texte": "50 %, pas de plafond de 250 m² par bâtiment de logement"
+      },
+      "UC2t": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur une profondeur de 40 m : sur limite ou léger recul (0,80 à 1,80 m) si 7 m max (gabarit 45°), sinon L=H/2 min 3 m ; au-delà : idem avec 3,5 m max",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements"
+      },
+      "UC3": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m), mur de 45 m² max et 7 m de haut max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "conditions",
+        "pente_toit": "volumes principaux des logements : plusieurs pans de 30 à 52°"
+      },
+      "UC3t": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m), mur de 45 m² max et 7 m de haut max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements"
+      },
+      "UC4": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m) si 3,5 m max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements"
+      },
+      "UC5": {
+        "hauteur_max_m": 11,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m) si 3,5 m max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ],
+          "emprise_max_pct": [
+            69
+          ]
+        },
+        "toit_plat": "conditions",
+        "pente_toit": "volumes principaux des logements : plusieurs pans de 30 à 52°",
+        "emprise_max_pct": 30,
+        "emprise_texte": "30 % ; 200 m² d'un seul tenant pour un bâtiment de logement seul, 250 m² si mixte",
+        "stationnement_logement": "3 places par logement (ou 2 par tranche de 50 m²), non closes, + 1 visiteur pour 3 logements"
+      },
+      "UC6": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m), mur de 45 m² max et 7 m de haut max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "conditions",
+        "pente_toit": "volumes principaux des logements : plusieurs pans de 30 à 52°"
+      },
+      "UC6t": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m), mur de 45 m² max et 7 m de haut max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements"
+      },
+      "UC7": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m) si 3,5 m max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "conditions",
+        "pente_toit": "volumes principaux des logements : plusieurs pans de 30 à 52°"
+      },
+      "UC7t": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "limites": "sur limite ou léger recul (0,80 à 1,80 m) si 3,5 m max (gabarit 45°), sinon L=H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            71
+          ],
+          "hauteur_egout_max_m": [
+            71
+          ]
+        },
+        "toit_plat": "autorise",
+        "pente_toit": "52° max pour les volumes principaux des logements"
+      }
+    }
+  }
+}
