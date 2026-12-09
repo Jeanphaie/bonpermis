@@ -1,0 +1,41 @@
+# Extraction en 8 parts parallèles de la liste a_extraire_paralleles_2.txt (voir outils/extraire.py).
+name: Textes PLU (parallèle 2)
+on:
+  push:
+    branches: [plu-textes]
+    paths: ['a_extraire_paralleles_2.txt', '.github/workflows/plu-textes-paralleles-2.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extraire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    concurrency:
+      group: plu-textes-par2-${{ matrix.part }}
+      cancel-in-progress: false
+    env:
+      LISTE: a_extraire_paralleles_2.txt
+      PART: ${{ matrix.part }}
+      NPARTS: 12
+      BUDGET_MIN: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-fra
+      - name: Identité git
+        run: |
+          git config user.name "plu-textes"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Extraction
+        run: python3 outils/extraire.py
+      - name: Enregistrement final
+        if: always()
+        run: |
+          git add textes
+          git commit -q -m "Textes PLU part ${{ matrix.part }} ($(date -u +%Y-%m-%dT%H:%MZ))" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin plu-textes && git push -q origin HEAD:plu-textes && break; sleep $((RANDOM % 20 + 5)); done

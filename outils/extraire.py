@@ -27,7 +27,7 @@ OCR_MAX = int(os.environ.get('OCR_MAX', '600'))   # pages OCR au plus par fichie
 journal = []
 LISTE = os.environ.get('LISTE', 'a_extraire.txt')
 PART, NPARTS = int(os.environ.get('PART', '0')), int(os.environ.get('NPARTS', '1'))
-JOURNAL = 'journal.txt' if NPARTS == 1 else f'journal_{PART}.txt'
+JOURNAL = 'journal.txt' if NPARTS == 1 else ('journal_' + ('' if LISTE == 'a_extraire_paralleles.txt' else LISTE[:-4] + '_') + f'{PART}.txt')
 
 
 def log(*a):
