@@ -1,0 +1,152 @@
+{
+  "_doc": "Revérifiée le 09/12/2026 page à page sur le texte extrait. Fiche faite à partir du texte extrait du règlement (103 pages, pas de page OCR). Règlement au format ancien (articles 1 à 16). Les libellés du Géoportail combinent secteur et indices de risque entre parenthèses : (B) et (b) PPRT SOGIF, (R) et (S) PPRT aléas forts et site source, (i) inondation par panne des stations de relevage, (n) remontées de nappe, (p) secteurs sensibles par temps de pluie ; chaque libellé est traité comme secteur. Lu : zone 1AUb pages 65 à 76 (articles principaux).",
+  "document": {
+    "nom": "PLU de Waziers, règlement écrit (modification simplifiée)",
+    "partition": "DU_59654",
+    "gpu_doc_id": "c8fcb6c2fdb901afe4b4e81f37728215",
+    "idurba": "59654_PLU_20251211",
+    "fichier": "59654_reglement_20251211.pdf",
+    "approbation": "2025-12-11",
+    "communes": [
+      "Waziers"
+    ]
+  },
+  "zone": "1AUb",
+  "commune": "Waziers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "1AUb1 mixte (opération d'ensemble) ; 1AUb2 activité commerciale : 1AUb2c constructions existantes le long de la RD917, 1AUb2p zone en projet",
+    "page": 65
+  },
+  "conditions": {
+    "texte": "1AUb1 : opération d'aménagement d'ensemble. 1AUb2 : commerces, habitations de gardiennage, extension des habitations existantes jusqu'à 200 m² de SP totale, annexes de 20 m²",
+    "pages": [
+      67,
+      68
+    ]
+  },
+  "emprise": {
+    "regle": "1AUb1 pas de règle ; 1AUb2 60 %",
+    "page": 72
+  },
+  "hauteur": {
+    "regle": "1AUb1 : habitat R+3 ou R+2+combles, autres 11 m au faîtage ; 1AUb2 : habitat R+2 ou R+1+combles, autres 12 m à l'acrotère",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "limites_separatives": {
+    "regle": "1AUb1 et 1AUb2c : L = H/2 à l'égout, 3 m minimum ; en limite dans une bande de 20 m depuis la voie, au-delà seulement annexes et extensions ; 1AUb2p : L = H/2, 10 m minimum",
+    "pages": [
+      71,
+      72
+    ]
+  },
+  "vigilance": [
+    "1AUb1 : maison seulement dans une opération d'ensemble. 1AUb2 : pas de maison neuve (extension des habitations existantes jusqu'à 200 m²). Libellé Géoportail « 1AUb1 » = secteur mixte. PPRT SOGIF-Waziers (23/11/2010) : attestation d'architecte ou d'expert de prise en compte du PPRT obligatoire dans le périmètre ; canalisation d'hydrogène. Puits de mine : zones d'intervention de 15 à 30 m inconstructibles (consulter la DREAL). Retrait-gonflement des argiles, remontées de nappe sur toute la commune. Périmètres de 500 m autour de monuments historiques. Éléments de patrimoine protégés au plan."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUb1": {
+        "habitation_neuve": "conditions",
+        "hauteur_niveaux": "R+3 ou R+2+C",
+        "limites_retrait_min_m": 3,
+        "limites": "L = H/2 à l'égout, 3 m minimum ; en limite dans une bande de 20 m depuis la voie, au-delà seulement annexes et extensions",
+        "recul_voie": "à la limite d'emprise ou 5 m minimum",
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "limites_retrait_min_m": [
+            71
+          ],
+          "cloture_limite_max_m": [
+            74
+          ],
+          "cloture_voie_max_m": [
+            74
+          ],
+          "mur_plein_max_m": [
+            74
+          ],
+          "entre_constructions_min_m": [
+            72
+          ]
+        },
+        "cloture_voie_max_m": 2,
+        "mur_plein_max_m": 2,
+        "stationnement_logement": "1 place par logement minimum",
+        "entre_constructions_min_m": 4,
+        "precisions": "Opération d'aménagement d'ensemble obligatoire. Sur rue : mur plein obligatoire de 1,20 m minimum, 2 m au total. Autres constructions 11 m au faîtage. Pas de règle d'emprise."
+      },
+      "1AUb2c": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 60,
+        "limites_retrait_min_m": 3,
+        "recul_voie": "RD917 : 10 m de l'axe ou recul d'un voisin",
+        "pages": {
+          "emprise_max_pct": [
+            72
+          ],
+          "limites_retrait_min_m": [
+            71
+          ],
+          "hauteur_max_m": [
+            73
+          ]
+        },
+        "precisions": "Activités commerciales ; habitation de gardiennage seulement ; habitations existantes : extension jusqu'à 200 m² de surface de plancher au total. Autres constructions 12 m à l'acrotère (p.73).",
+        "hauteur_max_m": 12,
+        "hauteur_point": "acrotere"
+      },
+      "1AUb2p": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 60,
+        "limites_retrait_min_m": 10,
+        "recul_voie": "40 m de l'axe de la RD 917 ; 10 m des voies de desserte",
+        "pages": {
+          "emprise_max_pct": [
+            72
+          ],
+          "limites_retrait_min_m": [
+            72
+          ],
+          "hauteur_max_m": [
+            73
+          ]
+        },
+        "precisions": "Activités commerciales ; habitation de gardiennage seulement ; habitations existantes : extension jusqu'à 200 m² de surface de plancher au total. Autres constructions 12 m à l'acrotère (p.73).",
+        "hauteur_max_m": 12,
+        "hauteur_point": "acrotere"
+      }
+    }
+  }
+}
