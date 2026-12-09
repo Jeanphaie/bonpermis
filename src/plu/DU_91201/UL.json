@@ -1,0 +1,149 @@
+{
+  "_doc": "Fiche zone UL du PLU de Draveil (modification de droit commun n°1 approuvée le 15/06/2026), écrite par Claude à partir du texte extrait du règlement (aucune page OCR). Pages = pages du PDF. Lu : chapitre UL p.223 à 240, articles principaux.",
+  "document": {
+    "nom": "PLU de Draveil, règlement, modification de droit commun n°1",
+    "partition": "DU_91201",
+    "gpu_doc_id": "a70a49eb00c21b40b5419d3acebee1f0",
+    "idurba": "91201_PLU_20260615",
+    "fichier": "91201_reglement_20260615.pdf",
+    "approbation": "2026-06-15",
+    "communes": [
+      "Draveil"
+    ]
+  },
+  "zone": "UL",
+  "commune": "Draveil",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Grands équipements collectifs : ULa site du nouveau lycée, ULb parc Chapuis, UL* installations sportives de la ville, ULp zones exclusivement sportives du Port aux Cerises ; secteurs en limite ou à l'intérieur de la zone naturelle.",
+    "page": 223
+  },
+  "conditions": {
+    "texte": "Habitation seulement si elle est utile au fonctionnement ou à la surveillance des constructions présentes (gardiennage). Certaines destinations seulement en ULa, ULb et UL*, interdites en ULp.",
+    "pages": [
+      224,
+      225
+    ]
+  },
+  "recul_voie": {
+    "regle": "UL, UL*, ULp, ULb : alignement ou retrait de 5 m au moins ; ULa : alignement ou retrait de 10 m au moins",
+    "page": 227
+  },
+  "limites_separatives": {
+    "regle": "UL, UL*, ULp : retrait de 3 m ; ULa : retrait de 8 m avec vues, 5 m sans vues ; ULb : en limite ou retrait L = H à l'égout, 8 m minimum avec vues",
+    "pages": [
+      227,
+      228
+    ]
+  },
+  "entre_constructions": {
+    "regle": "UL, UL*, ULp : 3,50 m ; ULa : 2,50 m (6 m si vues des deux côtés) ; ULb : 4 m (8 m)",
+    "pages": [
+      228,
+      229
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée ; UL* et ULp : 30 %",
+    "page": 229
+  },
+  "hauteur": {
+    "texte": "15 m au point le plus haut (UL, UL*, ULp, ULb), 14 m en ULa ; 10 m dans une bande de 8 m le long d'une zone UH.",
+    "page": 229
+  },
+  "espaces_libres": {
+    "texte": "20 % au moins du terrain en pleine terre ; 50 % des espaces libres perméables.",
+    "page": 234
+  },
+  "vigilance": [
+    "Maison neuve impossible : seul un logement de gardiennage est admis (habitation_neuve non)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait de 5 m minimum (10 m en ULa)",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait de 3 m (ULa 5 ou 8 m, ULb en limite ou L=H)",
+    "entre_constructions_min_m": 3.5,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        229
+      ],
+      "limites_retrait_min_m": [
+        227
+      ],
+      "entre_constructions_min_m": [
+        228
+      ],
+      "pleine_terre_min_pct": [
+        234
+      ]
+    },
+    "secteurs": {
+      "UL*": {
+        "emprise_max_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            229
+          ]
+        }
+      },
+      "ULp": {
+        "emprise_max_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            229
+          ]
+        }
+      },
+      "ULa": {
+        "hauteur_max_m": 14,
+        "recul_voie": "alignement ou retrait de 10 m minimum",
+        "limites_retrait_min_m": 5,
+        "limites": "retrait de 8 m avec vues, 5 m sans vues",
+        "entre_constructions_min_m": 2.5,
+        "pages": {
+          "hauteur_max_m": [
+            229
+          ],
+          "limites_retrait_min_m": [
+            228
+          ],
+          "entre_constructions_min_m": [
+            229
+          ]
+        }
+      },
+      "ULb": {
+        "limites_retrait_min_m": null,
+        "limites": "en limite ou retrait L=H à l'égout, 8 m minimum avec vues",
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "entre_constructions_min_m": [
+            229
+          ]
+        }
+      }
+    }
+  }
+}

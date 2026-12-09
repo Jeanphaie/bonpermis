@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Schémas non vus.",
+  "document": {
+    "nom": "PLU de Chartres, règlement littéral (4.b)",
+    "partition": "DU_28085",
+    "gpu_doc_id": "b420293a303c0ebeb9dca12bb178accd",
+    "fichier": "28085_reglement_20231207.pdf",
+    "approbation": "2023-12-07",
+    "communes": [
+      "Chartres"
+    ],
+    "idurba": "28085_PLU_20231207"
+  },
+  "zone": "UVH",
+  "commune": "Chartres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Victor Hugo : UVHa ensembles pavillonnaires ; UVHb partie de la zone d'activités Edmond Poillot appelée à muter",
+    "page": 203
+  },
+  "interdits": {
+    "texte": "Exploitation agricole ou forestière, ICPE (sauf article 2), carrières, dépôts, caravanes et camping ; en UVHa aussi industrie (sauf article 2)",
+    "page": 204
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "50 %, +10 % pour l'existant",
+    "page": 208
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "Hauteur fixée par le Plan des formes urbaines (document graphique non lu) ; hauteur absolue mesurée du terrain naturel au point le plus haut (faîtage ou acrotère), superstructures comprises (définition p.13).",
+    "page": 208
+  },
+  "recul_voie": {
+    "regle": "3 m minimum de l'alignement actuel ou futur",
+    "min_m": 3,
+    "page": 207
+  },
+  "limites_separatives": {
+    "regle": "sur une ou deux limites ou retrait de 3 m minimum ; annexes en limite ou 1 m",
+    "min_m": 3,
+    "page": 207
+  },
+  "toiture": {
+    "texte": "UVHa : toit à pentes 35° à 50°, Mansart interdit, terrasses seulement dans des cas limités (annexes de 20 m²) ; UVHb : terrasse autorisée",
+    "page": 209
+  },
+  "clotures": {
+    "regle": "UVHa seulement : sur rue 2 m au plus : mur bahut de 0,80 m au plus surmonté d'une grille simple (de préférence doublée d'une haie vive), ou grillage obligatoirement doublé d'une haie vive ; en limite séparative 2 m au plus ; clôtures végétales à privilégier ; portails en rapport avec la clôture",
+    "pages": [
+      209,
+      210
+    ]
+  },
+  "espaces_libres": {
+    "texte": "30 % d'espaces verts (coefficient pondéré)",
+    "page": 213
+  },
+  "vigilance": [
+    "Le règlement ne s'applique pas dans le périmètre du PSMV (p.5).",
+    "Titre 2 (p.7 à 22) : éléments naturels et patrimoniaux protégés, constructions existantes, définitions (annexe : moins de 25 m² et 3 m de haut, p.11 ; coefficient d'espaces verts pondéré : pleine terre 1, terre de moins de pleine terre 0,5, toitures végétalisées et parkings perméables 0,25, p.11-12).",
+    "Plan des formes urbaines : hauteurs, et parfois implantation imposée le long de certaines voies (non lu).",
+    "PPRI de l'Eure à vérifier sur les secteurs concernés."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "recul de 3 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une ou deux limites ou 3 m minimum ; annexes en limite ou 1 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "logements individuels : 2 places par logement ; vélos 1,5 % de la SDP au-delà de 200 m²",
+    "pages": {
+      "emprise_max_pct": [
+        208
+      ],
+      "recul_voie_min_m": [
+        207
+      ],
+      "limites_retrait_min_m": [
+        207
+      ]
+    },
+    "secteurs": {
+      "UVHa": {
+        "toit_plat": "conditions",
+        "pente_toit": "toit à pentes 35° à 50°, Mansart interdit, terrasses limitées",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 0.8,
+        "pages": {
+          "cloture_voie_max_m": [
+            210
+          ],
+          "cloture_limite_max_m": [
+            210
+          ],
+          "mur_plein_max_m": [
+            210
+          ]
+        }
+      },
+      "UVHb": {
+        "toit_plat": "autorise",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "_doc": "Fiche zone UYZ du PLU d'Auch (modification n°5 approuvée le 25/11/2025), écrite par Claude à partir du texte extrait du règlement. Chapitre UYZ p.50 à 55. Pages = pages du PDF (83 pages, aucune page OCR). Lu : titre 1 (p.4 à 15) et le chapitre de la zone en entier.",
+  "document": {
+    "nom": "PLU d'Auch, règlement écrit, modification n°5",
+    "partition": "DU_32013",
+    "gpu_doc_id": "69b48823e5d8aebfa28943697c199d0b",
+    "idurba": "32013_PLU_20251125",
+    "fichier": "32013_reglement_20251125.pdf",
+    "approbation": "2025-11-25",
+    "communes": [
+      "Auch"
+    ]
+  },
+  "zone": "UYZ",
+  "commune": "Auch",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités aménagée en ZAC : UYZ1 commerce, UYZ2 artisanat et industrie, UYZ3 mixte.",
+    "page": 50
+  },
+  "interdits": {
+    "texte": "Caravanes, HLL (hors commerce), habitations autres que l'article 2, camping, exploitations agricoles, loisirs, stockages dans les marges de recul.",
+    "page": 50
+  },
+  "conditions": {
+    "texte": "Logement de direction ou gardiennage, intégré au bâtiment principal d'activité et de surface mineure.",
+    "page": 50
+  },
+  "recul_voie": {
+    "regle": "60 m de l'axe de la RN 124 ; 5 m de l'emprise du chemin de Saint-Jacques ; UYZ2 : 10 m de l'alignement (15 m à l'ouest de la rue Aimé Césaire) ; UYZ3 : 5 m",
+    "page": 50
+  },
+  "limites_separatives": {
+    "regle": "en limite autorisé, sauf en limite de ZAC : 5 m minimum",
+    "page": 52
+  },
+  "emprise": {
+    "regle": "50 %",
+    "page": 52
+  },
+  "hauteur": {
+    "mesure": "hauteur totale à l'acrotère ou au faîtage, au point de concordance : UYZ1 10 m, UYZ2 15 m, UYZ3 9 m à la sablière et 12 m hors tout",
+    "page": 52
+  },
+  "toiture": {
+    "texte": "Pentes de plus de 25 % interdites ; acrotère imposé pour les faibles pentes.",
+    "page": 53
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "Comme UY2 : 2 m maximum.",
+    "page": 53
+  },
+  "espaces_libres": {
+    "texte": "25 % au moins en espaces verts plantés ; 1 arbre pour 200 m² libres ; 1 arbre pour 4 places. Surface de plancher globale de la zone limitée à 105 000 m².",
+    "page": 55
+  },
+  "vigilance": [
+    "Maison neuve : non (seul un logement de gardien intégré).",
+    "Schéma d'organisation de la ZAC à respecter."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon secteur ; 60 m de l'axe de la RN 124",
+    "limites_retrait_min_m": null,
+    "limites": "en limite autorisé, 5 m en limite de ZAC",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "25 % maximum",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        52
+      ],
+      "pleine_terre_min_pct": [
+        55
+      ],
+      "cloture_voie_max_m": [
+        53
+      ],
+      "cloture_limite_max_m": [
+        53
+      ]
+    },
+    "secteurs": {
+      "UYZ1": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "recul_voie": "60 m de l'axe de la RN 124",
+        "pages": {
+          "hauteur_max_m": [
+            52
+          ]
+        }
+      },
+      "UYZ2": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "recul_voie_min_m": 10,
+        "recul_voie": "10 m (15 m à l'ouest de la rue Aimé Césaire)",
+        "pages": {
+          "hauteur_max_m": [
+            52
+          ],
+          "recul_voie_min_m": [
+            50
+          ]
+        }
+      },
+      "UYZ3": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 9,
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum",
+        "pages": {
+          "hauteur_max_m": [
+            52
+          ],
+          "hauteur_egout_max_m": [
+            52
+          ],
+          "recul_voie_min_m": [
+            50
+          ]
+        }
+      }
+    }
+  }
+}

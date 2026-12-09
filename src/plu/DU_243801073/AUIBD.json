@@ -1,0 +1,95 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement. Pages = pages du PDF unique (Tome 1 p.9 à 33, Tome 2 p.76 à 158, Tome 3 risques à partir de p.162).",
+  "document": {
+    "partition": "DU_243801073",
+    "gpu_doc_id": "7eb021a60504683a75ac7e081d8766e6",
+    "idurba": "243801073_PLUi_20260202",
+    "fichier": "243801073_reglement_20260202.pdf",
+    "nom": "PLUi de Bièvre Est, modification n°4, règlement (Tome 1 dispositions communes et Tome 2 règlement par zone)",
+    "communes": [
+      "Apprieu",
+      "Beaucroissant",
+      "Bévenais",
+      "Bizonnes",
+      "Burcin",
+      "Châbons",
+      "Colombe",
+      "Eydoche",
+      "Flachères",
+      "Le Grand-Lemps",
+      "Izeaux",
+      "Oyeu",
+      "Renage",
+      "Saint-Didier-de-Bizonnes"
+    ]
+  },
+  "zone": "AUIBD",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser de Bièvre Dauphine : AUI BD3, AUI BD3s et AUI BDc ; règles de UI BD",
+    "page": 132
+  },
+  "destinations": {
+    "texte": "Logement interdit, piscines interdites en AUI BD3. Local accessoire de logement possible seulement s'il est nécessaire au fonctionnement ou à la surveillance : un par unité foncière, intégré au volume, 10 % de la surface de plancher et 60 m² au plus, sans balcon ni escalier extérieur, sans annexes.",
+    "page": 132
+  },
+  "vigilance": [
+    "Maison neuve interdite.",
+    "Fichier AUIBD.json pour les libellés avec espace."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 3,
+    "limites": "en limite si le voisin n'est pas en zone d'habitat, sinon 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        116
+      ],
+      "hauteur_max_m": [
+        116
+      ],
+      "limites_retrait_min_m": [
+        116
+      ]
+    },
+    "secteurs": {
+      "AUI BD3": {},
+      "AUI BD3s": {},
+      "AUI BDc": {
+        "cloture_voie_max_m": 1,
+        "cloture_limite_max_m": 1,
+        "pages": {
+          "cloture_voie_max_m": [
+            26
+          ],
+          "cloture_limite_max_m": [
+            26
+          ]
+        }
+      }
+    }
+  }
+}

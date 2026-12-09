@@ -1,0 +1,163 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (copie plu-textes). Pages = pages du PDF. Lu : sommaire, articles 1, 2, 6 à 10 en entier, articles 11 (toitures, clôtures), 12 (logement) et 13 de chaque zone U. Définitions (p.4 à 19), annexes et plans de masse non lus. Zone UG p.69 à 84.",
+  "document": {
+    "nom": "PLU de Sannois, règlement écrit (modification n°4 du 02/10/2025)",
+    "partition": "DU_95582",
+    "gpu_doc_id": "ee935b767415249d688bef9efed6f6ba",
+    "idurba": "95582_PLU_20251002",
+    "fichier": "95582_reglement_20251002.pdf",
+    "approbation": "2025-10-02",
+    "communes": [
+      "Sannois"
+    ]
+  },
+  "zone": "UG",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu mixte de maisons individuelles et de petits collectifs ; sous-secteurs UGa et UGb",
+    "page": 69
+  },
+  "interdits": {
+    "texte": "Industrie ; entrepôts (sauf extension de l'existant) ; agriculture ; caravanes",
+    "page": 69
+  },
+  "recul_voie": {
+    "regle": "5 m de l'alignement ; UGa : alignement ou retrait libre",
+    "min_m": 5,
+    "page": 73
+  },
+  "limites_separatives": {
+    "regle": "sur une seule limite latérale (pas de baie en limite) ou en retrait ; fond de terrain en retrait ; retrait L >= hauteur à l'égout ou acrotère min 4 m (baies), H/2 min 3,50 m (aveugle) ; UGa : 7 m minimum ; division : nouvelle limite à 4 m de la maison existante ; piscines 2,50 m ; annexes de moins de 20 m² libres",
+    "min_m": 3.5,
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "entre_constructions": {
+    "regle": "hauteur à l'égout min 4 m (baies) ou 3,50 m (sans baie)",
+    "min_m": 3.5,
+    "page": 76
+  },
+  "emprise": {
+    "regle": "35 % en UG et UGa, 50 % en UGb, annexes comprises",
+    "page": 76
+  },
+  "hauteur": {
+    "texte": "UG et UGb : 7 m à l'égout ou acrotère, 10 m au total ; UGa 15 m au total ; annexes 3 m ; mesure depuis le point le plus bas de la construction",
+    "page": 77
+  },
+  "toiture": {
+    "texte": "Mansart interdit (sauf extension) ; terrasses végétalisées ou avec rétention ou énergie renouvelable ; tuile, ardoise, zinc",
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "texte": "Sur voie : à l'alignement, claire-voie sur mur-bahut, grille ou grillage (semelle de 20 cm max) ou haie ; 2 m au plus piliers compris, mur-bahut entre le tiers et la moitié de la hauteur ; plaques ciment proscrites ; portail de 3,50 m de large au plus. En limite : 2 m au plus, grillage, grille, claustras, mur-bahut surmonté de grillage, ou mur plein en parpaings enduits.",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place dans le périmètre de 500 m autour de la gare, 1,5 place hors périmètre ; logement aidé 0,5 ou 1 ; vélos 1,5 m² par logement au-delà de deux logements",
+    "page": 82
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre 35 % (UGb 25 %), entièrement plantée ; marge de recul végétalisée",
+    "pages": [
+      83,
+      84
+    ]
+  },
+  "vigilance": [
+    "Gypse : risque d'affaissement, assainissement autonome, infiltration des eaux pluviales, puisards interdits (en-tête de chaque zone).",
+    "Zones humides du SAGE Croult-Enghien-Vieille Mer (annexe 7) : étude pédologique avant tout aménagement dans les enveloppes de moyenne probabilité.",
+    "Autoroute et voies rapides : zone non aedificandi et marge de recul au plan, aucune nouvelle habitation dans la marge (article 6). Voies ferrées : habitation à 10 m du rail.",
+    "Éléments de patrimoine L.151-19 repérés au plan : démolition soumise à permis, prescriptions de l'article 11.",
+    "Stationnement : 1 place par logement dans le périmètre de 500 m de la gare (au plan), sinon 1,5 en UA, UG, UH (1 en UC).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement",
+    "limites_retrait_min_m": 3.5,
+    "limites": "sur une seule limite latérale ou retrait L >= H égout min 4 m (baies), H/2 min 3,50 m (aveugle) ; fond en retrait",
+    "entre_constructions_min_m": 3.5,
+    "pleine_terre_min_pct": 35,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "conditions",
+    "pente_toit": "pas de pente imposée ; Mansart interdit ; terrasse végétalisée",
+    "stationnement_logement": "1 place à moins de 500 m de la gare, 1,5 au-delà",
+    "precisions": "mur plein enduit admis en limite séparative ; sur voie mur-bahut entre le tiers et la moitié de 2 m",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        76
+      ],
+      "hauteur_max_m": [
+        77
+      ],
+      "hauteur_egout_max_m": [
+        77
+      ],
+      "annexe_hauteur_max_m": [
+        77
+      ],
+      "recul_voie_min_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        75
+      ],
+      "entre_constructions_min_m": [
+        76
+      ],
+      "pleine_terre_min_pct": [
+        83
+      ],
+      "cloture_voie_max_m": [
+        80
+      ],
+      "cloture_limite_max_m": [
+        80
+      ],
+      "piscine_limite_min_m": [
+        75
+      ]
+    },
+    "secteurs": {
+      "UGa": {
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": null,
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou retrait libre",
+        "limites_retrait_min_m": 7,
+        "limites": "7 m minimum en retrait"
+      },
+      "UGb": {
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 25
+      }
+    }
+  }
+}

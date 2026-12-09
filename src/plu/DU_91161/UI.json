@@ -1,0 +1,123 @@
+{
+  "_doc": "Fiche établie le 09/12/2026 à partir du texte extrait du règlement écrit (149 pages, aucune page OCR). Lus : sommaire, dispositions générales pages 12 et 13, chapitre de la zone (articles 1 à 6 ; articles 7 et 8 non lus). La date d'approbation est celle de l'idurba. Plans de zonage, OAP et PPRI non lus.",
+  "document": {
+    "nom": "PLU de Chilly-Mazarin, règlement écrit",
+    "partition": "DU_91161",
+    "gpu_doc_id": "4c43e4d6ba73bc92241ba29ea522a5e4",
+    "fichier": "91161_reglement_20240129.pdf",
+    "approbation": "2024-01-29",
+    "communes": [
+      "Chilly-Mazarin"
+    ],
+    "idurba": "91161_PLU_20240129"
+  },
+  "zone": "UI",
+  "commune": "Chilly-Mazarin",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques, secteurs UIa, UIb, UIc, UId",
+    "page": 92
+  },
+  "interdits": {
+    "texte": "Caravanes, camping, dépôts ; UId : entrepôts de plus de 5 000 m²",
+    "pages": [
+      93
+    ]
+  },
+  "vigilance": [
+    "Pas de maison en UIa, UIb, UId : logement de gardiennage intégré au volume seulement ; en UIc le logement est admis sans cette condition, hauteur 7 m à l'égout et 11 m au faîtage (p.93, 94).",
+    "UIb : emprise non réglementée (p.94). 25 % de logements sociaux dès 4 logements (p.93).",
+    "Plan d'exposition au bruit de l'aéroport d'Orly : règles du PEB (article L.112-10) dans les zones de bruit ; PPRI de l'Yvette (2006) sur une partie de la commune ; canalisations de matières dangereuses (article 1 de chaque zone).",
+    "A6 : bande inconstructible de 100 m hors espaces urbanisés et bande de vigilance au bruit de 130 m (dispositions générales p.12).",
+    "Espaces extérieurs résidentiels protégés au plan (L.151-23) : 90 % végétalisés ; zones humides protégées (p.12).",
+    "Retraits latéraux en deux valeurs : façade avec vues L=H minimum 8 m, sans vue L=H/2 minimum 4 m (hauteur à l'égout ou à l'acrotère) ; les chiffres « limites_retrait_min_m » retenus sont les minima sans vue."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; 12 m le long de la RN20",
+    "limites_retrait_min_m": 4,
+    "limites": "selon le secteur ; retrait L=H minimum 8 m si vues, L=H/2 minimum 4 m sans vue ; piscines 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 4,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "pleine_terre": "40 % en espaces verts",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        94
+      ],
+      "recul_voie_min_m": [
+        94
+      ],
+      "limites_retrait_min_m": [
+        95,
+        96
+      ],
+      "cloture_limite_max_m": [
+        98
+      ],
+      "piscine_limite_min_m": [
+        96
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            94
+          ]
+        }
+      },
+      "UIb": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            94
+          ]
+        }
+      },
+      "UIc": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 11,
+        "hauteur_egout_max_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            94
+          ],
+          "hauteur_egout_max_m": [
+            94
+          ]
+        }
+      },
+      "UId": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            94
+          ]
+        }
+      }
+    }
+  }
+}

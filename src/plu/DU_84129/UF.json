@@ -1,0 +1,163 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit. Pages = pages du PDF du règlement.",
+  "document": {
+    "nom": "PLU de Sorgues, règlement écrit",
+    "partition": "DU_84129",
+    "gpu_doc_id": "9dd2a8cc9f59aef66cda95907cd4ebda",
+    "fichier": "84129_reglement_20251218.pdf",
+    "idurba": "84129_PLU_20260211",
+    "communes": [
+      "Sorgues"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Sorgues",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques : UFa (et UFac) industrielle et artisanale, UFb logistique et bureaux, UFc commerces et bureaux, UFd sans commerces, UFp zone de la Poudrerie, UFs aire d'autoroute.",
+    "pages": [
+      103
+    ]
+  },
+  "interdits": {
+    "texte": "Exploitations agricoles et forestières, hébergement (sauf UFp/UFs selon tableau), autres hébergements touristiques ; logement seulement pour gardiennage ; commerce de gros, hôtel, cinéma selon secteurs ; caravanes, carrières, énergie renouvelable au sol.",
+    "pages": [
+      103,
+      104,
+      105
+    ]
+  },
+  "logement": {
+    "texte": "Logement seulement pour les personnes dont la présence est d'absolue nécessité (direction, surveillance, gardiennage) : un seul, dans le volume bâti, partie bâtie au moins 10 fois le logement, 50 m² au plus en UFa et UFac, 100 m² en UFb, UFc, UFd, UFp ; interdit en UFs.",
+    "pages": [
+      104
+    ]
+  },
+  "emprise": {
+    "max_pct": 60,
+    "regle": "60 % de l'unité foncière ; 35 % en UFs",
+    "page": 107
+  },
+  "hauteur": {
+    "egout_max_m": 18.5,
+    "regle": "18,50 m à l'égout ; UFs : 10 m au point le plus haut ; UFp : 25 m au point le plus haut hors cheminées ; adaptations pour superstructures industrielles",
+    "page": 107
+  },
+  "recul_voie": {
+    "regle": "10 m de l'axe des voies ; 6 m des berges des cours d'eau et canaux, 20 m de l'Ouvèze, 12 m de la limite SNCF, 40 m de l'axe de l'A7 (sauf UFs), 25 m des RD907 et RD942 (35 m de la RD942 hors agglomération), 15 m de la RD226",
+    "page": 106
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum ; suppression possible avec mur coupe-feu (pas pour habitation, hôtel, bureaux) ; 8 m minimum en limite de zone",
+    "min_m": 5,
+    "pages": [
+      106,
+      107
+    ]
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "mur_plein_max_m": 1.8,
+    "types": "1,80 m au plus : mur plein ou mur-bahut de 0,60 m surmonté de grille ou grillage, enduit obligatoire ; plus haut pour établissements à protéger ; non applicable en UFp",
+    "page": 108
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place par logement ; bureaux 1 / 25 m² ; industrie 1 / 80 m² ; entrepôt 1 / 400 m² ; sous-sol interdit.",
+    "pages": [
+      109,
+      110
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Marge de recul traitée en haie d'alignement ou haie dense ; parkings plantés d'un arbre pour 4 places.",
+    "pages": [
+      108
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : pas de maison neuve, seul un logement de gardiennage intégré au bâtiment d'activité est admis.",
+    "Couleurs limitées à 3 par construction, tuiles noires interdites (p.107-108).",
+    "Dispositions générales p.33-34 : reculs hors espaces urbanisés de 100 m de l'axe de l'A7, 75 m des RD942, RD907, RD225, 35 m hors agglomération des RD d'intérêt régional.",
+    "Patrimoine repéré au plan (bâtiments B, arbres A, alignements, jardins J, zones humides) : prescriptions p.35-42."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 18.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m de l'axe des voies, plus sur RD et A7",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum (sauf mur coupe-feu), 8 m en limite de zone",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        107
+      ],
+      "hauteur_max_m": [
+        107
+      ],
+      "limites_retrait_min_m": [
+        106
+      ],
+      "cloture_voie_max_m": [
+        108
+      ],
+      "cloture_limite_max_m": [
+        108
+      ],
+      "mur_plein_max_m": [
+        108
+      ]
+    },
+    "secteurs": {
+      "UFa": {},
+      "UFac": {},
+      "UFb": {},
+      "UFc": {},
+      "UFd": {},
+      "UFp": {
+        "hauteur_max_m": 25,
+        "hauteur_point": "point_haut",
+        "cloture_voie_max_m": null,
+        "cloture_limite_max_m": null,
+        "mur_plein_max_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            107
+          ]
+        }
+      },
+      "UFs": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            107
+          ],
+          "hauteur_max_m": [
+            107
+          ]
+        }
+      }
+    }
+  }
+}

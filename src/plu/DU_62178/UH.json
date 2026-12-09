@@ -1,0 +1,87 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte OCR du règlement. Pages = pages du PDF (numéros imprimés identiques). Lu : chapitre UH p.39 à 45. Article 4 (réseaux) survolé, rédigé de façon identique d'une zone à l'autre (Artois Comm).",
+  "document": {
+    "nom": "PLU de Bruay-la-Buissière, règlement écrit",
+    "partition": "DU_62178",
+    "gpu_doc_id": "5d294822307b008d01ba470c24f022b8",
+    "fichier": "62178_reglement_20230126.pdf",
+    "approbation": "2023-01-26",
+    "communes": [
+      "Bruay-la-Buissière"
+    ],
+    "idurba": "62178_PLU_20230126"
+  },
+  "zone": "UH",
+  "commune": "Bruay-la-Buissière",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'équipements d'intérêt collectif ; secteur UHp du lycée professionnel des travaux publics (écrit « UHq » p.4)",
+    "page": 39
+  },
+  "interdits": {
+    "texte": "Activités, industrie, hôtels, commerces, bâtiments agricoles, pylônes",
+    "page": 40
+  },
+  "conditions": {
+    "texte": "Habitation seulement en logement de fonction, gardiennage ou hébergement des élèves et du personnel",
+    "page": 40
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 43
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m à l'égout ; UHp : 15 m à l'égout",
+    "page": 43
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou à 5 m au moins",
+    "page": 43
+  },
+  "limites_separatives": {
+    "regle": "en limite avec murs coupe-feu ou L=H/2 minimum 5 m",
+    "min_m": 5,
+    "page": 43
+  },
+  "vigilance": [
+    "Toutes les pages du règlement (sauf la page 3) sont des pages image lues par OCR : chiffres à confirmer sur le PDF avant tout usage décisif.",
+    "Rappels en tête de chaque chapitre : cavités souterraines, retrait-gonflement, failles de Ruitz et Marqueffles, mouvements de terrain, risques miniers (puits de mine pouvant rendre des terrains inconstructibles), inondation ; dans les périmètres d'aléas sismiques, miniers et de cavités, infiltration à la parcelle interdite. Le dossier contient aussi un PPRI de la Lawe et un PPRM (plan de prévention des risques miniers) non lus ici, qui s'imposent au PLU.",
+    "Maison neuve impossible (logement de fonction ou hébergement seulement)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite (coupe-feu) ou L=H/2 min 5 m",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        43
+      ],
+      "limites_retrait_min_m": [
+        43
+      ]
+    },
+    "secteurs": {
+      "UHp": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            43
+          ]
+        }
+      }
+    }
+  }
+}

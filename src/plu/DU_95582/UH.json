@@ -1,0 +1,153 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (copie plu-textes). Pages = pages du PDF. Lu : sommaire, articles 1, 2, 6 à 10 en entier, articles 11 (toitures, clôtures), 12 (logement) et 13 de chaque zone U. Définitions (p.4 à 19), annexes et plans de masse non lus. Zone UH p.85 à 100.",
+  "document": {
+    "nom": "PLU de Sannois, règlement écrit (modification n°4 du 02/10/2025)",
+    "partition": "DU_95582",
+    "gpu_doc_id": "ee935b767415249d688bef9efed6f6ba",
+    "idurba": "95582_PLU_20251002",
+    "fichier": "95582_reglement_20251002.pdf",
+    "approbation": "2025-10-02",
+    "communes": [
+      "Sannois"
+    ]
+  },
+  "zone": "UH",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Tissu de maisons individuelles ; sous-secteur UHa (site classé et inscrit de la butte des moulins)",
+    "page": 86
+  },
+  "interdits": {
+    "texte": "Hôtellerie, artisanat, industrie, entrepôts, agriculture, caravanes",
+    "page": 86
+  },
+  "recul_voie": {
+    "regle": "5 m de l'alignement ; 1,40 m le long de la rue de Lorraine",
+    "min_m": 5,
+    "page": 89
+  },
+  "limites_separatives": {
+    "regle": "sur une seule limite latérale ou en retrait ; retrait L >= hauteur de tout point min 4 m (baies), H/2 min 3,50 m (aveugle) ; fond en retrait ; piscines 2,50 m ; annexes de moins de 20 m² libres",
+    "min_m": 3.5,
+    "pages": [
+      90,
+      91,
+      92
+    ]
+  },
+  "entre_constructions": {
+    "min_m": 3.5,
+    "page": 92
+  },
+  "emprise": {
+    "max_pct": 30,
+    "regle": "30 % (équipements 70 %)",
+    "page": 92
+  },
+  "hauteur": {
+    "texte": "7 m à l'égout ou acrotère, 10 m au total, annexes 3 m",
+    "page": 93
+  },
+  "toiture": {
+    "texte": "Mansart interdit sauf extension ; terrasses végétalisées ; UHa : petites tuiles plates de terre cuite vieillies ou tuiles mécaniques plates petit moule, brun ocré",
+    "pages": [
+      95,
+      97
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "texte": "Sur voie : à l'alignement, claire-voie sur mur-bahut, grille ou grillage (semelle de 20 cm max) ou haie ; 2 m au plus piliers compris, mur-bahut entre le tiers et la moitié de la hauteur ; plaques ciment proscrites ; portail de 3,50 m de large au plus. En limite : 2 m au plus, grillage, grille, claustras, mur-bahut surmonté de grillage, ou mur plein en parpaings enduits. UHa : muret plein enduit surmonté d'une grille représentant les deux tiers de la hauteur, portail métal de teinte sombre (p.98).",
+    "pages": [
+      96,
+      97,
+      98
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place dans le périmètre de 500 m autour de la gare, 1,5 place hors périmètre ; logement aidé 0,5 ou 1 ; vélos 1,5 m² par logement au-delà de deux logements",
+    "page": 98
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre 45 % entièrement plantée ; marge de recul plantée",
+    "page": 100
+  },
+  "vigilance": [
+    "Gypse : risque d'affaissement, assainissement autonome, infiltration des eaux pluviales, puisards interdits (en-tête de chaque zone).",
+    "Zones humides du SAGE Croult-Enghien-Vieille Mer (annexe 7) : étude pédologique avant tout aménagement dans les enveloppes de moyenne probabilité.",
+    "Autoroute et voies rapides : zone non aedificandi et marge de recul au plan, aucune nouvelle habitation dans la marge (article 6). Voies ferrées : habitation à 10 m du rail.",
+    "Éléments de patrimoine L.151-19 repérés au plan : démolition soumise à permis, prescriptions de l'article 11.",
+    "Stationnement : 1 place par logement dans le périmètre de 500 m de la gare (au plan), sinon 1,5 en UA, UG, UH (1 en UC).",
+    "UHa : site classé et inscrit de la butte des moulins, prescriptions de tuiles, menuiseries bois ou métal peint (pas de blanc pur), clôtures muret + grille (p.97, 98), accord de l'ABF ou du ministre selon le cas.",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement (1,40 m rue de Lorraine)",
+    "limites_retrait_min_m": 3.5,
+    "limites": "sur une seule limite latérale ou retrait L >= H min 4 m (baies), H/2 min 3,50 m (aveugle) ; fond en retrait",
+    "entre_constructions_min_m": 3.5,
+    "pleine_terre_min_pct": 45,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "conditions",
+    "pente_toit": "pas de pente imposée ; Mansart interdit ; terrasse végétalisée",
+    "stationnement_logement": "1 place à moins de 500 m de la gare, 1,5 au-delà",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        92
+      ],
+      "hauteur_max_m": [
+        93
+      ],
+      "hauteur_egout_max_m": [
+        93
+      ],
+      "annexe_hauteur_max_m": [
+        93
+      ],
+      "recul_voie_min_m": [
+        89
+      ],
+      "limites_retrait_min_m": [
+        91
+      ],
+      "entre_constructions_min_m": [
+        92
+      ],
+      "pleine_terre_min_pct": [
+        100
+      ],
+      "cloture_voie_max_m": [
+        96
+      ],
+      "cloture_limite_max_m": [
+        96
+      ],
+      "piscine_limite_min_m": [
+        91
+      ]
+    },
+    "secteurs": {
+      "UHa": {
+        "precisions": "site classé butte des moulins : clôture muret plein + grille (2/3 de la hauteur), tuiles plates terre cuite"
+      }
+    }
+  }
+}

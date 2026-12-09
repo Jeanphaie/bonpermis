@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone UY du PLU de Cestas écrite par Claude à partir du texte extrait du règlement (aucune page OCR). Pages = pages du PDF (page imprimée + 2). Lu : dispositions générales p.3 à 17 et chapitre UY p.75 à 82.",
+  "document": {
+    "nom": "PLU de Cestas, règlement écrit (modifications n°2 et 3)",
+    "partition": "DU_33122",
+    "gpu_doc_id": "93e4e7e919ecc829b298b045a66cdd15",
+    "idurba": "33122_PLU_20241017",
+    "fichier": "33122_reglement_20241017.pdf",
+    "approbation": "2024-10-17",
+    "communes": [
+      "Cestas"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Cestas",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques : UYa activités diverses, UYb industrie et logistique, UYc essais aéronautiques.",
+    "page": 75
+  },
+  "conditions": {
+    "texte": "Activités industrielles, commerciales, artisanales, entrepôts, bureaux, services ; logements de gardiennage seulement.",
+    "page": 76
+  },
+  "recul_voie": {
+    "regle": "50 m de l'axe des autoroutes, 35 m des RD1250 et RD1010, 30 m des autres RD, 20 m des voies communales, 15 m des voies internes ; hors espaces urbanisés, recul de l'article L.111-6 le long des routes à grande circulation",
+    "min_m": null,
+    "pages": [
+      78,
+      79
+    ]
+  },
+  "limites_separatives": {
+    "regle": "6 m au moins",
+    "min_m": 6,
+    "page": 79
+  },
+  "emprise": {
+    "regle": "50 %",
+    "page": 79
+  },
+  "hauteur": {
+    "mesure": "UYa : 9 m à l'égout ou à l'acrotère (15 m pour bâtiments spécifiques justifiés) ; UYb et UYc : 15 m (17 m pour bâtiments spécifiques)",
+    "page": 79
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 1,
+    "types": "Sur voie : murs bahuts de 1 m seulement, éventuellement surmontés d'un grillage noyé dans une végétation épaisse et persistante, 2 m au plus ; murs anti-bruit de 2 m admis le long des voies à fort trafic citées (avenue de Reinheim, chemin de Trigan, avenue du Maréchal de Lattre de Tassigny, avenue Salvador Allende, chemin de Léognan, avenue Saint-Jacques de Compostelle, route de Fourc, chemin de Seguin), enduits ou peints ; entre voisins : 2 m au plus. Clôtures soumises à déclaration préalable.",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Pleine terre : UYa 10 % (15 % au-delà de 5000 m²) ; UYb et UYc 15 %.",
+    "page": 81
+  },
+  "vigilance": [
+    "Habitation seulement pour le logement des personnes dont la présence permanente est nécessaire (direction, surveillance, gardiennage) : pas de maison neuve libre."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "20 m de l'axe des voies communales, 15 m des voies internes, 30 à 50 m des RD et autoroutes",
+    "limites_retrait_min_m": 6,
+    "limites": "6 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        79
+      ],
+      "limites_retrait_min_m": [
+        79
+      ],
+      "cloture_voie_max_m": [
+        80
+      ],
+      "cloture_limite_max_m": [
+        81
+      ],
+      "mur_plein_max_m": [
+        81
+      ]
+    },
+    "secteurs": {
+      "UYa": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            79
+          ]
+        }
+      },
+      "UYb": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pleine_terre_min_pct": 15,
+        "pages": {
+          "hauteur_max_m": [
+            79
+          ],
+          "pleine_terre_min_pct": [
+            81
+          ]
+        }
+      },
+      "UYc": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pleine_terre_min_pct": 15,
+        "pages": {
+          "hauteur_max_m": [
+            79
+          ],
+          "pleine_terre_min_pct": [
+            81
+          ]
+        }
+      }
+    }
+  }
+}

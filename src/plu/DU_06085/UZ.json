@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche zone UZ du PLU de Mougins, rédigée par Claude (agent) à partir du texte extrait du règlement. Toutes les pages du règlement sont des pages image lues par OCR : chiffres à vérifier sur le PDF avant un dossier.",
+  "document": {
+    "nom": "PLU de Mougins, règlement écrit",
+    "partition": "DU_06085",
+    "gpu_doc_id": "4143d01bb12a1406cee5f4519d96e368",
+    "fichier": "06085_reglement_20251222.pdf",
+    "idurba": "06085_PLU_20251222",
+    "communes": [
+      "Mougins"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Mougins",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités industrielles, artisanales, commerciales, entrepôts, équipements et services ; UZa partie de l'ancienne ZAC Saint-Martin, UZb quartier de la Lovière (moins denses) ; UZc où l'habitation est autorisée (programmes de mixité sociale).",
+    "pages": [
+      124
+    ]
+  },
+  "logement": {
+    "texte": "Logement de fonction intégré à un bâtiment d'activité ; restauration et extension des habitations existantes (emprise 25 %, 7 m et R+1) ; UZc : programmes de logements des emplacements réservés de mixité sociale.",
+    "pages": [
+      125,
+      126
+    ]
+  },
+  "recul_voie": {
+    "regle": "au-delà de la marge du plan ; à défaut selon l'article UZ6 (p.128-129)",
+    "page": 128
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum",
+    "min_m": 5,
+    "page": 129
+  },
+  "emprise": {
+    "regle": "habitations existantes 25 % ; autres : 50 % en UZ et UZc, 65 % en UZa, 25 % en UZb",
+    "page": 129
+  },
+  "hauteur": {
+    "regle": "à l'égout : 12 m en UZ et UZc, 15 m en UZa, 9 m en UZb ; habitations existantes 7 m et R+1 ; UZc logements 15 m",
+    "pages": [
+      130
+    ]
+  },
+  "clotures": {
+    "max_m": 2.2,
+    "limite_max_m": 2.2,
+    "types": "titre 6 : non obligatoires ; sur voie et espaces communs, 2,20 m au plus : mur-bahut de 0,70 m au plus surmonté d'une claire-voie et doublé d'une haie vive, ou claire-voie seule doublée d'une haie, ou grillage en retrait de 1 m derrière une haie, ou haie seule ; mur plein de 2,20 m admis seulement en retrait de 1 m du domaine public avec jardinière plantée de 0,50 m côté voie ; mur plein ponctuel sur 3 m pour portail et coffrets ; en limite séparative : clôtures pleines et grillages de 2,20 m au plus ; murs-bahuts et portails pleins interdits en zone inondable ; portails 2,20 m de haut et 4 m de large au plus ; haies d'au moins 3 essences",
+    "pages": [
+      161,
+      162,
+      163,
+      166
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve (sauf programmes de mixité sociale en UZc).",
+    "Règlement entièrement lu par OCR : vérifier chaque chiffre sur le PDF.",
+    "Risques : PPR incendies de forêt (annexe 7.3.2), mouvements de terrain (zones GA), zones inondables : règles propres dans chaque zone et dans les PPR."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "marge du plan",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        129
+      ],
+      "emprise_max_pct": [
+        129
+      ],
+      "hauteur_max_m": [
+        130
+      ],
+      "cloture_voie_max_m": [
+        161
+      ],
+      "cloture_limite_max_m": [
+        166
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "emprise_max_pct": 65,
+        "hauteur_max_m": 15,
+        "pages": {
+          "emprise_max_pct": [
+            129
+          ],
+          "hauteur_max_m": [
+            130
+          ]
+        }
+      },
+      "UZb": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 9,
+        "pages": {
+          "emprise_max_pct": [
+            129
+          ],
+          "hauteur_max_m": [
+            130
+          ]
+        }
+      },
+      "UZc": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

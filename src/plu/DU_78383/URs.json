@@ -1,0 +1,354 @@
+{
+  "_doc": "Fiche établie par Claude (agent) le 09/12/2026 à partir du texte extrait du règlement (pièce 4.1, pages 1 à 86 lues ; la suite du PDF, pages 87 à 447, contient le titre VII patrimoine et des annexes en grande partie en pages OCR, non exploitées ici). Zone U réglée par étiquette : destination (UM, UR, URs, UA, UAi, UE), indice d'implantation (1 à 5), lettre de densité (a à f) et hauteur totale en mètres (dernier nombre). Les chiffres de chaque libellé sont dans regles.secteurs.",
+  "document": {
+    "nom": "PLU de Maurepas, règlement (pièce 4.1, titres I à VI), modification approuvée le 19/12/2024",
+    "partition": "DU_78383",
+    "gpu_doc_id": "4ed9619c7bca3961cfdb3e6795d4f659",
+    "idurba": "78383_PLU_20241219",
+    "fichier": "78383_reglement_20241219.pdf",
+    "approbation": "2024-12-19",
+    "communes": [
+      "Maurepas"
+    ]
+  },
+  "zone": "URs",
+  "commune": "Maurepas",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur résidentiel strict : logement autorisé, commerces, services et bureaux neufs interdits (seule la réhabilitation de l'existant).",
+    "pages": [
+      55,
+      56,
+      57,
+      58,
+      59
+    ]
+  },
+  "interdits": {
+    "texte": "Toute la zone U : carrières, affouillements et exhaussements soumis à autorisation, dépôts sauvages ; ICPE seulement si nécessaires aux habitants et compatibles.",
+    "pages": [
+      54
+    ]
+  },
+  "conditions": {
+    "texte": "Chambres d'hôtes dans le volume des logements ; activités existantes : réhabilitation seulement.",
+    "pages": [
+      56,
+      57,
+      58,
+      59
+    ]
+  },
+  "emprise": {
+    "texte": "Selon la lettre de densité : a non réglementée, b 80 %, c 60 %, d 50 %, e 40 %, f 30 %. Espaces verts minimum : a 20 % (pleine terre 0 %), b 25 % (15 %), c 30 % (20 %), d 40 % (25 %), e 50 % (25 %), f 60 % (30 %). Non applicable aux établissements d'enseignement.",
+    "pages": [
+      60
+    ]
+  },
+  "hauteur": {
+    "texte": "Hauteur totale au point le plus haut = dernier nombre du libellé ; hauteur de façade à l'égout ou à l'acrotère : 4 m pour 6, 7 m pour 9, 10 m pour 13, 13 m pour 16, 16 m pour 19, 19 m pour 22, 22 m pour 25, 25 m pour 28. Un seul niveau dans les combles.",
+    "pages": [
+      67,
+      69
+    ]
+  },
+  "toiture": {
+    "texte": "Pente selon l'indice (30 à 40°, ou 35 à 45° en indice 4 avec aspect petite tuile plate de préférence) ; vérandas et couvertures de piscine libres ; toitures-terrasses autorisées avec une finition particulièrement soignée.",
+    "pages": [
+      62,
+      69
+    ]
+  },
+  "clotures": {
+    "texte": "2 m maximum sur voie et en limite séparative. Sur voie (sauf indice 4) : muret de 0,20 à 0,80 m surmonté d'un barreaudage vertical, ou haie doublée ou non d'un grillage foncé ; indice 4 : mur ou mur bahut de 0,90 m minimum. En limite séparative : grillage doublé d'une haie vive. Passages pour la petite faune obligatoires ; panneaux béton ou plastique, tôle, claustras et canisses sur voie interdits.",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Une unité de plantation par tranche entamée de 20 m² d'espace végétalisé ; aucun sol nu.",
+    "pages": [
+      70
+    ]
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place par tranche de 60 m² de surface de plancher avec 1 place par logement minimum ; 1 place par logement dans le rayon de 500 m des gares (ordre des colonnes du tableau incertain dans le texte extrait).",
+    "pages": [
+      48
+    ]
+  },
+  "vigilance": [
+    "Libellé à étiquette chiffrée : les chiffres (emprise, pleine terre, hauteur, implantation) se lisent dans le libellé du Géoportail et sont repris dans regles.secteurs.",
+    "Secteurs de mixité sociale (plan) : 35 % de logements sociaux dès 15 logements (p.38). Linéaires commerciaux protégés.",
+    "Titre VII (document 4.2, patrimoine bâti, naturel et urbain) non exploité : bâtiments et éléments repérés soumis à prescriptions. PNR de la Haute Vallée de Chevreuse : nuancier et palette végétale recommandés.",
+    "Risques : zones submersibles (arrêté de 1992 valant PPR), retrait-gonflement des argiles, lisière de 50 m inconstructible des massifs boisés de plus de 100 ha (p.45), zones humides."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 60 m² de SP, 1 par logement minimum",
+    "hauteur_texte": "dernier nombre du libellé = hauteur totale (voir secteurs)",
+    "emprise_texte": "selon la lettre du libellé (voir secteurs)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        68
+      ],
+      "cloture_limite_max_m": [
+        68
+      ],
+      "mur_plein_max_m": [
+        69
+      ]
+    },
+    "secteurs": {
+      "URs2c13": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 13,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 10,
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie_min_m": 3,
+        "recul_voie": "recul de 3 m minimum",
+        "limites_retrait_min_m": 2.5,
+        "limites": "en limite(s) ou retrait de 2,5 m (façade de 10 m au plus) ou 5 m (au-delà)",
+        "entre_constructions_min_m": 2.5,
+        "pleine_terre_min_pct": 20,
+        "pente_toit": "pentes entre 30° et 40°",
+        "precisions": "indice d'implantation 2, densité c (30 % d'espaces verts dont 20 % de pleine terre), hauteur totale 13 m",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            67
+          ],
+          "hauteur_egout_max_m": [
+            67
+          ],
+          "limites_retrait_min_m": [
+            63
+          ],
+          "entre_constructions_min_m": [
+            63
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "recul_voie_min_m": [
+            63
+          ]
+        }
+      },
+      "URs2c9": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 3,
+        "recul_voie": "recul de 3 m minimum",
+        "limites_retrait_min_m": 2.5,
+        "limites": "en limite(s) ou retrait de 2,5 m (façade de 10 m au plus) ou 5 m (au-delà)",
+        "entre_constructions_min_m": 2.5,
+        "pleine_terre_min_pct": 20,
+        "pente_toit": "pentes entre 30° et 40°",
+        "precisions": "indice d'implantation 2, densité c (30 % d'espaces verts dont 20 % de pleine terre), hauteur totale 9 m",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            67
+          ],
+          "hauteur_egout_max_m": [
+            67
+          ],
+          "limites_retrait_min_m": [
+            63
+          ],
+          "entre_constructions_min_m": [
+            63
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "recul_voie_min_m": [
+            63
+          ]
+        }
+      },
+      "URs3e9": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 5,
+        "recul_voie": "recul de 5 m minimum",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait obligatoire de 4 m minimum ; annexes de 3 m et 25 m² au plus non concernées",
+        "entre_constructions_min_m": 10,
+        "pleine_terre_min_pct": 25,
+        "pente_toit": "pentes entre 30° et 40°",
+        "precisions": "indice d'implantation 3, densité e (50 % d'espaces verts dont 25 % de pleine terre), hauteur totale 9 m",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            67
+          ],
+          "hauteur_egout_max_m": [
+            67
+          ],
+          "limites_retrait_min_m": [
+            64
+          ],
+          "entre_constructions_min_m": [
+            64
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "recul_voie_min_m": [
+            64
+          ]
+        }
+      },
+      "URs3f9": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": 5,
+        "recul_voie": "recul de 5 m minimum",
+        "limites_retrait_min_m": 4,
+        "limites": "retrait obligatoire de 4 m minimum ; annexes de 3 m et 25 m² au plus non concernées",
+        "entre_constructions_min_m": 10,
+        "pleine_terre_min_pct": 30,
+        "pente_toit": "pentes entre 30° et 40°",
+        "precisions": "indice d'implantation 3, densité f (60 % d'espaces verts dont 30 % de pleine terre), hauteur totale 9 m",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            67
+          ],
+          "hauteur_egout_max_m": [
+            67
+          ],
+          "limites_retrait_min_m": [
+            64
+          ],
+          "entre_constructions_min_m": [
+            64
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ],
+          "recul_voie_min_m": [
+            64
+          ]
+        }
+      },
+      "URs4e9": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement ; recul admis si une clôture assure la continuité de l'alignement",
+        "limites_retrait_min_m": 2.5,
+        "limites": "en limite(s) ou retrait de 2,5 m (10 m à l'égout au plus) ou 5 m (au-delà)",
+        "entre_constructions_min_m": 2.5,
+        "pleine_terre_min_pct": 25,
+        "pente_toit": "pentes entre 35° et 45°, aspect petite tuile plate de préférence",
+        "precisions": "indice d'implantation 4, densité e (50 % d'espaces verts dont 25 % de pleine terre), hauteur totale 9 m ; clôture sur voie en mur ou mur bahut de 0,90 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            67
+          ],
+          "hauteur_egout_max_m": [
+            67
+          ],
+          "limites_retrait_min_m": [
+            65
+          ],
+          "entre_constructions_min_m": [
+            65
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ]
+        },
+        "mur_plein_max_m": null
+      },
+      "URs4f9": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 7,
+        "hauteur_niveaux": "R+1+C",
+        "recul_voie_min_m": null,
+        "recul_voie": "à l'alignement ; recul admis si une clôture assure la continuité de l'alignement",
+        "limites_retrait_min_m": 2.5,
+        "limites": "en limite(s) ou retrait de 2,5 m (10 m à l'égout au plus) ou 5 m (au-delà)",
+        "entre_constructions_min_m": 2.5,
+        "pleine_terre_min_pct": 30,
+        "pente_toit": "pentes entre 35° et 45°, aspect petite tuile plate de préférence",
+        "precisions": "indice d'implantation 4, densité f (60 % d'espaces verts dont 30 % de pleine terre), hauteur totale 9 m ; clôture sur voie en mur ou mur bahut de 0,90 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            60
+          ],
+          "hauteur_max_m": [
+            67
+          ],
+          "hauteur_egout_max_m": [
+            67
+          ],
+          "limites_retrait_min_m": [
+            65
+          ],
+          "entre_constructions_min_m": [
+            65
+          ],
+          "pleine_terre_min_pct": [
+            60
+          ]
+        },
+        "mur_plein_max_m": null
+      }
+    }
+  }
+}

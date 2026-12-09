@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche rédigée par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF). Schémas non vus.",
+  "document": {
+    "nom": "PLU d'Autun, règlement écrit (révision générale n° 4)",
+    "partition": "DU_71014",
+    "gpu_doc_id": "b3cbc0b0330af099db27c22ebce14927",
+    "fichier": "71014_Reglement_20151222.pdf",
+    "approbation": "2015-12-22",
+    "communes": [
+      "Autun"
+    ],
+    "idurba": "71014_PLU_20151222"
+  },
+  "zone": "UX",
+  "commune": "Autun",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités (industrie, artisanat, commerce). Sous-secteurs UXa (cône de vue du Temple de Janus), UXe (station d'épuration), UXi (inondable), UXrm (aléas miniers)",
+    "page": 61
+  },
+  "interdits": {
+    "texte": "Habitations sauf logement des personnes dont la présence permanente est nécessaire (direction, surveillance, gardiennage) ; campings ; caravanes ; carrières ; UXrm : constructions neuves, reconstructions, extensions (seuls stockage, dépôts et parkings)",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 64
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "non réglementée sauf UXa : 7 m au faîtage",
+    "page": 64
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement",
+    "min_m": 4,
+    "page": 64
+  },
+  "limites_separatives": {
+    "regle": "logements et bureaux : en limite ou H/2 minimum 3 m ; autres : voisin en UX, en limite avec mur coupe-feu ou à plus de 5 m ; voisin hors UX, à plus de 10 m ; pas de règle en UXe",
+    "page": 64
+  },
+  "clotures": {
+    "regle": "pas de hauteur de clôture fixée dans l'article 11",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Espaces libres en pelouse avec arbres (1 pour 100 m²), 1 arbre pour 2 places, aires de stockage masquées, essences listées",
+    "page": 66
+  },
+  "vigilance": [
+    "Risques (p.9-10) : aléas miniers, puits et descenderies (rayon inconstructible, annexe doc 8), inondation (atlas DIREN, R111-2), radon fort, argiles, sismicité 2.",
+    "Maison neuve non admise : seul le logement de gardiennage ou de direction est autorisé.",
+    "UXe : seulement ce qui est lié à la station d'épuration. UXrm : aucune construction nouvelle."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": "logements : en limite ou H/2 min 3 m ; activités : coupe-feu en limite ou 5 m, 10 m si voisin hors UX",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "pages": {
+      "recul_voie_min_m": [
+        64
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "hauteur_max_m": 7,
+        "hauteur_point": "faitage",
+        "pages": {
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "UXe": {
+        "habitation_neuve": "non",
+        "pages": {}
+      },
+      "UXrm": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "pages": {}
+      }
+    },
+    "valeurs_au_plan": []
+  }
+}

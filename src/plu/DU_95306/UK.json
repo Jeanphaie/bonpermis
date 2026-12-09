@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche zone UK du PLU d'Herblay-sur-Seine, établie par Claude (agent) à partir du texte extrait (pages = pages du PDF). Lecture ciblée des chapitres 1 et 2 de la zone ; schémas non vus. Brouillon.",
+  "document": {
+    "nom": "PLU d'Herblay-sur-Seine, règlement (version du 21 septembre 2023)",
+    "partition": "DU_95306",
+    "gpu_doc_id": "31828716d77360e5507e726f4c77eb6f",
+    "idurba": "95306_PLU_20230921",
+    "fichier": "95306_reglement_20230921.pdf",
+    "communes": [
+      "Herblay-sur-Seine"
+    ]
+  },
+  "zone": "UK",
+  "commune": "Herblay-sur-Seine",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat des gens du voyage : UK1 aire d'accueil de passage, UK2 secteurs déjà urbanisés à extension limitée, UK3 secteurs non urbanisés soumis à l'OAP Habitat gens du voyage",
+    "page": 197
+  },
+  "destinations": {
+    "texte": "UK1 : aire d'accueil, caravanes, équipements ; UK2 : extensions de logement de 20 m² au plus et logement neuf sous conditions cumulatives ; UK3 : unités de vie de 60 m² d'emprise au plus",
+    "page": 199
+  },
+  "hauteur": {
+    "regle": "UK1 : 3,50 m ; UK2 : hauteur existante ou des voisins",
+    "pages": [
+      200,
+      204
+    ]
+  },
+  "vigilance": [
+    "Zone dédiée à l'habitat des gens du voyage : pas une zone de maison classique.",
+    "Aléas de dissolution du gypse et d'effondrement de cavités dans une partie des zones : prescriptions du PPRN (annexes)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        200,
+        201
+      ],
+      "cloture_voie_max_m": [
+        209
+      ],
+      "cloture_limite_max_m": [
+        210
+      ]
+    },
+    "secteurs": {
+      "UK1": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 3.5,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            200
+          ],
+          "hauteur_max_m": [
+            200
+          ]
+        }
+      },
+      "UK2": {
+        "emprise_max_pct": 35,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            203
+          ],
+          "limites_retrait_min_m": [
+            201
+          ]
+        }
+      },
+      "UK3": {
+        "emprise_max_pct": 10,
+        "pages": {
+          "emprise_max_pct": [
+            205
+          ]
+        }
+      }
+    }
+  }
+}

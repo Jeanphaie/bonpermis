@@ -1,0 +1,157 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF ; aucune page OCR utilisée pour les zones U et AU).",
+  "document": {
+    "partition": "DU_84035",
+    "gpu_doc_id": "5bb8c2a858a42e7a20ec3dec5bc696b9",
+    "idurba": "84035_PLU_20250324",
+    "fichier": "84035_reglement_20250324.pdf",
+    "nom": "PLU de Cavaillon, règlement écrit",
+    "communes": [
+      "Cavaillon"
+    ]
+  },
+  "zone": "UC",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte d'habitat et d'équipements ; UCa habitat dense avec équipements, UCaf1 (feu de forêt)",
+    "page": 30
+  },
+  "regles_communes": {
+    "texte": "Règlement à 14 articles (code antérieur à 2016). Chapitre 5 : risques (PPRi Durance, inondation Coulon-Calavon, feu de forêt f1, chutes de pierres) ; chapitre 6 : patrimoine L151-19 et L151-23. Constructions à 6 m des berges des canaux et de l'emprise de la voie ferrée. Mixité sociale : au-delà de 20 logements ou 1 000 m² de SP, 30 % de logements sociaux.",
+    "pages": [
+      12,
+      13,
+      116
+    ]
+  },
+  "destinations": {
+    "texte": "Habitation autorisée ; artisanat de moins de 250 m² ; industrie et entrepôt interdits.",
+    "page": 30
+  },
+  "recul_voie": {
+    "regle": "UC : alignement ou 4 m minimum de l'axe des voies ; UCa : 7 m de l'axe ; 100 m des berges du Coulon",
+    "page": 33
+  },
+  "limites_separatives": {
+    "regle": "UC : en limite ou H/2 minimum 4 m ; UCa : H/2 minimum 4 m ; piscines 1 m",
+    "page": 33
+  },
+  "emprise": {
+    "regle": "UC 60 % ; UCa 50 %",
+    "page": 34
+  },
+  "hauteur": {
+    "regle": "15 m au faîtage",
+    "page": 34
+  },
+  "toiture": {
+    "texte": "Toitures à 2 pans opposés en général, pente 25 à 35 %, tuiles rondes ou canal terre cuite, génoise ou corniche ; terrasses en toiture limitées à 20 % d'un pan ; toitures terrasses admises. Non réglementé en UCa.",
+    "page": 35
+  },
+  "clotures": {
+    "texte": "1,80 m maximum : mur plein, ou mur bahut de 0,80 m maximum surmonté d'une grille, d'un grillage ou d'une haie, ou grillage doublé d'une haie, ou haie vive ; murs non appareillés enduits ; zone inondable : grillage ou grille seulement.",
+    "pages": [
+      35,
+      36
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place par 40 m² de SP, au moins 1 par logement, + 1 place visiteur par 200 m² dès 200 m² de SP.",
+    "page": 37
+  },
+  "espaces_libres": {
+    "texte": "Espaces verts de pleine terre : plus de 20 % (UC), plus de 30 % (UCa).",
+    "page": 38
+  },
+  "vigilance": [
+    "Recul mesuré depuis l'AXE de la voie.",
+    "Secteurs f1 (feu de forêt, La Plane, colline Saint-Jacques, Vidauque) : constructions nouvelles seulement en densification de zones urbanisées aux équipements suffisants, auto-protection, débroussaillement 50 m (p.116, 48).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 4 m de l'axe ; UCa 7 m de l'axe",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou H/2 min 4 m (UCa : H/2 min 4 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.8,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, tuiles rondes ou canal",
+    "stationnement_logement": "1 place par 40 m² de SP, au moins 1 par logement, + 1 place visiteur par 200 m² dès 200 m² de SP",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        34
+      ],
+      "hauteur_max_m": [
+        34
+      ],
+      "limites_retrait_min_m": [
+        33
+      ],
+      "pleine_terre_min_pct": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        35
+      ],
+      "cloture_limite_max_m": [
+        35
+      ],
+      "mur_plein_max_m": [
+        35
+      ],
+      "piscine_limite_min_m": [
+        33
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 30,
+        "recul_voie": "7 m de l'axe",
+        "toit_plat": "autorise",
+        "pente_toit": "non réglementé",
+        "pages": {
+          "emprise_max_pct": [
+            34
+          ],
+          "pleine_terre_min_pct": [
+            38
+          ]
+        }
+      },
+      "UCaf1": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 30,
+        "recul_voie": "7 m de l'axe",
+        "toit_plat": "autorise",
+        "pages": {
+          "emprise_max_pct": [
+            34
+          ],
+          "pleine_terre_min_pct": [
+            38
+          ]
+        }
+      }
+    }
+  }
+}

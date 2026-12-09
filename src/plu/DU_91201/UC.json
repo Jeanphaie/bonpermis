@@ -1,0 +1,149 @@
+{
+  "_doc": "Fiche zone UC du PLU de Draveil (modification de droit commun n°1 approuvée le 15/06/2026), écrite par Claude à partir du texte extrait du règlement (aucune page OCR). Pages = pages du PDF. Lu : chapitre UC p.78 à 97 (implantation, emprise, hauteur, espaces libres, clôtures, stationnement). Le libellé UCb du Géoportail n'apparaît nulle part dans le règlement.",
+  "document": {
+    "nom": "PLU de Draveil, règlement, modification de droit commun n°1",
+    "partition": "DU_91201",
+    "gpu_doc_id": "a70a49eb00c21b40b5419d3acebee1f0",
+    "idurba": "91201_PLU_20260615",
+    "fichier": "91201_reglement_20260615.pdf",
+    "approbation": "2026-06-15",
+    "communes": [
+      "Draveil"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Draveil",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers d'habitat collectif existants ; évolutions de l'habitation limitées pour éviter la densification ; services, bureaux, commerces et équipements admis ; site Joffre ; secteur UCa du site classé du domaine de Villiers, évolutions très strictement limitées.",
+    "page": 78
+  },
+  "conditions": {
+    "texte": "Tableau des destinations p.79 et 80 (coches non lisibles) ; ICPE liées aux besoins de la zone.",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m au moins de l'alignement actuel ou futur ; de préférence dans le prolongement des constructions voisines",
+    "min_m": 5,
+    "exceptions": "extension de l'existant : 20 % du linéaire dans la limite de 5 m, surélévation de 1,50 m ; services publics à 1 m",
+    "page": 82
+  },
+  "limites_separatives": {
+    "regle": "sur les limites latérales ou en retrait : 8 m avec vues directes, 3 m sans vues",
+    "min_m": 3,
+    "piscines": "piscines non couvertes à 2,50 m",
+    "annexes": "annexes en limite sur 6 m, 2,50 m sur la limite, 3,50 m au plus haut ; en retrait H et 2,50 m (0,60 m si 6 m² au plus)",
+    "pages": [
+      82,
+      83
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m, portés à 8 m si les deux façades en vis-à-vis ont des vues ; 2 m entre construction et annexe",
+    "min_m": 4,
+    "page": 84
+  },
+  "emprise": {
+    "regle": "habitation : emprise actuelle + 10 % ; démolition-reconstruction de logements : emprise démolie + 20 % ; autres destinations non réglementées ; UCa : emprise existante au 26/06/2019 + 5 %",
+    "page": 84
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "du terrain naturel au point le plus haut ; 12 m au faîtage ; annexes 3,50 m",
+    "annexes_max_m": 3.5,
+    "page": 85
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 1,
+    "types": "2 m au plus sur rue et en limite ; sur rue mur bahut de 1 m au plus surmonté d'un élément ajouré",
+    "page": 89
+  },
+  "espaces_libres": {
+    "texte": "30 % au moins du terrain en pleine terre ; 60 % des espaces libres perméables ; un arbre pour 200 m² d'espaces libres.",
+    "page": 90
+  },
+  "stationnement": {
+    "texte": "Logement : 1 place (moins de 35 m², social, près d'une gare), 1,5 place (35 à 55 m²), 2 places sinon.",
+    "page": 92
+  },
+  "vigilance": [
+    "Tableau des destinations (interdites, autorisées, sous conditions) : les coches sont graphiques et ne figurent pas dans le texte extrait ; les destinations ont été déduites du texte de la zone et des conditions écrites. À vérifier sur le PDF.",
+    "PPRI de la vallée de la Seine : secteurs repérés au plan de zonage, règles du PPRI en plus (p.8). Aléa retrait-gonflement des argiles (p.5). Zones humides présumées (p.8).",
+    "Arbres remarquables : rayon de 5 m inconstructible autour du pied ; alignements d'arbres protégés (p.5, 6). Patrimoine bâti L.151-19 (liste p.319 et suivantes).",
+    "Annexe au sens du PLU : construction non contiguë, non habitée ; emprise cumulée des annexes 30 m² par unité foncière ; tout élément accolé est une extension (glossaire p.300). Piscine non couverte : pas d'emprise mais exclue de la pleine terre (p.305).",
+    "Emprise de l'habitation plafonnée à l'existant + 10 % (UCa + 5 %) : une maison neuve sur terrain nu n'a pas d'emprise de référence ; habitation_neuve « conditions » à examiner au cas par cas (p.84).",
+    "UCa : site classé du domaine de Villiers, autorisation spéciale au titre des sites (p.78).",
+    "Libellé UCb du Géoportail absent du règlement : non rattaché à cette fiche dans _document.json."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement actuel ou futur",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite latérale ou retrait de 8 m avec vues, 3 m sans vues",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente chiffrée",
+    "stationnement_logement": "1 place (moins de 35 m², social, près gare), 1,5 (35 à 55 m²), 2 sinon",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        85
+      ],
+      "annexe_hauteur_max_m": [
+        85
+      ],
+      "recul_voie_min_m": [
+        82
+      ],
+      "limites_retrait_min_m": [
+        82
+      ],
+      "entre_constructions_min_m": [
+        84
+      ],
+      "pleine_terre_min_pct": [
+        90
+      ],
+      "cloture_voie_max_m": [
+        89
+      ],
+      "cloture_limite_max_m": [
+        89
+      ],
+      "mur_plein_max_m": [
+        89
+      ],
+      "piscine_limite_min_m": [
+        83
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_texte": "emprise existante au 26/06/2019 + 5 %",
+        "habitation_neuve": "non"
+      }
+    },
+    "emprise_texte": "habitation : emprise actuelle + 10 %"
+  }
+}

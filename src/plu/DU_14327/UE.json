@@ -1,0 +1,243 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (pages PDF). Lu : chapitre UE p.18 à 28. Le secteur UEtcms du Géoportail n'est pas nommé dans le règlement ; son libellé long est celui de UEt.",
+  "document": {
+    "nom": "PLU d'Hérouville-Saint-Clair, règlement écrit (modification n°2 et déclaration de projet n°1)",
+    "partition": "DU_14327",
+    "gpu_doc_id": "676551eca776268ed8a89039d08923ff",
+    "idurba": "14327_PLU_20240926",
+    "fichier": "14327_reglement_20240926.pdf",
+    "communes": [
+      "Hérouville-Saint-Clair"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Hérouville-Saint-Clair",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités : UEc commerce et équipements ; UEp1 industrie et entrepôts, UEp2 artisanat, UEp3 activité portuaire ; UEt tertiaire et haute technologie (UEt1 à UEt4 : ZAC CITIS)",
+    "page": 18
+  },
+  "interdits": {
+    "texte": "Habitation interdite en UEc et UEp ; habitat individuel interdit en UEt ; seuls les logements de direction, surveillance ou gardiennage sont admis (UE 2)",
+    "pages": [
+      18,
+      19
+    ]
+  },
+  "emprise": {
+    "texte": "60 % en UEc, UEt et UEp1 ; 40 % en UEp3 ; non réglementé en UEp2",
+    "page": 24
+  },
+  "hauteur": {
+    "texte": "UEc : 15 m plafond ; UEp et UEt : 10 m en limite des zones d'habitat, 18 m ailleurs ; UEt1 et UEt2 : au moins 8 m à l'alignement ; UEt4 : moins de 7 m à l'alignement",
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "limites_separatives": {
+    "regle": "7 m en limite d'une zone UH ; ailleurs en limite admise (sauf UEp2) ; retrait : UEc distance >= hauteur ; UEp et UEt L=H/2 min 3 m (4 m avec baie principale)",
+    "page": 23
+  },
+  "entre_constructions": {
+    "regle": "H/2 du plus haut, 4 m minimum ; 8 m minimum face à des baies de locaux de travail",
+    "min_m": 4,
+    "page": 24
+  },
+  "clotures": {
+    "texte": "UEc et UEp : homogénéité avec les clôtures voisines, pas de hauteur chiffrée ; UEt : clôtures délimitant la parcelle interdites sauf nécessité liée à l'activité",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "espaces_libres": {
+    "texte": "UEt : 25 % de la parcelle en espace vert",
+    "page": 28
+  },
+  "vigilance": [
+    "Zone d'activités : maison neuve impossible, seul un logement de gardien ou de direction est admis (p.19).",
+    "Hauteur UEp et UEt : 10 m en limite des zones d'habitat, 18 m ailleurs, d'où pas de chiffre unique au niveau zone (p.25).",
+    "UEtcms : libellé du Géoportail non cité dans le règlement, rattaché aux règles UEt par son libellé long (à vérifier).",
+    "Risques (p.12) : sismicité, remontée de nappe (sous-sols déconseillés), PPRI de la Basse vallée de l'Orne, anciennes carrières au sud-est de Montmorency (étude géotechnique sinon R111-2), PPRT Dépôts de Pétroles Côtiers.",
+    "Pages PDF citées (la numérotation imprimée est décalée de 5 : PDF 13 = page 8 imprimée).",
+    "Règlement ancien format (articles 1 à 14, codification d'avant 2016)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1,5 place par logement",
+    "pages": {
+      "entre_constructions_min_m": [
+        24
+      ]
+    },
+    "valeurs_au_plan": [],
+    "secteurs": {
+      "UEc": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "recul_voie": "40 m de l'axe du périphérique, 25 m de l'axe de la RD 515 ; sinon 3 m de l'axe (voie < 6 m) ou alignement (voie >= 6 m)",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou distance au moins égale à la hauteur",
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "hauteur_max_m": [
+            24
+          ]
+        }
+      },
+      "UEp1": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "recul_voie_min_m": null,
+        "recul_voie": "10 m du domaine public (alignement possible avenue de Garbsen) ; 5 m rue Pasteur",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEp2": {
+        "habitation_neuve": "non",
+        "recul_voie": "10 m du domaine public, mais limite du domaine public admise en UEp2",
+        "limites": "pas en limite en UEp2 ; L=H/2 min 3 m (4 m si baie principale) ; 7 m d'une zone UH",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEp3": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 40,
+        "recul_voie_min_m": 10,
+        "recul_voie": "10 m des limites du domaine public (alignement possible avenue de Garbsen)",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "recul_voie_min_m": [
+            22
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEt": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "recul_voie": "3 m de l'axe (voie < 6 m) ou alignement (voie >= 6 m)",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEt1": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "recul_voie": "7 m du domaine public avenues de Cambridge et de Tsukuba ; ailleurs 3 m de l'axe (voie < 6 m) ou alignement",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEt2": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "recul_voie": "7 m du domaine public avenues de Cambridge et de Tsukuba ; ailleurs 3 m de l'axe (voie < 6 m) ou alignement",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEt3": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "recul_voie": "7 m du domaine public avenues de Cambridge et de Tsukuba ; ailleurs 3 m de l'axe (voie < 6 m) ou alignement",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      },
+      "UEt4": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 60,
+        "recul_voie": "7 m du domaine public avenues de Cambridge et de Tsukuba ; ailleurs 3 m de l'axe (voie < 6 m) ou alignement",
+        "limites": "en limite (sauf limite avec zone UH : 7 m) ou L=H/2 min 3 m (4 m si baie principale)",
+        "limites_retrait_min_m": 3,
+        "pleine_terre_min_pct": null,
+        "pages": {
+          "emprise_max_pct": [
+            24
+          ],
+          "limites_retrait_min_m": [
+            23
+          ]
+        }
+      }
+    }
+  }
+}

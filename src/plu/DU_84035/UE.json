@@ -1,0 +1,130 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF ; aucune page OCR utilisée pour les zones U et AU).",
+  "document": {
+    "partition": "DU_84035",
+    "gpu_doc_id": "5bb8c2a858a42e7a20ec3dec5bc696b9",
+    "idurba": "84035_PLU_20250324",
+    "fichier": "84035_reglement_20250324.pdf",
+    "nom": "PLU de Cavaillon, règlement écrit",
+    "communes": [
+      "Cavaillon"
+    ]
+  },
+  "zone": "UE",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités : UEa et UEb (activités diversifiées), UEc (tertiaire, recherche)",
+    "page": 49
+  },
+  "regles_communes": {
+    "texte": "Règlement à 14 articles (code antérieur à 2016). Chapitre 5 : risques (PPRi Durance, inondation Coulon-Calavon, feu de forêt f1, chutes de pierres) ; chapitre 6 : patrimoine L151-19 et L151-23. Constructions à 6 m des berges des canaux et de l'emprise de la voie ferrée. Mixité sociale : au-delà de 20 logements ou 1 000 m² de SP, 30 % de logements sociaux.",
+    "pages": [
+      12,
+      13,
+      116
+    ]
+  },
+  "destinations": {
+    "texte": "Habitation seulement pour la direction, la surveillance ou le gardiennage : un logement de 90 m² au plus dans le volume bâti existant.",
+    "page": 49
+  },
+  "recul_voie": {
+    "regle": "6 m de l'emprise des voies",
+    "page": 52
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum",
+    "page": 52
+  },
+  "emprise": {
+    "regle": "UEa 70 % ; UEb 60 %",
+    "page": 52
+  },
+  "hauteur": {
+    "regle": "UEa 16 m au faîtage ; UEb et UEc 12 m",
+    "page": 53
+  },
+  "clotures": {
+    "texte": "1,80 m maximum ; mur bahut 0,60 m maximum.",
+    "page": 54
+  },
+  "vigilance": [
+    "Maison neuve interdite (logement de gardien dans le volume existant seulement)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m de l'emprise des voies",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        52
+      ],
+      "cloture_voie_max_m": [
+        54
+      ],
+      "cloture_limite_max_m": [
+        54
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 16,
+        "pages": {
+          "emprise_max_pct": [
+            52
+          ],
+          "hauteur_max_m": [
+            53
+          ]
+        }
+      },
+      "UEb": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            52
+          ],
+          "hauteur_max_m": [
+            53
+          ]
+        }
+      },
+      "UEc": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            53
+          ]
+        }
+      }
+    }
+  }
+}

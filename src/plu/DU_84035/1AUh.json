@@ -1,0 +1,161 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (pages = pages du PDF ; aucune page OCR utilisée pour les zones U et AU).",
+  "document": {
+    "partition": "DU_84035",
+    "gpu_doc_id": "5bb8c2a858a42e7a20ec3dec5bc696b9",
+    "idurba": "84035_PLU_20250324",
+    "fichier": "84035_reglement_20250324.pdf",
+    "nom": "PLU de Cavaillon, règlement écrit",
+    "communes": [
+      "Cavaillon"
+    ]
+  },
+  "zone": "1AUh",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser mixte à court ou moyen terme : 1AUha et 1AUhb (quartiers Est, phases 1 et 2), 1AUhc (Crau-les Vergers), 1AUhd (Croix des Banquets)",
+    "page": 74
+  },
+  "regles_communes": {
+    "texte": "Règlement à 14 articles (code antérieur à 2016). Chapitre 5 : risques (PPRi Durance, inondation Coulon-Calavon, feu de forêt f1, chutes de pierres) ; chapitre 6 : patrimoine L151-19 et L151-23. Constructions à 6 m des berges des canaux et de l'emprise de la voie ferrée. Mixité sociale : au-delà de 20 logements ou 1 000 m² de SP, 30 % de logements sociaux.",
+    "pages": [
+      12,
+      13,
+      116
+    ]
+  },
+  "destinations": {
+    "texte": "Habitation autorisée dans une ou plusieurs opérations d'ensemble compatibles avec l'OAP ; industrie, artisanat, entrepôt interdits. 30 % de logements sociaux par opération d'ensemble en 1AUha et 1AUhb ; au-delà de 20 logements ou 1 000 m² en 1AUhc et 1AUhd.",
+    "page": 74
+  },
+  "recul_voie": {
+    "regle": "1AUha et 1AUhb : alignement ou 4 m ; 1AUhc et 1AUhd : 4 m minimum ; compatibilité avec l'OAP",
+    "page": 77
+  },
+  "limites_separatives": {
+    "regle": "1AUha et 1AUhb : ordre continu, semi-continu ou H/2 minimum 4 m ; 1AUhc et 1AUhd : H/2 minimum 4 m ; piscines 1 m",
+    "page": 78
+  },
+  "emprise": {
+    "regle": "40 % (1AUha, 1AUhb), 30 % (1AUhc), 15 % (1AUhd)",
+    "page": 78
+  },
+  "hauteur": {
+    "regle": "à l'égout : 12 m (1AUha), 9 m (1AUhb), 7,50 m (1AUhc, 1AUhd)",
+    "page": 78
+  },
+  "toiture": {
+    "texte": "Toitures à 2 pans opposés en général, pente 25 à 35 %, tuiles rondes ou canal terre cuite, génoise ou corniche ; terrasses en toiture limitées à 20 % d'un pan ; toitures terrasses admises.",
+    "page": 79
+  },
+  "clotures": {
+    "texte": "1,80 m maximum ; mur bahut 0,80 m.",
+    "page": 80
+  },
+  "vigilance": [
+    "Maison neuve seulement dans une opération d'ensemble compatible avec l'OAP.",
+    "Pas de libellé 1AUh seul au Géoportail : valeurs par secteur."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 4,
+    "limites": "H/2 min 4 m (ordre continu possible en 1AUha/1AUhb)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, tuiles rondes ou canal",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        78
+      ],
+      "cloture_voie_max_m": [
+        80
+      ],
+      "cloture_limite_max_m": [
+        80
+      ],
+      "piscine_limite_min_m": [
+        78
+      ]
+    },
+    "secteurs": {
+      "1AUha": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 12,
+        "recul_voie": "alignement ou 4 m",
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ]
+        }
+      },
+      "1AUhb": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "recul_voie": "alignement ou 4 m",
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ]
+        }
+      },
+      "1AUhc": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 7.5,
+        "recul_voie_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ],
+          "recul_voie_min_m": [
+            77
+          ]
+        }
+      },
+      "1AUhd": {
+        "emprise_max_pct": 15,
+        "hauteur_max_m": 7.5,
+        "recul_voie_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            78
+          ],
+          "hauteur_max_m": [
+            78
+          ],
+          "recul_voie_min_m": [
+            77
+          ]
+        }
+      }
+    }
+  }
+}
