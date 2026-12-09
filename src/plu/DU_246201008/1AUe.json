@@ -1,0 +1,112 @@
+{
+ "_doc": "Fiche zone PLUi analysée par Claude (agent) depuis le texte extrait du règlement écrit (145 pages, aucune page OCR). Pages = pages du PDF (numéro imprimé + 1). Règlement unique pour les cinq communes, rédigé en articles 1 à 14 (ancienne nomenclature). Lu : dispositions générales (p.3 à 5), la zone de la fiche en entier, lexique (p.143). Non lus : plan de zonage, plan des servitudes (puits de mine, secteurs d'inconstructibilité, zones Z1 et Z2 du PIG Métaleurop), arrêté préfectoral du 07/10/2015, OAP (seulement le sommaire).",
+ "document": {
+  "nom": "PLUi du SIVOM du canton de Leforest (Courcelles-lès-Lens, Dourges, Evin-Malmaison, Leforest, Noyelles-Godault), règlement modifié approuvé le 28/02/2025",
+  "partition": "DU_246201008",
+  "gpu_doc_id": "158d8ea6f14de4968618f9504a46c9fb",
+  "idurba": "246201008_PLUi_20250228",
+  "fichier": "246201008_reglement_20250228.pdf",
+  "approbation": "2025-02-28",
+  "communes": [
+   "Courcelles-lès-Lens",
+   "Dourges",
+   "Evin-Malmaison",
+   "Leforest",
+   "Noyelles-Godault"
+  ]
+ },
+ "zone": "1AUe",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone non équipée destinée aux activités économiques, culturelles, de loisirs ou de sport. Secteur 1AUei : inondation constatée.",
+  "page": 107
+ },
+ "interdits": {
+  "texte": "Bâtiments agricoles ; habitation sauf gardiennage ; carrières ; dépôts ; abris et caravanes ; PRL ; secteur d'inconstructibilité à Dourges ; caves et sous-sols en 1AUei",
+  "pages": [
+   107
+  ]
+ },
+ "autorises_sous_conditions": {
+  "texte": "Opérations d'aménagement au fur et à mesure des réseaux ; activités compatibles ; logement de gardiennage ; habitations existantes : agrandissement, confort, extension limitée, annexes de 50 m² au plus.",
+  "page": 108
+ },
+ "acces": {
+  "texte": "Accès de 4 m au moins.",
+  "page": 109
+ },
+ "recul_voie": {
+  "regle": "5 m au moins des voies, 10 m de l'emprise ferroviaire.",
+  "min_m": 5,
+  "page": 110
+ },
+ "limites_separatives": {
+  "regle": "Limite interdite ; L au moins H/2, 5 m minimum.",
+  "min_m": 5,
+  "page": 112
+ },
+ "entre_constructions": {
+  "regle": "5 m entre bâtiments non contigus",
+  "min_m": 5,
+  "page": 112
+ },
+ "emprise": {
+  "regle": "Pas de règle",
+  "page": 113
+ },
+ "hauteur": {
+  "regle": "Pas de hauteur maximale ; 1AUei : plancher à +0,50 m",
+  "page": 113
+ },
+ "vigilance": [
+  "Zone d'activités : pas de maison neuve (gardiennage seulement).",
+  "Étude géotechnique (portance des sols, recherche de cavités) recommandée avant tous travaux : ancien bassin minier.",
+  "PIG Métaleurop Nord (arrêté préfectoral du 07/10/2015) : dans les secteurs Z1 et Z2 du plan de zonage, interdictions et conditions supplémentaires de l'annexe de l'arrêté (non lue).",
+  "Puits de mine et zones d'échauffement : secteurs « inconstructibilité » au plan de zonage (rayon de 15 m ou 30 m autour des puits, zone annulaire selon les cas) ; aléas effondrement, tassement, glissement : article R.111-2 et dispositions constructives.",
+  "100 m des axes des autoroutes hors espaces urbanisés (sauf exceptions) ; 10 m du domaine public ferroviaire pour l'habitation dans plusieurs zones."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 5,
+  "recul_voie": "5 m minimum, 10 m de l'emprise ferroviaire",
+  "limites_retrait_min_m": 5,
+  "limites": "limite interdite ; L=H/2 min 5 m",
+  "entre_constructions_min_m": 5,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {
+   "recul_voie_min_m": [
+    110
+   ],
+   "limites_retrait_min_m": [
+    112
+   ],
+   "entre_constructions_min_m": [
+    112
+   ]
+  },
+  "secteurs": {
+   "1AUei": {
+    "pages": {}
+   }
+  }
+ }
+}

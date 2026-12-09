@@ -1,0 +1,122 @@
+{
+ "_doc": "Fiche zone PLUi analysée par Claude (agent) depuis le texte extrait du règlement écrit (145 pages, aucune page OCR). Pages = pages du PDF (numéro imprimé + 1). Règlement unique pour les cinq communes, rédigé en articles 1 à 14 (ancienne nomenclature). Lu : dispositions générales (p.3 à 5), la zone de la fiche en entier, lexique (p.143). Non lus : plan de zonage, plan des servitudes (puits de mine, secteurs d'inconstructibilité, zones Z1 et Z2 du PIG Métaleurop), arrêté préfectoral du 07/10/2015, OAP (seulement le sommaire).",
+ "document": {
+  "nom": "PLUi du SIVOM du canton de Leforest (Courcelles-lès-Lens, Dourges, Evin-Malmaison, Leforest, Noyelles-Godault), règlement modifié approuvé le 28/02/2025",
+  "partition": "DU_246201008",
+  "gpu_doc_id": "158d8ea6f14de4968618f9504a46c9fb",
+  "idurba": "246201008_PLUi_20250228",
+  "fichier": "246201008_reglement_20250228.pdf",
+  "approbation": "2025-02-28",
+  "communes": [
+   "Courcelles-lès-Lens",
+   "Dourges",
+   "Evin-Malmaison",
+   "Leforest",
+   "Noyelles-Godault"
+  ]
+ },
+ "zone": "UE",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zone d'activités économiques. Secteurs UEi (inondation constatée) et UEd (dépôts de démolition, déchets, véhicules admis). Le règlement cite aussi un secteur UEr absent du Géoportail.",
+  "page": 56
+ },
+ "interdits": {
+  "texte": "Bâtiments agricoles ; habitation sauf gardiennage ; carrières ; dépôts (sauf UEd) ; abris et caravanes ; PRL ; caravanes et campings ; caves et sous-sols en UEi ; secteurs d'inconstructibilité (puits, échauffement) à Noyelles-Godault, Evin-Malmaison, Leforest, Courcelles-lès-Lens",
+  "pages": [
+   57
+  ]
+ },
+ "autorises_sous_conditions": {
+  "texte": "Activités, ICPE compatibles ; logement de gardiennage ; pour les habitations existantes : agrandissement pour besoins familiaux, confort, extension limitée, annexes (garage, abri de jardin) sur la même unité foncière.",
+  "pages": [
+   57,
+   58
+  ]
+ },
+ "acces": {
+  "texte": "Accès de 6 m de large au moins.",
+  "page": 59
+ },
+ "emprise": {
+  "regle": "Pas de coefficient d'emprise ; secteur UEr : +5 % de l'emprise existante au plus",
+  "page": 63
+ },
+ "hauteur": {
+  "regle": "Pas de hauteur maximale ; UEi : plancher à +0,50 m ; UEr : surélévations interdites",
+  "page": 63
+ },
+ "recul_voie": {
+  "regle": "5 m minimum de la limite d'emprise de la voie ; 10 m du domaine ferroviaire.",
+  "min_m": 5,
+  "page": 61
+ },
+ "limites_separatives": {
+  "regle": "Implantation en limite interdite ; retrait L au moins H/2, 3 m minimum.",
+  "min_m": 3,
+  "page": 62
+ },
+ "entre_constructions": {
+  "regle": "5 m entre bâtiments non contigus",
+  "min_m": 5,
+  "page": 63
+ },
+ "clotures": {
+  "texte": "Pas de hauteur fixée ; ne pas gêner la visibilité.",
+  "page": 63
+ },
+ "vigilance": [
+  "Maison neuve interdite (seul le logement de gardiennage est admis) ; extension des habitations existantes admise.",
+  "Étude géotechnique (portance des sols, recherche de cavités) recommandée avant tous travaux : ancien bassin minier.",
+  "PIG Métaleurop Nord (arrêté préfectoral du 07/10/2015) : dans les secteurs Z1 et Z2 du plan de zonage, interdictions et conditions supplémentaires de l'annexe de l'arrêté (non lue).",
+  "Puits de mine et zones d'échauffement : secteurs « inconstructibilité » au plan de zonage (rayon de 15 m ou 30 m autour des puits, zone annulaire selon les cas) ; aléas effondrement, tassement, glissement : article R.111-2 et dispositions constructives.",
+  "100 m des axes des autoroutes hors espaces urbanisés (sauf exceptions) ; 10 m du domaine public ferroviaire pour l'habitation dans plusieurs zones."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": 5,
+  "recul_voie": "5 m minimum ; 10 m du domaine ferroviaire",
+  "limites_retrait_min_m": 3,
+  "limites": "limite interdite ; L=H/2 min 3 m",
+  "entre_constructions_min_m": 5,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": null,
+  "valeurs_au_plan": [],
+  "pages": {
+   "recul_voie_min_m": [
+    61
+   ],
+   "limites_retrait_min_m": [
+    62
+   ],
+   "entre_constructions_min_m": [
+    63
+   ]
+  },
+  "secteurs": {
+   "UEd": {
+    "pages": {}
+   },
+   "UEi": {
+    "pages": {}
+   }
+  }
+ }
+}
