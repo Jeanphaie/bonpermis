@@ -52,7 +52,17 @@ def doc_en_vigueur(part):
     if not docs and tous:
         log(f'{part} : statuts trouvés {sorted(set((str(d.get("effectiveStatus")), str(d.get("status"))) for d in tous))}, on prend le plus récent publié')
         docs = sorted([d for d in tous if d.get('status') != 'document.deleted'], key=lambda d: str(d.get('updateDate') or d.get('uploadDate') or d.get('publicationDate') or ''), reverse=True)
-    return docs[0] if docs else None
+    if docs:
+        return docs[0]
+    # Repli : la couche WFS « document » de l'inventaire national (l'API du GPU peut ne lister que des versions archivées).
+    inv = os.path.join(RACINE, 'inventaire', 'document.json')
+    if os.path.exists(inv):
+        cands = [x for x in json.load(open(inv, encoding='utf-8')) if x.get('partition') == part and x.get('gpu_status') == 'production']
+        if cands:
+            x = max(cands, key=lambda x: str(x.get('gpu_timestamp') or ''))
+            log(f'{part} : document pris dans l\'inventaire ({x.get("name")})')
+            return {'id': x['gpu_doc_id'], 'originalName': x.get('name'), 'type': x.get('du_type'), 'publicationDate': x.get('gpu_timestamp'), 'grid': {'title': x.get('grid_title')}}
+    return None
 
 
 def partition_par_point(insee, nom):
