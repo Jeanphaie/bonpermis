@@ -223,6 +223,19 @@ def imager():
             log(f'{l} : images ERREUR {e}')
 
 
+DEBUT = time.time()
+BUDGET = int(os.environ.get('BUDGET_MIN', '300')) * 60
+
+
+def enregistrer(message):
+    """Sur GitHub Actions : commit et push au fil de l'eau, pour ne rien perdre si le job s'arrête."""
+    if not os.environ.get('GITHUB_ACTIONS'):
+        return
+    open(os.path.join(SORTIE, 'journal.txt'), 'w', encoding='utf-8').write('\n'.join(journal) + '\n')
+    cmd = f'git add textes inventaire 2>/dev/null; git commit -q -m "{message}" && for i in 1 2 3; do git pull -q --rebase origin plu-textes && git push -q origin HEAD:plu-textes && break; sleep 5; done'
+    subprocess.run(['bash', '-c', cmd], capture_output=True, timeout=600)
+
+
 def main():
     lignes = [l.strip() for l in open(os.path.join(RACINE, 'a_extraire.txt'), encoding='utf-8') if l.strip() and not l.lstrip().startswith('#')]
     os.makedirs(SORTIE, exist_ok=True)
@@ -245,6 +258,10 @@ def main():
                     continue
                 log(f'{l} -> {part}')
             extraire(part, forcer)
+            enregistrer(f'Textes PLU : {part}')
+            if time.time() - DEBUT > BUDGET:
+                log('Budget de temps atteint, la suite au prochain passage')
+                break
         except Exception as e:
             log(f'{l} : ERREUR {e}')
     imager()

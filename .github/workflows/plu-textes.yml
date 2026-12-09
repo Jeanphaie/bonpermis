@@ -19,6 +19,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Outils (poppler, tesseract français)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-fra
+      - name: Identité git
+        run: |
+          git config user.name "plu-textes"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Inventaire national
         run: python3 outils/inventaire.py || true
       - name: Extraction
