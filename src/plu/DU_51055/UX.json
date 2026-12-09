@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (161 pages, seule la dernière en OCR ; pages = pages du PDF). Vérifiée le 2026-12-09 : tome 1 règlement général (articles 16 à 34, p.18 à 41) et chapitre de la zone (tome 2, p.47 à 150). Le tableau de synthèse des p.12 à 15 diffère parfois du chapitre de zone : le chapitre de zone fait foi. Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLU de Bétheny, révision n°2 (6e modification du 18/12/2024), règlement tomes 1 et 2",
+    "partition": "DU_51055",
+    "gpu_doc_id": "b99a8e383af228c5c7c8e0ebc632ed18",
+    "idurba": "51055_PLU_20250315",
+    "fichier": "51055_reglement_20250315.pdf",
+    "approbation": "2025-03-15",
+    "communes": [
+      "Bétheny"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Bétheny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vigilance": [
+    "UXb1 : habitat admis seulement à la place d'activités existantes, dans la perspective du renouvellement urbain (p.91).",
+    "UXb2 : périmètre d'attente (PAPAG) approuvé le 18/12/2024 pour 5 ans : constructions et installations de plus de 40 m² de surface de plancher ou d'emprise interdites ; habitation limitée à 9 m (p.13, 91, 93).",
+    "12 m à l'acrotère en toit-terrasse (p.93). Ensemble bâti protégé des Docks Rémois en UXa : démolitions interdites (p.93).",
+    "Règlement général (tome 1) applicable sauf disposition contraire de la zone : limites séparatives par défaut en limite ou L=H/2 min 3 m, 3 m entre constructions, recul par défaut alignement ou 5 m (art. 20, p.26).",
+    "Clôtures : 2 m max depuis le terrain naturel sauf règle de zone, soumises à déclaration préalable (art. 23, p.28). Piscines enterrées non couvertes à 2 m minimum des limites séparatives (p.28).",
+    "Cône de vue sur la cathédrale de Reims depuis le pont de Bétheny (art. 27) : peut limiter les hauteurs dans le Petit Bétheny."
+  ],
+  "vocation": {
+    "texte": "Activités économiques : UXa Docks Rémois, UXb1 la Potière pérennisée, UXb2 la Potière en mutation (PAPAG), UXf activités ferroviaires",
+    "page": 90
+  },
+  "destinations": {
+    "texte": "Logement de fonction de 100 m² max ; UXb1 et UXb2 : habitat admis au lieu et place d'activités (renouvellement urbain) ; UXb2 : PAPAG, constructions de plus de 40 m² de surface de plancher ou d'emprise interdites",
+    "pages": [
+      91
+    ]
+  },
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "UXa, UXb : en limite d'emprise ou 5 m minimum ; UXf : RNU",
+    "limites_retrait_min_m": null,
+    "limites": "UXa : en limite ou H/2 min 3,50 m ; UXb : en limite ou H/2 min 3 m",
+    "entre_constructions_min_m": 3.5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        93
+      ],
+      "entre_constructions_min_m": [
+        93
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "emprise_max_pct": 80,
+        "limites_retrait_min_m": 3.5,
+        "pages": {
+          "emprise_max_pct": [
+            93
+          ],
+          "limites_retrait_min_m": [
+            92
+          ]
+        }
+      },
+      "UXb1": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 80,
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "emprise_max_pct": [
+            93
+          ],
+          "limites_retrait_min_m": [
+            92
+          ]
+        }
+      },
+      "UXb2": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 60,
+        "limites_retrait_min_m": 3,
+        "hauteur_texte": "habitation 9 m",
+        "pages": {
+          "emprise_max_pct": [
+            93
+          ],
+          "limites_retrait_min_m": [
+            92
+          ]
+        }
+      },
+      "UXf": {
+        "habitation_neuve": "non"
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (66 pages, aucune page OCR ; pages = pages du PDF). Vérifiée en entier le 2026-12-09 : titre I p.7 à 10, zones U et AU p.12 à 56. Plans de zonage non consultés ; OAP survolées.",
+  "document": {
+    "nom": "PLU de Briey (commune déléguée de Val de Briey), règlement modifié (modification n°3)",
+    "partition": "DU_54099",
+    "gpu_doc_id": "4ab4030815f5e418371d441bd043260e",
+    "fichier": "54099_reglement_20250327.pdf",
+    "communes": [
+      "Val de Briey"
+    ],
+    "idurba": "54099_PLU_20250327",
+    "approbation": "2025-03-27"
+  },
+  "zone": "UB",
+  "commune": "Val de Briey (Briey)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Urbanisation résidentielle autour du centre ancien ; secteur UBa (hauteurs majorées), secteur UBb (règles de recul propres)",
+    "page": 18
+  },
+  "interdits": {
+    "texte": "Industrie et agricole (sauf extensions de l'existant et bâtiments agricoles familiaux), ICPE hors besoins des habitants, camping, HLL, parcs d'attractions, dépôts de 10 véhicules. Raccordement au réseau de chaleur obligatoire dans le périmètre de l'OAP n°1.",
+    "pages": [
+      18,
+      19,
+      20
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de la limite d'emprise des voies ouvertes à la circulation ; UBb : en limite ou en recul ; extension de l'existant dans son prolongement",
+    "min_m": 5,
+    "page": 20
+  },
+  "limites_separatives": {
+    "regle": "en limite, ou à 3 m au moins de tout point du bâtiment",
+    "min_m": 3,
+    "page": 21
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum entre constructions non contiguës",
+    "min_m": 3,
+    "page": 21
+  },
+  "emprise": {
+    "regle": "non réglementée, sauf abris de jardin 12 m²",
+    "page": 21
+  },
+  "hauteur": {
+    "mesure": "hauteur mesurée depuis le point le plus bas du terrain existant au droit de l'emprise jusqu'au faîtage, superstructures exclues",
+    "regle": "habitation individuelle 9 m ; autres constructions 12 m, 15 m en UBa ; abris de jardin 3 m",
+    "page": 21
+  },
+  "toiture": {
+    "texte": "Tuiles de terre cuite ou matériaux d'aspect similaire, ton rouge, noir ou voisin (sauf vérandas, abris de jardin, panneaux solaires ou toiture terrasse) ; ardoise seulement en extension ou réfection d'ardoise existante. Couleurs vives limitées aux petits éléments, maçonneries à enduire non laissées brutes.",
+    "page": 22
+  },
+  "clotures": {
+    "voie_max_m": 2,
+    "mur_plein_max_m": 1.2,
+    "types": "sur rue : mur bahut enduit de 1,20 m maximum, grille ou grillage, éventuellement haie, 2 m au total ; aucune règle en limite séparative",
+    "page": 22
+  },
+  "stationnement": {
+    "texte": "1 place par logement ; 0,3 par chambre de foyer pour personnes âgées",
+    "page": 22
+  },
+  "vigilance": [
+    "Risques à vérifier au plan et en annexe : affaissements miniers, cavités, inondation, transport de matières dangereuses (caractère de zone).",
+    "Bruit : bandes de 100 m (catégorie 3) ou 30 m (catégorie 4) le long des RD 137, 146, 346, 643, 906 et de plusieurs rues (p.9-10).",
+    "Abris de jardin : 12 m² d'emprise extensions comprises par unité foncière et 3 m de haut.",
+    "Maison neuve possible : 9 m au faîtage pour une habitation individuelle.",
+    "Pas de règle de clôture en limite séparative ni de pente de toiture."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'emprise des voies",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou 3 m minimum",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pas de pente fixée, tuiles rouges ou noires",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "annexe_hauteur_max_m": [
+        21
+      ],
+      "recul_voie_min_m": [
+        20
+      ],
+      "limites_retrait_min_m": [
+        21
+      ],
+      "entre_constructions_min_m": [
+        21
+      ],
+      "cloture_voie_max_m": [
+        22
+      ],
+      "mur_plein_max_m": [
+        22
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_texte": "habitation individuelle 9 m ; autres constructions 15 m au faîtage"
+      },
+      "UBb": {
+        "recul_voie_min_m": null,
+        "recul_voie": "en limite ou en recul de l'emprise des voies"
+      }
+    },
+    "hauteur_texte": "habitation individuelle 9 m au faîtage ; autres 12 m (15 m en UBa)"
+  }
+}

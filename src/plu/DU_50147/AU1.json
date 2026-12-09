@@ -1,0 +1,168 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit, toutes pages [OCR] (pages = pages du PDF). Vérifiée en entier le 2026-12-09 : titre 1 p.4 à 6, zones U p.8 à 65, délibération du 12/09/2013 p.66 à 71, zones AU p.72 à 100, annexes p.131 à 140, révision allégée n°2 (zone AU2Tp) p.141 à 148. Plans de zonage et ZPPAUP non consultés.",
+  "document": {
+    "nom": "PLU de Coutances, règlement écrit (texte entièrement issu d'OCR)",
+    "partition": "DU_50147",
+    "gpu_doc_id": "91031aac1afc0cdf9630f864f93e65bd",
+    "fichier": "50147_reglement_20210818.pdf",
+    "approbation": "2021-08-18",
+    "communes": [
+      "Coutances"
+    ],
+    "idurba": "50147_PLU_20210818"
+  },
+  "zone": "AU1",
+  "commune": "Coutances",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Extension à court ou moyen terme des quartiers d'habitat ; secteurs indicés de a à n sans ordre de priorité",
+    "page": 72
+  },
+  "conditions": {
+    "texte": "Lotissements et ensembles groupés d'habitation seulement : sans compromettre le schéma d'aménagement, 4 lots ou 1000 m² de SHON au minimum ou totalité du reliquat, viabilité interne à la charge du pétitionnaire ; zone de plus de 3 ha : projet global validé par la collectivité ; réhabilitation du bâti ancien en habitation admise",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 77
+  },
+  "hauteur": {
+    "max_m": 7,
+    "mesure": "à l'égout pour les maisons individuelles ; 10 m pour les autres constructions",
+    "precisions": "différence faîtage-égout 6 m au plus ; +1,50 m possible sur terrain en pente ; volume au-dessus de l'égout dans des plans à 45° avec un seul niveau de combles ; tolérance de 2 m pour un nombre d'étages droit",
+    "page": 78
+  },
+  "recul_voie": {
+    "regle": "5 m min de l'alignement",
+    "min_m": 5,
+    "page": 76
+  },
+  "limites_separatives": {
+    "regle": "bande de 20 m : en limite latérale si égout 7 m au plus ; au-delà en limite si adossement ou hauteur totale 7 m au plus ; retrait H/2 min 3 m",
+    "min_m": 3,
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "toiture": {
+    "texte": "Hors ZPPAUP : simplicité de volume ; éclairement des combles par lucarnes, châssis ou fenêtres en pignon",
+    "page": 79
+  },
+  "clotures": {
+    "texte": "Clôtures sur voie de préférence : mur haut dans le prolongement de la construction (pierre, moellon, brique pleine ou enduit), ou clôture ajourée (grillage ou grille) sur mur bahut éventuel doublée d'une haie vive ; panneaux de béton préfabriqué interdits ; aucune hauteur chiffrée.",
+    "pages": [
+      79,
+      80
+    ]
+  },
+  "stationnement": {
+    "texte": "habitation individuelle : 1 place par logement de moins de 80 m², 2 places au-delà (annexe p.139, OCR)",
+    "page": 139
+  },
+  "vigilance": [
+    "Toutes les pages du règlement sont des pages [OCR] : chiffres relus mais à confirmer sur le PDF avant un dépôt.",
+    "ZPPAUP (aujourd'hui site patrimonial remarquable) : ses prescriptions priment sur les articles 6, 10 et 11 du PLU là où elle s'applique ; avis de l'architecte des Bâtiments de France.",
+    "Zones inondables au plan : plancher habitable le plus bas à 20 cm au moins au-dessus de la cote NGF d'inondation.",
+    "Secteurs de nuisances sonores au plan : isolation acoustique obligatoire.",
+    "Règlement ancien (références SHON, articles R 442, L 123-1-7) : articles 14 et 15 sur le COS sans portée.",
+    "Stationnement : tableau en annexe p.139 (habitation individuelle : 1 place si moins de 80 m², 2 places au-delà).",
+    "Une maison seule sur un lot isolé n'est pas admise : opération de 4 lots ou 1000 m² minimum.",
+    "Le libellé Géoportail 'AU1I' (i majuscule ou L minuscule) est rattaché par prudence à AU1 sans règle propre.",
+    "Assainissement autonome admis en AU1f en l'absence de réseau (délibération du 12/09/2013, p.67)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : en limite latérale si égout de 7 m au plus ; en limite toujours si adossement ou hauteur totale de 7 m au plus ; sinon retrait H/2 min 3 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non chiffrée hors ZPPAUP",
+    "stationnement_logement": "habitation individuelle : 1 place par logement de moins de 80 m², 2 places au-delà (annexe p.139, OCR)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        77
+      ],
+      "hauteur_max_m": [
+        78
+      ],
+      "recul_voie_min_m": [
+        76
+      ],
+      "limites_retrait_min_m": [
+        76,
+        77
+      ],
+      "entre_constructions_min_m": [
+        77
+      ]
+    },
+    "secteurs": {
+      "AU1a": {
+        "pages": {}
+      },
+      "AU1b": {
+        "pages": {}
+      },
+      "AU1c": {
+        "pages": {}
+      },
+      "AU1d": {
+        "pages": {}
+      },
+      "AU1e": {
+        "pages": {}
+      },
+      "AU1f": {
+        "pages": {}
+      },
+      "AU1g": {
+        "pages": {}
+      },
+      "AU1h": {
+        "pages": {}
+      },
+      "AU1i": {
+        "pages": {}
+      },
+      "AU1I": {
+        "pages": {}
+      },
+      "AU1j": {
+        "pages": {}
+      },
+      "AU1k": {
+        "pages": {}
+      },
+      "AU1m": {
+        "pages": {}
+      },
+      "AU1n": {
+        "pages": {}
+      }
+    },
+    "hauteur_texte": "7 m à l'égout pour les maisons individuelles, 10 m pour les autres constructions ; faîtage au plus 6 m au-dessus de l'égout"
+  }
+}

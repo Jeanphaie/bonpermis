@@ -1,0 +1,111 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit, toutes pages [OCR] (pages = pages du PDF). Vérifiée en entier le 2026-12-09 : titre 1 p.3 à 8, zones U p.10 à 42, zones AU p.44 à 67. Plans de zonage non consultés.",
+  "document": {
+    "nom": "PLU de Valognes, règlement écrit",
+    "partition": "DU_50615",
+    "gpu_doc_id": "a38dade662b534679addc8a50ff22c80",
+    "fichier": "50615_reglement_20180927.pdf",
+    "approbation": "2018-09-27",
+    "communes": [
+      "Valognes"
+    ],
+    "idurba": "50615_PLU_20180927"
+  },
+  "zone": "UE",
+  "commune": "Valognes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités industrielles, artisanales, commerciales, bureaux et services ; secteurs UEa (activité existante) et UEra (archéologie) ; secteurs inondables",
+    "page": 31
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas admis à l'article 2. Logement seulement pour la surveillance, intégré au bâtiment d'activité. UEa : seulement extension et transformation des activités existantes.",
+    "pages": [
+      31,
+      32
+    ]
+  },
+  "recul_voie": {
+    "regle": "8 m minimum de l'alignement ; 5 m pour petits bâtiments techniques ; étude L.111-1-4 le long de la RN 13",
+    "min_m": 8,
+    "page": 34
+  },
+  "limites_separatives": {
+    "regle": "en limite ou R = H/2 avec un minimum illisible dans le texte OCR (« am »)",
+    "page": 34
+  },
+  "emprise": {
+    "regle": "habitation 40 %, autres constructions 60 %",
+    "page": 34
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "au faîtage",
+    "page": 34
+  },
+  "clotures": {
+    "texte": "Plaques et poteaux béton interdits ; 2,20 m maximum en façade et en limite.",
+    "page": 37
+  },
+  "vigilance": [
+    "Règlement entièrement en pages OCR : tous les chiffres sont à vérifier sur le PDF.",
+    "Opérations groupées avec plan de composition : articles 3, 5, 6, 7 (sauf limites de l'opération) et 8 peuvent ne pas s'appliquer (p.6).",
+    "Secteurs indicés ra : protection des sites archéologiques, prescriptions possibles (p.5).",
+    "Secteurs inondables de l'atlas DIREN (UE, 1AU) : plancher à +0,50 m, emprise 20 %, pas de sous-sol.",
+    "Secteurs affectés par le bruit des voies (RN 13) au plan (p.6).",
+    "Zone d'activités : pas de maison, seul un logement de surveillance intégré au bâtiment (p.31).",
+    "Retrait minimal en limite séparative illisible dans l'OCR (p.34) : lire le PDF."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 8,
+    "recul_voie": "8 m minimum de l'alignement (5 m pour petits bâtiments techniques) ; étude L.111-1-4 le long de la RN 13",
+    "limites_retrait_min_m": null,
+    "limites": "en limite ou R=H/2 (minimum illisible en OCR)",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        34
+      ],
+      "recul_voie_min_m": [
+        34
+      ],
+      "entre_constructions_min_m": [
+        34
+      ],
+      "cloture_voie_max_m": [
+        37
+      ],
+      "cloture_limite_max_m": [
+        37
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "precisions": "seulement extensions, modifications et transformations des bâtiments d'activités existants (p.32)",
+        "pages": {}
+      }
+    },
+    "emprise_texte": "40 % pour les constructions à usage d'habitation, 60 % pour les autres ; 20 % dans les secteurs inondables de l'atlas DIREN (p.32, 34)"
+  }
+}
