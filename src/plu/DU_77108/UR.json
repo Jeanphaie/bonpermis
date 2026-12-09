@@ -1,0 +1,76 @@
+{
+  "_doc": "Fiche zone UR du PLU de Chelles, faite par Claude (agent) à partir du texte extrait du règlement écrit (pages 103 à 121, dispositions générales pages 7 à 17, lexique pages 247 à 260). Texte natif, aucune page OCR. Chapitre 3 (réseaux, pages 118 à 121) parcouru par comparaison avec les autres zones urbaines.",
+  "document": {
+    "nom": "PLU de Chelles, règlement écrit (modification n°1 du 24 mai 2022)",
+    "partition": "DU_77108",
+    "gpu_doc_id": "06de8dc0c6f0d1412e9f4ba296938405",
+    "idurba": "77108_PLU_20240326",
+    "fichier": "77108_reglement_20240326.pdf",
+    "communes": ["Chelles"]
+  },
+  "zone": "UR",
+  "commune": "Chelles",
+  "analyse": {"par": "Claude (agent)", "date": "2026-12-09", "statut": "brouillon"},
+  "vocation": {"texte": "Ensembles d'habitat collectif à réhabiliter, renouveler ou densifier, et équipements de grande emprise (sport, lycées, collèges).", "page": 103},
+  "destinations": {
+    "texte": "Tout ce qui n'est pas listé est interdit. Autorisés : logements, hébergement, administrations, enseignement, santé, sport, salles de spectacle, services, artisanat et commerce de détail. Le long des linéaires commerciaux obligatoires, RDC réservés au commerce, à la restauration et aux services. Pas de construction principale nouvelle dans la bande des lignes haute tension. Parcs Urbains Paysagers : préserver la qualité paysagère.",
+    "pages": [105, 106]
+  },
+  "risques": {"texte": "En partie dans le PPRI (plancher au-dessus de la crue de 1910), zones rouges de carrières (étude géotechnique), servitudes acoustiques de l'aérodrome.", "page": 106},
+  "recul_voie": {"regle": "À l'alignement ou en recul de 3 m minimum ; recul esthétique de 3 m au plus sur un tiers de façade en cas d'alignement ; pan coupé de 5 à 7 m aux angles.", "pages": [107, 108]},
+  "limites_separatives": {
+    "regle": "Sur une limite latérale possible. En retrait : baies L=H, 8 m minimum ; façade aveugle 3 m en latéral et 8 m en fond ; baies secondaires L=H/2, 3 m en latéral, 8 m en fond. Limite jouxtant la zone UP : 3 m (latéral) ou 8 m (fond) et gabarit à 45° depuis l'égout de UP. Annexes : en limite ou à 1 m minimum.",
+    "min_m": 3,
+    "pages": [108, 109]
+  },
+  "entre_constructions": {"regle": "8 m si baies, 4 m si façades aveugles (3 m en quinconce).", "pages": [109]},
+  "emprise": {"max_pct": 50, "regle": "50 % ; RDC de commerce, services ou restauration : 60 % ; parkings de 3 m hors sol au plus : 75 % en RDC. Autre emprise possible pour la réhabilitation d'une résidence entière qui dépasse déjà.", "page": 110},
+  "hauteur": {"max_m": 20, "mesure": "depuis le sol naturel, au faîtage ou à l'acrotère", "regle": "20 m au faîtage ou à l'acrotère, R+5 dont le dernier en comble ou attique (recul de 2,50 m). Dépassement possible pour les opérations de réhabilitation ou de renouvellement.", "page": 111},
+  "toiture": {"texte": "Pentes de 45° au plus ; Mansart admis ; lucarnes et châssis 60 % au plus ; terrasses non accessibles végétalisées (0,40 m sur 50 %) ; en réhabilitation, rechercher une toiture ou un aspect de toiture à pentes.", "pages": [112, 115]},
+  "facades": {"texte": "Unité d'aspect ; rythme de composition au-delà de 15 m de façade ; BBC recherché.", "pages": [112, 113, 115]},
+  "clotures": {
+    "sur_rue": "barreaudage métallique de 1,40 à 2 m ; ou mur bahut de 0,40 à 0,85 m + claire-voie, 2 m au total ; ou mur bahut + parties pleines avec jour de 10 cm, 1,80 m hors poteaux ; passage petite faune",
+    "limites": "2 m au plus, pleines ou à claire-voie",
+    "page": 113
+  },
+  "espaces_libres": {"texte": "Un arbre de moyenne tige par 100 m² ; surfaces éco-aménageables 20 % au moins ; pas de pleine terre minimale chiffrée.", "pages": [115, 116]},
+  "stationnement": {"texte": "1,5 place par logement, logement aidé 1 place ; hébergement spécifique 1 place pour 3 unités ; commerce 2 places par 100 m².", "page": 117},
+  "vigilance": [
+    "Zone d'immeubles collectifs : une maison individuelle n'est pas interdite (logement autorisé) mais ne correspond pas à la vocation de la zone.",
+    "Bande inconstructible des lignes haute tension, Parcs Urbains Paysagers, Patrimoine Chellois Remarquable, linéaires commerciaux : voir le plan de zonage.",
+    "PPRI en partie, carrières en zone rouge en partie, servitudes acoustiques de l'aérodrome (p.106)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 20,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+5 (dernier en comble ou attique)",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 3 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "sur une limite latérale possible ; sinon baies L=H min 8 m, aveugle 3 m latéral et 8 m fond ; annexes en limite ou 1 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.85,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "45° au plus pour les toits à pentes ; terrasses admises",
+    "stationnement_logement": "1,5 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [110],
+      "hauteur_max_m": [111],
+      "limites_retrait_min_m": [108],
+      "cloture_voie_max_m": [113],
+      "cloture_limite_max_m": [113],
+      "mur_plein_max_m": [113]
+    },
+    "secteurs": {}
+  }
+}

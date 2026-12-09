@@ -1,0 +1,188 @@
+{
+  "_doc": "Fiche zone UC du PLU de Saint-Germain-en-Laye, faite par Claude (agent) à partir du texte extrait du règlement écrit (pages 88 à 107, lexique et dispositions générales). Aucune page OCR dans la zone. Pages 96 à 107 lues par extraction des règles chiffrées. Le Géoportail ne distingue pas les secteurs UCa, UCb et UCm.",
+  "document": {
+    "nom": "PLU de Saint-Germain-en-Laye, règlement écrit (déclaration de projet du 6 mai 2026)",
+    "partition": "DU_78551",
+    "gpu_doc_id": "2cd88703c95d2301d446221931ac7a9b",
+    "idurba": "78551_PLU_20260506",
+    "fichier": "78551_reglement_20260506.pdf",
+    "communes": [
+      "Saint-Germain-en-Laye"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Saint-Germain-en-Laye",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Grandes opérations d'habitat collectif des années 1960-1970, grands équipements et grandes propriétés closes de murs autour du centre, sur des terrains très végétalisés. Secteurs UCa (Rotonde-Saint-Léger), UCb (grandes opérations en bordure de forêt et en limite du SPR), UCm (emprises militaires : camps Galliéni, des Loges, quartier Goupil). OAP n°3 (village d'Hennemont).",
+    "page": 88
+  },
+  "destinations": {
+    "texte": "Logement autorisé (sauf habitat léger permanent), hébergement, commerce, services, bureaux, équipements. Interdits : agriculture, commerce de gros, autres hébergements touristiques, cinéma, industrie, centre de congrès. Hôtels seulement en UCm hors camps militaires ; entrepôts seulement liés aux équipements publics.",
+    "pages": [
+      88,
+      89
+    ]
+  },
+  "emprise": {
+    "regle": "30 % hors UCa et OAP n°3 ; UCm hors camps : constructions d'habitation 20 % ; UCa : pas de règle ; OAP n°3 : zones constructibles de l'OAP.",
+    "page": 90
+  },
+  "hauteur": {
+    "regle": "UC (hors UCa, UCb, UCm) : 15 m à l'égout, 18 m au faîtage ; terrasse 15 m à l'acrotère, 18 m si dernier étage en retrait de 1,50 m. UCa : 18 m / 21 m. UCb et UCm hors camps : 12 m / 15 m. UCm hors camps, habitation : 7 m à l'égout ou à l'acrotère, 10 m au faîtage. Camps militaires : équipements non limités. Équipements publics : 21 m.",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum hors UCa et camps militaires ; UCa et camps : pas de règle. Clôture protégée : 4 m. Lisière des massifs boisés : pas d'urbanisation vers le massif.",
+    "min_m": 5,
+    "pages": [
+      91,
+      92
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Hors UCa : en retrait de toutes les limites. UCa : sur une seule limite latérale possible. Retrait : L=H, 8 m minimum si ouvertures ; L=H/2, 4 m minimum si aveugle.",
+    "min_m": 4,
+    "pages": [
+      92,
+      93
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Hors UCa : constructions non contiguës, L=H 8 m minimum (ouvertures), H/2 4 m minimum (aveugles). UCa : contiguës ou mêmes distances.",
+    "page": 93
+  },
+  "toiture": {
+    "texte": "Pentes de plus de 75° interdites ; pentes jusqu'à 20° masquées par un bandeau ; terrasses admises ; châssis de 78 x 98 cm au plus.",
+    "pages": [
+      94,
+      95
+    ]
+  },
+  "clotures": {
+    "texte": "Hors camps militaires : 2 m au plus. Sur voie : soubassement de 1/3 au plus + grille, ou grille, ou mur en pierres de pays apparentes. En limite : grille ou grillage sur soubassement éventuel doublé d'une haie. Passage petite faune 15 x 15 cm tous les 10 m. Camps militaires : 3,50 m (5 m pour raisons techniques).",
+    "pages": [
+      95,
+      96,
+      101
+    ]
+  },
+  "pleine_terre": {
+    "regle": "Hors UCa : imperméabilisation 65 % au plus, pleine terre 30 %, biotope 0,5. UCa : imperméabilisation 80 %, biotope 0,2.",
+    "page": 99
+  },
+  "stationnement": {
+    "texte": "Hors 500 m d'une gare : studio 1 place, T2 et plus 2 places ; dans les 500 m : 1 place. Dès 5 places, 70 % closes et couvertes.",
+    "pages": [
+      102,
+      103
+    ]
+  },
+  "vigilance": [
+    "Libellé Géoportail « UC » unique : secteurs UCa, UCb et UCm à repérer sur le plan de zonage.",
+    "Maison individuelle possible (logement autorisé) mais emprise de 30 % et retrait de toutes les limites (8 m face aux ouvertures).",
+    "UCm : règles propres aux emprises militaires ; hors camps, habitation limitée à 20 % d'emprise et 10 m au faîtage.",
+    "Lisières des massifs boisés de plus de 100 ha, éléments protégés, OAP n°3 : document graphique 5.2."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 15,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (UCa et camps militaires : pas de règle)",
+    "limites_retrait_min_m": 4,
+    "limites": "retrait de toutes les limites (UCa : une limite latérale possible) ; L=H min 8 m si ouvertures, H/2 min 4 m si aveugle",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "75° au plus ; pentes de 20° ou moins masquées par un bandeau",
+    "stationnement_logement": "hors 500 m des gares : studio 1, T2 et plus 2 places ; près des gares 1 place",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        90
+      ],
+      "hauteur_max_m": [
+        91
+      ],
+      "hauteur_egout_max_m": [
+        91
+      ],
+      "recul_voie_min_m": [
+        92
+      ],
+      "limites_retrait_min_m": [
+        92
+      ],
+      "entre_constructions_min_m": [
+        93
+      ],
+      "pleine_terre_min_pct": [
+        99
+      ],
+      "cloture_voie_max_m": [
+        95
+      ],
+      "cloture_limite_max_m": [
+        95
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 21,
+        "hauteur_egout_max_m": 18,
+        "recul_voie_min_m": null,
+        "recul_voie": "pas de règle",
+        "pleine_terre_min_pct": null,
+        "limites": "sur une limite latérale possible, sinon L=H min 8 m / H/2 min 4 m",
+        "entre_constructions_min_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            91
+          ],
+          "hauteur_egout_max_m": [
+            91
+          ]
+        }
+      },
+      "UCb": {
+        "hauteur_max_m": 15,
+        "hauteur_egout_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            91
+          ],
+          "hauteur_egout_max_m": [
+            91
+          ]
+        }
+      },
+      "UCm": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "hauteur_egout_max_m": null,
+        "cloture_voie_max_m": null,
+        "cloture_limite_max_m": null,
+        "precisions": "Hors camps militaires : emprise 30 % (habitation 20 %), 12 m égout / 15 m faîtage (habitation 7 m / 10 m). Camps Galliéni, des Loges et quartier Goupil : hauteur des équipements non limitée, clôtures 3,50 m (5 m techniques), pas de recul sur voie.",
+        "pages": {}
+      }
+    }
+  }
+}

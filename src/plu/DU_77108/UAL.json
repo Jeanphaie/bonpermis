@@ -1,0 +1,69 @@
+{
+  "_doc": "Fiche zone UAL du PLU de Chelles, faite par Claude (agent) à partir du texte extrait du règlement écrit (pages 123 à 137). Texte natif, aucune page OCR. Les hauteurs, alignements et servitudes architecturales sont fixés par le plan de zonage détaillé 4.c de l'Aulnoy n°1, non disponible ici.",
+  "document": {
+    "nom": "PLU de Chelles, règlement écrit (modification n°1 du 24 mai 2022)",
+    "partition": "DU_77108",
+    "gpu_doc_id": "06de8dc0c6f0d1412e9f4ba296938405",
+    "idurba": "77108_PLU_20240326",
+    "fichier": "77108_reglement_20240326.pdf",
+    "communes": ["Chelles"]
+  },
+  "zone": "UAL",
+  "commune": "Chelles",
+  "analyse": {"par": "Claude (agent)", "date": "2026-12-09", "statut": "brouillon"},
+  "vocation": {"texte": "Centre-ville récent correspondant à la ZAC n°1 de l'Aulnoy, en cours de réalisation. Règles par îlots (Aa, Ab, Ba...) et par emprises types du plan 4.c.", "page": 123},
+  "destinations": {"texte": "Tout ce qui n'est pas listé est interdit. Autorisés : logements, hébergement, restauration, commerce, hôtels, services, bureaux, administrations, enseignement, santé, salles de spectacle.", "page": 124},
+  "risques": {"texte": "En partie dans le PPRI : premier niveau habitable au-dessus de la crue de 1910.", "page": 124},
+  "recul_voie": {
+    "regle": "À l'alignement là où le plan 4.c l'impose (servitudes architecturales). Ailleurs recul de 2,40 m minimum des voies, espaces publics et voies de desserte internes ; reculs traités en jardins privatifs. Sur certaines voies et îlots, alignement seulement si RDC (et R+1, 8,50 m au plus) d'équipements, commerces ou activités. Pas d'entrée charretière à moins de 5 m d'un angle.",
+    "min_m": 2.4,
+    "pages": [125, 126]
+  },
+  "limites_separatives": {"regle": "Contigu à la limite ou à 2,40 m minimum (distance réductible entre deux parcelles privées pour adaptation architecturale). Équipements publics : en limite ou 1 m.", "min_m": 2.4, "page": 126},
+  "entre_constructions": {"regle": "3 m minimum entre constructions non contiguës.", "min_m": 3, "page": 126},
+  "emprise": {"regle": "Îlots Aa, Ab, Ba, Cb, Dc, Fb, Ga, Gb, Gc, Ha, Ia, Ib, La, Je, Ka, Nb, Oa : 100 % pour R et R+1 si toit terrasse planté. Îlots Da, Db, Ea, Eb, Ec, Fa, Kb, Mb, Na : 70 % hors parkings construits. Îlots Jb, Ma : 50 %. Parkings construits : 100 % si toit terrasse aménagé.", "pages": [126, 127]},
+  "hauteur": {
+    "regle": "Fixée par emprises types au plan 4.c : type 1 R+1+C ; 2 R+3+C ; 2bis R+3+A ; 2ter R+4 ; 3 R+4+C ; 3bis R+4+A ; 3ter R+4+C sans attique ; 4 R+5+C ; 5 R+6+C ; 6 R+7. Niveau de 3,50 m au plus (logement, bureau) ; R et R+1 : 8,50 m au plus. Îlot La : socle R+1 + plots jusqu'à R+7. Dépassements ponctuels possibles pour raisons architecturales.",
+    "pages": [127, 128, 129]
+  },
+  "toiture": {"texte": "Emprises type 1 d'activités ou équipements : toits terrasses en jardin, 0,80 m de terre. Autres emprises : pentes en zinc, tuiles ou ardoises ; combles à plusieurs versants ou Mansart ; installations techniques intégrées ; descentes d'eau en zinc.", "pages": [129, 130]},
+  "facades": {"texte": "Que des façades principales, pas de pignon aveugle ; linéaire de 30 m au plus recoupé de redans ; percements verticaux ; débords de 0,80 m au-dessus de R+1.", "pages": [130, 131]},
+  "clotures": {"texte": "Parcelles obligatoirement closes. Grille d'acier à barreaudage vertical en fer rond fixée sur un muret en béton bouchardé ; grille de 1,50 m environ au-dessus d'un muret de 0,50 m environ ; portails de 2 m environ. Autres dispositions possibles pour les îlots bordant le parc central et les commerces.", "page": 131},
+  "espaces_libres": {"texte": "Îlots Da, Db, Ea, Eb, Ec, Fa, Kb, Mb, Na : 30 % de l'îlot en jardin (dalle ou terre-plein). Îlots Jb, Ma : 50 %. Dalles de parking en jardin avec 0,50 m de terre.", "pages": [132, 133]},
+  "stationnement": {"texte": "Logements du studio au T3 : 1 place ; T4 et plus : 1,5 place ; logement aidé : 1 place. Places intégrées au volume et principalement enterrées.", "pages": [133, 134]},
+  "vigilance": [
+    "Zone de ZAC (Aulnoy n°1) réglée îlot par îlot avec le plan de zonage détaillé 4.c : sans ce plan, impossible de connaître la hauteur (emprise type), l'alignement imposé ni l'emprise. Plan non disponible ici.",
+    "Maison individuelle : non interdite par le texte (logement autorisé) mais hors de la logique de la ZAC (collectifs, îlots).",
+    "Clôtures imposées en modèle unique muret + grille (p.131).",
+    "PPRI en partie (p.124)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement imposé par le plan 4.c, sinon 2,40 m minimum",
+    "limites_retrait_min_m": 2.4,
+    "limites": "en limite ou 2,40 m minimum (réductible entre parcelles privées)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "pentes en zinc, tuiles ou ardoises ; terrasses en jardin sur les emprises type 1",
+    "stationnement_logement": "1 place jusqu'au T3, 1,5 place à partir du T4",
+    "valeurs_au_plan": ["hauteur_max_m", "hauteur_niveaux", "recul_voie_min_m", "emprise_max_pct"],
+    "pages": {
+      "limites_retrait_min_m": [126],
+      "entre_constructions_min_m": [126]
+    },
+    "secteurs": {}
+  }
+}

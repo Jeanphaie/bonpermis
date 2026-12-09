@@ -1,0 +1,71 @@
+{
+  "_doc": "Fiche zone UX du PLU de Chelles, faite par Claude (agent) à partir du texte extrait du règlement écrit (pages 139 à 154). Texte natif, aucune page OCR. Stationnement des activités (p.150) et réseaux (p.151 à 154) parcourus seulement. La zone UX n'existe sur le Géoportail que par ses secteurs UXc et UXe.",
+  "document": {
+    "nom": "PLU de Chelles, règlement écrit (modification n°1 du 24 mai 2022)",
+    "partition": "DU_77108",
+    "gpu_doc_id": "06de8dc0c6f0d1412e9f4ba296938405",
+    "idurba": "77108_PLU_20240326",
+    "fichier": "77108_reglement_20240326.pdf",
+    "communes": ["Chelles"]
+  },
+  "zone": "UX",
+  "commune": "Chelles",
+  "analyse": {"par": "Claude (agent)", "date": "2026-12-09", "statut": "brouillon"},
+  "vocation": {"texte": "Zone d'activités : UXc activités commerciales, UXe activités artisanales et industrielles.", "page": 139},
+  "destinations": {
+    "texte": "Tout ce qui n'est pas listé est interdit. UXc : commerce, restauration, services, administrations, extension des industries et bureaux existants (30 % de surface de plancher, 10 % d'emprise). Aucun logement. UXe : industrie (sans dépôts de ferraille ni casses), entrepôt, bureaux, commerce de gros, administrations ; logement seulement de gardiennage, intégré au bâtiment d'activité, un par activité et 60 m² au plus.",
+    "page": 141
+  },
+  "risques": {"texte": "PSS de la Marne, PPRI (plancher au-dessus de la crue de 1910), zones rouges de carrières, servitudes acoustiques de l'aérodrome.", "page": 142},
+  "recul_voie": {"regle": "5 m minimum ; UXe : 10 m le long du chemin du Corps de Garde ; pan coupé de 5 à 7 m aux angles.", "min_m": 5, "page": 143},
+  "limites_separatives": {"regle": "Sur une limite latérale au plus. En retrait : baies L=H, 5 m minimum en latéral et 8 m en fond ; aveugle ou baies secondaires 2,50 m en latéral, 8 m en fond. 10 m minimum des limites des zones UD, UI, UP et UR. En limite seulement les annexes sans atelier, 4 m de haut et 12 m de façade au plus.", "min_m": 2.5, "pages": [143, 144]},
+  "entre_constructions": {"regle": "8 m minimum.", "min_m": 8, "page": 144},
+  "emprise": {"max_pct": 70, "regle": "70 % ; non réglementée pour les équipements publics.", "pages": [144, 145]},
+  "hauteur": {"max_m": 13, "regle": "13 m de hauteur totale au faîtage ou à l'acrotère ; dépassement possible pour raisons techniques.", "page": 145},
+  "aspect": {"texte": "Bardages en tôle non peinte interdits ; 3 teintes au plus pour bardages et huisseries ; matériaux provisoires interdits.", "page": 146},
+  "clotures": {"texte": "2 m au plus ; sur rue, parties pleines de 0,80 m au plus (piliers exclus) ; passage petite faune ; clôtures de sécurité sur étude.", "page": 146},
+  "espaces_libres": {"texte": "50 % des marges de recul sur voie et des retraits face aux zones résidentielles paysagés ; un arbre par 150 m² ; surfaces éco-aménageables 20 %.", "pages": [148, 149]},
+  "vigilance": [
+    "Pas de maison : aucun logement en UXc ; en UXe seul un logement de gardien de 60 m² intégré au bâtiment d'activité.",
+    "Retrait de 10 m face aux zones d'habitat (UD, UI, UP, UR) (p.144).",
+    "PPRI, PSS, carrières et bruit de l'aérodrome selon les terrains."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 13,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; 10 m chemin du Corps de Garde en UXe",
+    "limites_retrait_min_m": 2.5,
+    "limites": "sur une limite latérale au plus ; baies L=H min 5 m (8 m en fond) ; aveugle 2,50 m ; 10 m des zones d'habitat",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "pas de règle de pente ; toitures terrasses évoquées pour les capteurs",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [144],
+      "hauteur_max_m": [145],
+      "recul_voie_min_m": [143],
+      "limites_retrait_min_m": [144],
+      "entre_constructions_min_m": [144],
+      "cloture_voie_max_m": [146],
+      "cloture_limite_max_m": [146],
+      "mur_plein_max_m": [146]
+    },
+    "secteurs": {
+      "UXc": {"habitation_neuve": "non", "precisions": "Commerce, restauration, services ; aucun logement.", "pages": {}},
+      "UXe": {"habitation_neuve": "non", "precisions": "Industrie, entrepôt, bureaux ; seul logement de gardien de 60 m² intégré au bâtiment.", "pages": {}}
+    }
+  }
+}

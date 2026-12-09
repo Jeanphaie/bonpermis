@@ -1,0 +1,93 @@
+{
+  "_doc": "Fiche zone UI du PLU de Chelles, faite par Claude (agent) à partir du texte extrait du règlement écrit (pages 51 à 73, dispositions générales pages 7 à 17, lexique pages 247 à 260). Texte natif, aucune page OCR. Sur le Géoportail le libellé est écrit « Ul » (L minuscule) avec le libellé long « Zone d'habitat intermédiaire » : c'est la zone UI du règlement.",
+  "document": {
+    "nom": "PLU de Chelles, règlement écrit (modification n°1 du 24 mai 2022)",
+    "partition": "DU_77108",
+    "gpu_doc_id": "06de8dc0c6f0d1412e9f4ba296938405",
+    "idurba": "77108_PLU_20240326",
+    "fichier": "77108_reglement_20240326.pdf",
+    "communes": ["Chelles"]
+  },
+  "zone": "UI",
+  "commune": "Chelles",
+  "analyse": {"par": "Claude (agent)", "date": "2026-12-09", "statut": "brouillon"},
+  "vocation": {"texte": "Zone d'habitat intermédiaire.", "page": 51},
+  "destinations": {
+    "texte": "Tout ce qui n'est pas listé est interdit. Autorisés : logements, locaux des administrations, extension des commerces et artisans existants (20 % de surface de plancher et 10 % d'emprise au plus), extension des équipements existants. Commerces et services en RDC seulement le long des linéaires commerciaux (RDC de 4 m + 2 niveaux). Toute construction principale nouvelle interdite dans la bande inconstructible des lignes haute tension.",
+    "pages": [53, 54]
+  },
+  "risques": {"texte": "Zone en partie dans le périmètre du PPRI prescrit en 2007 : premier niveau habitable au-dessus des plus hautes eaux de 1910.", "page": 54},
+  "recul_voie": {
+    "regle": "3 m minimum de l'alignement. Le long des linéaires commerciaux : à l'alignement (recul esthétique de 3 m au plus sur un tiers de façade). Pan coupé de 5 à 7 m aux angles.",
+    "min_m": 3,
+    "pages": [54, 55, 56]
+  },
+  "limites_separatives": {
+    "regle": "Retrait obligatoire : façade avec baies L=H, 8 m minimum ; façade aveugle 3 m en latéral, 8 m en fond ; baies secondaires L=H/2, 3 m en latéral, 8 m en fond. Limite jouxtant la zone UP : 8 m et gabarit à 45° depuis la hauteur à l'égout de UP. Le long des linéaires commerciaux : sur les deux limites latérales. Avenue des Sciences au-delà de 35 m : retrait L=H, 8 m minimum. Annexes et piscines : 1 m minimum.",
+    "min_m": 3,
+    "pages": [56, 57]
+  },
+  "entre_constructions": {"regle": "10 m si baies, 4 m si aveugles (2,50 m en quinconce), 8 m si baies secondaires seulement.", "page": 58},
+  "emprise": {"regle": "50 % ; RDC de parking de 3 m au plus : 60 % ; le long des linéaires commerciaux, RDC commerce ou parking : 75 %. Non réglementée pour les équipements publics.", "max_pct": 50, "page": 59},
+  "lineaire_facade": {"texte": "20 m au plus d'un seul tenant (25 m avenue des Sciences au-delà de 35 m, sous conditions).", "page": 60},
+  "hauteur": {
+    "max_m": 13,
+    "egout_max_m": 10,
+    "mesure": "depuis le sol naturel ; gabarit vertical jusqu'à l'égout puis oblique à 45° jusqu'à la hauteur plafond",
+    "regle": "10 m à l'égout et 13 m plafond, R+3 dont le dernier en comble ou attique ; 14 m dans le périmètre du PPRI. Le long des linéaires commerciaux : RDC de 4 m + 3 niveaux, façade sur rue de 9 m minimum. Avenue des Sciences au-delà de 35 m : 6 m à l'égout, 9 m plafond (R+2, dernier en comble). Attique en recul de 2,50 m.",
+    "pages": [61, 62, 63]
+  },
+  "toiture": {"texte": "Pentes de 45° au plus ; Mansart admis ; lucarnes et châssis 60 % au plus de la longueur de toiture ; tuiles, ardoise, zinc, cuivre, bac acier d'aspect zinc à privilégier ; terrasses non accessibles végétalisées (0,40 m de terre sur 50 %).", "pages": [64, 67]},
+  "facades": {"texte": "Unité d'aspect ; matériaux à enduire laissés nus interdits ; rythme de composition au-delà de 14 m de façade. BBC recherché.", "pages": [64, 65, 67]},
+  "clotures": {
+    "sur_rue": "barreaudage de 1,40 à 2 m ; ou mur bahut de 0,40 à 0,85 m + claire-voie, 2 m au total ; ou mur bahut + parties pleines avec jour de 10 cm, 1,80 m hors poteaux ; poteaux 0,40 m x 2 m au plus ; passage petite faune 15 x 15 cm par 15 m",
+    "limites": "2 m au plus, pleines ou à claire-voie",
+    "page": 65
+  },
+  "espaces_libres": {"texte": "Un arbre de moyenne tige par 100 m² de terrain. Surfaces éco-aménageables 35 % dont 25 % de pleine terre.", "pages": [67, 68]},
+  "stationnement": {"texte": "Habitation : 1,5 place par logement, +10 % pour 10 logements ou plus, 60 % enterrées ou intégrées au volume ; logement aidé : 1 place. Commerce : 2 places par 100 m².", "page": 69},
+  "reseaux": {"texte": "Mêmes règles que les autres zones urbaines : eaux usées au collectif, eaux pluviales gérées à la parcelle avec débit de fuite, vidange de piscine au pluvial après déchloration, réseaux enterrés, local à déchets.", "pages": [70, 71, 72, 73]},
+  "vigilance": [
+    "Libellé Géoportail « Ul » = zone UI.",
+    "Maison individuelle possible (logement autorisé) ; retraits importants (8 m en fond de parcelle même en façade aveugle, 8 m face à des baies) qui contraignent les petits terrains.",
+    "Bande inconstructible des lignes haute tension : aucune construction principale nouvelle (p.53).",
+    "Partie de la zone dans le PPRI : plancher habitable au-dessus de la crue de 1910 (p.54).",
+    "Patrimoine Chellois Remarquable (Titre 7) et linéaires commerciaux : voir le plan de zonage."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 13,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": "R+3 (dernier en comble ou attique)",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "3 m minimum ; à l'alignement le long des linéaires commerciaux",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait obligatoire : baies L=H min 8 m ; aveugle 3 m en latéral, 8 m en fond ; baies secondaires H/2 min 3 m (8 m en fond) ; annexes et piscines 1 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 25,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.85,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "autorise",
+    "pente_toit": "45° au plus pour les toits à pentes ; terrasses admises",
+    "stationnement_logement": "1,5 place par logement (+10 % dès 10 logements)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [59],
+      "hauteur_max_m": [61, 62],
+      "hauteur_egout_max_m": [61],
+      "limites_retrait_min_m": [56],
+      "pleine_terre_min_pct": [68],
+      "cloture_voie_max_m": [65],
+      "cloture_limite_max_m": [65],
+      "mur_plein_max_m": [65],
+      "piscine_limite_min_m": [57]
+    },
+    "secteurs": {}
+  }
+}
