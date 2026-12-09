@@ -1,0 +1,123 @@
+{
+  "_doc": "Fiche zone UIT du PLU de Grigny (Terrain de la Folie, secteur UITa), faite par un agent à partir du texte extrait du règlement. Lu : zone UIT p.100-106 (p.106 en OCR). Le plan de masse qui régit UIT (pièce graphique 5, p.218, OCR) n'est pas exploitable.",
+  "document": {
+    "nom": "PLU de Grigny, règlement écrit (version du 9 août 2024)",
+    "partition": "DU_91286",
+    "gpu_doc_id": "6e2380d125d3f2e405450639c4ed41ca",
+    "fichier": "91286_reglement_20240809.pdf",
+    "approbation": "2024-08-09",
+    "communes": [
+      "Grigny"
+    ],
+    "idurba": "91286_PLU_20240809"
+  },
+  "zone": "UIT",
+  "commune": "Grigny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone accueillant principalement des activités artisanales et des bureaux, sur le Terrain de la Folie ; UIT couvert par un plan de masse ; secteur UITa.",
+    "page": 100
+  },
+  "interdits": {
+    "texte": "Habitat (sauf logement de surveillance ou de gardiennage intégré au volume du bâtiment principal), commerce en UITa (aménagement de l'existant admis), hébergement hôtelier en UIT, industrie, agriculture, entrepôt.",
+    "pages": [
+      100,
+      101
+    ]
+  },
+  "recul_voie": {
+    "regle": "UIT : plan de masse ; UITa : retrait de 5 m minimum",
+    "min_m": null,
+    "page": 103
+  },
+  "limites_separatives": {
+    "regle": "UIT : plan de masse ; UITa : en limite si mitoyenneté cohérente, ou retrait H/2 min 5 m",
+    "min_m": null,
+    "page": 103
+  },
+  "emprise": {
+    "regle": "UIT : plan de masse ; UITa : 40 %",
+    "max_pct": null,
+    "page": 104
+  },
+  "hauteur": {
+    "regle": "UIT : plan de masse ; UITa : 16 m pour les bureaux, 10 m pour les autres constructions",
+    "max_m": null,
+    "page": 104
+  },
+  "stationnement": {
+    "texte": "UITa : bureaux 1 place par 50 m², commerces 1 par 35 m², autres 1 par 80 m² de SHON.",
+    "page": 105
+  },
+  "espaces_libres": {
+    "texte": "Un arbre de haute tige pour 200 m² de terrain ; arbres abattus replantés.",
+    "page": 105
+  },
+  "vigilance": [
+    "Règlement ancien (articles 1 à 14, SHON, COS) : surfaces exprimées en SHON, à lire aujourd'hui en surface de plancher.",
+    "Hauteur (définitions p.14-15) : plus grande distance verticale entre le sol naturel et tout point du bâtiment, superstructures de faible emprise exclues ; en pente, mesure depuis un point médian ; toiture terrasse : faîtage = sommet de l'acrotère.",
+    "PPRI de la vallée de la Seine (2003) : zone rouge inconstructible, règle la plus stricte appliquée ; PIG risques technologiques (secteurs S1, S2, S3 autour d'ANTARGAZ, CERAPRO, CIM) et PPRT au plan (p.4-5).",
+    "Divisions : les règles s'appliquent à chaque terrain issu de la division (p.8).",
+    "Schémas explicatifs en annexe réglementaire (pages 177 et suivantes, lues par OCR, peu exploitables).",
+    "Zone d'activités : maison neuve impossible.",
+    "UIT : toutes les règles d'implantation, d'emprise et de hauteur sont sur le plan de masse, non lu."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "plan de masse (UITa : 5 m)",
+    "limites_retrait_min_m": null,
+    "limites": "plan de masse (UITa : limite ou H/2 min 5 m)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m",
+      "emprise_max_pct",
+      "recul_voie_min_m",
+      "limites_retrait_min_m"
+    ],
+    "pages": {},
+    "secteurs": {
+      "UITa": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": null,
+        "hauteur_texte": "16 m pour les bureaux, 10 m pour les autres constructions",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "entre_constructions_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            104
+          ],
+          "recul_voie_min_m": [
+            103
+          ],
+          "limites_retrait_min_m": [
+            103
+          ],
+          "entre_constructions_min_m": [
+            104
+          ]
+        }
+      }
+    }
+  }
+}

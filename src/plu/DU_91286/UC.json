@@ -1,0 +1,130 @@
+{
+  "_doc": "Fiche zone UC du PLU de Grigny (secteur UCa), faite par un agent à partir du texte extrait du règlement. Lu : zone UC p.27-35. Plans et schémas annexes non vus.",
+  "document": {
+    "nom": "PLU de Grigny, règlement écrit (version du 9 août 2024)",
+    "partition": "DU_91286",
+    "gpu_doc_id": "6e2380d125d3f2e405450639c4ed41ca",
+    "fichier": "91286_reglement_20240809.pdf",
+    "approbation": "2024-08-09",
+    "communes": [
+      "Grigny"
+    ],
+    "idurba": "91286_PLU_20240809"
+  },
+  "zone": "UC",
+  "commune": "Grigny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine à caractère commercial le long de la RN7 (UC au nord côté plaine basse, UCa au sud côté lacs).",
+    "page": 27
+  },
+  "interdits": {
+    "texte": "Habitat (sauf logement de surveillance ou gardiennage intégré au volume du bâtiment principal), hébergement hôtelier, artisanat, industrie, agriculture, entrepôt, carrières, camping, décharges, casses, ICPE, affouillements. Zones de protection S2 et S3 du PIG (document graphique) : établissements difficilement évacuables interdits ; en S2, aucun accroissement de capacité de logement ou d'accueil du public.",
+    "pages": [
+      27,
+      28,
+      29
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement si indiqué au document graphique, sinon retrait de 13 m ; UCa : retrait de 5 m",
+    "min_m": null,
+    "page": 32
+  },
+  "limites_separatives": {
+    "regle": "retrait obligatoire, au moins H/2 de la façade la plus haute, minimum 4 m ; UCa : idem et 20 % de la largeur sur rue non bâtie pour les parcelles de plus de 12 m",
+    "min_m": 4,
+    "pages": [
+      32,
+      33
+    ]
+  },
+  "entre_constructions": {
+    "regle": "H/2 de la façade la plus haute, minimum 4 m",
+    "min_m": 4,
+    "page": 33
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 33
+  },
+  "hauteur": {
+    "max_m": 15,
+    "page": 33
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par tranche de 50 m² de SHON, minimum 1 par logement ; logement aidé 1 place ; plus de 10 logements : 10 % de places visiteurs en surface.",
+    "pages": [
+      34,
+      35
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Plantations maintenues, tout arbre abattu replanté ; un arbre de haute tige par 100 m² ; stockages masqués par des persistants.",
+    "page": 35
+  },
+  "vigilance": [
+    "Règlement ancien (articles 1 à 14, SHON, COS) : surfaces exprimées en SHON, à lire aujourd'hui en surface de plancher.",
+    "Hauteur (définitions p.14-15) : plus grande distance verticale entre le sol naturel et tout point du bâtiment, superstructures de faible emprise exclues ; en pente, mesure depuis un point médian ; toiture terrasse : faîtage = sommet de l'acrotère.",
+    "PPRI de la vallée de la Seine (2003) : zone rouge inconstructible, règle la plus stricte appliquée ; PIG risques technologiques (secteurs S1, S2, S3 autour d'ANTARGAZ, CERAPRO, CIM) et PPRT au plan (p.4-5).",
+    "Divisions : les règles s'appliquent à chaque terrain issu de la division (p.8).",
+    "Schémas explicatifs en annexe réglementaire (pages 177 et suivantes, lues par OCR, peu exploitables).",
+    "Zone commerciale : maison neuve impossible (seul un logement de gardiennage intégré au bâtiment).",
+    "Prescriptions acoustiques RER D et RN7 dans le carnet des annexes."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement si porté au document graphique, sinon 13 m",
+    "limites_retrait_min_m": 4,
+    "limites": "retrait obligatoire H/2 min 4 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 50 m² de SHON, minimum 1 par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        33
+      ],
+      "hauteur_max_m": [
+        33
+      ],
+      "limites_retrait_min_m": [
+        32
+      ],
+      "entre_constructions_min_m": [
+        33
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "recul_voie_min_m": 5,
+        "recul_voie": "retrait de 5 m",
+        "pages": {
+          "recul_voie_min_m": [
+            32
+          ]
+        }
+      }
+    }
+  }
+}

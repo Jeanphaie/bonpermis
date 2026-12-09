@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone UE du PLU de Grigny (secteur UEa), faite par un agent à partir du texte extrait du règlement. Lu : zone UE p.36-43. Le libellé UEpe du Géoportail (pôle éducatif) n'apparaît pas dans le règlement : non traité ici.",
+  "document": {
+    "nom": "PLU de Grigny, règlement écrit (version du 9 août 2024)",
+    "partition": "DU_91286",
+    "gpu_doc_id": "6e2380d125d3f2e405450639c4ed41ca",
+    "fichier": "91286_reglement_20240809.pdf",
+    "approbation": "2024-08-09",
+    "communes": [
+      "Grigny"
+    ],
+    "idurba": "91286_PLU_20240809"
+  },
+  "zone": "UE",
+  "commune": "Grigny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Bureaux et constructions et installations nécessaires aux services publics ou d'intérêt collectif ; secteur UEa.",
+    "page": 36
+  },
+  "interdits": {
+    "texte": "Habitat (sauf logement de surveillance ou gardiennage intégré au volume du bâtiment principal), hébergement hôtelier, commerce en UE, artisanat, industrie, agriculture, entrepôt, carrières, camping, dépôts, ICPE nouvelles, animaux. Admis : aménagement et extension de l'habitat existant.",
+    "pages": [
+      36,
+      37
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou en retrait d'au moins 1 m",
+    "min_m": null,
+    "page": 39
+  },
+  "limites_separatives": {
+    "regle": "sur une ou plusieurs limites sans baie, ou en retrait de 4 m sans baie, 8 m avec baie",
+    "min_m": 4,
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m",
+    "min_m": 4,
+    "page": 40
+  },
+  "emprise": {
+    "regle": "60 % ; 70 % en UEa",
+    "max_pct": 60,
+    "page": 40
+  },
+  "hauteur": {
+    "max_m": 14,
+    "niveaux": "R+3+C",
+    "exceptions": "UEa : R+2+C et 12 m au faîtage",
+    "page": 40
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par tranche de 50 m² de SHON, minimum 1 par logement ; logement aidé 1 place ; plus de 10 logements : 10 % de places visiteurs en surface. UEa : 1 place pour 50 m² de locaux techniques.",
+    "page": 42
+  },
+  "espaces_libres": {
+    "texte": "Plantations maintenues ; traitement paysager qualitatif minéral ou planté des espaces non bâtis.",
+    "page": 43
+  },
+  "vigilance": [
+    "Règlement ancien (articles 1 à 14, SHON, COS) : surfaces exprimées en SHON, à lire aujourd'hui en surface de plancher.",
+    "Hauteur (définitions p.14-15) : plus grande distance verticale entre le sol naturel et tout point du bâtiment, superstructures de faible emprise exclues ; en pente, mesure depuis un point médian ; toiture terrasse : faîtage = sommet de l'acrotère.",
+    "PPRI de la vallée de la Seine (2003) : zone rouge inconstructible, règle la plus stricte appliquée ; PIG risques technologiques (secteurs S1, S2, S3 autour d'ANTARGAZ, CERAPRO, CIM) et PPRT au plan (p.4-5).",
+    "Divisions : les règles s'appliquent à chaque terrain issu de la division (p.8).",
+    "Schémas explicatifs en annexe réglementaire (pages 177 et suivantes, lues par OCR, peu exploitables).",
+    "Maison neuve impossible (logement de gardiennage intégré seulement) ; extension de l'habitat existant admise.",
+    "Prescriptions acoustiques RD310."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 14,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait d'au moins 1 m",
+    "limites_retrait_min_m": 4,
+    "limites": "sur limite sans baie ou retrait 4 m (8 m avec baie)",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 50 m² de SHON, minimum 1 par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        40
+      ],
+      "hauteur_max_m": [
+        40
+      ],
+      "limites_retrait_min_m": [
+        40
+      ],
+      "entre_constructions_min_m": [
+        40
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 12,
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "emprise_max_pct": [
+            40
+          ],
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      }
+    }
+  }
+}

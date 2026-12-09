@@ -1,0 +1,130 @@
+{
+  "_doc": "Fiche zone UIV du PLU de Grigny, faite par un agent à partir du texte extrait du règlement. Lu : zone UIV p.107-116. Document graphique « Plan centre ville n°1 » (annexe, OCR) non exploitable.",
+  "document": {
+    "nom": "PLU de Grigny, règlement écrit (version du 9 août 2024)",
+    "partition": "DU_91286",
+    "gpu_doc_id": "6e2380d125d3f2e405450639c4ed41ca",
+    "fichier": "91286_reglement_20240809.pdf",
+    "approbation": "2024-08-09",
+    "communes": [
+      "Grigny"
+    ],
+    "idurba": "91286_PLU_20240809"
+  },
+  "zone": "UIV",
+  "commune": "Grigny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités industrielles et artisanales proche du centre-ville et des quartiers habités, au nord de l'A6.",
+    "page": 107
+  },
+  "interdits": {
+    "texte": "Habitat, hébergement hôtelier, commerce, agriculture, dépôts de véhicules, carrières, parcs d'attractions, aires de jeux et de sport, parkings ouverts au public, animaux. Entrepôt lié aux destinations admises ; ICPE sous conditions.",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "recul_voie": {
+    "regle": "selon le Plan centre ville n°1 (alignement imposé, ou alignement à 10 m de recul au plus près du rond-point) ; 15 m de la limite avec la zone UHb ; ailleurs alignement ou 3 m ; 70 m de l'axe de l'autoroute en vis-à-vis",
+    "min_m": null,
+    "pages": [
+      110,
+      111
+    ]
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait au moins la moitié de la différence de hauteur, minimum 4 m, gabarit à 45° ; au-delà de 20 m, retrait sauf prolongement de 7 m de haut au plus sur limite",
+    "min_m": 4,
+    "pages": [
+      111,
+      112
+    ]
+  },
+  "entre_constructions": {
+    "regle": "H de la façade de référence diminuée de 5 m, minimum 4 m",
+    "min_m": 4,
+    "page": 112
+  },
+  "emprise": {
+    "max_pct": 80,
+    "page": 112
+  },
+  "hauteur": {
+    "max_m": 16,
+    "exceptions": "bureaux : R+4 et 15 m au faîtage",
+    "page": 112
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "mur_plein_max_m": 1.1,
+    "page": 113
+  },
+  "stationnement": {
+    "texte": "Logement (non admis dans la zone) : grille par taille ; activités : bureaux 1,5 place par 100 m², artisanat 1 par 80 m².",
+    "page": 114
+  },
+  "espaces_libres": {
+    "texte": "20 % au moins d'espaces verts plantés ; bande plantée de 6 m en bordure d'habitat ; SHON maximale de la zone 70 000 m².",
+    "page": 116
+  },
+  "vigilance": [
+    "Règlement ancien (articles 1 à 14, SHON, COS) : surfaces exprimées en SHON, à lire aujourd'hui en surface de plancher.",
+    "Hauteur (définitions p.14-15) : plus grande distance verticale entre le sol naturel et tout point du bâtiment, superstructures de faible emprise exclues ; en pente, mesure depuis un point médian ; toiture terrasse : faîtage = sommet de l'acrotère.",
+    "PPRI de la vallée de la Seine (2003) : zone rouge inconstructible, règle la plus stricte appliquée ; PIG risques technologiques (secteurs S1, S2, S3 autour d'ANTARGAZ, CERAPRO, CIM) et PPRT au plan (p.4-5).",
+    "Divisions : les règles s'appliquent à chaque terrain issu de la division (p.8).",
+    "Schémas explicatifs en annexe réglementaire (pages 177 et suivantes, lues par OCR, peu exploitables).",
+    "Habitat interdit : aucune maison possible."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 80,
+    "hauteur_max_m": 16,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon le Plan centre ville n°1 ; sinon alignement ou 3 m ; 15 m de la zone UHb",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou retrait (différence de hauteur)/2 min 4 m, gabarit 45°",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        112
+      ],
+      "hauteur_max_m": [
+        112
+      ],
+      "limites_retrait_min_m": [
+        111
+      ],
+      "entre_constructions_min_m": [
+        112
+      ],
+      "cloture_voie_max_m": [
+        113
+      ],
+      "mur_plein_max_m": [
+        113
+      ]
+    },
+    "secteurs": {}
+  }
+}

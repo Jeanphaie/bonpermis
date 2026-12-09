@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone UI du PLU de Grigny (secteur UIp, site SEVESO), faite par un agent à partir du texte extrait du règlement. Lu : zone UI p.83-91.",
+  "document": {
+    "nom": "PLU de Grigny, règlement écrit (version du 9 août 2024)",
+    "partition": "DU_91286",
+    "gpu_doc_id": "6e2380d125d3f2e405450639c4ed41ca",
+    "fichier": "91286_reglement_20240809.pdf",
+    "approbation": "2024-08-09",
+    "communes": [
+      "Grigny"
+    ],
+    "idurba": "91286_PLU_20240809"
+  },
+  "zone": "UI",
+  "commune": "Grigny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités industrielles et artisanales de la Plaine basse, le long de la Seine ; UIp : site industriel classé SEVESO.",
+    "page": 83
+  },
+  "interdits": {
+    "texte": "Habitat (sauf logement de surveillance ou de gardiennage intégré au volume du bâtiment principal), hébergement hôtelier, commerce, industrie en UIp, agriculture, carrières, ICPE en UIp, casses, dépôts ; zones de protection S1, S2, S3 du PIG au document graphique.",
+    "pages": [
+      83,
+      84,
+      85
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m des voies et emprises publiques, 10 m des voies ferrées ; UIp : 10 m",
+    "min_m": 5,
+    "page": 88
+  },
+  "limites_separatives": {
+    "regle": "retrait au moins égal à la hauteur de la façade la plus haute, minimum 10 m",
+    "min_m": 10,
+    "page": 88
+  },
+  "entre_constructions": {
+    "regle": "hauteur de la façade la plus haute, minimum 8 m",
+    "min_m": 8,
+    "page": 89
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 89
+  },
+  "hauteur": {
+    "max_m": 15,
+    "exceptions": "UIp : 10 m au faîtage",
+    "page": 89
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "mur_plein_max_m": 1.1,
+    "types": "sur voie 1,80 m, parties pleines 1,10 m",
+    "page": 89
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par 50 m² de SHON, minimum 1 par logement.",
+    "page": 90
+  },
+  "espaces_libres": {
+    "texte": "Marges de recul en espaces verts, sans stationnement ; stockages masqués.",
+    "page": 91
+  },
+  "vigilance": [
+    "Règlement ancien (articles 1 à 14, SHON, COS) : surfaces exprimées en SHON, à lire aujourd'hui en surface de plancher.",
+    "Hauteur (définitions p.14-15) : plus grande distance verticale entre le sol naturel et tout point du bâtiment, superstructures de faible emprise exclues ; en pente, mesure depuis un point médian ; toiture terrasse : faîtage = sommet de l'acrotère.",
+    "PPRI de la vallée de la Seine (2003) : zone rouge inconstructible, règle la plus stricte appliquée ; PIG risques technologiques (secteurs S1, S2, S3 autour d'ANTARGAZ, CERAPRO, CIM) et PPRT au plan (p.4-5).",
+    "Divisions : les règles s'appliquent à chaque terrain issu de la division (p.8).",
+    "Schémas explicatifs en annexe réglementaire (pages 177 et suivantes, lues par OCR, peu exploitables).",
+    "Zone d'activités : maison neuve impossible.",
+    "Site SEVESO (UIp) et périmètres de risques technologiques."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m ; 10 m des voies ferrées",
+    "limites_retrait_min_m": 10,
+    "limites": "retrait = hauteur, min 10 m",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        89
+      ],
+      "hauteur_max_m": [
+        89
+      ],
+      "recul_voie_min_m": [
+        88
+      ],
+      "limites_retrait_min_m": [
+        88
+      ],
+      "entre_constructions_min_m": [
+        89
+      ],
+      "cloture_voie_max_m": [
+        89
+      ],
+      "mur_plein_max_m": [
+        89
+      ]
+    },
+    "secteurs": {
+      "UIp": {
+        "hauteur_max_m": 10,
+        "recul_voie_min_m": 10,
+        "pages": {
+          "hauteur_max_m": [
+            89
+          ],
+          "recul_voie_min_m": [
+            88
+          ]
+        }
+      }
+    }
+  }
+}
