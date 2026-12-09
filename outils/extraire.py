@@ -101,7 +101,7 @@ def zones(part):
     return sorted(vus.values(), key=lambda v: (v['typezone'] or '', v['libelle'] or ''))
 
 
-def texte_pdf(pdf, txt):
+def texte_pdf(pdf, txt, ocr_max=None):
     """pdftotext page par page ; OCR (tesseract, français) pour les pages presque vides."""
     out = subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', pdf, '-'], capture_output=True, timeout=1800).stdout.decode('utf-8', 'replace')
     pages = out.split('\f')
@@ -109,7 +109,7 @@ def texte_pdf(pdf, txt):
         pages = pages[:-1]
     ocr = []
     for i, p in enumerate(pages):
-        if len(re.sub(r'\s', '', p)) < 40 and len(ocr) < OCR_MAX:
+        if len(re.sub(r'\s', '', p)) < 40 and len(ocr) < (OCR_MAX if ocr_max is None else ocr_max):
             n = i + 1
             try:
                 subprocess.run(['pdftoppm', '-f', str(n), '-l', str(n), '-r', '200', '-gray', '-png', '-singlefile', pdf, '/tmp/ocr'], check=True, timeout=120, capture_output=True)
@@ -168,7 +168,7 @@ def extraire(part, forcer):
         try:
             b = get(url, binaire=True, delai=600)
             open(pdf, 'wb').write(b)
-            n, ocr = texte_pdf(pdf, os.path.join(rep, nom[:-4] + '.txt'))
+            n, ocr = texte_pdf(pdf, os.path.join(rep, nom[:-4] + '.txt'), None if 'regl' in nom.lower() else 20)
             extraits.append({'fichier': nom, 'titre': f.get('title'), 'pages': n, 'pages_ocr': ocr, 'octets': len(b)})
             log(f'{part} : {nom} {n} pages, {len(ocr)} en OCR')
         except Exception as e:
