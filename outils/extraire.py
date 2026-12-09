@@ -108,6 +108,19 @@ def texte_pdf(pdf, txt):
     return len(pages), ocr
 
 
+def communes(part):
+    """Communes couvertes : celles de l'intercommunalité (SIREN à 9 chiffres) ou la commune (code INSEE)."""
+    code = part.split('_', 1)[1]
+    try:
+        if re.match(r'^\d{9}$', code):
+            return [{'code': c['code'], 'nom': c['nom']} for c in get(f'https://geo.api.gouv.fr/epcis/{code}/communes?fields=nom,code')]
+        c = get(f'https://geo.api.gouv.fr/communes/{code}?fields=nom,code')
+        return [{'code': c['code'], 'nom': c['nom']}]
+    except Exception as e:
+        log(f'{part} : communes ERREUR {e}')
+        return []
+
+
 def extraire(part, forcer):
     d = doc_en_vigueur(part)
     if not d:
@@ -119,6 +132,9 @@ def extraire(part, forcer):
         try:
             ancien = json.load(open(meta_p, encoding='utf-8'))
             if ancien.get('idurba') == d.get('originalName') and ancien.get('fichiers_extraits'):
+                if not ancien.get('communes'):
+                    ancien['communes'] = communes(part)
+                    json.dump(ancien, open(meta_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
                 log(f'{part} : déjà extrait ({ancien["idurba"]}), ignoré')
                 return ancien
         except Exception:
@@ -150,7 +166,7 @@ def extraire(part, forcer):
     meta = {'partition': part, 'gpu_doc_id': d['id'], 'idurba': d.get('originalName'), 'type': d.get('type'),
             'publication': d.get('publicationDate'), 'territoire': (d.get('grid') or {}).get('title'),
             'fichiers': [{'nom': f['name'], 'titre': f.get('title'), 'rubrique': f.get('path')} for f in fichiers],
-            'fichiers_extraits': extraits, 'zones_U_AU': sorted({x['libelle'] for x in z if (x['typezone'] or '').startswith(('U', 'AU'))}),
+            'fichiers_extraits': extraits, 'communes': communes(part), 'zones_U_AU': sorted({x['libelle'] for x in z if (x['typezone'] or '').startswith(('U', 'AU'))}),
             'extrait_le': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')}
     json.dump(meta, open(meta_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return meta
