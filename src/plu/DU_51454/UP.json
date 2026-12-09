@@ -1,0 +1,152 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : dispositions générales et règles communes (p.5-20), chapitre de la zone. Non lus : annexe au règlement, plans de zone, OAP, règlement de l'AVAP.",
+  "document": {
+    "nom": "PLU de Reims, règlement écrit",
+    "partition": "DU_51454",
+    "gpu_doc_id": "8fc9b619669be836bd830541f048579e",
+    "idurba": "51454_PLU_20251027",
+    "fichier": "51454_reglement_20251027.pdf",
+    "approbation": null,
+    "derniere_procedure": "Révision allégée n°4 du 26/06/2025 (page de garde) ; document publié sur le Géoportail le 03/11/2025 (idurba du 27/10/2025)",
+    "communes": [
+      "Reims"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Reims",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Cités-jardins à préserver : UPa (Chemin Vert, Maison Blanche), UPb1 (cités Mulhouse, Parc d'Artillerie, Châlet, Brimontel, Saint-Léonard), UPb2 (cités Charles Arnould, Gauthier, Cérès, Warnier David)",
+    "page": 9
+  },
+  "interdits": {
+    "texte": "Camping, caravanes, création d'ICPE à autorisation, ICPE de stockage d'explosifs ou de déchets, carrières, garages en bande à accès individuel",
+    "page": 124
+  },
+  "autorises_sous_conditions": {
+    "texte": "Constructions de toute nature hors interdictions ; transformations encadrées pour préserver l'unité des cités",
+    "pages": [
+      124,
+      128
+    ]
+  },
+  "recul_voie": {
+    "regle": "Constructions neuves sur parcelle libre dans le prolongement des constructions existantes. Extensions d'habitation contre la façade arrière (UPa, UPb1 ; exceptions pour maisons en fond de parcelle), arrière ou latérale en UPb2. Garages en recul maximum ou à l'alignement du garage voisin (Brimontel : à l'alignement ; Saint-Léonard : en façade arrière). Remises et abris interdits en façade sur rue",
+    "pages": [
+      125,
+      126
+    ]
+  },
+  "limites_separatives": {
+    "regle": "6 m des limites de la maison d'arrêt. Neuf sur parcelle libre : en limite sur 20 m de profondeur, sinon H/2 minimum 3 m ; fonds de parcelle L ≥ H-4 minimum 3 m. Extensions UPa, UPb1, cité Charles Arnould : maisons jumelles sur la limite mitoyenne avec 3 m à l'autre, ou 3 m de la mitoyenne et 1,50 m de l'autre ; maisons en bande d'une limite à l'autre ou 3 m. UPb2 : en limite ou H/2 min 3 m. Extensions et annexes de moins de 3 m et 15 m² en fond de parcelle dans la bande de 20 m",
+    "pages": [
+      126,
+      127
+    ]
+  },
+  "entre_constructions": {
+    "regle": "1,50 m minimum",
+    "page": 127
+  },
+  "emprise": {
+    "regle": "Une extension de 20 m² et une annexe de 20 m² au plus en plus de l'emprise d'origine, sans dépasser 50 % de l'îlot de propriété (dépassement admis si la propriété n'a jamais eu d'extension ni d'annexe)",
+    "page": 127
+  },
+  "hauteur": {
+    "regle": "Pas plus que les constructions existantes : R+1+combles. Extensions : RDC à l'égout en UPa et UPb1, R+1 en UPb2. Garages : 3 m au faîtage. Faisceaux de vue : cotes au plan",
+    "page": 128
+  },
+  "toiture_facades": {
+    "texte": "Ouvertures d'origine conservées, éléments décoratifs conservés, matériaux dominants pouvant être imposés ; UPa : couleurs d'origine des éléments en bois ; extensions reprenant volumes, matériaux et percements d'origine, aménagement des combles à privilégier",
+    "pages": [
+      128,
+      129,
+      130
+    ]
+  },
+  "clotures": {
+    "texte": "Transparence et haies à préserver ; murs pleins interdits dans tous les secteurs. UPa : suppression de clôture végétale interdite, seulement grillage + haie + portillon bois. UPb1, UPb2 : sur rue 1,40 m maximum dont soubassement plein de 0,60 m, éléments légers ajourés doublés d'une haie ; entre jardins 2 m maximum ; Brimontel : mur de clôture à conserver",
+    "page": 129
+  },
+  "stationnement": {
+    "texte": "Logement neuf : 2 places par logement (1 dans le périmètre de réduction) ; extensions : pas de norme",
+    "page": 131
+  },
+  "vigilance": [
+    "UPa : périmètre de l'AVAP (p.124).",
+    "Cités-jardins patrimoniales : extension limitée à 20 m² d'emprise et à un niveau (RDC) en UPa et UPb1 ; projets à calquer sur les solutions d'origine de la cité (p.130).",
+    "Maison neuve sur parcelle libre possible mais dans le prolongement des constructions existantes et à R+1+combles.",
+    "Murs de clôture pleins interdits."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": null,
+    "recul_voie": "dans le prolongement des constructions existantes ; extensions en façade arrière",
+    "limites_retrait_min_m": 3,
+    "limites": "neuf : en limite sur 20 m de profondeur, sinon H/2 min 3 m ; fonds L ≥ H-4 min 3 m",
+    "entre_constructions_min_m": 1.5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée (volumes d'origine)",
+    "stationnement_logement": "2 places par logement neuf (1 dans le périmètre de réduction)",
+    "emprise_texte": "extension de 20 m² et annexe de 20 m² au plus, total 50 % de l'îlot de propriété",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        126,
+        127
+      ],
+      "entre_constructions_min_m": [
+        127
+      ],
+      "annexe_hauteur_max_m": [
+        128
+      ],
+      "cloture_limite_max_m": [
+        129
+      ],
+      "mur_plein_max_m": [
+        129
+      ]
+    },
+    "secteurs": {
+      "UPa": {
+        "hauteur_texte": "extension : RDC à l'égout",
+        "precisions": "clôture d'origine grillage + haie + portillon bois"
+      },
+      "UPb1": {
+        "hauteur_texte": "extension : RDC à l'égout",
+        "cloture_voie_max_m": 1.4,
+        "pages": {
+          "cloture_voie_max_m": [
+            129
+          ]
+        }
+      },
+      "UPb2": {
+        "hauteur_texte": "extension : R+1 à l'égout",
+        "cloture_voie_max_m": 1.4,
+        "pages": {
+          "cloture_voie_max_m": [
+            129
+          ]
+        }
+      }
+    }
+  }
+}

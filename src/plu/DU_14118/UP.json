@@ -1,0 +1,173 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 définitions et dispositions communes (p.5-21), chapitre de la zone. Non lus : plans de zonage (marges de recul, cônes de vue), OAP (pièce 3, fichier 14118_orientations_amenagement non exploité), PPRM de la basse vallée de l'Orne.",
+  "document": {
+    "nom": "PLU de Caen, règlement (pièce 4.1), modification n°10",
+    "partition": "DU_14118",
+    "gpu_doc_id": "886060ab9c624c632d5b2b498955e42d",
+    "idurba": "14118_PLU_20260828",
+    "fichier": "14118_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "Règlement écrit de la modification n°10 approuvée le 18/12/2025 ; le document en vigueur sur le Géoportail porte l'idurba du 28/08/2026 (procédure postérieure, règlement écrit publié inchangé)",
+    "communes": [
+      "Caen"
+    ]
+  },
+  "zone": "UP",
+  "commune": "Caen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs de projet en recomposition urbaine, couverts par des OAP (Plateau nord, Clémenceau, Lemonnier, Detolle-Pompidou, Beaulieu Ouest, caserne Martin, Montalivet, Rethel, Guillaume de Normandie, caserne Le Flem, Charité, Presqu'île ouest, Authie Nord Touraine, Folie Couvrechef, Clos Saint-Germain, îlots Bellivet et Trébucien...). Secteurs UPa (exploitation agricole hors sol admise), UPau (renouvellement à long terme), UPf, UPg (opération d'ensemble), UPm (ZAC Mont Coco phase 1), UPp (ZAC Nouveau Bassin phase 1), UPr (activités, site République)",
+    "pages": [
+      121
+    ]
+  },
+  "interdits": {
+    "texte": "Dépôts, casses, aires d'accueil (sauf secteur Guillaume de Normandie), affouillements non nécessaires, camping ; exploitation agricole ou forestière sauf UPa",
+    "page": 122
+  },
+  "autorises_sous_conditions": {
+    "texte": "Occupations compatibles avec l'OAP du secteur ; UPr : seulement activités économiques, commerces et services ; UPau : adaptation et extension limitée de l'existant, constructions neuves si emprise totale ≤ 30 % ; UPg : seulement dans une opération d'aménagement d'ensemble",
+    "pages": [
+      122,
+      123
+    ]
+  },
+  "recul_voie": {
+    "regle": "Alignement ou recul de 1 m minimum, continuité du front bâti, compatibilité avec l'OAP ; 10 m des berges de l'Orne et du canal ; périphérique 50 m ; UPp : alignement (ou 30 cm pour façades végétalisées) ou 1 m minimum",
+    "pages": [
+      125,
+      126
+    ]
+  },
+  "limites_separatives": {
+    "regle": "En limite ou retrait R = H/2 (limites de zone : R = H, sauf H/2 dans une profondeur de 18 m) ; UPau : 5 m minimum ; UPr, UPp : non réglementé ; UPm : accolement au pignon voisin ou retrait de 2H/3 min 12 m, sans pignon retrait H/3 min 6 m",
+    "pages": [
+      126,
+      127
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Hauteur de la façade la plus haute si baies principales ; UPm : hauteur de façade moins 9 m, 12 m minimum ; UPp : non réglementé",
+    "pages": [
+      127,
+      128
+    ]
+  },
+  "emprise": {
+    "regle": "Compatible avec l'OAP ; UPau : 30 % ; UPr, UPf : non réglementé",
+    "page": 128
+  },
+  "hauteur": {
+    "regle": "Compatible avec l'OAP ; UPau : 10 m ; UPr : non réglementé ; UPf : pas plus haut que la construction la plus haute du terrain ou des terrains limitrophes",
+    "page": 128
+  },
+  "clotures": {
+    "texte": "Sur rue (et limites latérales dans la marge de recul) 2 m maximum hors portail, au moins un tiers ajouré ; limite séparative : passage de la petite faune",
+    "page": 130
+  },
+  "espaces_libres": {
+    "texte": "40 % des espaces libres en espaces verts, 1 arbre par 200 m² ; UPm : 30 % de pleine terre par unité foncière ; UPf : non réglementé",
+    "page": 134
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place minimum par logement",
+    "page": 130
+  },
+  "vigilance": [
+    "Règles d'emprise et de hauteur renvoyées aux OAP (pièce 3, non lue) sauf UPau, UPf, UPr.",
+    "UPr : pas de logement ; UPg : uniquement en opération d'ensemble ; UPau : 30 % d'emprise et 10 m.",
+    "Maison neuve théoriquement possible si compatible avec l'OAP."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 1 m minimum, compatible avec l'OAP ; 10 m des berges",
+    "limites_retrait_min_m": null,
+    "limites": "en limite ou R = H/2 (R = H en limite de zone)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "tous types de toiture admis",
+    "stationnement_logement": "1 place minimum par logement",
+    "hauteur_texte": "selon OAP ; UPau 10 m",
+    "emprise_texte": "selon OAP ; UPau 30 %",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        130
+      ]
+    },
+    "secteurs": {
+      "UPa": {},
+      "UPf": {
+        "hauteur_texte": "pas plus haut que la construction la plus haute du terrain ou des terrains limitrophes",
+        "emprise_texte": "non réglementée"
+      },
+      "UPg": {
+        "habitation_neuve": "conditions"
+      },
+      "UPau": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 10,
+        "hauteur_point": "point_haut",
+        "limites": "retrait de 5 m minimum",
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            128
+          ],
+          "hauteur_max_m": [
+            128
+          ],
+          "limites_retrait_min_m": [
+            127
+          ]
+        }
+      },
+      "UPm": {
+        "limites": "accolement au pignon voisin ou retrait 2H/3 min 12 m ; sans pignon H/3 min 6 m",
+        "limites_retrait_min_m": 6,
+        "entre_constructions_min_m": 12,
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "limites_retrait_min_m": [
+            127
+          ],
+          "entre_constructions_min_m": [
+            128
+          ],
+          "pleine_terre_min_pct": [
+            134
+          ]
+        }
+      },
+      "UPp": {
+        "recul_voie": "alignement (ou 30 cm) ou 1 m minimum",
+        "limites": "non réglementé"
+      },
+      "UPr": {
+        "habitation_neuve": "non",
+        "limites": "non réglementé",
+        "emprise_texte": "non réglementée",
+        "hauteur_texte": "non réglementée"
+      }
+    }
+  }
+}

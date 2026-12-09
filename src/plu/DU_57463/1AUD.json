@@ -1,0 +1,148 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (marges, implantations obligatoires, plantations), OAP (fichier 57463_orientations_amenagement non exploité), PPRI. Le Géoportail ne donne que le libellé 1AUD ; le secteur précis (1AUD1, 1AUD2) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "1AUD",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à restructurer des quartiers nord : 1AUD1 (emprises Lambinet, rue Nicolas Young, route de Woippy), 1AUD2 (îlot sud de la rue René Cassin)",
+    "page": 105
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping",
+    "page": 105
+  },
+  "autorises_sous_conditions": {
+    "texte": "Opérations conformes au règlement graphique, sans délaissés, compatibles avec le développement de la zone ; commerces de proximité ; ICPE de service ; lotissement apprécié lot par lot",
+    "page": 105
+  },
+  "recul_voie": {
+    "regle": "Retrait de 4 m minimum et marges du plan ; construction principale dans une bande de 24 m",
+    "page": 107
+  },
+  "limites_separatives": {
+    "regle": "Retrait L = H/2, 3 m minimum ; pignons voisins prioritaires (obligatoire sur rue, profondeur 16 m) ; 1AUD2 : en limite possible ; annexes de 3 m en limite",
+    "pages": [
+      107,
+      108
+    ]
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin",
+    "page": 108
+  },
+  "entre_constructions": {
+    "regle": "Moitié de la hauteur du plus haut, 3 m minimum",
+    "page": 108
+  },
+  "emprise": {
+    "regle": "40 %",
+    "page": 108
+  },
+  "hauteur": {
+    "regle": "R+3 et 12 m du terrain naturel à l'égout ; 1AUD2 : R+4 et 17 m",
+    "page": 108
+  },
+  "toiture": {
+    "texte": "Mansart interdit ; toitures plates si végétalisées ou solaires",
+    "page": 109
+  },
+  "clotures": {
+    "texte": "Pas de hauteur chiffrée relevée ; 1AUD2 : haies et clôtures perméables à la petite faune en limite séparative",
+    "page": 109
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre, 1 arbre pour 100 m²",
+    "page": 110
+  },
+  "stationnement": {
+    "texte": "grille de l'annexe aux articles 12 : maison 2 places, logements selon nombre de pièces",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Zone 1AU : opération compatible avec le développement de la zone et l'OAP.",
+    "Maison possible sous ces conditions."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3",
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; bande de 24 m",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L = H/2 min 3 m, pignons voisins prioritaires",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "Mansart interdit",
+    "stationnement_logement": "grille de l'annexe aux articles 12 : maison 2 places, logements selon nombre de pièces",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        108
+      ],
+      "hauteur_max_m": [
+        108
+      ],
+      "annexe_hauteur_max_m": [
+        108
+      ],
+      "recul_voie_min_m": [
+        107
+      ],
+      "limites_retrait_min_m": [
+        107
+      ],
+      "entre_constructions_min_m": [
+        108
+      ],
+      "pleine_terre_min_pct": [
+        110
+      ],
+      "piscine_limite_min_m": [
+        108
+      ]
+    },
+    "secteurs": {
+      "1AUD2": {
+        "hauteur_max_m": 17,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4",
+        "limites": "en limite possible ou L = H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            108
+          ]
+        }
+      }
+    }
+  }
+}

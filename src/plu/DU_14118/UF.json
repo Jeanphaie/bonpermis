@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 définitions et dispositions communes (p.5-21), chapitre de la zone. Non lus : plans de zonage (marges de recul, cônes de vue), OAP (pièce 3, fichier 14118_orientations_amenagement non exploité), PPRM de la basse vallée de l'Orne.",
+  "document": {
+    "nom": "PLU de Caen, règlement (pièce 4.1), modification n°10",
+    "partition": "DU_14118",
+    "gpu_doc_id": "886060ab9c624c632d5b2b498955e42d",
+    "idurba": "14118_PLU_20260828",
+    "fichier": "14118_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "Règlement écrit de la modification n°10 approuvée le 18/12/2025 ; le document en vigueur sur le Géoportail porte l'idurba du 28/08/2026 (procédure postérieure, règlement écrit publié inchangé)",
+    "communes": [
+      "Caen"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Caen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Grands équipements publics sur vastes emprises (château, stade d'Ornano, hôpitaux, recherche). Secteur UFe : lycées et établissements universitaires (Campus 1 et 2)",
+    "page": 108
+  },
+  "interdits": {
+    "texte": "Atteintes à la sécurité, dépôts, casses, artisanat, industrie, entrepôts, affouillements non nécessaires, camping",
+    "page": 109
+  },
+  "autorises_sous_conditions": {
+    "texte": "Habitation seulement liée au gardiennage, à la gestion ou à l'entretien ; UFe : hébergement des étudiants, enseignants et chercheurs",
+    "page": 109
+  },
+  "recul_voie": {
+    "regle": "10 m minimum ; marges graphiques ; périphérique 50 m de l'axe ; avenue de la Côte de Nacre 50 m de l'axe",
+    "page": 112
+  },
+  "limites_separatives": {
+    "regle": "Retrait R = H/2, 5 m minimum",
+    "page": 112
+  },
+  "entre_constructions": {
+    "regle": "Non réglementé",
+    "page": 112
+  },
+  "emprise": {
+    "regle": "UF : 60 % ; UFe : non réglementé",
+    "page": 112
+  },
+  "hauteur": {
+    "regle": "20 m (dépassement pour équipements, signal, extensions) ; cônes de vue",
+    "pages": [
+      112,
+      114
+    ]
+  },
+  "clotures": {
+    "texte": "Haies doublées d'un muret ou d'un grillage, muret et grille ; pas de hauteur chiffrée",
+    "page": 115
+  },
+  "espaces_libres": {
+    "texte": "30 % du terrain en espaces verts, 1 arbre par 300 m²",
+    "page": 115
+  },
+  "vigilance": [
+    "Pas de maison : seul le logement de gardiennage ou l'hébergement universitaire (UFe) est admis."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 20,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "retrait R = H/2 min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "pleine_terre": "30 % du terrain en espaces verts",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        112
+      ],
+      "hauteur_max_m": [
+        112
+      ],
+      "recul_voie_min_m": [
+        112
+      ],
+      "limites_retrait_min_m": [
+        112
+      ]
+    },
+    "secteurs": {
+      "UFe": {
+        "emprise_max_pct": null,
+        "emprise_texte": "non réglementée"
+      }
+    }
+  }
+}

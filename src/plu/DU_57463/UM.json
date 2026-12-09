@@ -1,0 +1,174 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (marges de recul), OAP, PPRI. Le Géoportail ne donne que la zone de base (UM) ; le secteur précis (UMC, UMD, UMG, suivi d'un indice chiffré) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UM",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Principales avenues d'entrée de ville aux portes du centre ancien : UMC (route de Thionville), UMD (avenue de Plantières, boulevard de l'Europe), UMG (avenue André Malraux)",
+    "page": 54
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping",
+    "page": 54
+  },
+  "autorises_sous_conditions": {
+    "texte": "Commerces et artisanat en RDC ou sous-sol ; ICPE seulement si services au quartier ; PPRI",
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait de 3 m minimum de l'alignement et marges du plan (accolement possible avec même alignement que l'existant) ; construction principale dans une bande de 24 m (sans objet en UMG) ; annexes et piscines au-delà",
+    "pages": [
+      56,
+      57
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Adossement prioritaire aux pignons voisins, sinon retrait ; au-delà de 16 m retrait (RDC en limite admis) ; L = H/2, 3 m minimum",
+    "page": 57
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin",
+    "page": 57
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 3 m minimum",
+    "page": 57
+  },
+  "emprise": {
+    "regle": "40 % de l'unité foncière, jusqu'à 100 % exceptionnellement pour la continuité sur rue",
+    "page": 57
+  },
+  "hauteur": {
+    "regle": "Du terrain naturel à l'égout : UMC R+4 et 15 m ; UMD R+5 et 18 m ; UMG R+8 et 29 m ; égout pas plus de 2 m au-dessus du voisin contigu le plus haut ; annexes 3 m",
+    "page": 58
+  },
+  "toiture": {
+    "texte": "Toitures plates admises si végétalisées et/ou solaires",
+    "page": 59
+  },
+  "clotures": {
+    "texte": "Sur rue 2 m maximum, en limite séparative 2 m maximum (hors soutènement)",
+    "page": 59
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre, 1 arbre pour 100 m², 1 arbre pour 6 places",
+    "page": 59
+  },
+  "stationnement": {
+    "texte": "Grille de l'annexe aux articles 12 : maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Secteur UMC, UMD ou UMG à lire sur le plan (15, 18 ou 29 m à l'égout).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m minimum ; bande de 24 m (sauf UMG)",
+    "limites_retrait_min_m": 3,
+    "limites": "pignons voisins prioritaires, sinon retrait L = H/2 min 3 m",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "emprise_texte": "40 %, jusqu'à 100 % exceptionnellement pour la continuité sur rue",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        57
+      ],
+      "annexe_hauteur_max_m": [
+        58
+      ],
+      "recul_voie_min_m": [
+        56
+      ],
+      "limites_retrait_min_m": [
+        57
+      ],
+      "entre_constructions_min_m": [
+        57
+      ],
+      "pleine_terre_min_pct": [
+        59
+      ],
+      "cloture_voie_max_m": [
+        59
+      ],
+      "cloture_limite_max_m": [
+        59
+      ],
+      "piscine_limite_min_m": [
+        57
+      ]
+    },
+    "secteurs": {
+      "UMC": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4+C",
+        "pages": {
+          "hauteur_max_m": [
+            58
+          ]
+        }
+      },
+      "UMD": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+5+C",
+        "pages": {
+          "hauteur_max_m": [
+            58
+          ]
+        }
+      },
+      "UMG": {
+        "hauteur_max_m": 29,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+8+C",
+        "pages": {
+          "hauteur_max_m": [
+            58
+          ]
+        }
+      }
+    }
+  }
+}

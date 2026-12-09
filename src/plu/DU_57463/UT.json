@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (marges de recul), OAP, PPRI.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UT",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Partie urbanisée en activités du Technopôle de Metz (hors îlot commercial)",
+    "page": 66
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping",
+    "page": 66
+  },
+  "autorises_sous_conditions": {
+    "texte": "Commerces de proximité ; industrie seulement pour la recherche ; ICPE avec limitation des nuisances ; habitation en zone de bruit selon arrêtés (l'habitation n'est pas interdite par l'article 1)",
+    "page": 66
+  },
+  "recul_voie": {
+    "regle": "Retrait de 5 m minimum et marges du plan (accolement possible)",
+    "page": 68
+  },
+  "limites_separatives": {
+    "regle": "En limite ou L = H/2, 3 m minimum",
+    "page": 68
+  },
+  "entre_constructions": {
+    "regle": "pas de prescription",
+    "page": 68
+  },
+  "emprise": {
+    "regle": "50 % de l'unité foncière, jusqu'à 100 % exceptionnellement sur rue",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "hauteur": {
+    "regle": "R+3 et 12 m du terrain naturel à l'égout ; ponctuellement R+5 et 18 m pour un immeuble signal",
+    "page": 69
+  },
+  "clotures": {
+    "texte": "Sur rue 1,80 m, en limite séparative 2 m (hors soutènement)",
+    "page": 70
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre ; retrait sur rue obligatoirement en espace vert planté",
+    "page": 70
+  },
+  "stationnement": {
+    "texte": "Grille de l'annexe aux articles 12 : maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités du Technopôle : l'habitation n'y est pas interdite par le texte mais la vocation est économique ; vérifier l'OAP et le plan.",
+    "Hauteur portée à 18 m pour un immeuble signal (appréciation du service)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L = H/2 min 3 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "hauteur_texte": "12 m à l'égout, 18 m pour un immeuble signal",
+    "emprise_texte": "50 %, jusqu'à 100 % exceptionnellement sur rue",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        68
+      ],
+      "hauteur_max_m": [
+        69
+      ],
+      "recul_voie_min_m": [
+        68
+      ],
+      "limites_retrait_min_m": [
+        68
+      ],
+      "pleine_terre_min_pct": [
+        70
+      ],
+      "cloture_voie_max_m": [
+        70
+      ],
+      "cloture_limite_max_m": [
+        70
+      ]
+    },
+    "secteurs": {}
+  }
+}

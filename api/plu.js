@@ -84,6 +84,12 @@ function trouver(zone, commune, insee) {
   if (!out.secteur && out.fiche.regles && out.fiche.regles.secteurs && out.fiche.regles.secteurs[libelle]) out.secteur = libelle;
   const idFiche = out.fiche.document && out.fiche.document.idurba;
   out.aJour = idFiche ? String(idFiche).toLowerCase() === String(zone.document).toLowerCase() : null;
+  // Secteur porté par le libellé long du polygone (ex. Metz : libellé « UA », libellé long « UAV2 » -> secteur UAV).
+  if (doc.meta && doc.meta.secteur_par_libelle_long && zone.libelleLong && out.fiche.regles && out.fiche.regles.secteurs) {
+    const ll = String(zone.libelleLong).toUpperCase().replace(/\s+/g, '');
+    const cle = Object.keys(out.fiche.regles.secteurs).filter(k => ll.startsWith(k.toUpperCase().replace(/\s+/g, ''))).sort((a, b) => b.length - a.length)[0];
+    if (cle) out.secteur = cle;
+  }
   out.regles = reglesEffectives(out.fiche, out.secteur);
   // Étiquette portée par le libellé long du polygone (ex. Toulouse : « UM4-3 (7-3/4L-30-40) » = HF, H/V, CES, CEPT).
   const et = doc.meta && doc.meta.etiquette;

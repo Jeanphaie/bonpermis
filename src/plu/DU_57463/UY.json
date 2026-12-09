@@ -1,0 +1,166 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (secteurs indicés, marges de recul, risques industriels RTi), OAP, PPRI. Le Géoportail ne donne que la zone de base (UY) ; le secteur précis (UYA, UYB, UYE, UYM, UYT, suivi d'un indice chiffré) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UY",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités tertiaires, bureaux, services et grands équipements : UYA (équipements du centre ancien), UYB (équipements de la Nouvelle Ville), UYE (zones d'équipements hors quartiers patrimoniaux), UYM (militaire), UYT (bureaux)",
+    "page": 81
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping ; UYA, UYB, UYE : tout sauf équipements publics (et stationnement en UYE3) ; UYE1-2 et UYT3 : tout sauf habitation, bureaux, équipements ; UYE6 : sauf industrie et agricole ; UYM : militaire seulement ; site pollué ssp 8",
+    "pages": [
+      81,
+      82
+    ]
+  },
+  "autorises_sous_conditions": {
+    "texte": "Habitation seulement si liée au fonctionnement ou à la gestion des activités, sauf UYE1-2 et UYT3 où elle est libre ; UYT4 : habitation interdite ; commerces intégrés à une construction de la destination de la zone",
+    "page": 82
+  },
+  "recul_voie": {
+    "regle": "Retrait de 5 m minimum et marges du plan ; UYA, UYM2, UYM3, UYM8 à UYM11 : à l'alignement ; UYB : 4 m minimum",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait L = H/2, 3 m minimum ; pignons voisins prioritaires ; annexes de 3 m à l'égout en limite",
+    "page": 85
+  },
+  "entre_constructions": {
+    "regle": "Sans objet",
+    "page": 85
+  },
+  "emprise": {
+    "regle": "50 % de l'unité foncière",
+    "page": 85
+  },
+  "hauteur": {
+    "regle": "UYA, UYB : compatible avec le vélum du quartier. UYE, UYM, UYT : R+4 et 17 m du terrain naturel à l'égout ; UYM8 à UYM10 : R+3 et 13 m ; cote PPRI en zone inondable",
+    "pages": [
+      85,
+      86
+    ]
+  },
+  "clotures": {
+    "texte": "Sur rue 1,80 m, en limite séparative 2 m (hors soutènement)",
+    "page": 86
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre (sauf UYA, UYB) ; UYM : 30 % des espaces libres en espace vert",
+    "page": 87
+  },
+  "vigilance": [
+    "Maison neuve seulement en UYE1-2 et UYT3 (habitation libre) ; ailleurs logement lié aux activités ou interdit (UYT4, UYA, UYB, UYE, UYM).",
+    "Le libellé Géoportail « U » (libellé long UYT4) relève de cette zone : habitation interdite en UYT4 (p.82)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum (UYA et certains UYM : alignement ; UYB : 4 m)",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L = H/2 min 3 m ; pignons voisins prioritaires",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "hauteur_texte": "UYE, UYM, UYT : 17 m à l'égout (R+4) ; UYM8 à 10 : 13 m ; UYA, UYB : vélum du quartier",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        85
+      ],
+      "annexe_hauteur_max_m": [
+        85
+      ],
+      "recul_voie_min_m": [
+        84
+      ],
+      "limites_retrait_min_m": [
+        85
+      ],
+      "pleine_terre_min_pct": [
+        87
+      ],
+      "cloture_voie_max_m": [
+        86
+      ],
+      "cloture_limite_max_m": [
+        86
+      ]
+    },
+    "secteurs": {
+      "UYE": {
+        "hauteur_max_m": 17,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4+C",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ]
+        }
+      },
+      "UYT": {
+        "hauteur_max_m": 17,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4+C",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ]
+        }
+      },
+      "UYT4": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 17,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ]
+        }
+      },
+      "UYM": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 17,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ]
+        }
+      }
+    }
+  }
+}

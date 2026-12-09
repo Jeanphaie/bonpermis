@@ -1,0 +1,231 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 définitions et dispositions communes (p.5-21), chapitre de la zone. Non lus : plans de zonage (marges de recul, cônes de vue, espaces verts résidentiels), OAP, PPRM de la basse vallée de l'Orne.",
+  "document": {
+    "nom": "PLU de Caen, règlement (pièce 4.1), modification n°10",
+    "partition": "DU_14118",
+    "gpu_doc_id": "886060ab9c624c632d5b2b498955e42d",
+    "idurba": "14118_PLU_20260828",
+    "fichier": "14118_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "Règlement écrit de la modification n°10 approuvée le 18/12/2025 ; le document en vigueur sur le Géoportail porte l'idurba du 28/08/2026 (procédure postérieure, règlement écrit publié inchangé)",
+    "communes": [
+      "Caen"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Caen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques. Secteurs UEb (ouest de la ZAC de Beaulieu), UEc (zone commerciale boulevard Dunois), UEf (Folie Couvrechef, sous-secteurs UEfa site Unicité et UEfb angle Maréchal Juin / Mountbatten), UEi (emprises ferroviaires), UEp (ZAC Porte de Nacre, mixte)",
+    "pages": [
+      94
+    ]
+  },
+  "interdits": {
+    "texte": "Atteintes à la sécurité, agricole, dépôts, camping. UEc : habitation, hôtels, bureaux, artisanat, industrie. UEi : habitation, hôtels, artisanat, commerce. UEp : industrie, entrepôts. UEf : industrie, entrepôts, habitat, commerce (sauf restauration, sports, loisirs)",
+    "page": 95
+  },
+  "autorises_sous_conditions": {
+    "texte": "Hors UEp : habitation seulement liée au gardiennage ou au fonctionnement, extension des habitations existantes, hébergement. UEp : destinations compatibles avec l'OAP Plateau Nord - Côte de Nacre",
+    "pages": [
+      95,
+      96
+    ]
+  },
+  "recul_voie": {
+    "regle": "UE : 10 m minimum ; UEb : 4 m ; UEc : 5 m ; UEf : 7 m ; UEfb : 30 m de l'axe du boulevard du Maréchal Juin, 20 m de l'axe de l'avenue Mountbatten ; UEi : alignement ou 10 m ; UEp : distance à l'alignement opposé ≥ hauteur de façade en limite de secteur, 22,50 m de l'axe de l'avenue de la Côte de Nacre, alignement ou 5 m à l'intérieur ; périphérique 50 m",
+    "pages": [
+      98,
+      99
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UE, UEi : retrait R = H/2, 5 m minimum ; UEf : 4 m minimum ; UEfb : R = H, 10 m minimum ; UEc, UEp : en limite ou 5 m ; UEb : en limite ou retrait dans une bande de 16 m, au-delà R = H/2",
+    "pages": [
+      99,
+      100
+    ]
+  },
+  "entre_constructions": {
+    "regle": "Non réglementé",
+    "page": 100
+  },
+  "emprise": {
+    "regle": "UE, UEb, UEi : 50 % ; UEc, UEp : 60 % ; UEf : 40 % (UEfb : 25 %)",
+    "page": 100
+  },
+  "hauteur": {
+    "regle": "UE, UEb, UEi : 14 m ; UEc, UEfa, UEfb : 12 m (UEfb : 20 m sur la moitié de l'emprise) ; UEf : 18 m ; UEp : 32 m ; habitations existantes : hauteur existante",
+    "pages": [
+      100,
+      101
+    ]
+  },
+  "clotures": {
+    "texte": "Haies éventuellement doublées d'un muret ou d'un grillage ; pas de hauteur chiffrée ; passage de la petite faune",
+    "page": 102
+  },
+  "vigilance": [
+    "Pas de maison : seul le logement lié au gardiennage ou au fonctionnement est admis (hors UEp, régi par l'OAP).",
+    "Le texte cite un « sous-secteur UEbf » (p.99), sans doute UEfb."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 14,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m minimum (selon secteur 4 à 30 m)",
+    "limites_retrait_min_m": 5,
+    "limites": "retrait R = H/2 min 5 m (selon secteur)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        100
+      ],
+      "hauteur_max_m": [
+        100
+      ],
+      "recul_voie_min_m": [
+        98
+      ],
+      "limites_retrait_min_m": [
+        99
+      ]
+    },
+    "secteurs": {
+      "UEb": {
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum",
+        "limites": "bande de 16 m : en limite ou retrait ; au-delà R = H/2",
+        "limites_retrait_min_m": null,
+        "pages": {
+          "recul_voie_min_m": [
+            98
+          ]
+        }
+      },
+      "UEc": {
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 12,
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum",
+        "limites": "en limite ou 5 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            100
+          ],
+          "hauteur_max_m": [
+            101
+          ],
+          "recul_voie_min_m": [
+            98
+          ]
+        }
+      },
+      "UEf": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 18,
+        "recul_voie_min_m": 7,
+        "recul_voie": "7 m minimum",
+        "limites": "R = H/2 min 4 m",
+        "limites_retrait_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            100
+          ],
+          "hauteur_max_m": [
+            101
+          ],
+          "recul_voie_min_m": [
+            98
+          ],
+          "limites_retrait_min_m": [
+            99
+          ]
+        }
+      },
+      "UEfa": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 12,
+        "recul_voie_min_m": 7,
+        "recul_voie": "7 m minimum",
+        "limites": "R = H/2 min 4 m",
+        "limites_retrait_min_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            100
+          ],
+          "hauteur_max_m": [
+            101
+          ],
+          "recul_voie_min_m": [
+            98
+          ],
+          "limites_retrait_min_m": [
+            99
+          ]
+        }
+      },
+      "UEfb": {
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 12,
+        "hauteur_texte": "12 m, 20 m sur la moitié de l'emprise autorisée",
+        "recul_voie_min_m": null,
+        "recul_voie": "30 m de l'axe du bd du Maréchal Juin, 20 m de l'axe de l'av. Mountbatten",
+        "limites": "R = H min 10 m",
+        "limites_retrait_min_m": 10,
+        "pages": {
+          "emprise_max_pct": [
+            100
+          ],
+          "hauteur_max_m": [
+            101
+          ],
+          "limites_retrait_min_m": [
+            99
+          ]
+        }
+      },
+      "UEi": {
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou 10 m minimum"
+      },
+      "UEp": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 32,
+        "recul_voie_min_m": null,
+        "recul_voie": "22,50 m de l'axe de l'av. de la Côte de Nacre ; alignement ou 5 m à l'intérieur",
+        "limites": "en limite ou 5 m minimum",
+        "pages": {
+          "emprise_max_pct": [
+            100
+          ],
+          "hauteur_max_m": [
+            101
+          ]
+        }
+      }
+    }
+  }
+}

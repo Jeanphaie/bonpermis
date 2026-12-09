@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : dispositions générales et règles communes (p.5-20), chapitre de la zone. Non lus : annexe au règlement, plans de zone, OAP, règlements du PVAP et de l'AVAP.",
+  "document": {
+    "nom": "PLU de Reims, règlement écrit",
+    "partition": "DU_51454",
+    "gpu_doc_id": "8fc9b619669be836bd830541f048579e",
+    "idurba": "51454_PLU_20251027",
+    "fichier": "51454_reglement_20251027.pdf",
+    "approbation": null,
+    "derniere_procedure": "Révision allégée n°4 du 26/06/2025 (page de garde) ; document publié sur le Géoportail le 03/11/2025 (idurba du 27/10/2025)",
+    "communes": [
+      "Reims"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Reims",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités industrielles, artisanales, commerciales, bureaux et services. UXa (grandes zones d'activités, concession portuaire, Ecoparc Reims Sud), UXb (Distripôle, enclaves d'activités en ville, ex-ZAC La Neuvillette), UXc (enclave du Parc Colbert près d'habitations), UXd (enclave liée au cimetière)",
+    "page": 10
+  },
+  "interdits": {
+    "texte": "Habitation autre que le logement de gardiennage intégré au bâtiment d'activités, opérations d'habitat, caravanes, camping, HLL, carrières, garages en bande, constructions provisoires légères. UXb : ICPE dangereuses pour l'habitat. UXc : dépôts extérieurs. UXd : constructions sans rapport avec le cimetière",
+    "pages": [
+      146,
+      147
+    ]
+  },
+  "autorises_sous_conditions": {
+    "texte": "Constructions de toute nature hors interdictions ; UXb, UXc : équipements publics et de loisirs ; UXd : commerce, artisanat et services liés au cimetière",
+    "page": 147
+  },
+  "recul_voie": {
+    "regle": "UXa : 5 m minimum (libre dans la concession portuaire). UXb, UXc : alignement ou 5 m minimum",
+    "page": 148
+  },
+  "limites_separatives": {
+    "regle": "5 m minimum, en limite avec murs coupe-feu ; UXd : en ordre continu d'une limite latérale à l'autre",
+    "page": 148
+  },
+  "entre_constructions": {
+    "regle": "5 m minimum",
+    "page": 148
+  },
+  "emprise": {
+    "regle": "UXa : 2/3 de l'unité foncière (libre dans la concession portuaire) ; UXb, UXc : pas de prescription",
+    "page": 148
+  },
+  "hauteur": {
+    "regle": "Homogène avec les constructions existantes ; faisceaux de vue : cotes au plan ; UXd : 3,50 m à l'égout sur l'esplanade du cimetière",
+    "pages": [
+      148,
+      149
+    ]
+  },
+  "clotures": {
+    "texte": "Le long de la RD 144 : grilles, grillages ou murets de 0,50 m environ doublés d'une haie",
+    "page": 150
+  },
+  "stationnement": {
+    "texte": "Habitation : 2 places (moins de 120 m²), 3 (120 à 150 m²), 4 (plus de 150 m²) ; 1 place dans le périmètre de réduction",
+    "page": 151
+  },
+  "vigilance": [
+    "UXb : SPR du centre-ville (PVAP) et AVAP pour partie (p.146).",
+    "Pas de maison : seul le logement de gardiennage intégré au bâtiment d'activités est admis (p.146).",
+    "Hauteur non chiffrée (homogène avec l'existant)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "UXa : 5 m minimum ; UXb, UXc : alignement ou 5 m",
+    "limites_retrait_min_m": 5,
+    "limites": "5 m minimum, ou en limite avec mur coupe-feu",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 à 4 places selon la surface du logement",
+    "hauteur_texte": "homogène avec les constructions existantes",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        148
+      ],
+      "entre_constructions_min_m": [
+        148
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "emprise_max_pct": 66.67,
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum (concession portuaire : libre)",
+        "emprise_texte": "2/3 de l'unité foncière, libre dans la concession portuaire",
+        "pages": {
+          "emprise_max_pct": [
+            148
+          ],
+          "recul_voie_min_m": [
+            148
+          ]
+        }
+      },
+      "UXb": {
+        "recul_voie": "alignement ou 5 m minimum"
+      },
+      "UXc": {
+        "recul_voie": "alignement ou 5 m minimum"
+      },
+      "UXd": {
+        "limites": "en ordre continu d'une limite latérale à l'autre",
+        "hauteur_egout_max_m": 3.5,
+        "pente_toit": "30°, ardoise, faîtages parallèles aux façades",
+        "pages": {
+          "hauteur_egout_max_m": [
+            149
+          ]
+        }
+      }
+    }
+  }
+}

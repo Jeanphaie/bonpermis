@@ -1,0 +1,218 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (secteurs indicés, marges de recul, sites pollués), OAP, PPRI. Le Géoportail ne donne que la zone de base (UB) ; le secteur précis (UBA, UBB, UBC, UBD, UBE, UBV avec indice chiffré, ex. UBV1) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers patrimoniaux de la gare et de la Nouvelle ville. Secteurs UBA (R+2), UBB (R+3), UBC (R+4), UBD (R+5, Triangle impérial, rues de Verdun, du XXe corps, avenue de Nancy), UBE (cœur de quartier, ancien hôpital Bon Secours, OAP), UBV (villas près du canal de Jouy)",
+    "page": 21
+  },
+  "interdits": {
+    "texte": "Constructions et changements de destination nuisants, industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping ; site pollué rue Clotilde Aubertin (ssp 8) et ancien hôpital Bon Secours (UBE) : restrictions d'usage des sols",
+    "pages": [
+      21,
+      22
+    ]
+  },
+  "autorises_sous_conditions": {
+    "texte": "Démolition seulement de bâtiments sans intérêt ; activités et ICPE seulement si services au quartier ; UBD3, UBD4 : au-delà de 15 m seulement RDC commercial ou artisanal",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait de 4 m minimum de l'alignement et marges du plan (implantation différente si accolement à une construction existante) ; 1,50 m d'une emprise non ouverte aux voitures ; construction principale dans une bande de 24 m de l'alignement (20 m de la marge graphique), annexes et piscines au-delà. UBD3, UBD4 : à l'alignement, bande de 15 m. UBD2 : alignement ou 4 m. UBE : RDC à l'alignement ou retrait de 0 à 2 m, pas de bande",
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Adossement prioritaire aux pignons voisins ; sinon en limite possible ; au-delà de 15 m de la marge de recul : retrait (RDC en limite admis). Retrait L = H/2, 3 m minimum. UBE : en limite ou 6,50 m minimum",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin aux limites séparatives",
+    "page": 26
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 3 m minimum (sauf UBE)",
+    "page": 26
+  },
+  "emprise": {
+    "regle": "40 % de l'unité foncière, jusqu'à 100 % exceptionnellement pour la continuité sur rue ; UBE non réglementé ; abris de jardin de 8 m² exclus",
+    "page": 26
+  },
+  "hauteur": {
+    "regle": "À l'égout depuis la chaussée : UBA et UBV R+2 et 9 m ; UBB R+3 et 13 m ; UBC R+4 et 16 m (18 m place de la République) ; UBD R+5 et 18 m ; un seul niveau de combles. UBE : 27 m au faîtage ou à l'acrotère. Hauteur relative H ≤ largeur de la rue (+2 m) au-delà de R+3. Annexes en RDC : 3 m à l'égout",
+    "page": 27
+  },
+  "toiture": {
+    "texte": "Toiture semblable aux autres toitures de la rue, toiture contemporaine admise si parti de qualité ; panneaux solaires dans le plan de toiture",
+    "page": 28
+  },
+  "clotures": {
+    "texte": "Sur rue 1,80 m maximum, en limite séparative 2 m maximum (hors soutènement)",
+    "page": 28
+  },
+  "espaces_libres": {
+    "texte": "30 % des espaces libres privés en espace vert de pleine terre (UBE : 70 %), 1 arbre pour 100 m², 1 arbre pour 6 places",
+    "page": 29
+  },
+  "stationnement": {
+    "texte": "Grille de l'annexe aux articles 12 : maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; logements de 0,6 à 2,5 places selon pièces et secteur ; 1 visiteur pour 5 logements hors centre",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Secteur précis à lire sur le plan (hauteur selon UBA à UBE).",
+    "Bande de constructibilité de 24 m depuis l'alignement pour la construction principale.",
+    "Sites pollués ssp 8 et ancien hôpital Bon Secours : prescriptions particulières (p.21-22).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; construction principale dans une bande de 24 m (UBD3, UBD4 : alignement ; UBD2 : alignement ou 4 m ; UBE : 0 à 2 m)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite possible (pignons voisins prioritaires) ; au-delà de 15 m en retrait L = H/2 min 3 m (RDC en limite admis)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "semblable aux toitures de la rue ; toiture contemporaine admise si parti de qualité",
+    "stationnement_logement": "maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; logements de 0,6 à 2,5 places selon pièces et secteur ; 1 visiteur pour 5 logements hors centre",
+    "emprise_texte": "40 %, jusqu'à 100 % exceptionnellement pour la continuité sur rue",
+    "pleine_terre": "30 % des espaces libres en pleine terre (UBE 70 %)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        26
+      ],
+      "annexe_hauteur_max_m": [
+        27
+      ],
+      "recul_voie_min_m": [
+        24
+      ],
+      "limites_retrait_min_m": [
+        25
+      ],
+      "entre_constructions_min_m": [
+        26
+      ],
+      "cloture_voie_max_m": [
+        28
+      ],
+      "cloture_limite_max_m": [
+        28
+      ],
+      "piscine_limite_min_m": [
+        26
+      ]
+    },
+    "secteurs": {
+      "UBA": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ]
+        }
+      },
+      "UBV": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ]
+        }
+      },
+      "UBB": {
+        "hauteur_max_m": 13,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+3+C",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ]
+        }
+      },
+      "UBC": {
+        "hauteur_max_m": 16,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4+C",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ]
+        }
+      },
+      "UBD": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+5+C",
+        "recul_voie": "UBD3, UBD4 : à l'alignement, bande de 15 m ; UBD2 : alignement ou 4 m ; autres : 4 m minimum",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ]
+        }
+      },
+      "UBE": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": 27,
+        "hauteur_point": "point_haut",
+        "recul_voie": "RDC à l'alignement ou retrait de 0 à 2 m",
+        "limites": "en limite ou 6,50 m minimum",
+        "limites_retrait_min_m": 6.5,
+        "pleine_terre": "70 % des espaces libres en pleine terre",
+        "pages": {
+          "hauteur_max_m": [
+            27
+          ],
+          "limites_retrait_min_m": [
+            26
+          ]
+        }
+      }
+    }
+  }
+}

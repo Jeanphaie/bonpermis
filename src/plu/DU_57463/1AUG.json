@@ -1,0 +1,126 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique et plan de masse, OAP (fichier 57463_orientations_amenagement non exploité), PPRI. Le Géoportail ne donne que le libellé 1AUG ; le secteur précis (1AUG1, 1AUG2) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "1AUG",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser complétée par une OAP : 1AUG1 habitat mixte, 1AUG2 activités commerciales admises sous conditions",
+    "page": 111
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, industrie, artisanat, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping, commerce hors 1AUG2",
+    "page": 111
+  },
+  "autorises_sous_conditions": {
+    "texte": "1AUG2 : commerces en RDC (et 1er étage) de bâtiments tertiaires ou d'habitation ; abris de jardin de 12 m² de SDP maximum",
+    "pages": [
+      111,
+      112
+    ]
+  },
+  "recul_voie": {
+    "regle": "Alignement ou retrait de 8 m maximum depuis l'alignement",
+    "page": 113
+  },
+  "limites_separatives": {
+    "regle": "En limite ou selon la composition, avec 1,50 m minimum en cas de retrait",
+    "page": 113
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum (abris de jardin non concernés)",
+    "page": 113
+  },
+  "emprise": {
+    "regle": "Sans objet",
+    "page": 113
+  },
+  "hauteur": {
+    "regle": "Du sol naturel à l'égout : 12 m en 1AUG1, 15 m en 1AUG2",
+    "page": 113
+  },
+  "clotures": {
+    "texte": "Sur rue 1,60 m maximum, traitement soigné",
+    "page": 114
+  },
+  "stationnement": {
+    "texte": "grille de l'annexe aux articles 12 : maison 2 places hors centre, logements selon nombre de pièces",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "OAP spécifique à respecter (p.111).",
+    "Recul sur rue limité à 8 m (bande d'implantation)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait de 8 m maximum",
+    "limites_retrait_min_m": 1.5,
+    "limites": "en limite ou 1,50 m minimum",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "grille de l'annexe aux articles 12 : maison 2 places hors centre, logements selon nombre de pièces",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        113
+      ],
+      "entre_constructions_min_m": [
+        113
+      ],
+      "cloture_voie_max_m": [
+        114
+      ]
+    },
+    "secteurs": {
+      "1AUG1": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            113
+          ]
+        }
+      },
+      "1AUG2": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            113
+          ]
+        }
+      }
+    }
+  }
+}

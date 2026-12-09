@@ -1,0 +1,263 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : dispositions générales et règles communes (p.5-20), chapitre AU (p.174-182). Non lus : annexe au règlement, plans de zone, OAP (document n°3), étude d'entrée de ville.",
+  "document": {
+    "nom": "PLU de Reims, règlement écrit",
+    "partition": "DU_51454",
+    "gpu_doc_id": "8fc9b619669be836bd830541f048579e",
+    "idurba": "51454_PLU_20251027",
+    "fichier": "51454_reglement_20251027.pdf",
+    "approbation": null,
+    "derniere_procedure": "Révision allégée n°4 du 26/06/2025 (page de garde) ; document publié sur le Géoportail le 03/11/2025 (idurba du 27/10/2025)",
+    "communes": [
+      "Reims"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Reims",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Réserves foncières d'extension. AUb : mixité logements, commerces, services en opération d'aménagement d'ensemble (Port Colbert). AUe : équipements avec commerces et services (Plaine des Sports). AUx : extensions des zones d'activités en opération d'ensemble (La Husselle ; secteur des Perches en PAPAG jusqu'au 15/12/2027). AUx1 : récupération et recyclage des métaux (Les Eaux-Vannes). AUx2 : activités économiques (Les Eaux-Vannes / La Folie)",
+    "pages": [
+      11,
+      12,
+      174
+    ]
+  },
+  "interdits": {
+    "texte": "Toute construction non mentionnée à l'article AU 2 ; AUb, AUx : agrandissement des constructions existantes, camping, HLL, caravanes ; AUb : création d'ICPE à autorisation. PAPAG des Perches : constructions de plus de 20 m² interdites jusqu'au 15/12/2027",
+    "page": 174
+  },
+  "autorises_sous_conditions": {
+    "texte": "AUb : logements, commerces, services dans le cadre d'opérations d'aménagement d'ensemble ; jardins familiaux. AUe : commerces et services liés aux équipements. AUx : activités en opération d'ensemble, logement de gardiennage de 150 m² de SDP max (100 m² en AUx2)",
+    "pages": [
+      175,
+      176
+    ]
+  },
+  "recul_voie": {
+    "regle": "AUb, AUe : alignement (ou marge du plan) ou 5 m minimum. AUx : 5 m minimum (10 m pour la logistique) ; AUx1 : 20 m de l'axe des voies ; AUx2 : 15 m des limites séparatives et 75 m de part et d'autre de la RD 944T. Marges de l'article L.111-6 le long des grands axes",
+    "pages": [
+      174,
+      176
+    ]
+  },
+  "limites_separatives": {
+    "regle": "AUb : en ordre continu, sur une limite avec 4 m à l'autre, ou à 4 m. AUe : en limite ou H/2 min 3 m. AUx : activités H/2 min 5 m (en limite avec coupe-feu), habitation H/2 min 3 m",
+    "pages": [
+      176,
+      177
+    ]
+  },
+  "entre_constructions": {
+    "regle": "AUb, AUe : 4 m (annexes 2 m en AUb). AUx : 5 m",
+    "page": 177
+  },
+  "emprise": {
+    "regle": "AUb : jardins familiaux 6 m² par parcelle de jardin, sinon pas de prescription. AUx : 2/3 de l'unité foncière, 60 % pour la logistique",
+    "pages": [
+      177,
+      178
+    ]
+  },
+  "hauteur": {
+    "regle": "Depuis le terrain naturel. AUb : 12 m au faîtage (5 m pour les abris de jardins familiaux). AUe : pas de prescription. AUx : 15 m au faîtage ; AUx1 : habitation 8 m, activités 13 m ; AUx2 : habitation 8 m, activités 20 m",
+    "page": 178
+  },
+  "clotures": {
+    "texte": "AUb : haie vive doublée ou non d'un grillage, ou mur maçonné, 2 m maximum (3 m entre habitat et activités). AUx : grillage et/ou mur maçonné de 2 m maximum. Perméabilité dans la trame verte et bleue",
+    "page": 179
+  },
+  "stationnement": {
+    "texte": "AUb : 1 place par 70 m² de SDP, au moins 1 par logement ; AUx : 2 places par logement",
+    "page": 180
+  },
+  "vigilance": [
+    "Le Géoportail qualifie AUb, AUx, AUx1, AUx2 de zones à urbaniser bloquées (typezone AUs) et AUe de zone constructible (AUc) ; le règlement écrit autorise pourtant des opérations d'ensemble : vérifier la procédure d'ouverture à l'urbanisation.",
+    "Pas de maison individuelle hors opération d'aménagement d'ensemble en AUb ; seulement logement de gardiennage en AUx.",
+    "PAPAG du secteur des Perches jusqu'au 15/12/2027 (p.174).",
+    "OAP par secteur et marges de recul L.111-6 le long des grands axes (p.174)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon secteur, voir secteurs",
+    "limites_retrait_min_m": null,
+    "limites": "selon secteur, voir secteurs",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {},
+    "secteurs": {
+      "AUb": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "recul_voie": "alignement (ou marge du plan) ou 5 m minimum",
+        "limites": "en continu, sur une limite avec 4 m à l'autre, ou 4 m",
+        "limites_retrait_min_m": 4,
+        "entre_constructions_min_m": 4,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 2,
+        "stationnement_logement": "1 place par 70 m² de SDP, au moins 1 par logement",
+        "pages": {
+          "hauteur_max_m": [
+            178
+          ],
+          "limites_retrait_min_m": [
+            177
+          ],
+          "entre_constructions_min_m": [
+            177
+          ],
+          "cloture_voie_max_m": [
+            179
+          ],
+          "cloture_limite_max_m": [
+            179
+          ],
+          "mur_plein_max_m": [
+            179
+          ]
+        }
+      },
+      "AUe": {
+        "habitation_neuve": "non",
+        "recul_voie": "alignement (ou marge du plan) ou 5 m minimum",
+        "limites": "en limite ou H/2 min 3 m",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            177
+          ],
+          "entre_constructions_min_m": [
+            177
+          ]
+        }
+      },
+      "AUx": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 66.67,
+        "hauteur_max_m": 15,
+        "hauteur_point": "faitage",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum, 10 m pour la logistique",
+        "limites": "activités H/2 min 5 m (en limite avec coupe-feu) ; habitation H/2 min 3 m",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 5,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            178
+          ],
+          "hauteur_max_m": [
+            178
+          ],
+          "recul_voie_min_m": [
+            176
+          ],
+          "limites_retrait_min_m": [
+            177
+          ],
+          "entre_constructions_min_m": [
+            177
+          ],
+          "cloture_voie_max_m": [
+            179
+          ],
+          "cloture_limite_max_m": [
+            179
+          ]
+        }
+      },
+      "AUx1": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 66.67,
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "hauteur_texte": "habitation 8 m, activités 13 m au faîtage",
+        "recul_voie": "20 m de l'axe des voies",
+        "limites": "activités H/2 min 5 m ; habitation H/2 min 3 m",
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 5,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            178
+          ],
+          "hauteur_max_m": [
+            178
+          ],
+          "limites_retrait_min_m": [
+            177
+          ],
+          "entre_constructions_min_m": [
+            177
+          ],
+          "cloture_voie_max_m": [
+            179
+          ],
+          "cloture_limite_max_m": [
+            179
+          ]
+        }
+      },
+      "AUx2": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 66.67,
+        "hauteur_max_m": 20,
+        "hauteur_point": "faitage",
+        "hauteur_texte": "habitation 8 m, activités 20 m au faîtage",
+        "recul_voie": "75 m de part et d'autre de la RD 944T ; 15 m des limites séparatives",
+        "limites": "15 m minimum des limites séparatives (article AU 3.2.3)",
+        "limites_retrait_min_m": 15,
+        "entre_constructions_min_m": 5,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            178
+          ],
+          "hauteur_max_m": [
+            178
+          ],
+          "limites_retrait_min_m": [
+            176
+          ],
+          "entre_constructions_min_m": [
+            177
+          ],
+          "cloture_voie_max_m": [
+            179
+          ],
+          "cloture_limite_max_m": [
+            179
+          ]
+        }
+      }
+    }
+  }
+}

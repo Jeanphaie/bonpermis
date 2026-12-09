@@ -1,0 +1,201 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone (p.30-37), annexe stationnement (p.160-163). Non lus : règlement graphique (secteurs indicés, marges de recul et implantations obligatoires), OAP, PPRI. Le Géoportail ne donne que la zone de base (UC) ; le secteur précis (UCA, UCB, UCC, UCD, UCV suivis d'un indice chiffré, ex. UCB2) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers, îlots ou opérations d'habitat collectif. Secteurs UCA (R+2), UCB (R+3), UCC (R+4), UCD (R+5), UCV (R+1), avec sous-secteurs indicés (UCC8, UCD3...)",
+    "page": 30
+  },
+  "interdits": {
+    "texte": "Constructions et changements de destination nuisants, industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping",
+    "page": 30
+  },
+  "autorises_sous_conditions": {
+    "texte": "Commerces seulement en RDC (sauf UCD3) ; ICPE seulement si services au quartier ; PPRI à respecter ; lotissement : règles appréciées lot par lot",
+    "pages": [
+      30,
+      31
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait de 4 m minimum de l'alignement (sauf UCD3), implantations obligatoires et marges du plan ; accolement possible ; 1,50 m d'une emprise non ouverte aux voitures ; construction principale nouvelle dans une bande de 24 m (20 m de la marge graphique), 40 m en UCC10, UCC11, UCC25 ; pas de bande en UCB17, UCC2, UCD3. UCC23 : alignement ou 5 m minimum. UCD3 : alignement ou retrait libre",
+    "pages": [
+      32,
+      33
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait L = H/2, 3 m minimum ; adossement prioritaire aux pignons voisins ; annexes en RDC de 3 m à l'égout en limite. UCC8, UCD1 : sur au moins une limite latérale, profondeur de 12 m. UCD3 : en limite ou H/2 min 3 m",
+    "pages": [
+      33,
+      34
+    ]
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin aux limites séparatives",
+    "page": 34
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 3 m minimum",
+    "page": 34
+  },
+  "emprise": {
+    "regle": "30 % de l'unité foncière ; 40 % possible en UCC8, UCC11, UCC15, UCC19, UCC29, UCD1 ; 50 % en UCA7 et UCC23 ; 60 % en UCD3 ; majoration pour logement social ; jusqu'à 100 % exceptionnellement pour la continuité sur rue",
+    "pages": [
+      34,
+      35
+    ]
+  },
+  "hauteur": {
+    "regle": "Du sol naturel à l'égout : UCA R+2 et 9 m ; UCB R+3 et 12 m ; UCC R+4 et 15 m ; UCD R+5 et 20 m ; UCV R+1 et 6 m ; un seul niveau de combles ; annexes 3 m à l'égout ; en zone PPRI la cote de référence remplace le sol naturel",
+    "page": 35
+  },
+  "toiture": {
+    "texte": "Toitures terrasses ou plates admises si végétalisées et/ou support de panneaux solaires (sauf moins de 20 m², attiques, terrasses d'agrément)",
+    "page": 36
+  },
+  "clotures": {
+    "texte": "Sur rue 1,80 m maximum, en limite séparative 2 m maximum (hors soutènement)",
+    "page": 36
+  },
+  "espaces_libres": {
+    "texte": "20 % au moins de l'unité foncière en espace vert de pleine terre (sauf UCD3), 1 arbre pour 100 m² ; 1 arbre pour 6 places ; opérations de logement sur plus de 5 000 m² : 15 % en espace commun d'un seul tenant",
+    "page": 37
+  },
+  "stationnement": {
+    "texte": "Grille de l'annexe aux articles 12 : maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; logements de 0,6 à 2,5 places selon pièces et secteur ; 1 visiteur pour 5 logements hors centre",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Secteur et indice à lire sur le plan : hauteur et emprise en dépendent (exceptions UCA7, UCC8, UCC23, UCD3...).",
+    "PPRI : cote de référence pour la hauteur en zone inondable (p.35).",
+    "Maison neuve possible (emprise 30 %, 20 % de pleine terre)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum (sauf UCD3, UCC23) ; construction principale dans une bande de 24 m",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L = H/2 min 3 m ; adossement aux pignons voisins ; annexes de 3 m à l'égout en limite",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "non chiffrée ; toiture plate si végétalisée ou solaire",
+    "stationnement_logement": "maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; logements de 0,6 à 2,5 places selon pièces et secteur ; 1 visiteur pour 5 logements hors centre",
+    "emprise_texte": "30 % (40 à 60 % dans certains sous-secteurs indicés)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        34
+      ],
+      "annexe_hauteur_max_m": [
+        35
+      ],
+      "recul_voie_min_m": [
+        32
+      ],
+      "limites_retrait_min_m": [
+        33
+      ],
+      "entre_constructions_min_m": [
+        34
+      ],
+      "pleine_terre_min_pct": [
+        37
+      ],
+      "cloture_voie_max_m": [
+        36
+      ],
+      "cloture_limite_max_m": [
+        36
+      ],
+      "piscine_limite_min_m": [
+        34
+      ]
+    },
+    "secteurs": {
+      "UCA": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            35
+          ]
+        }
+      },
+      "UCB": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+3+C",
+        "pages": {
+          "hauteur_max_m": [
+            35
+          ]
+        }
+      },
+      "UCC": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4+C",
+        "pages": {
+          "hauteur_max_m": [
+            35
+          ]
+        }
+      },
+      "UCD": {
+        "hauteur_max_m": 20,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+5+C",
+        "pages": {
+          "hauteur_max_m": [
+            35
+          ]
+        }
+      },
+      "UCV": {
+        "hauteur_max_m": 6,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            35
+          ]
+        }
+      }
+    }
+  }
+}

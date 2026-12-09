@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (marges, implantations obligatoires, plantations), OAP (fichier 57463_orientations_amenagement non exploité), PPRI.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "1AUB",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Renouvellement urbain, ZAC du Grand Projet de Ville de Borny",
+    "page": 94
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, entrepôts, agricole nouveau, HLL, caravanes, camping",
+    "page": 94
+  },
+  "autorises_sous_conditions": {
+    "texte": "Activités avec limitation des nuisances ; industrie, artisanat et commerce compatibles avec l'habitat ; dépôts provisoires",
+    "page": 94
+  },
+  "recul_voie": {
+    "regle": "Marges du plan ; à défaut, à l'alignement le long de la nouvelle voie nord-sud RN3-rue des Cloutiers, ailleurs retrait possible de 4 m",
+    "page": 96
+  },
+  "limites_separatives": {
+    "regle": "Retrait L = H/2, 3 m minimum ; en limite pour un projet d'ensemble de constructions accolées",
+    "page": 96
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin",
+    "page": 96
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 3 m minimum",
+    "page": 97
+  },
+  "emprise": {
+    "regle": "60 % (habitat locatif social non concerné)",
+    "page": 97
+  },
+  "hauteur": {
+    "regle": "Bureaux, services, hôtels : R+3 et 13 m à l'égout ; autres : 15 m à l'égout ; jusqu'à R+5 ponctuellement ; pas de combles pour l'habitat collectif",
+    "page": 97
+  },
+  "toiture": {
+    "texte": "Toitures terrasses obligatoires sauf maisons individuelles (toitures à pans possibles), végétalisées et/ou solaires",
+    "page": 98
+  },
+  "clotures": {
+    "texte": "Sur rue 1,60 m (2,20 m pour les activités)",
+    "page": 97
+  },
+  "stationnement": {
+    "texte": "grille de l'annexe aux articles 12 : maison 2 places, logements selon nombre de pièces",
+    "pages": [
+      98,
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Zone 1AU ouverte (ZAC Borny) : constructions dans le cadre de l'aménagement de la zone.",
+    "Hauteur 15 m à l'égout pour l'habitat : valeur haute, vérifier l'OAP."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "marges du plan, sinon alignement (voie nord-sud) ou 4 m",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L = H/2 min 3 m (en limite si constructions accolées)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "autorise",
+    "pente_toit": "toitures terrasses imposées sauf maisons individuelles",
+    "stationnement_logement": "grille de l'annexe aux articles 12 : maison 2 places, logements selon nombre de pièces",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        97
+      ],
+      "hauteur_max_m": [
+        97
+      ],
+      "limites_retrait_min_m": [
+        96
+      ],
+      "entre_constructions_min_m": [
+        97
+      ],
+      "cloture_voie_max_m": [
+        97
+      ],
+      "piscine_limite_min_m": [
+        96
+      ]
+    },
+    "secteurs": {}
+  }
+}

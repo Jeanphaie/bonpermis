@@ -1,0 +1,167 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (secteurs indicés, marges de recul), OAP, PPRI. Le Géoportail ne donne que la zone de base (UH) ; le secteur précis (UHA, UHB, suivi d'un indice chiffré) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers et ensembles de maisons de ville ordonnancées sur l'espace public. Secteurs UHA (R+2), UHB (R+3)",
+    "page": 38
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping",
+    "page": 38
+  },
+  "autorises_sous_conditions": {
+    "texte": "Commerces de proximité en RDC ou sous-sol ; ICPE seulement si services au quartier ; PPRI à respecter ; lotissement : règles appréciées lot par lot",
+    "pages": [
+      38,
+      39
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait de 4 m minimum de l'alignement et marges du plan, implantation différente si accolement ; construction principale dans une bande de 24 m (20 m de la marge graphique), annexes et piscines au-delà ; 1,50 m d'une emprise non ouverte aux voitures",
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Adossement prioritaire aux pignons voisins (obligatoire sur rue) ; au-delà de 12 m de la marge de recul : retrait (RDC en limite admis) ; retrait L = H/2, 3 m minimum",
+    "page": 41
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin aux limites séparatives",
+    "page": 41
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 3 m minimum",
+    "page": 41
+  },
+  "emprise": {
+    "regle": "40 % de l'unité foncière ; jusqu'à 100 % exceptionnellement pour la continuité sur rue ; une extension de 20 m² au-delà pour les habitations existantes",
+    "page": 41
+  },
+  "hauteur": {
+    "regle": "Du niveau de la chaussée à l'égout : UHA R+2 et 9 m, UHB R+3 et 12 m ; égout pas plus de 2 m au-dessus du voisin contigu le plus haut ; un seul niveau de combles ; annexes en RDC 3 m à l'égout",
+    "page": 42
+  },
+  "toiture": {
+    "texte": "Toitures terrasses ou plates admises si végétalisées et/ou support de panneaux solaires (sauf moins de 20 m², attiques, terrasses d'agrément)",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "clotures": {
+    "texte": "Sur rue 1,80 m maximum, en limite séparative 2 m maximum (hors soutènement)",
+    "page": 43
+  },
+  "espaces_libres": {
+    "texte": "20 % de l'unité foncière en espace vert de pleine terre, 1 arbre pour 100 m², 1 arbre pour 6 places",
+    "page": 43
+  },
+  "stationnement": {
+    "texte": "Grille de l'annexe aux articles 12 : maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Secteur UHA ou UHB à lire sur le plan (9 ou 12 m à l'égout).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; construction principale dans une bande de 24 m",
+    "limites_retrait_min_m": 3,
+    "limites": "pignons voisins prioritaires ; au-delà de 12 m retrait L = H/2 min 3 m (RDC en limite admis)",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "non chiffrée ; toiture plate si végétalisée ou solaire",
+    "stationnement_logement": "maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "emprise_texte": "40 %, jusqu'à 100 % exceptionnellement pour la continuité sur rue",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        41
+      ],
+      "annexe_hauteur_max_m": [
+        42
+      ],
+      "recul_voie_min_m": [
+        40
+      ],
+      "limites_retrait_min_m": [
+        41
+      ],
+      "entre_constructions_min_m": [
+        41
+      ],
+      "pleine_terre_min_pct": [
+        43
+      ],
+      "cloture_voie_max_m": [
+        43
+      ],
+      "cloture_limite_max_m": [
+        43
+      ],
+      "piscine_limite_min_m": [
+        41
+      ]
+    },
+    "secteurs": {
+      "UHA": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            42
+          ]
+        }
+      },
+      "UHB": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+3+C",
+        "pages": {
+          "hauteur_max_m": [
+            42
+          ]
+        }
+      }
+    }
+  }
+}

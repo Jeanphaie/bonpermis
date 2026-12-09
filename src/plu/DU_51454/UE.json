@@ -1,0 +1,119 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : dispositions générales et règles communes (p.5-20), chapitre de la zone. Non lus : annexe au règlement (définitions, périmètres), plans de zone, OAP, règlement de l'AVAP.",
+  "document": {
+    "nom": "PLU de Reims, règlement écrit",
+    "partition": "DU_51454",
+    "gpu_doc_id": "8fc9b619669be836bd830541f048579e",
+    "idurba": "51454_PLU_20251027",
+    "fichier": "51454_reglement_20251027.pdf",
+    "approbation": null,
+    "derniere_procedure": "Révision allégée n°4 du 26/06/2025 (page de garde) ; document publié sur le Géoportail le 03/11/2025 (idurba du 27/10/2025)",
+    "communes": [
+      "Reims"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Reims",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Grands équipements collectifs (enseignement, sports, loisirs, culture, culte, administration, santé, sécurité). Secteurs UEa (définition de la zone), UEb (campus universitaires, végétalisation), UEc (grands parcs sportifs et de loisirs, Coulée Verte)",
+    "page": 8
+  },
+  "interdits": {
+    "texte": "Toute construction non mentionnée à l'article UE 2, caravanes hors terrains aménagés, carrières, ICPE non liées aux équipements",
+    "page": 81
+  },
+  "autorises_sous_conditions": {
+    "texte": "Équipements collectifs (ferroviaires, autoroutiers, sportifs, éducatifs, culturels, cultuels, sécurité, administration, santé, nécropoles, tramway, production d'électricité), terrains de camping et HLL aménagés, logements nécessaires aux équipements. UEa, UEb : extension des habitations existantes non liées (35 m² de SDP selon la présentation de la zone p.8). UEb : commerces et services. UEc : jardins familiaux (abris de 10 m² max), buvette ou restauration",
+    "pages": [
+      8,
+      81,
+      82
+    ]
+  },
+  "recul_voie": {
+    "regle": "Alignement (ou marge de recul du plan) ou retrait de 5 m minimum",
+    "page": 82
+  },
+  "limites_separatives": {
+    "regle": "En limite ou à H/2 minimum, 3 m minimum",
+    "page": 82
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum",
+    "page": 82
+  },
+  "emprise": {
+    "regle": "pas de prescription particulière",
+    "page": 83
+  },
+  "hauteur": {
+    "regle": "UEa, UEb : pas de prescription hors faisceaux de vue (cotes au plan). UEc : 5 m au faîtage depuis le niveau le plus haut de la rue, sauf équipements collectifs",
+    "page": 83
+  },
+  "clotures": {
+    "texte": "Pas de hauteur fixée ; perméabilité dans le corridor de la trame verte et bleue",
+    "page": 83
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par 70 m² de SDP, au moins 1 par logement",
+    "page": 84
+  },
+  "vigilance": [
+    "Pas de maison neuve : seuls les logements nécessaires aux équipements sont admis (p.82).",
+    "Extension des habitations existantes non liées : seulement en UEa et UEb, limitée à 35 m² de SDP initiale selon la présentation générale (p.8) ; l'article UE 2 ne reprend pas le chiffre.",
+    "UEa : SPR du centre-ville (PVAP) ; UEa et UEc : AVAP (p.81)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement (ou marge de recul du plan) ou 5 m minimum",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou H/2 minimum 3 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée",
+    "stationnement_logement": "1 place par 70 m² de SDP, au moins 1 par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        82
+      ],
+      "entre_constructions_min_m": [
+        82
+      ]
+    },
+    "secteurs": {
+      "UEa": {},
+      "UEb": {},
+      "UEc": {
+        "extension_habitation": "non",
+        "hauteur_max_m": 5,
+        "hauteur_point": "faitage",
+        "pages": {
+          "hauteur_max_m": [
+            83
+          ]
+        }
+      }
+    }
+  }
+}

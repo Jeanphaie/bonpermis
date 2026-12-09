@@ -1,0 +1,191 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (secteurs indicés, marges de recul), OAP, PPRI. Le Géoportail ne donne que la zone de base (UI) ; le secteur précis (UIA, UIG, UIL, UIV, suivi d'un indice chiffré) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers, îlots et opérations d'habitat individuel. Secteurs UIA (maisons libres à distance des limites), UIG (habitat groupé, parcellaire étroit), UIL (maisons pouvant s'implanter sur une limite latérale), UIV (grosses villas et petits collectifs de Queuleu)",
+    "page": 45
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, industrie, entrepôts, agricole nouveau, dépôts, HLL, caravanes, camping",
+    "page": 45
+  },
+  "autorises_sous_conditions": {
+    "texte": "Commerces de proximité ; ICPE seulement si services au quartier ; un seul abri de jardin de 8 m² de SDP par unité foncière ; PPRI à respecter",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "recul_voie": {
+    "regle": "Retrait de 4 m minimum de l'alignement, en harmonie avec la rue, marges du plan ; garage séparé du volume principal : 5 m minimum ; construction principale dans une bande de 24 m (20 m de la marge graphique) ; annexes et piscines au-delà. UIA3, UIG4, UIG6, UIG12 : à l'alignement de la façade existante. UIV1 : extensions encadrées (6 m de profondeur à l'avant si la maison est à 15 m ou plus)",
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Retrait L = H/2, 3 m minimum ; annexes en RDC de 3 m à l'égout en limite. UIA : toujours en retrait. UIG, UIL, UIV : adossement prioritaire aux pignons voisins. UIG4, UIG6, UIG12, UIA3 : comme la construction existante",
+    "pages": [
+      48,
+      49
+    ]
+  },
+  "piscines": {
+    "regle": "3 m minimum du bord du bassin aux limites séparatives",
+    "page": 48
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 3 m minimum",
+    "page": 49
+  },
+  "emprise": {
+    "regle": "30 % de l'unité foncière (UIA2 : 20 %) ; extension de 20 m² au-delà pour les habitations existantes ; jusqu'à 100 % exceptionnellement sur rue ; UIG4, UIG12 : pas plus que l'existant",
+    "pages": [
+      49,
+      50
+    ]
+  },
+  "hauteur": {
+    "regle": "R+1 et 6 m du terrain naturel à l'égout (cote PPRI en zone inondable) ; UIA2 : RDC et 3 m ; UIA3 : RDC et 3 m (6 m en tout point en pente) ; UIG16, UIL7, UIL16, UIL17, UIL22, UIL25, UIL27 et UIV : R+2 et 9 m ; UIA3, UIG4, UIG6, UIG12 : pas plus haut que l'existant ; un seul niveau de combles ; annexes 3 m à l'égout",
+    "page": 50
+  },
+  "toiture": {
+    "texte": "Toitures à pans de moins de 35° ; toiture contemporaine admise si parti de qualité ; toitures plates si végétalisées ou solaires",
+    "page": 51
+  },
+  "clotures": {
+    "texte": "Sur rue 1,60 m maximum, en limite séparative 2 m maximum (hors soutènement) ; muret technique en limite du domaine public pour chaque maison (coffrets, boîtes aux lettres)",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "espaces_libres": {
+    "texte": "30 % de l'unité foncière en espace vert de pleine terre (sauf UIG4, UIG6, UIG12), 1 arbre pour 100 m², 1 arbre pour 6 places",
+    "page": 53
+  },
+  "stationnement": {
+    "texte": "Grille de l'annexe aux articles 12 : maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "pages": [
+      160,
+      161
+    ]
+  },
+  "vigilance": [
+    "Secteur et indice à lire sur le plan : hauteur 3, 6 ou 9 m à l'égout et emprise 20 ou 30 % selon le cas.",
+    "Garage détaché : 5 m minimum de l'alignement (p.48).",
+    "Maison neuve possible (zone pavillonnaire)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 6,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum, garage détaché 5 m ; construction principale dans une bande de 24 m",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait L = H/2 min 3 m (UIA toujours en retrait) ; UIG, UIL, UIV : pignons voisins prioritaires ; annexes de 3 m en limite",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 3,
+    "toit_plat": "conditions",
+    "pente_toit": "toitures à pans de moins de 35° ; plates si végétalisées ou solaires",
+    "stationnement_logement": "maison : 2 places hors centre (centre : 1 place si ≤ 115 m² de SDP, 2 au-delà) ; 1 visiteur pour 5 logements hors centre",
+    "hauteur_texte": "6 m à l'égout (R+1) ; 3 m en UIA2 et UIA3 ; 9 m en UIV et sous-secteurs UIG16, UIL7, UIL16, UIL17, UIL22, UIL25, UIL27",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        49
+      ],
+      "hauteur_max_m": [
+        50
+      ],
+      "annexe_hauteur_max_m": [
+        50
+      ],
+      "recul_voie_min_m": [
+        47
+      ],
+      "limites_retrait_min_m": [
+        48
+      ],
+      "entre_constructions_min_m": [
+        49
+      ],
+      "pleine_terre_min_pct": [
+        53
+      ],
+      "cloture_voie_max_m": [
+        51
+      ],
+      "cloture_limite_max_m": [
+        51
+      ],
+      "piscine_limite_min_m": [
+        48
+      ]
+    },
+    "secteurs": {
+      "UIA2": {
+        "emprise_max_pct": 20,
+        "hauteur_max_m": 3,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "RDC",
+        "pages": {
+          "emprise_max_pct": [
+            49
+          ],
+          "hauteur_max_m": [
+            50
+          ]
+        }
+      },
+      "UIA3": {
+        "hauteur_max_m": 3,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "RDC (+ niveau partiel en pente)",
+        "pages": {
+          "hauteur_max_m": [
+            50
+          ]
+        }
+      },
+      "UIV": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+2+C",
+        "pages": {
+          "hauteur_max_m": [
+            51
+          ]
+        }
+      }
+    }
+  }
+}

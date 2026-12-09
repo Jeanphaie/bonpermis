@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (marges, implantations obligatoires, plantations), OAP (fichier 57463_orientations_amenagement non exploité), PPRI. Le Géoportail ne donne que le libellé 1AUC ; le secteur précis (1AUC1, 1AUC2) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "1AUC",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC des Coteaux de la Seille : 1AUC1 (mixte habitat, commerces, services, équipements), 1AUC2 (constructions existantes)",
+    "page": 100
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes, habitations non jumelées ou isolées, caravanes, camping, industrie",
+    "page": 100
+  },
+  "autorises_sous_conditions": {
+    "texte": "Activités avec limitation des nuisances, artisanat et commerce compatibles avec l'habitat",
+    "page": 100
+  },
+  "recul_voie": {
+    "regle": "Alignement ou retrait libre",
+    "page": 102
+  },
+  "limites_separatives": {
+    "regle": "En limite ou selon la composition architecturale",
+    "page": 102
+  },
+  "entre_constructions": {
+    "regle": "4 m minimum",
+    "page": 102
+  },
+  "emprise": {
+    "regle": "pas de prescription",
+    "page": 102
+  },
+  "hauteur": {
+    "regle": "1AUC1 : R+5 et 18 m à l'égout (plus haut ponctuellement) ; 1AUC2 : R+1 et 6 m à l'égout",
+    "page": 102
+  },
+  "clotures": {
+    "texte": "1,60 m maximum",
+    "page": 103
+  },
+  "stationnement": {
+    "texte": "Annexe aux articles 12 : colonne propre aux zones 1AUC",
+    "pages": [
+      161
+    ]
+  },
+  "vigilance": [
+    "Le texte interdit « les constructions à usage d'habitation non jumelées ou isolées » (p.100) : formulation ambiguë, la maison isolée semble exclue ; à confirmer.",
+    "1AUC2 : secteur des constructions existantes, R+1."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou retrait libre",
+    "limites_retrait_min_m": null,
+    "limites": "en limite ou selon composition",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "grille de l'annexe aux articles 12 (colonne 1AUC)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "entre_constructions_min_m": [
+        102
+      ],
+      "cloture_voie_max_m": [
+        103
+      ],
+      "cloture_limite_max_m": [
+        103
+      ]
+    },
+    "secteurs": {
+      "1AUC1": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+5",
+        "pages": {
+          "hauteur_max_m": [
+            102
+          ]
+        }
+      },
+      "1AUC2": {
+        "hauteur_max_m": 6,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+1",
+        "pages": {
+          "hauteur_max_m": [
+            102
+          ]
+        }
+      }
+    }
+  }
+}

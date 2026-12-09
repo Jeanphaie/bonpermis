@@ -1,0 +1,125 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 définitions et dispositions communes (p.5-21), chapitre de la zone. Non lus : plans de zonage (marges de recul, cônes de vue, espaces verts résidentiels), OAP, PPRM de la basse vallée de l'Orne.",
+  "document": {
+    "nom": "PLU de Caen, règlement (pièce 4.1), modification n°10",
+    "partition": "DU_14118",
+    "gpu_doc_id": "886060ab9c624c632d5b2b498955e42d",
+    "idurba": "14118_PLU_20260828",
+    "fichier": "14118_reglement_20251218.pdf",
+    "approbation": "2025-12-18",
+    "approbation_a_verifier": "Règlement écrit de la modification n°10 approuvée le 18/12/2025 ; le document en vigueur sur le Géoportail porte l'idurba du 28/08/2026 (procédure postérieure, règlement écrit publié inchangé)",
+    "communes": [
+      "Caen"
+    ]
+  },
+  "zone": "UD",
+  "commune": "Caen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Ensembles d'habitat collectif (depuis les années 1960) organisés autour d'espaces verts communs. Secteur UDa : recomposition urbaine pour créer des pôles de centralité (Guérinière, Grâce de Dieu, Calvaire Saint-Pierre, Chemin Vert). Indice w : anciennes carrières",
+    "page": 78
+  },
+  "interdits": {
+    "texte": "Atteintes à la sécurité ou au caractère, exploitation agricole ou forestière, dépôts, casses, aires d'accueil, camping, PRL, sports motorisés, affouillements non nécessaires ; constructions dans la partie inconstructible des cônes de vue",
+    "page": 79
+  },
+  "autorises_sous_conditions": {
+    "texte": "ICPE sans risque ; entrepôts liés à une activité sur place ; linéaires de RDC actif ; risques",
+    "page": 79
+  },
+  "recul_voie": {
+    "regle": "Alignement ou recul de 5 m minimum (UDa : 3 m) ; marges graphiques ; périphérique 50 m de l'axe ; boulevard Yves Guillou 10 m ; voies de moins de 3,50 m : 1,75 m de l'axe",
+    "page": 82
+  },
+  "limites_separatives": {
+    "regle": "UD : retrait obligatoire R = H/2 de la façade (sans minimum chiffré). UDa : en limite latérale ou en retrait R = H/2 ; fond de terrain en limite dans la bande principale (18 m)",
+    "page": 83
+  },
+  "entre_constructions": {
+    "regle": "Hauteur de façade, 5 m minimum si baies principales ; 3,50 m sans baie ; annexes 2 m",
+    "page": 84
+  },
+  "emprise": {
+    "regle": "UD : 40 %. UDa : 100 % dans la bande de 18 m, 30 % au-delà (transfert possible). Améliorations de l'existant non concernées",
+    "pages": [
+      84,
+      85
+    ]
+  },
+  "hauteur": {
+    "regle": "UD : 20 m ; UDa : 23 m (point haut, faîtage ou acrotère) ; cônes de vue : cotes NGF",
+    "page": 85
+  },
+  "toiture": {
+    "texte": "Tous types de toiture ; toiture à pente : 5 m au plus entre façade et sommet",
+    "page": 87
+  },
+  "clotures": {
+    "texte": "Haies éventuellement doublées d'un muret ou d'un grillage, muret et grille ; pas de hauteur chiffrée ; passage de la petite faune",
+    "page": 87
+  },
+  "espaces_libres": {
+    "texte": "UD : 30 % du terrain en espaces verts ; UDa : 30 % des espaces libres ; 1 arbre par 200 m²",
+    "page": 88
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place minimum par logement (logement aidé 0,5 à 0,7)",
+    "page": 88
+  },
+  "vigilance": [
+    "Zone d'habitat collectif : maison individuelle juridiquement possible mais hors typologie ; OAP sur certains secteurs.",
+    "Retrait R = H/2 sans minimum chiffré en UD."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 20,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m minimum (UDa : 3 m)",
+    "limites_retrait_min_m": null,
+    "limites": "UD : retrait R = H/2 ; UDa : en limite ou R = H/2",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "tous types ; 5 m maximum entre façade et sommet",
+    "stationnement_logement": "1 place minimum par logement",
+    "pleine_terre": "30 % du terrain en espaces verts",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        84
+      ],
+      "hauteur_max_m": [
+        85
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "emprise_max_pct": null,
+        "emprise_texte": "100 % dans la bande de 18 m, 30 % au-delà (transfert possible)",
+        "hauteur_max_m": 23,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            85
+          ]
+        }
+      }
+    }
+  }
+}

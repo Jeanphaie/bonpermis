@@ -1,0 +1,125 @@
+{
+  "_doc": "Fiche zone PLU analysée par Claude (agent) à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF. Lu : titre 1 dispositions générales (p.3-12), chapitre de la zone, annexe stationnement (p.160-163). Non lus : règlement graphique (secteurs indicés, marges de recul, risques industriels RTi), OAP, PPRI. Le Géoportail ne donne que la zone de base (UX) ; le secteur précis (UXD, UXF, UXP, UXR, UXZ, suivi d'un indice chiffré) est dans le libellé long et sur le plan.",
+  "document": {
+    "nom": "PLU de Metz, règlement écrit (version 20260921 issue de la modification simplifiée n°7)",
+    "partition": "DU_57463",
+    "gpu_doc_id": "8062eb05c0a5291d0a6a31e8ee3e9c6e",
+    "idurba": "57463_PLU_20260921",
+    "fichier": "57463_reglement_20260921.pdf",
+    "approbation": "2026-09-21",
+    "communes": [
+      "Metz"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Metz",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités diverses susceptibles de nuisances peu compatibles avec l'habitat : UXD (activités diverses), UXF (ferroviaire), UXP (portuaire), UXR (à restructurer), UXZ (risques et nuisances particuliers)",
+    "page": 75
+  },
+  "interdits": {
+    "texte": "Constructions nuisantes (hors photovoltaïque), agricole nouveau, HLL, caravanes, camping ; UXF : tout sauf ferroviaire et fret",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "autorises_sous_conditions": {
+    "texte": "Habitation seulement si liée et nécessaire au fonctionnement ou à la gestion des activités ; photovoltaïque ; silos seulement en UXP1 et UXD3",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "recul_voie": {
+    "regle": "Habitation, bureaux, commerces, services : 5 m minimum ; autres constructions : 10 m minimum ; marges du plan",
+    "page": 77
+  },
+  "limites_separatives": {
+    "regle": "L = H/2, 3 m minimum (habitation, bureaux, commerces, services) ou 5 m (autres) ; en limite avec murs coupe-feu",
+    "page": 78
+  },
+  "entre_constructions": {
+    "regle": "Demi-somme des hauteurs à l'égout, 5 m minimum",
+    "page": 78
+  },
+  "emprise": {
+    "regle": "50 % (60 % en UXD3 et pour extension d'installations existantes)",
+    "page": 78
+  },
+  "hauteur": {
+    "regle": "Habitation, bureaux, services : R+3 et 12 m à l'égout ; industrie, artisanat, commerce : 9 m à l'égout (plus si contrainte technique)",
+    "pages": [
+      78,
+      79
+    ]
+  },
+  "clotures": {
+    "texte": "2,20 m maximum, grillage sur rue doublé d'une haie",
+    "page": 79
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre, 1 arbre pour 100 m², 1 arbre pour 6 places",
+    "page": 80
+  },
+  "vigilance": [
+    "Pas de maison : seul le logement lié et nécessaire aux activités est admis (p.75).",
+    "Risques industriels (RTi) repérés au plan, interdictions dans les périmètres SELS, SEL, SEI1 (p.10-11)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m (habitation, bureaux, commerces, services), 10 m (autres)",
+    "limites_retrait_min_m": 3,
+    "limites": "L = H/2 min 3 m (habitation, bureaux) ou 5 m (activités) ; en limite avec coupe-feu",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2.2,
+    "cloture_limite_max_m": 2.2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "hauteur_texte": "habitation, bureaux, services 12 m à l'égout (R+3) ; activités 9 m",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        78
+      ],
+      "recul_voie_min_m": [
+        77
+      ],
+      "limites_retrait_min_m": [
+        78
+      ],
+      "entre_constructions_min_m": [
+        78
+      ],
+      "pleine_terre_min_pct": [
+        80
+      ],
+      "cloture_voie_max_m": [
+        79
+      ],
+      "cloture_limite_max_m": [
+        79
+      ]
+    },
+    "secteurs": {}
+  }
+}
