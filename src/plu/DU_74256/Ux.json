@@ -1,0 +1,158 @@
+{
+  "_doc": "Pages = pages du PDF (identiques à la pagination imprimée). Texte natif, pas d'OCR. Chapitre de la zone lu (articles 1, 2, 6 à 13) ; lexique en annexe et OAP non lus en détail. Chapitre Ux pages 58 à 67.",
+  "document": {
+    "nom": "PLU de Sallanches, règlement écrit (modification n°3)",
+    "partition": "DU_74256",
+    "gpu_doc_id": "b774855a18c6d130b045fcdc136cd03f",
+    "idurba": "74256_PLU_20240718",
+    "fichier": "74256_reglement_20240718.pdf",
+    "approbation": "2024-07-18",
+    "communes": [
+      "Sallanches"
+    ]
+  },
+  "zone": "Ux",
+  "commune": "Sallanches",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités ; secteurs Uxa (commerces, hôtels, bureaux), Uxb (artisanat, industrie, entrepôts), Uxc, Uxd (activités ou habitat), Uxe (commerces, bureaux, hôtels ou habitat), Uxf (artisanat, commerces, bureaux, hôtels ou habitat).",
+    "pages": [
+      58
+    ]
+  },
+  "conditions": {
+    "texte": "Chaque secteur n'admet que ses destinations ; habitation seulement en Uxd, Uxe, Uxf, raccordée aux réseaux, avec 30 % de logement social de 15 à 30 logements et 40 % au-delà.",
+    "pages": [
+      59
+    ]
+  },
+  "emprise": {
+    "regle": "CES 0,50 ; Uxb : non limité pour l'industrie",
+    "pages": [
+      63
+    ]
+  },
+  "hauteur": {
+    "regle": "12 m en tout point de la couverture ; Uxa (amendement Dupont) : hôtels jusqu'à 15 m, hauteur prise sur la plate-forme remblayée",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum ou recul prévu par l'OAP",
+    "pages": [
+      62
+    ]
+  },
+  "limites_separatives": {
+    "regle": "retrait L = H/2 (différence d'altitude jusqu'au point bas de la limite) minimum 4 m ; annexes non habitables en limite si 2,50 m à la sablière et 4 m au plus, façade de 12 m maximum sur la limite",
+    "pages": [
+      63
+    ]
+  },
+  "clotures": {
+    "texte": "2 m maximum, grilles, grillages, claire-voie ou haies vives, mur bahut de 0,50 m maximum ; clôtures pleines seulement en reconstruction à l'identique ; Uxa amendement Dupont : jusqu'à 3 m.",
+    "pages": [
+      65
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitation : 2 places par logement.",
+    "pages": [
+      65
+    ]
+  },
+  "vigilance": [
+    "Uxa le long de la route concernée par l'amendement Dupont : marge de recul de 20 m plantée, clôtures jusqu'à 3 m.",
+    "Uxb : CES non limité pour les bâtiments industriels (non reporté dans regles car limité aux bâtiments industriels ; emprise mise à null pour ce secteur).",
+    "Maison possible seulement en Uxd, Uxe, Uxf."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ou recul de l'OAP",
+    "limites_retrait_min_m": 4,
+    "limites": "retrait L = H/2 (différence d'altitude jusqu'au point bas de la limite) minimum 4 m ; annexes non habitables en limite si 2,50 m à la sablière et 4 m au plus, façade de 12 m maximum sur la limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places minimum par logement (1 pour le locatif aidé)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        63
+      ],
+      "hauteur_max_m": [
+        63
+      ],
+      "recul_voie_min_m": [
+        62
+      ],
+      "limites_retrait_min_m": [
+        63
+      ],
+      "cloture_voie_max_m": [
+        65
+      ],
+      "cloture_limite_max_m": [
+        65
+      ],
+      "mur_plein_max_m": [
+        65
+      ]
+    },
+    "secteurs": {
+      "Uxa": {
+        "pages": {}
+      },
+      "Uxb": {
+        "emprise_max_pct": null
+      },
+      "Uxc": {},
+      "Uxd": {
+        "habitation_neuve": "conditions",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "pleine_terre_min_pct": [
+            66
+          ]
+        }
+      },
+      "Uxe": {
+        "habitation_neuve": "conditions",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "pleine_terre_min_pct": [
+            66
+          ]
+        }
+      },
+      "Uxf": {
+        "habitation_neuve": "conditions",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "pleine_terre_min_pct": [
+            66
+          ]
+        }
+      }
+    }
+  }
+}

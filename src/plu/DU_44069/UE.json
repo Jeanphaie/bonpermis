@@ -1,0 +1,154 @@
+{
+  "_doc": "Pages = pages du PDF (identiques à la pagination imprimée). Texte natif aux ligatures « ti » et « tt » manquantes (« construc ons ») ; pages OCR du règlement (2 et 261 à 286) hors chapitres de zone, non utilisées. Articles 1.1 à 2.4 de la zone lus ; tableaux de destinations mal extraits, lus par les renvois (1), (2) ; titre V (définitions, stationnement) parcouru. Chapitre UE pages 102 à 122 ; lu pour l'essentiel (destinations, article 2.1, clôtures).",
+  "document": {
+    "nom": "PLU de Guérande, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_44069",
+    "gpu_doc_id": "44cfd9e8eb185b94e03a1ef4865f7575",
+    "idurba": "44069_PLU_20250924",
+    "fichier": "44069_reglement_20250924.pdf",
+    "approbation": "2025-09-24",
+    "communes": [
+      "Guérande"
+    ]
+  },
+  "zone": "UE",
+  "commune": "Guérande",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Parcs d'activités : UEa et UEa1 (ZAC Métairie de la Lande) artisanat et industrie, UEc grandes surfaces commerciales, UEt activités tertiaires.",
+    "pages": [
+      102
+    ]
+  },
+  "conditions": {
+    "texte": "Logement seulement en local accessoire de gardiennage ou d'astreinte, un par entité foncière.",
+    "pages": [
+      103
+    ]
+  },
+  "hauteur": {
+    "regle": "UEa, UEa1 : 12 m (bande d'interface de UEa1 : 9 m) ; UEc : 7,5 m en façade et 12 m au point haut ; UEt : 9 m (6,5 m sur 75 m le long de la RD99E à Bréhadour)",
+    "pages": [
+      108,
+      109,
+      110,
+      111
+    ]
+  },
+  "emprise": {
+    "regle": "non limitée en UEa, UEa1, UEc ; UEt 50 % ; bande d'interface de UEa1 25 %",
+    "pages": [
+      108,
+      109,
+      110,
+      111
+    ]
+  },
+  "clotures": {
+    "texte": "1,80 m, panneaux rigides gris.",
+    "pages": [
+      113
+    ]
+  },
+  "vigilance": [
+    "AVAP de Guérande (site patrimonial remarquable) : ses règles s'ajoutent et peuvent imposer d'autres implantations ou hauteurs.",
+    "PPR Littoraux et aléa inondation par les eaux superficielles : nouveaux logements interdits dans les secteurs d'aléa ; périmètre du captage de Sandun.",
+    "Commune littorale : loi Littoral.",
+    "Marge de recul inconstructible le long de la Route Bleue (plan).",
+    "Pas de maison."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; UEa1 : construction principale à 15 m maximum, bande d'interface de 12 m",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou retrait de 3 m (5 m en UEc) ; 5 m en limite de zone UE",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        108,
+        109,
+        111
+      ],
+      "limites_retrait_min_m": [
+        108,
+        109,
+        111
+      ],
+      "cloture_voie_max_m": [
+        113
+      ],
+      "cloture_limite_max_m": [
+        113
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            108
+          ]
+        }
+      },
+      "UEa1": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ]
+        }
+      },
+      "UEc": {
+        "hauteur_max_m": 12,
+        "hauteur_egout_max_m": 7.5,
+        "recul_voie_min_m": null,
+        "recul_voie": "continuité des façades commerciales, pas de recul chiffré",
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "hauteur_max_m": [
+            110
+          ],
+          "hauteur_egout_max_m": [
+            110
+          ],
+          "limites_retrait_min_m": [
+            110
+          ]
+        }
+      },
+      "UEt": {
+        "hauteur_max_m": 9,
+        "emprise_max_pct": 50,
+        "pages": {
+          "hauteur_max_m": [
+            111
+          ],
+          "emprise_max_pct": [
+            111
+          ]
+        }
+      }
+    }
+  }
+}
