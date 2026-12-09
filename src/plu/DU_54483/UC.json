@@ -1,0 +1,163 @@
+{
+ "_doc": "Fiche établie par un agent Claude à partir du texte extrait du règlement (69 pages ; seule la page de garde est en OCR). Pages citées = pages du PDF (le numéro imprimé en pied de page vaut page PDF moins 1). Règlement ancien format à 13 articles.",
+ "document": {
+  "nom": "PLU de Saint-Nicolas-de-Port, règlement écrit",
+  "partition": "DU_54483",
+  "gpu_doc_id": "c1d38bcbb3673e4f8b179ec96a82c45a",
+  "idurba": "54483_PLU_20251215",
+  "fichier": "54483_reglement_20251215.pdf",
+  "approbation": "2025-12-15",
+  "communes": [
+   "Saint-Nicolas-de-Port"
+  ]
+ },
+ "zone": "UC",
+ "commune": "Saint-Nicolas-de-Port",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Extensions récentes à dominante pavillonnaire. Sous-secteurs d'affaissement minier (dissolution du sel) : UCm (risque moyen), UCm1 (risque fort 1 bis), UCm2 (risque fort 1). Inondation, canalisations de matières dangereuses et sondages salifères possibles.",
+  "pages": [
+   31
+  ]
+ },
+ "interdits": {
+  "texte": "Industrie, agriculture, campings, caravanes. UCm1 et UCm2 : toute construction nouvelle interdite sauf article 2 (UCm1 : extensions de 20 % de la surface de plancher existante et reconstruction après sinistre ; UCm2 : confortation sans extension, abris démontables de moins de 20 m², équipements de moins de 20 m²).",
+  "pages": [
+   31,
+   32
+  ]
+ },
+ "recul_voie": {
+  "regle": "5 m minimum de l'alignement ; extensions de l'existant à l'alignement des maisons existantes ; à l'angle de rues en UCm et UCm1, annexes et extensions à 2 m ou à l'alignement. Saillies jusqu'à 2 m dans la marge.",
+  "pages": [
+   34
+  ]
+ },
+ "limites_separatives": {
+  "regle": "En limite ou L = H/2, 3 m minimum ; UCm et UCm1 : joint de débattement de plus de 1 % de la hauteur entre constructions accolées. Annexes libres.",
+  "pages": [
+   35
+  ]
+ },
+ "emprise": {
+  "regle": "Pas de prescription ; UCm et UCm1 : plus grande dimension des constructions 18 m hors tout.",
+  "pages": [
+   35
+  ]
+ },
+ "hauteur": {
+  "regle": "11 m au faîtage ; UCm et UCm1 : 8 m au faîtage et 3 m enterrés au plus. Annexes 3 m.",
+  "pages": [
+   36
+  ]
+ },
+ "toiture": {
+  "texte": "Les constructions nouvelles conservent les gabarits de toiture des constructions avoisinantes ; pas de pente chiffrée.",
+  "pages": [
+   36
+  ]
+ },
+ "clotures": {
+  "texte": "Hauteur totale 2 m.",
+  "pages": [
+   36
+  ]
+ },
+ "stationnement": {
+  "texte": "1 emplacement jusqu'à 90 m² de surface de plancher (1 par logement minimum).",
+  "pages": [
+   37
+  ]
+ },
+ "espaces_libres": {
+  "texte": "40 % de l'unité foncière en espace vert et surface non imperméabilisée.",
+  "pages": [
+   38
+  ]
+ },
+ "vigilance": [
+  "PPRi de la Meurthe (2010) et risque d'affaissement lié à la dissolution du sel (arrêté préfectoral du 19 mars 1991) : à vérifier sur les annexes et le plan.",
+  "Espaces verts protégés au plan : seules annexes (20 m², 3 m de haut), piscines non couvertes (100 m²) et bassins y sont admis.",
+  "Abris de jardin limités à un par unité foncière.",
+  "UCm1 et UCm2 : pas de maison neuve (extension de 20 % seulement en UCm1, aucune extension en UCm2).",
+  "UCm : constructions soumises aux prescriptions techniques de l'arrêté du 19 mars 1991 (conception résistant aux affaissements)."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": 11,
+  "hauteur_point": "faitage",
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 3,
+  "recul_voie_min_m": 5,
+  "recul_voie": "5 m minimum de l'alignement",
+  "limites_retrait_min_m": 3,
+  "limites": "en limite ou L=H/2 min 3 m ; annexes libres",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": 40,
+  "cloture_voie_max_m": 2,
+  "cloture_limite_max_m": 2,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": "1 place jusqu'à 90 m² de surface de plancher (1 par logement minimum)",
+  "valeurs_au_plan": [],
+  "pages": {
+   "hauteur_max_m": [
+    36
+   ],
+   "annexe_hauteur_max_m": [
+    36
+   ],
+   "recul_voie_min_m": [
+    34
+   ],
+   "limites_retrait_min_m": [
+    35
+   ],
+   "pleine_terre_min_pct": [
+    38
+   ],
+   "cloture_voie_max_m": [
+    36
+   ],
+   "cloture_limite_max_m": [
+    36
+   ]
+  },
+  "secteurs": {
+   "UCm": {
+    "hauteur_max_m": 8,
+    "precisions": "plus grande dimension 18 m ; sous-sol 3 m au plus ; prescriptions anti-affaissement",
+    "pages": {
+     "hauteur_max_m": [
+      36
+     ]
+    }
+   },
+   "UCm1": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "hauteur_max_m": 8,
+    "precisions": "extensions de 20 % de la surface de plancher existante au plus",
+    "pages": {
+     "hauteur_max_m": [
+      36
+     ]
+    }
+   },
+   "UCm2": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "precisions": "confortation sans extension ni création de surface de plancher"
+   }
+  }
+ }
+}
