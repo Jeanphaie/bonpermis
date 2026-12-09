@@ -1,0 +1,113 @@
+{
+  "_doc": "Pages = pages du PDF (folio imprimé inférieur de 1). Texte extrait ; pages OCR 97, 120 et 124 hors zones U (non utilisées). Titre II lu (p.12 à 19). Lu : zone UE p.61 à 69 (survol ciblé).",
+  "document": {
+    "nom": "PLU de La Grande-Motte, règlement écrit",
+    "partition": "DU_34344",
+    "gpu_doc_id": "9c77e45aa9ee1b6c8bb39807334862ea",
+    "idurba": "34344_PLU_20260622",
+    "fichier": "34344_reglement_20260622.pdf",
+    "approbation": "2026-06-22",
+    "communes": [
+      "La Grande-Motte"
+    ]
+  },
+  "zone": "UE",
+  "commune": "La Grande-Motte",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités artisanales, commerciales et équipements techniques : 1UE arrière-port (1UEa rue des Artisans, mixte avec logement au dernier niveau ; 1UEb), 2UE sports et loisirs de la Petite Motte, 3UE équipements techniques.",
+    "page": 61
+  },
+  "interdits": {
+    "texte": "Habitation interdite en 1UE sauf 1UEa ; 2UE et 3UE : logement de gardiennage seulement ; 2UE : extension des habitations existantes admise.",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "emprise": {
+    "texte": "1UE et 2UE 50 % ; 1UEa 60 %.",
+    "page": 63
+  },
+  "hauteur": {
+    "texte": "1UE 6 m ; 1UEa 9,50 m (R+2), 14 m (R+3) si le dernier niveau accueille des logements.",
+    "page": 64
+  },
+  "vigilance": [
+    "Fiches de lot (pièce IV-2), plans de masse de la station et de la ZAC du Golf (IV-3) et gabarits et schémas de façades (IV-4) sont opposables au même titre que le règlement (p.16) : non fournis ici, à consulter pour tout projet.",
+    "PPRi submersion marine du 16 avril 2014 : ses règles l'emportent en cas de contradiction (p.16) ; commune littorale (loi Littoral).",
+    "Façades en enduit blanc et loggias imposées dans plusieurs secteurs ; vérandas interdites ; couverture des terrasses interdite hors stores-bannes.",
+    "Programme de 12 logements ou plus : 30 % de locatif social ; 20 logements ou plus : 15 % d'accession sociale (40 % de locatif social en UAb).",
+    "Périmètre sanitaire de 180 m autour de la station d'épuration : habitation interdite (sauf gardiennage) (p.17).",
+    "Maison neuve impossible, sauf logements au dernier niveau en 1UEa."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1UE": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 6,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "emprise_max_pct": [
+            63
+          ],
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "1UEa": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 60,
+        "hauteur_max_m": 9.5,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+2",
+        "pages": {
+          "emprise_max_pct": [
+            63
+          ],
+          "hauteur_max_m": [
+            64
+          ]
+        }
+      },
+      "1UEb": {},
+      "2UE": {
+        "emprise_max_pct": 50,
+        "pages": {
+          "emprise_max_pct": [
+            63
+          ]
+        }
+      },
+      "3UE": {}
+    }
+  }
+}

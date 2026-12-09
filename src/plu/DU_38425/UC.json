@@ -1,0 +1,145 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (205 pages, seule la page 199 en OCR, non utilisée). Pages = pages du PDF. Lus : sommaire, dispositions générales sur la centrale nucléaire (5.4) et les captages (6), chapitre de la zone (articles 1, 2, 5 à 14 ; prescriptions détaillées par aléa des articles 1 et 2 et articles 3, 4, 15, 16 seulement survolés).",
+  "document": {
+    "nom": "PLU de Saint-Maurice-l'Exil, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_38425",
+    "gpu_doc_id": "5f26d5e13e70f51fb983a243def80bb3",
+    "fichier": "38425_reglement_20230522.pdf",
+    "approbation": "2023-05-22",
+    "communes": [
+      "Saint-Maurice-l'Exil"
+    ],
+    "idurba": "38425_PLU_20230522"
+  },
+  "zone": "UC",
+  "commune": "Saint-Maurice-l'Exil",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine de faible densité à vocation principale d'habitat. Secteurs UCn (2 km de la centrale), UCpr et UCpe (périmètres de protection rapprochée et éloignée des captages de Francou et Mata).",
+    "page": 53
+  },
+  "interdits": {
+    "texte": "Entrepôt, industrie, camping, caravanes, HLL, parcs d'attraction, dépôts, carrières ; espaces verts à préserver ; restrictions par aléa (chutes de blocs, glissements, cavités, ruissellement).",
+    "page": 54
+  },
+  "conditions": {
+    "texte": "Bureaux et artisanat intégrés à l'habitation (50 % de sa surface au plus) ; une annexe de 50 m² ; extension des commerces existants de 50 m² ; agriculture si déjà présente.",
+    "page": 55
+  },
+  "emprise": {
+    "max_pct": 30,
+    "page": 60
+  },
+  "hauteur": {
+    "max_m": 9,
+    "mesure": "hauteur mesurée à la verticale de tout point du bâtiment jusqu'au terrain naturel, ouvrages techniques et cheminées exclus",
+    "annexes_max_m": 4,
+    "precisions": "annexes 4 m, moins 1,50 m en toit terrasse ; UCn : habitation R+1",
+    "page": 61
+  },
+  "recul_voie": {
+    "regle": "3 m minimum de l'alignement ; piscines à 2 m",
+    "min_m": 3,
+    "page": 59
+  },
+  "limites_separatives": {
+    "regle": "retrait de 3 m minimum ; en limite si la hauteur sur la limite ne dépasse pas 4 m ; piscines à 2 m",
+    "min_m": 3,
+    "page": 60
+  },
+  "toiture": {
+    "texte": "Deux, trois ou quatre pans par volume (un pan admis jusqu'à 50 m² d'emprise ou pour un volume accolé), tuiles creuses ou romanes rouge vieilli, rouge ou brique, pente de 30 à 40 % avec faîtage dans le sens de la plus grande dimension ; toitures terrasses autorisées ; ouvertures non intégrées à la pente du toit interdites",
+    "page": 65
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "sur rue : mur bahut de 0,60 m (1 m si terrain en contre-haut) surmonté d'une claire-voie, 1,80 m au total ; en limite séparative : haie et grillage, mur bahut et claire-voie ou mur maçonné enduit de 1,80 m ; passage de la petite faune ; déclaration préalable",
+    "page": 64
+  },
+  "stationnement": {
+    "texte": "2 places par logement, 1 place par logement locatif aidé",
+    "page": 67
+  },
+  "espaces_libres": {
+    "texte": "Au moins 30 % de la surface non bâtie plantée ; 1 arbre pour 4 places.",
+    "page": 67
+  },
+  "vigilance": [
+    "Risques naturels reportés au plan (inondation de pied de versant, ruissellement, glissement, chutes de blocs, cavités selon les zones) : interdictions ou prescriptions propres à chaque aléa dans les articles 1 et 2 (surélévation du premier niveau, RESI, recul des fossés) ; aléas forts et très forts de ruissellement inconstructibles.",
+    "Secteurs indicés « n » : zone de danger immédiat de 2 km autour de la centrale nucléaire, habitation limitée à R+1, ERP de 20 personnes au plus, hébergements sensibles à éviter (dispositions générales 5.4, p. 11 et 12).",
+    "Canalisations de matières dangereuses et voies bruyantes selon les zones ; patrimoine et espaces verts à préserver repérés au titre de L151-19 (seulement annexes de 50 m² et piscine).",
+    "Déblais et remblais de 1,50 m au plus, talus de 40 % au plus plantés, enrochements cyclopéens interdits (article 11 a).",
+    "Clôtures soumises à déclaration préalable (délibération du 15/11/2007). Une seule annexe de 50 m² d'emprise par tènement dans les zones d'habitat.",
+    "UCpr : périmètre de protection rapprochée des captages de Francou et Mata, « établissement de toutes constructions superficielles ou souterraines » interdit par l'arrêté du 9 juillet 1982 (p. 13) : pas de construction neuve.",
+    "UCpe : périmètre éloigné, prescriptions de l'arrêté de captage.",
+    "Maison neuve possible en UC et UCn (R+1)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m de l'alignement",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m ; en limite si 4 m de haut au plus sur la limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2,
+    "toit_plat": "autorise",
+    "pente_toit": "2 à 4 pans, 30 à 40 %, tuile creuse ou romane rouge ; terrasse autorisée",
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        60
+      ],
+      "hauteur_max_m": [
+        61
+      ],
+      "annexe_hauteur_max_m": [
+        61
+      ],
+      "recul_voie_min_m": [
+        59
+      ],
+      "limites_retrait_min_m": [
+        60
+      ],
+      "cloture_voie_max_m": [
+        64
+      ],
+      "cloture_limite_max_m": [
+        64
+      ],
+      "piscine_limite_min_m": [
+        60
+      ]
+    },
+    "secteurs": {
+      "UCn": {
+        "precisions": "zone de danger immédiat de la centrale (2 km) : habitation limitée à R+1",
+        "hauteur_niveaux": "R+1"
+      },
+      "UCpe": {
+        "precisions": "périmètre de protection éloignée des captages de Francou et Mata"
+      },
+      "UCpr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "precisions": "périmètre de protection rapprochée : toute construction superficielle ou souterraine interdite (arrêté du 9/7/1982, p. 13)"
+      }
+    }
+  }
+}

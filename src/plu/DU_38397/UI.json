@@ -1,0 +1,146 @@
+{
+  "_doc": "Fiche zone UI rédigée par Claude (agent) à partir du texte extrait du règlement (branche plu-textes). Pages = pages du PDF.",
+  "document": {
+    "nom": "PLU de Saint-Ismier, règlement écrit (déclaration de projet n°3)",
+    "partition": "DU_38397",
+    "gpu_doc_id": "0dc41bb58d71993ef54372a567b66438",
+    "fichier": "38397_reglement_20240926.pdf",
+    "approbation": "2024-09-26",
+    "idurba": "38397_PLU_20240926",
+    "communes": [
+      "Saint-Ismier"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Saint-Ismier",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone mixte d'activités économiques ; UIa et UIb réservés aux activités technologiques, industrielles, tertiaires",
+    "pages": [
+      96
+    ]
+  },
+  "interdits": {
+    "texte": "Habitation seulement pour le logement strictement nécessaire (direction, surveillance, sécurité), moins de 60 m² de plancher ; commerces de proximité en UIa ; commerce et artisanat interdits en UIb",
+    "pages": [
+      98
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "UI 50 %, UIa 40 %, UIb 35 %",
+    "page": 104
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "UI 12 m ; UIa 11 m pour les bureaux, 8 m pour le reste ; UIb 8 m",
+    "pages": [
+      105
+    ]
+  },
+  "recul_voie": {
+    "regle": "H ≤ L par rapport à l'alignement opposé, 5 m minimum de l'alignement ; retraits obligatoires du plan en UIa et UIb",
+    "min_m": 5,
+    "pages": [
+      102,
+      103
+    ]
+  },
+  "limites_separatives": {
+    "regle": "L ≥ H/2, 5 m minimum",
+    "min_m": 5,
+    "page": 104
+  },
+  "clotures": {
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "texte": "hauteur totale 2 m",
+    "pages": [
+      107
+    ]
+  },
+  "vigilance": [
+    "PPRN (2004, révisé 2007 et 2011) en servitude : vérifier le zonage de risque de la parcelle.",
+    "Règlement à 14 articles ; règles de recul aux limites appliquées à chaque lot en opération d'ensemble (R151-21 écarté).",
+    "Parcelles à moins de 30 m d'une zone UH (repérées au plan) : hauteur limitée à 6 m.",
+    "Annexes limitées à trois ; annexes à 2 m des limites (3,50 m de haut) ou en limite si moins de 2,50 m, 6 m de long au plus.",
+    "Pas de maison neuve : logement de gardien de moins de 60 m² seulement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "L ≥ H/2 min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        104
+      ],
+      "hauteur_max_m": [
+        105
+      ],
+      "recul_voie_min_m": [
+        102
+      ],
+      "limites_retrait_min_m": [
+        104
+      ],
+      "cloture_voie_max_m": [
+        107
+      ],
+      "cloture_limite_max_m": [
+        107
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 11,
+        "hauteur_texte": "11 m bureaux, 8 m autres",
+        "pages": {
+          "emprise_max_pct": [
+            104
+          ],
+          "hauteur_max_m": [
+            105
+          ]
+        }
+      },
+      "UIb": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 8,
+        "pages": {
+          "emprise_max_pct": [
+            104
+          ],
+          "hauteur_max_m": [
+            105
+          ]
+        }
+      }
+    }
+  }
+}

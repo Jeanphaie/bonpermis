@@ -1,0 +1,139 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (105 pages, aucune page OCR). Pages = pages du PDF (la pagination imprimée vaut page PDF moins 2). Lu : lexique (hauteur mesurée du terrain existant à l'égout ou à l'acrotère, p.6), dispositions générales p.9 à 14, et le chapitre de la zone en entier.",
+  "document": {
+    "nom": "PLU de Merville, règlement écrit (modification simplifiée n°1 approuvée le 21 avril 2026)",
+    "partition": "DU_31341",
+    "gpu_doc_id": "8214bdbb72bc47f68628d510ed893246",
+    "idurba": "31341_PLU_20260421",
+    "fichier": "31341_reglement_20260421.pdf",
+    "approbation": "2026-04-21",
+    "communes": [
+      "Merville"
+    ]
+  },
+  "zone": "UX",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques, avec les secteurs UXa et UXz.",
+    "page": 52
+  },
+  "interdits": {
+    "texte": "Logement seulement pour surveillance ou gardiennage, intégré au bâtiment d'activité, 30 m² par unité foncière ; en UXa, aménagement et extension de 20 % des habitations existantes et annexes dans un rayon de 20 m ; changement de destination vers l'habitation interdit ; une seule destination par unité foncière.",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m de l'alignement ; 75 m de l'axe de la RD2, 20 m de l'axe de la RD87a",
+    "page": 55
+  },
+  "limites_separatives": {
+    "regle": "H/2 min 8 m en UX ; H/2 min 3 m en UXa et UXz",
+    "page": 55
+  },
+  "hauteur": {
+    "regle": "UX 10 m ; UXa 6,5 m pour l'habitation, 10 m pour le reste ; UXz 12 m",
+    "page": 56
+  },
+  "emprise": {
+    "regle": "60 % de l'unité foncière",
+    "page": 56
+  },
+  "clotures": {
+    "regle": "2 m maximum, grillage rigide de couleur sombre (blanc interdit) avec haie vive ou grimpantes, lamelles interdites",
+    "page": 57
+  },
+  "pleine_terre": {
+    "min_pct": 20,
+    "page": 57
+  },
+  "vigilance": [
+    "PPR inondation (29 juillet 2005) et PPR retrait-gonflement des argiles (22 décembre 2008) : servitudes annexées, à vérifier selon la parcelle (p.13).",
+    "Recul de 5 m de la crête de berge des cours d'eau et fossés (10 m en UX).",
+    "Servitude d'attente de projet global (L151-41) au plan : seulement 20 m² nouveaux ou 20 % d'extension pendant 5 ans (p.14).",
+    "Clôtures soumises à déclaration préalable sur toute la commune (p.14). Palette des matériaux et teintes annexée au règlement.",
+    "R151-21 écarté hors zones AU : règles appréciées lot par lot.",
+    "Maison neuve impossible (logement de gardiennage de 30 m² intégré au bâtiment seulement). En UXa, les habitations existantes peuvent s'étendre de 20 % (hauteur 6,5 m)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement ; 75 m de l'axe de la RD2, 20 m de l'axe de la RD87a",
+    "limites_retrait_min_m": 8,
+    "limites": "H/2 min 8 m en UX, min 3 m en UXa et UXz",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        56
+      ],
+      "hauteur_max_m": [
+        56
+      ],
+      "recul_voie_min_m": [
+        55
+      ],
+      "pleine_terre_min_pct": [
+        57
+      ],
+      "cloture_voie_max_m": [
+        57
+      ],
+      "cloture_limite_max_m": [
+        57
+      ],
+      "limites_retrait_min_m": [
+        55
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "limites_retrait_min_m": 3,
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "pages": {
+          "limites_retrait_min_m": [
+            55
+          ],
+          "hauteur_max_m": [
+            56
+          ]
+        }
+      },
+      "UXz": {
+        "limites_retrait_min_m": 3,
+        "hauteur_max_m": 12,
+        "hauteur_point": "egout",
+        "pages": {
+          "limites_retrait_min_m": [
+            55
+          ],
+          "hauteur_max_m": [
+            56
+          ]
+        }
+      }
+    }
+  }
+}

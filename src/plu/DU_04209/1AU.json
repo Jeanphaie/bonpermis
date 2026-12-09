@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche zone 1AU rédigée par Claude (agent) à partir du texte extrait du règlement (lecture des pages du chapitre de la zone et des dispositions communes citées).",
+  "document": {
+    "nom": "PLU de Sisteron, règlement écrit (modification n°2 approuvée le 25/09/2024)",
+    "partition": "DU_04209",
+    "gpu_doc_id": "39440ead7fe0ac6e4b44337aeb276939",
+    "idurba": "04209_PLU_20240925",
+    "fichier": "04209_reglement_20240925.pdf",
+    "approbation": "2024-09-25",
+    "communes": [
+      "Sisteron"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Sisteron",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Urbanisation future insuffisamment équipée : secteurs 1AUd (Basse Chaumiane, Chemin Chabane, habitat) et 1AUe.anc (continuité des zones d'activités). Lors de l'urbanisation, s'applique le règlement de la zone U indiquée après le sigle 1AU (1AUd : UD ; 1AUe : UE). OAP h2, h4, e1.",
+    "page": 100
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas prévu à l'article 1AU.2.",
+    "page": 100
+  },
+  "conditions": {
+    "texte": "Occupations admises seulement lors d'une opération d'aménagement d'ensemble portant sur la totalité du secteur, compatible avec l'OAP, selon le règlement de la zone U de référence. Hors opération : extension des constructions existantes sans changement de destination.",
+    "page": 101
+  },
+  "renvoi": {
+    "texte": "Articles 3 à 13 : règles de la zone U de référence (UD pour 1AUd, UE pour 1AUe.anc).",
+    "pages": [
+      101,
+      102
+    ]
+  },
+  "vigilance": [
+    "Le seul polygone au Géoportail porte le libellé long « 1AUe.anc » : secteur d'activités régi par UE, maison neuve impossible. Les 1AUd suivent UD et admettent l'habitat en opération d'ensemble.",
+    "Opération d'ensemble obligatoire sur la totalité du secteur : pas de maison isolée.",
+    "Vérifier l'OAP (OAPh2, OAPh4, OAPe1).",
+    "PPRN approuvé le 27/06/2014 : se reporter à son règlement et à ses plans (risques inondation, mouvements de terrain), il prime sur le PLU."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUd": {
+        "habitation_neuve": "conditions",
+        "emprise_max_pct": 40,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 4,
+        "limites_retrait_min_m": 3,
+        "entre_constructions_min_m": 4,
+        "pleine_terre_min_pct": 40,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            76
+          ],
+          "recul_voie_min_m": [
+            75
+          ],
+          "limites_retrait_min_m": [
+            76
+          ],
+          "entre_constructions_min_m": [
+            76
+          ],
+          "pleine_terre_min_pct": [
+            81
+          ],
+          "cloture_voie_max_m": [
+            79
+          ],
+          "cloture_limite_max_m": [
+            79
+          ]
+        }
+      },
+      "1AUe.anc": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "entre_constructions_min_m": 5,
+        "pleine_terre_min_pct": 20,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "entre_constructions_min_m": [
+            84
+          ],
+          "pleine_terre_min_pct": [
+            86
+          ],
+          "cloture_voie_max_m": [
+            85
+          ],
+          "cloture_limite_max_m": [
+            85
+          ]
+        }
+      }
+    }
+  }
+}

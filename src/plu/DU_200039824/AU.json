@@ -1,0 +1,183 @@
+{
+  "_doc": "Fiche zone AU rédigée par Claude (agent) à partir du texte extrait du règlement (branche plu-textes). Pages = pages du PDF.",
+  "document": {
+    "nom": "PLUi Ardèche des Sources et Volcans, règlement (modification simplifiée n°3)",
+    "partition": "DU_200039824",
+    "gpu_doc_id": "13c7f79070385fbad644a6a150216a4f",
+    "fichier": "200039824_reglement_20260922.pdf",
+    "approbation": "2026-09-22",
+    "idurba": "200039824_PLUi_20260922",
+    "communes": [
+      "Barnas",
+      "Burzet",
+      "Chirols",
+      "Fabras",
+      "Jaujac",
+      "Lalevade-d'Ardèche",
+      "Mayres",
+      "Meyras",
+      "Montpezat-sous-Bauzon",
+      "Péreyres",
+      "Pont-de-Labeaume",
+      "Prades",
+      "Saint-Cirgues-de-Prades",
+      "Saint-Pierre-de-Colombier",
+      "La Souche",
+      "Thueyts"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Barnas, Burzet, Chirols, Fabras, Jaujac, Lalevade-d'Ardèche, Mayres, Meyras, Montpezat-sous-Bauzon, Péreyres, Pont-de-Labeaume, Prades, Saint-Cirgues-de-Prades, Saint-Pierre-de-Colombier, La Souche, Thueyts",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser ouvertes soumises à OAP : AUa (règlement UA), AUb (règlement UB), AUe (règlement UE, logement autorisé, aspect selon UB 2/B), AUt (règlement UT)",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "interdits": {
+    "texte": "Constructions admises sous réserve de respecter les conditions d'équipement et d'aménagement de l'OAP, lors d'une opération d'ensemble ou au fur et à mesure des équipements internes",
+    "pages": [
+      96,
+      97
+    ]
+  },
+  "vigilance": [
+    "PLUi sans règle chiffrée propre à une commune dans les zones U et AU : la fiche vaut pour les 16 communes.",
+    "Loi Montagne applicable (dispositions générales p.6). Règles communes du chapitre 3 : bâti au plus près de deux limites et des voies, implantation au centre de la parcelle proscrite, 1 à 2 volumes, toit à 2 pentes sauf terrasse (3 ou 4 pentes seulement avec étage), faîtage parallèle ou perpendiculaire aux courbes de niveau, enrochements interdits, piscines unifamiliales de 50 m² au plus (p.42 à 44).",
+    "Secteurs à risques reportés au règlement graphique (zone inondable, mines, éboulements, feux de forêt, captages, ressource en eau insuffisante) : vérifier la parcelle.",
+    "Aucune construction, remblai ou déblai à moins de 10 m du haut de berge d'un cours d'eau ou plan d'eau.",
+    "Pas de coefficient d'emprise au sol ni de pleine terre ; récupération des eaux pluviales obligatoire (1 000 litres par 25 m² d'emprise, 200 litres par m² de bassin de piscine).",
+    "Pas de libellé AU seul au Géoportail : seulement AUa, AUb, AUe, AUt. Chaque secteur reprend les chiffres de la zone U de référence (voir fiches UA, UB, UE, UT).",
+    "Maison neuve possible en AUa, AUb et AUe sous réserve de l'OAP ; non en AUt (logement de fonction)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "AUa": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "hauteur_texte": "hauteur moyenne des bâtiments voisins plus ou moins 1 m, plafond 10 m à l'égout ou à l'acrotère",
+        "recul_voie": "ordre continu, à l'alignement ou dans l'ordonnancement existant (retrait possible avec mur de clôture plein de 1,50 m minimum)",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou H/2 (différence d'altitude) min 3 m",
+        "stationnement_logement": "1 place jusqu'à 60 m², 2 places de 61 à 150 m², puis 1 par 50 m²",
+        "pages": {
+          "hauteur_max_m": [
+            51
+          ],
+          "limites_retrait_min_m": [
+            51
+          ],
+          "cloture_voie_max_m": [
+            55
+          ],
+          "cloture_limite_max_m": [
+            55
+          ]
+        },
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2
+      },
+      "AUb": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "oui",
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "annexe_hauteur_max_m": 4,
+        "recul_voie": "dans une bande de 30 m depuis la voie, à 10 m de l'axe des RN et RD et 5 m de l'axe des voies communales ou privées",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou H/2 (différence d'altitude) min 3 m",
+        "stationnement_logement": "1 place jusqu'à 30 m² de plancher, 2 places de 31 à 150 m², puis 1 place par tranche de 50 m²",
+        "pages": {
+          "hauteur_max_m": [
+            59
+          ],
+          "annexe_hauteur_max_m": [
+            59
+          ],
+          "limites_retrait_min_m": [
+            59
+          ],
+          "cloture_voie_max_m": [
+            62
+          ],
+          "cloture_limite_max_m": [
+            62
+          ]
+        },
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2
+      },
+      "AUe": {
+        "habitation_neuve": "conditions",
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "recul_voie": "non réglementé",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou H/2 min 3 m",
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ],
+          "limites_retrait_min_m": [
+            74
+          ],
+          "cloture_voie_max_m": [
+            74
+          ],
+          "cloture_limite_max_m": [
+            74
+          ]
+        }
+      },
+      "AUt": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 7,
+        "hauteur_point": "egout",
+        "recul_voie": "10 m de l'axe des RN et RD, 5 m des autres",
+        "limites_retrait_min_m": 3,
+        "limites": "en limite ou H/2 min 3 m",
+        "pages": {
+          "hauteur_max_m": [
+            92
+          ],
+          "limites_retrait_min_m": [
+            92
+          ]
+        }
+      }
+    }
+  }
+}

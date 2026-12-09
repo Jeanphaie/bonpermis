@@ -1,0 +1,120 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (142 pages, aucune page OCR). Pages = pages du PDF (le numéro imprimé est inférieur de 1). Liste des communes reconstituée à partir des noms cités dans le règlement et les OAP (document.json n'en donne aucune). Titres 1 à 3 (dispositions communes, pages 5 à 28) lus pour le stationnement et les clôtures. Règles identiques pour toutes les communes, sauf les plafonds de surface commerciale.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes Pays de Salars, règlement écrit (révisions allégées n°1 et n°2 du 03/07/2025)",
+    "gpu_doc_id": "f426291fcd0dd945d68a6b3a2fd298a9",
+    "idurba": "241200658_PLUi_20250703",
+    "fichier": "241200658_reglement_20250703.pdf",
+    "approbation": "2025-07-03",
+    "communes": [
+      "Agen-d'Aveyron",
+      "Arques",
+      "Comps-la-Grand-Ville",
+      "Flavin",
+      "Le Vibal",
+      "Pont-de-Salars",
+      "Prades-Salars",
+      "Salars",
+      "Trémouilles"
+    ],
+    "partition": "DU_241200658"
+  },
+  "zone": "1AU",
+  "commune": "Agen-d'Aveyron, Arques, Comps-la-Grand-Ville, Flavin, Le Vibal, Pont-de-Salars, Prades-Salars, Salars, Trémouilles",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser : 1AU et 1AUa (ouvertes, compatibles avec les OAP), 2AU (fermée) ; même chapitre",
+    "page": 62
+  },
+  "interdits": {
+    "texte": "Comme en Ua-Ub ; constructions compatibles avec les OAP. 2AU : tout interdit sauf équipements d'intérêt collectif",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "hauteur": {
+    "max_m": null,
+    "niveaux": "1AU : R+2+C ; 1AUa : R+3+C ; annexes R+1 ou R+C",
+    "mesure": "hauteur totale au faîtage ou à l'acrotère depuis le terrain existant avant travaux (lexique page 7-8) ; extension : hauteur existante conservable ; alignement possible sur la hauteur des voisins ; terrain en pente : sections de 10 m",
+    "pages": [
+      66,
+      67
+    ]
+  },
+  "recul_voie": {
+    "regle": "à l'alignement, ou à 3 m au moins, ou à l'alignement du bâti existant",
+    "page": 64
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 3 m au moins",
+    "min_m": 3,
+    "page": 65
+  },
+  "toiture": {
+    "texte": "Formes simples et traditionnelles ; pente des habitations similaire au bâti traditionnel voisin (pas de valeur chiffrée) ; toitures-terrasses partielles si le projet le justifie ; monopente pour extensions et annexes de moins de 20 m² ; ardoise ou lauze privilégiées ; toitures végétalisées partielles admises",
+    "page": 69
+  },
+  "clotures": {
+    "max_m": 1.6,
+    "mur_plein_max_m": 0.8,
+    "texte": "Forme simple, en harmonie avec le bâti. Hors zone inondable : partie pleine de 0,80 m au plus ; sur rue, partie pleine obligatoire de 0,40 à 0,80 m ; grillage de préférence doublé d'une haie d'essences locales ; hauteur totale 1,60 m au plus. Murs et portails anciens conservés. Clôtures soumises à déclaration préalable (délibération communautaire, page 28)",
+    "page": 70
+  },
+  "stationnement": {
+    "texte": "1AU et 1AUa : 2 places par nouveau logement, 1 seule pour un logement de moins de 50 m²",
+    "page": 72
+  },
+  "vigilance": "Maison neuve sous condition de compatibilité avec l'OAP du site (OAP par commune). 2AU : zone fermée, pas de maison.",
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement, ou 3 m min, ou alignement du bâti existant",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou 3 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "similaire au bâti traditionnel ; terrasses partielles si justifié",
+    "stationnement_logement": "2 places par logement (1 si moins de 50 m²)",
+    "pages": {
+      "limites_retrait_min_m": [
+        65
+      ],
+      "cloture_voie_max_m": [
+        70
+      ],
+      "cloture_limite_max_m": [
+        70
+      ],
+      "mur_plein_max_m": [
+        69
+      ]
+    },
+    "valeurs_au_plan": [],
+    "secteurs": {
+      "1AUa": {
+        "hauteur_niveaux": "R+3+C"
+      },
+      "2AU": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "_doc": "Fiche zone Ui établie par Claude (agent) à partir du texte extrait du règlement écrit, pages citées = pages du PDF.",
+  "document": {
+    "nom": "PLU de La Verpillière, règlement (modification simplifiée n°2)",
+    "partition": "DU_38537",
+    "gpu_doc_id": "f08953185cf3fd3666301ab4f325526a",
+    "fichier": "38537_reglement_20220627.pdf",
+    "approbation": "2022-06-27",
+    "communes": [
+      "La Verpillière"
+    ],
+    "idurba": "38537_PLU_20220627"
+  },
+  "zone": "Ui",
+  "commune": "La Verpillière",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques ; Uia commerce, Uib entrée de ville, Uic village de marques, Uit site Tecumseh",
+    "page": 35
+  },
+  "destinations": {
+    "texte": "Logement interdit ; hébergement de gardien seulement (intégré au bâtiment, 20 % de la surface d'activité et 100 m² au plus) ; piscines en Ui et Uia seulement si nécessaires aux activités",
+    "pages": [
+      36,
+      37,
+      38
+    ]
+  },
+  "hauteur": {
+    "regle": "Ui : 15 m (25 m pour l'hôtellerie), Uia 10 m, Uib 7 m, Uic 6 m, Uit 10 m depuis le sol avant travaux",
+    "max_m": 15,
+    "page": 40
+  },
+  "recul_voie": {
+    "regle": "Ui et Uib 5 m, Uia 7 m, Uic 6 m, Uit au futur alignement",
+    "min_m": 5,
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Ui et Uib : en limite ou 6 m ; Uia 4 m ; Uic : libre à l'intérieur, L=H/2 min 4 m en limite de zone ; Uit non réglementé",
+    "page": 42
+  },
+  "emprise": {
+    "regle": "0,75 en Ui, Uib, Uit ; 0,6 en Uia ; 0,5 en Uic",
+    "max_pct": 75,
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "espaces_libres": {
+    "texte": "15 % de pleine terre (10 % si toiture ou stationnement végétalisés)",
+    "page": 43
+  },
+  "clotures": {
+    "texte": "Grillage sans support visible de 2 m, ou muret enduit de 0,60 m surmonté d'une claire-voie, 2 m au total ; haies d'essences variées ; blanc et couleurs vives interdits.",
+    "max_m": 2,
+    "pages": [
+      69,
+      70
+    ]
+  },
+  "vigilance": [
+    "Zone d'activités : maison neuve impossible.",
+    "Risques naturels identifiés au document graphique : règles de l'article 6 des dispositions générales (p.5 à 20), à vérifier selon la trame du plan."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 75,
+    "hauteur_max_m": 15,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min",
+    "limites_retrait_min_m": 6,
+    "limites": "en limite ou 6 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        43
+      ],
+      "hauteur_max_m": [
+        40
+      ],
+      "recul_voie_min_m": [
+        40
+      ],
+      "limites_retrait_min_m": [
+        42
+      ],
+      "pleine_terre_min_pct": [
+        43
+      ],
+      "cloture_voie_max_m": [
+        69,
+        70
+      ],
+      "cloture_limite_max_m": [
+        69,
+        70
+      ],
+      "mur_plein_max_m": [
+        70
+      ]
+    },
+    "secteurs": {
+      "Uia": {
+        "hauteur_max_m": 10,
+        "recul_voie_min_m": 7,
+        "limites_retrait_min_m": 4,
+        "limites": "4 m min",
+        "emprise_max_pct": 60,
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ],
+          "recul_voie_min_m": [
+            41
+          ],
+          "limites_retrait_min_m": [
+            42
+          ],
+          "emprise_max_pct": [
+            43
+          ]
+        }
+      },
+      "Uib": {
+        "hauteur_max_m": 7,
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      },
+      "Uic": {
+        "hauteur_max_m": 6,
+        "recul_voie_min_m": 6,
+        "emprise_max_pct": 50,
+        "limites_retrait_min_m": null,
+        "limites": "libre à l'intérieur de la zone, L=H/2 min 4 m en limite de zone",
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ],
+          "recul_voie_min_m": [
+            41
+          ],
+          "emprise_max_pct": [
+            42
+          ]
+        }
+      },
+      "Uit": {
+        "hauteur_max_m": 10,
+        "recul_voie_min_m": null,
+        "recul_voie": "au futur alignement",
+        "limites_retrait_min_m": null,
+        "limites": "non réglementé",
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      }
+    }
+  }
+}

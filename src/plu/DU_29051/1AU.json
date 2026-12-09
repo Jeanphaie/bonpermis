@@ -1,0 +1,114 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) sur le texte extrait du règlement (143 pages, aucune page OCR). Lu : chapitre de la zone ; titre I (dispositions générales p.7-40) parcouru par recherche (clôtures art. 18, espaces libres, marges de recul) sans lecture complète. Plans et OAP non vus. Zone 1AU p.81 à 84 (renvoi aux règles de la zone U de même indice).",
+  "document": {
+    "nom": "PLU d'Ergué-Gabéric, règlement (révision générale)",
+    "partition": "DU_29051",
+    "gpu_doc_id": "9c119ed5fbd26e2c8ee450c4f4f606a2",
+    "idurba": "29051_PLU_20260219",
+    "fichier": "29051_reglement_20260219.pdf",
+    "approbation": "2026-02-19",
+    "communes": [
+      "Ergué-Gabéric"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Ergué-Gabéric",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs à urbaniser à court ou moyen terme : 1AUHb habitat (règles de UHb), 1AUIc activités (règles de UIc). Urbanisation par un ou plusieurs plans d'aménagement d'ensemble, en continuité, compatibles avec les OAP ; plan d'ensemble obligatoire au-delà d'un hectare.",
+    "page": 82
+  },
+  "interdits": {
+    "texte": "Ceux de la zone U de même indice.",
+    "page": 83
+  },
+  "regles_renvoi": {
+    "texte": "Articles 1AU 4 à 15 : règles de la zone U de même indice (1AUHb = UHb, 1AUIc = UIc).",
+    "page": 83
+  },
+  "vigilance": [
+    "Marges de recul portées au plan de zonage : elles remplacent les règles générales.",
+    "Périmètres d'OAP sectorielles « secteurs stratégiques » : pas de règle d'implantation générale, se reporter à l'OAP.",
+    "Titre I : article 18 (traitement des limites parcellaires, hauteur mesurée depuis l'emprise publique sur voie et depuis le terrain naturel en limite), article 17 (haies et talus protégés), article 20 (patrimoine) à appliquer en plus.",
+    "Maison neuve en 1AUHb seulement dans une opération conçue selon un plan d'aménagement d'ensemble compatible avec l'OAP, sans enclaver le reste de la zone. Pas de logement en 1AUIc."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 6.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "annexe_hauteur_max_m": 6,
+    "recul_voie_min_m": null,
+    "recul_voie": "entre 0 et 5 m (règles de UHb)",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou 3 m minimum (1 m en opération d'ensemble, parcelle de moins de 15 m de large ou irrégulière) ; annexes de 30 m² en limite (3,5 m à l'égout, 6 m au faîtage)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "pas de règle générale ; périmètre de monument historique : deux pentes symétriques voisines de 45°, ardoise",
+    "stationnement_logement": "2 places par logement (collectif UHa : 1,5)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        49
+      ],
+      "annexe_hauteur_max_m": [
+        48
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        50
+      ],
+      "cloture_limite_max_m": [
+        50
+      ]
+    },
+    "secteurs": {
+      "1AUHb": {
+        "recul_voie": "entre 0 et 5 m (sauf annexes)",
+        "mur_plein_max_m": 0.8,
+        "pleine_terre_min_pct": 10,
+        "pages": {
+          "mur_plein_max_m": [
+            51
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "1AUIc": {
+        "habitation_neuve": "non",
+        "extension_habitation": null,
+        "hauteur_max_m": null,
+        "hauteur_point": null,
+        "hauteur_niveaux": null,
+        "hauteur_texte": "règles du secteur UIc : pas de hauteur maximale",
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m minimum (règles de UIc)",
+        "limites_retrait_min_m": 3,
+        "pages": {
+          "recul_voie_min_m": [
+            70
+          ],
+          "limites_retrait_min_m": [
+            71
+          ]
+        }
+      }
+    }
+  }
+}

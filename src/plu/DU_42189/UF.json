@@ -1,0 +1,126 @@
+{
+  "_doc": "Fiche écrite par un agent à partir du texte extrait du règlement (pas de page OCR). Pages = pages du PDF. Règlement ancien format (articles 1 à 14). Lu : chapitre de la zone en entier, dispositions générales sur les routes départementales (p.9-10).",
+  "document": {
+    "nom": "PLU de Roche-la-Molière, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_42189",
+    "gpu_doc_id": "3c07a237f7913feb3ca55eb1a8881fb9",
+    "fichier": "42189_reglement_20230323.pdf",
+    "approbation": "2023-03-23",
+    "communes": [
+      "Roche-la-Molière"
+    ],
+    "idurba": "42189_PLU_20230323"
+  },
+  "zone": "UF",
+  "commune": "Roche-la-Molière",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités : établissements industriels, dépôts, installations dont le voisinage n'est pas désirable pour l'habitation. Secteurs UFa (accueil des gens du voyage) et UFb (centre d'enfouissement Borde Matin)",
+    "page": 38
+  },
+  "interdits": {
+    "texte": "Habitation sauf gardiennage ; camping sauf UFa ; carrières ; constructions agricoles ; hébergement hôtelier et touristique ; nouvelles surfaces de vente commerciales",
+    "pages": [
+      38
+    ]
+  },
+  "conditions": {
+    "texte": "Logement de direction, surveillance ou gardiennage intégré au bâtiment principal ; habitations existantes : extension jusqu'à 200 m² de surface de plancher au total, un logement supplémentaire au plus, bâtiments de moins de 40 m² exclus ; showrooms accessoires 30 % de l'emprise de la construction principale et 200 m² au plus ; UFa : habitat des gens du voyage",
+    "pages": [
+      38
+    ]
+  },
+  "emprise": {
+    "regle": "CES 0,6",
+    "max_pct": 60,
+    "page": 40
+  },
+  "hauteur": {
+    "max_m": 15,
+    "relative": "Hauteur relative en plus de la hauteur absolue : tout point de la construction à une distance de l'alignement opposé au moins égale à sa hauteur",
+    "pages": [
+      40,
+      41
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement ; à défaut d'indication, alignement à 4 m de l'axe ; pan coupé de 5 m aux carrefours",
+    "min_m": 5,
+    "page": 40
+  },
+  "limites_separatives": {
+    "regle": "UF et UFb : 4 m minimum, ou en limite avec mur coupe-feu si la limite n'est pas contiguë à une zone d'habitation (sinon distance au moins égale à la hauteur) ; UFa : implantation libre des habitations des gens du voyage",
+    "min_m": 4,
+    "page": 40
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "Haies vives, grillages ou claire-voie avec ou sans mur bahut, 2 m maximum ; autres clôtures admises ou imposées selon la nature de l'occupation",
+    "page": 41
+  },
+  "stationnement": {
+    "texte": "1 place pour 3 emplois, plus livraisons, visiteurs et manoeuvres",
+    "page": 42
+  },
+  "vigilance": [
+    "Maison neuve impossible : seul un logement de gardiennage intégré au bâtiment principal est admis.",
+    "Extension d'une habitation existante possible jusqu'à 200 m² de surface de plancher au total.",
+    "Routes départementales (DG p.9-10) : reculs propres, obstacles latéraux (poteaux de clôture non fusibles) à 7 m du bord de chaussée ou 4 m derrière une glissière, portail à 5 m du bord de chaussée ; vérifier auprès du Département."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum de l'alignement",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m minimum ou en limite avec mur coupe-feu hors limite d'une zone d'habitation (sinon L=H)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        40
+      ],
+      "hauteur_max_m": [
+        41
+      ],
+      "recul_voie_min_m": [
+        40
+      ],
+      "limites_retrait_min_m": [
+        40
+      ],
+      "cloture_voie_max_m": [
+        41
+      ],
+      "cloture_limite_max_m": [
+        41
+      ]
+    },
+    "secteurs": {
+      "UFa": {
+        "habitation_neuve": "conditions",
+        "limites": "implantation libre des habitations des gens du voyage",
+        "limites_retrait_min_m": null
+      },
+      "UFb": {}
+    }
+  }
+}

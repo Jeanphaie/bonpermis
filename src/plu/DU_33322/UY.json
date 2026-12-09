@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (71 pages, aucune page OCR). Pages = pages du PDF (identiques à la pagination « Page N sur 71 »). Lus : règles générales p. 6 à 8, chapitre de la zone en entier (articles 3 et 4 desserte et réseaux non détaillés). La page de garde mentionne une approbation du 27/07/2011 ; le Géoportail date le document du 13/11/2019 (procédure ultérieure non décrite dans le texte).",
+  "document": {
+    "nom": "PLU du Pian-Médoc, règlement écrit",
+    "partition": "DU_33322",
+    "gpu_doc_id": "71d774aa8db825b28c26dac1b261e321",
+    "fichier": "33322_reglement_20191113.pdf",
+    "approbation": "2019-11-13",
+    "communes": [
+      "Le Pian-Médoc"
+    ],
+    "idurba": "33322_PLU_20191113"
+  },
+  "zone": "UY",
+  "commune": "Le Pian-Médoc",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de services et d'activités : UYa commercial, UYb artisanal, UYc industriel (ICPE).",
+    "page": 37
+  },
+  "interdits": {
+    "texte": "Habitation sauf logement de direction ou gardiennage intégré au volume du bâtiment d'activité ; dépôts de ferraille, déchets, camping, caravanes, carrières.",
+    "pages": [
+      37
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "pages": [
+      40
+    ]
+  },
+  "hauteur": {
+    "regle": "secteurs commercial et industriel : 9 m à l'égout dans une première bande de 10 m, 15 m au-delà ; secteur artisanal : 6 m puis 9 m",
+    "mesure": "hauteur mesurée du sol naturel avant travaux à l'égout du toit",
+    "pages": [
+      40
+    ]
+  },
+  "recul_voie": {
+    "regle": "75 m de l'axe des RD 1 et 211 ; 25 m de l'axe des RD 2, 208, 211 ; 10 m (limite ou axe selon la zone) des autres voies ; zone non aedificandi de 25 m depuis l'axe de la voie de desserte ; 20 m aux angles sans accès ; portails à 5 m",
+    "min_m": null,
+    "pages": [
+      38
+    ]
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum ; 20 m des berges ; annexes accolées, ou séparées de 3,50 m de haut au plus à 4 m des limites",
+    "min_m": 4,
+    "pages": [
+      38
+    ]
+  },
+  "clotures": {
+    "texte": "Haies vives au minimum sur voie et en fond de parcelle, doublées ou non de grilles ou grillage avec ou sans mur bahut ; pas de hauteur chiffrée ; portails à 5 m de la voie.",
+    "pages": [
+      40
+    ]
+  },
+  "vigilance": [
+    "Débroussaillement obligatoire de toute la parcelle en zones UA, UB, UC et UY (règlement départemental de protection de la forêt contre l'incendie).",
+    "Articles 14 (COS) encore écrits dans le règlement : le COS n'est plus applicable depuis la loi ALUR (2014) ; ne pas l'opposer.",
+    "Assainissement non collectif : terrain de 800 m² minimum (article 5, règle probablement inapplicable depuis la loi ALUR, à vérifier avec le service instructeur).",
+    "Affouillements et exhaussements limités à 100 m² et 2 m de dénivelé.",
+    "Secteurs « r » (UAr, UBr, UCr, 1AUr) : remontée de nappe, sous-sols et niveaux semi-enterrés interdits, seuil à 40 cm au-dessus du terrain naturel.",
+    "Espaces boisés classés, éléments de paysage et servitudes de mixité sociale reportés au plan de zonage.",
+    "Pas de maison neuve : logement de gardien intégré au bâtiment d'activité seulement."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "zone non aedificandi de 25 m depuis l'axe de la voie de desserte ; 10 m",
+    "limites_retrait_min_m": 4,
+    "limites": "4 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        40
+      ],
+      "limites_retrait_min_m": [
+        38
+      ],
+      "entre_constructions_min_m": [
+        38
+      ]
+    },
+    "secteurs": {
+      "UYa": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "precisions": "9 m à l'égout dans la première bande de 10 m, 15 m au-delà",
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      },
+      "UYb": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "precisions": "6 m à l'égout dans la première bande de 10 m, 9 m au-delà",
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      },
+      "UYc": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "precisions": "9 m à l'égout dans la première bande de 10 m, 15 m au-delà",
+        "pages": {
+          "hauteur_max_m": [
+            40
+          ]
+        }
+      }
+    }
+  }
+}

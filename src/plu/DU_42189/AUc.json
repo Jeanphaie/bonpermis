@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche écrite par un agent à partir du texte extrait du règlement (pas de page OCR). Pages = pages du PDF. Règlement ancien format (articles 1 à 14). Lu : chapitre de la zone en entier, dispositions générales sur les routes départementales (p.9-10).",
+  "document": {
+    "nom": "PLU de Roche-la-Molière, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_42189",
+    "gpu_doc_id": "3c07a237f7913feb3ca55eb1a8881fb9",
+    "fichier": "42189_reglement_20230323.pdf",
+    "approbation": "2023-03-23",
+    "communes": [
+      "Roche-la-Molière"
+    ],
+    "idurba": "42189_PLU_20230323"
+  },
+  "zone": "AUc",
+  "commune": "Roche-la-Molière",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone insuffisamment équipée destinée à l'extension de l'urbanisation par opérations d'ensemble (lotissement, constructions groupées, jumelées ou individuelles), selon les orientations d'aménagement (pièce 3a)",
+    "page": 49
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas listé à l'article AUc 2",
+    "pages": [
+      49
+    ]
+  },
+  "conditions": {
+    "texte": "Habitations individuelles, jumelées ou en bande seulement si conformes aux OAP (pièce 3a), sans bloquer l'évolution de la zone, équipements réalisés et raccordés à la charge de l'opérateur ; extension des maisons existantes jusqu'à 200 m² de surface de plancher au total sans logement supplémentaire ; transformation dans le volume existant ; bâtiments de moins de 40 m² exclus",
+    "pages": [
+      49
+    ]
+  },
+  "emprise": {
+    "regle": "CES 0,30 ; pour les maisons jumelées ou groupées, CES appliqué à la surface privative de chaque logement pouvant aller jusqu'à 0,5",
+    "max_pct": 30,
+    "page": 51
+  },
+  "hauteur": {
+    "max_m": 8,
+    "mesure": "du terrain naturel au sommet, superstructures exclues",
+    "annexes_max_m": 4,
+    "page": 51
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement ; à défaut d'indication au plan, alignement à 4 m de l'axe ; pan coupé de 5 m ; implantations différentes possibles pour des permis groupés (composition de plan masse)",
+    "min_m": 5,
+    "page": 50
+  },
+  "limites_separatives": {
+    "regle": "L = H minimum 4 m, ou en limite si hauteur sur limite de 3,50 m au plus, adossement à une construction voisine en limite, ou maisons en bande ou jumelées",
+    "min_m": 4,
+    "page": 50
+  },
+  "toiture": {
+    "texte": "Pentes de 30 à 50 % ; imitations de matériaux interdites",
+    "page": 52
+  },
+  "clotures": {
+    "max_m": 1.6,
+    "mur_plein_max_m": 0.6,
+    "texte": "1,60 m au plus ; haie vive ou mur bahut de 0,60 m maximum surmonté d'une claire-voie de 1 m maximum. Déblai ou remblai de 2 m au plus, talus à 15 % au plus et pied de talus à 2 m des limites",
+    "page": 52
+  },
+  "stationnement": {
+    "texte": "Habitation individuelle : 2 places par logement sur la propriété",
+    "page": 52
+  },
+  "vigilance": [
+    "Construction neuve seulement compatible avec les OAP (pièce 3a) et avec les équipements à la charge de l'opérateur.",
+    "Piscine à 1 m des limites : non prévue en AUc (règle seulement en UC).",
+    "Routes départementales (DG p.9-10) : reculs propres, obstacles latéraux (poteaux de clôture non fusibles) à 7 m du bord de chaussée ou 4 m derrière une glissière, portail à 5 m du bord de chaussée ; vérifier auprès du Département."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": 8,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 4,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; alignement à 4 m de l'axe à défaut d'indication",
+    "limites_retrait_min_m": 4,
+    "limites": "L=H min 4 m, ou en limite si H sur limite 3,50 m au plus, adossement ou maisons jumelées/en bande",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 1.6,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "interdit",
+    "pente_toit": "30 à 50 %",
+    "stationnement_logement": "2 places par logement individuel",
+    "emprise_texte": "CES 0,30 ; jusqu'à 0,5 de la surface privative pour maisons jumelées ou groupées",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        51
+      ],
+      "hauteur_max_m": [
+        51
+      ],
+      "annexe_hauteur_max_m": [
+        51
+      ],
+      "recul_voie_min_m": [
+        50
+      ],
+      "limites_retrait_min_m": [
+        50
+      ],
+      "cloture_voie_max_m": [
+        52
+      ],
+      "cloture_limite_max_m": [
+        52
+      ],
+      "mur_plein_max_m": [
+        52
+      ]
+    },
+    "secteurs": {}
+  }
+}

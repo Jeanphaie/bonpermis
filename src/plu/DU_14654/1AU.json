@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche écrite par un agent à partir du texte extrait (pas de page OCR). Pages = pages du PDF (2 pages imprimées par page PDF, mise en page à deux colonnes : le texte extrait mélange les colonnes, ordre relu). Le PLU couvre l'ancienne commune de Saint-Pierre-sur-Dives. Lu : chapitre de la zone en entier ; glossaire survolé.",
+  "document": {
+    "nom": "PLU de Saint-Pierre-sur-Dives (Saint-Pierre-en-Auge), règlement écrit, modification de droit commun n°3",
+    "partition": "DU_14654",
+    "gpu_doc_id": "5a38a77837cec92333c6bf40203d595a",
+    "fichier": "14654_reglement_20240620.pdf",
+    "approbation": "2024-06-20",
+    "communes": [
+      "Saint-Pierre-en-Auge"
+    ],
+    "idurba": "14654_PLU_20240620"
+  },
+  "zone": "1AU",
+  "commune": "Saint-Pierre-en-Auge",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone naturelle ouverte à l'urbanisation pour l'extension de la zone UG, à dominante d'habitat, selon les OAP (pièce 2b)",
+    "page": 20
+  },
+  "interdits": {
+    "texte": "Entrepôts et industrie ; constructions agricoles ; dépôts ; carrières ; affouillements et exhaussements non liés aux services publics",
+    "pages": [
+      20
+    ]
+  },
+  "conditions": {
+    "texte": "Urbanisation au fur et à mesure des équipements prévus par les OAP, dans le respect des objectifs de densité et de mixité ; opérations partielles admises si elles ne compromettent pas le reste du secteur (pas de détachement de lots en limite de secteur) ; artisanat et commerces compatibles avec l'habitat",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "emprise": {
+    "regle": "logement : 35 % de l'unité foncière",
+    "max_pct": 35,
+    "page": 22
+  },
+  "hauteur": {
+    "max_m": 14,
+    "egout_max_m": 9,
+    "texte": "3 niveaux au plus non compris les combles ou un attique ; hauteur totale inférieure à 14 m, à l'égout ou à l'acrotère inférieure à 9 m",
+    "page": 22
+  },
+  "recul_voie": {
+    "regle": "3 m minimum de l'alignement des voies automobiles, 5 m pour les parties avec porte de garage ; 3 m de l'axe des chemins pédestres ou cyclables",
+    "min_m": 3,
+    "page": 22
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum ; en limite ou à 2 m si pas de baies en vis-à-vis (vérandas comprises) et si, dans une bande de 4 m, hauteur inférieure à 3 m à l'égout ou à l'acrotère et 5 m au faîtage",
+    "min_m": 2,
+    "page": 22
+  },
+  "entre_constructions": {
+    "regle": "4 m, réduits à 2 m sans baies en vis-à-vis ; pas de minimum avec une piscine couverte de moins de 1,80 m",
+    "page": 22
+  },
+  "toiture": {
+    "texte": "Couvertures des constructions avec combles de couleur sombre ; toitures végétalisées, terrasses ou non, autorisées ; panneaux solaires autorisés",
+    "page": 23
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "2 m au total ; sur voies, clôtures pleines limitées à 1 m ; en limite d'espace agricole ou naturel : haie d'essences locales doublée ou non de lisses ou grillage ; chaque opération fixe un type de clôture commun",
+    "page": 23
+  },
+  "stationnement": {
+    "texte": "2 places par logement en extérieur, réductibles à 1 place (F1, F2) et 1,5 place (F3) ; places non closes sur le devant des parcelles",
+    "page": 23
+  },
+  "espaces_libres": {
+    "texte": "Opérations de logements : 10 % d'espaces verts communs dont 400 m² d'un seul tenant ; 1 arbre pour 6 places ; haies et espace vert le long de la RD511 et des lisières",
+    "page": 24
+  },
+  "vigilance": [
+    "Construction seulement dans le cadre des OAP (pièce 2b) et au rythme des équipements.",
+    "Aucun accès privatif sur la RD511.",
+    "Retrait en limite : 4 m en règle générale, 2 m ou en limite seulement pour des volumes bas sans baies."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 35,
+    "hauteur_max_m": 14,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": "3 niveaux plus combles ou attique",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 3,
+    "recul_voie": "3 m min, 5 m devant une porte de garage",
+    "limites_retrait_min_m": 2,
+    "limites": "4 m min ; en limite ou à 2 m pour une partie sans baies de moins de 3 m à l'égout et 5 m au faîtage dans la bande de 4 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement (1 pour F1/F2, 1,5 pour F3)",
+    "precisions": "sur voie, clôtures pleines limitées à 1 m",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        22
+      ],
+      "hauteur_max_m": [
+        22
+      ],
+      "hauteur_egout_max_m": [
+        22
+      ],
+      "recul_voie_min_m": [
+        22
+      ],
+      "limites_retrait_min_m": [
+        22
+      ],
+      "cloture_voie_max_m": [
+        23
+      ],
+      "cloture_limite_max_m": [
+        23
+      ],
+      "mur_plein_max_m": [
+        23
+      ]
+    },
+    "secteurs": {}
+  }
+}

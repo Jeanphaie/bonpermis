@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) à partir du texte extrait du règlement écrit, pages citées = pages du PDF.",
+  "document": {
+    "nom": "PLU de La Fare-les-Oliviers, règlement mis à jour (modification n°9)",
+    "partition": "DU_13037",
+    "gpu_doc_id": "21de5f07fccd79390b92ae6641fde12e",
+    "fichier": "13037_reglement_20221006.pdf",
+    "approbation": "2022-10-06",
+    "communes": [
+      "La Fare-les-Oliviers"
+    ],
+    "idurba": "13037_PLU_20221006"
+  },
+  "zone": "UC",
+  "commune": "La Fare-les-Oliviers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat individuel prédominant ; zone concernée par le risque inondation et partiellement par l'aléa feu de forêt (secteurs UCf1 et UCf2)",
+    "page": 61
+  },
+  "interdits": {
+    "texte": "Industrie, agriculture, entrepôts, carrières, dépôts de véhicules, camping, caravanes, HLL, ICPE (sauf vie de quartier), ERP à la distance fixée à l'article 6 des dispositions générales",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement sauf indication au plan ; piscines à 1 m, locaux techniques à 2 m",
+    "min_m": 4,
+    "page": 64
+  },
+  "limites_separatives": {
+    "regle": "3 m minimum ; abri de jardin ou local technique de piscine de 10 m² et 3,50 m en limite (une seule annexe) ; bassins à 1 m",
+    "min_m": 3,
+    "page": 64
+  },
+  "entre_constructions": {
+    "regle": "Piscine ou bassin : 5 m minimum (10 m conseillés) de tout bâtiment, sauf étude de sol prouvant l'absence d'argiles (PPR retrait-gonflement des argiles).",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 65
+  },
+  "hauteur": {
+    "regle": "7 m à l'égout du toit depuis le sol naturel",
+    "max_m": 7,
+    "page": 65
+  },
+  "toiture": {
+    "texte": "Tuiles rondes ou canal (habitation hors annexes et vérandas), pente 25 à 35 %, toitures noires interdites, trois pans proscrits, quatre pans à éviter, terrasses tropéziennes interdites ; toitures terrasses accessibles de plain-pied admises sur 20 % de l'emprise au plus, avec rambardes maçonnées ; toiture terrasse possible si qualité architecturale",
+    "pages": [
+      65,
+      66
+    ]
+  },
+  "clotures": {
+    "texte": "Clôtures et portails de formes simples, hauteur visible 2 m maximum, aspect fini, mur bahut possible ; transparence hydraulique obligatoire, haies conseillées ; portails reculés d'au moins 5 m de l'alignement avec pans coupés (5 m x 4 m) sauf contrainte validée par le gestionnaire de voirie ; murs et brise-vues enduits deux faces. Sur mur de soutènement de plus de 2 m : clôture de 1 m maximum (sans maçonnerie côté voie) ; soutènement de 2 m au plus côté voie : mur de soutènement + mur de clôture 2 m au total, claire-voie possible jusqu'à 2 m au-dessus.",
+    "max_m": 2,
+    "page": 66
+  },
+  "stationnement": {
+    "texte": "Habitation : 3 places par logement, + 1 place visiteur par logement au-delà de 5 logements ; logement locatif aidé par l'Etat : 1 place par logement ; bureaux 1 place pour 30 m² (40 m² en UB), commerce 1 place pour les 100 premiers m² puis 1 par 50 m².",
+    "page": 68
+  },
+  "espaces_libres": {
+    "texte": "30 % du terrain en pleine terre ; 1 arbre pour 2 places ; EBC au plan",
+    "page": 69
+  },
+  "vigilance": [
+    "Aléa feu de forêt (dispositions générales art. 6, p.9 à 11) : indice f1 = interdiction générale des constructions nouvelles, extensions d'habitations admises sans nouveau logement ; f1p = constructions admises en continuité, urbanisation dense et défendable ; f2 = ERP sensibles et ICPE dangereuses interdits, construction au plus près de la voie et des constructions existantes, terrain défendable.",
+    "UCf1 : aléa feu très fort, constructions nouvelles interdites (maison neuve impossible), extensions sans nouveau logement.",
+    "UCf2 : construction admise au plus près de la voie, terrain défendable.",
+    "Risque inondation : règles du porter à connaissance reprises à l'article 6 des dispositions générales."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m min sauf indication au plan ; piscines 1 m",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m min ; abri ou local piscine de 10 m² et 3,50 m max en limite",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 30,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "25 à 35 %, tuiles rondes ou canal",
+    "stationnement_logement": "3 places par logement (+1 visiteur par logement au-delà de 5)",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        65
+      ],
+      "hauteur_max_m": [
+        65
+      ],
+      "recul_voie_min_m": [
+        64
+      ],
+      "limites_retrait_min_m": [
+        64
+      ],
+      "annexe_hauteur_max_m": [
+        64
+      ],
+      "pleine_terre_min_pct": [
+        69
+      ],
+      "cloture_voie_max_m": [
+        66
+      ],
+      "cloture_limite_max_m": [
+        66
+      ],
+      "piscine_limite_min_m": [
+        64
+      ]
+    },
+    "secteurs": {
+      "UCf1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "precisions": "aléa feu très fort : constructions nouvelles interdites, extension sans nouveau logement (p.9-10)"
+      },
+      "UCf2": {
+        "habitation_neuve": "conditions",
+        "precisions": "aléa feu moyen à fort : implantation au plus près de la voie et des constructions, terrain défendable (p.10-11)"
+      }
+    }
+  }
+}

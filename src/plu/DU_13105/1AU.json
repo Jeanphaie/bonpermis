@@ -1,0 +1,152 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (103 pages, aucune page OCR). Les intitulés d'articles ne figurent pas dans le texte extrait : les règles sont rattachées à leur page. Dispositions générales lues en survol (risques, éléments protégés).",
+  "document": {
+    "nom": "PLU de Sénas, règlement écrit",
+    "partition": "DU_13105",
+    "gpu_doc_id": "4501616dd6befe48bbcf0029e266fb9f",
+    "fichier": "13105_reglement_20250527.pdf",
+    "approbation": "2025-05-27",
+    "communes": [
+      "Sénas"
+    ],
+    "idurba": "13105_PLU_20250527"
+  },
+  "zone": "1AU",
+  "commune": "Sénas",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone non équipée à urbaniser pour du logement : 1AUa Grand Viollet, 1AUb Mon Plaisir, 1AUc Galazon 2, 1AUd Pont de l'Auture (Cul de Peyrol au Géoportail).",
+    "page": 55
+  },
+  "interdits": {
+    "texte": "Hébergement hôtelier, bureaux, commerce, artisanat, industrie, exploitation agricole ou forestière, entrepôt, ICPE soumises à autorisation, camping, PRL, caravanes, HLL, dépôts de véhicules, parcs d'attraction, carrières, photovoltaïque au sol ; tout ce qui ne respecte pas les OAP.",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "admis_sous_conditions": {
+    "texte": "Toute construction conditionnée à l'augmentation de capacité de la station d'épuration. Habitation neuve : respect de l'OAP et opération d'aménagement d'ensemble unique sur tout le secteur ; 30 % de logements aidés en 1AUb, 40 % en 1AUc et 1AUd. Habitation existante : une seule extension de 30 % de la surface de plancher, 200 m² au total.",
+    "pages": [
+      55,
+      56,
+      57
+    ]
+  },
+  "recul_voie": {
+    "regle": "Marges du plan, à défaut 4 m ; piscines à 1 m.",
+    "min_m": 4,
+    "page": 59
+  },
+  "limites_separatives": {
+    "regle": "En limite ou L>=H/2 min 3 m ; 5 m de hauteur dans la bande de 3 m sauf adossement ; piscines à 1 m.",
+    "min_m": 3,
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "hors piscines",
+    "page": 60
+  },
+  "hauteur": {
+    "max_m": 7,
+    "mesure": "7 m à l'égout (R+1) ; toiture terrasse 9 m à l'acrotère, 10 m si végétalisée (R+2)",
+    "page": 60
+  },
+  "toiture": {
+    "texte": "Couvertures en tuiles rondes ou canal ; toitures terrasses autorisées si végétalisées ou si la construction remplit des critères de performance énergétique ou porte des équipements d'énergie renouvelable ; photovoltaïque intégré ou en surimposition. Enduits naturels, teintes pastel ; climatiseurs non visibles du domaine public.",
+    "pages": [
+      61
+    ]
+  },
+  "clotures": {
+    "texte": "Mur enduit, ou mur bahut enduit de 0,80 m au plus surmonté d'une grille ou d'un grillage (haie possible), ou grille ou grillage doublé d'une haie ; 1,60 m au plus sur voie, 2 m au plus en limite séparative ; murs enduits des deux côtés ; brise-vues en matériaux naturels seulement (toiles, bâches, panneaux bois rigides, canisses plastique interdits).",
+    "pages": [
+      61,
+      62
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement, 1 par logement aidé, 1 place visiteur pour 5 logements ; vélos 1 m² par logement.",
+    "pages": [
+      62,
+      63
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Un arbre par 50 m² ; 20 % des espaces libres en espaces verts.",
+    "page": 63
+  },
+  "vigilance": [
+    "PPRI basse vallée de la Durance annexé au PLU : dans les secteurs inondables, ses interdictions et prescriptions s'ajoutent au PLU et la hauteur se mesure depuis la cote de référence.",
+    "Portail de propriété à 5 m au moins de la limite de la voie publique, ouvrant sur le domaine privé.",
+    "Canaux et cours d'eau : rien à moins de 8 m de la rive du Moulin de Béal et 4 m des autres canaux (périmètre ASA) ; hors ASA, constructions et clôtures à 4 m au moins de la crête de la cunette.",
+    "Zonage d'assainissement pluvial (annexe 6.10.6) à respecter ; éléments de paysage et monuments repérés au plan (L151-19 et L151-23).",
+    "Pas de maison individuelle isolée : opération d'ensemble unique sur la totalité du secteur, compatible avec l'OAP, et ouverture conditionnée à l'extension de la station d'épuration.",
+    "Libellé Géoportail de 1AUd : « Cul de Peyrol » ; le règlement parle de « Pont de l'Auture »."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ou marges de recul du plan ; piscines à 1 m",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L>=H/2 (égout) min 3 m ; dans la bande de 3 m, 5 m de hauteur totale au plus sauf adossement ; piscines à 1 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "tuiles rondes ou canal",
+    "stationnement_logement": "2 places par logement (1 pour logement locatif aidé) ; 1 place visiteur pour 5 logements",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        60
+      ],
+      "hauteur_max_m": [
+        60
+      ],
+      "recul_voie_min_m": [
+        59
+      ],
+      "limites_retrait_min_m": [
+        59,
+        60
+      ],
+      "cloture_voie_max_m": [
+        62
+      ],
+      "cloture_limite_max_m": [
+        62
+      ],
+      "piscine_limite_min_m": [
+        59,
+        60
+      ]
+    },
+    "secteurs": {
+      "1AUa": {},
+      "1AUb": {},
+      "1AUc": {},
+      "1AUd": {}
+    }
+  }
+}

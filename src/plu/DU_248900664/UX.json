@@ -1,0 +1,111 @@
+{
+  "_doc": "Fiche écrite par un agent à partir du texte extrait (aucune page OCR). Pages = pages du PDF (pagination imprimée décalée de 1). Lu : chapitre de la zone en entier. Règles identiques pour toutes les communes, sauf mentions nommées reprises dans la fiche : pas de variante communale.",
+  "document": {
+    "nom": "PLUi de la Communauté de communes de la Vanne et du Pays d'Othe, règlement (modification approuvée en juillet 2025)",
+    "partition": "DU_248900664",
+    "gpu_doc_id": "755042f805b919c694a3b09eb6eefb11",
+    "fichier": "248900664_reglement_20250717.pdf",
+    "approbation": "2025-07-17",
+    "communes": [
+      "Arces-Dilo",
+      "Bagneaux",
+      "Bœurs-en-Othe",
+      "Cérilly",
+      "Cerisiers",
+      "Les Clérimois",
+      "Coulours",
+      "Courgenay",
+      "Flacy",
+      "Foissy-sur-Vanne",
+      "Fournaudin",
+      "Lailly",
+      "Molinons",
+      "Pont-sur-Vanne",
+      "La Postolle",
+      "Saint-Maurice-aux-Riches-Hommes",
+      "Les Sièges",
+      "Les Vallées de la Vanne",
+      "Vaudeurs",
+      "Vaumort",
+      "Villechétive",
+      "Villeneuve-l'Archevêque"
+    ],
+    "idurba": "248900664_PLUi_20250717"
+  },
+  "zone": "UX",
+  "commune": "PLUi de la Vanne et du Pays d'Othe (22 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques ; secteurs UXs (assainissement autonome) et UXa (industrie nouvelle interdite, « logement autorisé » selon la vocation de zone)",
+    "page": 28
+  },
+  "conditions": {
+    "texte": "Logement seulement s'il est nécessaire à l'activité (gardiennage) et intégré au bâtiment d'activité ; UXa : seules les extensions des industries existantes ; commerces de 300 m² au plus hors pôles",
+    "pages": [
+      29
+    ]
+  },
+  "hauteur": {
+    "max_m": 18,
+    "page": 30
+  },
+  "recul_voie": {
+    "regle": "recul de 2 m imposé par rapport à l'alignement",
+    "min_m": 2,
+    "page": 30
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait, sans distance chiffrée",
+    "page": 30
+  },
+  "vigilance": [
+    "Maison neuve impossible en UX : seul un logement de gardiennage intégré au bâtiment d'activité est admis.",
+    "UXa : la vocation de zone dit « logement autorisé » mais l'article UX 2 le limite au gardiennage : à faire confirmer.",
+    "Risque inondation (étude IPSEAU, figurés au plan) : aléa fort et axes de ruissellement inconstructibles (sauf équipements publics) ; aléa moyen : plancher au-dessus de la cote de référence ou à 1 m du terrain naturel, emprise limitée à 150 m² par unité foncière, extension de logement limitée à 25 m², annexes 50 m² cumulés ; aléa faible : pas de sous-sol et plancher au-dessus des plus hautes eaux connues (0,50 m à défaut). Sous-sols interdits en bordure de cours d'eau et dans la vallée de la Vanne."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 18,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 2,
+    "recul_voie": "2 m de l'alignement",
+    "limites_retrait_min_m": null,
+    "limites": "en limite ou en retrait",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        30
+      ],
+      "recul_voie_min_m": [
+        30
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "habitation_neuve": null,
+        "precisions": "vocation de zone : logement autorisé ; article UX 2 : gardiennage seulement (contradiction)"
+      },
+      "UXs": {
+        "precisions": "assainissement autonome autorisé"
+      }
+    }
+  }
+}

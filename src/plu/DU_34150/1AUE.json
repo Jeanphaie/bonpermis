@@ -1,0 +1,141 @@
+{
+  "_doc": "Fiche zone 1AUE établie par Claude (agent) à partir du texte extrait du règlement écrit, pages citées = pages du PDF.",
+  "document": {
+    "nom": "PLU de Marseillan, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_34150",
+    "gpu_doc_id": "266a21dee00cd9d150930699daed1d15",
+    "fichier": "34150_reglement_20241029.pdf",
+    "approbation": "2024-10-29",
+    "communes": [
+      "Marseillan"
+    ],
+    "idurba": "34150_PLU_20241029"
+  },
+  "zone": "1AUE",
+  "commune": "Marseillan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques : 1AUEa (activités liées à l'agriculture), 1AUEb (extensions de zone d'activités, sous-secteur 1AUEb1 de logements liés aux activités), 1AUEc (ZACOM, grands commerces), 1AUEd (cave coopérative, tertiaire)",
+    "page": 79
+  },
+  "interdits": {
+    "texte": "Habitation y compris logements de fonction, sauf en 1AUEb1 ; commerces de plus de 1 000 m² hors 1AUEc",
+    "page": 79
+  },
+  "conditions": {
+    "texte": "Opérations d'ensemble et OAP ; 1AUEb1 : logements liés aux activités économiques",
+    "page": 80
+  },
+  "recul_voie": {
+    "regle": "5 m minimum (limites extérieures des opérations)",
+    "min_m": 5,
+    "page": 83
+  },
+  "limites_separatives": {
+    "regle": "3 m minimum (limites extérieures), en limite avec murs coupe-feu",
+    "min_m": 3,
+    "page": 83
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 83
+  },
+  "hauteur": {
+    "regle": "11 m (1AUEa, 1AUEb) ; 12 m (1AUEc, 1AUEd), 16 m pour la cave coopérative",
+    "page": 84
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre",
+    "page": 86
+  },
+  "vigilance": [
+    "Maison neuve impossible ; en 1AUEb1 seulement des logements liés aux activités."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min sur les limites extérieures des opérations",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        83
+      ],
+      "recul_voie_min_m": [
+        83
+      ],
+      "limites_retrait_min_m": [
+        83
+      ],
+      "pleine_terre_min_pct": [
+        86
+      ]
+    },
+    "secteurs": {
+      "1AUEa": {
+        "hauteur_max_m": 11,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ]
+        }
+      },
+      "1AUEb": {
+        "hauteur_max_m": 11,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ]
+        }
+      },
+      "1AUEb1": {
+        "hauteur_max_m": 11,
+        "habitation_neuve": "conditions",
+        "precisions": "logements liés aux activités économiques (p.80)",
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ]
+        }
+      },
+      "1AUEc": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ]
+        }
+      },
+      "1AUEd": {
+        "hauteur_max_m": 12,
+        "precisions": "16 m pour la cave coopérative",
+        "pages": {
+          "hauteur_max_m": [
+            84
+          ]
+        }
+      }
+    }
+  }
+}

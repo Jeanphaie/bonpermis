@@ -1,0 +1,132 @@
+{
+  "_doc": "Fiche zone UC établie par Claude (agent) à partir du texte extrait du règlement écrit, pages citées = pages du PDF.",
+  "document": {
+    "nom": "PLU de Marseillan, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_34150",
+    "gpu_doc_id": "266a21dee00cd9d150930699daed1d15",
+    "fichier": "34150_reglement_20241029.pdf",
+    "approbation": "2024-10-29",
+    "communes": [
+      "Marseillan"
+    ],
+    "idurba": "34150_PLU_20241029"
+  },
+  "zone": "UC",
+  "commune": "Marseillan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat individuel de densité modérée (lotissements récents) ; secteur UCp = Marseillan-plage",
+    "page": 25
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts, agriculture, carrières, nouveaux campings et PRL, caravanes, HLL",
+    "page": 25
+  },
+  "conditions": {
+    "texte": "Logements sociaux : 0 % jusqu'à 5 logements, 50 % de 6 à 10, 35 % au-delà de 10. OAP Extensions urbaines Ouest à respecter.",
+    "page": 26
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'emprise des voies sauf indication au plan ; alignement admis pour construction de 3 m à l'égout et 5 m de long, adossement à l'existant, opération d'ensemble, surélévation à l'alignement en UCp. Piscines admises dans les marges de recul si bassin enterré à 1 m au moins des limites.",
+    "min_m": 5,
+    "page": 29
+  },
+  "limites_separatives": {
+    "regle": "L = H/2 (hauteur à l'égout), 3 m minimum ; en limite si 4 m de haut au plus sur 10 m de long, adossement, accord de voisins, opération d'ensemble, surélévation en UCp ; piscines à 1 m",
+    "min_m": 3,
+    "page": 30
+  },
+  "emprise": {
+    "max_pct": 60,
+    "page": 31
+  },
+  "hauteur": {
+    "max_m": 6.5,
+    "regle": "6,50 m à l'égout ou base de l'acrotère (R+1) ; stationnement semi-enterré 1,50 m au plus hors sol",
+    "page": 31
+  },
+  "toiture": {
+    "texte": "Tuiles : pente 30 à 35 % au plus ; toitures terrasses admises",
+    "page": 32
+  },
+  "clotures": {
+    "texte": "Clôtures en harmonie avec les clôtures voisines, 1,80 m maximum ; murs non traditionnels enduits deux faces ; en zone inondable transparence hydraulique (pas de clôture pleine sous la cote PHE).",
+    "max_m": 1.8,
+    "page": 32
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 60 m² de surface de plancher, 1 place minimum par logement, + 1 place visiteur par tranche de 250 m² ; logement aidé 1 place ; 25 m² par place ; accès directs multiples sur la voie interdits",
+    "page": 33
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre ou plantée ; 1 arbre pour 4 places",
+    "page": 34
+  },
+  "vigilance": [
+    "PPRI de Marseillan (25/01/2012 : inondation fluviale, submersion marine, déferlement) repéré au plan de zonage : son règlement (pièce 6.4) prime et s'ajoute ; clôtures transparentes aux écoulements sous la cote des plus hautes eaux.",
+    "Commune littorale (étang de Thau, mer) : loi Littoral, espaces proches du rivage.",
+    "Logements sociaux imposés dès 6 logements."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 6.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min sauf plan ; piscines enterrées 1 m",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; en limite si 4 m de haut et 10 m de long max",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "autorise",
+    "pente_toit": "tuiles 30 à 35 % max",
+    "stationnement_logement": "1 place par 60 m² de surface de plancher, 1 min par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        31
+      ],
+      "hauteur_max_m": [
+        31
+      ],
+      "recul_voie_min_m": [
+        29
+      ],
+      "limites_retrait_min_m": [
+        30
+      ],
+      "pleine_terre_min_pct": [
+        34
+      ],
+      "cloture_voie_max_m": [
+        32
+      ],
+      "cloture_limite_max_m": [
+        32
+      ],
+      "piscine_limite_min_m": [
+        29,
+        30
+      ]
+    },
+    "secteurs": {
+      "UCp": {
+        "precisions": "Marseillan-plage : surélévation d'un étage admise à l'alignement et en limite sur l'existant (p.29-30)"
+      }
+    }
+  }
+}

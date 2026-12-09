@@ -1,0 +1,145 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement écrit (103 pages, aucune page OCR). Les intitulés d'articles ne figurent pas dans le texte extrait : les règles sont rattachées à leur page. Dispositions générales lues en survol (risques, éléments protégés).",
+  "document": {
+    "nom": "PLU de Sénas, règlement écrit",
+    "partition": "DU_13105",
+    "gpu_doc_id": "4501616dd6befe48bbcf0029e266fb9f",
+    "fichier": "13105_reglement_20250527.pdf",
+    "approbation": "2025-05-27",
+    "communes": [
+      "Sénas"
+    ],
+    "idurba": "13105_PLU_20250527"
+  },
+  "zone": "1AUE",
+  "commune": "Sénas",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation économique : 1AUEa Les Saurins, 1AUEb abords de la RD7N, 1AUEc Les Fourques.",
+    "page": 64
+  },
+  "interdits": {
+    "texte": "Habitation (sauf extension en 1AUEc), hébergement hôtelier, exploitation agricole ou forestière, camping, HLL, dépôts de véhicules, carrières, photovoltaïque au sol ; en 1AUEa et 1AUEb commerce, ICPE et parcs de stationnement ouverts au public ; en 1AUEb bureaux.",
+    "pages": [
+      64,
+      65
+    ]
+  },
+  "admis_sous_conditions": {
+    "texte": "1AUEa et 1AUEb : respect de l'OAP. 1AUEb : une extension de 30 % des bureaux et commerces existants. 1AUEc : une extension des habitations existantes de 30 %, 120 m² au total.",
+    "page": 65
+  },
+  "recul_voie": {
+    "regle": "Marges du plan, à défaut 4 m (1AUEa, 1AUEb) ou 10 m (1AUEc).",
+    "page": 67
+  },
+  "limites_separatives": {
+    "regle": "L>=H/2 min 5 m ; en limite si adossement.",
+    "min_m": 5,
+    "page": 68
+  },
+  "emprise": {
+    "max_pct": 70,
+    "page": 68
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "15 m au faîtage, 12 m à l'égout, 13 m à l'acrotère (14 m végétalisée) ; 1AUEa : hauteur limitée pour garder le cône de vue sur les monts de Vaucluse (OAP)",
+    "pages": [
+      68,
+      69
+    ]
+  },
+  "clotures": {
+    "texte": "Sur voie : 1AUEa et 1AUEb grillage ou panneaux rigides de 2 m au plus doublés de haies ; 1AUEc mur bahut de 0,80 m au plus avec grillage ou grillage seul, 2 m au total. En limite : grille ou grillage, 2 m.",
+    "page": 69
+  },
+  "vigilance": [
+    "PPRI basse vallée de la Durance annexé au PLU : dans les secteurs inondables, ses interdictions et prescriptions s'ajoutent au PLU et la hauteur se mesure depuis la cote de référence.",
+    "Portail de propriété à 5 m au moins de la limite de la voie publique, ouvrant sur le domaine privé.",
+    "Canaux et cours d'eau : rien à moins de 8 m de la rive du Moulin de Béal et 4 m des autres canaux (périmètre ASA) ; hors ASA, constructions et clôtures à 4 m au moins de la crête de la cunette.",
+    "Zonage d'assainissement pluvial (annexe 6.10.6) à respecter ; éléments de paysage et monuments repérés au plan (L151-19 et L151-23).",
+    "Zone d'activités : pas de logement neuf ; 1AUEb en partie dans le périmètre de protection éloignée du captage de la Cabre."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 12,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "4 m en 1AUEa et 1AUEb, 10 m en 1AUEc, ou marges du plan",
+    "limites_retrait_min_m": 5,
+    "limites": "L>=différence d'altitude/2 min 5 m ; en limite si adossement",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        68
+      ],
+      "hauteur_max_m": [
+        68
+      ],
+      "hauteur_egout_max_m": [
+        68
+      ],
+      "limites_retrait_min_m": [
+        68
+      ],
+      "cloture_voie_max_m": [
+        69
+      ],
+      "cloture_limite_max_m": [
+        69
+      ]
+    },
+    "secteurs": {
+      "1AUEa": {
+        "recul_voie_min_m": 4,
+        "pages": {
+          "recul_voie_min_m": [
+            67
+          ]
+        }
+      },
+      "1AUEb": {
+        "recul_voie_min_m": 4,
+        "pages": {
+          "recul_voie_min_m": [
+            67
+          ]
+        }
+      },
+      "1AUEc": {
+        "recul_voie_min_m": 10,
+        "extension_habitation": "conditions",
+        "mur_plein_max_m": 0.8,
+        "pages": {
+          "recul_voie_min_m": [
+            67
+          ],
+          "mur_plein_max_m": [
+            69
+          ]
+        }
+      }
+    }
+  }
+}

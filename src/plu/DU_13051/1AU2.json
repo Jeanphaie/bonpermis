@@ -1,0 +1,109 @@
+{
+  "_doc": "Fiche établie par Claude (agent) le 09/12/2026 à partir du texte extrait du règlement (119 pages). Lu : sommaire, titre I (dispositions générales, pages 6 à 55, risques inondation et feu de forêt survolés article par article), chapitre de la zone en entier. Pages OCR du règlement : 5 et 33 à 42 (dispositions feu de forêt, accessibilité et matériaux), non utilisées pour les chiffres. Hauteurs mesurées du point le plus bas de chaque façade (terrain naturel avant travaux) à l'égout du toit ou au plancher de l'acrotère (p.51) ; majorations possibles +30 % (exemplarité énergétique) et logements sociaux, cumul plafonné à 50 % (p.52).",
+  "document": {
+    "nom": "PLU de Lançon-Provence, règlement écrit (modification n°4)",
+    "partition": "DU_13051",
+    "gpu_doc_id": "87b47895511652c807d1bbce32727827",
+    "idurba": "13051_PLU_20250603",
+    "fichier": "13051_reglement_20250603.pdf",
+    "communes": [
+      "Lançon-Provence"
+    ]
+  },
+  "zone": "1AU2",
+  "commune": "Lançon-Provence",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser pour équipements publics ou d'intérêt collectif sportifs ou scolaires : 1AU2a (collège, entrée de ville Nord), 1AU2b (scolaire, le long de la RD19). Indice feu de forêt F1P sur toute la zone.",
+    "page": 88
+  },
+  "interdits": {
+    "texte": "Toute construction incompatible avec la vocation d'équipements, toute construction sans réseaux, caravanes, camping, HLL, carrières, installations classées.",
+    "page": 88
+  },
+  "admis_sous_conditions": {
+    "texte": "Habitation seulement en logement de fonction nécessaire au gardiennage des équipements ; équipements d'intérêt collectif prévus.",
+    "page": 89
+  },
+  "emprise": {
+    "regle": "selon les principes de l'OAP",
+    "page": 89
+  },
+  "hauteur": {
+    "regle": "1AU2a : adaptée aux besoins, précisions dans l'OAP ; 1AU2b : 11 m à l'égout ou à l'acrotère",
+    "pages": [
+      89,
+      90
+    ]
+  },
+  "recul_voie": {
+    "regle": "pas de règle hors reculs imposés au plan",
+    "page": 89
+  },
+  "limites_separatives": {
+    "regle": "non réglementé",
+    "page": 89
+  },
+  "clotures": {
+    "max_m": 2.5,
+    "types": "forme simple, 2,50 m au plus",
+    "page": 90
+  },
+  "vigilance": [
+    "Zones inondables (article 5.1, p.8 à 29) : règles des zones rouge, orange, jaune, bleu clair, marron reportées au plan ; elles priment sur le règlement de zone (clôtures 3 fils ou grillage à large maille, emprise limitée à 30 % de la partie inondable en zones rouge et marron foncé, plancher à la cote de référence). Vérifier le plan.",
+    "Hauteur mesurée à l'égout ou à l'acrotère depuis le point le plus bas de chaque façade (p.51). Servitudes aéronautiques T5 et PT2 pouvant limiter les hauteurs (p.55), PEB des aérodromes de Salon et Marignane (p.54-55).",
+    "Mixité sociale (p.8) : dans toutes les zones U et AU, 30 % de logements sociaux dès 800 m² de surface de plancher de logements ; 50 % dans les secteurs hachurés en rose.",
+    "Piscines (bassins couverts par un abri de moins de 1,80 m ou non couverts) et locaux techniques de moins de 10 m² : non soumis aux règles de recul par rapport aux voies et aux limites (p.51). Rejet des eaux de piscine interdit dans le réseau d'eaux usées (p.49).",
+    "Eaux pluviales (p.50) : rétention obligatoire de 850 m3 par hectare imperméabilisé, débit de fuite 15 l/s/ha.",
+    "Coefficient de biotope (CBS) défini p.53 ; il ne figure pas dans regles.pleine_terre_min_pct sauf quand le texte fixe aussi un pourcentage de pleine terre.",
+    "Pas de maison : seul un logement de fonction pour le gardiennage des équipements est admis."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        90
+      ],
+      "cloture_limite_max_m": [
+        90
+      ]
+    },
+    "secteurs": {
+      "1AU2aF1P": {},
+      "1AU2bF1P": {
+        "hauteur_max_m": 11,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            90
+          ]
+        }
+      }
+    }
+  }
+}

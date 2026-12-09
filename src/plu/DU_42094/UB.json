@@ -1,0 +1,118 @@
+{
+  "_doc": "Pages = pages du PDF. Le PDF assemble : p.1 à 16 pages image sans texte extrait (cachets de préfecture seuls), p.17 à 101 règlement « après modification » (version retenue, avec zones 1AU), p.102 à 169 ancien règlement sans zones 1AU (non utilisé). Pages OCR utilisées : 17 à 35 (dispositions générales, dont aspect et clôtures DG 13) et 59 à 79 (UE, 1AUe, 1AUc, 2AU). Lu : zone UB p.42 à 49.",
+  "document": {
+    "nom": "PLU de Feurs, règlement écrit (version après modification)",
+    "partition": "DU_42094",
+    "gpu_doc_id": "e64531fb89102f9e153ab1586c7f691c",
+    "idurba": "42094_PLU_20240923",
+    "fichier": "42094_reglement_20240923.pdf",
+    "approbation": "2024-09-23",
+    "communes": [
+      "Feurs"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Feurs",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Transition entre centre et extensions, habitat et équipements ; UB1 habitat collectif et renouvellement urbain ; UBi secteur inondable du Pont de la Loire.",
+    "page": 42
+  },
+  "interdits": {
+    "texte": "Agriculture, ICPE soumises à autorisation, industrie (sauf extension), entrepôts de plus de 100 m², camping, dépôts. UBi : avis des services hydrauliques de l'État.",
+    "page": 42
+  },
+  "recul_voie": {
+    "regle": "Sauf indication au plan et en UB1 : façade dans une bande de 0 à 5 m de l'alignement jusqu'à 12 m de haut, recul supplémentaire de 3 m au-delà. Secteurs repérés au plan : à l'alignement, ou recul strict de 15,50 m de l'axe de la rue de la Loire. Second front bâti libre. Piscines à 1 m.",
+    "pages": [
+      43,
+      44,
+      45
+    ]
+  },
+  "limites_separatives": {
+    "regle": "Bande de 20 m : sur une limite latérale au moins et H/2 minimum 3 m des autres. Au-delà : H/2 minimum 3 m, ou en limite avec 4 m de haut au plus (adossement, bande ou jumelé jusqu'à 15 m).",
+    "min_m": 3,
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "hauteur": {
+    "texte": "15 m à l'égout ou à l'acrotère au point le plus bas du terrain naturel.",
+    "max_m": 15,
+    "page": 47
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "1,80 m au plus ; grillage avec haie, mur bas de 0,40 à 1 m surmonté d'une grille, ou mur haut enduit comme la construction.",
+    "page": 34
+  },
+  "stationnement": {
+    "texte": "Adapté à l'usage, pas de ratio chiffré.",
+    "page": 48
+  },
+  "vigilance": [
+    "Pages 1 à 16 du PDF non lisibles (images) : contenu inconnu, peut-être la notice de la modification de 2024 ; à vérifier.",
+    "Aspect (DG 13, pages OCR 30 à 35) : toits à 2 versants minimum entre 30 et 50 % (20 à 50 % pour les annexes de moins de 20 m²), tuile rouge ; toits terrasses seulement pour architecture contemporaine ou énergies renouvelables ; chiens assis et jacobines interdits ; enduits blancs ou vifs interdits, nuancier en mairie ; périmètre de monument historique : prescriptions de l'ABF.",
+    "Clôtures soumises à déclaration préalable (délibération du 26 mars 2009) ; clôtures pleines interdites en zone inondable.",
+    "Constructions à 5 m minimum des berges des cours d'eau et fossés (DG 12, p.29).",
+    "Annexes admises seulement sur un terrain déjà bâti d'une habitation, 40 m² d'emprise cumulée au plus, piscine exclue.",
+    "Recul en UB : bande de 0 à 5 m (recul maximal), sauf prescriptions du plan.",
+    "Maison neuve et extension possibles (UBi soumis à avis hydraulique)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "façade dans une bande de 0 à 5 m (recul maximal) ; alignement ou 15,50 m de l'axe de la rue de la Loire selon le plan",
+    "limites_retrait_min_m": 3,
+    "limites": "bande de 20 m : sur une limite + H/2 min 3 m ; au-delà H/2 min 3 m ou en limite 4 m de haut",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "2 versants, 30 à 50 %, tuile rouge",
+    "stationnement_logement": "adapté au projet, pas de ratio",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        47
+      ],
+      "limites_retrait_min_m": [
+        45
+      ],
+      "cloture_voie_max_m": [
+        34
+      ],
+      "cloture_limite_max_m": [
+        34
+      ],
+      "piscine_limite_min_m": [
+        46
+      ]
+    },
+    "secteurs": {
+      "UB1": {},
+      "UBi": {
+        "habitation_neuve": "conditions",
+        "precisions": "avis des services hydrauliques ; clôtures pleines interdites"
+      }
+    }
+  }
+}

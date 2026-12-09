@@ -1,0 +1,152 @@
+{
+  "_doc": "Fiche écrite par un agent à partir du texte extrait (pas de page OCR dans le règlement). Pages = pages du PDF. Les schémas de hauteur ne sont pas lus. Lu : chapitre du secteur (articles 1 à 6, article 4 en partie : toitures et clôtures), dispositions générales chapitre 4 (stationnement p.41-43).",
+  "document": {
+    "nom": "PLU de Guipry-Messac, règlement littéral (révisions allégées n°1 à 4 approuvées le 29/09/2026)",
+    "partition": "DU_35176",
+    "gpu_doc_id": "af16cc7aeedec72712cf6d07d6ab29fb",
+    "fichier": "35176_reglement_20260929.pdf",
+    "approbation": "2026-09-29",
+    "communes": [
+      "Guipry-Messac"
+    ],
+    "idurba": "35176_PLU_20260929"
+  },
+  "zone": "Uab",
+  "commune": "Guipry-Messac",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités industrielles : Uab1 Courbouton, Uab2 Fosse Rouge Est et cidrerie, Uab3 Pelouaille et Bonabry Nord, Uab4 Clos de la Barre, Uab5 rue du Liriot ; Uab2i et Uab5i soumis aussi au PPRi",
+    "page": 134
+  },
+  "conditions": {
+    "texte": "Logement de direction ou surveillance intégré au bâtiment d'activité (sous-secteurs Uab1 et Uab4) ; règles propres à chaque sous-secteur",
+    "pages": [
+      136,
+      137
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 138
+  },
+  "hauteur": {
+    "texte": "Non réglementée en Uab1, Uab2, Uab3 (Pelouaille) et Uab4 ; Uab5 : 11 m à l'égout ou l'acrotère, 16 m au point le plus haut ; Uab3 Bonabry Nord : 10 m et 15 m",
+    "pages": [
+      138,
+      139
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m minimum des voies",
+    "min_m": 5,
+    "page": 139
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait de 5 m minimum",
+    "min_m": 5,
+    "page": 140
+  },
+  "clotures": {
+    "texte": "2 m maximum, haie possible de 2 m",
+    "pages": [
+      143,
+      146
+    ]
+  },
+  "vigilance": [
+    "Maison neuve impossible.",
+    "Libellés terminés par « i » (Uci, Uei, Ugi, Uaci, Uab2i, Uab5i) : mêmes règles que le secteur, plus le PPRi de la Moyenne Vilaine (dispositions générales 2.3 p.33), qui prime.",
+    "Uab3 regroupe Pelouaille (hauteur libre) et Bonabry Nord (10 m / 15 m) : le libellé Uab3 du Géoportail est décrit « Bonabry Nord », 1AUb3 « Pelouaille »."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou 5 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        139
+      ],
+      "limites_retrait_min_m": [
+        140
+      ],
+      "cloture_voie_max_m": [
+        143
+      ],
+      "cloture_limite_max_m": [
+        143
+      ]
+    },
+    "secteurs": {
+      "Uab1": {},
+      "Uab2": {},
+      "Uab2i": {
+        "precisions": "PPRi applicable en plus"
+      },
+      "Uab4": {},
+      "Uab3": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 10,
+        "precisions": "valeurs de Bonabry Nord ; Pelouaille non réglementé",
+        "pages": {
+          "hauteur_max_m": [
+            139
+          ],
+          "hauteur_egout_max_m": [
+            139
+          ]
+        }
+      },
+      "Uab5": {
+        "hauteur_max_m": 16,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 11,
+        "pages": {
+          "hauteur_max_m": [
+            139
+          ],
+          "hauteur_egout_max_m": [
+            139
+          ]
+        }
+      },
+      "Uab5i": {
+        "hauteur_max_m": 16,
+        "hauteur_point": "point_haut",
+        "hauteur_egout_max_m": 11,
+        "precisions": "PPRi applicable en plus",
+        "pages": {
+          "hauteur_max_m": [
+            139
+          ],
+          "hauteur_egout_max_m": [
+            139
+          ]
+        }
+      }
+    }
+  }
+}

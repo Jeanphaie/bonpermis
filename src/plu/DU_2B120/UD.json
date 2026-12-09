@@ -1,0 +1,206 @@
+{
+  "_doc": "Fiche analysée par Claude (agent) à partir du texte extrait du règlement (188 pages, aucune page OCR, règlement au format des articles 1 à 14 antérieur à 2015). Lu : chapitre de la zone ; dispositions générales et particulières (titres 1 et 2 : risques, loi Littoral, stationnement p.17) non relues en détail.",
+  "document": {
+    "nom": "PLU de Furiani, règlement (modification n°1 et révision allégée n°1)",
+    "partition": "DU_2B120",
+    "gpu_doc_id": "9b8afe809accc6eaf274427109b18ba3",
+    "fichier": "2B120_reglement_20250520.pdf",
+    "approbation": "2025-05-20",
+    "communes": [
+      "Furiani"
+    ],
+    "idurba": "2B120_PLU_20250520"
+  },
+  "zone": "UD",
+  "commune": "Furiani",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs résidentiels d'habitat individuel : UDa plaine, UDb collines (UDb1 services publics, UDb2 Paternu logements sociaux), UDb-pr et UDc-pr dans les espaces proches du rivage (UDc-pr en attente d'assainissement collectif).",
+    "page": 102
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts, hangars, dépôts, camping, HLL, carrières ; en UDb aussi artisanat et agriculture ; en UDb-pr et UDc-pr tout sauf l'article UD 2.",
+    "page": 103
+  },
+  "admis_sous_conditions": {
+    "texte": "Mixité sociale : 30 % de logements sociaux pour les collectifs de plus de 400 m² ou 6 logements, 100 % en UDb2. UDb1 : équipements publics seulement. UDb-pr et UDc-pr : extension limitée des habitations existantes (30 % et 150 m² au total, sans nouveau logement) et annexes de 4 m au faîtage (3 m à l'acrotère), dans 30 m de l'habitation, 50 m² au total hors piscine.",
+    "pages": [
+      103,
+      104
+    ]
+  },
+  "recul_voie": {
+    "regle": "Marges du plan ; RT11 35 m de l'axe pour l'habitation et 25 m pour le reste ; 15 m de la Route Impériale, 10 m de la Route du Village ; ailleurs 4 m.",
+    "min_m": 4,
+    "page": 109
+  },
+  "limites_separatives": {
+    "regle": "3 m minimum ; en limite pour volumes semblables de part et d'autre ou garages et annexes de moins de 3 m au faîtage ; 2,50 m ou 5 m des berges de certains ruisseaux.",
+    "min_m": 3,
+    "page": 110
+  },
+  "emprise": {
+    "regle": "UDa et UDb1 60 %, UDb 50 %, UDb-pr et UDc-pr 40 % (terrasses et aires imperméabilisées comprises, piscines non)",
+    "page": 110
+  },
+  "hauteur": {
+    "max_m": 7,
+    "mesure": "à l'égout ou à l'acrotère ; UDb2 10 m (R+2) pour moins de la moitié des volumes",
+    "page": 110
+  },
+  "espaces_libres": {
+    "texte": "Habitation : espaces libres 40 % (UDa), 50 % (UDb), 60 % (pr), dont non imperméabilisés 20 %, 30 %, 40 % ; un arbre pour 25 m².",
+    "page": 108
+  },
+  "clotures": {
+    "texte": "2 m au plus, enduites sur 2 faces, barreaudage plastique interdit, perméables à la petite faune.",
+    "page": 112
+  },
+  "stationnement": {
+    "texte": "2 places par logement de moins de 70 m², 1 place de plus par tranche de 70 m² ; 1 place visiteur pour 2 logements au-delà de 2 logements ; logement social 1 place.",
+    "page": 113
+  },
+  "vigilance": [
+    "PPRi et PPRIF (incendie de forêt) annexés au PLU : la règle la plus contraignante s'applique (titre 2, p.26 à 38).",
+    "Loi Littoral et PADDUC : bande des 100 m, espaces remarquables, espaces proches du rivage (titre 2, p.50 à 53).",
+    "Recul de 5 m de l'axe des ruisseaux et cours d'eau ; obligations légales de débroussaillement.",
+    "Hauteur mesurée selon le lexique (titre 3) ; superstructures jusqu'à 2 m au-dessus du maximum.",
+    "UDb-pr et UDc-pr (espaces proches du rivage) : pas de maison neuve ; extension de 30 % et 150 m² au total, sans nouveau logement.",
+    "UDb1 : équipements publics seulement. UDb2 : logements 100 % sociaux.",
+    "Pas de libellé UD seul au Géoportail : utiliser les secteurs."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 7,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum ; RT11 35 m de l'axe (habitation), 15 m de la Route Impériale, 10 m de la Route du Village ; piscines libres",
+    "limites_retrait_min_m": 3,
+    "limites": "3 m minimum ; en limite pour volumes semblables ou annexes de moins de 3 m au faîtage ; piscines libres",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "toitures terrasses acceptées sur argumentaire ; végétalisées encouragées",
+    "stationnement_logement": "2 places par logement de moins de 70 m², 1 place de plus par tranche de 70 m² ; 1 place visiteur pour 2 logements au-delà de 2 logements ; logement social 1 place",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        110
+      ],
+      "recul_voie_min_m": [
+        109
+      ],
+      "limites_retrait_min_m": [
+        110
+      ],
+      "cloture_voie_max_m": [
+        112
+      ],
+      "cloture_limite_max_m": [
+        112
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 60,
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "emprise_max_pct": [
+            110
+          ],
+          "pleine_terre_min_pct": [
+            108
+          ]
+        }
+      },
+      "UDb": {
+        "habitation_neuve": "oui",
+        "extension_habitation": "oui",
+        "emprise_max_pct": 50,
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "emprise_max_pct": [
+            110
+          ],
+          "pleine_terre_min_pct": [
+            108
+          ]
+        }
+      },
+      "UDb1": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 60,
+        "pages": {
+          "emprise_max_pct": [
+            110
+          ]
+        }
+      },
+      "UDb2": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+2",
+        "pages": {
+          "hauteur_max_m": [
+            110
+          ]
+        }
+      },
+      "UDb-pr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 40,
+        "pleine_terre_min_pct": 40,
+        "annexe_hauteur_max_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            110
+          ],
+          "pleine_terre_min_pct": [
+            108
+          ],
+          "annexe_hauteur_max_m": [
+            104
+          ]
+        }
+      },
+      "UDc-pr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 40,
+        "pleine_terre_min_pct": 40,
+        "annexe_hauteur_max_m": 4,
+        "pages": {
+          "emprise_max_pct": [
+            110
+          ],
+          "pleine_terre_min_pct": [
+            108
+          ],
+          "annexe_hauteur_max_m": [
+            104
+          ]
+        }
+      }
+    }
+  }
+}

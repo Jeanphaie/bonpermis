@@ -1,0 +1,134 @@
+{
+  "_doc": "Pages = pages du PDF (folio imprimé inférieur de 2). Texte extrait, aucune page OCR. Règlement ancien format (articles 1 à 14, COS, SHON). Le « cahier de prescriptions architecturales » annexé, auquel renvoie l'article 11 (aspect, clôtures), n'est pas dans le texte fourni. Lu : ZAC de la Malamousque-Port du Roy p.83 à 88.",
+  "document": {
+    "nom": "PLU d'Aigues-Mortes, règlement écrit",
+    "partition": "DU_30003",
+    "gpu_doc_id": "1c91bc7486c3701f888a1d55dcc2d88d",
+    "idurba": "30003_PLU_20240710",
+    "fichier": "30003_reglement_20240710.pdf",
+    "approbation": "2024-07-10",
+    "communes": [
+      "Aigues-Mortes"
+    ]
+  },
+  "zone": "IIAUi",
+  "commune": "Aigues-Mortes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "ZAC à dominante résidentielle (cité lacustre) ; îlot A constructions en bande, îlots B et C lots de moyenne densité.",
+    "page": 83
+  },
+  "interdits": {
+    "texte": "Habitation, bureaux, services, commerces, équipements ; sous-faces de plancher à 1,50 m NGF minimum et niveau refuge R+1 de 25 m² minimum obligatoires.",
+    "page": 84
+  },
+  "recul_voie": {
+    "regle": "Îlot A en limite du domaine public ; îlots B et C à 3 m minimum ou en limite.",
+    "page": 85
+  },
+  "limites_separatives": {
+    "regle": "Îlot A accolé ou en bande ; îlots B et C : en limite ou L ≥ H/2, 3 m minimum.",
+    "page": 85
+  },
+  "hauteur": {
+    "texte": "Îlot A : 9 m à l'égout et 12 m au faîtage ; îlots B et C : 7 m à l'égout et 10 m au faîtage, depuis le terrain après terrassement.",
+    "page": 86
+  },
+  "toiture": {
+    "texte": "Pente 30 % au plus, tuile canal ; terrasses admises (B et C : 30 % de l'emprise au plus).",
+    "pages": [
+      86,
+      87
+    ]
+  },
+  "stationnement": {
+    "texte": "Îlot A 1,5 place par logement en moyenne ; îlots B et C 2 places par logement sur le lot.",
+    "page": 87
+  },
+  "vigilance": [
+    "Article 11 renvoie à un cahier de prescriptions architecturales annexé, non lu : aspect, toitures et clôtures non chiffrés dans la fiche, à vérifier dans ce cahier.",
+    "Commune littorale (loi Littoral) et soumise au PPRi : cotes de plancher (2,70 m NGF en aléa modéré ou fort, TN + 50 cm en aléa résiduel) et clôtures transparentes en zone inondable à vérifier sur le PPRi.",
+    "Monuments historiques (remparts, tour de Constance) : avis de l'architecte des Bâtiments de France dans les périmètres.",
+    "COS et références à la SHON : le COS a été supprimé par la loi ALUR (2014) ; les articles 14 qui fixent un COS ne sont plus opposables, les plafonds de surface en valeur absolue restent à interpréter avec prudence.",
+    "Piscines et clôtures soumises à autorisation (titre I, p.8 et 9).",
+    "Maison neuve possible dans le cadre de la ZAC (convention de participation si terrain non cédé par l'aménageur), niveau refuge obligatoire."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "30 % au plus, tuile canal",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "IIAUi-ILOT-A": {
+        "hauteur_max_m": 12,
+        "hauteur_egout_max_m": 9,
+        "stationnement_logement": "1,5 place par logement en moyenne",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ],
+          "hauteur_egout_max_m": [
+            86
+          ]
+        }
+      },
+      "IIAUi-ILOT-B": {
+        "hauteur_max_m": 10,
+        "hauteur_egout_max_m": 7,
+        "limites_retrait_min_m": 3,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ],
+          "hauteur_egout_max_m": [
+            86
+          ],
+          "limites_retrait_min_m": [
+            85
+          ]
+        }
+      },
+      "IIAUi-ILOT-C": {
+        "hauteur_max_m": 10,
+        "hauteur_egout_max_m": 7,
+        "limites_retrait_min_m": 3,
+        "stationnement_logement": "2 places par logement",
+        "pages": {
+          "hauteur_max_m": [
+            86
+          ],
+          "hauteur_egout_max_m": [
+            86
+          ],
+          "limites_retrait_min_m": [
+            85
+          ]
+        }
+      }
+    }
+  }
+}

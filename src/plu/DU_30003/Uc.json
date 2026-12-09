@@ -1,0 +1,175 @@
+{
+  "_doc": "Pages = pages du PDF (folio imprimé inférieur de 2). Texte extrait, aucune page OCR. Règlement ancien format (articles 1 à 14, COS, SHON). Le « cahier de prescriptions architecturales » annexé, auquel renvoie l'article 11 (aspect, clôtures), n'est pas dans le texte fourni. Lu : zone Uc p.25 à 31.",
+  "document": {
+    "nom": "PLU d'Aigues-Mortes, règlement écrit",
+    "partition": "DU_30003",
+    "gpu_doc_id": "1c91bc7486c3701f888a1d55dcc2d88d",
+    "idurba": "30003_PLU_20240710",
+    "fichier": "30003_reglement_20240710.pdf",
+    "approbation": "2024-07-10",
+    "communes": [
+      "Aigues-Mortes"
+    ]
+  },
+  "zone": "Uc",
+  "commune": "Aigues-Mortes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Urbanisation récente individuelle ou collective ; Uc1 plus dense ; Uc2 pôle santé avenue de Nîmes ; Uc3 opération de logements locatifs aidés et accession sociale derrière la gare.",
+    "page": 25
+  },
+  "interdits": {
+    "texte": "Uc et Uc1 : habitation, hôtel, équipement, commerce, artisanat, bureau, services. Uc2 : équipements, services, bureaux et commerces de santé seulement (plancher à TN + 50 cm). Uc3 : habitation et équipements ; plancher à 2,70 m NGF en aléa modéré, TN + 50 cm en aléa résiduel.",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'emprise des voies (sauf indication au plan) ; en limite des voies internes d'une opération d'ensemble. Uc2 : 11 m de l'axe de la RD979. Uc3 : 3 m.",
+    "pages": [
+      26,
+      28
+    ]
+  },
+  "limites_separatives": {
+    "regle": "En limite ou L ≥ H/2, 4 m minimum. Uc2 : L ≥ H/2, 3 m minimum. Uc3 : L ≥ H/2, 4 m (3 m le long de la voie ferrée), implantation en limite interdite.",
+    "min_m": 4,
+    "page": 28
+  },
+  "entre_constructions": {
+    "regle": "4 m ; 3 m pour les annexes ; non réglementé en Uc2 et Uc3.",
+    "min_m": 4,
+    "page": 28
+  },
+  "emprise": {
+    "regle": "Non réglementée en Uc et Uc1 ; 40 % en Uc2 (unité foncière) et Uc3 (secteur).",
+    "page": 28
+  },
+  "hauteur": {
+    "texte": "Uc : 9 m au faîtage (équipements 15 m) ; Uc1 : 15 m ; Uc2 : 12 m ; Uc3 : 9 m au faîtage pour les toits en tuile ou 9 m à l'égout pour les toits terrasses, depuis le point le plus haut du terrain du secteur.",
+    "max_m": 9,
+    "page": 29
+  },
+  "toiture": {
+    "texte": "Uc3 : toitures terrasses végétalisées sur les parties en R+2 ; façades blanc cassé à ocre ; menuiseries gris sombre. Ailleurs : cahier de prescriptions architecturales.",
+    "page": 29
+  },
+  "clotures": {
+    "texte": "En zone d'aléa inondation : seules les clôtures en grillage à mailles larges (plus de 5 cm) sur mur bahut de 40 cm au plus.",
+    "page": 29
+  },
+  "stationnement": {
+    "texte": "Uc, Uc1, Uc3 : 2 places par logement, plus 1 place extérieure pour 2 lots en opération d'ensemble ; Uc2 : 75 % de la surface de plancher.",
+    "page": 30
+  },
+  "espaces_libres": {
+    "texte": "Uc3 : 30 % de pleine terre plantée. COS 0,30 en Uc et 0,40 en Uc1 (caduc depuis la loi ALUR).",
+    "page": 30
+  },
+  "vigilance": [
+    "Article 11 renvoie à un cahier de prescriptions architecturales annexé, non lu : aspect, toitures et clôtures non chiffrés dans la fiche, à vérifier dans ce cahier.",
+    "Commune littorale (loi Littoral) et soumise au PPRi : cotes de plancher (2,70 m NGF en aléa modéré ou fort, TN + 50 cm en aléa résiduel) et clôtures transparentes en zone inondable à vérifier sur le PPRi.",
+    "Monuments historiques (remparts, tour de Constance) : avis de l'architecte des Bâtiments de France dans les périmètres.",
+    "COS et références à la SHON : le COS a été supprimé par la loi ALUR (2014) ; les articles 14 qui fixent un COS ne sont plus opposables, les plafonds de surface en valeur absolue restent à interpréter avec prudence.",
+    "Piscines et clôtures soumises à autorisation (titre I, p.8 et 9).",
+    "Maison neuve possible en Uc, Uc1 et Uc3 ; impossible en Uc2 (pôle santé)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m de l'emprise des voies sauf indication au plan",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite ou L ≥ H/2 min 4 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement + 1 pour 2 lots en opération d'ensemble",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "hauteur_max_m": [
+        29
+      ],
+      "recul_voie_min_m": [
+        26
+      ],
+      "limites_retrait_min_m": [
+        28
+      ],
+      "entre_constructions_min_m": [
+        28
+      ]
+    },
+    "secteurs": {
+      "Uc1": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            29
+          ]
+        }
+      },
+      "Uc2": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 12,
+        "emprise_max_pct": 40,
+        "limites_retrait_min_m": 3,
+        "recul_voie": "11 m de l'axe de la RD979",
+        "entre_constructions_min_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            29
+          ],
+          "emprise_max_pct": [
+            28
+          ],
+          "limites_retrait_min_m": [
+            28
+          ]
+        }
+      },
+      "Uc3": {
+        "hauteur_max_m": 9,
+        "hauteur_point": "faitage",
+        "emprise_max_pct": 40,
+        "recul_voie_min_m": 3,
+        "limites": "L ≥ H/2 min 4 m (3 m le long de la voie ferrée), en limite interdit",
+        "pleine_terre_min_pct": 30,
+        "toit_plat": "conditions",
+        "entre_constructions_min_m": null,
+        "pages": {
+          "hauteur_max_m": [
+            29
+          ],
+          "emprise_max_pct": [
+            28
+          ],
+          "recul_voie_min_m": [
+            28
+          ],
+          "pleine_terre_min_pct": [
+            30
+          ]
+        }
+      }
+    }
+  }
+}

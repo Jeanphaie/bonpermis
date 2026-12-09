@@ -1,0 +1,126 @@
+{
+  "_doc": "Fiche zone UZ (activités : UZa artisanat et industrie, UZg carrière). Lu : pages 52 à 57. Le libellé UZa1 du Géoportail n'est pas cité dans le règlement. Tout le règlement est une page image lue par OCR (pages 1 à 74) : chiffres relus mais à confirmer sur le PDF. Pages = pages du PDF (la pagination imprimée diffère après la page 32, le PDF saute les pages imprimées 33 à 38).",
+  "document": {
+    "nom": "PLU de Contes, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_06048",
+    "gpu_doc_id": "bb6f025765282c1de39411641314fcac",
+    "fichier": "06048_reglement_20241201.pdf",
+    "idurba": "06048_PLU_20241201",
+    "communes": [
+      "Contes"
+    ]
+  },
+  "zone": "UZ",
+  "commune": "Contes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités : UZa artisanales et industrielles, UZg espaces bâtis de la carrière",
+    "page": 52
+  },
+  "interdits": {
+    "texte": "Habitation sauf logement lié et nécessaire (150 m²), exploitations agricoles, serres, centres de congrès, salles de spectacle, camping. UZa : restaurants (sauf 150 m²), hébergement hôtelier, cinémas. UZg : industrie et entrepôts non liés à la carrière, commerces et services.",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "emprise": {
+    "texte": "UZa 50 % ; UZg non réglementé",
+    "page": 54
+  },
+  "hauteur": {
+    "texte": "UZa : 9 m (10,50 m en zone inondable), superstructures techniques 12 m sur 20 % de l'emprise ; UZg non réglementé",
+    "mesure": "hauteur absolue mesurée en tout point des façades depuis le terrain naturel ou excavé jusqu'à l'égout du toit (dessus de dalle pour les toitures terrasses), vide sanitaire inclus ; hauteur frontale = ensemble de la construction avec terrasses et soutènements à moins de 4 m (lexique p.16)",
+    "page": 54
+  },
+  "recul_voie": {
+    "regle": "5 m minimum de l'alignement",
+    "min_m": 5,
+    "page": 53
+  },
+  "limites_separatives": {
+    "regle": "UZa 5 m minimum ; UZg non réglementé",
+    "page": 53
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 0.7,
+    "texte": "2 m, mur bahut 0,70 m",
+    "page": 54
+  },
+  "espaces_libres": {
+    "texte": "10 % en espaces verts",
+    "page": 55
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par tranche de 50 m² de surface de plancher (1 place jusqu'à 50 m², 1 de plus par tranche de 50 m²)",
+    "page": 56
+  },
+  "vigilance": [
+    "Maison neuve non admise sauf logement lié aux activités (150 m²) ; extension mesurée des habitations existantes admise.",
+    "UZa1 : libellé du plan non décrit par le règlement.",
+    "Toutes les pages sont en OCR."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min",
+    "limites_retrait_min_m": null,
+    "limites": "UZa 5 m min ; UZg non réglementé",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.7,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": null,
+    "stationnement_logement": "1 place par tranche de 50 m² de surface de plancher (1 place jusqu'à 50 m², 1 de plus par tranche de 50 m²)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        53
+      ],
+      "cloture_voie_max_m": [
+        54
+      ],
+      "cloture_limite_max_m": [
+        54
+      ],
+      "mur_plein_max_m": [
+        54
+      ]
+    },
+    "secteurs": {
+      "UZa": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "limites_retrait_min_m": 5,
+        "pages": {
+          "emprise_max_pct": [
+            54
+          ],
+          "hauteur_max_m": [
+            54
+          ],
+          "limites_retrait_min_m": [
+            53
+          ]
+        }
+      },
+      "UZg": {}
+    }
+  }
+}

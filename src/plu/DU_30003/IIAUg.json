@@ -1,0 +1,129 @@
+{
+  "_doc": "Pages = pages du PDF (folio imprimé inférieur de 2). Texte extrait, aucune page OCR. Règlement ancien format (articles 1 à 14, COS, SHON). Le « cahier de prescriptions architecturales » annexé, auquel renvoie l'article 11 (aspect, clôtures), n'est pas dans le texte fourni. Lu : secteur IIAUg p.67 à 81 (lecture centrée sur les règles chiffrées, nombreuses règles par type de voie).",
+  "document": {
+    "nom": "PLU d'Aigues-Mortes, règlement écrit",
+    "partition": "DU_30003",
+    "gpu_doc_id": "1c91bc7486c3701f888a1d55dcc2d88d",
+    "idurba": "30003_PLU_20240710",
+    "fichier": "30003_reglement_20240710.pdf",
+    "approbation": "2024-07-10",
+    "communes": [
+      "Aigues-Mortes"
+    ]
+  },
+  "zone": "IIAUg",
+  "commune": "Aigues-Mortes",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat futur en opérations d'ensemble selon un schéma d'aménagement ; sous-secteurs 1 à 3 habitat, 4 espace public, 5 équipements, 6 commerces et activités.",
+    "page": 67
+  },
+  "interdits": {
+    "texte": "Habitation en opération d'ensemble seulement (1 ha minimum en SS1, 5 000 m² en SS2 et SS3) ; SS6 : logement de gardiennage seulement ; SS4 inconstructible. Sous-faces de plancher à 0,60 m au-dessus du TN.",
+    "pages": [
+      68,
+      72
+    ]
+  },
+  "recul_voie": {
+    "regle": "Règles par type de voie : 5 m de la RD62 (SS3), alignement le long du canal (SS2 et SS5), 3 m ou 5 m selon les voies internes.",
+    "page": 73
+  },
+  "limites_separatives": {
+    "regle": "Selon la position du lot : continu en limite le long du canal (SS2), 3,50 m au nord et 7 m au sud le long de la RD62, sur une limite au moins et 3 m de l'autre en SS1.",
+    "page": 75
+  },
+  "hauteur": {
+    "texte": "Habitat (SS1 à SS3) : 6,50 m à l'égout, mesurés depuis la voie de desserte ; SS5 10 m au faîtage ; SS6 8 m au faîtage.",
+    "pages": [
+      77
+    ]
+  },
+  "clotures": {
+    "texte": "Sur voies de type 3 et 4 : grillage en recul de 0,80 m, haie ; entre lots : grillage sur mur bahut de 0,30 m au plus ; murs bahut de 2 m à l'alignement de certaines voies.",
+    "pages": [
+      73,
+      78
+    ]
+  },
+  "stationnement": {
+    "texte": "2 places par logement, plus 1 place pour 2 lots.",
+    "page": 80
+  },
+  "vigilance": [
+    "Article 11 renvoie à un cahier de prescriptions architecturales annexé, non lu : aspect, toitures et clôtures non chiffrés dans la fiche, à vérifier dans ce cahier.",
+    "Commune littorale (loi Littoral) et soumise au PPRi : cotes de plancher (2,70 m NGF en aléa modéré ou fort, TN + 50 cm en aléa résiduel) et clôtures transparentes en zone inondable à vérifier sur le PPRi.",
+    "Monuments historiques (remparts, tour de Constance) : avis de l'architecte des Bâtiments de France dans les périmètres.",
+    "COS et références à la SHON : le COS a été supprimé par la loi ALUR (2014) ; les articles 14 qui fixent un COS ne sont plus opposables, les plafonds de surface en valeur absolue restent à interpréter avec prudence.",
+    "Piscines et clôtures soumises à autorisation (titre I, p.8 et 9).",
+    "Maison neuve seulement dans une opération d'ensemble conforme au schéma d'aménagement ; règles très détaillées par type de voie, lire le chapitre en entier avant tout dossier."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": 6.5,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "selon le type de voie (alignement, 3 m ou 5 m)",
+    "limites_retrait_min_m": null,
+    "limites": "selon la position du lot",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 0.3,
+    "piscine_limite_min_m": 1,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement + 1 pour 2 lots",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_egout_max_m": [
+        77
+      ],
+      "mur_plein_max_m": [
+        78
+      ],
+      "piscine_limite_min_m": [
+        75
+      ]
+    },
+    "secteurs": {
+      "IIAUg-SS1": {},
+      "IIAUg-SS2": {},
+      "IIAUg-SS3": {},
+      "IIAUg-SS4": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      },
+      "IIAUg-SS5": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "pages": {
+          "hauteur_max_m": [
+            77
+          ]
+        }
+      },
+      "IIAUg-SS6": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 8,
+        "hauteur_point": "faitage",
+        "pages": {
+          "hauteur_max_m": [
+            77
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "_doc": "Fiche zone UD établie par Claude (agent) à partir du texte extrait du règlement écrit, pages citées = pages du PDF.",
+  "document": {
+    "nom": "PLU de Marseillan, règlement écrit (modification simplifiée n°2)",
+    "partition": "DU_34150",
+    "gpu_doc_id": "266a21dee00cd9d150930699daed1d15",
+    "fichier": "34150_reglement_20241029.pdf",
+    "approbation": "2024-10-29",
+    "communes": [
+      "Marseillan"
+    ],
+    "idurba": "34150_PLU_20241029"
+  },
+  "zone": "UD",
+  "commune": "Marseillan",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat individuel de faible densité ; UDa quartier des Mougères, UDp quartier des Onglous à Marseillan-plage, en discontinuité",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Industrie, entrepôts, artisanat, commerce, agriculture, carrières, camping, HLL",
+    "page": 35
+  },
+  "conditions": {
+    "texte": "UDa : Logements sociaux : 0 % jusqu'à 5 logements, 50 % de 6 à 10, 35 % au-delà de 10. UDp : seules les extensions de 20 m² au plus, en une fois, sans logement nouveau, dans le respect du PPRI",
+    "page": 36
+  },
+  "recul_voie": {
+    "regle": "5 m minimum sauf plan ; alignement pour petite construction (3 m à l'égout, 5 m de long) ou adossement. Piscines admises dans les marges de recul si bassin enterré à 1 m au moins des limites.",
+    "min_m": 5,
+    "page": 39
+  },
+  "limites_separatives": {
+    "regle": "L = H/2 min 3 m ; en limite si 4 m de haut sur 10 m de long au plus, adossement, accord, opération d'ensemble",
+    "min_m": 3,
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "emprise": {
+    "max_pct": 25,
+    "page": 41
+  },
+  "hauteur": {
+    "max_m": 6.5,
+    "regle": "6,50 m à l'égout (R+1)",
+    "page": 41
+  },
+  "clotures": {
+    "texte": "Clôtures en harmonie avec les clôtures voisines, 1,80 m maximum ; murs non traditionnels enduits deux faces ; en zone inondable transparence hydraulique (pas de clôture pleine sous la cote PHE).",
+    "max_m": 1.8,
+    "page": 41
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 60 m² de surface de plancher, 1 place minimum par logement, + 1 place visiteur par tranche de 250 m² ; logement aidé 1 place ; 25 m² par place ; accès directs multiples sur la voie interdits",
+    "page": 42
+  },
+  "espaces_libres": {
+    "texte": "40 % de pleine terre ou plantée",
+    "page": 43
+  },
+  "vigilance": [
+    "PPRI de Marseillan (25/01/2012 : inondation fluviale, submersion marine, déferlement) repéré au plan de zonage : son règlement (pièce 6.4) prime et s'ajoute ; clôtures transparentes aux écoulements sous la cote des plus hautes eaux.",
+    "Commune littorale (étang de Thau, mer) : loi Littoral, espaces proches du rivage.",
+    "UDp (Onglous) : aucune maison neuve, extension de 20 m² au plus une seule fois."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": 6.5,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m min sauf plan",
+    "limites_retrait_min_m": 3,
+    "limites": "L=H/2 min 3 m ; en limite si 4 m de haut et 10 m de long max",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 40,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 1,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 60 m² de surface de plancher, 1 min par logement",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        41
+      ],
+      "hauteur_max_m": [
+        41
+      ],
+      "recul_voie_min_m": [
+        39
+      ],
+      "limites_retrait_min_m": [
+        39
+      ],
+      "pleine_terre_min_pct": [
+        43
+      ],
+      "cloture_voie_max_m": [
+        41
+      ],
+      "cloture_limite_max_m": [
+        41
+      ],
+      "piscine_limite_min_m": [
+        39,
+        40
+      ]
+    },
+    "secteurs": {
+      "UDa": {
+        "precisions": "logements sociaux dès 6 logements"
+      },
+      "UDp": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions",
+        "precisions": "extension de 20 m² max en une fois, sans nouveau logement (p.36)"
+      }
+    }
+  }
+}

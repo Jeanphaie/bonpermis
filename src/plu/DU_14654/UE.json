@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche écrite par un agent à partir du texte extrait (pas de page OCR). Pages = pages du PDF (2 pages imprimées par page PDF, mise en page à deux colonnes : le texte extrait mélange les colonnes, ordre relu). Le PLU couvre l'ancienne commune de Saint-Pierre-sur-Dives. Lu : chapitre de la zone en entier ; glossaire survolé.",
+  "document": {
+    "nom": "PLU de Saint-Pierre-sur-Dives (Saint-Pierre-en-Auge), règlement écrit, modification de droit commun n°3",
+    "partition": "DU_14654",
+    "gpu_doc_id": "5a38a77837cec92333c6bf40203d595a",
+    "fichier": "14654_reglement_20240620.pdf",
+    "approbation": "2024-06-20",
+    "communes": [
+      "Saint-Pierre-en-Auge"
+    ],
+    "idurba": "14654_PLU_20240620"
+  },
+  "zone": "UE",
+  "commune": "Saint-Pierre-en-Auge",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques et équipements publics ou d'intérêt collectif compatibles ; secteur UEa à hauteur limitée pour la visibilité de l'abbatiale",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Carrières ; nouvelles habitations sauf logement de gardiennage ; caravanes plus de 3 mois et habitations légères de loisirs ; dépôts non aménagés ; sous-sols en zone de remontée de nappe",
+    "pages": [
+      7
+    ]
+  },
+  "conditions": {
+    "texte": "Logement de surveillance, gardiennage ou direction intégré à une construction économique et mineur ; logements existants non liés à une activité : extension limitée sans augmentation de capacité d'accueil",
+    "pages": [
+      8
+    ]
+  },
+  "emprise": {
+    "regle": "néant",
+    "page": 9
+  },
+  "hauteur": {
+    "texte": "UE : non réglementée ; UEa : 12 m maximum",
+    "pages": [
+      10
+    ]
+  },
+  "recul_voie": {
+    "regle": "5 m de l'alignement des voies ouvertes à la circulation, 10 m de l'axe des chemins ruraux, 5 m de la voie ferrée, 3 m des berges de l'ancien bief",
+    "min_m": 5,
+    "page": 9
+  },
+  "limites_separatives": {
+    "regle": "moitié de la différence d'altitude, au minimum 5 m en limite d'une zone U, N ou A et 3 m dans les autres cas",
+    "min_m": 3,
+    "page": 9
+  },
+  "entre_constructions": {
+    "regle": "3 m minimum",
+    "min_m": 3,
+    "page": 9
+  },
+  "toiture": {
+    "texte": "Toitures gris ou gris foncé, matériaux brillants interdits ; toitures à deux pans de faible pente masquées par des acrotères ; terrasses végétalisées et panneaux solaires autorisés",
+    "page": 10
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "2 m maximum ; sur voies et en limite d'espace naturel ou agricole : haies vives d'essences locales doublées ou non d'une claire-voie, muret de 0,40 m maximum, grillage gris foncé ou noir",
+    "page": 10
+  },
+  "stationnement": {
+    "texte": "Selon les besoins de l'activité, sur le terrain",
+    "page": 10
+  },
+  "espaces_libres": {
+    "texte": "10 % de chaque unité foncière en espace vert planté d'arbres-tiges ; 1 arbre par tranche de 5 places",
+    "page": 10
+  },
+  "vigilance": [
+    "Maison neuve impossible : seul un logement de gardiennage intégré à un bâtiment d'activité est admis.",
+    "Aucun accès privatif nouveau sur la RD40.",
+    "Infiltration des eaux pluviales strictement interdite.",
+    "Zones inondables (atlas DREAL) : aucune construction ni extension si les plus hautes eaux estimées dépassent 1 m au-dessus du sol ; ailleurs plancher à +0,20 m au-dessus des plus hautes eaux. Remontée de nappe à faible profondeur : sous-sols interdits. Périmètres de protection de forage : arrêté préfectoral à respecter."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m de l'alignement ; 10 m de l'axe des chemins ruraux",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 5 m en limite de zone U, N ou A, 3 m sinon",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.4,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "recul_voie_min_m": [
+        9
+      ],
+      "limites_retrait_min_m": [
+        9
+      ],
+      "entre_constructions_min_m": [
+        9
+      ],
+      "cloture_voie_max_m": [
+        10
+      ],
+      "cloture_limite_max_m": [
+        10
+      ],
+      "mur_plein_max_m": [
+        10
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 12,
+        "hauteur_point": "point_haut",
+        "pages": {
+          "hauteur_max_m": [
+            10
+          ]
+        }
+      }
+    }
+  }
+}

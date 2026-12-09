@@ -1,0 +1,269 @@
+{
+  "_doc": "Fiche zone AU mixte (secteurs AUb et AUc, libellés Géoportail AU1b à AU7c : le chiffre est le numéro du site, la lettre b ou c donne la densité). Lu : chapitre 7, pages 45 à 58. Texte natif. Pages = pages du PDF (pagination imprimée = PDF moins 2).",
+  "document": {
+    "nom": "PLU de Pontcharra, règlement écrit (modification n°1)",
+    "partition": "DU_38314",
+    "gpu_doc_id": "39bd3738686302c880af2cbf8f7854cb",
+    "fichier": "38314_reglement_20220922.pdf",
+    "idurba": "38314_PLU_20220922",
+    "communes": [
+      "Pontcharra"
+    ]
+  },
+  "zone": "AU",
+  "commune": "Pontcharra",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs à urbaniser à dominante d'habitat (Maniglier, les Ages ouest, les Mettanies, Villard Noir) ; AUb plus dense, AUc moins dense",
+    "page": 45
+  },
+  "conditions": {
+    "texte": "Constructions réalisées sous forme d'opération d'aménagement d'ensemble respectant l'OAP ; 20 % de logements sociaux pour les Ages, Maniglier et Villard Noir",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "interdits": {
+    "texte": "Commerce de gros, commerce de détail de plus de 300 m², industrie, entrepôts, agriculture, ICPE à autorisation, camping, HLL, dépôts",
+    "page": 45
+  },
+  "recul_voie": {
+    "regle": "3 m de l'alignement des emprises publiques",
+    "page": 46
+  },
+  "limites_separatives": {
+    "regle": "retrait au moins égal à H/2, 4 m minimum, sauf maisons mitoyennes sur la limite commune",
+    "min_m": 4,
+    "page": 47
+  },
+  "entre_constructions": {
+    "regle": "5 m minimum entre constructions non jointives",
+    "min_m": 5,
+    "page": 47
+  },
+  "hauteur": {
+    "texte": "AUb : R+2+combles, 13 m ; AUc : R+1+combles, 10 m",
+    "mesure": "mesurée en tout point depuis le sol naturel avant travaux jusqu'au sommet du bâtiment, ouvrages techniques exclus ; depuis le remblai exigé en zone de risque",
+    "page": 48
+  },
+  "emprise": {
+    "max_pct": 30,
+    "texte": "30 % (35 % bâtiment à énergie positive), RESI en zone inondable",
+    "page": 48
+  },
+  "toiture": {
+    "texte": "Pente 50 à 100 % ; toits plats admis s'ils sont d'aspect compatible",
+    "page": 51
+  },
+  "clotures": {
+    "texte": "1,80 m maximum ; haies, grillages, claire-voie ou mur",
+    "page": 53
+  },
+  "espaces_libres": {
+    "texte": "AUb : 30 % d'espaces verts dont 20 % de pleine terre ; AUc : 40 % dont 30 % de pleine terre",
+    "pages": [
+      53,
+      54
+    ]
+  },
+  "stationnement": {
+    "texte": "1 place pour 60 m² de surface de plancher, au moins 1 et au plus 2 par logement ; 500 m autour de la gare : 1 place maximum",
+    "page": 55
+  },
+  "vigilance": [
+    "Maison neuve sous conditions : opération d'aménagement d'ensemble conforme à l'OAP du secteur.",
+    "Libellé long du Géoportail : chiffre = numéro de site (AU1 à AU7), lettre = densité (b ou c).",
+    "PPRN et PPRI : rehaussement et RESI possibles ; risques technologiques (canalisations) au plan."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 30,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à 3 m de l'alignement",
+    "limites_retrait_min_m": 4,
+    "limites": "H/2 min 4 m (sauf mitoyenneté)",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "50 à 100 %",
+    "stationnement_logement": "1 place pour 60 m² de surface de plancher, au moins 1 et au plus 2 par logement ; 500 m autour de la gare : 1 place maximum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        48
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "entre_constructions_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        53
+      ],
+      "cloture_limite_max_m": [
+        53
+      ]
+    },
+    "secteurs": {
+      "AU1b": {
+        "hauteur_max_m": 13,
+        "hauteur_niveaux": "R+2+C",
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      },
+      "AU1c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "AU2b": {
+        "hauteur_max_m": 13,
+        "hauteur_niveaux": "R+2+C",
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      },
+      "AU2c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "AU3b": {
+        "hauteur_max_m": 13,
+        "hauteur_niveaux": "R+2+C",
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      },
+      "AU3c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "AU4b": {
+        "hauteur_max_m": 13,
+        "hauteur_niveaux": "R+2+C",
+        "pleine_terre_min_pct": 20,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            53
+          ]
+        }
+      },
+      "AU4c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "AU5c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "AU6c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      },
+      "AU7c": {
+        "hauteur_max_m": 10,
+        "hauteur_niveaux": "R+1+C",
+        "pleine_terre_min_pct": 30,
+        "pages": {
+          "hauteur_max_m": [
+            48
+          ],
+          "pleine_terre_min_pct": [
+            54
+          ]
+        }
+      }
+    }
+  }
+}
