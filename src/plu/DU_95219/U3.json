@@ -1,0 +1,173 @@
+{
+ "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (révision du PLU approuvée le 07/07/2023, PDF de 110 pages ; pages 1, 105, 106 et 110 en OCR, sans règle chiffrée utilisée). Pages = pages du PDF. Lu : dispositions générales p.6 à 16, lexique p.88 à 102 (annexe, emprise, hauteur, pleine terre, piscine) et le chapitre de la zone. Mise en page en deux colonnes : texte extrait parfois entremêlé, relu avec soin. Tableaux de destinations extraits sans colonnes nettes. Plans de zonage, OAP et annexes (argiles, ruissellement, bruit) non vus. L'idurba porte la date 20231013 (publication) alors que l'approbation est du 07/07/2023. Zone U3, secteurs U3a à U3d, p.65 à 79.",
+ "document": {
+  "nom": "PLU d'Ermont, règlement écrit (révision approuvée le 07/07/2023)",
+  "partition": "DU_95219",
+  "gpu_doc_id": "410815d7ed1e6a0d1e0c76e6206e2bde",
+  "fichier": "95219_reglement_20231013.pdf",
+  "approbation": "2023-07-07",
+  "communes": [
+   "Ermont"
+  ],
+  "idurba": "95219_PLU_20231013"
+ },
+ "zone": "U3",
+ "commune": "Ermont",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Activités industrielles, scientifiques, médicales, techniques, de services, commerciales et artisanales. U3a : activités mixtes ; U3b : commercial ; U3c : médical et tertiaire ; U3d : activités en cours d'opération.",
+  "page": 65
+ },
+ "destinations": {
+  "texte": "Tableau p.66 : logement et hébergement interdits en U3a, U3b et U3c, autorisés en U3d (lecture du tableau extrait sans colonnes nettes) ; bureaux autorisés partout ; commerce de gros et agriculture interdits.",
+  "page": 66
+ },
+ "recul_voie": {
+  "regle": "U3a, U3c, U3d : 2 m minimum ; U3b : 6 m minimum ; existant : retrait existant non diminué",
+  "page": 69
+ },
+ "limites_separatives": {
+  "regle": "en limite ou en retrait : L=H min 4 m (vues) ou L=H/2 min 2,5 m (U3a, U3c, U3d) ; U3b : L=H min 6 m (vues) ou L=H/2 min 2,5 m ; U3d : une seule limite",
+  "min_m": 2.5,
+  "page": 70
+ },
+ "entre_constructions": {
+  "regle": "non réglementé",
+  "page": 71
+ },
+ "emprise": {
+  "regle": "non réglementé",
+  "page": 71
+ },
+ "hauteur": {
+  "texte": "Depuis la cote du trottoir. U3a et U3c : 18 m à l'égout, 18,50 m à l'acrotère ; U3b : 12 m et 12,50 m ; U3d : 21 m à l'acrotère, R+5+A.",
+  "page": 71
+ },
+ "clotures": {
+  "texte": "2 m maximum sur rue (portail et murs pleins compris) ; plaques béton, canisses, bâches, claustras bois interdits ; en limites séparatives grillage doublé de haie possible, 2,50 m maximum.",
+  "page": 72
+ },
+ "espaces_libres": {
+  "texte": "50 % des espaces libres perméables ; parkings plantés (un arbre pour 4 places), structures végétales sur 10 % du terrain.",
+  "page": 73
+ },
+ "stationnement": {
+  "texte": "1 place par logement de moins de 50 m², 2 places au-delà ; dans le périmètre de 500 m autour de la gare : 1 place par logement (0,5 en logement aidé) (U3d).",
+  "page": 75
+ },
+ "vigilance": [
+  "Pas de maison neuve en U3a, U3b, U3c (logement interdit d'après le tableau p.66). U3d : logement apparemment autorisé, mais la lecture du tableau est incertaine (colonnes mal extraites) : habitation_neuve laissé à null en U3d.",
+  "Axes de ruissellement (annexe 3) : recul de 5 m minimum des constructions (p.16). Remontées de nappe : sous-sols interdits à partir de l'aléa fort sauf étude hydraulique (p.13). Argiles : étude G1/G2 obligatoire en aléa moyen ou fort (p.9). Alluvions tourbeuses compressibles (p.19).",
+  "A115 : habitation interdite dans la marge de recul de 25 m (sauf gardiennage) et immeubles d'habitation R+2 et plus interdits dans une bande de 50 m au-delà (p.19 et 43).",
+  "Patrimoine repéré au plan (L.151-19) : démolition interdite, prescriptions sur menuiseries, façades, toitures et clôtures repérées (p.10 et 11). Espaces de paysage à préserver (L.151-23) : extensions limitées à 10 % de l'emprise existante, piscines interdites, une annexe de 8 m² max, 2,50 m à l'égout et 4 m au faîtage (p.11 et 12). Arbres remarquables : rien sous le houppier (p.12).",
+  "Clôtures soumises à déclaration préalable et démolitions à permis de démolir (p.12).",
+  "Hauteur (lexique p.98) : hauteur totale au faîtage ou à l'acrotère depuis le terrain existant ; terrain en pente de plus de 10 % : mesure au point médian, façades de plus de 12 m découpées en sections. Construction annexe (lexique p.89) : abri de jardin, local technique de piscine, remise à bois, chaufferie ; tout élément accolé est une extension, sauf construction accolée de moins de 20 m² sans façade sur un côté. Piscine (lexique p.102) : pas une annexe, 6 m x 4 m maximum."
+ ],
+ "regles": {
+  "habitation_neuve": "non",
+  "extension_habitation": null,
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": null,
+  "recul_voie_min_m": null,
+  "recul_voie": "2 m minimum (6 m en U3b)",
+  "limites_retrait_min_m": 2.5,
+  "limites": "en limite ou L=H min 4 m (vues, 6 m en U3b), L=H/2 min 2,5 m sans vues",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 2,
+  "cloture_limite_max_m": 2.5,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": null,
+  "toit_plat": null,
+  "pente_toit": null,
+  "stationnement_logement": "1 place par logement de moins de 50 m², 2 places au-delà ; dans le périmètre de 500 m autour de la gare : 1 place par logement (0,5 en logement aidé)",
+  "valeurs_au_plan": [],
+  "pages": {
+   "limites_retrait_min_m": [
+    70
+   ],
+   "cloture_voie_max_m": [
+    72
+   ],
+   "cloture_limite_max_m": [
+    72
+   ]
+  },
+  "secteurs": {
+   "U3a": {
+    "recul_voie_min_m": 2,
+    "hauteur_max_m": 18.5,
+    "hauteur_point": "acrotere",
+    "hauteur_egout_max_m": 18,
+    "pages": {
+     "recul_voie_min_m": [
+      69
+     ],
+     "hauteur_max_m": [
+      71
+     ],
+     "hauteur_egout_max_m": [
+      71
+     ]
+    }
+   },
+   "U3b": {
+    "recul_voie_min_m": 6,
+    "hauteur_max_m": 12.5,
+    "hauteur_point": "acrotere",
+    "hauteur_egout_max_m": 12,
+    "pages": {
+     "recul_voie_min_m": [
+      69
+     ],
+     "hauteur_max_m": [
+      71
+     ],
+     "hauteur_egout_max_m": [
+      71
+     ]
+    }
+   },
+   "U3c": {
+    "recul_voie_min_m": 2,
+    "hauteur_max_m": 18.5,
+    "hauteur_point": "acrotere",
+    "hauteur_egout_max_m": 18,
+    "pages": {
+     "recul_voie_min_m": [
+      69
+     ],
+     "hauteur_max_m": [
+      71
+     ],
+     "hauteur_egout_max_m": [
+      71
+     ]
+    }
+   },
+   "U3d": {
+    "habitation_neuve": null,
+    "recul_voie_min_m": 2,
+    "hauteur_max_m": 21,
+    "hauteur_point": "acrotere",
+    "hauteur_niveaux": "R+5+A",
+    "pages": {
+     "recul_voie_min_m": [
+      69
+     ],
+     "hauteur_max_m": [
+      71
+     ]
+    }
+   }
+  }
+ }
+}
