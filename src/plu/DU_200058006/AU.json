@@ -1,0 +1,505 @@
+{
+ "_doc": "Fiche zone AU du PLUi GPSEA, écrite par Claude (agent) le 2026-12-09 depuis le texte extrait du règlement (copie plu-textes, sans réseau). PLUi à indices : chaque libellé du Géoportail = zone + sous-zone éventuelle + 6 lettres (alignement, limites séparatives, entre constructions, emprise, pleine terre, hauteur) renvoyant au 5.2 ; chaque libellé est un secteur de regles.secteurs, décodé lettre par lettre. Lu : sommaire et introduction (p.1-16), destinations (p.17-74), dispositions communes écrites (p.75-85), aspect extérieur des 16 communes (p.86-251, clôtures et toitures surtout), stationnement (p.252-257), sommaire des dispositions graphiques (p.4-5), lexique en partie (p.293-320), 5.2 indices de la zone en entier. Non lus : dispositions graphiques en détail (p.261-292), zones N et A, annexes 5.4 (p.649 et suivantes), plans. Valeurs numériques des secteurs extraites du texte de chaque indice puis contrôlées à la main ; quand l'indice fait varier la règle (bande constructible, taille du terrain, destination), le nombre est laissé à null et la règle est en texte.",
+ "document": {
+  "nom": "PLUi Grand Paris Sud Est Avenir, 5.1 dispositions communes, 5.2 indices par zones, 5.3 zones UP (règlement écrit, modification simplifiée n°1)",
+  "partition": "DU_200058006",
+  "gpu_doc_id": "48bb652f5b5cb705e290937219555b4e",
+  "idurba": "200058006_PLUi_20261023",
+  "fichier": "200058006_reglement_20261023.pdf",
+  "approbation": "2026-10-14",
+  "approbation_a_verifier": "PLUi approuvé le 8 octobre 2025, modification simplifiée n°1 approuvée le 14 octobre 2026 (page de garde) ; date du document Géoportail 23/10/2026",
+  "communes": [
+   "Chennevières-sur-Marne",
+   "Mandres-les-Roses",
+   "Noiseau",
+   "Villecresnes"
+  ]
+ },
+ "zone": "AU",
+ "commune": null,
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Zones à urbaniser : AUcsm1 (ZAC entrée de Ville Nord), AUmlr1, AUno1 et AUvi1 (dominante d'habitat individuel)",
+  "pages": [
+   52,
+   53,
+   55,
+   57,
+   59
+  ]
+ },
+ "destinations": {
+  "texte": "Ouverture à l'urbanisation subordonnée à une opération d'aménagement d'ensemble définie par l'OAP. AUcsm1 : industrie limitée à 300 m². AUno1 : entrepôts liés à une activité sur la même unité foncière et à moins de 30 % de la surface de plancher.",
+  "pages": [
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ]
+ },
+ "dispositions_communes": {
+  "annexes": {
+   "texte": "Construction annexe : non contiguë, fonction complémentaire (garage, abri), 15 m² d'emprise au sol et 3 m de hauteur au plus ; au-delà c'est une construction principale ; aucune vue sur les limites. Alignement : mêmes règles que les constructions principales. Limites : possibles dans la marge de retrait ou en limite si la façade en vis-à-vis fait 6 m au plus. 1 m minimum par rapport à une autre construction. Abris légers : 2 au plus par unité foncière.",
+   "pages": [
+    78,
+    299,
+    300
+   ]
+  },
+  "piscines": {
+   "texte": "Piscines non couvertes : bassin, margelles et terrasses à 3 m au moins des limites séparatives et de fond ; non soumises aux règles entre constructions. Piscines couvertes de 1,80 m ou plus : règles des constructions principales.",
+   "page": 78
+  },
+  "existant": {
+   "texte": "Extension ou surélévation d'une construction existante non conforme (une seule fois depuis l'approbation) : recul au moins égal à l'existant, linéaire créé dans la marge de 5 m au plus, pas de nouvelle vue ne respectant pas les retraits ; si l'emprise existante dépasse le maximum, réhabilitation et surélévation admises. Non applicable au-delà de la première bande constructible.",
+   "pages": [
+    78,
+    79
+   ]
+  },
+  "equipements_techniques": {
+   "texte": "Climatiseurs, pompes à chaleur, éoliennes domestiques en façade : 3 m minimum des limites séparatives, intégrés et protégés phoniquement. Isolation par l'extérieur : modulation de 30 cm des retraits et de la hauteur pour l'existant.",
+   "pages": [
+    77,
+    83
+   ]
+  },
+  "espaces_libres": {
+   "texte": "En cas de retrait, 50 % au moins de l'espace entre la construction et l'alignement végétalisé (hors stationnement). Arbres de grande ampleur à conserver (abattage justifié, remplacement 2 pour 1). Un arbre par tranche de 100 m² d'espaces libres, en pleine terre (cube de 2,50 m). Arbres de moyen et grand développement à 2 m des limites. Stationnement extérieur de plus de 4 places : un arbre pour 50 m².",
+   "pages": [
+    83,
+    84
+   ]
+  },
+  "affouillements": {
+   "texte": "Affouillements et exhaussements limités : pas plus de 1 m de différence avec les terrains voisins (2 m si pente de plus de 15 %), sauf cas listés.",
+   "page": 75
+  },
+  "transitions": {
+   "texte": "Transition avec la zone UH : quand une voie borde la zone UH, la hauteur ne peut dépasser la distance à l'alignement opposé (sauf indice contraire). Règle la plus restrictive en cas de superposition avec les indices.",
+   "pages": [
+    12,
+    81
+   ]
+  }
+ },
+ "stationnement": {
+  "texte": "Habitation : au moins une place couverte par logement (sauf constructions existantes) ; studios et T2 : 1 place ; T3 et plus : norme du plan « règles de stationnement à destination du logement » (pièce graphique) ; Villecresnes : 2 places pour un T2 ; Sucy-en-Brie : 1 place par logement ou par chambre ; places de 5 x 2,50 m ; tableau en deux colonnes (dans et hors périmètres des gares) mal restitué par l'extraction",
+  "pages": [
+   252,
+   253,
+   254
+  ]
+ },
+ "vigilance": [
+  "Construction seulement dans le cadre d'une opération d'aménagement d'ensemble compatible avec l'OAP sectorielle (non disponible) (p.53).",
+  "Communes : AUmlr1 Mandres-les-Roses, AUno1 Noiseau, AUvi1 Villecresnes (chapitres d'aspect extérieur) ; AUcsm1 rattachée à Chennevières-sur-Marne d'après le sigle, à vérifier.",
+  "Liste des communes déduite des chapitres d'aspect extérieur par commune (p.86-251), présence de la zone non vérifiée sur le zonage.",
+  "Les cases « interdite / autorisée / sous conditions » des tableaux de destinations ne sont pas lisibles dans le texte extrait (pictogrammes) : seules les conditions écrites ont été reprises. Vérifier le tableau sur le PDF (p.19 à 63).",
+  "Pages = pages du PDF du règlement (5.1, 5.2 et 5.3 réunis en un fichier). Dans le 5.2, la page imprimée vaut la page PDF moins 320.",
+  "Prescriptions graphiques (alignement ou retrait spécifique, emprise spécifique, hauteur spécifique, secteurs de plan masse, linéaires commerciaux, mixité sociale, taille minimale des logements, patrimoine L.151-19, espaces paysagers, EBC, lisières) : elles priment ou se cumulent avec les indices (p.12, 261-292). Plans non disponibles ici.",
+  "OAP sectorielles (pièce 4.2) non disponibles : leur téléchargement a échoué. OAP thématiques (qualité et constructions durables, trame verte et bleue, lisières) à respecter en compatibilité.",
+  "Risques : retrait-gonflement des argiles, PPRI Marne et Seine, PEB d'Orly, bruit des infrastructures, réseau électrique (p.14-16) ; SAGE Marne Confluence annexé.",
+  "En cas de superposition entre dispositions communes et indices, la règle la plus restrictive s'applique (p.12)."
+ ],
+ "regles": {
+  "habitation_neuve": "conditions",
+  "extension_habitation": "conditions",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 3,
+  "recul_voie_min_m": null,
+  "recul_voie": "selon l'indice d'alignement du libellé (voir secteurs) ; saillies de 0,80 m au plus sur voies de plus de 8 m",
+  "limites_retrait_min_m": null,
+  "limites": "selon l'indice de limites séparatives du libellé (voir secteurs) ; annexes dans la marge si façade de 6 m au plus",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": null,
+  "cloture_limite_max_m": null,
+  "mur_plein_max_m": null,
+  "piscine_limite_min_m": 3,
+  "toit_plat": null,
+  "pente_toit": "règles de toiture propres à chaque commune (aspect extérieur, p.86-251)",
+  "stationnement_logement": "Habitation : au moins une place couverte par logement (sauf constructions existantes) ; studios et T2 : 1 place ; T3 et plus : norme du plan « règles de stationnement à destination du logement » (pièce graphique) ; Villecresnes : 2 places pour un T2 ; Sucy-en-Brie : 1 place par logement ou par chambre ; places de 5 x 2,50 m ; tableau en deux colonnes (dans et hors périmètres des gares) mal restitué par l'extraction",
+  "valeurs_au_plan": [
+   "hauteur_max_m",
+   "emprise_max_pct",
+   "recul_voie_min_m",
+   "limites_retrait_min_m"
+  ],
+  "pages": {
+   "annexe_hauteur_max_m": [
+    299
+   ],
+   "piscine_limite_min_m": [
+    78
+   ]
+  },
+  "secteurs": {
+   "AUcsm1BBBADC": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice B : Les constructions principales peuvent être implantées soit à l’alignement soit en retrait de 4 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice B : Les constructions principales doivent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. En cas de retrait, les constructions principales doivent être implantées à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 60,
+    "emprise_texte": "indice A : L’emprise au sol maximale des constructions est fixée à 60% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 15,
+    "pleine_terre": "indice D : 15 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 31,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice C : La hauteur maximale des constructions principales est fixée à 31 mètres à l’égout du toit ou à l’acrotère. Si la limite séparative correspond à une limite avec une unité foncière situé en zone UH ou N, la hauteur maximale doit être égale à 10 mètres dans une profondeur de 16 mètres mesurée perpendiculairement depuis la limite séparative.",
+    "precisions": "Indices : alignement B, limites séparatives B, entre constructions B, emprise au sol A, pleine terre D, hauteur C (AUcsm1BBBADC = AUcsm1 + BBBADC). AUcsm1 : zone à urbaniser ZAC entrée de Ville Nord (p.53-54). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      562
+     ],
+     "entre_constructions_min_m": [
+      566
+     ],
+     "emprise_max_pct": [
+      569
+     ],
+     "pleine_terre_min_pct": [
+      572
+     ],
+     "hauteur_max_m": [
+      575
+     ],
+     "cloture_voie_max_m": [
+      127
+     ],
+     "cloture_limite_max_m": [
+      127
+     ],
+     "mur_plein_max_m": [
+      127
+     ]
+    },
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": 0.9
+   },
+   "AUmlr1CCDBBA": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice C : Les constructions principales doivent être implantées à 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à l’alignement le (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice C : Les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons ou façades implantés en limite séparative ne peut excéder 12 mètres. Toutefois, en cas d’extension des constructions principales existantes à la date d’approbation du PLUi, réalisée en une ou plusieurs fois et sans création de nouveaux logements, la longueur maximale autorisée des pignons ou façades implantés en limite séparative est fixée à 16 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice B : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice B : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 13,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice A : La hauteur maximale des constructions est fixée à 9 mètres à l’égout du toit et 13 mètres au faîtage.",
+    "precisions": "Indices : alignement C, limites séparatives C, entre constructions D, emprise au sol B, pleine terre B, hauteur A (AUmlr1CCDBBA = AUmlr1 + CCDBBA). AUmlr1 : zone à urbaniser à dominante d’habitat individuel (p.55-56). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur plusieurs constructions, - 10,50 mètres minimum en cas (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      559
+     ],
+     "limites_retrait_min_m": [
+      562
+     ],
+     "entre_constructions_min_m": [
+      566
+     ],
+     "emprise_max_pct": [
+      569
+     ],
+     "pleine_terre_min_pct": [
+      572
+     ],
+     "hauteur_max_m": [
+      575
+     ],
+     "hauteur_egout_max_m": [
+      575
+     ]
+    }
+   },
+   "AUno1ADCDCD": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice A : Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de 2 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice D : Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. Les façades ou parties de façades implantées en limites séparatives latérales ne comportent pas d’ouvertures constituant des vues. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 70,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 70% de la superficie de l’unité foncière. Pour les constructions d’habitation intégrant une autre destination à rez-de-chaussée, il n’est pas fixé de règle.",
+    "pleine_terre_min_pct": 20,
+    "pleine_terre": "indice C : 20% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 13,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 12,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice D : La hauteur maximale des constructions est fixée à 12 mètres à l’acrotère et 13 mètres au faîtage. Pour les constructions d’habitation intégrant une autre destination à rez-de-chaussée et pour les opérations intégrant du logement social, la hauteur maximale des constructions peut être portée à 15 mètres à l’acrotère.",
+    "precisions": "Indices : alignement A, limites séparatives D, entre constructions C, emprise au sol D, pleine terre C, hauteur D (AUno1ADCDCD = AUno1 + ADCDCD). AUno1 : zone à urbaniser à dominante d’habitat individuel (p.57-58). Entre constructions : indice C : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      562,
+      563
+     ],
+     "entre_constructions_min_m": [
+      566
+     ],
+     "emprise_max_pct": [
+      569
+     ],
+     "pleine_terre_min_pct": [
+      572
+     ],
+     "hauteur_max_m": [
+      575
+     ],
+     "hauteur_egout_max_m": [
+      575
+     ],
+     "cloture_limite_max_m": [
+      186
+     ]
+    },
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null
+   },
+   "AUvi1DAACAB": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice D : Les constructions doivent être implantées à 6 mètres minimum de l’alignement. Toutefois, dans le cas où les constructions immédiatement contiguës, situées de part et d’autre du terrain d’assiette du projet, seraient implantées à l’alignement ou à plus de 5 mètres par rapport à l’alignement, la construction devra se raccorder aux autres.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice A : Les constructions doivent être implantées en retrait des limites séparatives latérales avec un minimum de 4 mètres. Les constructions doivent être implantées en retrait des limites séparatives de fond avec un minimum de 10 mètres.",
+    "entre_constructions_min_m": 8,
+    "emprise_max_pct": 25,
+    "emprise_texte": "indice C : L’emprise au sol maximale des constructions est fixée à 25 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 60,
+    "pleine_terre": "indice A : 60 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice B : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au faîtage.",
+    "precisions": "Indices : alignement D, limites séparatives A, entre constructions A, emprise au sol C, pleine terre A, hauteur B (AUvi1DAACAB = AUvi1 + DAACAB). AUvi1 : zone à urbaniser à dominante d’habitat individuel (p.59-60). Entre constructions : indice A : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 8 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      559
+     ],
+     "limites_retrait_min_m": [
+      562
+     ],
+     "entre_constructions_min_m": [
+      566
+     ],
+     "emprise_max_pct": [
+      569
+     ],
+     "pleine_terre_min_pct": [
+      572
+     ],
+     "hauteur_max_m": [
+      575
+     ],
+     "hauteur_egout_max_m": [
+      575
+     ],
+     "cloture_voie_max_m": [
+      246,
+      247
+     ],
+     "cloture_limite_max_m": [
+      246,
+      247
+     ],
+     "mur_plein_max_m": [
+      246,
+      247
+     ]
+    },
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2.1,
+    "mur_plein_max_m": 1.2
+   }
+  }
+ },
+ "indices": {
+  "alignement": {
+   "A": {
+    "texte": "Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de 2 mètres minimum de l’alignement.",
+    "pages": [
+     559
+    ]
+   },
+   "B": {
+    "texte": "Les constructions principales peuvent être implantées soit à l’alignement soit en retrait de 4 mètres minimum de l’alignement.",
+    "pages": [
+     559
+    ]
+   },
+   "C": {
+    "texte": "Les constructions principales doivent être implantées à 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à l’alignement le cas échéant soit avec le retrait le plus faible des constructions voisines.",
+    "pages": [
+     559
+    ]
+   },
+   "D": {
+    "texte": "Les constructions doivent être implantées à 6 mètres minimum de l’alignement. Toutefois, dans le cas où les constructions immédiatement contiguës, situées de part et d’autre du terrain d’assiette du projet, seraient implantées à l’alignement ou à plus de 5 mètres par rapport à l’alignement, la construction devra se raccorder aux autres.",
+    "pages": [
+     559
+    ]
+   }
+  },
+  "limites séparatives": {
+   "A": {
+    "texte": "Les constructions doivent être implantées en retrait des limites séparatives latérales avec un minimum de 4 mètres. Les constructions doivent être implantées en retrait des limites séparatives de fond avec un minimum de 10 mètres.",
+    "pages": [
+     562
+    ]
+   },
+   "B": {
+    "texte": "Les constructions principales doivent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. En cas de retrait, les constructions principales doivent être implantées à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "pages": [
+     562
+    ]
+   },
+   "C": {
+    "texte": "Les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons ou façades implantés en limite séparative ne peut excéder 12 mètres. Toutefois, en cas d’extension des constructions principales existantes à la date d’approbation du PLUi, réalisée en une ou plusieurs fois et sans création de nouveaux logements, la longueur maximale autorisée des pignons ou façades implantés en limite séparative est fixée à 16 mètres.",
+    "pages": [
+     562
+    ]
+   },
+   "D": {
+    "texte": "Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. Les façades ou parties de façades implantées en limites séparatives latérales ne comportent pas d’ouvertures constituant des vues. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "pages": [
+     562,
+     563
+    ]
+   }
+  },
+  "entre constructions": {
+   "A": {
+    "texte": "Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 8 mètres minimum.",
+    "pages": [
+     566
+    ]
+   },
+   "B": {
+    "texte": "Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "pages": [
+     566
+    ]
+   },
+   "C": {
+    "texte": "Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade ou en toiture, - Une distance au moins égale à la moitié de la hauteur de la façade la plus haute, avec un minimum de 4 mètres, en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "pages": [
+     566
+    ]
+   },
+   "D": {
+    "texte": "Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur plusieurs constructions, - 10,50 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur une seule des constructions, - 5 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "pages": [
+     566
+    ]
+   }
+  },
+  "emprise au sol": {
+   "A": {
+    "texte": "L’emprise au sol maximale des constructions est fixée à 60% de la superficie de l’unité foncière.",
+    "pages": [
+     569
+    ]
+   },
+   "B": {
+    "texte": "L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pages": [
+     569
+    ]
+   },
+   "C": {
+    "texte": "L’emprise au sol maximale des constructions est fixée à 25 % de la superficie de l’unité foncière.",
+    "pages": [
+     569
+    ]
+   },
+   "D": {
+    "texte": "L’emprise au sol maximale des constructions est fixée à 70% de la superficie de l’unité foncière. Pour les constructions d’habitation intégrant une autre destination à rez-de-chaussée, il n’est pas fixé de règle.",
+    "pages": [
+     569
+    ]
+   }
+  },
+  "pleine terre": {
+   "A": {
+    "texte": "60 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "pages": [
+     572
+    ]
+   },
+   "B": {
+    "texte": "40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "pages": [
+     572
+    ]
+   },
+   "C": {
+    "texte": "20% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "pages": [
+     572
+    ]
+   },
+   "D": {
+    "texte": "15 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "pages": [
+     572
+    ]
+   }
+  },
+  "hauteur": {
+   "A": {
+    "texte": "La hauteur maximale des constructions est fixée à 9 mètres à l’égout du toit et 13 mètres au faîtage.",
+    "pages": [
+     575
+    ]
+   },
+   "B": {
+    "texte": "La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au faîtage.",
+    "pages": [
+     575
+    ]
+   },
+   "C": {
+    "texte": "La hauteur maximale des constructions principales est fixée à 31 mètres à l’égout du toit ou à l’acrotère. Si la limite séparative correspond à une limite avec une unité foncière situé en zone UH ou N, la hauteur maximale doit être égale à 10 mètres dans une profondeur de 16 mètres mesurée perpendiculairement depuis la limite séparative.",
+    "pages": [
+     575
+    ]
+   },
+   "D": {
+    "texte": "La hauteur maximale des constructions est fixée à 12 mètres à l’acrotère et 13 mètres au faîtage. Pour les constructions d’habitation intégrant une autre destination à rez-de-chaussée et pour les opérations intégrant du logement social, la hauteur maximale des constructions peut être portée à 15 mètres à l’acrotère.",
+    "pages": [
+     575
+    ]
+   }
+  }
+ },
+ "libelles": [
+  "AUcsm1BBBADC",
+  "AUmlr1CCDBBA",
+  "AUno1ADCDCD",
+  "AUvi1DAACAB"
+ ],
+ "clotures_par_commune": {
+  "texte": "AUvi1 (Villecresnes) : sur voie parties pleines 1,20 m, 2 m ; entre voisins 2,10 m (p.246-248). AUno1 (Noiseau) : entre voisins 2 m (p.186). AUmlr1 (Mandres-les-Roses) : pas de règle (p.171). AUcsm1 (Chennevières-sur-Marne) : sur voie parties pleines 0,90 m, 2 m ; entre voisins 2,50 m, grillage rigide (p.127)."
+ }
+}

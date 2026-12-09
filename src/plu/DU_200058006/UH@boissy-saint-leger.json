@@ -1,0 +1,2092 @@
+{
+ "_doc": "Fiche zone UH du PLUi GPSEA, écrite par Claude (agent) le 2026-12-09 depuis le texte extrait du règlement (copie plu-textes, sans réseau). PLUi à indices : chaque libellé du Géoportail = zone + sous-zone éventuelle + 6 lettres (alignement, limites séparatives, entre constructions, emprise, pleine terre, hauteur) renvoyant au 5.2 ; chaque libellé est un secteur de regles.secteurs, décodé lettre par lettre. Lu : sommaire et introduction (p.1-16), destinations (p.17-74), dispositions communes écrites (p.75-85), aspect extérieur des 16 communes (p.86-251, clôtures et toitures surtout), stationnement (p.252-257), sommaire des dispositions graphiques (p.4-5), lexique en partie (p.293-320), 5.2 indices de la zone en entier. Non lus : dispositions graphiques en détail (p.261-292), zones N et A, annexes 5.4 (p.649 et suivantes), plans. Valeurs numériques des secteurs extraites du texte de chaque indice puis contrôlées à la main ; quand l'indice fait varier la règle (bande constructible, taille du terrain, destination), le nombre est laissé à null et la règle est en texte. Variantes par commune : UH@<commune>.json (clôtures et toitures). Variante pour Boissy-Saint-Léger : clôtures et toitures de la commune (p.98-112).",
+ "document": {
+  "nom": "PLUi Grand Paris Sud Est Avenir, 5.1 dispositions communes, 5.2 indices par zones, 5.3 zones UP (règlement écrit, modification simplifiée n°1)",
+  "partition": "DU_200058006",
+  "gpu_doc_id": "48bb652f5b5cb705e290937219555b4e",
+  "idurba": "200058006_PLUi_20261023",
+  "fichier": "200058006_reglement_20261023.pdf",
+  "approbation": "2026-10-14",
+  "approbation_a_verifier": "PLUi approuvé le 8 octobre 2025, modification simplifiée n°1 approuvée le 14 octobre 2026 (page de garde) ; date du document Géoportail 23/10/2026",
+  "communes": [
+   "Boissy-Saint-Léger"
+  ]
+ },
+ "zone": "UH",
+ "commune": "Boissy-Saint-Léger",
+ "analyse": {
+  "par": "Claude (agent)",
+  "date": "2026-12-09",
+  "statut": "brouillon"
+ },
+ "vocation": {
+  "texte": "Habitat individuel : zone à dominante d'habitat individuel (UH) ; sous-zone UHm, habitat individuel mixte",
+  "pages": [
+   29,
+   30,
+   32
+  ]
+ },
+ "destinations": {
+  "texte": "UH : logement autorisé ; à Limeil-Brévannes, logement à l'exception des immeubles collectifs ; commerces, artisanat, restauration, services, hôtels, bureaux : extensions de l'existant seulement. UHm : artisanat, commerce de détail, restauration, services et bureaux jusqu'à 200 m² de surface de plancher.",
+  "pages": [
+   30,
+   31,
+   32,
+   33
+  ]
+ },
+ "dispositions_communes": {
+  "annexes": {
+   "texte": "Construction annexe : non contiguë, fonction complémentaire (garage, abri), 15 m² d'emprise au sol et 3 m de hauteur au plus ; au-delà c'est une construction principale ; aucune vue sur les limites. Alignement : mêmes règles que les constructions principales. Limites : possibles dans la marge de retrait ou en limite si la façade en vis-à-vis fait 6 m au plus. 1 m minimum par rapport à une autre construction. Abris légers : 2 au plus par unité foncière.",
+   "pages": [
+    78,
+    299,
+    300
+   ]
+  },
+  "piscines": {
+   "texte": "Piscines non couvertes : bassin, margelles et terrasses à 3 m au moins des limites séparatives et de fond ; non soumises aux règles entre constructions. Piscines couvertes de 1,80 m ou plus : règles des constructions principales.",
+   "page": 78
+  },
+  "existant": {
+   "texte": "Extension ou surélévation d'une construction existante non conforme (une seule fois depuis l'approbation) : recul au moins égal à l'existant, linéaire créé dans la marge de 5 m au plus, pas de nouvelle vue ne respectant pas les retraits ; si l'emprise existante dépasse le maximum, réhabilitation et surélévation admises. Non applicable au-delà de la première bande constructible.",
+   "pages": [
+    78,
+    79
+   ]
+  },
+  "equipements_techniques": {
+   "texte": "Climatiseurs, pompes à chaleur, éoliennes domestiques en façade : 3 m minimum des limites séparatives, intégrés et protégés phoniquement. Isolation par l'extérieur : modulation de 30 cm des retraits et de la hauteur pour l'existant.",
+   "pages": [
+    77,
+    83
+   ]
+  },
+  "espaces_libres": {
+   "texte": "En cas de retrait, 50 % au moins de l'espace entre la construction et l'alignement végétalisé (hors stationnement). Arbres de grande ampleur à conserver (abattage justifié, remplacement 2 pour 1). Un arbre par tranche de 100 m² d'espaces libres, en pleine terre (cube de 2,50 m). Arbres de moyen et grand développement à 2 m des limites. Stationnement extérieur de plus de 4 places : un arbre pour 50 m².",
+   "pages": [
+    83,
+    84
+   ]
+  },
+  "affouillements": {
+   "texte": "Affouillements et exhaussements limités : pas plus de 1 m de différence avec les terrains voisins (2 m si pente de plus de 15 %), sauf cas listés.",
+   "page": 75
+  },
+  "transitions": {
+   "texte": "Transition avec la zone UH : quand une voie borde la zone UH, la hauteur ne peut dépasser la distance à l'alignement opposé (sauf indice contraire). Règle la plus restrictive en cas de superposition avec les indices.",
+   "pages": [
+    12,
+    81
+   ]
+  }
+ },
+ "stationnement": {
+  "texte": "Habitation : au moins une place couverte par logement (sauf constructions existantes) ; studios et T2 : 1 place ; T3 et plus : norme du plan « règles de stationnement à destination du logement » (pièce graphique) ; Villecresnes : 2 places pour un T2 ; Sucy-en-Brie : 1 place par logement ou par chambre ; places de 5 x 2,50 m ; tableau en deux colonnes (dans et hors périmètres des gares) mal restitué par l'extraction",
+  "pages": [
+   252,
+   253,
+   254
+  ]
+ },
+ "vigilance": [
+  "Limeil-Brévannes : immeubles collectifs interdits en UH (p.30).",
+  "Sous-zone UHa (libellé UHaJMJEEL) : suffixe non défini dans le règlement écrit, traité comme UH.",
+  "Liste des communes déduite des chapitres d'aspect extérieur par commune (p.86-251), présence de la zone non vérifiée sur le zonage.",
+  "Les cases « interdite / autorisée / sous conditions » des tableaux de destinations ne sont pas lisibles dans le texte extrait (pictogrammes) : seules les conditions écrites ont été reprises. Vérifier le tableau sur le PDF (p.19 à 63).",
+  "Pages = pages du PDF du règlement (5.1, 5.2 et 5.3 réunis en un fichier). Dans le 5.2, la page imprimée vaut la page PDF moins 320.",
+  "Prescriptions graphiques (alignement ou retrait spécifique, emprise spécifique, hauteur spécifique, secteurs de plan masse, linéaires commerciaux, mixité sociale, taille minimale des logements, patrimoine L.151-19, espaces paysagers, EBC, lisières) : elles priment ou se cumulent avec les indices (p.12, 261-292). Plans non disponibles ici.",
+  "OAP sectorielles (pièce 4.2) non disponibles : leur téléchargement a échoué. OAP thématiques (qualité et constructions durables, trame verte et bleue, lisières) à respecter en compatibilité.",
+  "Risques : retrait-gonflement des argiles, PPRI Marne et Seine, PEB d'Orly, bruit des infrastructures, réseau électrique (p.14-16) ; SAGE Marne Confluence annexé.",
+  "En cas de superposition entre dispositions communes et indices, la règle la plus restrictive s'applique (p.12)."
+ ],
+ "regles": {
+  "habitation_neuve": "oui",
+  "extension_habitation": "oui",
+  "emprise_max_pct": null,
+  "hauteur_max_m": null,
+  "hauteur_point": null,
+  "hauteur_egout_max_m": null,
+  "hauteur_niveaux": null,
+  "annexe_hauteur_max_m": 3,
+  "recul_voie_min_m": null,
+  "recul_voie": "selon l'indice d'alignement du libellé (voir secteurs) ; saillies de 0,80 m au plus sur voies de plus de 8 m",
+  "limites_retrait_min_m": null,
+  "limites": "selon l'indice de limites séparatives du libellé (voir secteurs) ; annexes dans la marge si façade de 6 m au plus",
+  "entre_constructions_min_m": null,
+  "pleine_terre_min_pct": null,
+  "cloture_voie_max_m": 2,
+  "cloture_limite_max_m": 2,
+  "mur_plein_max_m": 1,
+  "piscine_limite_min_m": 3,
+  "toit_plat": null,
+  "pente_toit": "pente des toitures entre 30° et 45°",
+  "stationnement_logement": "Habitation : au moins une place couverte par logement (sauf constructions existantes) ; studios et T2 : 1 place ; T3 et plus : norme du plan « règles de stationnement à destination du logement » (pièce graphique) ; Villecresnes : 2 places pour un T2 ; Sucy-en-Brie : 1 place par logement ou par chambre ; places de 5 x 2,50 m ; tableau en deux colonnes (dans et hors périmètres des gares) mal restitué par l'extraction",
+  "valeurs_au_plan": [
+   "hauteur_max_m",
+   "emprise_max_pct",
+   "recul_voie_min_m",
+   "limites_retrait_min_m"
+  ],
+  "pages": {
+   "annexe_hauteur_max_m": [
+    299
+   ],
+   "piscine_limite_min_m": [
+    78
+   ],
+   "cloture_voie_max_m": [
+    107
+   ],
+   "cloture_limite_max_m": [
+    107
+   ],
+   "mur_plein_max_m": [
+    107
+   ]
+  },
+  "secteurs": {
+   "UHAAATRI": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice A : Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice A : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées sur les limites séparatives latérales. Les constructions principales doivent être implantées en retrait des limites séparatives de fond. Dans un souci d'harmonie, les constructions implantées sur les limites séparatives en application des dispositions ci-dessus doivent s'accoler aux constructions voisines existantes implantées sur les limites séparatives. Les parties de construction implantées sur les limites séparatives ne peuvent avoir un linéaire supérieur à 10 mètres.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice T : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, l’emprise au sol maximale des constructions est fixée à 60% de la bande constructible. Au-delà de la bande constructible de 20 mètres, l’emprise au sol maximale des constructions est fixée à 10% de la superficie restante.",
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "indice R : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, 30% minimum de l’unité foncière doit être constitué en espace vert de pleine terre Au-delà de la bande constructible de 20 mètres, 80% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9.5,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice I : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et à l’acrotère et 9,5 mètres au faîtage (R+1+C).",
+    "precisions": "Indices : alignement A, limites séparatives A, entre constructions A, emprise au sol T, pleine terre R, hauteur I (UHAAATRI = UH + AAATRI). Entre constructions : indice A : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la construction la plus haute, avec un minimum de 4 mètres, en cas d’ouvertures constituant des vues en (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      464
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHBA1BIMX": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice A1 : Les constructions principales doivent être implantées en retrait des limites séparatives latérales à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture. Les constructions d’une hauteur inférieure à 2,50 mètres au point le plus haut et d’une emprise au sol maximale de 20 m² peuvent être implantées sur la limite séparative de fond.",
+    "entre_constructions_min_m": 16,
+    "emprise_max_pct": 55,
+    "emprise_texte": "indice I : L'emprise au sol maximale des constructions est fixée à 55 % de la superficie de l’unité foncière. L’emprise au sol maximale par construction à destination d’habitation est fixée à 200 m². Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, l’emprise au sol maximale des constructions est fixée à 30 m².",
+    "pleine_terre_min_pct": 30,
+    "pleine_terre": "indice M : 30 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre. En cas d’aménagement ou d’extension d’une construction existante, 10% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice X : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au point le plus haut. Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, la hauteur maximale des constructions est fixée à 3,5 mètres au point le plus haut et 2,5 mètres en cas d’implantation à l’alignement.",
+    "precisions": "Indices : alignement B, limites séparatives A1, entre constructions B, emprise au sol I, pleine terre M, hauteur X (UHBA1BIMX = UH + BA1BIMX). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 16 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      475
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      490
+     ],
+     "hauteur_max_m": [
+      494,
+      495
+     ],
+     "hauteur_egout_max_m": [
+      494,
+      495
+     ]
+    }
+   },
+   "UHBA1BKLX": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice A1 : Les constructions principales doivent être implantées en retrait des limites séparatives latérales à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture. Les constructions d’une hauteur inférieure à 2,50 mètres au point le plus haut et d’une emprise au sol maximale de 20 m² peuvent être implantées sur la limite séparative de fond.",
+    "entre_constructions_min_m": 16,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice K : L'emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière. L’emprise au sol maximale par construction à destination d’habitation est fixée à 200 m². Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, l’emprise au sol maximale des constructions est fixée à 30 m².",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice L : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre. En cas d’aménagement ou d’extension d’une construction existante, 30% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice X : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au point le plus haut. Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, la hauteur maximale des constructions est fixée à 3,5 mètres au point le plus haut et 2,5 mètres en cas d’implantation à l’alignement.",
+    "precisions": "Indices : alignement B, limites séparatives A1, entre constructions B, emprise au sol K, pleine terre L, hauteur X (UHBA1BKLX = UH + BA1BKLX). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 16 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      475
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494,
+      495
+     ],
+     "hauteur_egout_max_m": [
+      494,
+      495
+     ]
+    }
+   },
+   "UHBA1BQBX": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice A1 : Les constructions principales doivent être implantées en retrait des limites séparatives latérales à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture. Les constructions d’une hauteur inférieure à 2,50 mètres au point le plus haut et d’une emprise au sol maximale de 20 m² peuvent être implantées sur la limite séparative de fond.",
+    "entre_constructions_min_m": 16,
+    "emprise_max_pct": 25,
+    "emprise_texte": "indice Q : L'emprise au sol maximale des constructions est fixée à 25 % de la superficie de l’unité foncière. Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, l’emprise au sol maximale des constructions est fixée à 30 m².",
+    "pleine_terre_min_pct": 55,
+    "pleine_terre": "indice B : 55% minimum de l’unité foncière doit être constitué en espace vert de pleine terre,",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice X : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au point le plus haut. Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, la hauteur maximale des constructions est fixée à 3,5 mètres au point le plus haut et 2,5 mètres en cas d’implantation à l’alignement.",
+    "precisions": "Indices : alignement B, limites séparatives A1, entre constructions B, emprise au sol Q, pleine terre B, hauteur X (UHBA1BQBX = UH + BA1BQBX). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 16 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      475
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      485
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494,
+      495
+     ],
+     "hauteur_egout_max_m": [
+      494,
+      495
+     ]
+    }
+   },
+   "UHBA1BRHX": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice A1 : Les constructions principales doivent être implantées en retrait des limites séparatives latérales à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture. Les constructions d’une hauteur inférieure à 2,50 mètres au point le plus haut et d’une emprise au sol maximale de 20 m² peuvent être implantées sur la limite séparative de fond.",
+    "entre_constructions_min_m": 16,
+    "emprise_max_pct": 20,
+    "emprise_texte": "indice R : L'emprise au sol maximale des constructions est fixée à 20 % de la superficie de l’unité foncière. L’emprise maximale par construction à destination d’habitation est fixée à 200 m². Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, l’emprise au sol maximale des constructions est fixée à 30 m².",
+    "pleine_terre_min_pct": 80,
+    "pleine_terre": "indice H : 80 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre. En cas d’aménagement ou d’extension d’une construction existante, 50% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice X : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au point le plus haut. Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, la hauteur maximale des constructions est fixée à 3,5 mètres au point le plus haut et 2,5 mètres en cas d’implantation à l’alignement.",
+    "precisions": "Indices : alignement B, limites séparatives A1, entre constructions B, emprise au sol R, pleine terre H, hauteur X (UHBA1BRHX = UH + BA1BRHX). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 16 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      475
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      485
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494,
+      495
+     ],
+     "hauteur_egout_max_m": [
+      494,
+      495
+     ]
+    }
+   },
+   "UHBBBPJM": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice B : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée : - si la largeur du terrain au droit de la construction est inférieure à 14 mètres, les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales, - si la largeur du terrain au droit de la construction est égale à 14 mètres, ou comprise entre 14 et 18 mètres, les constructions principales doivent être implantées en retrait d’au moins une des limites séparatives latérales, - si la largeur du terrain au droit de la construction est supérieure à 18 mètres, les (...)",
+    "entre_constructions_min_m": 16,
+    "emprise_max_pct": 35,
+    "emprise_texte": "indice P : L'emprise au sol maximale des constructions est fixée à 35 % de la superficie de l’unité foncière. L’emprise au sol maximale des constructions par bâtiment isolé est fixée à 150 m².",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice J : 50% minimum de l’unité foncière doit être constitué en espace vert de pleine terre. Pour les terrains issus d’une division parcellaire postérieure à la date d’approbation du présent règlement, afin de préserver des espaces de jardins en prolongement des constructions principales, un espace libre de toute construction doit être préservé en vis-à-vis entre la façade existante ou (...)",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice M : La hauteur maximale des constructions est fixée à 7 mètres à l'égout du toit et à 9 mètres au faîtage (R+1+C). La hauteur maximale des constructions à l’acrotère est fixée à 7 mètres.",
+    "precisions": "Indices : alignement B, limites séparatives B, entre constructions B, emprise au sol P, pleine terre J, hauteur M (UHBBBPJM = UH + BBBPJM). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 16 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      464,
+      465
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      485
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHBSLDEV": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice S : Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons implantés sur les limites séparatives latérales dont la hauteur est supérieure à 4 mètres ne peut excéder 12 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice V : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, la hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit ou à l’acrotère, et 10 mètres au faîtage. Au-delà d’une profondeur de 20 mètres prise par rapport à l’alignement des voies publiques est fixée à 4 mètres à l’égout du toit ou à l’acrotère, et 7 mètres au faîtage.",
+    "precisions": "Indices : alignement B, limites séparatives S, entre constructions L, emprise au sol D, pleine terre E, hauteur V (UHBSLDEV = UH + BSLDEV). Entre constructions : indice L : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      472
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ]
+    }
+   },
+   "UHBSLECV": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice S : Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons implantés sur les limites séparatives latérales dont la hauteur est supérieure à 4 mètres ne peut excéder 12 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 35,
+    "emprise_texte": "indice E : L’emprise au sol maximale des constructions est fixée à 35% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice V : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, la hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit ou à l’acrotère, et 10 mètres au faîtage. Au-delà d’une profondeur de 20 mètres prise par rapport à l’alignement des voies publiques est fixée à 4 mètres à l’égout du toit ou à l’acrotère, et 7 mètres au faîtage.",
+    "precisions": "Indices : alignement B, limites séparatives S, entre constructions L, emprise au sol E, pleine terre C, hauteur V (UHBSLECV = UH + BSLECV). Entre constructions : indice L : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      472
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ]
+    }
+   },
+   "UHBUNGCW": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice U : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée, les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. Les constructions principales doivent être implantées en retrait des limites séparatives de fond. Au-delà de la bande constructible de 20 mètres, les constructions doivent être implantées en retrait des limites séparatives. La longueur de chacun des pignons ou façades implantés sur les limites séparatives ne peut excéder 13,50 mètres.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": 25,
+    "emprise_texte": "indice G : L'emprise au sol maximale des constructions est fixée à 25% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice W : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée, la hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit et 9 mètres au faîtage (R+1+C). Au-delà de la bande constructible de 20 mètres, la hauteur maximale des constructions est fixée à 4,50 mètres à l’égout du toit et 7,50 mètres au faîtage.",
+    "precisions": "Indices : alignement B, limites séparatives U, entre constructions N, emprise au sol G, pleine terre C, hauteur W (UHBUNGCW = UH + BUNGCW). Entre constructions : indice N : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 5 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      473,
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ]
+    }
+   },
+   "UHBUNJCT": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice U : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée, les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. Les constructions principales doivent être implantées en retrait des limites séparatives de fond. Au-delà de la bande constructible de 20 mètres, les constructions doivent être implantées en retrait des limites séparatives. La longueur de chacun des pignons ou façades implantés sur les limites séparatives ne peut excéder 13,50 mètres.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice J : L'emprise au sol maximale des constructions est fixée à 50% de la superficie de l’unité foncière. Dans le cadre d’une opération de logements 100 % sociale sur une unité foncière, l’emprise au sol maximale des constructions est fixée à 70 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice T : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 10 mètres au faîtage. La hauteur maximale des constructions existantes est fixée à la hauteur existante (égout du toit et faitage) à la date d’approbation du présent règlement. La hauteur maximale, mesurée au point le plus haut des extensions des constructions ne peut excéder 4 mètres.",
+    "precisions": "Indices : alignement B, limites séparatives U, entre constructions N, emprise au sol J, pleine terre C, hauteur T (UHBUNJCT = UH + BUNJCT). Entre constructions : indice N : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 5 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      473,
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ],
+     "hauteur_egout_max_m": [
+      494
+     ]
+    }
+   },
+   "UHCA1BKEP": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice C : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice A1 : Les constructions principales doivent être implantées en retrait des limites séparatives latérales à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture. Les constructions d’une hauteur inférieure à 2,50 mètres au point le plus haut et d’une emprise au sol maximale de 20 m² peuvent être implantées sur la limite séparative de fond.",
+    "entre_constructions_min_m": 16,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice K : L'emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière. L’emprise au sol maximale par construction à destination d’habitation est fixée à 200 m². Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, l’emprise au sol maximale des constructions est fixée à 30 m².",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice P : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 12 mètres au point le plus haut. Au-delà d’une bande constructible de 25 mètres mesurée par rapport à l’alignement, la hauteur maximale des constructions est fixée à 4 mètres au point le plus haut.",
+    "precisions": "Indices : alignement C, limites séparatives A1, entre constructions B, emprise au sol K, pleine terre E, hauteur P (UHCA1BKEP = UH + CA1BKEP). Entre constructions : indice B : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de 16 mètres minimum.",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      475
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ],
+     "hauteur_egout_max_m": [
+      494
+     ]
+    }
+   },
+   "UHCCCCEF": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice C : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice C : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée : - si la largeur du terrain au droit de la construction est inférieure à 14 mètres, les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales, - si la largeur du terrain au droit de la construction est égale à 14 mètres, ou comprise entre 14 et 18 mètres, les constructions principales doivent être implantées en retrait d’au moins une des limites séparatives latérales, - si la largeur du terrain au droit de la construction est supérieure à 18 mètres, les (...)",
+    "entre_constructions_min_m": 3,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice F : La hauteur maximale des constructions est fixée à 7 mètres à l'égout du toit ou à l'acrotère et à 10 mètres au faîtage.",
+    "precisions": "Indices : alignement C, limites séparatives C, entre constructions C, emprise au sol C, pleine terre E, hauteur F (UHCCCCEF = UH + CCCCEF). Entre constructions : indice C : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      465,
+      466
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHCDDCGO": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice C : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice D : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. Dans un souci d'harmonie, les constructions implantées sur les limites séparatives en application des dispositions ci-dessus doivent s'accoler aux constructions voisines existantes implantées sur les limites séparatives. La longueur des pignons sur les limites séparatives ne peut excéder 15 mètres (ne sont pas pris en compte dans le calcul de cette longueur les murs des bâtiments de moins de 2,60 mètres de hauteur).",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 30,
+    "pleine_terre": "indice G : 30 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice O : La hauteur maximale des constructions est fixée à 12 mètres à l’égout du toit et 15 mètres au point le plus haut. Cette hauteur plafond peut être portée à 18 mètres à condition que le dernier étage soit traité en attique avec un retrait de 2 mètres minimum par rapport à la façade.",
+    "precisions": "Indices : alignement C, limites séparatives D, entre constructions D, emprise au sol C, pleine terre G, hauteur O (UHCDDCGO = UH + CDDCGO). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      466
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ]
+    }
+   },
+   "UHCDDUCG": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice C : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 4,
+    "limites": "indice D : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. Dans un souci d'harmonie, les constructions implantées sur les limites séparatives en application des dispositions ci-dessus doivent s'accoler aux constructions voisines existantes implantées sur les limites séparatives. La longueur des pignons sur les limites séparatives ne peut excéder 15 mètres (ne sont pas pris en compte dans le calcul de cette longueur les murs des bâtiments de moins de 2,60 mètres de hauteur).",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice U : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, l’emprise au sol maximale des constructions est fixée à 40% de la surface de la partie de l’unité foncière située dans cette bande. Au-delà de la bande constructible de 20 mètres, l’emprise au sol maximale des constructions est fixée à 10 % de la surface de la partie de l’unité foncière située au-delà de cette bande.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice G : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 10 mètres au point le plus haut.",
+    "precisions": "Indices : alignement C, limites séparatives D, entre constructions D, emprise au sol U, pleine terre C, hauteur G (UHCDDUCG = UH + CDDUCG). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      466
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHCECDEC": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice C : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice E : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée, les constructions principales peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. Dans un souci d'harmonie, les constructions implantées sur les limites séparatives en application des dispositions ci-dessus doivent s'accoler aux constructions voisines existantes implantées sur les limites séparatives. La longueur des façades en limite séparative ne peut excéder 15 mètres (ne sont pas pris en compte dans le calcul de cette longueur les murs des bâtiments de moins de 2,60 mètres de hauteur).",
+    "entre_constructions_min_m": 3,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice C : La hauteur maximale des constructions est fixée à 10 mètres à l’égout du toit et 12 mètres au point le plus haut.",
+    "precisions": "Indices : alignement C, limites séparatives E, entre constructions C, emprise au sol D, pleine terre E, hauteur C (UHCECDEC = UH + CECDEC). Entre constructions : indice C : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      466,
+      467
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHDFEAPQ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice D : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice F : Dans une bande constructible de 20 mètres mesurée depuis l’alignement : - si la largeur du terrain au droit de la construction est inférieure ou égale à 12 mètres, l’implantation des constructions principales n’est pas réglementée, - si la largeur du terrain au droit de la construction est supérieure à 12 mètres et inférieure ou égale à 16 mètres, les constructions principales doivent être implantées au moins sur une des limites séparatives, - si la largeur du terrain au droit de la construction est supérieure à 16 mètres, les constructions principales doivent être implantées en retrait des limites séparatives.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice A : Il n’est pas fixé de règle.",
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "indice P : Pour les terrains d’une superficie inférieure ou égale à 500m², 50% minimum de l’unité foncière doit être constitué en espace vert de pleine terre. Pour les terrains d’une superficie supérieure à 500m², 70% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice Q : La hauteur maximale des constructions principales est fixée à 10 mètres à l’égout du toit ou à l’acrotère. Les sous-sols de plus d’un niveau sont interdits.",
+    "precisions": "Indices : alignement D, limites séparatives F, entre constructions E, emprise au sol A, pleine terre P, hauteur Q (UHDFEAPQ = UH + DFEAPQ). Entre constructions : indice E : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      467
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHDFECQQ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice D : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice F : Dans une bande constructible de 20 mètres mesurée depuis l’alignement : - si la largeur du terrain au droit de la construction est inférieure ou égale à 12 mètres, l’implantation des constructions principales n’est pas réglementée, - si la largeur du terrain au droit de la construction est supérieure à 12 mètres et inférieure ou égale à 16 mètres, les constructions principales doivent être implantées au moins sur une des limites séparatives, - si la largeur du terrain au droit de la construction est supérieure à 16 mètres, les constructions principales doivent être implantées en retrait des limites séparatives.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "indice Q : Pour les terrains d’une superficie inférieure ou égale à 300m², 30% minimum de l’unité foncière doit être constitué en espace vert de pleine terre. Pour les terrains d’une superficie supérieure à 300m², 40% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice Q : La hauteur maximale des constructions principales est fixée à 10 mètres à l’égout du toit ou à l’acrotère. Les sous-sols de plus d’un niveau sont interdits.",
+    "precisions": "Indices : alignement D, limites séparatives F, entre constructions E, emprise au sol C, pleine terre Q, hauteur Q (UHDFECQQ = UH + DFECQQ). Entre constructions : indice E : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      467
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHGIGCED": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice G : Les constructions doivent être implantées en retrait de 6 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice I : Les constructions principales doivent être implantées sur au moins deux des limites séparatives latérales. En cas de retrait, les constructions principales doivent être implantées à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice D : La hauteur maximale des constructions est fixée à 10 mètres au point le plus haut.",
+    "precisions": "Indices : alignement G, limites séparatives I, entre constructions G, emprise au sol C, pleine terre E, hauteur D (UHGIGCED = UH + GIGCED). Entre constructions : indice G : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      468
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHGJGCED": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice G : Les constructions doivent être implantées en retrait de 6 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice J : Les constructions principales doivent être implantées sur une des limites séparatives latérales et en retrait des autres limites séparatives à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice D : La hauteur maximale des constructions est fixée à 10 mètres au point le plus haut.",
+    "precisions": "Indices : alignement G, limites séparatives J, entre constructions G, emprise au sol C, pleine terre E, hauteur D (UHGJGCED = UH + GJGCED). Entre constructions : indice G : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      468
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHGJGDCD": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice G : Les constructions doivent être implantées en retrait de 6 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice J : Les constructions principales doivent être implantées sur une des limites séparatives latérales et en retrait des autres limites séparatives à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice D : La hauteur maximale des constructions est fixée à 10 mètres au point le plus haut.",
+    "precisions": "Indices : alignement G, limites séparatives J, entre constructions G, emprise au sol D, pleine terre C, hauteur D (UHGJGDCD = UH + GJGDCD). Entre constructions : indice G : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      468
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHGKHFAD": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice G : Les constructions doivent être implantées en retrait de 6 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice K : Les constructions principales doivent être implantées en retrait des limites séparatives latérales à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 30,
+    "emprise_texte": "indice F : L’emprise au sol maximale des constructions est fixée à 30% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 60,
+    "pleine_terre": "indice A : 60% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice D : La hauteur maximale des constructions est fixée à 10 mètres au point le plus haut.",
+    "precisions": "Indices : alignement G, limites séparatives K, entre constructions H, emprise au sol F, pleine terre A, hauteur D (UHGKHFAD = UH + GKHFAD). Entre constructions : indice H : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      469
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHHJGDCD": {
+    "recul_voie_min_m": 8,
+    "recul_voie": "indice H : Les constructions principales doivent être implantées en retrait de 8 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice J : Les constructions principales doivent être implantées sur une des limites séparatives latérales et en retrait des autres limites séparatives à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice D : La hauteur maximale des constructions est fixée à 10 mètres au point le plus haut.",
+    "precisions": "Indices : alignement H, limites séparatives J, entre constructions G, emprise au sol D, pleine terre C, hauteur D (UHHJGDCD = UH + HJGDCD). Entre constructions : indice G : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      468
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHHVOSOU": {
+    "recul_voie_min_m": 8,
+    "recul_voie": "indice H : Les constructions principales doivent être implantées en retrait de 8 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice V : Les constructions principales doivent être implantées en retrait des limites séparatives. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 8,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice S : L'emprise au sol maximale des constructions est fixée à 30% pour les premiers 500 m² de l’unité foncière de la superficie de l’unité foncière et 20% au-delà de 500 m² de l’unité foncière, sans toutefois excéder 250 m² d’emprise au sol.",
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "indice O : 55 % minimum de la superficie des premiers 500 m² de l’unité foncière doit être constitué en espace vert de pleine terre. 65 % minimum de la tranche supérieure à 500 m² et inférieure ou égale à 1 000 m² de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice U : La hauteur maximale des constructions nouvelles est fixée à 9 mètres au point le plus haut. La hauteur des constructions à destination d’habitation ne doit pas excéder 3 niveaux (R+1+combles).",
+    "precisions": "Indices : alignement H, limites séparatives V, entre constructions O, emprise au sol S, pleine terre O, hauteur U (UHHVOSOU = UH + HVOSOU). Entre constructions : indice O : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 8 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHHWOHNU": {
+    "recul_voie_min_m": 8,
+    "recul_voie": "indice H : Les constructions principales doivent être implantées en retrait de 8 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 8,
+    "limites": "indice W : Les constructions principales doivent être implantées en retrait des limites séparatives. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à 8 mètres minimum des limites séparatives. En cas de retrait des limites séparatives de fond, les constructions principales doivent être implantées à 12 mètres minimum des limites séparatives.",
+    "entre_constructions_min_m": 8,
+    "emprise_max_pct": 15,
+    "emprise_texte": "indice H : L'emprise au sol maximale des constructions est fixée à 15% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "indice N : 65 % minimum de la superficie des premiers 1 500 m² de l’unité foncière doit être constitué en espace vert de pleine terre. 75 % minimum de la tranche supérieure à 1 500 m² et inférieure ou égale à 3 500 m² de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice U : La hauteur maximale des constructions nouvelles est fixée à 9 mètres au point le plus haut. La hauteur des constructions à destination d’habitation ne doit pas excéder 3 niveaux (R+1+combles).",
+    "precisions": "Indices : alignement H, limites séparatives W, entre constructions O, emprise au sol H, pleine terre N, hauteur U (UHHWOHNU = UH + HWOHNU). Entre constructions : indice O : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 8 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHILILIK": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice I : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales pourront être exceptionnellement autorisées ou imposées en continuité des (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice L : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée : - Si la largeur du terrain au droit de la construction est inférieure à 14 mètres, les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales, - Si la largeur du terrain au droit de la construction est égale ou supérieure à 14 mètres, les constructions principales doivent être implantées en retrait des limites séparatives latérales.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice L : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière. Pour les unités foncières de plus de 500 m², l’emprise au sol maximale des constructions est fixée à 30% de la superficie de l’unité foncière. Concernant les parcelles dites « en drapeau », l’emprise au sol maximale des constructions est fixée à 30 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice I : Tout projet doit respecter les dispositions cumulatives et minimales suivantes : - 50% minimum de l’unité foncière doit être constitué en espace vert de pleine terre, - 10% minimum de l’unité foncière doit être constitué en espace perméable et éco-aménagé.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice K : La hauteur maximale des constructions est fixée à 9 mètres au point le plus haut.",
+    "precisions": "Indices : alignement I, limites séparatives L, entre constructions I, emprise au sol L, pleine terre I, hauteur K (UHILILIK = UH + ILILIK). Entre constructions : indice I : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la construction, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade ou en (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      469
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHJMJEEL": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice J : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales doivent être implantées en retrait de 6 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice M : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées sur une des limites séparatives latérales. Afin d'éviter des pignons aveugles, la construction en mitoyenneté peut être imposée. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - Une distance au moins égale à la moitié de la hauteur de la façade, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade ou en toiture, - Une distance au moins égale à la moitié de la hauteur de la façade, avec un minimum de 4 mètres, en cas d’absence (...)",
+    "entre_constructions_min_m": 6,
+    "emprise_max_pct": 35,
+    "emprise_texte": "indice E : L’emprise au sol maximale des constructions est fixée à 35% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice L : La hauteur maximale des constructions principales est fixée à 7 mètres à l’égout du toit (R+1+C) et 9 mètres à l’acrotère (R+2).",
+    "precisions": "Indices : alignement J, limites séparatives M, entre constructions J, emprise au sol E, pleine terre E, hauteur L (UHJMJEEL = UH + JMJEEL). Entre constructions : indice J : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la moitié de la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      470
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHKNKMEN": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice K : Les constructions principales doivent être implantées à 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à l’alignement le (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice N : Les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons ou façades implantés en limite séparative ne peut excéder 12 mètres. Toutefois, en cas d’extension des constructions principales existantes à la date d’approbation du PLUi, réalisée en une ou plusieurs fois et sans création de nouveaux logements, la longueur maximale autorisée des pignons ou façades implantés en limite séparative est fixée à 16 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice M : L’emprise au sol maximale des constructions est fixée à 35 % de la superficie de l’unité foncière. L’emprise au sol maximale des constructions principales est fixée à 25 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice N : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit, 7 mètres à l’acrotère et 9 mètres au faîtage.",
+    "precisions": "Indices : alignement K, limites séparatives N, entre constructions K, emprise au sol M, pleine terre E, hauteur N (UHKNKMEN = UH + KNKMEN). Entre constructions : indice K : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur plusieurs constructions, - 10,50 mètres minimum en cas (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      470
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHLNKMEB": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice L : Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice N : Les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons ou façades implantés en limite séparative ne peut excéder 12 mètres. Toutefois, en cas d’extension des constructions principales existantes à la date d’approbation du PLUi, réalisée en une ou plusieurs fois et sans création de nouveaux logements, la longueur maximale autorisée des pignons ou façades implantés en limite séparative est fixée à 16 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice M : L’emprise au sol maximale des constructions est fixée à 35 % de la superficie de l’unité foncière. L’emprise au sol maximale des constructions principales est fixée à 25 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 10,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice B : La hauteur maximale des constructions est fixée à 12 mètres au faîtage et 10 mètres à l’acrotère.",
+    "precisions": "Indices : alignement L, limites séparatives N, entre constructions K, emprise au sol M, pleine terre E, hauteur B (UHLNKMEB = UH + LNKMEB). Entre constructions : indice K : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur plusieurs constructions, - 10,50 mètres minimum en cas (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      470
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHLNKMEN": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice L : Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice N : Les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons ou façades implantés en limite séparative ne peut excéder 12 mètres. Toutefois, en cas d’extension des constructions principales existantes à la date d’approbation du PLUi, réalisée en une ou plusieurs fois et sans création de nouveaux logements, la longueur maximale autorisée des pignons ou façades implantés en limite séparative est fixée à 16 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice M : L’emprise au sol maximale des constructions est fixée à 35 % de la superficie de l’unité foncière. L’emprise au sol maximale des constructions principales est fixée à 25 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice N : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit, 7 mètres à l’acrotère et 9 mètres au faîtage.",
+    "precisions": "Indices : alignement L, limites séparatives N, entre constructions K, emprise au sol M, pleine terre E, hauteur N (UHLNKMEN = UH + LNKMEN). Entre constructions : indice K : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur plusieurs constructions, - 10,50 mètres minimum en cas (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      470
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHMNKMEN": {
+    "recul_voie_min_m": 12,
+    "recul_voie": "indice M : Les constructions principales doivent être implantées en retrait de 12 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice N : Les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons ou façades implantés en limite séparative ne peut excéder 12 mètres. Toutefois, en cas d’extension des constructions principales existantes à la date d’approbation du PLUi, réalisée en une ou plusieurs fois et sans création de nouveaux logements, la longueur maximale autorisée des pignons ou façades implantés en limite séparative est fixée à 16 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice M : L’emprise au sol maximale des constructions est fixée à 35 % de la superficie de l’unité foncière. L’emprise au sol maximale des constructions principales est fixée à 25 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice N : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit, 7 mètres à l’acrotère et 9 mètres au faîtage.",
+    "precisions": "Indices : alignement M, limites séparatives N, entre constructions K, emprise au sol M, pleine terre E, hauteur N (UHMNKMEN = UH + MNKMEN). Entre constructions : indice K : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture sur plusieurs constructions, - 10,50 mètres minimum en cas (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      460
+     ],
+     "limites_retrait_min_m": [
+      470
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHNODCGA": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice N : Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice O : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. La longueur de chacun des pignons en limite séparative ne peut excéder 12 mètres, cependant ne sont pas pris en compte dans le calcul de cette longueur du pignon les bâtiments dont la hauteur en limite séparative n’excède pas : - 3,20 mètres lorsque leur toiture est constituée par une pente d’au moins 30° dirigée vers l’intérieur de la parcelle (voir gabarit ci-contre) ; - Ou 2,20 mètres dans le cas d’un autre type de toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 30,
+    "pleine_terre": "indice G : 30 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice A : La hauteur maximale des constructions est fixée à 12 mètres au faîtage.",
+    "precisions": "Indices : alignement N, limites séparatives O, entre constructions D, emprise au sol C, pleine terre G, hauteur A (UHNODCGA = UH + NODCGA). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      470,
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHNODCGE": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice N : Les constructions principales peuvent être implantées soit à l’alignement, soit en retrait de 4 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice O : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. La longueur de chacun des pignons en limite séparative ne peut excéder 12 mètres, cependant ne sont pas pris en compte dans le calcul de cette longueur du pignon les bâtiments dont la hauteur en limite séparative n’excède pas : - 3,20 mètres lorsque leur toiture est constituée par une pente d’au moins 30° dirigée vers l’intérieur de la parcelle (voir gabarit ci-contre) ; - Ou 2,20 mètres dans le cas d’un autre type de toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 30,
+    "pleine_terre": "indice G : 30 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice E : La hauteur maximale des constructions est fixée à 10 mètres au faîtage.",
+    "precisions": "Indices : alignement N, limites séparatives O, entre constructions D, emprise au sol C, pleine terre G, hauteur E (UHNODCGE = UH + NODCGE). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      470,
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHOPDCGJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice P : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. Au-delà de la bande constructible de 20 mètres, les constructions doivent être implantées en retrait des limites séparatives. En cas de retrait, les constructions principales doivent être implantées à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouvertures constituant des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 30,
+    "pleine_terre": "indice G : 30 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives P, entre constructions D, emprise au sol C, pleine terre G, hauteur J (UHOPDCGJ = UH + OPDCGJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHOPDDEJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice P : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives. Au-delà de la bande constructible de 20 mètres, les constructions doivent être implantées en retrait des limites séparatives. En cas de retrait, les constructions principales doivent être implantées à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouvertures constituant des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives P, entre constructions D, emprise au sol D, pleine terre E, hauteur J (UHOPDDEJ = UH + OPDDEJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHOQDDEJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice Q : Les constructions principales doivent être implantées en retrait des limites séparatives à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouvertures constituant des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives Q, entre constructions D, emprise au sol D, pleine terre E, hauteur J (UHOQDDEJ = UH + OQDDEJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHOQDEDJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice Q : Les constructions principales doivent être implantées en retrait des limites séparatives à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouvertures constituant des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 35,
+    "emprise_texte": "indice E : L’emprise au sol maximale des constructions est fixée à 35% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 45,
+    "pleine_terre": "indice D : 45% minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives Q, entre constructions D, emprise au sol E, pleine terre D, hauteur J (UHOQDEDJ = UH + OQDEDJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHOQDFCJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice Q : Les constructions principales doivent être implantées en retrait des limites séparatives à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouvertures constituant des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 30,
+    "emprise_texte": "indice F : L’emprise au sol maximale des constructions est fixée à 30% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives Q, entre constructions D, emprise au sol F, pleine terre C, hauteur J (UHOQDFCJ = UH + OQDFCJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHOQDGBJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice Q : Les constructions principales doivent être implantées en retrait des limites séparatives à : - 6 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 3 mètres minimum en cas d’absence d’ouvertures constituant des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 25,
+    "emprise_texte": "indice G : L'emprise au sol maximale des constructions est fixée à 25% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 55,
+    "pleine_terre": "indice B : 55% minimum de l’unité foncière doit être constitué en espace vert de pleine terre,",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives Q, entre constructions D, emprise au sol G, pleine terre B, hauteur J (UHOQDGBJ = UH + OQDGBJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHORDGBJ": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice O : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. En bordure des chemins piétonniers, ce retrait peut être ramené à 2 mètres.",
+    "limites_retrait_min_m": 3,
+    "limites": "indice R : Dans une bande constructible de 20 mètres mesurée depuis l’alignement : - Si la largeur du terrain au droit de la construction est inférieure ou égale à 10 mètres, les constructions principales peuvent être implantées soit sur les limites séparatives, soit en retrait des limites séparatives, - Si la largeur du terrain au droit de la construction est supérieure à 10 mètres, les constructions principales doivent être implantées en retrait d’au moins une des limites séparatives latérales. Au-delà de la bande constructible de 20 mètres, les constructions principales doivent être implantées en retrait des limites séparatives.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 25,
+    "emprise_texte": "indice G : L'emprise au sol maximale des constructions est fixée à 25% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 55,
+    "pleine_terre": "indice B : 55% minimum de l’unité foncière doit être constitué en espace vert de pleine terre,",
+    "hauteur_max_m": 9,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice J : La hauteur maximale des constructions est fixée à 9 mètres au faîtage.",
+    "precisions": "Indices : alignement O, limites séparatives R, entre constructions D, emprise au sol G, pleine terre B, hauteur J (UHORDGBJ = UH + ORDGBJ). Entre constructions : indice D : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      471,
+      472
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ]
+    }
+   },
+   "UHPTMBEH": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice P : Dans une bande constructible de 25 mètres mesurée depuis l’alignement, les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Au-delà de la bande constructible de 25 mètres, seuls l’aménagement ou l’extension des constructions existantes sont autorisés.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice T : Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limite séparatives latérales. Les constructions principales doivent être implantées en retrait des limites séparatives de fond. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade ou en toiture, - Une distance au moins égale à la moitié de la hauteur de la façade la plus haute, avec un minimum de 2,50 mètres, en cas (...)",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 60,
+    "emprise_texte": "indice B : L’emprise au sol maximale des constructions est fixée à 60% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice H : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit ou à l’acrotère, et 10 mètres au faîtage.",
+    "precisions": "Indices : alignement P, limites séparatives T, entre constructions M, emprise au sol B, pleine terre E, hauteur H (UHPTMBEH = UH + PTMBEH). Entre constructions : indice M : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur à l’égout du toit de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      472,
+      473
+     ],
+     "entre_constructions_min_m": [
+      479,
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHPTMCEH": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice P : Dans une bande constructible de 25 mètres mesurée depuis l’alignement, les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Au-delà de la bande constructible de 25 mètres, seuls l’aménagement ou l’extension des constructions existantes sont autorisés.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice T : Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limite séparatives latérales. Les constructions principales doivent être implantées en retrait des limites séparatives de fond. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade ou en toiture, - Une distance au moins égale à la moitié de la hauteur de la façade la plus haute, avec un minimum de 2,50 mètres, en cas (...)",
+    "entre_constructions_min_m": 2.5,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 6,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice H : La hauteur maximale des constructions est fixée à 6 mètres à l’égout du toit ou à l’acrotère, et 10 mètres au faîtage.",
+    "precisions": "Indices : alignement P, limites séparatives T, entre constructions M, emprise au sol C, pleine terre E, hauteur H (UHPTMCEH = UH + PTMCEH). Entre constructions : indice M : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur à l’égout du toit de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      472,
+      473
+     ],
+     "entre_constructions_min_m": [
+      479,
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      493
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHQVOSOU": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice Q : Dans le secteur concerné par des orientations d’aménagement et de programmation, les constructions principales doivent être implantées en retrait de 3 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice V : Les constructions principales doivent être implantées en retrait des limites séparatives. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 4 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 8,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice S : L'emprise au sol maximale des constructions est fixée à 30% pour les premiers 500 m² de l’unité foncière de la superficie de l’unité foncière et 20% au-delà de 500 m² de l’unité foncière, sans toutefois excéder 250 m² d’emprise au sol.",
+    "pleine_terre_min_pct": null,
+    "pleine_terre": "indice O : 55 % minimum de la superficie des premiers 500 m² de l’unité foncière doit être constitué en espace vert de pleine terre. 65 % minimum de la tranche supérieure à 500 m² et inférieure ou égale à 1 000 m² de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice U : La hauteur maximale des constructions nouvelles est fixée à 9 mètres au point le plus haut. La hauteur des constructions à destination d’habitation ne doit pas excéder 3 niveaux (R+1+combles).",
+    "precisions": "Indices : alignement Q, limites séparatives V, entre constructions O, emprise au sol S, pleine terre O, hauteur U (UHQVOSOU = UH + QVOSOU). Entre constructions : indice O : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 16 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 8 mètres minimum en cas d’absence d’ouverture ou d’ouvertures (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHRXPDEU": {
+    "recul_voie_min_m": 4,
+    "recul_voie": "indice R : Les constructions principales doivent être implantées en retrait de 4 mètres minimum de l’alignement. Pour les entrées de garages, cette distance est portée à 5 mètres de l’alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice X : Les constructions principales doivent être implantées en retrait des limites séparatives. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - 4 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice U : La hauteur maximale des constructions nouvelles est fixée à 9 mètres au point le plus haut. La hauteur des constructions à destination d’habitation ne doit pas excéder 3 niveaux (R+1+combles).",
+    "precisions": "Indices : alignement R, limites séparatives X, entre constructions P, emprise au sol D, pleine terre E, hauteur U (UHRXPDEU = UH + RXPDEU). Entre constructions : indice P : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 5 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHSYPCFU": {
+    "recul_voie_min_m": 8,
+    "recul_voie": "indice S : Les constructions principales doivent être implantées en retrait de 8 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation en retrait différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice Y : Les constructions principales peuvent être implantées soit sur une ou plusieurs des limites séparatives latérales, soit en retrait des limites séparatives. En cas de retrait, les constructions principales doivent être implantées à : - 4 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": 50,
+    "emprise_texte": "indice C : L'emprise au sol maximale des constructions est fixée à 50 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 35,
+    "pleine_terre": "indice F : 35 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice U : La hauteur maximale des constructions nouvelles est fixée à 9 mètres au point le plus haut. La hauteur des constructions à destination d’habitation ne doit pas excéder 3 niveaux (R+1+combles).",
+    "precisions": "Indices : alignement S, limites séparatives Y, entre constructions P, emprise au sol C, pleine terre F, hauteur U (UHSYPCFU = UH + SYPCFU). Entre constructions : indice P : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 5 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHSYPDEU": {
+    "recul_voie_min_m": 8,
+    "recul_voie": "indice S : Les constructions principales doivent être implantées en retrait de 8 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation en retrait différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice Y : Les constructions principales peuvent être implantées soit sur une ou plusieurs des limites séparatives latérales, soit en retrait des limites séparatives. En cas de retrait, les constructions principales doivent être implantées à : - 4 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 2,50 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne constituant pas des vues en façade ou en toiture.",
+    "entre_constructions_min_m": 5,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 9,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice U : La hauteur maximale des constructions nouvelles est fixée à 9 mètres au point le plus haut. La hauteur des constructions à destination d’habitation ne doit pas excéder 3 niveaux (R+1+combles).",
+    "precisions": "Indices : alignement S, limites séparatives Y, entre constructions P, emprise au sol D, pleine terre E, hauteur U (UHSYPDEU = UH + SYPDEU). Entre constructions : indice P : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - 8 mètres minimum en cas d’ouvertures constituant des vues en façade ou en toiture, - 5 mètres minimum en cas d’absence d’ouverture ou d’ouvertures ne (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      474
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ]
+    }
+   },
+   "UHTZQNCS": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice T : Les constructions principales doivent être implantées en retrait de 6 mètres minimum de l’alignement. La zone d’implantation de la construction, comprise dans une bande constructible de 6 à 25 mètres mesurée depuis l’alignement, doit tenir compte des séquences déjà bâties, en s’implantant avec un retrait moyen établi à partir des constructions (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice Z : Les constructions principales peuvent être implantées sur une limite séparative, ou en retrait des limites séparatives en respectant les dispositions suivantes : - Lorsque la distance entre deux limites séparatives latérales d’une unité foncière est inférieure à 16 mètres, les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, le retrait par rapport à l’autre limite séparative latérale est imposé, - Lorsque la distance entre deux limites séparatives latérales est supérieure à 16 mètres, les constructions principales doivent être implantées en retrait des limites séparatives latérales.",
+    "entre_constructions_min_m": 3,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice N : L’emprise au sol est limitée à l’emprise d’un seul bâtiment à usage d’habitation par unité foncière. L’emprise au sol maximale des constructions est fixée à 35% de la superficie de l’unité foncière. La largeur des constructions prise parallèlement à l’alignement sur la voie ne doit pas excéder 15 mètres.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice S : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 10 mètres au faîtage. Un dépassement des hauteurs maximales d’1 mètre pourra être autorisé pour les terrains possédant une forte pente, supérieure à 15%, sous réserve de l’intégration du projet dans son environnement et du respect des constructions voisines.",
+    "precisions": "Indices : alignement T, limites séparatives Z, entre constructions Q, emprise au sol N, pleine terre C, hauteur S (UHTZQNCS = UH + TZQNCS). Entre constructions : indice Q : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être d’une distance au moins égale à la moitié de la hauteur à l’égout du toit de la façade la plus haute, avec un minimum de 3 mètres.",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      474,
+      475
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ],
+     "hauteur_egout_max_m": [
+      494
+     ]
+    }
+   },
+   "UHTZQOCS": {
+    "recul_voie_min_m": 6,
+    "recul_voie": "indice T : Les constructions principales doivent être implantées en retrait de 6 mètres minimum de l’alignement. La zone d’implantation de la construction, comprise dans une bande constructible de 6 à 25 mètres mesurée depuis l’alignement, doit tenir compte des séquences déjà bâties, en s’implantant avec un retrait moyen établi à partir des constructions (...)",
+    "limites_retrait_min_m": 3,
+    "limites": "indice Z : Les constructions principales peuvent être implantées sur une limite séparative, ou en retrait des limites séparatives en respectant les dispositions suivantes : - Lorsque la distance entre deux limites séparatives latérales d’une unité foncière est inférieure à 16 mètres, les constructions principales peuvent être implantées soit sur une des limites séparatives latérales, le retrait par rapport à l’autre limite séparative latérale est imposé, - Lorsque la distance entre deux limites séparatives latérales est supérieure à 16 mètres, les constructions principales doivent être implantées en retrait des limites séparatives latérales.",
+    "entre_constructions_min_m": 3,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice O : L’emprise au sol est limitée à l’emprise d’un seul bâtiment à usage d’habitation par unité foncière. L’emprise au sol maximale des constructions est fixée à 35% de la superficie de l’unité foncière. La largeur des constructions prise parallèlement à l’alignement sur la voie ne doit pas excéder 15 mètres.",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice C : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice S : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 10 mètres au faîtage. Un dépassement des hauteurs maximales d’1 mètre pourra être autorisé pour les terrains possédant une forte pente, supérieure à 15%, sous réserve de l’intégration du projet dans son environnement et du respect des constructions voisines.",
+    "precisions": "Indices : alignement T, limites séparatives Z, entre constructions Q, emprise au sol O, pleine terre C, hauteur S (UHTZQOCS = UH + TZQOCS). Entre constructions : indice Q : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être d’une distance au moins égale à la moitié de la hauteur à l’égout du toit de la façade la plus haute, avec un minimum de 3 mètres.",
+    "pages": {
+     "recul_voie_min_m": [
+      461
+     ],
+     "limites_retrait_min_m": [
+      474,
+      475
+     ],
+     "entre_constructions_min_m": [
+      480
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ],
+     "hauteur_egout_max_m": [
+      494
+     ]
+    }
+   },
+   "UHaJMJEEL": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice J : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales doivent être implantées en retrait de 6 mètres minimum de l’alignement.",
+    "limites_retrait_min_m": 4,
+    "limites": "indice M : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, les constructions principales peuvent être implantées sur une des limites séparatives latérales. Afin d'éviter des pignons aveugles, la construction en mitoyenneté peut être imposée. En cas de retrait des limites séparatives latérales, les constructions principales doivent être implantées à : - Une distance au moins égale à la moitié de la hauteur de la façade, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade ou en toiture, - Une distance au moins égale à la moitié de la hauteur de la façade, avec un minimum de 4 mètres, en cas d’absence (...)",
+    "entre_constructions_min_m": 6,
+    "emprise_max_pct": 35,
+    "emprise_texte": "indice E : L’emprise au sol maximale des constructions est fixée à 35% de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice L : La hauteur maximale des constructions principales est fixée à 7 mètres à l’égout du toit (R+1+C) et 9 mètres à l’acrotère (R+2).",
+    "precisions": "Indices : alignement J, limites séparatives M, entre constructions J, emprise au sol E, pleine terre E, hauteur L (UHaJMJEEL = UHa + JMJEEL). UHa : suffixe « a » non défini dans le règlement écrit, règles de la zone UH appliquées. Entre constructions : indice J : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la moitié de la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      470
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_egout_max_m": [
+      493
+     ]
+    }
+   },
+   "UHmBSLDEV": {
+    "recul_voie_min_m": 5,
+    "recul_voie": "indice B : Les constructions principales doivent être implantées en retrait de 5 mètres minimum de l’alignement. Dans le cas où des constructions principales sur les unités foncières voisines ont une implantation différente que la disposition ci-dessus, les constructions principales peuvent être implantées en continuité des constructions voisines, soit à (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice S : Les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales. La longueur des pignons implantés sur les limites séparatives latérales dont la hauteur est supérieure à 4 mètres ne peut excéder 12 mètres. Les constructions principales doivent être implantées en retrait des limites séparatives de fond.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": 40,
+    "emprise_texte": "indice D : L’emprise au sol maximale des constructions est fixée à 40 % de la superficie de l’unité foncière.",
+    "pleine_terre_min_pct": 40,
+    "pleine_terre": "indice E : 40 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre.",
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "hauteur_texte": "indice V : Dans une bande constructible de 20 mètres mesurée depuis l’alignement, la hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit ou à l’acrotère, et 10 mètres au faîtage. Au-delà d’une profondeur de 20 mètres prise par rapport à l’alignement des voies publiques est fixée à 4 mètres à l’égout du toit ou à l’acrotère, et 7 mètres au faîtage.",
+    "precisions": "Indices : alignement B, limites séparatives S, entre constructions L, emprise au sol D, pleine terre E, hauteur V (UHmBSLDEV = UHm + BSLDEV). UHm : habitat individuel mixte (commerces, bureaux, restauration jusqu’à 200 m², p.32-33). Entre constructions : indice L : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas d’ouvertures constituant des vues en façade (...)",
+    "pages": {
+     "recul_voie_min_m": [
+      459
+     ],
+     "limites_retrait_min_m": [
+      472
+     ],
+     "entre_constructions_min_m": [
+      479
+     ],
+     "emprise_max_pct": [
+      483
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ]
+    }
+   },
+   "UHmEGFVKR": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice E : Les constructions principales doivent être implantées selon la plus contraignante des deux règles suivantes : - être implantées à au moins 8 mètres de l'axe actuel de la voie, - être édifiée à 4 mètres au moins de l'alignement.",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice G : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée : - si la largeur du terrain au droit de la construction est inférieure à 12 mètres, les constructions principales peuvent être implantées soit sur les limites séparatives latérales, soit en retrait des limites séparatives latérales, - si la largeur du terrain au droit de la construction est égale à 12 mètres et inférieure ou égale à 16 mètres, les constructions principales doivent être implantées au moins sur une des limites séparatives latérales, - si la largeur du terrain au droit de la construction est égale ou supérieure à 16 mètres, les (...)",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice V : L'emprise au sol maximale des constructions est fixée à : TAILLE PARCELLE C.E.S. Construction Reconstruction Amélioration Neuve < 400 m² 0,12 0,35 0,27 > 400 → < 500 m² 0,27 0,35 0,27 500 → < 600 m² 0,25 0,28 0,25 600 → < 700 m² 0,22 0,25 0,22 700 → < 800 m² 0,20 0,22 0,20 800 → < 3000 m² 0,18 0,20 0,18 > 3000 m² 0,17 0,17 0,17 Les constructions annexes et abris légers d’une emprise au sol unitaire maximale de 15 m² (...)",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice K : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre. Ce pourcentage peut être réduit à 40 % en cas d’amélioration des constructions existantes.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice R : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 10 mètres au point le plus haut et R+1+C. Pour les terrains en pente supérieure à 15 % au droit de la construction, la règle de hauteur du faitage de la construction applicable dans la zone pourra être majorée de 20 %.",
+    "precisions": "Indices : alignement E, limites séparatives G, entre constructions F, emprise au sol V, pleine terre K, hauteur R (UHmEGFVKR = UHm + EGFVKR). UHm : habitat individuel mixte (commerces, bureaux, restauration jusqu’à 200 m², p.32-33). Entre constructions : indice F : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas de baie constituant des vues en façade ou en (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      467,
+      468
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ],
+     "hauteur_egout_max_m": [
+      494
+     ]
+    }
+   },
+   "UHmFHFVKR": {
+    "recul_voie_min_m": null,
+    "recul_voie": "indice F : Les constructions principales doivent être implantées à l'alignement des constructions existantes mitoyennes. Vis-à-vis des emprises publiques autres que voiries, les constructions principales doivent être implantées en retrait, à une distance minimale égale à la moitié de la hauteur de la façade adjacente ou du pignon à ladite emprise publique, (...)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "indice H : Dans une bande constructible de 20 mètres mesurée depuis la distance de retrait imposée, les constructions doivent être accolées aux constructions existantes mitoyennes sans excéder une largeur de 12 mètres. Au-delà de la bande constructible de 20 mètres, les constructions principales doivent être implantées en retrait des limites séparatives.",
+    "entre_constructions_min_m": 4,
+    "emprise_max_pct": null,
+    "emprise_texte": "indice V : L'emprise au sol maximale des constructions est fixée à : TAILLE PARCELLE C.E.S. Construction Reconstruction Amélioration Neuve < 400 m² 0,12 0,35 0,27 > 400 → < 500 m² 0,27 0,35 0,27 500 → < 600 m² 0,25 0,28 0,25 600 → < 700 m² 0,22 0,25 0,22 700 → < 800 m² 0,20 0,22 0,20 800 → < 3000 m² 0,18 0,20 0,18 > 3000 m² 0,17 0,17 0,17 Les constructions annexes et abris légers d’une emprise au sol unitaire maximale de 15 m² (...)",
+    "pleine_terre_min_pct": 50,
+    "pleine_terre": "indice K : 50 % minimum de l’unité foncière doit être constitué en espace vert de pleine terre. Ce pourcentage peut être réduit à 40 % en cas d’amélioration des constructions existantes.",
+    "hauteur_max_m": 10,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": "R+1+C",
+    "hauteur_texte": "indice R : La hauteur maximale des constructions est fixée à 7 mètres à l’égout du toit et 10 mètres au point le plus haut et R+1+C. Pour les terrains en pente supérieure à 15 % au droit de la construction, la règle de hauteur du faitage de la construction applicable dans la zone pourra être majorée de 20 %.",
+    "precisions": "Indices : alignement F, limites séparatives H, entre constructions F, emprise au sol V, pleine terre K, hauteur R (UHmFHFVKR = UHm + FHFVKR). UHm : habitat individuel mixte (commerces, bureaux, restauration jusqu’à 200 m², p.32-33). Entre constructions : indice F : Lorsque plusieurs constructions principales implantées sur une même unité foncière ne sont pas contiguës, la distance de retrait entre ces constructions doit être de : - Une distance au moins égale à la hauteur de la façade la plus haute, avec un minimum de 8 mètres, en cas de baie constituant des vues en façade ou en (...)",
+    "pages": {
+     "limites_retrait_min_m": [
+      468
+     ],
+     "entre_constructions_min_m": [
+      478
+     ],
+     "pleine_terre_min_pct": [
+      489
+     ],
+     "hauteur_max_m": [
+      494
+     ],
+     "hauteur_egout_max_m": [
+      494
+     ]
+    }
+   },
+   "UHmplanmasse": {
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "limites_retrait_min_m": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "precisions": "Secteur de plan masse (UHmplanmasse) : implantation, emprise et hauteur fixées par le plan masse (pièce 6.4), non disponible ici ; dispositions communes 5.1 et destinations de la zone UH applicables (p.8, 277-283).",
+    "pages": {}
+   }
+  }
+ },
+ "indices": "textes complets des indices : voir la fiche de base UH.json",
+ "libelles": [
+  "UHAAATRI",
+  "UHBA1BIMX",
+  "UHBA1BKLX",
+  "UHBA1BQBX",
+  "UHBA1BRHX",
+  "UHBBBPJM",
+  "UHBSLDEV",
+  "UHBSLECV",
+  "UHBUNGCW",
+  "UHBUNJCT",
+  "UHCA1BKEP",
+  "UHCCCCEF",
+  "UHCDDCGO",
+  "UHCDDUCG",
+  "UHCECDEC",
+  "UHDFEAPQ",
+  "UHDFECQQ",
+  "UHGIGCED",
+  "UHGJGCED",
+  "UHGJGDCD",
+  "UHGKHFAD",
+  "UHHJGDCD",
+  "UHHVOSOU",
+  "UHHWOHNU",
+  "UHILILIK",
+  "UHJMJEEL",
+  "UHKNKMEN",
+  "UHLNKMEB",
+  "UHLNKMEN",
+  "UHMNKMEN",
+  "UHNODCGA",
+  "UHNODCGE",
+  "UHOPDCGJ",
+  "UHOPDDEJ",
+  "UHOQDDEJ",
+  "UHOQDEDJ",
+  "UHOQDFCJ",
+  "UHOQDGBJ",
+  "UHORDGBJ",
+  "UHPTMBEH",
+  "UHPTMCEH",
+  "UHQVOSOU",
+  "UHRXPDEU",
+  "UHSYPCFU",
+  "UHSYPDEU",
+  "UHTZQNCS",
+  "UHTZQOCS",
+  "UHaJMJEEL",
+  "UHmBSLDEV",
+  "UHmEGFVKR",
+  "UHmFHFVKR",
+  "UHmplanmasse"
+ ],
+ "clotures": {
+  "texte": "sur voie : parties pleines 1 m maximum (piliers 0,40 x 0,40 m), hauteur totale 2 m, piliers de portail 2,50 m ; haie doublant la clôture 2 m maximum ; entre voisins 2 m maximum avec passages pour la petite faune ; mur en pierre refait : 2 m dépassable pour l'harmonie",
+  "pages": [
+   107
+  ]
+ },
+ "toiture": {
+  "texte": "pente des toitures entre 30° et 45°",
+  "toit_plat": null,
+  "pages": [
+   106
+  ]
+ }
+}
