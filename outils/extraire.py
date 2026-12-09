@@ -172,6 +172,43 @@ def extraire(part, forcer):
     return meta
 
 
+def pages_liste(spec):
+    out = []
+    for morceau in spec.split(','):
+        a, _, b = morceau.strip().partition('-')
+        if a.isdigit():
+            out += list(range(int(a), int(b or a) + 1))
+    return out
+
+
+def imager():
+    """a_imager.txt : '<partition> <fichier.pdf> <pages>' (ex. 75,76,131-133). Images couleur des pages (tableaux à cases, schémas)."""
+    chemin = os.path.join(RACINE, 'a_imager.txt')
+    if not os.path.exists(chemin):
+        return
+    for l in open(chemin, encoding='utf-8'):
+        l = l.strip()
+        if not l or l.startswith('#'):
+            continue
+        try:
+            part, fichier, spec = l.split(None, 2)
+            meta = json.load(open(os.path.join(SORTIE, part, 'document.json'), encoding='utf-8'))
+            dossier = os.path.join(SORTIE, part, 'images')
+            os.makedirs(dossier, exist_ok=True)
+            base = fichier.rsplit('.', 1)[0]
+            manque = [n for n in pages_liste(spec) if not os.path.exists(os.path.join(dossier, f'{base}_p{n:03d}.png'))]
+            if not manque:
+                continue
+            pdf = '/tmp/imager.pdf'
+            open(pdf, 'wb').write(get(f'{GEOPF}/annexes/gpu/documents/{part}/{meta["gpu_doc_id"]}/{urllib.parse.quote(fichier)}', binaire=True))
+            for n in manque:
+                sortie = os.path.join(dossier, f'{base}_p{n:03d}')
+                subprocess.run(['pdftoppm', '-f', str(n), '-l', str(n), '-r', '110', '-png', '-singlefile', pdf, sortie], check=True, timeout=120, capture_output=True)
+            log(f'{part} : {len(manque)} image(s) de {fichier}')
+        except Exception as e:
+            log(f'{l} : images ERREUR {e}')
+
+
 def main():
     lignes = [l.strip() for l in open(os.path.join(RACINE, 'a_extraire.txt'), encoding='utf-8') if l.strip() and not l.lstrip().startswith('#')]
     os.makedirs(SORTIE, exist_ok=True)
@@ -196,6 +233,7 @@ def main():
             extraire(part, forcer)
         except Exception as e:
             log(f'{l} : ERREUR {e}')
+    imager()
     index = {}
     for p in sorted(os.listdir(SORTIE)):
         mp = os.path.join(SORTIE, p, 'document.json')

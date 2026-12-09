@@ -4,7 +4,7 @@ name: Textes PLU
 on:
   push:
     branches: [plu-textes]
-    paths: ['a_extraire.txt', 'outils/**', '.github/workflows/plu-textes.yml']
+    paths: ['a_extraire.txt', 'a_imager.txt', 'outils/**', '.github/workflows/plu-textes.yml']
   workflow_dispatch:
 permissions:
   contents: write
