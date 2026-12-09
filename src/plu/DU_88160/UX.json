@@ -1,0 +1,152 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement (88160_reglement_20260122.txt, sans accès réseau, aucune page OCR). Pages = pagination du PDF. Lu : sommaire, titre I dispositions générales (p.3-14) et le chapitre de la zone en entier (articles 1 à 14). Non lus : plan de zonage (marges de recul, disciplines architecturales, emprises maximales figurées), servitudes (PPRI de la Moselle, monuments historiques, site inscrit), OAP, annexes (lotissements maintenus).",
+  "document": {
+    "nom": "PLU d'Épinal, règlement d'urbanisme (modifié le 22/01/2026 par déclaration de projet n°2)",
+    "partition": "DU_88160",
+    "gpu_doc_id": "9cdcaa8d39787a483d488b989c36c304",
+    "idurba": "88160_PLU_20260122",
+    "fichier": "88160_reglement_20260122.pdf",
+    "approbation": "2006-02-02",
+    "derniere_evolution": "2026-01-22",
+    "pages_reglement": "pages du PDF (identiques aux numéros imprimés)",
+    "communes": [
+      "Épinal"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Épinal",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Parc d'activités du Saut le Cerf (ZAC) : activités tertiaires, services, artisanat, commerce ; secteurs UXa, UXb, UXc, UXd aux volumétries différentes",
+    "page": 117
+  },
+  "habitation": {
+    "texte": "Habitation seulement pour le gardiennage, intégrée au bâtiment de l'activité principale",
+    "page": 118
+  },
+  "recul_voie": {
+    "regle": "à défaut d'indication au plan, 5 m minimum de l'alignement",
+    "page": 119
+  },
+  "limites_separatives": {
+    "regle": "H/2 de la différence d'altitude, 5 m minimum (plus si sécurité)",
+    "page": 119
+  },
+  "emprise": {
+    "regle": "UXa et UXb 35 %, UXc 50 %, UXd 30 %",
+    "page": 120
+  },
+  "hauteur": {
+    "regle": "depuis le point bas du terrain naturel jusqu'à l'acrotère : UXa et UXc 12 m (R+2), UXb 9 m (R+2), UXd 28 m",
+    "page": 120
+  },
+  "toiture": {
+    "texte": "terrasses ou faibles pentes (15 % maximum) masquées par des bandeaux",
+    "page": 121
+  },
+  "clotures": {
+    "texte": "intégrées aux espaces verts ou masquées par des plantations ; pas de hauteur fixée",
+    "page": 122
+  },
+  "vigilance": [
+    "Pas de maison neuve : logement de gardien intégré au bâtiment d'activité (p.118)",
+    "Règlement ancien (PLU de 2006, articles 1 à 14, références au code d'avant 2016) : hauteur mesurée depuis le point le plus bas du terrain naturel au droit du polygone d'implantation, à l'égout, au membron ou à l'acrotère, sauf mention du faîtage",
+    "Plan de zonage non lu : marges de recul, disciplines architecturales, emprises maximales et indications spéciales peuvent primer sur la règle écrite",
+    "Zones inondables de la Moselle (secteurs indicés « i ») : PPRI en servitude, prescriptions particulières possibles",
+    "Lisières de forêt : aucune construction à moins de 30 m (soumises ou non au régime forestier), sauf extension sans réduire le recul (article 7 de la plupart des zones)",
+    "Lotissements dont les règles ont été maintenues (L.442-9) : liste en annexe du PLU ; servitudes d'utilité publique (monuments historiques, site inscrit) en annexe",
+    "Clôtures soumises à déclaration préalable (rappel de chaque zone)"
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum sauf indication au plan",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 de la différence d'altitude, 5 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        119
+      ],
+      "limites_retrait_min_m": [
+        119
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 12,
+        "hauteur_point": "acrotere",
+        "pages": {
+          "emprise_max_pct": [
+            120
+          ],
+          "hauteur_max_m": [
+            120
+          ]
+        }
+      },
+      "UXb": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 9,
+        "hauteur_point": "acrotere",
+        "pages": {
+          "emprise_max_pct": [
+            120
+          ],
+          "hauteur_max_m": [
+            120
+          ]
+        }
+      },
+      "UXc": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": "acrotere",
+        "pages": {
+          "emprise_max_pct": [
+            120
+          ],
+          "hauteur_max_m": [
+            120
+          ]
+        }
+      },
+      "UXd": {
+        "emprise_max_pct": 30,
+        "hauteur_max_m": 28,
+        "hauteur_point": "acrotere",
+        "pages": {
+          "emprise_max_pct": [
+            120
+          ],
+          "hauteur_max_m": [
+            120
+          ]
+        }
+      }
+    }
+  }
+}

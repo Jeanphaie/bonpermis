@@ -1,0 +1,99 @@
+{
+  "_doc": "Fiche zone PLUi écrite par Claude (agent) à partir du texte extrait du règlement écrit (244900809_reglement_20261126.txt, sans accès réseau, aucune page OCR). Pages = pagination du PDF (numéro imprimé + 1). Lu : sommaire, composition et zones p.15-18, prescriptions graphiques et risques p.39-48, règles applicables à toutes les zones p.48-54, chapitre de la zone en entier. ATTENTION : les tableaux de destinations (autorisé / interdit / sous conditions) sont codés par couleur de cellule, couleur perdue à l'extraction : seuls les renvois [n] et les descriptions de zone sont lisibles. Non lus : règlement graphique, OAP, annexes (patrimoine, emplacements réservés, PPRi, PPRM, SPR de Pouancé), tableau des reculs départementaux (image p.40).",
+  "document": {
+    "nom": "PLUi Anjou Bleu Communauté, règlement écrit (pièce 4)",
+    "partition": "DU_244900809",
+    "gpu_doc_id": "984783b175564104e93bd729b1287ab2",
+    "idurba": "244900809_PLUi_20261126",
+    "fichier": "244900809_reglement_20261126.pdf",
+    "approbation": "2026-02-24",
+    "approbation_a_verifier": "approbation du 24/02/2026 ; idurba daté du 26/11/2026 (arrêté de mise à jour des annexes)",
+    "pages_reglement": "pages du PDF (page PDF = numéro imprimé « p. N » + 1)",
+    "communes": [
+      "Angrie",
+      "Armaillé",
+      "Bouillé-Ménard",
+      "Bourg-l'Évêque",
+      "Candé",
+      "Carbay",
+      "Challain-la-Potherie",
+      "Chazé-sur-Argos",
+      "Loiré",
+      "Ombrée d'Anjou",
+      "Segré-en-Anjou Bleu"
+    ]
+  },
+  "zone": "Ucamp",
+  "commune": "Toutes les communes du PLUi (11 communes)",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Campings et parcs résidentiels de loisirs en zone urbaine (camping de Pouancé)",
+    "page": 86
+  },
+  "regles_volumetrie": {
+    "texte": "Implantation sur voie et en limite, hauteur et emprise non réglementées",
+    "page": 88
+  },
+  "habitation": {
+    "texte": "Logement limité au gardiennage ou logement de fonction ; hébergements touristiques autorisés ; restauration, bureaux, équipements seulement liés au camping (p.88)",
+    "pages": [
+      86,
+      87
+    ]
+  },
+  "clotures": {
+    "texte": "Grillage sur piquets métalliques fins ou grilles soudées teintées, doublés ou non d'une haie, ou haie végétale ; murs anciens conservés ; 2 m maximum",
+    "hauteur_max_m": 2.0,
+    "pages": [
+      89
+    ]
+  },
+  "vigilance": [
+    "Pas de maison neuve : logement de gardien ou de fonction seulement (p.88)",
+    "Libellé Géoportail « Ucamp », règlement « UCamp »",
+    "Tableaux de destinations en couleurs illisibles dans le texte extrait : l'autorisation ou l'interdiction des sous-destinations sans renvoi [n] est déduite de la vocation de la zone, à confirmer sur le PDF",
+    "Risques : PPRi Oudon-Mayenne (Segré-en-Anjou Bleu) et PPRi des affluents de l'Oudon (Chazé-sur-Argos, Loiré, Segré-en-Anjou Bleu), servitudes qui priment ; AZI (Argos, Verzée, Araize, Sazée, Chéran, Erdre) : refus ou prescriptions possibles (R.111-2) ; PPRM (Segré-en-Anjou Bleu, Bouillé-Ménard, Ombrée d'Anjou) ; cavités (7 communes) ; argiles (p.43-45)",
+    "Risque industriel autour des silos Terrena de Sainte-Gemmes-d'Andigné (Segré-en-Anjou Bleu) : zones A et B au plan (vitrages renforcés, extensions d'habitation interdites en zone B) (p.44-46)",
+    "Site Patrimonial Remarquable de Pouancé (Ombrée d'Anjou) : règlement du SPR qui s'impose au PLUi (p.41) ; patrimoine repéré L.151-19 : démolition soumise à permis (p.40-41)",
+    "Marges de recul de 75 m des routes à grande circulation (RD 775, RD 771) hors espaces urbanisés et reculs du règlement de voirie départemental hors agglomération (tableau image p.40, non lu) ; nuisances sonores RD 775, RD 771, RD 923 (p.39-40, 48)",
+    "Accès : un seul accès véhicules par parcelle en règle générale, largeur minimale de 3 m pouvant être imposée (p.49)",
+    "OAP sectorielles : constructions seulement dans le cadre d'opérations d'aménagement d'ensemble (p.42)"
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "non réglementé",
+    "limites_retrait_min_m": null,
+    "limites": "non réglementé",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.0,
+    "cloture_limite_max_m": 2.0,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        89
+      ],
+      "cloture_limite_max_m": [
+        89
+      ]
+    },
+    "secteurs": {}
+  }
+}

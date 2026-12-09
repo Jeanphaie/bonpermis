@@ -1,0 +1,154 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement (88160_reglement_20260122.txt, sans accès réseau, aucune page OCR). Pages = pagination du PDF. Lu : sommaire, titre I dispositions générales (p.3-14) et le chapitre de la zone en entier (articles 1 à 14). Non lus : plan de zonage (marges de recul, disciplines architecturales, emprises maximales figurées), servitudes (PPRI de la Moselle, monuments historiques, site inscrit), OAP, annexes (lotissements maintenus).",
+  "document": {
+    "nom": "PLU d'Épinal, règlement d'urbanisme (modifié le 22/01/2026 par déclaration de projet n°2)",
+    "partition": "DU_88160",
+    "gpu_doc_id": "9cdcaa8d39787a483d488b989c36c304",
+    "idurba": "88160_PLU_20260122",
+    "fichier": "88160_reglement_20260122.pdf",
+    "approbation": "2006-02-02",
+    "derniere_evolution": "2026-01-22",
+    "pages_reglement": "pages du PDF (identiques aux numéros imprimés)",
+    "communes": [
+      "Épinal"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Épinal",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone semi-résidentielle discontinue à dominante d'habitat (partie de la ZAC du Saut le Cerf) ; UCa équipements collectifs, UCb nouvel hôpital, UCc implantation particulière sur voie, UCi inondable",
+    "page": 33
+  },
+  "interdits": {
+    "texte": "Constructions agricoles, activités nuisantes, caravanes isolées, campings, HLL, parcs d'attraction, dépôts de véhicules, carrières",
+    "page": 34
+  },
+  "autorises_sous_conditions": {
+    "texte": "Artisanat, industrie, ICPE utiles aux habitants ; à moins de 35 m du cimetière : pas de sous-sol ni de puits ; UCi : prescriptions du risque",
+    "page": 34
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement à défaut d'indication au plan ; UCc : alignement ou retrait, avec distance à l'alignement opposé au moins égale à la différence d'altitude",
+    "page": 35
+  },
+  "limites_separatives": {
+    "regle": "bande de 15 m : en limite ou la moitié de la différence d'altitude (bande de 15 m), puis la moitié de la hauteur au-delà, 4 m minimum ; en limite si 3 m de haut au plus dans la marge ou adossement à un mur existant ; annexes de 15 m² et 3 m libres ; 10 m des cours d'eau repérés ; 30 m des lisières",
+    "page": 37
+  },
+  "entre_constructions": {
+    "regle": "angle de 45° ; constructions non contiguës à la demi-hauteur du plus grand, 4 m minimum ; annexes de moins de 3 m : 3 m",
+    "min_m": 4,
+    "page": 38
+  },
+  "emprise": {
+    "regle": "50 % de la propriété ; 80 % pour un rez-de-chaussée de stationnement ou de commerce (étages à 50 %) et pour les parcelles d'angle",
+    "max_pct": 50,
+    "page": 38
+  },
+  "hauteur": {
+    "regle": "15 m à l'égout, au membron ou à l'acrotère par rapport au sol existant ; UCb : 25 m",
+    "page": 38
+  },
+  "facades": {
+    "texte": "imitations de matériaux (faux moellons, fausses briques, faux pans de bois) et matériaux bruts à nu interdits",
+    "page": 39
+  },
+  "clotures": {
+    "sur_voie": "haies vives persistantes ou grille ou claire-voie avec ou sans mur bahut, 1,50 m au total, dans l'esprit des clôtures de la rue",
+    "hauteur_voie_max_m": 1.5,
+    "limites_separatives": "aucune règle",
+    "page": 39
+  },
+  "stationnement": {
+    "habitation": "1 place par studio ou T1, 1,2 par logement de 2-3 pièces, 1,4 par 4-5 pièces, 1,6 par 6 pièces et plus ; réhabilitation en habitat : aucune place nouvelle ; changement de destination : aucune ; 25 m² par place accès compris",
+    "pages": [
+      39,
+      40
+    ]
+  },
+  "vigilance": [
+    "Maison neuve possible (zone à dominante d'habitat) ; UCa (équipements collectifs) et UCb (hôpital) ont une destination dédiée : habitation_neuve « non » par déduction de la vocation, le règlement n'y interdit pas expressément le logement",
+    "Emprise 50 % (80 % sur parcelle d'angle ou rez-de-chaussée de stationnement ou commerce, p.38)",
+    "Cimetière : pas de sous-sol à moins de 35 m (p.34) ; cours d'eau : 10 m (p.37)",
+    "Règlement ancien (PLU de 2006, articles 1 à 14, références au code d'avant 2016) : hauteur mesurée depuis le point le plus bas du terrain naturel au droit du polygone d'implantation, à l'égout, au membron ou à l'acrotère, sauf mention du faîtage",
+    "Plan de zonage non lu : marges de recul, disciplines architecturales, emprises maximales et indications spéciales peuvent primer sur la règle écrite",
+    "Zones inondables de la Moselle (secteurs indicés « i ») : PPRI en servitude, prescriptions particulières possibles",
+    "Lisières de forêt : aucune construction à moins de 30 m (soumises ou non au régime forestier), sauf extension sans réduire le recul (article 7 de la plupart des zones)",
+    "Lotissements dont les règles ont été maintenues (L.442-9) : liste en annexe du PLU ; servitudes d'utilité publique (monuments historiques, site inscrit) en annexe",
+    "Clôtures soumises à déclaration préalable (rappel de chaque zone)"
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum sauf indication au plan",
+    "limites_retrait_min_m": 4,
+    "limites": "en limite dans les 15 premiers mètres ou H/2 (4 m min) ; au-delà H/2, 4 m min ; en limite si 3 m de haut au plus",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "1 à 1,6 place selon le nombre de pièces",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        38
+      ],
+      "hauteur_max_m": [
+        38
+      ],
+      "recul_voie_min_m": [
+        35
+      ],
+      "limites_retrait_min_m": [
+        37
+      ],
+      "entre_constructions_min_m": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        39
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "habitation_neuve": "non"
+      },
+      "UCb": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 25,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            38
+          ]
+        }
+      },
+      "UCc": {
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou retrait",
+        "pages": {}
+      },
+      "UCi": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}

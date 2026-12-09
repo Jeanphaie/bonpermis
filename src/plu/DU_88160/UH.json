@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche zone PLU écrite par Claude (agent) à partir du texte extrait du règlement (88160_reglement_20260122.txt, sans accès réseau, aucune page OCR). Pages = pagination du PDF. Lu : sommaire, titre I dispositions générales (p.3-14) et le chapitre de la zone en entier (articles 1 à 14). Non lus : plan de zonage (marges de recul, disciplines architecturales, emprises maximales figurées), servitudes (PPRI de la Moselle, monuments historiques, site inscrit), OAP, annexes (lotissements maintenus).",
+  "document": {
+    "nom": "PLU d'Épinal, règlement d'urbanisme (modifié le 22/01/2026 par déclaration de projet n°2)",
+    "partition": "DU_88160",
+    "gpu_doc_id": "9cdcaa8d39787a483d488b989c36c304",
+    "idurba": "88160_PLU_20260122",
+    "fichier": "88160_reglement_20260122.pdf",
+    "approbation": "2006-02-02",
+    "derniere_evolution": "2026-01-22",
+    "pages_reglement": "pages du PDF (identiques aux numéros imprimés)",
+    "communes": [
+      "Épinal"
+    ]
+  },
+  "zone": "UH",
+  "commune": "Épinal",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités légères et non nuisantes ; secteur UHa au nord de la commune (emprise particulière)",
+    "page": 82
+  },
+  "habitation": {
+    "texte": "Habitation seulement pour les personnes dont la présence permanente est nécessaire (direction, gérance, surveillance, gardiennage) ; commerces et bureaux rattachés aux activités de la zone",
+    "page": 83
+  },
+  "recul_voie": {
+    "regle": "marges du plan ; à défaut 4 m minimum de l'alignement",
+    "page": 83
+  },
+  "limites_separatives": {
+    "regle": "ordre discontinu, retrait H/2, 4 m minimum ; en limite si 3 m de haut au plus dans la marge ; 30 m des lisières",
+    "page": 86
+  },
+  "emprise": {
+    "regle": "60 % ; UHa : 50 %",
+    "page": 86
+  },
+  "hauteur": {
+    "regle": "15 m à l'égout, au membron ou à l'acrotère (servitudes aéronautiques réservées)",
+    "page": 86
+  },
+  "clotures": {
+    "texte": "esthétique soignée, intégrées aux espaces verts ou masquées par des plantations ; pas de hauteur fixée",
+    "page": 87
+  },
+  "vigilance": [
+    "Pas de maison neuve : logement de direction ou de gardiennage seulement (p.83)",
+    "Règlement ancien (PLU de 2006, articles 1 à 14, références au code d'avant 2016) : hauteur mesurée depuis le point le plus bas du terrain naturel au droit du polygone d'implantation, à l'égout, au membron ou à l'acrotère, sauf mention du faîtage",
+    "Plan de zonage non lu : marges de recul, disciplines architecturales, emprises maximales et indications spéciales peuvent primer sur la règle écrite",
+    "Zones inondables de la Moselle (secteurs indicés « i ») : PPRI en servitude, prescriptions particulières possibles",
+    "Lisières de forêt : aucune construction à moins de 30 m (soumises ou non au régime forestier), sauf extension sans réduire le recul (article 7 de la plupart des zones)",
+    "Lotissements dont les règles ont été maintenues (L.442-9) : liste en annexe du PLU ; servitudes d'utilité publique (monuments historiques, site inscrit) en annexe",
+    "Clôtures soumises à déclaration préalable (rappel de chaque zone)"
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": 60,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m minimum sauf indication au plan",
+    "limites_retrait_min_m": 4,
+    "limites": "retrait H/2, 4 m minimum ; en limite si 3 m de haut au plus",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        86
+      ],
+      "hauteur_max_m": [
+        86
+      ],
+      "recul_voie_min_m": [
+        83
+      ],
+      "limites_retrait_min_m": [
+        86
+      ]
+    },
+    "secteurs": {
+      "UHa": {
+        "emprise_max_pct": 50,
+        "pages": {
+          "emprise_max_pct": [
+            86
+          ]
+        }
+      }
+    }
+  }
+}

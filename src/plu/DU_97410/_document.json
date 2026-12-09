@@ -1,0 +1,73 @@
+{
+ "partition": "DU_97410",
+ "idurba": "97410_PLU_20200206",
+ "gpu_doc_id": "77260522306e0350ed054b54d35a35fa",
+ "fichier": "97410_reglement_20200206.pdf",
+ "nom": "PLU de Saint-Benoît",
+ "communes": [
+  "Saint-Benoît"
+ ],
+ "verifie_le": "2026-12-09",
+ "affectation": {
+  "AUa18": "AUa",
+  "AUa5": "AUa",
+  "AUa8": "AUa",
+  "AUa9": "AUa",
+  "AUb10": "AUb",
+  "AUb11": "AUb",
+  "AUb12": "AUb",
+  "AUb13": "AUb",
+  "AUb14": "AUb",
+  "AUb15": "AUb",
+  "AUb16": "AUb",
+  "AUb17": "AUb",
+  "AUb19": "AUb",
+  "AUb2": "AUb",
+  "AUb6": "AUb",
+  "AUb7": "AUb",
+  "AUe3": "AUe",
+  "AUp1": "AUp",
+  "Ua": "Ua",
+  "Uap": "Ua",
+  "Ub": "Ub",
+  "Ue": "Ue",
+  "Up": "Up",
+  "Ut": "Ut"
+ },
+ "secteur": {
+  "AUa18": "AUa18",
+  "AUa5": "AUa5",
+  "AUa8": "AUa8",
+  "AUa9": "AUa9",
+  "AUb10": "AUb10",
+  "AUb11": "AUb11",
+  "AUb12": "AUb12",
+  "AUb13": "AUb13",
+  "AUb14": "AUb14",
+  "AUb15": "AUb15",
+  "AUb16": "AUb16",
+  "AUb17": "AUb17",
+  "AUb19": "AUb19",
+  "AUb2": "AUb2",
+  "AUb6": "AUb6",
+  "AUb7": "AUb7",
+  "AUe3": "AUe3",
+  "AUp1": "AUp1",
+  "Uap": "Uap"
+ },
+ "non_couvertes": [],
+ "remarques": "Libellés pris dans zones.json extrait du Géoportail le 2026-12-09 (pas d'appel WFS), idurba identique à celui des fiches. Chaque zone AU numérotée (AUa5, AUb2...) correspond à la fiche annexe du même numéro, traitée comme secteur de la fiche AUa, AUb, AUe ou AUp. Hauteurs fixées au document graphique (non vu) : hauteur_max_m vide partout ; les libellés longs portent une étiquette chiffrée (Ua13, Uap7, Ub10, Ue15, Up15, Ut10) qui ne vaut pas pour tous les polygones du libellé.",
+ "etiquette": {
+  "motif": "^[A-Za-z]+(\\d+)\\b",
+  "separateur": "-",
+  "champs": [
+   "hauteur_max_m"
+  ],
+  "points": {
+   "hauteur_max_m": [
+    "hauteur_point",
+    "egout"
+   ]
+  }
+ }
+}
