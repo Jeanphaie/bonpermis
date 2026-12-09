@@ -1,0 +1,124 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit de Massy (PDF de 291 pages, aucune page OCR ; règlement annexé à la délibération du 19 mai 2022). Pages = pages du PDF (numéro imprimé + 1). Lu : dispositions générales p.7 à 18 et le chapitre 6UPC p.203 à 211 (articles 1, 2, 6 à 13 ; articles 3, 4, 5, 14, 15 survolés). Plans de zonage, plans de détail et annexes (ZPPAUP/SPR, PPRI, PEB) non disponibles. L'idurba Géoportail (91377_PLU_20250206) est postérieur au règlement (une pièce « 3UPM Atlantis » du 06/02/2025 figure au dossier mais n'a pas été fournie).",
+  "document": {
+    "nom": "PLU de Massy, règlement écrit (modification simplifiée n°4)",
+    "partition": "DU_91377",
+    "gpu_doc_id": "87bcdd1509460d45e7c37b287c6db9de",
+    "fichier": "91377_reglement_20220519.pdf",
+    "approbation": "2022-05-19",
+    "communes": [
+      "Massy"
+    ],
+    "idurba": "91377_PLU_20250206"
+  },
+  "zone": "6UPC",
+  "commune": "Massy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartier Vilmorin (plan de détail 5.2.e), îlots d'habitat collectif",
+    "page": 203
+  },
+  "interdits": {
+    "texte": "Industrie, artisanat, entrepôt ; ICPE ; activités nuisantes ; camping ; dépôts",
+    "page": 203
+  },
+  "conditions": {
+    "texte": "Commerces jusqu'à 300 m² ; ICPE utiles au quartier",
+    "page": 203
+  },
+  "recul_voie": {
+    "regle": "alignement imposé ou sur 70 % du linéaire selon le plan ; sinon alignement, marge de recul ou 1 m min ; façade sur alignement de 55 m max (sauf îlots 10 et 13)",
+    "page": 205
+  },
+  "limites_separatives": {
+    "regle": "îlots 10 et 13 : en limite sur 14 m le long de la rue des Ruelles ; sinon H/3 min 4 m",
+    "min_m": 4,
+    "page": 205
+  },
+  "entre_constructions": {
+    "regle": "H/2 du plus haut, 4 m minimum",
+    "min_m": 4,
+    "page": 205
+  },
+  "emprise": {
+    "regle": "emprise maximale en superstructure du plan de détail",
+    "page": 206
+  },
+  "hauteur": {
+    "texte": "Rue des Ruelles et avenue Jean Monnet : R+3 ou R+2+C, 18 m ; Mail : R+5+C, 25 m ; ailleurs R+4+C, 23 m (points les plus hauts)",
+    "page": 206
+  },
+  "clotures": {
+    "texte": "Sur voies et mail : grilles à barreaudage vertical, hauteur minimale 1,80 m ; front de parc : grilles ; limites séparatives : treillis plastifié sur mur-bahut de 0,60 m max, 1,20 m au total, murs pleins interdits",
+    "page": 207
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par 60 m² de SDP, 1 par logement minimum",
+    "page": 208
+  },
+  "espaces_libres": {
+    "texte": "15 % du terrain libre de toute construction, y compris en sous-sol, pour planter en pleine terre ; espaces verts pondérés ; espaces verts paysagers protégés",
+    "page": 210
+  },
+  "vigilance": [
+    "Quartier Vilmorin, plan de détail 5.2.e non fourni : implantations imposées, emprise maximale en superstructure, hauteurs particulières (étoiles) y figurent.",
+    "Îlots d'habitat collectif : maison individuelle sans objet en pratique.",
+    "Clôtures sur rue d'au moins 1,80 m (minimum) ; limites séparatives 1,20 m.",
+    "Bonus de constructibilité (disposition 7, p.9) : +10 % d'emprise et +10 % de hauteur pour les constructions à exemplarité énergétique ou environnementale, 30 % au plus sur l'ensemble du gabarit.",
+    "Les articles 6, 7 et 8 s'appliquent lot par lot en cas de lotissement ou de division (disposition 4, p.8).",
+    "Servitudes et annexes à vérifier : plan d'exposition au bruit d'Orly (habitation très limitée en zones A, B, C, p.10), classement sonore des voies, ZPPAUP devenue SPR (Vieux Massy), secteurs inondables au document graphique (premier plancher surélevé de 0,5 ou 1 m, clôtures pleines interdites, p.9)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement imposé au plan (ou sur 70 % du linéaire) ; sinon alignement, marge de recul ou 1 m minimum ; façade de 55 m max",
+    "limites_retrait_min_m": 4,
+    "limites": "îlots 10 et 13 : en limite sur 14 m de profondeur le long de la rue des Ruelles ; ailleurs H/3 min 4 m",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": 15,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": 1.2,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "inclinées (45° max) ou courbes sur une part minimale du dernier niveau, le reste en terrasse",
+    "stationnement_logement": "1 place par 60 m² de SDP, 1 par logement minimum",
+    "emprise_texte": "emprise maximale en superstructure fixée au plan de détail",
+    "hauteur_texte": "rue des Ruelles et avenue Jean Monnet : R+3 ou R+2+C, 18 m ; le long du Mail : R+5+C, 25 m ; ailleurs : R+4+C, 23 m",
+    "pleine_terre": "15 % du terrain libre de toute construction (sous-sol compris) pour des arbres en pleine terre",
+    "valeurs_au_plan": [
+      "emprise_max_pct",
+      "recul_voie_min_m",
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        205
+      ],
+      "entre_constructions_min_m": [
+        205
+      ],
+      "cloture_limite_max_m": [
+        207
+      ],
+      "mur_plein_max_m": [
+        207
+      ],
+      "pleine_terre_min_pct": [
+        210
+      ]
+    },
+    "secteurs": {}
+  }
+}

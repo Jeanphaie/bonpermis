@@ -1,0 +1,128 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit de Massy (PDF de 291 pages, aucune page OCR ; règlement annexé à la délibération du 19 mai 2022). Pages = pages du PDF (numéro imprimé + 1). Lu : dispositions générales p.7 à 18 et le chapitre 5UP p.175 à 185 (articles 1, 2, 6 à 13 ; articles 3, 4, 5, 14, 15 survolés). Plans de zonage, plans de détail et annexes (ZPPAUP/SPR, PPRI, PEB) non disponibles. L'idurba Géoportail (91377_PLU_20250206) est postérieur au règlement (une pièce « 3UPM Atlantis » du 06/02/2025 figure au dossier mais n'a pas été fournie).",
+  "document": {
+    "nom": "PLU de Massy, règlement écrit (modification simplifiée n°4)",
+    "partition": "DU_91377",
+    "gpu_doc_id": "87bcdd1509460d45e7c37b287c6db9de",
+    "fichier": "91377_reglement_20220519.pdf",
+    "approbation": "2022-05-19",
+    "communes": [
+      "Massy"
+    ],
+    "idurba": "91377_PLU_20250206"
+  },
+  "zone": "5UP",
+  "commune": "Massy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur du Square du Clos de Villaine",
+    "page": 175
+  },
+  "interdits": {
+    "texte": "Industrie, artisanat, entrepôt (sauf article 2) ; ICPE à autorisation ; activités nuisantes ; camping ; dépôts",
+    "page": 175
+  },
+  "conditions": {
+    "texte": "Artisanat jusqu'à 500 m² ; ICPE utiles au quartier",
+    "page": 175
+  },
+  "recul_voie": {
+    "regle": "en limite de voie (retraits ponctuels de 2 m au plus) ou retrait entre 2 et 5 m marqué par une clôture",
+    "page": 177
+  },
+  "limites_separatives": {
+    "regle": "bande de 25 m : en limite ou H/2 min 4 m ; au-delà : en limite contre héberge ou volume bas, sinon H/2 min 4 m ; rez-de-chaussée de moins de 4 m : en limite ou H/2",
+    "min_m": 4,
+    "pages": [
+      177,
+      178
+    ]
+  },
+  "entre_constructions": {
+    "regle": "jointives ou H/2, 4 m minimum",
+    "min_m": 4,
+    "page": 178
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 179
+  },
+  "hauteur": {
+    "texte": "Rue de Versailles, avenue Salvador Allende, place de l'église : 16 m à l'égout ou à l'acrotère, faîtage +4 m, 20 m max (25 m en retour d'angle) ; autres rues : habitation 12 m à l'égout et 16 m absolus, autres 7 m et 11 m",
+    "page": 179
+  },
+  "toiture": {
+    "texte": "Monopente interdite sauf extension et annexes de faible volume (15°)",
+    "page": 180
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m sur rue et en limite ; murs pleins sous conditions",
+    "pages": [
+      180,
+      181
+    ]
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place par 60 m² de SDP, 1 par logement minimum",
+    "page": 181
+  },
+  "espaces_libres": {
+    "texte": "20 % d'espaces verts pondérés ; 1 arbre par 200 m² pour les logements ; 1 arbre pour 4 places",
+    "page": 184
+  },
+  "vigilance": [
+    "Petit secteur de renouvellement du centre (Clos de Villaine) : maison possible mais hauteurs et implantation pensées pour du collectif à l'alignement.",
+    "Soubassement sur rue limité à 1,50 m (p.181).",
+    "Bonus de constructibilité (disposition 7, p.9) : +10 % d'emprise et +10 % de hauteur pour les constructions à exemplarité énergétique ou environnementale, 30 % au plus sur l'ensemble du gabarit.",
+    "Les articles 6, 7 et 8 s'appliquent lot par lot en cas de lotissement ou de division (disposition 4, p.8).",
+    "Servitudes et annexes à vérifier : plan d'exposition au bruit d'Orly (habitation très limitée en zones A, B, C, p.10), classement sonore des voies, ZPPAUP devenue SPR (Vieux Massy), secteurs inondables au document graphique (premier plancher surélevé de 0,5 ou 1 m, clôtures pleines interdites, p.9)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "en limite de voie (retraits ponctuels de 2 m) ou retrait compris entre 2 et 5 m avec clôture",
+    "limites_retrait_min_m": 4,
+    "limites": "bande de 25 m : en limite ou H/2 min 4 m ; au-delà : en limite contre héberge ou volume bas (3,5 m faîtage monopente, 2,5 m égout et 4 m faîtage à deux pentes, 2,5 m acrotère), sinon H/2 min 4 m ; rez-de-chaussée de moins de 4 m en limite ou H/2",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "monopente interdite sauf extension et annexes (15° min) ; pas de pente imposée pour les versants",
+    "stationnement_logement": "1 place par 60 m² de SDP, 1 par logement minimum",
+    "emprise_texte": "non réglementée",
+    "hauteur_texte": "rue de Versailles, avenue Salvador Allende, place de l'église (et 25 m en retour d'angle) : 16 m à l'égout, 20 m absolus ; autres rues : habitation 12 m à l'égout et 16 m absolus, autres constructions 7 m et 11 m",
+    "pleine_terre": "20 % d'espaces verts pondérés",
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        177,
+        178
+      ],
+      "entre_constructions_min_m": [
+        178
+      ],
+      "cloture_voie_max_m": [
+        180
+      ],
+      "cloture_limite_max_m": [
+        180
+      ]
+    },
+    "secteurs": {}
+  }
+}
