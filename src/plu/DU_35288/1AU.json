@@ -1,0 +1,262 @@
+{
+  "_doc": "Fiche établie depuis le texte extrait du règlement écrit (433 pages, aucune page OCR) : préambule p.3-10, dispositions générales et lexique p.12-37, dispositions communes p.40-84, chapitre de zone, annexes plans masse UM p.392-433. Les tableaux du règlement sont lus à plat : la colonne d'une valeur a été déduite de la mise en page. Plans de zonage non vus.",
+  "document": {
+    "nom": "PLU de Saint-Malo, règlement écrit (modification n°1 du 2 juillet 2026)",
+    "partition": "DU_35288",
+    "gpu_doc_id": "c3cf48fc9bb9abb3890b91b9cdef14d6",
+    "idurba": "35288_PLU_20260707",
+    "fichier": "35288_reglement_20260707.pdf",
+    "approbation": "2026-07-02",
+    "communes": [
+      "Saint-Malo"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Saint-Malo",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteurs à urbaniser par opérations d'ensemble selon le phasage et les équipements des OAP ; le règlement applicable est celui de la zone U correspondante (1AUR1+ suit UR1+, 1AUE suit UE, 1AUAi1 suit UAi1...).",
+    "page": 128
+  },
+  "habitation": {
+    "texte": "Constructions dans le cadre d'opérations d'ensemble compatibles avec l'OAP ; existant : réhabilitation, changement de destination, annexes, extension, surélévation si compatibles avec l'OAP.",
+    "page": 128
+  },
+  "vigilance": [
+    "Toutes les règles chiffrées viennent de la zone U correspondante (fiches UR, UE, UA) et s'ajoutent aux OAP : La Houssaye (1AUR*, 1AUR3), Campus II (1AUR*), Gambetta (1AUR*), Général de Gaulle (1AUR**), Rothéneuf (1AUE, 1AUR1+), Montagne Saint-Joseph (1AUAi1, 1AUR1+, 1AUR2), Château-Malo (1AUR2).",
+    "Maison neuve : seulement dans une opération d'ensemble conforme à l'OAP, en 1AUR1+, 1AUR2, 1AUR3, 1AUR*, 1AUR** ; non en 1AUE et 1AUAi1.",
+    "Loi Littoral sur toute la commune (p.5) : bande des 100 m inconstructible hors espaces urbanisés, extension limitée dans les espaces proches du rivage (limites reportées au règlement graphique, p.10), servitude de passage des piétons de 3 m le long du rivage.",
+    "PPRSM (submersion marine, arrêté du 18/07/2017) : ses prescriptions s'ajoutent au PLU ; dans ses périmètres la hauteur absolue se mesure depuis la cote de référence 2100 du plan et non depuis la voie (p.6, p.49).",
+    "Sites patrimoniaux remarquables (ex-ZPPAUP), monuments historiques et sites : avis de l'architecte des Bâtiments de France (p.9). Patrimoine bâti protégé en trois gradations (exceptionnel, remarquable, d'intérêt) : isolation par l'extérieur interdite pour les deux premières, volets roulants encadrés, extension et surélévation très limitées (p.55-61) ; voir la carte des gradations et le cahier des prescriptions patrimoniales en annexe.",
+    "Éléments graphiques à vérifier sur le plan : PAPAG (emprise 10 % et 30 m² de plancher au plus pendant 5 ans, p.42), cônes de vue, emplacements réservés, espaces verts protégés (80 % de pleine terre, p.64), parcs et jardins privés à préserver (extensions limitées à 30 % de l'espace et 150 m², annexes 50 m², piscine à moins de 20 m de la maison, p.65-66), EBC, arbres isolés, zones humides et cours d'eau (recul de 10 m, p.41 et 68), linéaires commerciaux, servitude de mixité sociale (opérations de plus de 20 logements, p.43-44), servitude de résidence principale (résidences secondaires neuves interdites, p.45)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "celui de la zone U correspondante",
+    "limites_retrait_min_m": null,
+    "limites": "celui de la zone U correspondante",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par logement studio à T2, 1,5 place pour un T3, 2 places pour un T4 et plus (tableau commun p.71) ; aucune place pour une extension sans nouveau logement (p.72)",
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUR1+": {
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 2,
+        "piscine_limite_min_m": 2,
+        "limites_retrait_min_m": 3,
+        "recul_voie": "même distance que les constructions principales voisines de la section de voie, ou en retrait de celles-ci, ou 5 m minimum si elles sont plus en retrait ; annexes de 3,5 m au plus plus près sur 30 % de la largeur",
+        "limites": "en limite ou 3 m min en bande A ; en limite ou 4 m min en bande B et fond ; annexes de 3,5 m au plus en limite ou 1 m ; gabarit 45° depuis 3 m en fond et en limites latérales en bande B",
+        "toit_plat": "conditions",
+        "pente_toit": "doubles pans de 20 à 45°, monopente de 10 à 30° ; toitures majoritairement en pentes",
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 11,
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "emprise_max_pct": [
+            113
+          ],
+          "cloture_voie_max_m": [
+            115
+          ],
+          "cloture_limite_max_m": [
+            115
+          ],
+          "piscine_limite_min_m": [
+            112
+          ],
+          "limites_retrait_min_m": [
+            112
+          ]
+        },
+        "habitation_neuve": "conditions",
+        "precisions": "règles du secteur UR1+ (p.128)"
+      },
+      "1AUR2": {
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 2,
+        "piscine_limite_min_m": 2,
+        "limites_retrait_min_m": 3,
+        "recul_voie": "même distance que les constructions principales voisines de la section de voie, ou en retrait de celles-ci, ou 5 m minimum si elles sont plus en retrait ; annexes de 3,5 m au plus plus près sur 30 % de la largeur",
+        "limites": "en limite ou 3 m min en bande A ; en limite ou 4 m min en bande B et fond ; annexes de 3,5 m au plus en limite ou 1 m ; gabarit 45° depuis 3 m en fond et en limites latérales en bande B",
+        "toit_plat": "conditions",
+        "pente_toit": "doubles pans de 20 à 45°, monopente de 10 à 30° ; toitures majoritairement en pentes",
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 14,
+        "hauteur_niveaux": "R+2+(A ou P)+C",
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "emprise_max_pct": [
+            113
+          ],
+          "cloture_voie_max_m": [
+            115
+          ],
+          "cloture_limite_max_m": [
+            115
+          ],
+          "piscine_limite_min_m": [
+            112
+          ],
+          "limites_retrait_min_m": [
+            112
+          ]
+        },
+        "habitation_neuve": "conditions",
+        "precisions": "règles du secteur UR2 (p.128)"
+      },
+      "1AUR3": {
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 2,
+        "piscine_limite_min_m": 2,
+        "limites_retrait_min_m": 3,
+        "recul_voie": "même distance que les constructions principales voisines de la section de voie, ou en retrait de celles-ci, ou 5 m minimum si elles sont plus en retrait ; annexes de 3,5 m au plus plus près sur 30 % de la largeur",
+        "limites": "en limite ou 3 m min en bande A ; en limite ou 4 m min en bande B et fond ; annexes de 3,5 m au plus en limite ou 1 m ; gabarit 45° depuis 3 m en fond et en limites latérales en bande B",
+        "toit_plat": "conditions",
+        "pente_toit": "doubles pans de 20 à 45°, monopente de 10 à 30° ; toitures majoritairement en pentes",
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 18,
+        "hauteur_niveaux": "R+3+S",
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "emprise_max_pct": [
+            113
+          ],
+          "cloture_voie_max_m": [
+            115
+          ],
+          "cloture_limite_max_m": [
+            115
+          ],
+          "piscine_limite_min_m": [
+            112
+          ],
+          "limites_retrait_min_m": [
+            112
+          ]
+        },
+        "habitation_neuve": "conditions",
+        "precisions": "règles du secteur UR3 (p.128)"
+      },
+      "1AUR*": {
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 2,
+        "piscine_limite_min_m": null,
+        "limites_retrait_min_m": null,
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites": "non réglementé",
+        "toit_plat": "conditions",
+        "pente_toit": "doubles pans de 20 à 45°, monopente de 10 à 30° ; toitures majoritairement en pentes",
+        "emprise_max_pct": 100,
+        "hauteur_max_m": 30,
+        "hauteur_niveaux": "R+7+S",
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "emprise_max_pct": [
+            113
+          ],
+          "cloture_voie_max_m": [
+            115
+          ],
+          "cloture_limite_max_m": [
+            115
+          ]
+        },
+        "habitation_neuve": "conditions",
+        "precisions": "règles du secteur UR* (p.128)"
+      },
+      "1AUR**": {
+        "cloture_voie_max_m": 1.5,
+        "cloture_limite_max_m": 2,
+        "piscine_limite_min_m": null,
+        "limites_retrait_min_m": null,
+        "recul_voie": "à l'alignement ou en retrait",
+        "limites": "non réglementé",
+        "toit_plat": "conditions",
+        "pente_toit": "doubles pans de 20 à 45°, monopente de 10 à 30° ; toitures majoritairement en pentes",
+        "emprise_max_pct": 100,
+        "hauteur_max_m": 42,
+        "hauteur_niveaux": null,
+        "pages": {
+          "hauteur_max_m": [
+            109
+          ],
+          "emprise_max_pct": [
+            113
+          ],
+          "cloture_voie_max_m": [
+            115
+          ],
+          "cloture_limite_max_m": [
+            115
+          ]
+        },
+        "hauteur_texte": "niveaux imprimés « 2R+10+S »",
+        "habitation_neuve": "conditions",
+        "precisions": "règles du secteur UR** (p.128)"
+      },
+      "1AUE": {
+        "habitation_neuve": "non",
+        "precisions": "règles de la zone UE (p.128) : logement de fonction ou de gardiennage seulement"
+      },
+      "1AUAi1": {
+        "habitation_neuve": "non",
+        "hauteur_max_m": 9,
+        "emprise_max_pct": 70,
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "precisions": "règles du secteur UAi1 (p.128)",
+        "pages": {
+          "hauteur_max_m": [
+            121
+          ],
+          "emprise_max_pct": [
+            122
+          ],
+          "recul_voie_min_m": [
+            121
+          ],
+          "limites_retrait_min_m": [
+            121
+          ],
+          "cloture_voie_max_m": [
+            122
+          ],
+          "cloture_limite_max_m": [
+            122
+          ]
+        }
+      }
+    }
+  }
+}
