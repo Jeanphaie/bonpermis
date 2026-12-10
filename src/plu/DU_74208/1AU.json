@@ -1,0 +1,142 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (214 pages PDF, pas d'OCR ; pages 149 à 152 de l'étude patrimoniale illisibles, texte vectoriel). Pages = pages du PDF (identiques à la numérotation imprimée jusqu'à 148). Dispositions générales lues (pages 3 à 25 en partie : calcul des reculs, hauteurs, emprise, mixité sociale). Plans, OAP et schémas non vus.",
+  "document": {
+    "nom": "PLU de Passy, règlement écrit (modification n°2)",
+    "partition": "DU_74208",
+    "gpu_doc_id": "d422672ac7668a0432c51d1b81e1ff68",
+    "idurba": "74208_PLU_20260306",
+    "fichier": "74208_reglement_20260306.pdf",
+    "approbation": "2026-03-06",
+    "communes": [
+      "Passy"
+    ]
+  },
+  "zone": "1AU",
+  "commune": "Passy",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones à urbaniser avec OAP : 1AUb suit les règles de la zone Ub, 1AUx celles de la zone Ux (1AUd citée, absente du Géoportail).",
+    "page": 108
+  },
+  "renvoi": {
+    "texte": "Tous les articles renvoient aux zones Ub et Ux ; conditions d'ouverture dans les OAP.",
+    "pages": [
+      108,
+      109,
+      110
+    ]
+  },
+  "vigilance": [
+    "Hors agglomération : 25 m de l'axe des RD structurantes (RD 1205, 902, 339, parties des RD 39 et 13), 18 m des autres RD (RD 43, 199, parties des RD 39 et 13).",
+    "Garages et portails : recul de 5 m depuis la voie.",
+    "Limite plaine / coteau repérée au plan de zonage : règles d'aspect différentes (toits plats interdits en coteau sauf végétalisés et bien intégrés, terrains de plus de 15 % scindés en volumes de 15 m).",
+    "Ouverture à l'urbanisation selon les OAP ; réseaux parfois insuffisants (participations possibles).",
+    "Le libellé long Géoportail de 1AUb est erroné (« Ue : zone d'équipements »)."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "pleine_terre": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "1AUb": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "emprise_max_pct": 25,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "hauteur_niveaux": "R+2+C",
+        "recul_voie_min_m": 3,
+        "limites_retrait_min_m": 4,
+        "limites": "D >= H/2 et 4 m minimum (règles Ub)",
+        "entre_constructions_min_m": 8,
+        "cloture_voie_max_m": 1.6,
+        "cloture_limite_max_m": 1.6,
+        "mur_plein_max_m": 0.6,
+        "piscine_limite_min_m": 3,
+        "toit_plat": "conditions",
+        "pente_toit": "2 pans, 35 à 55 %",
+        "stationnement_logement": "1 place par 50 m² de surface de plancher, minimum 2 places dont 1 couverte par logement",
+        "pages": {
+          "emprise_max_pct": [
+            36
+          ],
+          "hauteur_max_m": [
+            34
+          ],
+          "recul_voie_min_m": [
+            31
+          ],
+          "limites_retrait_min_m": [
+            32
+          ],
+          "entre_constructions_min_m": [
+            34
+          ],
+          "cloture_voie_max_m": [
+            39
+          ],
+          "cloture_limite_max_m": [
+            39
+          ],
+          "mur_plein_max_m": [
+            39
+          ],
+          "piscine_limite_min_m": [
+            33
+          ]
+        }
+      },
+      "1AUx": {
+        "habitation_neuve": "non",
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 13,
+        "hauteur_point": "faitage",
+        "recul_voie_min_m": 4,
+        "cloture_voie_max_m": 1.8,
+        "cloture_limite_max_m": 1.8,
+        "pages": {
+          "emprise_max_pct": [
+            80
+          ],
+          "hauteur_max_m": [
+            79
+          ],
+          "recul_voie_min_m": [
+            78
+          ],
+          "cloture_voie_max_m": [
+            81
+          ],
+          "cloture_limite_max_m": [
+            81
+          ]
+        }
+      }
+    }
+  }
+}
