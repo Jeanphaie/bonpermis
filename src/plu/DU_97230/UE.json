@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (97230_reglement_20231002.pdf). Pages = pages du PDF. Le PDF contient d'abord le règlement modifié de la zone U2 (p.3 à 12, 1re modification approuvée le 2 octobre 2023), puis le règlement d'origine complet (p.13 à 145). Lu : dispositions générales (p.17 à 23) et chapitre de la zone. Plans de zonage et OAP non vus.",
+  "document": {
+    "nom": "PLU de La Trinité, règlement écrit (1re modification, règlement U2 modifié en tête du document)",
+    "partition": "DU_97230",
+    "gpu_doc_id": "9ff66bb4603ae597f2a0f52801c56803",
+    "fichier": "97230_reglement_20231002.pdf",
+    "approbation": "2023-10-02",
+    "communes": [
+      "La Trinité"
+    ],
+    "idurba": "97230_PLU_20231002"
+  },
+  "zone": "UE",
+  "commune": "La Trinité",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-10",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques, industrielles, artisanales et commerciales. Secteur UEa (usine du Galion), secteur UEa1 (stockage des productions agricoles).",
+    "page": 85
+  },
+  "interdits": {
+    "texte": "Tout sauf bureaux, commerce, artisanat, entrepôt, industrie et équipements ; habitation sauf gardiennage ; hébergement touristique ; camping ; VHU. UEa1 : seulement entrepôts agricoles.",
+    "page": 85
+  },
+  "admis_sous_conditions": {
+    "texte": "Logement seulement pour les personnes dont la présence est indispensable au fonctionnement ou au gardiennage.",
+    "page": 85
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 87
+  },
+  "hauteur": {
+    "max_m": 12,
+    "niveaux": "R+3",
+    "texte": "12 m (R+3) ; UEa : 22 m (R+6) ; annexes 3,50 m.",
+    "page": 87
+  },
+  "recul_voie": {
+    "regle": "depuis l'axe : 8 m des voies communales et privées ; 2 m des emprises publiques ; 10 m des cours d'eau ; UEa : 5 m des berges du Galion",
+    "page": 86
+  },
+  "limites_separatives": {
+    "regle": "retrait au moins égal à la moitié de la hauteur à l'égout, 5 m minimum ; 5 m sur les limites de la façade principale",
+    "min_m": 5,
+    "page": 86
+  },
+  "clotures": {
+    "texte": "Grilles ou grillages sur mur bahut de 0,80 m au plus, doublés de haies vives taillées plantées à 0,50 m de la limite ; 2 m au plus sur rue et en limites latérales, haies comprises ; clôtures en tôle interdites.",
+    "page": 88
+  },
+  "espaces_libres": {
+    "texte": "20 % des espaces non bâtis en pleine terre.",
+    "page": 89
+  },
+  "vigilance": [
+    "Habitation seulement pour le gardiennage : pas de maison individuelle.",
+    "PPRN approuvé le 30 décembre 2013 : toutes les règles s'appliquent sous réserve de conformité au PPRN (études de sol, règles parasismiques).",
+    "Cours d'eau : 10 m laissés libres (5 m si canalisés) ; servitude de passage piéton de 3 m le long du domaine public maritime (DG p.20).",
+    "Reculs fixés au plan (marges de recul) prioritaires sur les distances du règlement ; à défaut, distances comptées depuis l'AXE des voies.",
+    "Haies protégées, zones humides et espaces paysagers remarquables (L.151-23) au plan : emprise de 50 m² par bâtiment dans les espaces naturels identifiés."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+3",
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "8 m de l'axe des voies communales ; 2 m des emprises",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 (égout) min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.8,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        87
+      ],
+      "limites_retrait_min_m": [
+        86
+      ],
+      "cloture_voie_max_m": [
+        88
+      ],
+      "cloture_limite_max_m": [
+        88
+      ],
+      "mur_plein_max_m": [
+        88
+      ],
+      "annexe_hauteur_max_m": [
+        87
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 22,
+        "hauteur_point": "faitage",
+        "hauteur_niveaux": "R+6",
+        "precisions": "usine du Galion ; 5 m des berges du Galion",
+        "pages": {
+          "hauteur_max_m": [
+            87
+          ]
+        }
+      },
+      "UEa1": {
+        "precisions": "seuls les entrepôts liés à une activité agricole"
+      }
+    }
+  }
+}

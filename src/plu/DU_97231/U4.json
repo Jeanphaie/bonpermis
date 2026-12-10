@@ -1,0 +1,147 @@
+{
+  "_doc": "Fiche zone PLU rédigée par Claude (agent) à partir du texte extrait du règlement écrit (97231_reglement_20251009.pdf). Pages = pages du PDF. Lu : dispositions générales (p.4 à 15) et chapitre de la zone. Plans de zonage, OAP et annexes (glossaire, liste des éléments protégés) non lus en détail.",
+  "document": {
+    "nom": "PLU des Trois-Îlets, règlement écrit (révision)",
+    "partition": "DU_97231",
+    "gpu_doc_id": "5c0b98efeeb56de8302e9ef18ac3cf38",
+    "fichier": "97231_reglement_20251009.pdf",
+    "approbation": "2025-10-09",
+    "communes": [
+      "Les Trois-Îlets"
+    ],
+    "idurba": "97231_PLU_20251009"
+  },
+  "zone": "U4",
+  "commune": "Les Trois-Îlets",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-10",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers d'habitat diffus de l'arrière-pays. Secteurs U4a (cœurs de quartier plus denses) et U4b (implantations différenciées).",
+    "page": 50
+  },
+  "interdits": {
+    "texte": "Constructions et clôtures à moins de 10 m des ravines ; exploitations agricoles ; commerce de gros ; industrie ; démolition des éléments L.151-19.",
+    "page": 51
+  },
+  "emprise": {
+    "max_pct": 20,
+    "texte": "20 % du terrain ; 30 % « dans les secteurs U4 et U4b » (sic, sans doute U4a et U4b).",
+    "page": 52
+  },
+  "hauteur": {
+    "max_m": 7,
+    "mesure": "depuis le terrain naturel jusqu'au point le plus haut, hors ouvrages techniques ; au point aval en pente",
+    "texte": "7 m ; annexes 3,50 m.",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "recul_voie": {
+    "regle": "12 m de l'axe des RD, 8 m de l'axe des autres voies ; 10 m des berges",
+    "page": 53
+  },
+  "limites_separatives": {
+    "regle": "4 m minimum des limites en U4 ; en U4a et U4b, sur une limite possible ; autre implantation pour un projet commun de voisins",
+    "min_m": 4,
+    "page": 53
+  },
+  "toiture": {
+    "texte": "Toitures en pente, 15° minimum.",
+    "page": 54
+  },
+  "clotures": {
+    "texte": "Clôtures en tôle interdites ; clôtures sur rue de 2 m au plus, murs bahuts de 1,20 m au plus. Hauteur en limite séparative non chiffrée.",
+    "max_voie_m": 2,
+    "mur_bahut_max_m": 1.2,
+    "page": 55
+  },
+  "espaces_libres": {
+    "texte": "70 % minimum de la parcelle en espaces végétalisés (60 % en U4a et U4b).",
+    "page": 55
+  },
+  "stationnement": {
+    "texte": "Pas de nombre minimal de places pour l'habitation.",
+    "page": 56
+  },
+  "vigilance": [
+    "Coquille du règlement sur l'emprise des secteurs (p.52).",
+    "Maison neuve possible.",
+    "PPRN du 30 décembre 2013 (servitude) : à consulter, prescriptions particulières possibles.",
+    "Loi Littoral et dispositions particulières à la Martinique (L.121-38 à L.121-51) : espaces proches du rivage, bande des cinquante pas géométriques (81,20 m à défaut de délimitation).",
+    "Cours d'eau et ravines : 10 m laissés libres depuis le haut de berge ; constructions et clôtures interdites à moins de 10 m.",
+    "Éléments protégés (L.151-19 et L.151-23), emplacements réservés et espaces boisés classés au plan de zonage."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 20,
+    "hauteur_max_m": 7,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": null,
+    "recul_voie": "8 m de l'axe des voies, 12 m de l'axe des RD",
+    "limites_retrait_min_m": 4,
+    "limites": "retrait 4 m min (U4a, U4b : une limite possible)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": 1.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "interdit",
+    "pente_toit": "15° minimum",
+    "stationnement_logement": "pas de minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        52
+      ],
+      "hauteur_max_m": [
+        52
+      ],
+      "annexe_hauteur_max_m": [
+        53
+      ],
+      "limites_retrait_min_m": [
+        53
+      ],
+      "cloture_voie_max_m": [
+        55
+      ],
+      "mur_plein_max_m": [
+        55
+      ]
+    },
+    "secteurs": {
+      "U4a": {
+        "emprise_max_pct": 30,
+        "limites": "sur une limite ou retrait 4 m",
+        "pleine_terre": "60 % en espaces végétalisés",
+        "precisions": "cœurs de quartier ; 30 % d'emprise lu comme visant U4a (texte : « U4 et U4b »)",
+        "pages": {
+          "emprise_max_pct": [
+            52
+          ]
+        }
+      },
+      "U4b": {
+        "emprise_max_pct": 30,
+        "limites": "sur une limite ou retrait 4 m",
+        "pleine_terre": "60 % en espaces végétalisés",
+        "precisions": "implantations différenciées",
+        "pages": {
+          "emprise_max_pct": [
+            52
+          ]
+        }
+      }
+    },
+    "pleine_terre": "70 % de la parcelle en espaces végétalisés"
+  }
+}
