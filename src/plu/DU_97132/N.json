@@ -1,0 +1,108 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement (84 pages). Toutes les pages sauf la page 2 (blanche) sont des pages [OCR] : texte lu par reconnaissance de caractères, en-têtes et tampons parasites, chiffres relus avec prudence (ils sont cohérents d'une zone à l'autre). Pages = pages du PDF ; le folio imprimé vaut page PDF moins 2. Règlement de type POS (articles 1 à 14, article 1 = occupations admises, article 2 = tout le reste interdit, COS et superficie minimale des terrains). Plans, emplacements réservés, servitudes et PPRN non lus.",
+  "document": {
+    "nom": "PLU de Trois-Rivières, règlement (édition mai 2006, approbation)",
+    "partition": "DU_97132",
+    "gpu_doc_id": "e297bdbac0502096200647ba8a08bfe4",
+    "idurba": "97132_PLU_20060530",
+    "fichier": "97132_reglement_20060530.pdf",
+    "approbation": "2006-05-30",
+    "communes": [
+      "Trois-Rivières"
+    ]
+  },
+  "zone": "N",
+  "commune": "Trois-Rivières",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone naturelle protégée (massif de la Madeleine, littoral, bassins versants, mornes, sites à risque de glissement ou de chutes de blocs). Secteur NA : constructions et ouvrages techniques et d'infrastructure (le Géoportail le type « AUc ») ; secteur NF : espaces boisés du littoral sous régime forestier, La Madeleine, Darboussier.",
+    "page": 79
+  },
+  "admis": {
+    "texte": "N et NF : équipements légers de détente et de loisirs (pas d'hôtellerie), entretien des sites, infrastructures, extension mesurée des constructions existantes, services publics intégrés. NA : seulement constructions et ouvrages techniques et d'infrastructure.",
+    "page": 80
+  },
+  "hauteur": {
+    "max_m": 4,
+    "mesure": "du sol existant à l'égout",
+    "niveaux": "R+0",
+    "exceptions": "adaptable pour les installations techniques et dans le secteur NA",
+    "page": 82
+  },
+  "recul_voie": {
+    "regle": "25 m au moins de l'axe des voies et de la limite des emprises publiques ; NA : 8 m de l'axe des voies ; 10 m des berges et talus",
+    "page": 81
+  },
+  "limites_separatives": {
+    "regle": "20 m au moins ; NA : 3 m au moins",
+    "page": 81
+  },
+  "aspect": {
+    "texte": "Formes des habitations traditionnelles ; toitures apparentes de 20 à 45°, parties en terrasse admises ; clôtures à claire-voie doublées de haies. COS (supprimé) 0,20 en NA.",
+    "pages": [
+      82,
+      83
+    ]
+  },
+  "vigilance": [
+    "Toutes les valeurs viennent de pages OCR : à vérifier sur le PDF avant un dossier sensible.",
+    "Règlement de 2006 : les articles 5 (superficie minimale des terrains) et 14 (COS) ont été supprimés par la loi ALUR du 24 mars 2014 et ne sont plus opposables ; ils sont seulement rappelés dans la fiche.",
+    "Le règlement ne cite ni plan de prévention des risques ni loi Littoral : Trois-Rivières est une commune littorale exposée (mouvements de terrain, chutes de blocs) ; vérifier le PPRN et les servitudes annexés, ainsi que la bande des 100 m et les espaces proches du rivage.",
+    "Constructions sur pilotis (rez-de-chaussée transparent) interdites dans les zones U et 1AU (sauf impératif justifié en UP).",
+    "Marge de 10 m au moins des berges des rivières et ravines, rebords de pente abrupte et pieds de talus, augmentable sur avis du service des risques.",
+    "Zonage archéologique (arrêté préfectoral n°2005-982 du 15 juin 2005) ; cahiers des charges de lotissements antérieurs conservés (p.6).",
+    "Fiche rédigée seulement pour rattacher le libellé NA (typé AU au Géoportail) : aucune maison neuve en N, NF ou NA ; extension mesurée de l'existant seulement en N et NF."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 4,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+0",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "25 m de l'axe des voies et des emprises publiques",
+    "limites_retrait_min_m": 20,
+    "limites": "20 m min",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "20 à 45°, parties en terrasse admises",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        82
+      ],
+      "limites_retrait_min_m": [
+        81
+      ]
+    },
+    "secteurs": {
+      "NA": {
+        "extension_habitation": null,
+        "hauteur_max_m": null,
+        "hauteur_niveaux": null,
+        "hauteur_texte": "hauteur adaptable pour les ouvrages techniques",
+        "recul_voie": "8 m de l'axe des voies",
+        "limites_retrait_min_m": 3,
+        "limites": "3 m min",
+        "pages": {
+          "limites_retrait_min_m": [
+            81
+          ]
+        }
+      }
+    }
+  }
+}
