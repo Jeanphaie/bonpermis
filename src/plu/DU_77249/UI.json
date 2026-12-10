@@ -1,0 +1,214 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (131 pages ; pages OCR 3 et 115 à 131, annexes, non utilisées pour les chiffres). Lus : titre 1 (p.4 à 8), chapitre de la zone, annexe 1 définitions (p.105 à 113). Plans de zonage et document graphique n°5.2 (plan de masse) non disponibles.",
+  "document": {
+    "nom": "PLU de Lésigny, règlement écrit",
+    "partition": "DU_77249",
+    "gpu_doc_id": "04ee5a486b2c4bcf8dda2937c7e0307d",
+    "idurba": "77249_PLU_20221117",
+    "fichier": "77249_reglement_20221117.pdf",
+    "communes": [
+      "Lésigny"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Lésigny",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activité économique. UI : entre la Francilienne et la rue du Petit Parc (artisanat, services, bureaux, hôtellerie). UIa : centre commercial de La Fontaine. UIb : centre commercial du Parc.",
+    "page": 49
+  },
+  "interdits": {
+    "texte": "Industrie ; entrepôts (sauf réserves liées aux commerces) ; agriculture ; habitation (sauf art. 2) ; ICPE soumises à autorisation ou dangereuses ; carrières ; décharges ; camping, caravanes.",
+    "page": 49
+  },
+  "conditions": {
+    "texte": "Logements des personnes dont la présence permanente est nécessaire (gardiennage) ; entrepôts réserves des commerces. UIa : aménagement et extension de l'existant pour commerce, services, équipements. UIb : aménagement de l'existant ; constructions nouvelles ou extensions à usage de commerce, bureau, habitat, services et artisanat dans la limite de 200 m² de surface de plancher supplémentaires et en continuité de la construction initiale.",
+    "page": 50
+  },
+  "acces": {
+    "texte": "Accès à une voie publique ou privée ; desserte, incendie, collecte.",
+    "page": 51
+  },
+  "reseaux": {
+    "texte": "Eau potable et assainissement collectif obligatoires ; eaux pluviales à la parcelle, débit de fuite 1 l/s/ha.",
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "emprise": {
+    "regle": "UI : non réglementé ; UIa : 40 % ; UIb : sans objet",
+    "page": 54
+  },
+  "hauteur": {
+    "regle": "UI : 12,50 m au faîtage et 8 m à l'égout ; UIa : 9 m (hors intérêt collectif) ; UIb : 7 m et R+1 pour les constructions nouvelles, 7 m et R+C pour les extensions",
+    "page": 54
+  },
+  "recul_voie": {
+    "regle": "RN104 : 15 m de l'emprise ; autres voies : alignement ou recul ; UIa : 5 m minimum le long de la rue du Petit Parc",
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UI : 3,50 m minimum ou en limite si façade aveugle ; UIa : L = H/2 minimum 5 m ; UIb : en limite ou L = H/2 minimum 4 m si baies, 2 m sinon",
+    "page": 53
+  },
+  "entre_constructions": {
+    "regle": "UI : 3,50 m ; UIa et UIb : L = H/4 minimum 2 m",
+    "page": 53
+  },
+  "clotures": {
+    "texte": "UIa : murs maçonnés, éléments bois ou haies avec grillage sur muret de 0,20 m au plus ; 2 m au total. UIb : haies vives avec ou sans grillage, muret de fondation de 0,20 m au plus ; 2 m. Pas de règle de clôture pour UI hors secteurs.",
+    "page": 55
+  },
+  "stationnement": {
+    "texte": "UI : 1 place pour 90 m² de surface de plancher ; restauration 1 place pour 10 m² de salle. UIa, UIb : bureaux 60 % de la surface de plancher ; commerce 1 place pour 25 m² (40 m² en extension) ; hôtel 1 place par chambre.",
+    "pages": [
+      55,
+      56
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Espaces libres plantés à raison d'un arbre de haute tige pour 50 m² ; parkings de plus de 4 places : 1 arbre pour 50 m² ; aires de déchets masquées.",
+    "page": 56
+  },
+  "vigilance": [
+    "Mixité sociale : tout programme de 6 logements et plus doit compter au moins 40 % de logements sociaux (titre 1, art. 7, p.7).",
+    "Clôtures obligatoirement implantées à l'alignement et sur les limites séparatives (titre 1, art. 10, p.8).",
+    "Isolation par l'extérieur : dérogation aux articles 6 à 9 dans la limite de 30 cm d'épaisseur (p.7).",
+    "Définition du règlement : une annexe (garage, atelier, abri de jardin) a moins de 3,50 m au faîtage et une dimension de 5 m au plus ; elle n'est ni habitable ni affectée à une activité (annexe 1, p.111).",
+    "Sols argileux (annexe 3), lignes RTE (annexe 6), canalisations de gaz GRTgaz (annexe 8), zones humides (annexe 7) : rappels selon les zones.",
+    "Maison neuve : non en UI et UIa (seul le logement de gardiennage est admis). UIb : habitat admis sous conditions, dans un plafond de 200 m² de surface de plancher supplémentaires et en continuité de la construction initiale (p.50).",
+    "Les valeurs de la zone UI hors secteur sont dans regles.secteurs['UI'] pour ne pas s'appliquer à UIa et UIb.",
+    "Sites archéologiques, lignes RTE, RN104 bruit type 1 (p.50, 51)."
+  ],
+  "regles": {
+    "habitation_neuve": null,
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {},
+    "secteurs": {
+      "UI": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "hauteur_max_m": 12.5,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 8,
+        "recul_voie": "RN104 : 15 m ; autres voies : alignement ou recul",
+        "limites_retrait_min_m": 3.5,
+        "limites": "3,50 m minimum, en limite si façade aveugle",
+        "entre_constructions_min_m": 3.5,
+        "pages": {
+          "hauteur_max_m": [
+            54
+          ],
+          "hauteur_egout_max_m": [
+            54
+          ],
+          "limites_retrait_min_m": [
+            53
+          ],
+          "entre_constructions_min_m": [
+            53
+          ]
+        }
+      },
+      "UIa": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non",
+        "emprise_max_pct": 40,
+        "hauteur_max_m": 9,
+        "hauteur_point": "point_haut",
+        "recul_voie": "RN104 : 15 m ; 5 m minimum rue du Petit Parc ; ailleurs alignement ou recul",
+        "limites_retrait_min_m": 5,
+        "limites": "L = H/2 minimum 5 m",
+        "entre_constructions_min_m": 2,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 2,
+        "pages": {
+          "emprise_max_pct": [
+            54
+          ],
+          "hauteur_max_m": [
+            54
+          ],
+          "limites_retrait_min_m": [
+            53
+          ],
+          "entre_constructions_min_m": [
+            53
+          ],
+          "cloture_voie_max_m": [
+            55
+          ],
+          "cloture_limite_max_m": [
+            55
+          ],
+          "mur_plein_max_m": [
+            55
+          ]
+        }
+      },
+      "UIb": {
+        "habitation_neuve": "conditions",
+        "extension_habitation": "conditions",
+        "hauteur_max_m": 7,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+1",
+        "recul_voie": "RN104 : 15 m ; autres voies : alignement ou recul",
+        "limites_retrait_min_m": 2,
+        "limites": "en limite ou L = H/2 minimum 4 m si baies, 2 m sinon",
+        "entre_constructions_min_m": 2,
+        "cloture_voie_max_m": 2,
+        "cloture_limite_max_m": 2,
+        "mur_plein_max_m": 0.2,
+        "pages": {
+          "hauteur_max_m": [
+            54
+          ],
+          "limites_retrait_min_m": [
+            53
+          ],
+          "entre_constructions_min_m": [
+            53
+          ],
+          "cloture_voie_max_m": [
+            55
+          ],
+          "cloture_limite_max_m": [
+            55
+          ],
+          "mur_plein_max_m": [
+            55
+          ]
+        }
+      }
+    }
+  }
+}
