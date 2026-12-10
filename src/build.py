@@ -160,7 +160,7 @@ def pied(base):
     blocs = ''.join(
         f'<div><b>{e(t)}</b><ul>' + ''.join(f'<li><a href="{base}{URL[k]}/">{e(nom(k))}</a></li>' for k in ks if k in URL) + '</ul></div>'
         for t, ks in cols)
-    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}prix-declaration-prealable/">Prix d\'une déclaration préalable</a></li><li><a href="{base}faire-faire-sa-declaration-prealable/">Faire faire sa déclaration</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
+    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}prix-declaration-prealable/">Prix d\'une déclaration préalable</a></li><li><a href="{base}faire-faire-sa-declaration-prealable/">Faire faire sa déclaration</a></li><li><a href="{base}declaration-prealable-en-ligne/">Déclaration préalable en ligne</a></li><li><a href="{base}dossier-permis-de-construire/">Dossier de permis de construire</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
     return f'''<footer>
   <div class="wrap">
     <nav class="plan" aria-label="Tous les projets">{blocs}</nav>
@@ -1137,6 +1137,89 @@ def page_faire_faire():
 
 
 
+def _page_vente(chemin, titre_page, desc, h1, chapo, fil, faits, etapes_titre, blocs, qr, liens):
+    """Page d'arrivée des annonces génériques (10/12/2026) : même haut de page que /projets/ (adresse, puis choix du projet),
+    avec un titre et un texte qui reprennent les mots de la recherche, nos atouts, et une courte FAQ. Sans comparaison."""
+    faits_html = ''.join(f'<span><b>{e(a)}</b>{e(b)}</span>' for a, b in faits)
+    blocs_html = ''.join(f'<h2>{e(t)}</h2>{c}' for t, c in blocs)
+    sections = f"""<section class="page-sec chooser" style="padding-top:0">
+  <div class="wrap">
+  <h2 class="prj-h" id="prj-choix">2. Votre projet</h2>
+  <div id="groups" class="tout">{tuiles_accueil('../', True)}</div>
+  <div class="facts" style="margin:28px 0 0">{FAIT_OFFRE}{faits_html}</div></div>
+</section>
+<section class="page-sec alt">
+  <div class="wrap narrow guide">
+    <h2>{e(etapes_titre)}</h2>
+    <ol class="guide-etapes">
+      <li><h3>Vous envoyez un croquis</h3><p>Avec vos mesures et quelques photos, depuis votre téléphone. Pas de logiciel à apprendre, pas de rendez-vous.</p></li>
+      <li><h3>On vérifie les règles de votre mairie</h3><p>Distances, hauteurs, matériaux : si une règle bloque votre projet, on vous le dit avant de dessiner.</p></li>
+      <li><h3>Vous recevez le dossier prêt à déposer</h3><p>Tous les plans cotés, la notice et le formulaire officiel rempli. Vous payez seulement après avoir vu l'aperçu de vos plans.</p></li>
+    </ol>
+    {blocs_html}
+    <div class="cta-box"><div><b>Une question avant de commencer ?</b><span>Appelez-nous au {TEL}, du lundi au vendredi, 9 h à 18 h.</span></div><a class="btn blue-btn" href="{TEL_HREF}">Appeler</a></div>
+    <p class="guide-liens">À lire aussi : {liens}</p>
+  </div>
+</section>
+<section id="faq" class="page-sec">
+  <div class="wrap narrow"><h2>Questions fréquentes</h2>{_faq_bloc(qr)}</div>
+</section>"""
+    hero = f"""<div class="wrap prj-top">
+    <div>
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <span>{e(fil)}</span></nav>
+      <h1>{e(h1)}</h1>
+      <p class="answer">{e(chapo)}</p>
+      <p class="atouts"><b>Tout est compris.</b> Plans cotés, formulaire rempli, règles de votre mairie vérifiées, relecture par une deuxième personne.</p>
+      {HERO_OFFRE}
+      <div class="outil-carte hero-adr prj-adr"><div class="adr" data-id="prj" data-label="1. Votre adresse" data-bouton="Valider"></div>
+        <p class="pm-note" id="prj-adr-note">Elle sert à vérifier les règles de votre mairie. Vous pouvez aussi choisir votre projet tout de suite.</p></div>
+    </div>
+    <figure class="avap">
+      <div class="avap-c"><span>Vous envoyez</span><img src="../img/39-croquis.webp" alt="Un croquis de terrain fait à la main sur une feuille quadrillée, avec la maison et l'extension" width="640" height="640"></div>
+      <div class="avap-p"><span>Vous recevez</span><img src="../img/exemple-extension/pcmi2-plan-de-masse-p.webp" alt="Plan de masse d'un dossier d'extension de maison, tracé à l'échelle" width="720" height="509"></div>
+      <figcaption>Croquis : illustration. Plan : tiré d'un dossier réel.</figcaption>
+    </figure>
+  </div>"""
+    return _page_simple(chemin, titre_page, desc, h1, chapo, sections, [faq_ld(_faq_bloc(qr))], fil=fil, serre=True,
+                        scripts_sup='<script src="../assets/adresse.js"></script>\n', hero=hero)
+
+
+def page_dp_ligne():
+    qr = [("Peut-on faire faire sa déclaration préalable ?", "Oui. Aucun professionnel n'est imposé pour une déclaration préalable, et vous pouvez la confier. On prépare le dossier complet : les plans, la notice et le formulaire officiel rempli. Vous le déposez à votre nom, ou on le dépose pour vous avec l'option dépôt et suivi."),
+          ("Quel est le prix d'une déclaration préalable ?", "79 € pour un petit projet : abri, carport, piscine, pergola, clôture, portail, terrasse, toiture, façade, fenêtres, panneaux solaires. 139 € pour une extension, une véranda, des combles ou un garage transformé. Le prix exact s'affiche avant de créer le dossier, et vous payez après avoir vu vos plans."),
+          ("La demande de travaux en mairie peut-elle se faire en ligne ?", "Oui dans la plupart des communes, qui ont un guichet numérique pour déposer le dossier. On vous indique celui de votre mairie avec le dossier. Si votre commune n'en a pas, le dossier se dépose sur papier ou par courrier recommandé."),
+          ("Combien de temps pour recevoir le dossier ?", "48 h ouvrées après réception de votre croquis et de vos photos. La mairie a ensuite un mois pour répondre, deux mois dans un quartier protégé.")]
+    blocs = [("Ce que contient votre dossier de déclaration préalable",
+              '<p>Le plan de situation, le plan de masse coté, le plan en coupe, les façades avant et après, l\'insertion du projet dans son environnement, les photos, la notice et le formulaire officiel rempli. Chaque pièce est dessinée d\'après votre croquis, puis relue par une deuxième personne.</p>'),
+             ("Pour quels travaux",
+              '<p>Les travaux qui changent l\'aspect extérieur ou créent une petite surface : <a href="../abri-de-jardin/">abri de jardin</a>, <a href="../carport/">carport</a>, <a href="../piscine/">piscine</a>, <a href="../pergola/">pergola</a>, <a href="../cloture/">clôture</a>, <a href="../portail/">portail</a>, <a href="../panneaux-solaires/">panneaux solaires</a>, <a href="../veranda/">véranda</a>, <a href="../extension-maison/">extension</a>, <a href="../transformation-garage/">garage transformé</a>. Au-delà des seuils de surface, il faut un <a href="../dossier-permis-de-construire/">permis de construire</a> : on vous le dit avant de commencer.</p>')]
+    return _page_vente('declaration-prealable-en-ligne/', 'Déclaration préalable de travaux en ligne : dossier fait pour vous, dès 79 €',
+                       "Faites faire votre déclaration préalable de travaux en ligne : plans cotés, formulaire rempli, règles de votre mairie vérifiées. Dès 79 €, payé après avoir vu vos plans.",
+                       'Déclaration préalable de travaux en ligne', "On fait votre dossier de déclaration préalable à votre place, dès 79 €. Vous envoyez un croquis, vous recevez le dossier prêt à déposer en mairie.",
+                       'Déclaration préalable en ligne',
+                       [('Dès 79 €', 'Déclaration préalable, prête en 48 h'), ('139 €', 'Extension, véranda, garage transformé'), ('Sans frais', 'Si refus de notre fait')],
+                       'Faire faire sa déclaration de travaux, en trois étapes', blocs, qr,
+                       '<a href="../prix-declaration-prealable/">Le prix d\'une déclaration préalable</a> · <a href="../pieces-du-dossier/">Les pièces du dossier</a> · <a href="../comment-ca-marche/">Comment ça marche</a>')
+
+
+def page_pc_dossier():
+    qr = [("Que contient un dossier de permis de construire ?", "Le plan de situation, le plan de masse, le plan en coupe, la notice, les plans des façades et des toitures, l'insertion du projet dans son environnement, les photos et le formulaire officiel rempli. On prépare toutes ces pièces d'après votre croquis et vos photos."),
+          ("Quel est le prix d'un dossier de permis de construire ?", "79 € pour un petit projet de plus de 20 m² : garage, carport, abri, piscine couverte. 490 € pour le permis d'une extension ou d'une transformation avec travaux de façade. 690 € pour une maison neuve dont vous avez déjà les plans. Le prix exact s'affiche avant de créer le dossier."),
+          ("Faut-il un architecte pour un permis de construire ?", "Pas toujours. Un particulier peut déposer sans architecte tant que la surface de plancher ne dépasse pas 150 m² après travaux. Au-delà, ou si le permis est au nom d'une société, la loi impose un architecte : on vous le dit avant de commencer."),
+          ("Peut-on faire sa demande de permis de construire en ligne ?", "Oui dans la plupart des communes, qui ont un guichet numérique. On vous indique celui de votre mairie avec le dossier, ou on dépose pour vous avec l'option dépôt et suivi. La mairie a ensuite deux mois pour répondre pour une maison individuelle, davantage dans un quartier protégé.")]
+    blocs = [("Les plans du permis de construire, dessinés pour vous",
+              '<p>Vous n\'avez rien à dessiner sur un logiciel. On trace les plans cotés à l\'échelle, on rédige la notice et on remplit le formulaire. Chaque dossier est vérifié avec le règlement de votre commune, puis relu par une deuxième personne. Prêt en 5 jours ouvrés après réception de vos photos.</p>'),
+             ("Pour quels projets",
+              '<p>Les constructions de plus de 20 m² et les grands agrandissements : <a href="../annexe-garage-studio/">garage, studio ou annexe</a>, <a href="../carport/">carport</a>, <a href="../extension-maison/">extension de maison</a>, <a href="../veranda/">véranda</a>, <a href="../surelevation/">surélévation</a>, <a href="../permis-de-construire-maison/">maison neuve</a>. En dessous des seuils, une <a href="../declaration-prealable-en-ligne/">déclaration préalable</a> suffit : on vous le dit avant de commencer.</p>')]
+    return _page_vente('dossier-permis-de-construire/', 'Dossier de permis de construire : plans et formulaire faits pour vous, dès 79 €',
+                       "Dossier de permis de construire complet : plans cotés, notice, formulaire rempli, règles de votre mairie vérifiées. Dès 79 €, payé après avoir vu vos plans.",
+                       'Dossier de permis de construire', "On prépare votre dossier de permis de construire, plans compris, dès 79 €. Vous envoyez un croquis, vous recevez le dossier prêt à déposer en mairie.",
+                       'Dossier de permis de construire',
+                       [('Dès 79 €', 'Permis de construire, prêt en 5 jours'), ('490 €', 'Permis d\'extension'), ('Sans frais', 'Si refus de notre fait')],
+                       'Votre demande de permis de construire, en trois étapes', blocs, qr,
+                       '<a href="../permis-de-construire-maison/">Permis d\'une maison neuve</a> · <a href="../pieces-du-dossier/">Les pièces du dossier</a> · <a href="../tarifs/">Tarifs</a>')
+
+
 def page_pieces():
     def carte(code, nom, texte, img=None, lien=None):
         vis = '' if not img else (f'<img src="../img/{img}" alt="{e(nom)} : illustration" loading="lazy" width="640" height="640" style="aspect-ratio:720/509;object-fit:cover">' if img.endswith('.webp')
@@ -1317,7 +1400,7 @@ def main():
     (SITE / 'plan-de-situation' / 'index.html').write_text(typo(page_plan_situation()), encoding='utf-8')
     chemins.append('plan-de-situation/')
     copier_exemples()
-    for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions), ('qui-sommes-nous', page_qui), ('prix-declaration-prealable', page_prix_dp), ('faire-faire-sa-declaration-prealable', page_faire_faire),
+    for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions), ('qui-sommes-nous', page_qui), ('prix-declaration-prealable', page_prix_dp), ('faire-faire-sa-declaration-prealable', page_faire_faire), ('declaration-prealable-en-ligne', page_dp_ligne), ('dossier-permis-de-construire', page_pc_dossier),
                              ('exemple-plan-de-masse', page_exemple_masse), ('comment-faire-un-plan-de-masse', page_tuto_masse),
                              ('plan-de-coupe', page_coupe), ('pieces-du-dossier', page_pieces)):
         (SITE / chemin).mkdir(exist_ok=True)
