@@ -1,0 +1,119 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (383 pages dont annexes ; pages OCR 5, 102, 162, 189, 249, 293 à 309, 322, 330). Pages = pages du PDF (la pagination imprimée « Page N sur 291 » est décalée de 2). Lu en entier : chapitre UE, pages 132 à 156. Règlement présenté en tableaux : quelques cellules mêlées dans le texte extrait. Annexes (lexique, charte des éléments techniques) non lues. Règles relatives à l'aléa inondation renvoyées à un document séparé, non lu. Idurba du Géoportail 66210_PLU_20251104 alors que le règlement est daté du 15/05/2025.",
+  "document": {
+    "nom": "PLU de Thuir, règlement écrit (révision approuvée le 15/05/2025)",
+    "partition": "DU_66210",
+    "gpu_doc_id": "033691697a9afef741d72417e7349e47",
+    "fichier": "66210_reglement_20250515.pdf",
+    "approbation": "2025-05-15",
+    "communes": [
+      "Thuir"
+    ],
+    "idurba": "66210_PLU_20251104"
+  },
+  "zone": "UE",
+  "commune": "Thuir",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "UE1 : secteur économique à vocation artisanale ; UE2 : secteur économique à vocation tertiaire d'entrée de ville",
+    "page": 132
+  },
+  "destinations": {
+    "texte": "Pas de destination logement autorisée ; exploitation agricole (UE1), artisanat et commerce (en UE2 sous conditions de surface de vente), équipements, industrie et entrepôt (UE1), bureaux",
+    "pages": [
+      133,
+      134
+    ]
+  },
+  "interdits": {
+    "texte": "Constructions hors destinations autorisées ; HLL, PRL, campings ; dépôts ; piscines",
+    "page": 135
+  },
+  "emprise": {
+    "regle": "renvoi aux règles relatives à l'aléa inondation",
+    "page": 143
+  },
+  "hauteur": {
+    "max_m": 13,
+    "mesure": "au droit du mur, hors tout, depuis le sol naturel jusqu'au sommet",
+    "page": 145
+  },
+  "recul_voie": {
+    "regle": "10 m minimum du bord goudron des routes départementales ; 5 m minimum de l'alignement des autres voies",
+    "min_m": 5,
+    "page": 140
+  },
+  "limites_separatives": {
+    "regle": "en limite ou L au moins égal à H/2, 5 m minimum",
+    "min_m": 5,
+    "page": 142
+  },
+  "toiture": {
+    "texte": "Pente de 30 à 35 % perpendiculaire à la voie, ou toitures-terrasses",
+    "page": 147
+  },
+  "clotures": {
+    "voie_max_m": 1.95,
+    "limite_max_m": 1.95,
+    "mur_plein_max_m": 0.2,
+    "texte": "Clôtures non obligatoires ; déclaration préalable ; 1,95 m au plus sur voie et en limite, fixée après consultation des services ; perméables ; mur bahut de 0,20 m au plus",
+    "page": 150
+  },
+  "vigilance": [
+    "Emprise au sol et clôtures renvoyées aux « règles et prescriptions relatives à l'aléa inondation » (document non lu) : vérifier l'aléa de la parcelle.",
+    "Zone économique : logement non autorisé, piscines interdites.",
+    "Différences UE1 / UE2 portant sur les destinations (artisanat, industrie en UE1 ; commerce et tertiaire en UE2), pas sur les gabarits."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 13,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "10 m du bord goudron des RD ; 5 m des autres voies",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou L = H/2 min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.95,
+    "cloture_limite_max_m": 1.95,
+    "mur_plein_max_m": 0.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "30 à 35 % ou terrasse",
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        145
+      ],
+      "recul_voie_min_m": [
+        140
+      ],
+      "limites_retrait_min_m": [
+        142
+      ],
+      "cloture_voie_max_m": [
+        150
+      ],
+      "cloture_limite_max_m": [
+        150
+      ],
+      "mur_plein_max_m": [
+        150
+      ]
+    },
+    "secteurs": {
+      "UE1": {},
+      "UE2": {}
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (181 pages ; pages OCR 1, 35, 57, 58, 76, 95, 108, 121, 135, 153, 156, 168, pages de garde ou intercalaires). Pages = pages du PDF. Lus : dispositions générales et lexique (pages 18 à 34, en partie), chapitre UE, pages 109 à 121 en entier. Mise en page en deux colonnes (illustrations) : quelques phrases mêlées dans le texte extrait.",
+  "document": {
+    "nom": "PLU de Saint-Cyprien, règlement écrit (modification n°1)",
+    "partition": "DU_66171",
+    "gpu_doc_id": "287c0aa708d6b369c96fcae4f307261d",
+    "fichier": "66171_reglement_20250403.pdf",
+    "approbation": "2025-04-03",
+    "communes": [
+      "Saint-Cyprien"
+    ],
+    "idurba": "66171_PLU_20250403"
+  },
+  "zone": "UE",
+  "commune": "Saint-Cyprien",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Interface ville / port et vieux village : commerces, services, équipements, activités tertiaires ; secteur UEa : zone portuaire concédée ; secteur UEb : zone d'activités économiques de Las Hortes (non présent au Géoportail)",
+    "page": 109
+  },
+  "interdits": {
+    "texte": "Toutes occupations sauf celles de l'article 2",
+    "page": 110
+  },
+  "admis_conditions": {
+    "texte": "Logement des personnes dont la présence permanente est strictement nécessaire (direction, surveillance, gardiennage), 25 m² de surface de plancher au plus, intégré au volume ; en UEa bâtiments et équipements du port contribuant à son animation ; équipements publics ; ICPE indispensables",
+    "page": 110
+  },
+  "hauteur": {
+    "max_m": 12,
+    "mesure": "mesurée depuis le sol naturel avant travaux (plan altimétrique détaillé) jusqu'à l'égout du toit ; en zone inondable, depuis la cote imposée du premier plancher (lexique page 32)",
+    "relative": "H au plus égal à L",
+    "secteurs": "UE 12 m ; UEa 9,50 m (installations techniques portuaires 12 m)",
+    "page": 112
+  },
+  "recul_voie": {
+    "regle": "5 m minimum ; en UEa conditions différentes selon l'existant ; voies intérieures de lotissements d'activités ; bords de la lagune : 2 m derrière la promenade",
+    "min_m": 5,
+    "page": 112
+  },
+  "limites_separatives": {
+    "regle": "L au moins égal à H/2, 4 m minimum ; 5 m en UEa ; Las Hortes : en limite ou L = H/2 min 4 m ; jointifs ou adossement admis",
+    "min_m": 4,
+    "page": 113
+  },
+  "facades": {
+    "texte": "Architecture contemporaine sobre ; logement intégré au volume de la construction",
+    "page": 114
+  },
+  "clotures": {
+    "voie_max_m": 1.6,
+    "limite_max_m": 2.0,
+    "texte": "Hors zone inondable : 1,60 m maximum en limite avec l'espace public et 2 m en limites séparatives. En zone inondable : perméabilité de 80 %, grillage sur mur bahut de 20 cm au plus, 2 m de hauteur totale, haie vive, murs techniques de 3 m de long et 2 m de haut au plus",
+    "page": 115
+  },
+  "vigilance": [
+    "Zones inondables (document relatif au risque inondation, non lu) : planchers habitables au-dessus de la crue de référence, remblais et sous-sols interdits, clôtures perméables à 80 %, constructions à 10 m des berges des cours d'eau (100 m de l'agouille de la Mar) ; hauteur alors mesurée depuis la cote du premier plancher imposée.",
+    "Commune littorale (loi Littoral) : servitude de passage le long du littoral, amer et phares, servitudes aéronautiques de Perpignan-Rivesaltes ; vérifier les servitudes.",
+    "Pas de maison : seul un logement de gardiennage de 25 m² intégré au bâtiment.",
+    "Secteur UEb (Las Hortes) cité par le règlement mais absent des libellés du Géoportail."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": null,
+    "limites_retrait_min_m": 4,
+    "limites": "L = H/2 min 4 m (5 m en UEa)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.6,
+    "cloture_limite_max_m": 2.0,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        112
+      ],
+      "recul_voie_min_m": [
+        112
+      ],
+      "limites_retrait_min_m": [
+        113
+      ],
+      "cloture_voie_max_m": [
+        115
+      ],
+      "cloture_limite_max_m": [
+        115
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 9.5,
+        "limites_retrait_min_m": 5,
+        "recul_voie_min_m": null,
+        "recul_voie": "5 m, conditions différentes selon l'existant",
+        "pages": {
+          "hauteur_max_m": [
+            112
+          ],
+          "limites_retrait_min_m": [
+            113
+          ]
+        }
+      }
+    }
+  }
+}

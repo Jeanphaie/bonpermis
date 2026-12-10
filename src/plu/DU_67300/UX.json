@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (80 pages ; seule la page 1 est OCR). Pages = pages du PDF (identiques à la pagination imprimée « N/80 »). Lus : titre I (dispositions générales et lexique, pages 5 à 17) et chapitre UX, pages 42 à 49 en entier. Les pages du règlement portent encore la mention « PLU approuvé par DCM du 20/03/2017 » ; le Géoportail date le document du 20/12/2022.",
+  "document": {
+    "nom": "PLU de Molsheim, règlement écrit (version du 20/12/2022)",
+    "partition": "DU_67300",
+    "gpu_doc_id": "793f094f1ffac726a071fb489baf0e43",
+    "fichier": "67300_reglement_20221220.pdf",
+    "approbation": "2022-12-20",
+    "communes": [
+      "Molsheim"
+    ],
+    "idurba": "67300_PLU_20221220"
+  },
+  "zone": "UX",
+  "commune": "Molsheim",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités ; sous-secteurs UXa (ZI historique de la route industrielle de la Hardt), UXb (ZI en entrée d'agglomération), UXc (vocation commerciale), UXe (activités liées aux services publics ou d'intérêt général)",
+    "pages": [
+      6,
+      42
+    ]
+  },
+  "interdits": {
+    "texte": "Agriculture et forêt ; hébergement hôtelier ; dépôts ; carrières ; HLL ; camping ; zones de protection du risque thermique : tout sauf article 2 ; UXc : industrie ; trame corridor écologique : toute construction",
+    "page": 42
+  },
+  "admis_conditions": {
+    "texte": "Zones de risque thermique : activités sans risque pour les installations ; hors UXe : habitation seulement par aménagement ou réfection d'une construction existante sans changement de destination ; UXc : entrepôts liés au commerce ; UXe : habitation nécessaire aux personnels des services publics ; corridor écologique : ouvrages pour le crapaud vert et réseaux",
+    "pages": [
+      42,
+      43
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 47
+  },
+  "hauteur": {
+    "max_m": 22,
+    "mesure": "mesurée depuis le niveau moyen du terrain naturel d'assiette jusqu'au point le plus haut (faîtage ou acrotère) ; hauteur à l'égout distincte (lexique page 13)",
+    "secteurs": "UXb et UXc : 15 m ; reste du secteur (UX, UXa, UXe) : 22 m",
+    "page": 47
+  },
+  "recul_voie": {
+    "regle": "sauf alignement existant : 5 m de l'alignement ; 40 m de l'axe de la RD422 ; 15 m de l'axe des autres routes départementales",
+    "min_m": 5,
+    "page": 44
+  },
+  "limites_separatives": {
+    "regle": "L au moins égal à H/2, 5 m minimum ; en UXa en limite ou H/2 avec 5 m ; équipements publics en limite ; 10 m de la Bruche, 2 m du canal Coulaux",
+    "min_m": 5,
+    "pages": [
+      45,
+      46,
+      47
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 3.2,
+    "limite_max_m": 3.2,
+    "texte": "Sur voie : longrine de 20 cm surmontée d'un grillage perméable, passage de 10 cm pour la petite faune tous les 20 m ; 3,20 m au plus depuis le terrain naturel ; perméables au crapaud vert dans la trame corridor",
+    "page": 47
+  },
+  "vigilance": [
+    "Secteurs inondables (PPRi de la Bruche ou porter à connaissance) : principes du PPRi applicables (article 3 des dispositions générales).",
+    "Zones de protection du risque thermique et trame corridor écologique (crapaud vert) repérées au plan.",
+    "Pas de logement neuf : seulement aménagement ou réfection de l'existant sans changement de destination (logement de personnel public en UXe)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 22,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m ; 40 m de l'axe de la RD422 ; 15 m de l'axe des autres RD",
+    "limites_retrait_min_m": 5,
+    "limites": "L = H/2 min 5 m (en limite possible en UXa)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 3.2,
+    "cloture_limite_max_m": 3.2,
+    "mur_plein_max_m": 0.2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        47
+      ],
+      "recul_voie_min_m": [
+        44
+      ],
+      "limites_retrait_min_m": [
+        45
+      ],
+      "cloture_voie_max_m": [
+        47
+      ],
+      "cloture_limite_max_m": [
+        47
+      ],
+      "mur_plein_max_m": [
+        47
+      ]
+    },
+    "secteurs": {
+      "UXa": {
+        "limites": "en limite ou L = H/2 min 5 m"
+      },
+      "UXb": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            47
+          ]
+        }
+      },
+      "UXc": {
+        "hauteur_max_m": 15,
+        "pages": {
+          "hauteur_max_m": [
+            47
+          ]
+        }
+      },
+      "UXe": {}
+    }
+  }
+}

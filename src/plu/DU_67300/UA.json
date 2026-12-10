@@ -1,0 +1,137 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (80 pages ; seule la page 1 est OCR). Pages = pages du PDF (identiques à la pagination imprimée « N/80 »). Lus : titre I (dispositions générales et lexique, pages 5 à 17) et chapitre UA, pages 20 à 27 en entier. Les pages du règlement portent encore la mention « PLU approuvé par DCM du 20/03/2017 » ; le Géoportail date le document du 20/12/2022.",
+  "document": {
+    "nom": "PLU de Molsheim, règlement écrit (version du 20/12/2022)",
+    "partition": "DU_67300",
+    "gpu_doc_id": "793f094f1ffac726a071fb489baf0e43",
+    "fichier": "67300_reglement_20221220.pdf",
+    "approbation": "2022-12-20",
+    "communes": [
+      "Molsheim"
+    ],
+    "idurba": "67300_PLU_20221220"
+  },
+  "zone": "UA",
+  "commune": "Molsheim",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre historique de la ville ; sous-secteurs UAh (périmètre de l'hôpital) et UAr (périmètre du rempart inconstructible)",
+    "pages": [
+      6,
+      20
+    ]
+  },
+  "interdits": {
+    "texte": "Carrières ; HLL ; camping ; changement de destination des commerces en habitat le long des rues repérées au plan ; en UAr toutes constructions sauf article 2",
+    "page": 20
+  },
+  "admis_conditions": {
+    "texte": "Hors UAr : artisanat et industrie compatibles avec l'habitat, bâtiments agricoles d'une exploitation existante sur son unité foncière, entrepôts liés, dépôts liés. UAr : constructions liées à la valorisation du patrimoine ou aux services publics, aménagement de l'existant sans augmentation de volume, extension de 20 % des équipements publics, reconstruction après sinistre sous 4 ans",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 24
+  },
+  "hauteur": {
+    "max_m": 18,
+    "mesure": "mesurée depuis le niveau moyen du terrain naturel d'assiette jusqu'au point le plus haut (faîtage ou acrotère) ; hauteur à l'égout distincte (lexique page 13)",
+    "regle": "18 m au faîtage et 12 m à l'égout",
+    "page": 24
+  },
+  "recul_voie": {
+    "regle": "façade sur rue d'au moins une construction par unité foncière sur la ligne de construction existante (ou entre les deux voisins en cas de décrochement) ; autres voies : ligne existante ou 1 m minimum ; autres constructions dans le prolongement ou à l'arrière ; débords de toit de 60 cm à 4,75 m de haut",
+    "page": 23
+  },
+  "limites_separatives": {
+    "regle": "sur au moins une limite latérale, ou en recul compris entre 0,70 et 1 m, ou à 4 m minimum ; 10 m des berges de la Bruche, 2 m du canal Coulaux",
+    "page": 24
+  },
+  "entre_constructions": {
+    "regle": "non réglementé",
+    "page": 24
+  },
+  "toiture": {
+    "texte": "Hors UAh : deux pans égaux de 40 à 52°, faîtage parallèle à la façade la plus longue, ou toiture à la Mansart ; aspect tuile rouge, rouge nuagé ou rouge-brun ; exceptions : équipements publics, serres, toitures-terrasses accessibles directement depuis l'étage, petites constructions de 30 m² ou 10 % de l'emprise",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 4,
+    "limite_max_m": 4,
+    "texte": "hauteur maximale des clôtures limitée à 4 m",
+    "page": 24
+  },
+  "stationnement": {
+    "texte": "Place de 5 x 2,50 m (12,50 m²) ; 1 place pour un logement de moins de 50 m² de surface de plancher, 1 place supplémentaire au-delà de 50 m² ; extension de moins de 30 m² sans nouveau logement : pas de place",
+    "page": 26
+  },
+  "vigilance": [
+    "Secteurs inondables (PPRi de la Bruche ou porter à connaissance) : principes du PPRi applicables (article 3 des dispositions générales).",
+    "Clôtures jusqu'à 4 m : valeur inhabituelle, à confirmer sur le PDF.",
+    "Recul en limite séparative : soit en limite, soit entre 0,70 et 1 m (schlupf), soit 4 m minimum ; un recul entre 1 et 4 m n'est pas admis.",
+    "UAr (rempart) inconstructible sauf valorisation du patrimoine et équipements publics.",
+    "Rues commerçantes repérées au plan : pas de transformation de commerce en logement.",
+    "Maison neuve et extension possibles (hors UAr)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 18,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 12,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "ligne de construction existante (ou entre les voisins) pour la façade sur rue",
+    "limites_retrait_min_m": 0.7,
+    "limites": "en limite latérale, ou recul de 0,70 à 1 m, ou 4 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 4,
+    "cloture_limite_max_m": 4,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "conditions",
+    "pente_toit": "deux pans de 40 à 52° ou Mansart, tuile rouge ; terrasse accessible depuis l'étage admise",
+    "stationnement_logement": "1 place si logement de moins de 50 m², 2 au-delà",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        24
+      ],
+      "hauteur_egout_max_m": [
+        24
+      ],
+      "limites_retrait_min_m": [
+        24
+      ],
+      "cloture_voie_max_m": [
+        24
+      ],
+      "cloture_limite_max_m": [
+        24
+      ]
+    },
+    "secteurs": {
+      "UAh": {
+        "pente_toit": "non réglementée (règles de toiture hors UAh)",
+        "toit_plat": null
+      },
+      "UAr": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      }
+    }
+  }
+}
