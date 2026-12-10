@@ -1,0 +1,148 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (107 pages). ATTENTION : toutes les pages sauf la page 63 (vide) sont des pages image lues par OCR ; chiffres à relire sur le PDF. Pages = pages du PDF (la pagination imprimée diffère). Règlement ancien (articles 1 à 16, COS abrogé par la loi ALUR). Lus : titre 1 et lexique (p. 1 à 12) et le chapitre de la zone en entier. Les hauteurs sont souvent fixées au plan de zonage : le suffixe du libellé Géoportail (ex. « 6m ») reprend la hauteur portée au plan.",
+  "document": {
+    "nom": "PLU d'Itteville, règlement écrit (modifications successives, dernière intégrée : modification n°3)",
+    "partition": "DU_91315",
+    "gpu_doc_id": "10dcffc1648987abb584283819b5608f",
+    "idurba": "91315_PLU_20160707",
+    "fichier": "91315_reglement_20160707.pdf",
+    "approbation": "2016-07-07",
+    "communes": [
+      "Itteville"
+    ]
+  },
+  "zone": "AUD",
+  "commune": "Itteville",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation d'activités : secteur Sud (court terme, aménagement de la totalité du périmètre selon le « Projet urbain ») et secteur Nord (ouverture subordonnée à une modification ou révision du PLU)",
+    "page": 75
+  },
+  "conditions": {
+    "texte": "Secteur Sud : équipements, extensions mineures des habitations existantes, extension d'établissements industriels existants ; bande de 75 m de la RD 449 conditionnée à un schéma d'aménagement global. PPRT du 9 janvier 2010 sur certains secteurs.",
+    "page": 76
+  },
+  "recul_voie": {
+    "regle": "Nord : 12 m de l'alignement. Sud : 5 m sauf indication au plan (marge de 30 m le long des RD 31 et RD 449)",
+    "min_m": null,
+    "page": 79
+  },
+  "limites_separatives": {
+    "regle": "Nord : 8 m. Sud : sur une limite ou aucune, façades non contiguës à 5 m ; 10 m d'une zone d'habitat",
+    "min_m": 5,
+    "page": 80
+  },
+  "entre_constructions": {
+    "regle": "Nord 8 m ; Sud 5 m",
+    "min_m": 5,
+    "page": 80
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 80
+  },
+  "hauteur": {
+    "regle": "Nord : 6 m au plafond. Sud : 7 m à l'égout et 10 m au faîtage",
+    "page": 80
+  },
+  "clotures": {
+    "voie_max_m": 2.5,
+    "limite_max_m": 2.6,
+    "texte": "Parties pleines sur un tiers de la hauteur au plus, 2,50 m sur voies ; 2,60 m entre voisins.",
+    "page": 81
+  },
+  "vigilance": [
+    "Toutes les valeurs viennent de pages OCR : vérifier les chiffres sur le PDF.",
+    "Parcelles dans le site classé de la vallée de la Juine (décret du 18 juillet 2003) : autorisation spéciale ; secteurs en co-visibilité de monuments historiques : prescriptions possibles de l'Architecte des Bâtiments de France.",
+    "Polygone de protection du centre de recherche du Bouchet : permis soumis à l'accord du ministre des armées.",
+    "Lotissements : la commune indique qu'aucun règlement de lotissement ne reste applicable (p. 2).",
+    "Maison neuve impossible (zone d'activités) ; seules extensions mineures des habitations existantes en secteur Sud.",
+    "Libellés : « AUD 6m » correspond au secteur Nord (6 m), « AUD 7m » au secteur Sud (7 m à l'égout) : correspondance déduite des hauteurs."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": 5,
+    "limites": "Nord 8 m ; Sud en limite ou 5 m",
+    "entre_constructions_min_m": 5,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.6,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        80
+      ],
+      "entre_constructions_min_m": [
+        80
+      ],
+      "cloture_voie_max_m": [
+        81
+      ],
+      "cloture_limite_max_m": [
+        81
+      ]
+    },
+    "secteurs": {
+      "AUD 6m": {
+        "habitation_neuve": "non",
+        "extension_habitation": null,
+        "hauteur_max_m": 6,
+        "hauteur_point": "point_haut",
+        "recul_voie_min_m": 12,
+        "recul_voie": "12 m de l'alignement",
+        "limites_retrait_min_m": 8,
+        "entre_constructions_min_m": 8,
+        "pages": {
+          "hauteur_max_m": [
+            80
+          ],
+          "recul_voie_min_m": [
+            79
+          ],
+          "limites_retrait_min_m": [
+            80
+          ],
+          "entre_constructions_min_m": [
+            80
+          ]
+        }
+      },
+      "AUD 7m": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "hauteur_egout_max_m": 7,
+        "recul_voie_min_m": 5,
+        "recul_voie": "5 m, marge de 30 m le long des RD 31 et 449",
+        "pages": {
+          "hauteur_max_m": [
+            80
+          ],
+          "hauteur_egout_max_m": [
+            80
+          ],
+          "recul_voie_min_m": [
+            79
+          ]
+        }
+      }
+    }
+  }
+}
