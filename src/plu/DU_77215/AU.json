@@ -1,0 +1,133 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF (la numérotation imprimée vaut page PDF moins 1). Lus en entier : dispositions générales (pages 4 à 9) et le chapitre de la zone. Règlement à 16 articles (ancien code), date d'approbation de la modification n°2 non lisible en page de garde : date du Géoportail retenue. Annexes (définitions, toiture végétalisée) et OAP non analysées en détail.",
+  "document": {
+    "nom": "PLU de Gretz-Armainvilliers, règlement écrit (révision approuvée le 2 décembre 2015, modification n°2)",
+    "partition": "DU_77215",
+    "gpu_doc_id": "06f58bb6e82c21b75ffbf49cf552ee99",
+    "fichier": "77215_reglement_20230320.pdf",
+    "approbation": "2023-03-20",
+    "communes": [
+      "Gretz-Armainvilliers"
+    ],
+    "idurba": "77215_PLU_20230320"
+  },
+  "zone": "AU",
+  "commune": "Gretz-Armainvilliers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-10",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone à urbaniser à vocation d'activités (secteurs AUa artisanat, AUh commerces et services, AUt) selon l'OAP.",
+    "page": 58
+  },
+  "interdits": {
+    "texte": "Habitation (toute construction ou partie de construction), entrepôt, industrie, agricole ; AUa et AUt : hôtel et commerce ; AUh : bureaux.",
+    "page": 58
+  },
+  "recul_voie": {
+    "regle": "30 m de l'axe de la RN 4 ; 5 m de la RD 32 ; 10 m des autres voies ; 5 m sur la plus courte façade pour un terrain d'angle",
+    "page": 61
+  },
+  "limites_separatives": {
+    "regle": "AUh : sur une limite latérale au plus ; AUa et AUt : retrait obligatoire ; retrait de 3 m, 8 m face à une baie",
+    "min_m": 3,
+    "page": 61
+  },
+  "emprise": {
+    "regle": "AUh 50 % ; AUa et AUt 70 %",
+    "page": 62
+  },
+  "hauteur": {
+    "regle": "au faîtage : AUh 12 m ; AUa et AUt 10 m",
+    "page": 62
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "treillis soudé ou métallerie doublé d'une haie bocagère, 2 m ; pas de partie pleine en limite séparative",
+    "pages": [
+      63,
+      64
+    ]
+  },
+  "vigilance": [
+    "Habitation interdite."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "10 m ; 5 m RD 32 ; 30 m de l'axe de la RN 4",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait 3 m, 8 m face à une baie ; AUh une limite latérale admise",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "limites_retrait_min_m": [
+        61
+      ],
+      "cloture_voie_max_m": [
+        63
+      ],
+      "cloture_limite_max_m": [
+        64
+      ]
+    },
+    "secteurs": {
+      "AUa": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "pages": {
+          "emprise_max_pct": [
+            62
+          ],
+          "hauteur_max_m": [
+            62
+          ]
+        }
+      },
+      "AUh": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "hauteur_point": "faitage",
+        "pages": {
+          "emprise_max_pct": [
+            62
+          ],
+          "hauteur_max_m": [
+            62
+          ]
+        }
+      },
+      "AUt": {
+        "emprise_max_pct": 70,
+        "hauteur_max_m": 10,
+        "hauteur_point": "faitage",
+        "pages": {
+          "emprise_max_pct": [
+            62
+          ],
+          "hauteur_max_m": [
+            62
+          ]
+        }
+      }
+    }
+  }
+}

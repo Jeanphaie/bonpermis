@@ -1,0 +1,106 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (aucune page OCR). Pages = pages du PDF (la numérotation imprimée vaut page PDF moins 1). Lus en entier : dispositions générales (pages 4 à 9) et le chapitre de la zone. Règlement à 16 articles (ancien code), date d'approbation de la modification n°2 non lisible en page de garde : date du Géoportail retenue. Annexes (définitions, toiture végétalisée) et OAP non analysées en détail.",
+  "document": {
+    "nom": "PLU de Gretz-Armainvilliers, règlement écrit (révision approuvée le 2 décembre 2015, modification n°2)",
+    "partition": "DU_77215",
+    "gpu_doc_id": "06f58bb6e82c21b75ffbf49cf552ee99",
+    "fichier": "77215_reglement_20230320.pdf",
+    "approbation": "2023-03-20",
+    "communes": [
+      "Gretz-Armainvilliers"
+    ],
+    "idurba": "77215_PLU_20230320"
+  },
+  "zone": "UE",
+  "commune": "Gretz-Armainvilliers",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-10",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités économiques (secteurs UEa et UEb) et emprises ferroviaires.",
+    "page": 48
+  },
+  "interdits": {
+    "texte": "Habitation et extensions d'habitation, hôtel, restauration (sauf restaurant d'entreprise), agricole, entrepôt non lié ; UEa : stations-service, ICPE à enregistrement ou autorisation ; UEb : commerces ; secteur de risque technologique : ERP de plus de 100 personnes.",
+    "page": 48
+  },
+  "recul_voie": {
+    "regle": "10 m minimum de l'espace public et du domaine ferroviaire ; bureaux, postes de transformation et distribution de carburant jusqu'à 5 m sur 20 % de la bande",
+    "min_m": 10,
+    "page": 52
+  },
+  "limites_separatives": {
+    "regle": "retrait de 3 m minimum de toutes les limites",
+    "min_m": 3,
+    "page": 53
+  },
+  "emprise": {
+    "regle": "60 %",
+    "max_pct": 60,
+    "page": 53
+  },
+  "hauteur": {
+    "regle": "hauteur de façade à l'égout : 10 m en UEa, 15 m en UEb",
+    "page": 53
+  },
+  "vigilance": [
+    "Habitation interdite."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 60,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 10,
+    "recul_voie": "10 m ; 5 m pour bureaux et petits ouvrages sur 20 % de la bande",
+    "limites_retrait_min_m": 3,
+    "limites": "retrait 3 m de toutes les limites",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        53
+      ],
+      "recul_voie_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        53
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            53
+          ]
+        }
+      },
+      "UEb": {
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "pages": {
+          "hauteur_max_m": [
+            53
+          ]
+        }
+      }
+    }
+  }
+}
