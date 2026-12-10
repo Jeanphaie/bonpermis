@@ -1,0 +1,138 @@
+{
+  "_doc": "Fiche zone UC du PLU d'Égly (version du 14/02/2018), lue dans le texte extrait du règlement (pages 43 à 50, chapitre UC complet, comparé aux chapitres UA et UB). Texte natif, aucune page OCR. Plan de zonage (hauteurs) non vu.",
+  "document": {
+    "nom": "PLU d'Égly, règlement (modification approuvée en 2018)",
+    "partition": "DU_91207",
+    "gpu_doc_id": "c85fc2c80baf630604af51ed850d0e6c",
+    "idurba": "91207_PLU_20180221",
+    "fichier": "91207_reglement_20180221.pdf",
+    "approbation": "2018-02-21",
+    "communes": [
+      "Égly"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Égly",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'habitat collectif (immeubles R+2+C à R+4 selon le plan) ; pas de préambule de vocation dans le chapitre.",
+    "page": 43
+  },
+  "interdits": {
+    "texte": "Constructions agricoles, forestières, industrielles et artisanales ; bureaux et commerces ; entrepôts ; ICPE hors conditions ; camping, caravanes ; dépôts ; carrières ; hébergement hôtelier.",
+    "page": 43
+  },
+  "conditions": {
+    "texte": "Entrepôts pour services publics ou existants ; ICPE compatibles ; réseaux.",
+    "page": 43
+  },
+  "acces": {
+    "texte": "Voies nouvelles : chaussée de 8 m minimum, aire de retournement.",
+    "pages": [
+      44,
+      45
+    ]
+  },
+  "reseaux": {
+    "texte": "Assainissement séparatif ; eaux pluviales à la parcelle, sinon 1 l/s/ha ; local à déchets.",
+    "pages": [
+      45,
+      46
+    ]
+  },
+  "emprise": {
+    "max_pct": 25,
+    "regle": "25 % du terrain annexes comprises, plus 10 % pour garages et abris de jardin dans la limite de 25 m²",
+    "page": 48
+  },
+  "hauteur": {
+    "max_m": null,
+    "regle": "hauteur indiquée au document graphique, rappel : R+2+C 10 m, R+3 12 m, R+4 15 m selon les secteurs ; mesurée au faîtage ou à l'acrotère depuis le point le plus bas du sol naturel",
+    "page": 48
+  },
+  "recul_voie": {
+    "regle": "au-delà de 8 m de l'alignement, voies privées comprises",
+    "min_m": 8,
+    "page": 47
+  },
+  "limites_separatives": {
+    "regle": "sur aucune limite ; retrait au moins égal à la hauteur de la façade (à l'égout ou à l'acrotère), 6 m minimum",
+    "min_m": 6,
+    "page": 47
+  },
+  "entre_constructions": {
+    "regle": "L = H de la façade la plus haute",
+    "min_m": null,
+    "page": 48
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 2,
+    "types": "2 m au plus ; muret de 1,20 m surmonté d'un dispositif ajouré, mur plein, ou grillage doublé d'une haie ou d'éléments d'aspect bois",
+    "page": 49
+  },
+  "stationnement": {
+    "texte": "Habitat : 50 % de la surface de plancher avec un minimum de 2 places par logement, plus 1 place banalisée par tranche de 5 logements.",
+    "page": 49
+  },
+  "espaces_libres": {
+    "texte": "30 % du terrain en espaces végétalisés distincts des parkings ; arbres existants conservés ou remplacés.",
+    "page": 50
+  },
+  "vigilance": [
+    "Une maison individuelle n'est pas interdite par le texte, mais la zone est celle des immeubles collectifs : recul de 8 m, retrait de 6 m minimum de toutes les limites et emprise de 25 %.",
+    "Hauteur fixée au plan de zonage (10, 12 ou 15 m selon le secteur).",
+    "Stationnement « 50 % de la surface de plancher » : formulation ambiguë, minimum de 2 places par logement."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 25,
+    "hauteur_max_m": null,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 8,
+    "recul_voie": "8 m minimum",
+    "limites_retrait_min_m": 6,
+    "limites": "retrait obligatoire L=H, 6 m minimum",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 2,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée",
+    "stationnement_logement": "2 places par logement minimum, plus 1 visiteur par 5 logements",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        48
+      ],
+      "recul_voie_min_m": [
+        47
+      ],
+      "limites_retrait_min_m": [
+        47
+      ],
+      "cloture_voie_max_m": [
+        49
+      ],
+      "cloture_limite_max_m": [
+        49
+      ],
+      "mur_plein_max_m": [
+        49
+      ]
+    },
+    "secteurs": {}
+  }
+}

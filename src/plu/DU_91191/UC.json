@@ -1,0 +1,144 @@
+{
+  "_doc": "Fiche zone UC du PLU de Crosne, lue dans le texte extrait du règlement (pages 82 à 96, chapitre UC, comparé aux chapitres précédents). Texte natif, aucune page OCR.",
+  "document": {
+    "nom": "PLU de Crosne, règlement écrit",
+    "partition": "DU_91191",
+    "gpu_doc_id": "ba3f7fc66343135f11afe8a785539b0e",
+    "idurba": "91191_PLU_20250527",
+    "fichier": "91191_reglement_20250527.pdf",
+    "approbation": "2025-05-27",
+    "communes": [
+      "Crosne"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Crosne",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Grands ensembles d'habitat collectif semi-dense en ordre discontinu. Zone de gestion de l'existant : pas de logements neufs hors logement de gardien. En partie inondable (PPRi de l'Yerres).",
+    "page": 82
+  },
+  "interdits": {
+    "texte": "Constructions agricoles ou forestières ; habitations nouvelles (hors gardiens) ; équipements collectifs hors ceux réservés aux résidents ; autres activités hors celles admises ; caravanes ; dépôts.",
+    "page": 82
+  },
+  "conditions": {
+    "texte": "Habitation : seuls aménagements et agrandissements de l'existant réalisés sur l'ensemble de l'immeuble ou du groupe d'immeubles (homogénéité, ex. fermeture de balcons et loggias) ; agrandissements ou constructions neuves pour le logement des gardiens, intégrés à l'architecture. Équipements réservés aux résidents ; commerces, services, bureaux, entrepôts liés sous conditions de nuisances.",
+    "page": 83
+  },
+  "mixite_sociale": {
+    "texte": "Opération de 12 logements ou 800 m² et plus : 40 % de logements sociaux.",
+    "page": 84
+  },
+  "emprise": {
+    "max_pct": 40,
+    "regle": "40 % du terrain annexes comprises ; PPRi en zone inondable",
+    "page": 85
+  },
+  "hauteur": {
+    "max_m": 5,
+    "regle": "hauteur des bâtiments existants maintenue (hors superstructures techniques) ; agrandissements d'habitation, escaliers ou ascenseurs : hauteur du bâtiment existant ; autres agrandissements : hauteur du rez-de-chaussée existant + 1 m d'acrotère ; constructions nouvelles : 5 m ; annexes 3 m",
+    "annexes_max_m": 3,
+    "page": 85
+  },
+  "recul_voie": {
+    "regle": "constructions nouvelles et agrandissements à 2 m minimum de l'alignement ; marge en pleine terre",
+    "min_m": 2,
+    "page": 86
+  },
+  "limites_separatives": {
+    "regle": "retrait obligatoire ; 5 m si façade aveugle ou au plus 4 ouvertures de faibles dimensions, 8 m sinon ; annexes sur une ou deux limites adjacentes",
+    "min_m": 5,
+    "equipements": "climatiseur à 6 m, pompe à chaleur à 10 m des limites",
+    "page": 86
+  },
+  "entre_constructions": {
+    "regle": "16 m (deux façades avec vues), 8 m (une), 4 m (aucune)",
+    "min_m": 4,
+    "page": 87
+  },
+  "toiture": {
+    "texte": "Toitures terrasses autorisées ; couverture en harmonie avec l'existant ; tôle ondulée, fibrociment, shingle interdits.",
+    "page": 89
+  },
+  "clotures": {
+    "max_m": 2,
+    "mur_plein_max_m": 1.4,
+    "types": "comme en UA : partie pleine de 1,40 m sur voie surmontée de claire-voie rigide, ou grillage et haie ; plein possible hors voie ; passages petite faune ; clôture pleine interdite en limite de zone naturelle",
+    "page": 90
+  },
+  "stationnement": {
+    "texte": "Habitation : 1 place jusqu'au 2 pièces, 1,5 pour un 3 pièces, 1,9 pour un 4 pièces et plus ; logement aidé 1 place ; bureaux 1 place par 55 m².",
+    "page": 92
+  },
+  "espaces_libres": {
+    "texte": "Marge de recul en pleine terre ; espaces libres en espaces verts ; 1 arbre par 100 m² d'espace vert. Pas de pourcentage de pleine terre chiffré.",
+    "pages": [
+      90,
+      91
+    ]
+  },
+  "vigilance": [
+    "Maison neuve impossible : en UC seuls les aménagements et agrandissements de l'existant (sur l'immeuble entier) et le logement de gardien sont admis.",
+    "Constructions nouvelles limitées à 5 m de haut ; bâtiments existants à hauteur constante.",
+    "Retrait obligatoire des limites : 5 m minimum même pour une façade aveugle."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 40,
+    "hauteur_max_m": 5,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3,
+    "recul_voie_min_m": 2,
+    "recul_voie": "2 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "retrait obligatoire : 5 m façade aveugle, 8 m avec vues ; annexes en limite",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1.4,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "terrasse autorisée, couverture en harmonie avec l'existant",
+    "stationnement_logement": "1 à 1,9 place selon la taille du logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        85
+      ],
+      "hauteur_max_m": [
+        85
+      ],
+      "annexe_hauteur_max_m": [
+        85
+      ],
+      "recul_voie_min_m": [
+        86
+      ],
+      "limites_retrait_min_m": [
+        86
+      ],
+      "entre_constructions_min_m": [
+        87
+      ],
+      "cloture_voie_max_m": [
+        90
+      ],
+      "cloture_limite_max_m": [
+        90
+      ],
+      "mur_plein_max_m": [
+        90
+      ]
+    },
+    "secteurs": {}
+  }
+}
