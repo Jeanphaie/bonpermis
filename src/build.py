@@ -56,8 +56,8 @@ def maj(k):
     return PAGES.get(k, {}).get('maj', MAJ)
 
 # Prix de base par projet (pour les données structurées). Même grille que le simulateur.
-BASE = {'petits': 79, 'ext': 79, 'agrandir': 349, 'garage': 319, 'toit': 79, 'maison': 690,
-        'usage': 349, 'demol': 79, 'cu': 89, 'modif': 249, 'daact': 49}
+BASE = {'petits': 79, 'ext': 79, 'agrandir': 139, 'garage': 139, 'toit': 79, 'maison': 690,
+        'usage': 139, 'demol': 79, 'cu': 89, 'modif': 249, 'daact': 49}
 
 e = lambda s: html.escape(s, quote=True)
 
@@ -1057,8 +1057,8 @@ def page_prix_dp():
     <h2>Nos prix, sans devis</h2>
     <ul class="need-list">
       <li><i>Petit projet : 79 €</i>Abri de jardin, piscine, clôture, portail, pergola, carport, fenêtres, toiture, façade, panneaux solaires. Déclaration ou permis, même prix.</li>
-      <li><i>Garage transformé en pièce : 319 €</i>Nouvelle façade comprise.</li>
-      <li><i>Agrandissement : 349 €</i>Extension, véranda, combles aménagés, en déclaration préalable.</li>
+      <li><i>Garage transformé en pièce : 139 €</i>Nouvelle façade comprise.</li>
+      <li><i>Agrandissement : 139 €</i>Extension, véranda, combles aménagés, en déclaration préalable.</li>
       <li><i>Un plan seul</i><a href="../plan-de-masse/">Plan de masse</a> à {PRIX_PLAN} €, <a href="../plan-de-situation/">plan de situation</a> gratuit.</li>
     </ul>
     <p>Le prix comprend la vérification des règles de votre mairie, tous les plans, la notice et le formulaire rempli. Vous ne payez qu'après avoir vu l'aperçu de vos plans. Le détail et les options sont sur la page <a href="../tarifs/">Tarifs</a>.</p>
