@@ -1,0 +1,156 @@
+{
+  "_doc": "Fiche zone UI du PLU de Wissous (modification n°1 approuvée le 11/02/2026), lue dans le texte extrait du règlement (chapitre UI pages 72 à 87, dispositions générales et lexique pages 6 à 20). Texte natif ; seules les pages de titre 5 et 21 sont en OCR (sans règle). Sections réseaux (articles 7 et 8) parcourues sans reprise détaillée.",
+  "document": {
+    "nom": "PLU de Wissous, règlement écrit (modification n°1)",
+    "partition": "DU_91689",
+    "gpu_doc_id": "0d992ee281ddf26dfde088c385ae233a",
+    "idurba": "91689_PLU_20260211",
+    "fichier": "91689_reglement_20260211.pdf",
+    "approbation": "2026-02-11",
+    "communes": [
+      "Wissous"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Wissous",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zones d'activités économiques ; secteurs UIw et UIwa de la ZAC des Hauts de Wissous II ; parties en secteur d'information sur les sols.",
+    "page": 72
+  },
+  "interdits": {
+    "texte": "Agriculture, bureaux des administrations, enseignement et santé, salles de spectacle, équipements sportifs, autres ERP, camping, caravanes, parcs de stationnement, dépôts.",
+    "page": 72
+  },
+  "conditions": {
+    "texte": "Habitation intégrée au volume d'un bâtiment d'activité, 50 % de sa surface de plancher au plus, pour le gardiennage. ICPE à autorisation et Seveso à plus de 175 m des zones U1 à U4 et UL. UIw et UIwa : entrepôts liés ; UIwa : industrie liée.",
+    "pages": [
+      72,
+      73
+    ]
+  },
+  "emprise": {
+    "regle": "non réglementée",
+    "page": 73
+  },
+  "hauteur": {
+    "regle": "UI : 10 m à l'égout ou à l'acrotère ; UIw et UIwa : cotes NGF du document graphique, 19,50 m ailleurs",
+    "pages": [
+      74,
+      75
+    ]
+  },
+  "recul_voie": {
+    "regle": "UI : 5 m minimum (100 m des autoroutes hors espaces urbanisés) ; UIw, UIwa : alignement ou 6,50 m sur les voies tertiaires, 50 m des autoroutes",
+    "pages": [
+      76,
+      77
+    ]
+  },
+  "limites_separatives": {
+    "regle": "UI : retrait de 5 m minimum ; UIw et UIwa : 4 m minimum",
+    "pages": [
+      77,
+      78
+    ]
+  },
+  "entre_constructions": {
+    "regle": "UI : non réglementé ; UIw et UIwa : H/2, 5 m minimum sans baies, 8 m avec baies",
+    "page": 78
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m au plus (2,50 m pour raison de sécurité, bavolet de 50 cm toléré) ; sur rue claire-voie ; UIw et UIwa : soubassement plein de 40 cm au plus",
+    "pages": [
+      80,
+      81
+    ]
+  },
+  "vigilance": [
+    "Maison neuve impossible : logement de gardiennage intégré à un bâtiment d'activité.",
+    "Libellé « UI » sans suffixe : valeurs du secteur « UI » de la fiche.",
+    "Plan d'exposition au bruit d'Orly (p.11) : en zones A et B du PEB, logements seulement liés à l'activité aéronautique ou de fonction ; en zone C, seules les constructions individuelles non groupées en secteur déjà urbanisé et desservi ; vérifier la zone du PEB du terrain."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": null,
+    "limites_retrait_min_m": null,
+    "limites": null,
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par logement à moins de 500 m de la gare RER C Rungis La Fraternelle, 2 au-delà",
+    "pleine_terre": "UI : 5 % du terrain en pleine terre ; UIw et UIwa : espaces non bâtis engazonnés",
+    "valeurs_au_plan": [],
+    "pages": {
+      "cloture_voie_max_m": [
+        80,
+        81
+      ],
+      "cloture_limite_max_m": [
+        80,
+        81
+      ]
+    },
+    "secteurs": {
+      "UI": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "recul_voie_min_m": 5,
+        "limites_retrait_min_m": 5,
+        "pleine_terre_min_pct": 5,
+        "pages": {
+          "hauteur_max_m": [
+            74
+          ],
+          "recul_voie_min_m": [
+            76
+          ],
+          "limites_retrait_min_m": [
+            77
+          ],
+          "pleine_terre_min_pct": [
+            82
+          ]
+        }
+      },
+      "UIw": {
+        "hauteur_texte": "cote NGF du document graphique de la ZAC ; ailleurs 19,50 m à l'égout ou à l'acrotère",
+        "recul_voie": "alignement ou 6,50 m minimum ; 10 m de façade à 6,50 m le long des avenues Lindbergh et Garnerin",
+        "limites_retrait_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            78
+          ]
+        }
+      },
+      "UIwa": {
+        "hauteur_texte": "cote NGF du document graphique de la ZAC ; ailleurs 19,50 m à l'égout ou à l'acrotère",
+        "recul_voie": "alignement ou 6,50 m minimum ; 10 m de façade à 6,50 m le long des avenues Lindbergh et Garnerin",
+        "limites_retrait_min_m": 4,
+        "pages": {
+          "limites_retrait_min_m": [
+            78
+          ]
+        }
+      }
+    }
+  }
+}
