@@ -1,0 +1,140 @@
+{
+  "_doc": "Fiche zone UB (secteur UBa) du PLU de Wittelsheim, établie à partir du texte extrait du règlement. Pages = pages du PDF. Lu : chapitre UB p.12 à 17, annexe stationnement p.59.",
+  "document": {
+    "nom": "PLU de Wittelsheim, règlement écrit (version 2024 après modification simplifiée)",
+    "partition": "DU_68375",
+    "gpu_doc_id": "fd9cbceaabb14e306ec54a758df3cb2c",
+    "idurba": "68375_PLU_20240624",
+    "fichier": "68375_reglement_20240624.pdf",
+    "approbation": "2024-06-24",
+    "communes": [
+      "Wittelsheim"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Wittelsheim",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte à dominante d'habitat (définition au rapport de présentation). Secteur UBa : règles de prospect renforcées.",
+    "page": 12
+  },
+  "interdits": {
+    "texte": "Production industrielle ; nouvelles exploitations agricoles ; caravanes, camping, HLL, dépôts ; carrières ; entrepôts commerciaux non liés ; toute construction dans les « terrains cultivés à protéger » du document graphique.",
+    "page": 12
+  },
+  "emprise": {
+    "regle": "50 % du terrain pour les constructions à usage exclusif d'habitation ; 75 % si des constructions d'un autre usage sont implantées sur le terrain",
+    "max_pct": 50,
+    "page": 16
+  },
+  "hauteur": {
+    "regle": "3 niveaux à l'égout du toit au plus et un seul niveau habitable dans les combles ; aucun niveau enterré de plus d'1 m (nappe phréatique) ; pas de hauteur en mètres",
+    "niveaux": "3 niveaux à l'égout + 1 niveau de combles",
+    "page": 16
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement ; à l'alignement architectural des façades s'il est différent et clairement défini",
+    "page": 14
+  },
+  "limites_separatives": {
+    "regle": "H/2 avec 3 m minimum ; sur limite pour les annexes de 4 m de hauteur totale et 7 m de long (12 m sur deux limites consécutives), l'adossement ou un projet commun ; UBa : L = H avec 4 m minimum, sur limite seulement pour les annexes d'habitation de 4 m de haut au plus ; cour commune",
+    "min_m": 3,
+    "page": 15
+  },
+  "entre_constructions": {
+    "regle": "H/2 du bâtiment le plus haut, 4 m minimum (annexes plus près des habitations admises) ; angle de 45° depuis les baies",
+    "min_m": 4,
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "toiture": {
+    "texte": "Toitures terrasses interdites pour les constructions principales d'habitation ; bâtiments hors silhouette interdits.",
+    "pages": [
+      16,
+      17
+    ]
+  },
+  "clotures": {
+    "max_m": 1.5,
+    "types": "1,50 m maximum depuis le terrain naturel ; déclaration préalable",
+    "page": 17
+  },
+  "stationnement": {
+    "texte": "Au moins 2 places par logement (1 pour studios, chambres meublées et logements locatifs aidés) ; normes de l'annexe 2.1 pour les autres destinations.",
+    "pages": [
+      17,
+      59
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Surfaces libres végétalisées, au moins un quart du terrain en espaces verts.",
+    "page": 17
+  },
+  "vigilance": [
+    "Toit terrasse interdit pour la maison (construction principale d'habitation) (p.17).",
+    "Hauteur en niveaux seulement : R+2 + un niveau de combles (p.16).",
+    "Terrains cultivés à protéger au document graphique (p.12).",
+    "Maison neuve possible."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C (3 niveaux à l'égout, 1 niveau de combles)",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m min, ou alignement architectural existant",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m ; sur limite pour annexes de 4 m de haut et 7 m de long, ou adossement",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "interdit",
+    "pente_toit": "toiture terrasse interdite pour l'habitation principale, pas de pente chiffrée",
+    "stationnement_logement": "2 places par logement (1 pour studio ou logement locatif aidé)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        16
+      ],
+      "recul_voie_min_m": [
+        14
+      ],
+      "limites_retrait_min_m": [
+        15
+      ],
+      "entre_constructions_min_m": [
+        15
+      ],
+      "cloture_voie_max_m": [
+        17
+      ],
+      "cloture_limite_max_m": [
+        17
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "limites_retrait_min_m": 4,
+        "limites": "L=H min 4 m ; sur limite seulement annexes de 4 m de haut",
+        "pages": {
+          "limites_retrait_min_m": [
+            15
+          ]
+        }
+      }
+    }
+  }
+}

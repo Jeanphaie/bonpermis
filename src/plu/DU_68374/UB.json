@@ -1,0 +1,183 @@
+{
+  "_doc": "Fiche zone UB (secteurs UBb, UBc, UBd) du PLU de Wintzenheim, établie à partir du texte extrait du règlement (aucune page OCR). Pages = pages du PDF (numéro imprimé + 2). Lu : chapitre UB p.19 à 27, glossaire p.6 à 8, annexe stationnement p.75. Le libellé UBe du Géoportail n'apparaît nulle part dans le règlement : non traité.",
+  "document": {
+    "nom": "PLU de Wintzenheim, règlement (modification simplifiée n°7 approuvée le 14 novembre 2024)",
+    "partition": "DU_68374",
+    "gpu_doc_id": "20158845278531e38c6e715844900d10",
+    "idurba": "68374_PLU_20241114",
+    "fichier": "68374_reglement_20241114.pdf",
+    "approbation": "2024-11-14",
+    "communes": [
+      "Wintzenheim"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Wintzenheim",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine (pas de définition dans le règlement). UBb : établissement d'hébergement pour personnes âgées ; UBc : hauteur limitée à 12 m, attiques admis ; UBd : secteur d'aménagement d'ensemble sous OAP (site pollué possible, études obligatoires), artisanat sous conditions, industrie interdite.",
+    "pages": [
+      19,
+      20,
+      21,
+      25,
+      26
+    ]
+  },
+  "interdits": {
+    "texte": "Établissements industriels et occupations nuisantes ; artisanat, agricole, viticole s'ils augmentent sensiblement les nuisances ; parcs d'attractions, caravanes, camping, HLL, dépôts, carrières ; démolition des bâtiments à protéger ; défrichement des EBC. UBb : tout ce qui n'est pas lié à l'établissement pour personnes âgées.",
+    "pages": [
+      19,
+      20
+    ]
+  },
+  "mixite": {
+    "texte": "Secteur de mixité sociale n°10 (document 3e) : plus de 600 m² SDP ou plus de 6 logements ou plus de 6 terrains : 20 % de logements locatifs sociaux. Secteur de mixité sociale n°6 (site Jazz, OAP) : 30 % de logements locatifs sociaux.",
+    "pages": [
+      20,
+      21
+    ]
+  },
+  "emprise": {
+    "regle": "la moitié du terrain (50 %) ; 2/3 si activités économiques",
+    "max_pct": 50,
+    "page": 24
+  },
+  "hauteur": {
+    "regle": "gabarit : façade H1 9 m (à l'égout), plafond H2 15 m au sommet du couronnement, depuis le niveau moyen du terrain naturel ; UBc : 12 m maximum ; équipements publics peuvent dépasser",
+    "max_m": 15,
+    "egout_max_m": 9,
+    "pages": [
+      24,
+      25
+    ]
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement sauf indication graphique ; à l'alignement architectural des voisins s'il existe, à condition d'être à 4 m au moins de l'axe de la voie ; carports exemptés",
+    "min_m": 4,
+    "page": 23
+  },
+  "limites_separatives": {
+    "regle": "H/2 avec 3 m minimum ; sur limite si hauteur au droit de la limite de 3,50 m au plus et longueur sur limites de 15 m au total (10 m sur une seule limite) ; sur limite dans une bande de 20 m pour une opération d'ensemble d'au moins 2 constructions accolées ; abris de 10 m² et carports exemptés ; cour commune possible",
+    "min_m": 3,
+    "pages": [
+      23,
+      24
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m entre bâtiments non contigus (abris de 10 m² exemptés) ; angle de vue de 45° (60° façade la moins ensoleillée) depuis les baies",
+    "min_m": 4,
+    "page": 24
+  },
+  "toiture": {
+    "texte": "Pente, nature et couleur en harmonie avec les toitures environnantes, pas de pente chiffrée ; attiques admis sur toit plat en UBc.",
+    "page": 26
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "mur_plein_max_m": 0.6,
+    "types": "sur rue : 1,80 m maximum, mur bahut de 0,60 m maximum surmonté d'une claire-voie ; sur limite séparative : 1,80 m maximum, composition libre ; adaptations possibles pour sécurité ou salubrité",
+    "page": 26
+  },
+  "remblais": {
+    "texte": "Pente des remblais 15° au plus, palier horizontal d'au moins 1 m le long des limites.",
+    "page": 26
+  },
+  "stationnement": {
+    "texte": "Au moins 2 places par logement de 2,50 x 5 m, dont au moins une non close ; autres destinations selon l'annexe.",
+    "pages": [
+      26,
+      27,
+      75
+    ]
+  },
+  "espaces_libres": {
+    "texte": "Espaces perméables : 30 % du terrain dont 10 % d'espaces verts avec un arbre à haute tige (UBc et UBd : 20 % dont 10 % d'espaces verts) ; non applicable aux terrains d'activités économiques.",
+    "page": 27
+  },
+  "vigilance": [
+    "Le libellé UBe du Géoportail n'est cité nulle part dans le règlement écrit : non traité par cette fiche.",
+    "UBb réservé à l'établissement pour personnes âgées : pas de maison neuve (p.20).",
+    "UBd : aménagement d'ensemble compatible avec l'OAP et étude de pollution des sols obligatoire (p.21).",
+    "Secteurs de mixité sociale n°10 et n°6 (p.20, 21).",
+    "Bâtiments et arbres à protéger, EBC : plans 3.2b, 3.2c, 3.2d non vus.",
+    "Maison neuve possible en UB, UBc et UBd (UBd dans le cadre de l'OAP)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": 9,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m min de l'alignement, ou alignement architectural des voisins si 4 m de l'axe",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m ; sur limite si 3,50 m de haut et 15 m de long au total (10 m par limite)",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 0.6,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": "en harmonie avec l'environnement, pas de pente chiffrée",
+    "stationnement_logement": "2 places par logement dont 1 non close",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        24
+      ],
+      "hauteur_max_m": [
+        25
+      ],
+      "hauteur_egout_max_m": [
+        25
+      ],
+      "recul_voie_min_m": [
+        23
+      ],
+      "limites_retrait_min_m": [
+        23
+      ],
+      "entre_constructions_min_m": [
+        24
+      ],
+      "cloture_voie_max_m": [
+        26
+      ],
+      "cloture_limite_max_m": [
+        26
+      ],
+      "mur_plein_max_m": [
+        26
+      ]
+    },
+    "secteurs": {
+      "UBb": {
+        "habitation_neuve": "non",
+        "extension_habitation": "non"
+      },
+      "UBc": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            25
+          ]
+        }
+      },
+      "UBd": {
+        "habitation_neuve": "conditions"
+      }
+    }
+  }
+}
