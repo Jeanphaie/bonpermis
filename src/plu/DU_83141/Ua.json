@@ -1,0 +1,105 @@
+{
+  "_doc": "Fiche rédigée par Claude (agent) à partir du texte extrait du règlement 83141_reglement_20260122 (pages = pages du PDF, aucune page OCR). Lu : sommaire, dispositions générales p.4 à 20, chapitre de la zone en entier, lexique (emprise, espaces non imperméabilisés) et annexe 3 (hauteur). Non disponibles : règlement de la ZPPAUP et du PPRI (annexes générales du PLU).",
+  "document": {
+    "nom": "PLU de Trans-en-Provence, règlement (modification simplifiée n°2, 22/01/2026)",
+    "partition": "DU_83141",
+    "gpu_doc_id": "42da00fb3b8d18db24a708a76351b0a4",
+    "idurba": "83141_PLU_20260122",
+    "fichier": "83141_reglement_20260122.pdf",
+    "communes": [
+      "Trans-en-Provence"
+    ]
+  },
+  "zone": "Ua",
+  "commune": "Trans-en-Provence",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre urbain historique, entièrement couvert par la ZPPAUP (secteurs UaV, UaM2, UaM2A, UaM2B, UaF1) ; secteurs « i » inondables (UaiV)",
+    "page": 22
+  },
+  "interdits": {
+    "texte": "Industrie, élevage, carrières, caravanes, dépôts de véhicules, camping, HLL, PRL, parcs d'attraction ; en secteur « i », tout sauf ce que permet le PPRI",
+    "page": 23
+  },
+  "regles_zppaup": {
+    "texte": "Implantation, limites, hauteur (sauf UaM2A), aspect et espaces libres renvoyés aux prescriptions de la ZPPAUP, non disponibles ici",
+    "pages": [
+      24,
+      26
+    ]
+  },
+  "emprise": {
+    "regle": "UaM2A : constructions dans les emprises maximales du plan ; piscines 50 m² et 80 m³ max",
+    "page": 26
+  },
+  "hauteur": {
+    "regle": "ZPPAUP ; UaM2A : 10 m",
+    "page": 26
+  },
+  "stationnement": {
+    "texte": "1 place par tranche de 60 m² de surface de plancher, 1 par logement minimum, +1 visiteur par tranche entamée de 5 logements ; dérogations possibles (parc proche, concession)",
+    "page": 26
+  },
+  "espaces_libres": {
+    "texte": "ZPPAUP ; oliviers conservés ; 1 arbre pour 4 places sur les parkings de 100 m² et plus",
+    "pages": [
+      26,
+      27
+    ]
+  },
+  "vigilance": [
+    "Toutes les règles de forme (implantation, hauteur, aspect, clôtures) relèvent de la ZPPAUP, annexée au PLU et non lue : la consulter avant tout projet.",
+    "UaiV : secteur inondable, construction nouvelle interdite sauf disposition contraire du PPRI (p.22-23).",
+    "Indices du zonage : « i » = inondable (toute construction nouvelle interdite sauf disposition contraire du PPRI), « pi » = potentiellement inondable (PPRI), lettres V, M, S, F = secteurs de la ZPPAUP dont les prescriptions s'imposent au PLU (p.5-6).",
+    "Mixité sociale : 30 % de logements locatifs sociaux dans les immeubles collectifs de plus de 12 logements ou 800 m² de surface de plancher.",
+    "Risques et servitudes : PPRI (servitude), mouvements de terrain (carte d'aléas), retrait-gonflement des argiles, feu de forêt (avis SDIS dans les zones d'aléa), gazoduc DN400 et pipeline (I1, I3), débroussaillement (p.5-19)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "prescriptions de la ZPPAUP",
+    "limites_retrait_min_m": null,
+    "limites": "prescriptions de la ZPPAUP",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place par 60 m² de surface de plancher, 1 par logement min, +1 visiteur par 5 logements",
+    "valeurs_au_plan": [
+      "emprise_max_pct"
+    ],
+    "pages": {},
+    "secteurs": {
+      "UaM2A": {
+        "hauteur_max_m": 10,
+        "hauteur_point": "egout",
+        "emprise_texte": "emprises maximales définies au plan",
+        "pages": {
+          "hauteur_max_m": [
+            26
+          ]
+        }
+      },
+      "UaiV": {
+        "habitation_neuve": "non",
+        "extension_habitation": "conditions"
+      }
+    },
+    "precisions": "Règles de forme renvoyées à la ZPPAUP, non chiffrées ici"
+  }
+}
