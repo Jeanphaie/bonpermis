@@ -1,0 +1,103 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit du 30/10/2025 (189 pages ; seules les pages 188-189, plan du Racou et charte des terrasses, sont en OCR). Pages = pages du PDF (identiques à la pagination imprimée). Règlement modernisé en 8 articles. Les hauteurs sont fixées par le plan des hauteurs (règlement graphique) non lu : hauteur_max_m reste null. Plans de zonage, PPRN, PPRIF et OAP non lus. Le Géoportail porte aussi un règlement du 14/12/2023, remplacé par celui-ci.",
+  "document": {
+    "nom": "PLU d'Argelès-sur-Mer, règlement écrit (version du 30/10/2025)",
+    "partition": "DU_66008",
+    "gpu_doc_id": "dd4c8deab39aa04c8938e88dd2337dba",
+    "idurba": "66008_PLU_20251030",
+    "fichier": "66008_reglement_20251030.pdf",
+    "communes": [
+      "Argelès-sur-Mer"
+    ]
+  },
+  "zone": "UX",
+  "commune": "Argelès-sur-Mer",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques : UXa (commerciales), UXb (artisanales), UXc (artisanales et industrielles), UXd (stations-services), UXe (cogénération biomasse).",
+    "page": 106
+  },
+  "admis": {
+    "texte": "Logement de gardiennage de 60 m² au plus intégré au volume du bâtiment d'activité.",
+    "pages": [
+      108,
+      109,
+      110
+    ]
+  },
+  "recul_voie": {
+    "regle": "15 m RD914, 10 m autres RD ; 5 m minimum des autres voies",
+    "min_m": 5,
+    "page": 111
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait H/2 à l'égout, 5 m minimum ; annexes en limite si 3,50 m et 10 m de long au plus",
+    "min_m": 5,
+    "page": 111
+  },
+  "clotures": {
+    "max_m": 2.5,
+    "texte": "Proportionnées aux constructions, 2,50 m au plus.",
+    "page": 113
+  },
+  "vigilance": [
+    "Hauteurs fixées par le plan des hauteurs (règlement graphique) : à lire pour chaque terrain. Elles ne s'appliquent qu'à la destination habitation ; en outre, pas plus de 2,50 m au-dessus de la construction voisine la plus basse (épannelage), sauf reconstruction à l'identique ; en zone inondable s'ajoute la mise hors d'eau imposée par le PPRI.",
+    "Risques : PPRN (inondation) et PPRIF selon la trame du plan ; en zone inondable, murs pleins de clôture limités à 0,20 m et transparence hydraulique.",
+    "Commune littorale (loi Littoral) et monuments historiques : avis de l'ABF dans les périmètres ; permis de démolir exigé.",
+    "Retraits imposés le long des routes départementales : 15 m de la RD914 ; 10 m des RD114, RD618, RD2, RD2E, RD81 et avenue du Tech (selon les zones).",
+    "Piscines : bassins enterrés de plus de 0,60 m à 1 m au moins des limites et de l'alignement ; 1 m du domaine routier départemental.",
+    "Maison neuve non admise (gardiennage intégré au bâtiment d'activité seulement).",
+    "Emprise au sol non trouvée dans le texte du chapitre."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 5,
+    "recul_voie": "5 m minimum ; 15 m RD914, 10 m autres RD",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou H/2 à l'égout min 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2.5,
+    "cloture_limite_max_m": 2.5,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "recul_voie_min_m": [
+        111
+      ],
+      "limites_retrait_min_m": [
+        111
+      ],
+      "cloture_voie_max_m": [
+        113
+      ],
+      "cloture_limite_max_m": [
+        113
+      ]
+    },
+    "secteurs": {
+      "UXa": {},
+      "UXb": {},
+      "UXc": {},
+      "UXd": {},
+      "UXe": {}
+    }
+  }
+}

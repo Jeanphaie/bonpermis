@@ -1,0 +1,114 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit (59 pages, dont 54 lues par OCR : chiffres à recouper sur le PDF). Pages = pages du PDF (le pied de page imprimé « Page n/57 » est décalé de 2). Pages 2 à 4, 8 et 10 sans texte (sommaire, dispositions générales éventuelles et début du lexique non lus). La page de garde date le règlement du 23/11/2015 alors que le Géoportail le date du 29/10/2024 : une procédure plus récente a pu modifier des règles. Plans de zonage, carte des aléas du PPR et OAP non lus. Toutes les valeurs viennent de pages OCR.",
+  "document": {
+    "nom": "PLU de Bagnères-de-Bigorre, règlement écrit (pièce 4, daté du 23 novembre 2015)",
+    "partition": "DU_65059",
+    "gpu_doc_id": "ace843a644878020bb52317f6c235535",
+    "idurba": "65059_PLU_20241029",
+    "fichier": "65059_reglement_20241029.pdf",
+    "communes": [
+      "Bagnères-de-Bigorre"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Bagnères-de-Bigorre",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'activités ; secteur UIa sans assainissement collectif.",
+    "page": 25
+  },
+  "interdits": {
+    "texte": "Habitation (sauf article 2), constructions agricoles, sports motorisés, parcs résidentiels de loisirs, parcs d'attraction, carrières.",
+    "page": 25
+  },
+  "admis": {
+    "texte": "Logement intégré au bâtiment principal, 50 m² de surface de plancher au plus, seulement si la présence est indispensable (gardiennage) ; extensions limitées des habitations existantes intégrées au bâtiment principal ; 5 m non constructibles de chaque côté des cours d'eau.",
+    "page": 25
+  },
+  "emprise": {
+    "regle": "non réglementé",
+    "page": 28
+  },
+  "hauteur": {
+    "max_m": 13,
+    "mesure": "13 m hors cheminées, sauf nécessité technique",
+    "page": 28
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou à 5 m minimum",
+    "page": 27
+  },
+  "limites_separatives": {
+    "regle": "marge au moins égale à la moitié de la hauteur à l'égout, 5 m minimum ; en limite pour 2,50 m sous 45° ou 3,50 m dans la bande de 3 m",
+    "min_m": 5,
+    "pages": [
+      27,
+      28
+    ]
+  },
+  "clotures": {
+    "texte": "Habitations existantes : murs de 1,20 m au plus, doublés d'une haie ou surmontés d'une grille, 1,80 m au total (AVAP). Activités : haies et/ou grillages.",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "toiture": {
+    "texte": "Toitures à pente ou terrasse de teinte gris ardoise ; toitures végétalisées admises ; lucarnes « chiens assis » interdites ; teinte blanche interdite en façade ; buttes artificielles interdites. Pas de pente chiffrée.",
+    "page": 28
+  },
+  "stationnement": {
+    "texte": "1 place par logement ; 1 place/50 m² pour bureaux et activités ; 1 place/30 m² de vente pour les commerces.",
+    "page": 29
+  },
+  "espaces_libres": {
+    "texte": "20 % au moins de la parcelle perméables ; alignement d'arbres le long de l'avenue des Victimes du 11 juin 1944 pour les façades de 30 m et plus.",
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "vigilance": [
+    "Risques : parcelles repérées par une trame grisée au plan selon la carte des aléas du PPR ; interdictions ou prescriptions selon l'aléa (début de chaque zone). En zone de risque avec cote de référence, la hauteur en limite peut être augmentée de cette cote.",
+    "Le règlement cite l'AVAP (aire de mise en valeur, désormais site patrimonial remarquable) à propos des clôtures en UI (p.28) : vérifier si le terrain est dans son périmètre, ses règles s'ajoutent.",
+    "Commune de montagne (loi Montagne) et monuments historiques : vérifier les servitudes (plan des servitudes non lu).",
+    "Pièces à joindre au permis : relevé des arbres existants (emplacement, essence, diamètre), arbres à abattre et plantations prévues (article 13).",
+    "Valeurs lues par OCR : à recouper sur le PDF avant de s'en servir.",
+    "Maison neuve non admise : seul un logement de gardiennage de 50 m² intégré au bâtiment d'activité (p.25)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 13,
+    "hauteur_point": "point_haut",
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement ou 5 m minimum",
+    "limites_retrait_min_m": 5,
+    "limites": "H/2 à l'égout min 5 m ; en limite si 2,50 m sous 45° ou 3,50 m dans la bande de 3 m",
+    "pleine_terre": "20 % perméables",
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "toit_plat": "autorise",
+    "stationnement_logement": "1 place par logement",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        28
+      ],
+      "limites_retrait_min_m": [
+        27
+      ]
+    },
+    "secteurs": {
+      "UIa": {
+        "precisions": "assainissement autonome en l'absence de réseau ; superficie compatible"
+      }
+    }
+  }
+}

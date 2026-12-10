@@ -1,0 +1,129 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit du 30/10/2025 (189 pages ; seules les pages 188-189, plan du Racou et charte des terrasses, sont en OCR). Pages = pages du PDF (identiques à la pagination imprimée). Règlement modernisé en 8 articles. Les hauteurs sont fixées par le plan des hauteurs (règlement graphique) non lu : hauteur_max_m reste null. Plans de zonage, PPRN, PPRIF et OAP non lus. Le Géoportail porte aussi un règlement du 14/12/2023, remplacé par celui-ci.",
+  "document": {
+    "nom": "PLU d'Argelès-sur-Mer, règlement écrit (version du 30/10/2025)",
+    "partition": "DU_66008",
+    "gpu_doc_id": "dd4c8deab39aa04c8938e88dd2337dba",
+    "idurba": "66008_PLU_20251030",
+    "fichier": "66008_reglement_20251030.pdf",
+    "communes": [
+      "Argelès-sur-Mer"
+    ]
+  },
+  "zone": "UAa",
+  "commune": "Argelès-sur-Mer",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre-ville historique d'Argelès-sur-Mer : habitat, services, commerces.",
+    "page": 7
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière ; industrie ; campings, PRL, HLL, caravanes et résidences mobiles ; dépôts ; carrières.",
+    "page": 8
+  },
+  "admis": {
+    "texte": "Habitation ; activités artisanales ou commerciales compatibles ; entrepôts liés ; antennes de 12 m au plus. Changement de destination des commerces en rez-de-chaussée interdit le long des rues de la République, Nationale, de la Libération et du 14 Juillet.",
+    "pages": [
+      8,
+      9
+    ]
+  },
+  "emprise": {
+    "max_pct": 70,
+    "page": 10
+  },
+  "hauteur": {
+    "mesure": "plan des hauteurs ; pas plus de 2,50 m au-dessus de la construction principale voisine la plus basse ; végétalisation : +1 m sur dérogation",
+    "page": 11
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ; même recul qu'un voisin en retrait ; second rideau libre ; annexes non habitables de moins de 30 m² à l'arrière",
+    "page": 9
+  },
+  "limites_separatives": {
+    "regle": "façade de moins de 10 m : sur les deux limites latérales, fond de parcelle à H/2 à l'égout (ou en limite si rez-de-chaussée, reconstruction ou adossement) ; façade de plus de 10 m : sur une limite, l'autre à H/2 au faîtage, 3 m minimum",
+    "min_m": 3,
+    "page": 10
+  },
+  "toiture": {
+    "texte": "Tuiles d'aspect canal rouges, pente de 25 à 35 %. Terrasses intégrées dans le pan de toiture ou non visibles ; toitures terrasses et végétalisées seulement si non visibles du domaine public. Ouvertures à tendance verticale ; climatiseurs non en saillie sur le domaine public.",
+    "pages": [
+      11,
+      12
+    ]
+  },
+  "clotures": {
+    "texte": "Sans gêne pour la visibilité ; en zone inondable, murs pleins limités à 0,20 m et transparents à l'écoulement. Sur voie ouverte à la circulation : mur bahut de 1,30 m au plus, piliers intermédiaires de 1,80 m au plus. Sur limites séparatives, espaces publics et voies non circulées : 1,80 m au plus. Esprit local traditionnel.",
+    "pages": [
+      12,
+      13
+    ]
+  },
+  "stationnement": {
+    "texte": "Non réglementé.",
+    "page": 13
+  },
+  "espaces_libres": {
+    "texte": "Arbres abattus remplacés (parcelles de plus de 300 m² d'espace libre) ; 1 arbre pour 4 places de stationnement.",
+    "page": 13
+  },
+  "vigilance": [
+    "Hauteurs fixées par le plan des hauteurs (règlement graphique) : à lire pour chaque terrain. Elles ne s'appliquent qu'à la destination habitation ; en outre, pas plus de 2,50 m au-dessus de la construction voisine la plus basse (épannelage), sauf reconstruction à l'identique ; en zone inondable s'ajoute la mise hors d'eau imposée par le PPRI.",
+    "Risques : PPRN (inondation) et PPRIF selon la trame du plan ; en zone inondable, murs pleins de clôture limités à 0,20 m et transparence hydraulique.",
+    "Commune littorale (loi Littoral) et monuments historiques : avis de l'ABF dans les périmètres ; permis de démolir exigé.",
+    "Retraits imposés le long des routes départementales : 15 m de la RD914 ; 10 m des RD114, RD618, RD2, RD2E, RD81 et avenue du Tech (selon les zones).",
+    "Piscines : bassins enterrés de plus de 0,60 m à 1 m au moins des limites et de l'alignement ; 1 m du domaine routier départemental.",
+    "Maison neuve et extension possibles ; implantation à l'alignement imposée."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement (ou recul du voisin)",
+    "limites_retrait_min_m": 3,
+    "limites": "façade < 10 m : sur les deux limites latérales ; > 10 m : sur une limite, sinon H/2 au faîtage min 3 m ; fond de parcelle H/2 à l'égout",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": 1.8,
+    "mur_plein_max_m": 1.3,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "tuiles canal rouges, 25 à 35 % ; terrasse seulement non visible du domaine public",
+    "stationnement_logement": "non réglementé",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "emprise_max_pct": [
+        10
+      ],
+      "limites_retrait_min_m": [
+        10
+      ],
+      "cloture_voie_max_m": [
+        13
+      ],
+      "cloture_limite_max_m": [
+        13
+      ],
+      "mur_plein_max_m": [
+        13
+      ],
+      "piscine_limite_min_m": [
+        10
+      ]
+    },
+    "secteurs": {}
+  }
+}

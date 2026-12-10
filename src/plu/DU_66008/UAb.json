@@ -1,0 +1,115 @@
+{
+  "_doc": "Fiche établie à partir du texte extrait du règlement écrit du 30/10/2025 (189 pages ; seules les pages 188-189, plan du Racou et charte des terrasses, sont en OCR). Pages = pages du PDF (identiques à la pagination imprimée). Règlement modernisé en 8 articles. Les hauteurs sont fixées par le plan des hauteurs (règlement graphique) non lu : hauteur_max_m reste null. Plans de zonage, PPRN, PPRIF et OAP non lus. Le Géoportail porte aussi un règlement du 14/12/2023, remplacé par celui-ci.",
+  "document": {
+    "nom": "PLU d'Argelès-sur-Mer, règlement écrit (version du 30/10/2025)",
+    "partition": "DU_66008",
+    "gpu_doc_id": "dd4c8deab39aa04c8938e88dd2337dba",
+    "idurba": "66008_PLU_20251030",
+    "fichier": "66008_reglement_20251030.pdf",
+    "communes": [
+      "Argelès-sur-Mer"
+    ]
+  },
+  "zone": "UAb",
+  "commune": "Argelès-sur-Mer",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Centre ancien du Racou (maisons du Racou) ; éléments patrimoniaux protégés.",
+    "page": 16
+  },
+  "interdits": {
+    "texte": "Exploitation agricole et forestière ; industrie ; campings, HLL, caravanes ; dépôts ; carrières.",
+    "page": 17
+  },
+  "admis": {
+    "texte": "Extension des commerces pour l'accessibilité, 10 % de la surface de plancher au plus ; extensions d'habitation selon le plan masse du lotissement annexé (maisons du Racou).",
+    "pages": [
+      17,
+      19
+    ]
+  },
+  "emprise": {
+    "regle": "extension de 10 % au plus pour les commerces ; extensions d'habitation selon le plan masse annexé",
+    "page": 19
+  },
+  "hauteur": {
+    "mesure": "plan des hauteurs ; 2,50 m au plus au-dessus du voisin le plus bas",
+    "page": 19
+  },
+  "recul_voie": {
+    "regle": "à l'alignement ou au recul du voisin",
+    "page": 18
+  },
+  "limites_separatives": {
+    "regle": "en limite ou en retrait selon le plan masse du lotissement annexé (page 188, OCR)",
+    "page": 19
+  },
+  "toiture": {
+    "texte": "Tuiles canal rouges, 25 à 35 % ; toitures terrasses et végétalisées de 40 m² au plus, sans atteinte au paysage.",
+    "page": 20
+  },
+  "clotures": {
+    "max_m": 1.5,
+    "texte": "1,50 m au plus, pas de maçonnerie.",
+    "page": 21
+  },
+  "espaces_libres": {
+    "texte": "Espaces non bâtis en matériaux poreux.",
+    "page": 22
+  },
+  "vigilance": [
+    "Hauteurs fixées par le plan des hauteurs (règlement graphique) : à lire pour chaque terrain. Elles ne s'appliquent qu'à la destination habitation ; en outre, pas plus de 2,50 m au-dessus de la construction voisine la plus basse (épannelage), sauf reconstruction à l'identique ; en zone inondable s'ajoute la mise hors d'eau imposée par le PPRI.",
+    "Risques : PPRN (inondation) et PPRIF selon la trame du plan ; en zone inondable, murs pleins de clôture limités à 0,20 m et transparence hydraulique.",
+    "Commune littorale (loi Littoral) et monuments historiques : avis de l'ABF dans les périmètres ; permis de démolir exigé.",
+    "Retraits imposés le long des routes départementales : 15 m de la RD914 ; 10 m des RD114, RD618, RD2, RD2E, RD81 et avenue du Tech (selon les zones).",
+    "Piscines : bassins enterrés de plus de 0,60 m à 1 m au moins des limites et de l'alignement ; 1 m du domaine routier départemental.",
+    "Plan masse du lotissement du Racou (annexe, p.188, lue par OCR) : implantation et extensions doivent le respecter.",
+    "Maison neuve : seulement dans le cadre du plan masse ; extension selon ce plan.",
+    "Clôtures sans maçonnerie, 1,50 m au plus (p.21)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "à l'alignement ou au recul du voisin",
+    "limites_retrait_min_m": null,
+    "limites": "selon le plan masse du lotissement annexé",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 1.5,
+    "mur_plein_max_m": 0,
+    "piscine_limite_min_m": 1,
+    "toit_plat": "conditions",
+    "pente_toit": "tuiles canal rouges, 25 à 35 % ; terrasses de 40 m² au plus",
+    "stationnement_logement": "non réglementé",
+    "valeurs_au_plan": [
+      "hauteur_max_m"
+    ],
+    "pages": {
+      "cloture_voie_max_m": [
+        21
+      ],
+      "cloture_limite_max_m": [
+        21
+      ],
+      "mur_plein_max_m": [
+        21
+      ],
+      "piscine_limite_min_m": [
+        19
+      ]
+    },
+    "secteurs": {}
+  }
+}
