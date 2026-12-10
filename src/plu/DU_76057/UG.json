@@ -1,0 +1,156 @@
+{
+  "_doc": "Lu dans le texte extrait du règlement de 2021 (aucune page OCR ; le règlement de 2012 également présent dans le dossier n'a pas été utilisé). Dispositions générales p.3 à 13 lues. Pages = pages du PDF (numéro imprimé + 2). Chapitre UG lu en entier p.115 à 130 (comparé article par article avec UD).",
+  "document": {
+    "nom": "PLU de Barentin, règlement écrit (modification du 01/07/2021)",
+    "partition": "DU_76057",
+    "gpu_doc_id": "b965e44ee08994ab81435c1ab8ed7f26",
+    "fichier": "76057_reglement_20210701.pdf",
+    "approbation": "2021-07-01",
+    "communes": [
+      "Barentin"
+    ],
+    "idurba": "76057_PLU_20210701"
+  },
+  "zone": "UG",
+  "commune": "Barentin",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers de la cité Pasteur, Lamarck et du Hamelet, habitat et équipements ; secteurs UGa et UGb.",
+    "page": 115
+  },
+  "interdits": {
+    "texte": "Comme UD ; PRI1 : toute construction nouvelle, extensions limitées à 20 m² d'emprise une fois ; PRI3 et PRI6 : sous-sols, clôtures pleines.",
+    "pages": [
+      116,
+      117,
+      118
+    ]
+  },
+  "conditions": {
+    "texte": "PRI3 et PRI6 : plancher bas à 0,30 m au-dessus du terrain naturel ; cavités.",
+    "pages": [
+      119,
+      120,
+      121
+    ]
+  },
+  "emprise": {
+    "regle": "CES 0,35 en UGa, 0,45 en UGb",
+    "pages": [
+      124,
+      125
+    ]
+  },
+  "hauteur": {
+    "texte": "UGa : R+4 et 15 m à l'égout ; UGb : R+1 avec combles et 8 m à l'égout",
+    "page": 125
+  },
+  "recul_voie": {
+    "regle": "en limite ou 3 m minimum ; habitations à 35 m de l'axe de la D6015",
+    "page": 123
+  },
+  "limites_separatives": {
+    "regle": "en limite ou L ≥ H/2, 3 m minimum",
+    "min_m": 3,
+    "page": 124
+  },
+  "entre_constructions": {
+    "regle": "H/2, 4 m minimum",
+    "min_m": 4,
+    "page": 124
+  },
+  "toiture": {
+    "texte": "Murs : enduits uniformes blancs proscrits, teintes beige, sable, ocre brun clair ou brique ; matériaux à enduire interdits à nu. Toitures des nouvelles habitations : terrasses ou monopentes seulement dans un projet d'architecture contemporaine de qualité ; deux versants entre 40 et 45° ; tuile plate rouge-brun ou ardoise, zinc possible ; débords de 20 cm minimum sauf en limite ; matériaux ondulés interdits ; dérogations pour annexes de moins de 20 m² et extensions.",
+    "pages": [
+      125,
+      126,
+      127
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "voie_max_m": 1.5,
+    "mur_plein_max_m": 0.5,
+    "types": "1,50 m sur rue, 2 m en limite séparative ; pas de murs hauts continus (sauf équipements et réfection de murs existants) : haie doublée ou non d'un grillage, grillage rigide durable, ou muret de 0,50 m au plus surmonté d'une claire-voie ; passages pour l'écoulement des eaux ; règles non applicables aux clôtures non visibles depuis l'espace public",
+    "page": 127
+  },
+  "stationnement": {
+    "texte": "Habitation : 2 places par logement ; parkings souterrains interdits en PRI.",
+    "page": 128
+  },
+  "vigilance": [
+    "Périmètres de risque PRI1 à PRI6 (inondation, ruissellement) au document graphique : interdictions de sous-sols et de clôtures pleines, plancher bas à 0,30 m au-dessus du terrain naturel ou des plus hautes eaux selon le périmètre ; à vérifier sur le plan.",
+    "Indices de cavités souterraines (marnières) : constructions nouvelles et extensions seulement si le risque est levé ou rendu inopérant.",
+    "Canalisation de gaz : R.111-2 applicable, voir servitudes.",
+    "Hauteurs mesurées le plus souvent à l'égout du toit depuis le terrain d'assiette : le faîtage n'est pas plafonné en mètres (niveaux et pente 40 à 45° le limitent).",
+    "Zone de bruit le long de l'A150, de la voie ferrée et des départementales : isolation acoustique.",
+    "Maison neuve possible (hors PRI1)."
+  ],
+  "regles": {
+    "valeurs_au_plan": [],
+    "secteurs": {
+      "UGa": {
+        "emprise_max_pct": 35,
+        "hauteur_max_m": 15,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+4",
+        "pages": {
+          "emprise_max_pct": [
+            125
+          ],
+          "hauteur_max_m": [
+            125
+          ]
+        }
+      },
+      "UGb": {
+        "emprise_max_pct": 45,
+        "hauteur_max_m": 8,
+        "hauteur_point": "egout",
+        "hauteur_niveaux": "R+1+C",
+        "pages": {
+          "emprise_max_pct": [
+            125
+          ],
+          "hauteur_max_m": [
+            125
+          ]
+        }
+      }
+    },
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "hauteur_point": "egout",
+    "recul_voie": "en limite ou 3 m ; D6015 35 m de l'axe pour l'habitat",
+    "limites_retrait_min_m": 3,
+    "limites": "en limite ou L ≥ H/2 min 3 m",
+    "entre_constructions_min_m": 4,
+    "cloture_voie_max_m": 1.5,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 0.5,
+    "toit_plat": "conditions",
+    "pente_toit": "deux versants entre 40 et 45°",
+    "stationnement_logement": "2 places par logement",
+    "pages": {
+      "limites_retrait_min_m": [
+        124
+      ],
+      "entre_constructions_min_m": [
+        124
+      ],
+      "cloture_voie_max_m": [
+        127
+      ],
+      "cloture_limite_max_m": [
+        127
+      ],
+      "mur_plein_max_m": [
+        127
+      ]
+    }
+  }
+}
