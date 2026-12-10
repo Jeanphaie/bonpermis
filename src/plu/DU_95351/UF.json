@@ -1,0 +1,109 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (243 pages, pages OCR 25, 82, 240, 241). Pages = pages du PDF. Le tableau des destinations (article 1.1) est en couleurs dans le PDF : le texte extrait ne dit pas quelles destinations sont autorisées ou interdites, seules les listes écrites sous le tableau sont exploitables. Plans de zonage non consultés. Chapitre UF lu : pages 86 à 101.",
+  "document": {
+    "nom": "PLU de Louvres, règlement écrit",
+    "partition": "DU_95351",
+    "gpu_doc_id": "b77d22ac737f4737bfc7df3c00d30a3b",
+    "idurba": "95351_PLU_20251215",
+    "fichier": "95351_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "communes": [
+      "Louvres"
+    ]
+  },
+  "zone": "UF",
+  "commune": "Louvres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'équipements publics et d'intérêt collectif (parc du Château, Marlots, entrée de ville sud-ouest)",
+    "page": 86
+  },
+  "interdits": {
+    "texte": "Occupations portant atteinte au caractère de la zone ; ICPE avec produits inflammables ou explosifs ; camping, caravanes ; carrières ; décharges",
+    "page": 89
+  },
+  "conditions": {
+    "texte": "Habitation seulement pour le gardiennage ou la surveillance des établissements, ou logements liés à un équipement ; extension et aménagement des habitations existantes admis",
+    "page": 90
+  },
+  "recul_voie": {
+    "regle": "recul indiqué au plan le long de la RD317 lorsqu'il existe ; pas d'autre règle chiffrée",
+    "autres": "15 m des berges des cours d'eau ; 10 m des axes de ruissellement",
+    "page": 91
+  },
+  "limites_separatives": {
+    "regle": "en limite latérale possible ; en fond si mur de 2,50 m au plus ; sinon marge = hauteur du haut de la baie, 4 m minimum, 2,50 m pour les parties sans ouverture",
+    "min_m": 2.5,
+    "pages": [
+      91,
+      92
+    ]
+  },
+  "emprise": {
+    "regle": "aucune prescription",
+    "page": 92
+  },
+  "hauteur": {
+    "regle": "aucune prescription",
+    "page": 92
+  },
+  "espaces_libres": {
+    "texte": "20 % au moins du terrain en espaces verts de pleine terre",
+    "pleine_terre_pct": 20,
+    "page": 93
+  },
+  "stationnement": {
+    "texte": "2 places par logement de fonction",
+    "pages": [
+      94,
+      97
+    ]
+  },
+  "vigilance": [
+    "Tableau des destinations en couleurs : non lisible dans le texte extrait. Vérifier sur le PDF que la sous-destination logement est bien autorisée.",
+    "Plan d'exposition au bruit de Roissy-Charles de Gaulle : une partie de la commune est en zone C ou D, isolation acoustique et restrictions de construction de logements possibles en zone C (annexes du PLU).",
+    "Retrait-gonflement des argiles (aléa faible à moyen), alluvions tourbeuses compressibles, enveloppes d'alerte zones humides : voir les rappels en tête de chaque zone.",
+    "Pompes à chaleur : unités extérieures à 2,50 m minimum de toute limite séparative, sortie d'air à 4 m (article 2.2.1 de chaque zone).",
+    "Maison neuve impossible sauf logement de gardien ou lié à un équipement ; extension d'une habitation existante admise (p.90).",
+    "Recul RD317 fixé au plan de zonage (valeur non lue)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "recul porté au plan le long de la RD317 ; sinon libre",
+    "limites_retrait_min_m": 2.5,
+    "limites": "en limite latérale possible, en fond si mur de 2,50 m au plus ; sinon marge = hauteur de baie min 4 m, 2,50 m sans ouverture",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement de fonction",
+    "valeurs_au_plan": [
+      "recul_voie_min_m"
+    ],
+    "pages": {
+      "limites_retrait_min_m": [
+        91
+      ],
+      "pleine_terre_min_pct": [
+        93
+      ]
+    },
+    "secteurs": {}
+  }
+}

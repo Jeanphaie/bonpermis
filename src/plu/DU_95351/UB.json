@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (243 pages, pages OCR 25, 82, 240, 241). Pages = pages du PDF. Le tableau des destinations (article 1.1) est en couleurs dans le PDF : le texte extrait ne dit pas quelles destinations sont autorisées ou interdites, seules les listes écrites sous le tableau sont exploitables. Plans de zonage non consultés. Chapitre UB lu : pages 52 à 67. Le libellé UB du Géoportail désigne la partie de zone hors secteur UBa, que le règlement appelle « secteur UB » : ses valeurs sont dans regles.secteurs.UB.",
+  "document": {
+    "nom": "PLU de Louvres, règlement écrit",
+    "partition": "DU_95351",
+    "gpu_doc_id": "b77d22ac737f4737bfc7df3c00d30a3b",
+    "idurba": "95351_PLU_20251215",
+    "fichier": "95351_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "communes": [
+      "Louvres"
+    ]
+  },
+  "zone": "UB",
+  "commune": "Louvres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone de renouvellement urbain : secteur UBa (gare de l'écoquartier, pôle de centralité avec habitat collectif, commerces, équipements, couvert par une OAP) et secteur UB (parcelles résidentielles moins denses)",
+    "page": 52
+  },
+  "interdits": {
+    "texte": "Occupations portant atteinte au caractère de la zone ; changement de destination de commerces en logement en rez-de-chaussée le long du linéaire commercial ; ICPE avec produits inflammables ou explosifs ; camping, caravanes, tiny-houses ; carrières ; décharges et dépôts",
+    "page": 55
+  },
+  "conditions": {
+    "texte": "Commerces de 600 m² de surface de plancher au plus (sauf en UBa) ; installations ferroviaires ; programmes de 10 logements et plus : 30 % de logements sociaux",
+    "page": 56
+  },
+  "recul_voie": {
+    "regle": "UB : à l'alignement (ou limite d'emprise des voies privées). UBa : alignement ou recul de 2 m minimum sur les voies plantées, alignement ou recul de 3,60 m sur les voies non plantées",
+    "autres": "habitations neuves à 20 m minimum du rail ; la limite des emplacements réservés de voirie remplace l'alignement",
+    "page": 57
+  },
+  "limites_separatives": {
+    "regle": "UB : sur une ou deux limites latérales ; sinon marge égale à la hauteur du haut de la baie, 4 m minimum, 2,50 m pour les parties sans ouverture, 3,50 m pour les constructions de plus de 2 niveaux ; autres baies à 1,90 m minimum. UBa : en limite ou marge de 2,50 m minimum, 4 m au-delà de 2 niveaux au-dessus du rez-de-chaussée",
+    "page": 58
+  },
+  "entre_constructions": {
+    "regle": "aucune prescription",
+    "page": 58
+  },
+  "emprise": {
+    "texte": "UB : 50 % du terrain ; UBa : aucune prescription",
+    "page": 58
+  },
+  "hauteur": {
+    "texte": "UB : hauteur à l'égout (H) de 9 m au plus depuis le terrain naturel ; UBa : aucune prescription",
+    "page": 58
+  },
+  "toiture": {
+    "texte": "Pas de forme ni de pente imposée ; panneaux photovoltaïques encastrés ; fenêtres de toit de 1,20 x 1,20 m au plus et 10 % du versant",
+    "page": 59
+  },
+  "clotures": {
+    "texte": "Aucune règle de clôture dans le chapitre UB",
+    "page": 59
+  },
+  "espaces_libres": {
+    "texte": "UB : 1 arbre par 100 m² d'espace libre perméable, stationnements et allées perméables, essences locales ; UBa : traitement paysager des espaces libres ; pas de pourcentage de pleine terre",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  "stationnement": {
+    "texte": "logement : 2 places par logement de 3 pièces principales et plus, 1,5 place jusqu'à 2 pièces ; 1 place par logement aidé (L.151-35)",
+    "page": 61
+  },
+  "vigilance": [
+    "Tableau des destinations en couleurs : non lisible dans le texte extrait. Vérifier sur le PDF que la sous-destination logement est bien autorisée.",
+    "Plan d'exposition au bruit de Roissy-Charles de Gaulle : une partie de la commune est en zone C ou D, isolation acoustique et restrictions de construction de logements possibles en zone C (annexes du PLU).",
+    "Retrait-gonflement des argiles (aléa faible à moyen), alluvions tourbeuses compressibles, enveloppes d'alerte zones humides : voir les rappels en tête de chaque zone.",
+    "Pompes à chaleur : unités extérieures à 2,50 m minimum de toute limite séparative, sortie d'air à 4 m (article 2.2.1 de chaque zone).",
+    "Secteur UBa couvert par l'OAP du secteur gare de l'écoquartier : compatibilité à vérifier.",
+    "Voie ferrée : habitations neuves à 20 m minimum du rail (p.57).",
+    "Pas de règle de clôture ni de pleine terre dans la zone."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": null,
+    "hauteur_point": null,
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "UB à l'alignement ; UBa alignement ou recul 2 m (voies plantées) ou 3,60 m",
+    "limites_retrait_min_m": null,
+    "limites": "UB : limites latérales ou marge = hauteur de baie, min 4 m (2,50 m sans ouverture) ; UBa : en limite ou 2,50 m (4 m au-delà de R+2)",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée",
+    "stationnement_logement": "logement : 2 places par logement de 3 pièces principales et plus, 1,5 place jusqu'à 2 pièces ; 1 place par logement aidé (L.151-35)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        58
+      ],
+      "hauteur_max_m": [
+        58
+      ],
+      "limites_retrait_min_m": [
+        58
+      ]
+    },
+    "secteurs": {
+      "UB": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 9,
+        "hauteur_point": "egout",
+        "recul_voie": "à l'alignement",
+        "limites_retrait_min_m": 2.5,
+        "limites": "sur une ou deux limites latérales ; sinon marge = hauteur du haut de la baie, min 4 m, 2,50 m sans ouverture, 3,50 m au-delà de 2 niveaux",
+        "pages": {
+          "emprise_max_pct": [
+            58
+          ],
+          "hauteur_max_m": [
+            58
+          ],
+          "limites_retrait_min_m": [
+            58
+          ]
+        }
+      },
+      "UBa": {
+        "emprise_max_pct": null,
+        "hauteur_max_m": null,
+        "limites_retrait_min_m": 2.5,
+        "recul_voie": "alignement ou recul de 2 m (voies plantées) ou de 3,60 m (voies non plantées)",
+        "limites": "en limite ou 2,50 m minimum, 4 m pour plus de 2 niveaux au-dessus du rez-de-chaussée",
+        "pages": {
+          "limites_retrait_min_m": [
+            58
+          ]
+        }
+      }
+    }
+  }
+}

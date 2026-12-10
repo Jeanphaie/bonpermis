@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (243 pages, pages OCR 25, 82, 240, 241). Pages = pages du PDF. Le tableau des destinations (article 1.1) est en couleurs dans le PDF : le texte extrait ne dit pas quelles destinations sont autorisées ou interdites, seules les listes écrites sous le tableau sont exploitables. Plans de zonage non consultés. Chapitre UC lu : pages 68 à 85 (page 82 en OCR : stationnement vélo).",
+  "document": {
+    "nom": "PLU de Louvres, règlement écrit",
+    "partition": "DU_95351",
+    "gpu_doc_id": "b77d22ac737f4737bfc7df3c00d30a3b",
+    "idurba": "95351_PLU_20251215",
+    "fichier": "95351_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "communes": [
+      "Louvres"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Louvres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Habitat collectif en plots (R+4 moyen) en plan libre sur de grandes parcelles avec espaces verts ; secteur UCa des Impressionnistes (requalification, centralité secondaire)",
+    "page": 68
+  },
+  "interdits": {
+    "texte": "Occupations portant atteinte au caractère de la zone ; ICPE avec produits inflammables ou explosifs ; camping, caravanes, tiny-houses ; carrières ; décharges et dépôts",
+    "page": 71
+  },
+  "conditions": {
+    "texte": "Artisanat et commerce sans nuisance ; programmes de 10 logements et plus : 30 % de logements sociaux",
+    "page": 72
+  },
+  "recul_voie": {
+    "regle": "6 m minimum de l'alignement ou de la limite des voies privées (hors balcons) ; non applicable aux commerces et services en bordure de la place en UCa, aux locaux poubelles et aux extensions qui ne réduisent pas le retrait",
+    "min_m": 6,
+    "autres": "10 m de part et d'autre des axes de ruissellement repérés au plan",
+    "page": 73
+  },
+  "limites_separatives": {
+    "regle": "marges d'isolement obligatoires ; en limite seulement si le mur ne dépasse pas 2,50 m de haut ; marge = hauteur du haut de la baie, 4 m minimum, 2,50 m pour les parties sans ouverture, 3,50 m pour plus de 2 niveaux",
+    "min_m": 2.5,
+    "page": 73
+  },
+  "entre_constructions": {
+    "regle": "baies de plus de 0,25 m² non masquées sous un angle de 45° au-dessus de l'horizontale",
+    "page": 74
+  },
+  "emprise": {
+    "max_pct": 50,
+    "texte": "50 % du terrain ; secteur UCa : sans objet",
+    "page": 74
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "hauteur (H) depuis le terrain naturel, soit à l'égout ou à l'acrotère selon le lexique",
+    "exceptions": "+2 m en cas de commerce en rez-de-chaussée",
+    "page": 74
+  },
+  "toiture": {
+    "texte": "Pas de forme imposée ; photovoltaïque encastré non visible de l'espace public ; fenêtres de toit 1,20 x 1,20 m au plus",
+    "page": 75
+  },
+  "clotures": {
+    "texte": "Seule règle : clôture (mur ou grille) de plus de 1,10 m autour des parcs de stationnement, grillage doublé d'une haie",
+    "pages": [
+      75,
+      76
+    ]
+  },
+  "espaces_libres": {
+    "texte": "30 % au moins du terrain en espaces verts de qualité (pas forcément pleine terre) ; 1 arbre de haute tige par 100 m² non construits ; écrans boisés autour des parkings de plus de 1 000 m²",
+    "page": 76
+  },
+  "stationnement": {
+    "texte": "logement : 2 places par logement de 3 pièces principales et plus, 1,5 place jusqu'à 2 pièces ; 1 place par logement aidé (L.151-35) ; 0,5 place par logement aidé à moins de 500 m d'une gare",
+    "page": 79
+  },
+  "vigilance": [
+    "Tableau des destinations en couleurs : non lisible dans le texte extrait. Vérifier sur le PDF que la sous-destination logement est bien autorisée.",
+    "Plan d'exposition au bruit de Roissy-Charles de Gaulle : une partie de la commune est en zone C ou D, isolation acoustique et restrictions de construction de logements possibles en zone C (annexes du PLU).",
+    "Retrait-gonflement des argiles (aléa faible à moyen), alluvions tourbeuses compressibles, enveloppes d'alerte zones humides : voir les rappels en tête de chaque zone.",
+    "Pompes à chaleur : unités extérieures à 2,50 m minimum de toute limite séparative, sortie d'air à 4 m (article 2.2.1 de chaque zone).",
+    "Zone d'habitat collectif : maison individuelle non exclue par le texte, mais tableau des destinations non lisible.",
+    "Les 30 % d'espaces verts ne sont pas qualifiés de pleine terre (p.76).",
+    "Hauteur H : selon le lexique (p.19) mesurée à l'égout ou à l'acrotère."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m minimum",
+    "limites_retrait_min_m": 2.5,
+    "limites": "retrait obligatoire (en limite si mur de 2,50 m au plus) ; marge = hauteur de baie min 4 m, 2,50 m sans ouverture, 3,50 m au-delà de 2 niveaux",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": null,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": "non réglementée",
+    "stationnement_logement": "logement : 2 places par logement de 3 pièces principales et plus, 1,5 place jusqu'à 2 pièces ; 1 place par logement aidé (L.151-35)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        74
+      ],
+      "hauteur_max_m": [
+        74
+      ],
+      "recul_voie_min_m": [
+        73
+      ],
+      "limites_retrait_min_m": [
+        73
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "emprise_max_pct": null,
+        "recul_voie": "6 m, sauf commerces et services en bordure de la place des Impressionnistes"
+      }
+    }
+  }
+}

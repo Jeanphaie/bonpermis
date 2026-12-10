@@ -1,0 +1,127 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (162 pages, aucune page OCR). Pages = pages du PDF. Règlement en 14 articles ; la page de garde mentionne la modification n°5 approuvée le 14 mars 2019, le Géoportail date le document du 12/12/2019. Plans de zonage non consultés. Zone AUH lue pages 120 à 131.",
+  "document": {
+    "nom": "PLU du Plessis-Bouchard, règlement modifié (modification n°5)",
+    "partition": "DU_95491",
+    "gpu_doc_id": "4302b46a67602175c38dddc38ae7f98b",
+    "idurba": "95491_PLU_20191212",
+    "fichier": "95491_reglement_20191212.pdf",
+    "approbation": "2019-03-14",
+    "communes": [
+      "Le Plessis-Bouchard"
+    ]
+  },
+  "zone": "AUH",
+  "commune": "Le Plessis-Bouchard",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Secteur devant accueillir principalement de l'habitat",
+    "page": 120
+  },
+  "conditions": {
+    "texte": "Constructions seulement dans un schéma d'aménagement portant sur l'ensemble de la zone ; 40 % de logements sociaux au minimum ; bureaux de 120 m² au plus",
+    "page": 122
+  },
+  "recul_voie": {
+    "regle": "retrait de 4 m minimum",
+    "min_m": 4,
+    "page": 125
+  },
+  "limites_separatives": {
+    "regle": "sur les limites latérales ou en retrait, L=H min 4 m avec vues, L=H/2 min 2,50 m sans vues",
+    "min_m": 2.5,
+    "page": 125
+  },
+  "entre_constructions": {
+    "regle": "8 m minimum",
+    "min_m": 8,
+    "page": 126
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 126
+  },
+  "hauteur": {
+    "max_m": 11,
+    "egout_max_m": 7,
+    "page": 126
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m au plus sur rue et en limites ; sur rue : muret maçonné d'un tiers de la hauteur au plus surmonté d'un élément obligatoirement ajouré ; en limites : mur plein enduit ou en pierre, grillage, ou muret d'un tiers surmonté d'un élément ajouré ; portails de 2,20 m au plus",
+    "page": 128
+  },
+  "espaces_libres": {
+    "texte": "60 % au moins des espaces libres (hors emprise des constructions) en pleine terre ; 1 arbre par 200 m² d'espaces libres",
+    "page": 130
+  },
+  "stationnement": {
+    "texte": "2 places par logement dont une couverte",
+    "page": 129
+  },
+  "vigilance": [
+    "Zones non aedificandi le long de l'autoroute (A115) repérées au plan : constructions interdites sauf extension sans nouveau logement ; première marge de recul : habitation neuve interdite (article 6, p.53 par exemple).",
+    "Climatiseurs et pompes à chaleur : retrait des limites L=H minimum 4 m (article 7).",
+    "Piscines découvertes à 2,50 m minimum des limites séparatives (article 7).",
+    "Pleine terre exprimée en pourcentage des espaces libres et non du terrain : pas de valeur reportée dans pleine_terre_min_pct.",
+    "Construction seulement dans un schéma d'aménagement d'ensemble avec 40 % de logements sociaux (p.122)."
+  ],
+  "regles": {
+    "habitation_neuve": "conditions",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 11,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "retrait de 4 m minimum",
+    "limites_retrait_min_m": 2.5,
+    "limites": "limites latérales ou retrait L=H min 4 m avec vues, H/2 min 2,50 m",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement dont une couverte",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        126
+      ],
+      "hauteur_max_m": [
+        126
+      ],
+      "hauteur_egout_max_m": [
+        126
+      ],
+      "recul_voie_min_m": [
+        125
+      ],
+      "limites_retrait_min_m": [
+        125
+      ],
+      "entre_constructions_min_m": [
+        126
+      ],
+      "cloture_voie_max_m": [
+        128
+      ],
+      "cloture_limite_max_m": [
+        128
+      ],
+      "piscine_limite_min_m": [
+        125
+      ]
+    },
+    "secteurs": {}
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (162 pages, aucune page OCR). Pages = pages du PDF. Règlement en 14 articles ; la page de garde mentionne la modification n°5 approuvée le 14 mars 2019, le Géoportail date le document du 12/12/2019. Plans de zonage non consultés. Zone UC lue pages 24 à 37.",
+  "document": {
+    "nom": "PLU du Plessis-Bouchard, règlement modifié (modification n°5)",
+    "partition": "DU_95491",
+    "gpu_doc_id": "4302b46a67602175c38dddc38ae7f98b",
+    "idurba": "95491_PLU_20191212",
+    "fichier": "95491_reglement_20191212.pdf",
+    "approbation": "2019-03-14",
+    "communes": [
+      "Le Plessis-Bouchard"
+    ]
+  },
+  "zone": "UC",
+  "commune": "Le Plessis-Bouchard",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Résidences d'immeubles collectifs ; secteurs UCa (opération de logements Opievoy) et UCb (site Citec Environnement, chaussée Jules César)",
+    "page": 24
+  },
+  "conditions": {
+    "texte": "Entrepôts de 150 m² liés à une autre occupation ; UCb : 30 % de logements sociaux",
+    "page": 26
+  },
+  "recul_voie": {
+    "regle": "retrait obligatoire : 6 m minimum en UC et UCb, 3 m en UCa",
+    "page": 29
+  },
+  "limites_separatives": {
+    "regle": "retrait de toutes les limites, sauf mur de 2,60 m de haut au plus en limite ; L=H min 4 m avec vues, L=H/2 min 2,50 m sans vues ; annexes de moins de 15 m² en limite ou à 1 m",
+    "min_m": 2.5,
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "entre_constructions": {
+    "regle": "10 m minimum",
+    "min_m": 10,
+    "page": 30
+  },
+  "emprise": {
+    "texte": "UC et UCa : non réglementée ; UCb : 50 %",
+    "page": 31
+  },
+  "hauteur": {
+    "texte": "UC : 15 m au faîtage ou à l'acrotère ; UCa : 10 m ; UCb : 12 m",
+    "page": 31
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m au plus sur rue et en limites ; sur rue : muret maçonné d'un tiers de la hauteur au plus surmonté d'un élément obligatoirement ajouré ; en limites : mur plein enduit ou en pierre, grillage, ou muret d'un tiers surmonté d'un élément ajouré ; portails de 2,20 m au plus ; sur rue aussi barreaudage vertical de 1,80 m",
+    "page": 34
+  },
+  "espaces_libres": {
+    "texte": "50 % au moins des espaces libres (hors emprise des constructions) en pleine terre ; 1 arbre par 200 m² d'espaces libres ; 70 % des espaces libres non imperméabilisés",
+    "page": 37
+  },
+  "stationnement": {
+    "texte": "1,8 place par tranche de 50 m² de surface de plancher, 1,5 place par logement minimum",
+    "page": 35
+  },
+  "vigilance": [
+    "Zones non aedificandi le long de l'autoroute (A115) repérées au plan : constructions interdites sauf extension sans nouveau logement ; première marge de recul : habitation neuve interdite (article 6, p.53 par exemple).",
+    "Climatiseurs et pompes à chaleur : retrait des limites L=H minimum 4 m (article 7).",
+    "Piscines découvertes à 2,50 m minimum des limites séparatives (article 7).",
+    "Pleine terre exprimée en pourcentage des espaces libres et non du terrain : pas de valeur reportée dans pleine_terre_min_pct."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 6,
+    "recul_voie": "retrait de 6 m minimum (UCa 3 m)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "retrait (en limite si mur de 2,60 m au plus) ; L=H min 4 m avec vues, H/2 min 2,50 m sinon",
+    "entre_constructions_min_m": 10,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "1,8 place par 50 m² de surface de plancher, 1,5 place par logement minimum",
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        31
+      ],
+      "recul_voie_min_m": [
+        29
+      ],
+      "limites_retrait_min_m": [
+        29
+      ],
+      "entre_constructions_min_m": [
+        30
+      ],
+      "annexe_hauteur_max_m": [
+        32
+      ],
+      "cloture_voie_max_m": [
+        34
+      ],
+      "cloture_limite_max_m": [
+        34
+      ],
+      "piscine_limite_min_m": [
+        30
+      ]
+    },
+    "secteurs": {
+      "UCa": {
+        "hauteur_max_m": 10,
+        "recul_voie_min_m": 3,
+        "recul_voie": "retrait de 3 m minimum",
+        "pages": {
+          "hauteur_max_m": [
+            31
+          ],
+          "recul_voie_min_m": [
+            29
+          ]
+        }
+      },
+      "UCb": {
+        "emprise_max_pct": 50,
+        "hauteur_max_m": 12,
+        "pages": {
+          "emprise_max_pct": [
+            31
+          ],
+          "hauteur_max_m": [
+            31
+          ]
+        }
+      }
+    }
+  }
+}

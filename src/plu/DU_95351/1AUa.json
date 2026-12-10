@@ -1,0 +1,110 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (243 pages, pages OCR 25, 82, 240, 241). Pages = pages du PDF. Le tableau des destinations (article 1.1) est en couleurs dans le PDF : le texte extrait ne dit pas quelles destinations sont autorisées ou interdites, seules les listes écrites sous le tableau sont exploitables. Plans de zonage non consultés. Chapitre 1AUa lu : pages 152 à 168. Le Géoportail écrit IAUa et IAUa2.",
+  "document": {
+    "nom": "PLU de Louvres, règlement écrit",
+    "partition": "DU_95351",
+    "gpu_doc_id": "b77d22ac737f4737bfc7df3c00d30a3b",
+    "idurba": "95351_PLU_20251215",
+    "fichier": "95351_reglement_20251215.pdf",
+    "approbation": "2025-12-15",
+    "communes": [
+      "Louvres"
+    ]
+  },
+  "zone": "1AUa",
+  "commune": "Louvres",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone d'urbanisation par opérations d'ensemble pour activités économiques et équipements (ZAC de la Butte aux Bergers, OAP) ; secteur 1AUa2 à hauteur différente",
+    "page": 152
+  },
+  "conditions": {
+    "texte": "Habitation seulement pour l'exploitation agricole ou le gardiennage, intégrée au bâtiment d'activités ; restauration 800 m², commerce 500 m², services 1 000 m² de surface de plancher au plus",
+    "page": 156
+  },
+  "recul_voie": {
+    "regle": "à l'alignement des voies créées si la façade a des baies sur 30 % de sa surface ; sinon 5 m minimum ; 15 m du barreau de liaison",
+    "page": 157
+  },
+  "limites_separatives": {
+    "regle": "en limite ou à 5 m minimum",
+    "min_m": 5,
+    "page": 157
+  },
+  "emprise": {
+    "regle": "pas de coefficient : doit permettre de respecter les obligations de plantation (15 % du terrain planté)",
+    "page": 157
+  },
+  "hauteur": {
+    "texte": "15 m au point le plus haut depuis la cote de référence du lot ; secteur 1AUa2 : 19 m, façades 15 m au plus",
+    "pages": [
+      157,
+      158
+    ]
+  },
+  "clotures": {
+    "max_m": 2,
+    "texte": "parcelles non clôturées systématiquement ; clôture de 2 m au plus pour les bâtiments à protéger, grise si métallique, grillage doublé de haie",
+    "page": 160
+  },
+  "espaces_libres": {
+    "texte": "15 % du terrain planté ; marge de recul en espaces verts sur 50 %",
+    "page": 162
+  },
+  "vigilance": [
+    "Zone d'activités : maison neuve impossible.",
+    "OAP de la Butte aux Bergers à respecter."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": null,
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement si façade vitrée à 30 %, sinon 5 m",
+    "limites_retrait_min_m": 5,
+    "limites": "en limite ou 5 m",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        158
+      ],
+      "limites_retrait_min_m": [
+        157
+      ],
+      "cloture_voie_max_m": [
+        160
+      ],
+      "cloture_limite_max_m": [
+        160
+      ]
+    },
+    "secteurs": {
+      "IAUa2": {
+        "hauteur_max_m": 19,
+        "pages": {
+          "hauteur_max_m": [
+            158
+          ]
+        }
+      }
+    }
+  }
+}

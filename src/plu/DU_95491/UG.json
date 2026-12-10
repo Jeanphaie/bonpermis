@@ -1,0 +1,146 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (162 pages, aucune page OCR). Pages = pages du PDF. Règlement en 14 articles ; la page de garde mentionne la modification n°5 approuvée le 14 mars 2019, le Géoportail date le document du 12/12/2019. Plans de zonage non consultés. Zone UG lue pages 48 à 63.",
+  "document": {
+    "nom": "PLU du Plessis-Bouchard, règlement modifié (modification n°5)",
+    "partition": "DU_95491",
+    "gpu_doc_id": "4302b46a67602175c38dddc38ae7f98b",
+    "idurba": "95491_PLU_20191212",
+    "fichier": "95491_reglement_20191212.pdf",
+    "approbation": "2019-03-14",
+    "communes": [
+      "Le Plessis-Bouchard"
+    ]
+  },
+  "zone": "UG",
+  "commune": "Le Plessis-Bouchard",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Quartiers mixtes à dominante d'habitat en maisons individuelles ; secteurs UGa (ancienne ZAC Charles de Gaulle) et UGb (rue Gabriel Péri)",
+    "page": 48
+  },
+  "conditions": {
+    "texte": "Bureaux de 120 m² de surface de plancher au plus ; commerce et artisanat sous conditions",
+    "page": 50
+  },
+  "recul_voie": {
+    "regle": "UG : retrait de 4 m minimum (2 m sur impasse si terrain de 12 m de profondeur au plus) ; rez-de-chaussée commerciaux à l'alignement de la chaussée Jules César ; UGa : alignement ou 2 m minimum",
+    "min_m": 4,
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "limites_separatives": {
+    "regle": "terrain existant au 27/11/2012 : largeur de 20 m ou plus, retrait de toutes les limites ; de 14 à 20 m, une limite latérale possible ; moins de 14 m, implantation obligatoire sur une limite latérale (deux possibles) ; retrait du fond obligatoire ; terrain issu d'une division postérieure : retrait de toutes les limites (sauf UGb) ; retrait L=H min 4 m avec vues, L=H/2 min 2,50 m sans vues",
+    "min_m": 2.5,
+    "pages": [
+      54,
+      55
+    ]
+  },
+  "entre_constructions": {
+    "regle": "8 m minimum",
+    "min_m": 8,
+    "page": 56
+  },
+  "emprise": {
+    "max_pct": 50,
+    "texte": "50 % ; 80 m² admis sur tout terrain existant au 27/11/2012",
+    "page": 56
+  },
+  "hauteur": {
+    "max_m": 11,
+    "egout_max_m": 7,
+    "texte": "7 m à l'égout ou acrotère et 11 m au faîtage ; annexes 3,50 m",
+    "page": 57
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m au plus sur rue et en limites ; sur rue : muret maçonné d'un tiers de la hauteur au plus surmonté d'un élément obligatoirement ajouré ; en limites : mur plein enduit ou en pierre, grillage, ou muret d'un tiers surmonté d'un élément ajouré ; portails de 2,20 m au plus",
+    "page": 59
+  },
+  "espaces_libres": {
+    "texte": "60 % au moins des espaces libres (hors emprise des constructions) en pleine terre ; 1 arbre par 200 m² d'espaces libres ; 70 % des espaces libres non imperméabilisés",
+    "page": 62
+  },
+  "stationnement": {
+    "texte": "2 places par logement dont une couverte au minimum",
+    "page": 60
+  },
+  "vigilance": [
+    "Zones non aedificandi le long de l'autoroute (A115) repérées au plan : constructions interdites sauf extension sans nouveau logement ; première marge de recul : habitation neuve interdite (article 6, p.53 par exemple).",
+    "Climatiseurs et pompes à chaleur : retrait des limites L=H minimum 4 m (article 7).",
+    "Piscines découvertes à 2,50 m minimum des limites séparatives (article 7).",
+    "Pleine terre exprimée en pourcentage des espaces libres et non du terrain : pas de valeur reportée dans pleine_terre_min_pct.",
+    "Règle de limites selon la largeur du terrain et sa date de création : un terrain divisé après le 27/11/2012 impose le retrait de toutes les limites (p.54)."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 11,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": 7,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.5,
+    "recul_voie_min_m": 4,
+    "recul_voie": "retrait de 4 m minimum (2 m sur impasse peu profonde)",
+    "limites_retrait_min_m": 2.5,
+    "limites": "selon largeur du terrain (20 m et plus : retrait partout ; 14 à 20 m : une limite latérale ; moins de 14 m : sur une limite obligatoire) ; L=H min 4 m avec vues, H/2 min 2,50 m",
+    "entre_constructions_min_m": 8,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": 2.5,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": "2 places par logement dont une couverte",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        56
+      ],
+      "hauteur_max_m": [
+        57
+      ],
+      "hauteur_egout_max_m": [
+        57
+      ],
+      "annexe_hauteur_max_m": [
+        57
+      ],
+      "recul_voie_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        54
+      ],
+      "entre_constructions_min_m": [
+        56
+      ],
+      "cloture_voie_max_m": [
+        59
+      ],
+      "cloture_limite_max_m": [
+        59
+      ],
+      "piscine_limite_min_m": [
+        55
+      ]
+    },
+    "secteurs": {
+      "UGa": {
+        "recul_voie_min_m": null,
+        "recul_voie": "alignement ou retrait de 2 m minimum"
+      },
+      "UGb": {
+        "limites": "alignement ou retrait de 2,50 m face à l'emprise publique repérée au plan ; règle de largeur de terrain pour les autres limites"
+      }
+    }
+  }
+}
