@@ -1,0 +1,117 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement (118 pages, aucune page OCR, mise en page sur deux colonnes remise en ordre par script). Pages = pages du PDF (pagination imprimée = page PDF moins 1). Lu : sommaire, dispositions générales (p.3 à 7) et chapitre de la zone en entier. OAP parcourues (texte en colonnes, pages 8 et 14 en OCR non utilisées). Lexique (trois colonnes) et cahier de recommandations architecturales non exploités ; plans non vus.",
+  "document": {
+    "nom": "PLU d'Écouen, règlement (pièce 4.1, approuvé le 17/09/2019)",
+    "partition": "DU_95205",
+    "gpu_doc_id": "6770206c9c1c238ed03587e7e1887555",
+    "idurba": "95205_PLU_20190917",
+    "fichier": "95205_reglement_20190917.pdf",
+    "approbation": "2019-09-17",
+    "communes": [
+      "Écouen"
+    ]
+  },
+  "zone": "UI",
+  "commune": "Écouen",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Espaces d'activités économiques de la commune.",
+    "page": 35
+  },
+  "interdits": {
+    "texte": "Agricole et forestier, camping, carrières, dépôts.",
+    "page": 35
+  },
+  "conditions": {
+    "texte": "Habitation seulement pour le gardiennage, moins de 150 m², intégrée au bâtiment d'activité (50 % au plus), conforme au PEB.",
+    "page": 35
+  },
+  "recul_voie": {
+    "regle": "retrait de 2 m minimum",
+    "min_m": 2,
+    "page": 36
+  },
+  "limites_separatives": {
+    "regle": "en limite latérale ou retrait de 4 m, réduit à 2,50 m si le mur ne comporte pas de baies (sauf appui à plus de 1,90 m) ; fond de parcelle en retrait ; 4 m des limites de la zone",
+    "min_m": 2.5,
+    "page": 36
+  },
+  "emprise": {
+    "max_pct": 50,
+    "page": 36
+  },
+  "hauteur": {
+    "max_m": 12,
+    "regle": "12 m au faîtage ou à l'acrotère ; annexes 3,60 m",
+    "page": 36
+  },
+  "clotures": {
+    "max_m": 1.8,
+    "types": "Sur rue : 1,80 m au plus ; mur plein (ouvertures de desserte seulement), haie vive doublée ou non d'un grillage, ou grille à barreaudage vertical. Pas de règle en limite séparative.",
+    "page": 38
+  },
+  "espaces_libres": {
+    "texte": "20 % de pleine terre.",
+    "page": 38
+  },
+  "vigilance": [
+    "Maison neuve impossible : seul un logement de gardiennage intégré.",
+    "Plan d'exposition au bruit de Roissy-CDG : dans ses zones, habitation limitée (zone C : constructions individuelles non groupées en secteur déjà urbanisé, faible accroissement de population) ; zone D : isolation acoustique (p.6). Vérifier la zone du PEB du terrain.",
+    "Risques : carrières souterraines abandonnées (périmètre R.111-3), gypse, argiles, alluvions compressibles, axes de ruissellement (p.4, 5). Isolement acoustique à moins de 200 m de la RD316.",
+    "Démolitions soumises à permis de démolir sur toute la commune (p.3). Règles appliquées à chaque lot en cas de division (dérogation à R.151-21, p.3). Lotissements de moins de 10 ans : règle la plus stricte (p.4).",
+    "Isolation en saillie de 30 cm et surélévation isolante de 30 cm admises (p.4). Projets compatibles avec les OAP (p.4).",
+    "Éléments du plan : patrimoine bâti, murs (un seul percement par unité foncière), cours, sentes, alignements d'arbres, espaces verts protégés (piscines enterrées interdites), continuités écologiques."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 12,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": 3.6,
+    "recul_voie_min_m": 2,
+    "recul_voie": "retrait de 2 m minimum",
+    "limites_retrait_min_m": 2.5,
+    "limites": "en limite latérale ou retrait de 4 m, réduit à 2,50 m si le mur ne comporte pas de baies (sauf appui à plus de 1,90 m) ; fond de parcelle en retrait ; 4 m des limites de la zone",
+    "entre_constructions_min_m": null,
+    "pleine_terre_min_pct": 20,
+    "cloture_voie_max_m": 1.8,
+    "cloture_limite_max_m": null,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": "autorise",
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        36
+      ],
+      "hauteur_max_m": [
+        36
+      ],
+      "annexe_hauteur_max_m": [
+        36
+      ],
+      "recul_voie_min_m": [
+        36
+      ],
+      "limites_retrait_min_m": [
+        36
+      ],
+      "pleine_terre_min_pct": [
+        38
+      ],
+      "cloture_voie_max_m": [
+        38
+      ]
+    },
+    "secteurs": {}
+  }
+}
