@@ -1,0 +1,176 @@
+{
+  "_doc": "Fiche zone UB du PLU de Guebwiller, secteurs UBa, UBb et UBL traités dedans ; UBd1 et UBd2 hors règlement (OAP sans règlement). Pages = pages du PDF du règlement (texte extrait ; seule la page de garde p.1 est en OCR, aucune valeur n'en vient ; numérotation imprimée décalée de 2 pages). Lu : dispositions générales p.5-9 et chapitre de la zone en entier ; annexe stationnement p.81. OAP (38 pages) non analysées en détail.",
+  "document": {
+    "nom": "PLU de Guebwiller, règlement (version ALUR)",
+    "partition": "DU_68112",
+    "gpu_doc_id": "f73e984c37fca4aa9ee5b77c3271a681",
+    "fichier": "68112_reglement_20171206.pdf",
+    "approbation": "2017-12-06",
+    "communes": [
+      "Guebwiller"
+    ],
+    "idurba": "68112_PLU_20171206"
+  },
+  "zone": "UB",
+  "commune": "Guebwiller",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-10",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Zone urbaine mixte, en partie dans le PPRI de la Lauch. UBa : hauteur plus importante ; UBb : cités ouvrières ; UBL : site du bâtiment du Louvre. UBd1 et UBd2 : OAP sans règlement, le règlement ne s'y applique pas.",
+    "page": 23
+  },
+  "interdits": {
+    "texte": "Activités nuisantes ; nouveaux établissements industriels, agricoles et forestiers ; caravanes, camping, HLL, dépôts ; carrières ; démolition des bâtiments protégés ; nouveau bâtiment en risque fort du PPRI ; sous-sols en risque faible.",
+    "page": 23
+  },
+  "admis_sous_conditions": {
+    "texte": "Extension des activités existantes ; prescriptions le long du gazoduc ; espaces L.151-23 quasi inconstructibles ; compatibilité avec les OAP.",
+    "page": 24
+  },
+  "hauteur": {
+    "max_m": 15,
+    "mesure": "15 m au faîtage ; 3 niveaux à l'égout hors comble ou attique",
+    "secteurs": "UBa : 4 niveaux et 18 m au total ; UBb : hauteurs des immeubles de la cité ouvrière ; UBL : 21 m au total",
+    "page": 25
+  },
+  "recul_voie": {
+    "regle": "à l'alignement architectural des immeubles voisins (ou entre deux décrochements) ; à défaut 4 m minimum de l'AXE de la voie (2 m pour les voies piétonnes ou cyclables)",
+    "page": 26
+  },
+  "limites_separatives": {
+    "regle": "H/2 minimum 3 m ; sur limite, 4 m de haut au plus sauf adossement, projet commun ou cour commune",
+    "min_m": 3,
+    "pages": [
+      26,
+      27
+    ]
+  },
+  "entre_constructions": {
+    "regle": "H/2 du plus haut, 3 m minimum (sauf annexes et réhabilitation)",
+    "min_m": 3,
+    "page": 27
+  },
+  "emprise": {
+    "max_pct": 50,
+    "regle": "habitation : la moitié du terrain ; autres destinations : 3/4 ; existant en dépassement : +30 m² de surface de plancher",
+    "pages": [
+      29,
+      30
+    ]
+  },
+  "toiture": {
+    "texte": "Pas de règle de toiture ; UBb : caractéristiques architecturales des cités ouvrières à préserver.",
+    "page": 28
+  },
+  "clotures": {
+    "voie_max_m": 1.7,
+    "limite_max_m": 1.7,
+    "mur_plein_max_m": 0.5,
+    "types": "sur rue : 1,70 m au plus, mur-bahut de 0,50 m au plus surmonté de grilles ou grillages ; mur plein admis seulement en continuité d'un mur plein existant et s'il s'intègre ; en limite : 1,70 m, grillage sur mur-bahut de 0,50 m au plus, haie vive de 2 m au plus ; piliers jusqu'à 0,15 m au-dessus ; clôtures moulées « décoratives » interdites",
+    "pages": [
+      28,
+      29
+    ]
+  },
+  "stationnement": {
+    "texte": "Logements (annexe p.81 et article 9) : studio et 2 pièces 1 place, 3 à 5 pièces 1,5 place, 6 pièces et plus 2 places (arrondi à l'entier supérieur) ; vélos : 3 m² minimum, 0,75 m² par logement de 2 pièces et moins, 1,5 m² au-delà.",
+    "pages": [
+      30,
+      81
+    ]
+  },
+  "espaces_libres": {
+    "texte": "50 % au moins des espaces libres plantés ; 1 arbre pour 6 places au-delà de 10 places.",
+    "page": 29
+  },
+  "vigilance": [
+    "UBd1 et UBd2 : le règlement ne s'applique pas, seules les OAP (non analysées) s'imposent.",
+    "UBb (cités ouvrières) : hauteur calée sur les immeubles voisins de la cité et préservation des caractéristiques architecturales.",
+    "Maison neuve possible.",
+    "PPRI de la Lauch annexé : nouveau bâtiment interdit en risque fort, sous-sols interdits en risque faible (plan de zonage).",
+    "Piscines : 2 m minimum des voies et des limites séparatives (dispositions générales 5.2, p.7).",
+    "Clôtures soumises à déclaration préalable, démolitions à permis de démolir (p.5).",
+    "Lotissements : règles appliquées lot par lot (p.6).",
+    "Recul sur voie compté depuis l'AXE de la voie (et non l'alignement) en UB, UC et AU."
+  ],
+  "regles": {
+    "habitation_neuve": "oui",
+    "extension_habitation": "oui",
+    "emprise_max_pct": 50,
+    "hauteur_max_m": 15,
+    "hauteur_point": "faitage",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": "R+2+C",
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": null,
+    "recul_voie": "alignement architectural ; à défaut 4 m de l'axe de la voie",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m ; sur limite si 4 m de haut au plus",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 1.7,
+    "cloture_limite_max_m": 1.7,
+    "mur_plein_max_m": 0.5,
+    "piscine_limite_min_m": 2,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": "1 place (2 pièces), 1,5 (3 à 5 pièces), 2 (6 pièces et plus)",
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        29
+      ],
+      "hauteur_max_m": [
+        25
+      ],
+      "limites_retrait_min_m": [
+        26
+      ],
+      "entre_constructions_min_m": [
+        27
+      ],
+      "cloture_voie_max_m": [
+        28
+      ],
+      "cloture_limite_max_m": [
+        29
+      ],
+      "mur_plein_max_m": [
+        28
+      ],
+      "piscine_limite_min_m": [
+        7
+      ]
+    },
+    "secteurs": {
+      "UBa": {
+        "hauteur_max_m": 18,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": "R+3+C",
+        "pages": {
+          "hauteur_max_m": [
+            25
+          ]
+        }
+      },
+      "UBb": {
+        "hauteur_max_m": null,
+        "hauteur_niveaux": null,
+        "hauteur_texte": "hauteur des immeubles existants à proximité dans la cité ouvrière"
+      },
+      "UBL": {
+        "hauteur_max_m": 21,
+        "hauteur_point": "point_haut",
+        "hauteur_niveaux": null,
+        "pages": {
+          "hauteur_max_m": [
+            25
+          ]
+        }
+      }
+    }
+  }
+}

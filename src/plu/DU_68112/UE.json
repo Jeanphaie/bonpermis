@@ -1,0 +1,131 @@
+{
+  "_doc": "Fiche zone UE du PLU de Guebwiller (activités économiques), secteurs UEa, UEb et UEc traités dedans. Pages = pages du PDF du règlement (texte extrait ; seule la page de garde p.1 est en OCR, aucune valeur n'en vient ; numérotation imprimée décalée de 2 pages). Lu : dispositions générales p.5-9 et chapitre de la zone en entier ; annexe stationnement p.81. OAP (38 pages) non analysées en détail.",
+  "document": {
+    "nom": "PLU de Guebwiller, règlement (version ALUR)",
+    "partition": "DU_68112",
+    "gpu_doc_id": "f73e984c37fca4aa9ee5b77c3271a681",
+    "fichier": "68112_reglement_20171206.pdf",
+    "approbation": "2017-12-06",
+    "communes": [
+      "Guebwiller"
+    ],
+    "idurba": "68112_PLU_20171206"
+  },
+  "zone": "UE",
+  "commune": "Guebwiller",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-10",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Sites d'activités économiques, en partie dans le PPRI. UEa, UEb (site amont NCS), UEc (commerce également).",
+    "page": 49
+  },
+  "interdits": {
+    "texte": "Tout ce qui n'est pas admis à l'article UE 2 ; 15 m des berges de la Lauch ; 10 m des emprises ferroviaires ; risque fort du PPRI.",
+    "page": 49
+  },
+  "admis_sous_conditions": {
+    "texte": "Activités secondaires et tertiaires, commerce lié à une production ; réfection et extension limitée des logements existants sans nouveau logement ; un logement de service par établissement, intégré au bâtiment, 150 m² au plus ; abris de jardin de 12 m² et 3,50 m dans les jardins familiaux ; UEc : commerces.",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "hauteur": {
+    "max_m": 15,
+    "regle": "15 m au total (8 m sous les lignes THT) ; UEa : 8 m ; UEb : 12 m",
+    "page": 51
+  },
+  "recul_voie": {
+    "regle": "4 m minimum de l'alignement ; 10 m le long de la RD 430",
+    "min_m": 4,
+    "page": 52
+  },
+  "limites_separatives": {
+    "regle": "contre une autre zone : D ≥ H minimum 4 m ; dans la zone : H/2 minimum 3 m ; sur limite si adossement, projet commun ou cour commune",
+    "min_m": 3,
+    "pages": [
+      52,
+      53
+    ]
+  },
+  "entre_constructions": {
+    "regle": "4 m entre bâtiments non contigus",
+    "min_m": 4,
+    "page": 53
+  },
+  "clotures": {
+    "max_m": 2,
+    "types": "2 m au plus, grilles ou grillages sur mur-bahut éventuel ; grillage à larges mailles le long de la Lauch",
+    "page": 55
+  },
+  "vigilance": [
+    "Maison neuve impossible : logement de service intégré de 150 m² au plus seulement.",
+    "PPRI de la Lauch annexé : nouveau bâtiment interdit en risque fort, sous-sols interdits en risque faible (plan de zonage)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "conditions",
+    "emprise_max_pct": null,
+    "hauteur_max_m": 15,
+    "hauteur_point": "point_haut",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 4,
+    "recul_voie": "4 m ; 10 m le long de la RD 430",
+    "limites_retrait_min_m": 3,
+    "limites": "H/2 min 3 m dans la zone ; D ≥ H min 4 m contre une autre zone",
+    "entre_constructions_min_m": 4,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": null,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "hauteur_max_m": [
+        51
+      ],
+      "recul_voie_min_m": [
+        52
+      ],
+      "limites_retrait_min_m": [
+        52
+      ],
+      "entre_constructions_min_m": [
+        53
+      ],
+      "cloture_voie_max_m": [
+        55
+      ],
+      "cloture_limite_max_m": [
+        55
+      ]
+    },
+    "secteurs": {
+      "UEa": {
+        "hauteur_max_m": 8,
+        "pages": {
+          "hauteur_max_m": [
+            51
+          ]
+        }
+      },
+      "UEb": {
+        "hauteur_max_m": 12,
+        "pages": {
+          "hauteur_max_m": [
+            51
+          ]
+        }
+      },
+      "UEc": {}
+    }
+  }
+}
