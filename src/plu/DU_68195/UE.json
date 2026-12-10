@@ -1,0 +1,151 @@
+{
+  "_doc": "Fiche établie par Claude (agent) à partir du texte extrait du règlement écrit (98 pages ; pages OCR 2, 97, 98 sans contenu utile). Pages = pages du PDF (page imprimée + 2). Lus : dispositions générales et glossaire p.4 à 7, chapitre de la zone en entier (articles 3, 4, 14 à 16 survolés), normes de stationnement p.85. Plans de zonage non vus. Chapitre UE : p.47 à 56. Secteurs UEa (Cité de l'Habitat), UEb (artisanat et tertiaire, domaine ferroviaire), UEc (artisanat rue de Thann) dans regles.secteurs.",
+  "document": {
+    "nom": "PLU de Lutterbach, règlement écrit, modification simplifiée (délibération du 12 décembre 2022)",
+    "partition": "DU_68195",
+    "gpu_doc_id": "ed7106b75e0fd4ddb0adc822715434db",
+    "fichier": "68195_reglement_20221212.pdf",
+    "approbation": "2022-12-12",
+    "communes": [
+      "Lutterbach"
+    ],
+    "idurba": "68195_PLU_20221212"
+  },
+  "zone": "UE",
+  "commune": "Lutterbach",
+  "analyse": {
+    "par": "Claude (agent)",
+    "date": "2026-12-09",
+    "statut": "brouillon"
+  },
+  "vocation": {
+    "texte": "Activités économiques incompatibles avec l'habitat (industrie, artisanat, tertiaire, commerce de détail, services aux entreprises)",
+    "page": 47
+  },
+  "interdits": {
+    "texte": "Constructions à usage exclusif d'habitation, sauf logements de service et logements de l'emplacement réservé n°18 ; bureaux exclusifs sauf UEa et UEb ; parcs d'attraction, caravanes, camping, HLL, dépôts ; carrières ; établissements agricoles.",
+    "page": 47
+  },
+  "conditions": {
+    "texte": "Un logement de service par établissement (direction, surveillance, gardiennage), incorporé ou attenant aux bâtiments d'activité ; bureaux et équipements liés à la zone ; constructions des emplacements réservés n°17 et 18.",
+    "pages": [
+      47,
+      48
+    ]
+  },
+  "emprise": {
+    "regle": "70 % du terrain",
+    "max_pct": 70,
+    "page": 52
+  },
+  "hauteur": {
+    "max_m": 12,
+    "point": "corniche",
+    "mesure": "Hauteur mesurée depuis le niveau moyen du terrain naturel dans l'emprise jusqu'au sommet, superstructures exclues ; un sous-sol dépassant 1,50 m compte comme un niveau.",
+    "page": 52
+  },
+  "recul_voie": {
+    "regle": "6 m minimum de l'alignement ; UEb : 4 m et 2 m de la limite légale du chemin de fer",
+    "pages": [
+      50,
+      51
+    ]
+  },
+  "limites_separatives": {
+    "regle": "vers les propriétés hors zone UE : L = H minimum 6 m ; entre propriétés de la zone UE : H/2 minimum 4 m ; cour commune",
+    "min_m": 4,
+    "page": 51
+  },
+  "entre_constructions": {
+    "regle": "H/2 du bâtiment le plus haut, 3 m minimum",
+    "min_m": 3,
+    "pages": [
+      51,
+      52
+    ]
+  },
+  "clotures": {
+    "voie_max_m": 2,
+    "limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "texte": "sur rue : grilles, grillages ou claires-voies de 2 m au plus, mur bahut de 1 m au plus ; limites : 2 m",
+    "page": 53
+  },
+  "stationnement": {
+    "texte": "Normes de l'annexe p.85 ; UEb : stationnement égal à 30 % de la surface de plancher de bureaux ; manœuvres sur la propriété.",
+    "page": 53
+  },
+  "espaces_libres": {
+    "texte": "10 % au moins de surfaces plantées ; marges de recul en espaces verts ; 1 arbre pour 8 places.",
+    "page": 54
+  },
+  "vigilance": [
+    "Maison neuve impossible : logement de service seulement (sauf emplacement réservé n°18).",
+    "Les secteurs UEa et UEc n'ont pas de règle propre en dehors de l'article 1.2 (bureaux admis en UEa)."
+  ],
+  "regles": {
+    "habitation_neuve": "non",
+    "extension_habitation": "non",
+    "emprise_max_pct": 70,
+    "hauteur_max_m": 12,
+    "hauteur_point": "egout",
+    "hauteur_egout_max_m": null,
+    "hauteur_niveaux": null,
+    "annexe_hauteur_max_m": null,
+    "recul_voie_min_m": 6,
+    "recul_voie": "6 m minimum (UEb : 4 m)",
+    "limites_retrait_min_m": 4,
+    "limites": "hors zone UE : L = H min 6 m ; dans la zone : H/2 min 4 m",
+    "entre_constructions_min_m": 3,
+    "pleine_terre_min_pct": null,
+    "cloture_voie_max_m": 2,
+    "cloture_limite_max_m": 2,
+    "mur_plein_max_m": 1,
+    "piscine_limite_min_m": null,
+    "toit_plat": null,
+    "pente_toit": null,
+    "stationnement_logement": null,
+    "valeurs_au_plan": [],
+    "pages": {
+      "emprise_max_pct": [
+        52
+      ],
+      "hauteur_max_m": [
+        52
+      ],
+      "recul_voie_min_m": [
+        50
+      ],
+      "limites_retrait_min_m": [
+        51
+      ],
+      "entre_constructions_min_m": [
+        51
+      ],
+      "cloture_voie_max_m": [
+        53
+      ],
+      "cloture_limite_max_m": [
+        53
+      ],
+      "mur_plein_max_m": [
+        53
+      ]
+    },
+    "secteurs": {
+      "UEa": {},
+      "UEb": {
+        "recul_voie_min_m": 4,
+        "recul_voie": "4 m minimum, 2 m de la limite légale du chemin de fer",
+        "pages": {
+          "recul_voie_min_m": [
+            51
+          ]
+        }
+      },
+      "UEc": {}
+    },
+    "hauteur_texte": "12 m à la corniche",
+    "pleine_terre": "10 % plantés"
+  }
+}
