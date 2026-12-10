@@ -398,6 +398,7 @@ def page(k):
       <h1>{e(c['h1'])}</h1>
       {haut if c.get('heroq') else ''}
       <p class="answer">{e(c['chapo'])}</p>
+      {'' if svc else '<p class="atouts"><b>On prépare tout votre dossier.</b> Plans cotés, formulaire rempli, règles de votre mairie vérifiées. Un croquis et une photo suffisent.</p>'}
       {'' if c.get('heroq') else haut}
       <div class="facts">{FAIT_OFFRE}{faits_prix}<span><b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[0])}</b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[1])}</span></div>
     </div>
