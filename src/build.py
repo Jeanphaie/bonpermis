@@ -390,15 +390,18 @@ def page(k):
     else:
         haut = (f'<div class="outil-carte hero-adr"><div class="adr" data-id="pp" data-reprend data-label="Votre prix exact : commencez par votre adresse" data-bouton="Voir mon prix"></div>\n'
                 f'        <p class="pm-note">Deux ou trois questions, puis votre prix. <button class="lien" type="button" data-p="{simu}">Je n\'ai pas encore l\'adresse</button></p></div>')
+    # Nos atouts, sans comparaison (10/12/2026). Avec « heroq », juste sous le titre pour rester visibles sur mobile.
+    atouts = '' if svc else '<p class="atouts"><b>On prépare tout votre dossier.</b> Plans cotés, formulaire rempli, règles de votre mairie vérifiées. Un croquis et une photo suffisent.</p>'
     corps = f'''<main id="top">
 <section class="page-hero">
   <div class="wrap page-grid">
     <div>
       <nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Accueil</a> › <a href="../projets/">Projets</a> › <span>{e(n)}</span></nav>
       <h1>{e(c['h1'])}</h1>
+      {atouts if c.get('heroq') else ''}
       {haut if c.get('heroq') else ''}
       <p class="answer">{e(c['chapo'])}</p>
-      {'' if svc else '<p class="atouts"><b>On prépare tout votre dossier.</b> Plans cotés, formulaire rempli, règles de votre mairie vérifiées. Un croquis et une photo suffisent.</p>'}
+      {'' if c.get('heroq') else atouts}
       {'' if c.get('heroq') else haut}
       <div class="facts">{FAIT_OFFRE}{faits_prix}<span><b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[0])}</b>{e(c.get("fait3", ["Sans frais", "Si refus de notre fait"])[1])}</span></div>
     </div>
