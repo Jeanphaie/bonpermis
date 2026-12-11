@@ -46,7 +46,8 @@ pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('PC1', 'Plan de situation', 'PC
           ('PC4', 'Notice descriptive', 'PCMI4.pdf'), ('PC5', 'Plan des façades et toitures', 'PCMI5.pdf'), ('PC6', "Insertion dans l'environnement", 'PCMI6.pdf'),
           ('PC7', 'Photos proche et lointaine (PCMI7 et PCMI8)', 'PCMI7-8.pdf')]
 if d.get('dossier') == 'DP':
-    pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('DP1', 'Plan de situation', 'PCMI1.pdf'), ('DP2', 'Plan de masse', 'PCMI2.pdf'), ('DP3', 'Plan en coupe', 'PCMI3.pdf'),
-              ('DP4', 'Élévation' if GEN == 'cloture.py' else 'Plan des façades et toitures', 'PCMI5.pdf'), ('DP6', "Insertion dans l'environnement", 'PCMI6.pdf'),
-              ('DP7', 'Photos proche et lointaine (DP7 et DP8)', 'PCMI7-8.pdf'), ('NOTICE', 'Notice descriptive', 'PCMI4.pdf')]
+    # codes du bordereau du Cerfa 16702*03 (DPC1, DPC2...)
+    pieces = [('CERFA', 'Formulaire', 'CERFA.pdf'), ('DPC1', 'Plan de situation', 'PCMI1.pdf'), ('DPC2', 'Plan de masse', 'PCMI2.pdf'), ('DPC3', 'Plan en coupe', 'PCMI3.pdf'),
+              ('DPC4', 'Élévation' if GEN == 'cloture.py' else 'Plan des façades et toitures', 'PCMI5.pdf'), ('DPC6', "Insertion dans l'environnement", 'PCMI6.pdf'),
+              ('DPC7', 'Photos proche et lointaine (DPC7 et DPC8)', 'PCMI7-8.pdf'), ('NOTICE', 'Notice descriptive', 'PCMI4.pdf')]
 print(json.dumps({'pieces': [dict(code=c, nom=n, fichier=os.path.join(S, f)) for c, n, f in pieces if os.path.exists(os.path.join(S, f))], 'chiffres': out}))

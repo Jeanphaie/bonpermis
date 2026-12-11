@@ -87,7 +87,7 @@ const fin = aVerifier => {
   aVerifier.push('Règles du PLU non lues : compléter la relecture avec le règlement de la commune.');
   aVerifier.push('Insertion (photomontage) et Cerfa à faire par l\'équipe.');
 };
-const cerfaVide = dp => ({formulaire: dp ? '13703' : '13406', champs: {}, coches: [], ignorer: true});
+const cerfaVide = dp => ({formulaire: dp ? '16702' : '13406', champs: {}, coches: [], ignorer: true});
 
 // ------------------------------------------------------------------ abri de jardin, annexe
 function abri(cmd, T) {

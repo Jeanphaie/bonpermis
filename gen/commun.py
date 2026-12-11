@@ -24,8 +24,8 @@ SUR = [t for t in BATS if t[0]['surParcelle']]
 SEGS = [(RING[i], RING[(i + 1) % len(RING)]) for i in range(len(RING))]
 REGUL = bool(d.get('regularisation'))
 DP = d.get('dossier') == 'DP'
-PFX = 'DP' if DP else 'PCMI'
-CODES_DP = {'PCMI1': 'DP1', 'PCMI2': 'DP2', 'PCMI3': 'DP3', 'PCMI5': 'DP4', 'PCMI7-8': 'DP7-8'}
+PFX = 'DPC' if DP else 'PCMI'
+CODES_DP = {'PCMI1': 'DPC1', 'PCMI2': 'DPC2', 'PCMI3': 'DPC3', 'PCMI5': 'DPC4', 'PCMI7-8': 'DPC7-8'}
 
 
 def planche(code, titre, ech, sous=''):

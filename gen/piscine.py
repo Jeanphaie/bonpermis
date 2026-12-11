@@ -39,10 +39,10 @@ DEHORS = not SPARC.buffer(0.05).contains(SBA)
 REGUL = bool(d.get('regularisation'))
 ETAT = 'à régulariser' if REGUL else 'en projet'
 DP = d.get('dossier') == 'DP'
-PFX = 'DP' if DP else 'PCMI'
-CODES_DP = {'PCMI1': 'DP1', 'PCMI2': 'DP2', 'PCMI3': 'DP3', 'PCMI7-8': 'DP7-8'}
+PFX = 'DPC' if DP else 'PCMI'
+CODES_DP = {'PCMI1': 'DPC1', 'PCMI2': 'DPC2', 'PCMI3': 'DPC3', 'PCMI7-8': 'DPC7-8'}
 SOUS = {'PCMI1': 'Localisation du terrain dans la commune',
-        'PCMI2': f'Bassin {ETAT} coté, distances aux limites et à la maison, prises de vue',
+        'PCMI2': f'Bassin {ETAT} coté, distances aux limites et à la maison' + (', prises de vue' if d.get('photos') else ''),
         'PCMI3': f'Coupe en travers du bassin {ETAT} : profondeur, margelles, terrain naturel',
         'PCMI7-8': 'Environnement proche et paysage lointain, angles reportés sur le plan de masse'}
 
@@ -157,8 +157,10 @@ def masse():
     pl.rect(x, y - 1, 9, 4.5, fc='#b9bfc6', ec=ENCRE, lw=LW_VUE); pl.texte(x + 12, y, 'Construction existante conservée', 1.8); y -= 7
     pl.rect(x, y - 1, 9, 4.5, fc='#e3e5e8', ec=GRIS, lw=LW_VUE); pl.texte(x + 12, y, 'Bâti voisin (IGN BD TOPO)', 1.8); y -= 7
     pl.ligne([(x, y + 1.2), (x + 9, y + 1.2)], lw=LW_COUPE, ls=(0, (10, 2.5, 2, 2.5))); pl.texte(x + 12, y, 'Limite de la parcelle (cadastre)', 1.8); y -= 7
-    pl.ligne([(x + 1, y + 1.2), (x + 9, y + 3.2)], lw=LW_FIN, c=VERT); pl.ligne([(x + 1, y + 1.2), (x + 9, y - 0.8)], lw=LW_FIN, c=VERT)
-    pl.texte(x + 12, y, 'Prise de vue photographique', 1.8); y -= 11
+    if d.get('photos'):
+        pl.ligne([(x + 1, y + 1.2), (x + 9, y + 3.2)], lw=LW_FIN, c=VERT); pl.ligne([(x + 1, y + 1.2), (x + 9, y - 0.8)], lw=LW_FIN, c=VERT)
+        pl.texte(x + 12, y, 'Prise de vue photographique', 1.8); y -= 7
+    y -= 4
     pl.texte(x, y, 'LE BASSIN', 2.2, gras=True); y -= 6
     lignes = [('Terrain', f"{d['surface_terrain']:,} m²".replace(',', ' ')), ('Dimensions du bassin', f'{fr(L)} m x {fr(l)} m'), ('Surface du bassin', f'{fr(SURF, 1)} m²'),
               ('Profondeur', f'{fr(PR)} m'), ('Limite la plus proche', f'{fr(DIST[0][0])} m')]
@@ -254,7 +256,9 @@ def photos():
     fin(pl, 'PCMI7-8')
 
 
-situation(); masse(); coupe(); photos()
+situation(); masse(); coupe()
+if d.get('photos'):                                                 # sans photo : pas de planche DPC7-8 (projet non visible depuis l'espace public, R.431-36)
+    photos()
 ch = {'surface_bassin': round(SURF, 2), 'profondeur': PR, 'limite_proche': round(DIST[0][0], 2), 'limite_2': round(DIST[1][0], 2) if len(DIST) > 1 else None,
       'maison': round(DMAISON, 2) if DMAISON is not None else None, 'hors_parcelle': DEHORS}
 json.dump(ch, open(os.path.join(OUT, 'chiffres.json'), 'w'))

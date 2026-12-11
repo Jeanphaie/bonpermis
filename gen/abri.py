@@ -61,10 +61,10 @@ SOUS = {'PCMI1': 'Localisation du terrain dans la commune',
         'PCMI7-8': 'Environnement proche et paysage lointain, angles reportés sur le plan de masse'}
 
 
-# Déclaration préalable : les mêmes planches portent les codes DP (bordereau du Cerfa 13703).
+# Déclaration préalable : les mêmes planches portent les codes DPC (bordereau du Cerfa 16702*03, qui remplace le 13703).
 DP = d.get('dossier') == 'DP'
-PFX = 'DP' if DP else 'PCMI'
-CODES_DP = {'PCMI1': 'DP1', 'PCMI2': 'DP2', 'PCMI3': 'DP3', 'PCMI5': 'DP4', 'PCMI6': 'DP6', 'PCMI7-8': 'DP7-8'}
+PFX = 'DPC' if DP else 'PCMI'
+CODES_DP = {'PCMI1': 'DPC1', 'PCMI2': 'DPC2', 'PCMI3': 'DPC3', 'PCMI5': 'DPC4', 'PCMI6': 'DPC6', 'PCMI7-8': 'DPC7-8'}
 
 
 def planche(code, titre, ech):

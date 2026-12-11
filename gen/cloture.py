@@ -35,8 +35,8 @@ OBJ = 'Portail' if SEUL else 'Clôture'
 REGUL = bool(d.get('regularisation'))
 ETAT = 'à régulariser' if REGUL else 'en projet'
 DP = d.get('dossier') == 'DP'
-PFX = 'DP' if DP else 'PCMI'
-CODES_DP = {'PCMI1': 'DP1', 'PCMI2': 'DP2', 'PCMI5': 'DP4', 'PCMI7-8': 'DP7-8'}
+PFX = 'DPC' if DP else 'PCMI'
+CODES_DP = {'PCMI1': 'DPC1', 'PCMI2': 'DPC2', 'PCMI5': 'DPC4', 'PCMI7-8': 'DPC7-8'}
 SOUS = {'PCMI1': 'Localisation du terrain dans la commune',
         'PCMI2': f'Portail {ETAT} repéré sur la limite du terrain et prises de vue' if SEUL else f'Clôture {ETAT} repérée sur les limites du terrain, longueurs et prises de vue',
         'PCMI5': f'Aspect du portail {ETAT} : dimensions, matériaux et teintes' if SEUL else f'Aspect de la clôture {ETAT} : hauteur, matériaux et teintes',

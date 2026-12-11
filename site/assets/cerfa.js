@@ -7,8 +7,8 @@
   'use strict';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const FORMS = {
-    '13703': {f: 'cerfa_13703-12.pdf', n: 'Déclaration préalable, maison individuelle (13703*12)'},
-    '16702': {f: 'cerfa_16702-03.pdf', n: 'Déclaration préalable, autres travaux (16702*03)'},
+    '13703': {f: 'cerfa_13703-12.pdf', n: 'Ancien formulaire maison individuelle (13703*12), remplacé par le 16702'},
+    '16702': {f: 'cerfa_16702-03.pdf', n: 'Déclaration préalable (16702*03)'},
     '13406': {f: 'cerfa_13406-17.pdf', n: 'Permis de construire, maison individuelle (13406*17)'}
   };
   // Cases « nature du projet » par type de projet du site.
@@ -70,7 +70,7 @@
     const pr = (t && t.protections) || [];
     o.mh = pr.some(x => x.type === 'ac1'); o.spr = pr.some(x => x.type === 'ac4'); o.classe = pr.some(x => x.type === 'ac2' && /class/i.test((x.libelle || '') + (x.detail || '')));
     // Pièces jointes : celles déjà déposées dans « Pièces à livrer », sinon le jeu habituel du projet.
-    const dep = (d.livrables || []).map(l => (String(l.code).match(/^(?:DP|PC)(\d+)$/) || [])[1]).filter(Boolean);
+    const dep = (d.livrables || []).map(l => (String(l.code).match(/^(?:DPC|DP|PC)(\d+)$/) || [])[1]).filter(Boolean);
     o.pj = dep.length ? dep : ['1', '2', '4', '6', '7', '8'].concat(d.kind === 'pc' || ['piscine', 'extension', 'maison', 'surelevation', 'annexe'].includes(d.projet) ? ['3'] : [], d.kind === 'pc' ? ['5'] : [], pr.length && d.kind !== 'pc' ? ['11'] : []);
     o.pjSource = dep.length ? 'd\'après les PDF déposés' : 'jeu habituel pour ce projet, à ajuster';
     o.lieuSignature = o.pLocalite || ''; const j = new Date(); o.dateSignature = `${String(j.getDate()).padStart(2, '0')}/${String(j.getMonth() + 1).padStart(2, '0')}/${j.getFullYear()}`;
@@ -148,7 +148,7 @@
   ];
   function ouvrir(o) {
     const d = o.dossier, v = lire(d, o.terrain);
-    const defaut = d.kind === 'pc' ? '13406' : '13703';
+    const defaut = d.kind === 'pc' ? '13406' : '16702';      // le 16702 remplace le 13703 pour toutes les déclarations
     const fen = document.createElement('div'); fen.className = 'plan-fen'; fen.setAttribute('role', 'dialog'); fen.setAttribute('aria-modal', 'true'); fen.setAttribute('aria-label', 'Formulaire Cerfa');
     const champ = ([k, lib]) => `<label class="field cf-c"><span>${esc(lib)}</span><input name="${k}" value="${esc(v[k] || '')}"></label>`;
     const brut = ['cerfa-nom', 'cerfa-naissance', 'cerfa-adresse', 'cerfa-residence', 'cerfa-courriel', 'cerfa-mandat'].map(id => { const p = (d.pieces || []).find(x => x.id === id); return p ? `<dt>${esc(p.nom)}</dt><dd>${esc(p.texte) || '<i>pas de réponse</i>'}</dd>` : ''; }).join('');
