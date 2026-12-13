@@ -40,6 +40,7 @@ async function rappel(req, res) {
 }
 
 // ---------- réponse et prix par e-mail (13/12/2026) ----------
+// Route : POST /api/recap (corps : mail, p, a).
 // Écran de prix du simulateur : le visiteur qui n'est pas prêt à créer son dossier reçoit la réponse et le prix par e-mail.
 // Un seul e-mail, demandé par lui. La demande est rangée avec les rappels (motif « réponse par e-mail ») pour l'équipe.
 async function recap(req, res) {
