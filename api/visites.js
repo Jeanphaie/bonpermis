@@ -17,7 +17,7 @@ const {crypto, repondre, lireCorps, journal} = B;
 
 const DOSSIER = 'visites';
 const ROBOT = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|monitor|uptime|curl|wget|python|scrapy|facebookexternalhit|whatsapp|telegram|bingpreview|gptbot|claude|perplexity|semrush|ahrefs|dataprovider/i;
-const ETAPES = ['simu', 'prix', 'continuer', 'defile', 'adr', 'rappel', 'ck-vu', 'ck-oui', 'ck-non']; // ck-* : bandeau cookies affiché, accepté, refusé (depuis le 09/12/2026)
+const ETAPES = ['simu', 'prix', 'continuer', 'defile', 'adr', 'rappel', 'mail', 'ck-vu', 'ck-oui', 'ck-non']; // ck-* : bandeau cookies affiché, accepté, refusé (depuis le 09/12/2026)
 // Autres étapes : simulateur ouvert, prix affiché, clic sur « Continuer » ou « Créer mon dossier », moitié de la page parcourue, adresse commencée
 const MAX_CLES = 400;      // au plus 400 pages, sources ou campagnes différentes par jour
 const MAX_PAR_VISITEUR = 300; // signaux par visiteur et par jour (au-delà : ignoré)

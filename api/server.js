@@ -39,6 +39,30 @@ async function rappel(req, res) {
   repondre(res, 200, {ok: true});
 }
 
+// ---------- réponse et prix par e-mail (13/12/2026) ----------
+// Écran de prix du simulateur : le visiteur qui n'est pas prêt à créer son dossier reçoit la réponse et le prix par e-mail.
+// Un seul e-mail, demandé par lui. La demande est rangée avec les rappels (motif « réponse par e-mail ») pour l'équipe.
+async function recap(req, res) {
+  if (B.tropDeDemandes(req)) return repondre(res, 429, {erreur: 'Trop de demandes. Réessayez dans quelques minutes.'});
+  const d = await lireJson(req); if (!d) return repondre(res, 400, {erreur: 'Demande illisible.'});
+  const mail = texte(d.mail, 120).trim();
+  if (!/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(mail)) return repondre(res, 400, {erreur: 'Adresse e-mail invalide.'});
+  if (!P[d.p]) return repondre(res, 400, {erreur: 'Projet inconnu.'});
+  let v, total = 0;
+  try { const a = B.PRIX.reponsesValides(P, d.p, d.a); v = B.PRIX.verdict(P, d.p, a, false); total = B.PRIX.total(B.PRIX.lignes(P, d.p, v, B.PRIX.optionsValides(P, d.p, v, {}))); } catch { v = null; }
+  const DEM = {dp: 'une déclaration préalable de travaux suffit', pc: 'il vous faut un permis de construire', pd: 'il vous faudra peut-être un permis de démolir'};
+  if (!v || !DEM[v.kind] || !(total > 0)) return repondre(res, 400, {erreur: 'Ce projet demande un échange : laissez-nous votre téléphone, on vous rappelle.'});
+  const projet = P[d.p].n, pg = (B.PAGES && B.PAGES.pages && B.PAGES.pages[d.p]) || {}, lien = 'https://bonpermis.fr/' + (pg.slug ? pg.slug + '/' : 'projets/');
+  const id = new Date().toISOString().replace(/[:.]/g, '-') + '-' + crypto.randomBytes(3).toString('hex');
+  B.creer({date: new Date().toISOString(), tel: mail, adresse: '', projet, motif: 'réponse par e-mail', reponses: d.a && typeof d.a === 'object' ? d.a : {}}, 'rappels', id + '.json');
+  journal('réponse par e-mail', projet);
+  const ok = await envoyerMail(mail, `${projet} : la démarche et le prix`,
+    `Bonjour,\n\nVoici la réponse que vous avez demandée sur bonpermis.fr.\n\nVotre projet : ${projet}\nLa démarche : ${DEM[v.kind]}.\nNotre prix : ${B.euro(total)} TTC, tout compris. Plans cotés, formulaire rempli, règles de votre mairie vérifiées.${CONF.offre ? '\nVous ne payez rien maintenant : vous réglez seulement après avoir vu l\'aperçu de vos plans.' : ''}\n\nPour lancer votre dossier, un croquis et une photo suffisent :\n${lien}\n\nUne question ? Répondez à cet e-mail ou appelez le 01 84 16 65 53, du lundi au vendredi de 9 h à 18 h.\n\nLe Bon Permis\n\nVous recevez cet e-mail parce que vous l'avez demandé sur bonpermis.fr. C'est le seul que nous vous enverrons.\n`, CONF.mailA);
+  await envoyerMail(CONF.mailA, `Réponse envoyée par e-mail : ${projet} (${mail})`,
+    `Un visiteur a demandé la réponse et le prix par e-mail depuis l'écran de prix.\n\nE-mail : ${mail}\nProjet : ${projet}\nDémarche : ${v.kind}\nPrix annoncé : ${B.euro(total)}\nRéponses : ${JSON.stringify(d.a || {})}\nE-mail parti : ${ok ? 'oui' : 'non'}\n`);
+  repondre(res, 200, {ok: true});
+}
+
 // ---------- webhook Stripe ----------
 async function webhook(req, res) {
   let brut; try { brut = (await lireCorps(req, 200000)).toString('utf8'); } catch { return repondre(res, 400, {}); }
@@ -84,6 +108,7 @@ const ROUTES = {
   'GET /api/commande': D.etatCommande,
   'POST /api/stripe-webhook': webhook,
   'POST /api/rappel': rappel,
+  'POST /api/recap': recap,
   'POST /api/promo': D.verifierPromo,
   'POST /api/dossier/creer': D.creerDossier,
   'POST /api/espace/dossier/payer': D.payerDossier,

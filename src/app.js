@@ -173,6 +173,7 @@
         <p class="vprix"><b>${euro(total(v))} TTC</b><span>${OFFRE ? '0 € aujourd\'hui' : 'dont ' + euro(acompte(v)) + ' d\'acompte'}</span></p>
         <button class="btn blue-btn vgo" type="button" data-next>Lancer mon dossier</button>
         <button class="btn ghost vgo vrap" type="button" data-call>Je préfère être rappelé</button>
+        ${VENTE && !S.regul ? '<form class="vmail" data-recap novalidate><label for="vmail-i">Pas encore prêt ? Recevez la réponse et le prix par e-mail</label><div><input id="vmail-i" name="m" type="email" autocomplete="email" placeholder="vous@exemple.fr" required><button class="btn ghost" type="submit">Envoyer</button></div><p class="small-note" data-recap-n>Un seul e-mail, pas de démarchage.</p></form>' : ''}
         <p class="small-note vgo-n">${OFFRE ? 'Vous payez seulement après avoir vu vos plans. ' : ''}${VENTE ? 'Prêt en ' + delay + ' après réception de vos photos. ' : ''}Un croquis et une photo suffisent.</p>
         <figure class="vex"><img src="${BASE}img/exemple-abri/pcmi2-plan-de-masse-p.webp" alt="Exemple de plan de masse livré pour un abri de jardin" loading="lazy" width="720" height="509"><figcaption>Un plan tiré d'un vrai dossier</figcaption></figure>
         <details class="vdetail"${S.detail ? ' open' : ''}><summary>Le détail et les options</summary>
@@ -204,6 +205,19 @@
         <button class="btn ghost" type="button" data-save style="margin-top:10px">Enregistrer dans mon espace</button><p class="small-note" data-saved aria-live="polite"></p></details>${back}`;
       const det = body.querySelector('.vdetail'); if (det) det.addEventListener('toggle', () => { S.detail = det.open; });
       const rap = body.querySelector('.vrap'); if (rap) rap.addEventListener('click', () => { if (window.bpMesure) window.bpMesure('rappel'); S.stage='c'; S.call=true; render(); });
+      // Réponse et prix par e-mail (13/12/2026) : une issue pour ceux qui ne créent pas leur dossier tout de suite.
+      const rc = body.querySelector('[data-recap]'); if (rc) rc.addEventListener('submit', async ev => {
+        ev.preventDefault(); const i = rc.m, n = rc.querySelector('[data-recap-n]'), b = rc.querySelector('button');
+        if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(i.value.trim())) { n.textContent = 'Vérifiez votre adresse e-mail.'; i.focus(); return; }
+        b.disabled = true; b.textContent = 'Envoi…';
+        try {
+          const r = await fetch(API + '/recap', {method:'POST', headers:{'Content-Type':'application/json'}, credentials:'same-origin', body:JSON.stringify({mail:i.value.trim(), p:S.p, a:S.a})});
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok) throw new Error(j.erreur || 'Envoi impossible.');
+          if (window.bpMesure) window.bpMesure('mail');
+          rc.innerHTML = '<p class="vmail-ok">C\'est envoyé. Regardez votre boîte mail, y compris les courriers indésirables.</p>';
+        } catch (e) { b.disabled = false; b.textContent = 'Envoyer'; n.textContent = e.message || 'Envoi impossible. Réessayez.'; }
+      });
       body.querySelectorAll('[data-o]').forEach(cb => cb.addEventListener('change', () => {
         const o = cb.dataset.o;
         // Projets en plus : plus1 = un projet, plus2 = deux projets, jamais les deux à la fois.
