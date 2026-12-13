@@ -2,6 +2,8 @@
   const {P, GROUPS, SVCS, NEED, URL} = window.OP;
   const X = window.PRIX;
   const API = '/api';
+  // Réponse par e-mail (écran de prix) : le formulaire ne s'affiche que si le service en ligne sait y répondre.
+  let RECAP = false; fetch(API + '/sante').then(r => r.json()).then(j => { RECAP = !!(j && j.recap); }).catch(() => {});
   const BASE = document.documentElement.dataset.base || '';
   // Offre de lancement : rien à payer avant l'aperçu des plans (réglage OFFRE_LANCEMENT de build.py).
   const OFFRE = document.documentElement.dataset.offre === '1';
