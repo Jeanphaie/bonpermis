@@ -160,7 +160,7 @@ def pied(base):
     blocs = ''.join(
         f'<div><b>{e(t)}</b><ul>' + ''.join(f'<li><a href="{base}{URL[k]}/">{e(nom(k))}</a></li>' for k in ks if k in URL) + '</ul></div>'
         for t, ks in cols)
-    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}prix-declaration-prealable/">Prix d\'une déclaration préalable</a></li><li><a href="{base}faire-faire-sa-declaration-prealable/">Faire faire sa déclaration</a></li><li><a href="{base}declaration-prealable-en-ligne/">Déclaration préalable en ligne</a></li><li><a href="{base}dossier-permis-de-construire/">Dossier de permis de construire</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
+    blocs += f'<div><b>Outils</b><ul><li><a href="{base}plan-de-situation/">Plan de situation gratuit</a></li><li><a href="{base}plan-de-masse/">Plan de masse en ligne</a></li><li><a href="{base}exemple-plan-de-masse/">Exemple de plan de masse</a></li><li><a href="{base}comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a></li><li><a href="{base}pcmi2-dp2-plan-de-masse/">PCMI2 et DP2</a></li><li><a href="{base}plan-de-coupe/">Plan de coupe</a></li><li><a href="{base}pieces-du-dossier/">Pièces du dossier</a></li><li><a href="{base}tarifs/">Tarifs</a></li><li><a href="{base}prix-declaration-prealable/">Prix d\'une déclaration préalable</a></li><li><a href="{base}faire-faire-sa-declaration-prealable/">Faire faire sa déclaration</a></li><li><a href="{base}declaration-prealable-en-ligne/">Déclaration préalable en ligne</a></li><li><a href="{base}dossier-permis-de-construire/">Dossier de permis de construire</a></li><li><a href="{base}comment-ca-marche/">Comment ça marche</a></li><li><a href="{base}questions/">Questions fréquentes</a></li><li><a href="{base}qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="{base}projets/">Tous les projets</a></li></ul></div>'
     return f'''<footer>
   <div class="wrap">
     <nav class="plan" aria-label="Tous les projets">{blocs}</nav>
@@ -924,7 +924,7 @@ def page_exemple_masse():
     </ul>
     <p class="rules-src">Pièce exigée par le code de l'urbanisme : article R. 431-36 pour une déclaration préalable, article R. 431-9 pour un permis de construire. Le règlement de votre mairie peut demander des précisions en plus. Mis à jour le {date_txt('2026-11-25')}.</p>
     {GUIDE_CTA}
-    <p class="guide-liens">À lire aussi : <a href="../comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a> · <a href="../plan-de-coupe/">Le plan de coupe</a> · <a href="../pieces-du-dossier/">Toutes les pièces du dossier</a></p>
+    <p class="guide-liens">À lire aussi : <a href="../comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a> · <a href="../pcmi2-dp2-plan-de-masse/">PCMI2 et DP2, la règle</a> · <a href="../plan-de-coupe/">Le plan de coupe</a> · <a href="../pieces-du-dossier/">Toutes les pièces du dossier</a></p>
   </div>
 </section>
 
@@ -971,7 +971,7 @@ def page_tuto_masse():
       <li><i>Un plan juste, mais un projet interdit</i>Le plan de masse ne dit pas si le règlement de votre mairie autorise le projet.</li>
     </ul>
     {GUIDE_CTA}
-    <p class="guide-liens">À lire aussi : <a href="../exemple-plan-de-masse/">Trois exemples de plan de masse</a> · <a href="../plan-de-coupe/">Le plan de coupe</a> · <a href="../pieces-du-dossier/">Toutes les pièces du dossier</a></p>
+    <p class="guide-liens">À lire aussi : <a href="../exemple-plan-de-masse/">Trois exemples de plan de masse</a> · <a href="../pcmi2-dp2-plan-de-masse/">PCMI2 et DP2, la règle</a> · <a href="../plan-de-coupe/">Le plan de coupe</a> · <a href="../pieces-du-dossier/">Toutes les pièces du dossier</a></p>
   </div>
 </section>
 
@@ -1029,6 +1029,59 @@ def page_coupe():
                         sections, [faq_ld(_faq_bloc(qr))] + _images_ld('plan-de-coupe/', [
                             ('exemple-plan-de-coupe-extension-maison', "Exemple de plan de coupe d'une extension de maison (PCMI3)", "Plan en coupe d'une extension : profil du terrain, construction en tranche, hauteurs."),
                             ('exemple-plan-de-coupe-abri-de-jardin', "Exemple de plan de coupe d'un abri de jardin", "Plan en coupe d'un abri de jardin : abri et terrain en tranche, hauteurs.")]))
+
+
+def page_pcmi2():
+    qr = [("PCMI2 et DP2, est-ce la même chose ?", "Oui, c'est la même pièce : le plan de masse. Elle porte le numéro DP2 dans une déclaration préalable et PCMI2 dans un permis de construire de maison individuelle."),
+          ("Le DP2 est-il toujours obligatoire ?", "Non. Le code de l'urbanisme le demande quand le projet crée une construction ou modifie le volume d'une construction existante (article R. 431-36 b). Pour un permis de construire, le PCMI2 est toujours demandé."),
+          ("Quelle échelle pour un PCMI2 ou un DP2 ?", "Aucune échelle n'est imposée par le code. En pratique, entre le 1/100 et le 1/500 : tout le terrain doit tenir sur la feuille et les cotes rester lisibles. L'échelle doit être écrite sur le plan."),
+          ("Que veut dire « coté dans les trois dimensions » ?", "Le plan indique la longueur, la largeur et la hauteur de la construction. La hauteur s'écrit à côté du projet, puisqu'on ne la voit pas sur une vue de dessus."),
+          ("Quelle différence avec le PCMI1 et le PCMI3 ?", "Le PCMI1 (ou DP1) est le plan de situation : il situe le terrain dans la commune. Le PCMI3 (ou DP3) est le plan de coupe : il montre le terrain et la construction en tranche. Le PCMI2 se place entre les deux : le terrain vu du dessus.")]
+    sections = f'''<section class="page-sec" style="padding-top:0">
+  <div class="wrap narrow">
+    <h2>Deux numéros, une seule pièce</h2>
+    <ul class="need-list">
+      <li><i>DP2</i>Le plan de masse d'une déclaration préalable de travaux.</li>
+      <li><i>PCMI2</i>Le plan de masse d'un permis de construire de maison individuelle.</li>
+    </ul>
+    <p>Le numéro est celui que porte la pièce dans la liste du formulaire officiel (Cerfa). Le contenu attendu est le même : le terrain vu du dessus, avec le projet coté.</p>
+    {_plan('exemple-plan-de-masse-extension-maison', "PCMI2 : plan de masse d'une extension de maison, avec le terrain, l'extension cotée et les distances aux limites", "<b>Un PCMI2 tel qu'on le livre.</b> Extension de 31 m², dossier réel, nom et adresse masqués, publié avec l'accord de la cliente.")}
+    <p class="guide-liens"><a href="../exemple-plan-de-masse/">Voir les trois exemples de plan de masse</a></p>
+  </div>
+</section>
+
+<section class="page-sec alt">
+  <div class="wrap narrow">
+    <h2>Quand faut-il le joindre ?</h2>
+    <ul class="need-list">
+      <li><i>Permis de construire</i>Toujours. Le plan de masse fait partie du projet architectural (article R. 431-9).</li>
+      <li><i>Déclaration préalable</i>Quand le projet crée une construction ou modifie le volume d'une construction existante : abri de jardin, extension, piscine, carport, véranda (article R. 431-36 b).</li>
+      <li><i>Sans changement de volume</i>Par exemple un changement de fenêtres : le code ne l'exige pas. Rien n'empêche de le joindre.</li>
+    </ul>
+    <h2 class="mt">Ce que le code demande d'y faire figurer</h2>
+    <ul class="need-list">
+      <li><i>Les constructions, cotées</i>Celles à édifier ou à modifier, avec longueur, largeur et hauteur.</li>
+      <li><i>L'existant conservé</i>Les constructions déjà là et que vous gardez.</li>
+      <li><i>Les travaux extérieurs</i>Terrasse, allée, clôture, stationnement.</li>
+      <li><i>Les plantations</i>Maintenues, supprimées ou créées.</li>
+      <li><i>Les réseaux</i>Le raccordement à l'eau et à l'assainissement, ou l'équipement privé prévu, quand le projet en a besoin.</li>
+      <li><i>L'accès</i>Si le terrain ne donne pas sur une voie publique, l'emplacement de la servitude de passage.</li>
+      <li><i>Les prises de vue</i>Les endroits d'où sont prises les photos du dossier (article R. 431-10).</li>
+    </ul>
+    <p>En zone inondable couverte par un plan de prévention des risques, les cotes sont rattachées au système d'altitude de ce plan.</p>
+    <p class="rules-src">Cette liste est celle de l'article R. 431-9 du code de l'urbanisme, écrit pour le permis de construire. Pour une déclaration préalable, l'article R. 431-36 b demande « un plan de masse coté dans les trois dimensions » sans la détailler : on suit en pratique la même. Le règlement de votre mairie peut demander des précisions en plus. Mis à jour le {date_txt('2026-12-14')}.</p>
+    {GUIDE_CTA}
+    <p class="guide-liens">À lire aussi : <a href="../comment-faire-un-plan-de-masse/">Comment faire un plan de masse</a> · <a href="../plan-de-situation/">Le plan de situation (DP1, PCMI1)</a> · <a href="../plan-de-coupe/">Le plan de coupe (DP3, PCMI3)</a> · <a href="../pieces-du-dossier/">Toutes les pièces du dossier</a></p>
+  </div>
+</section>
+
+<section id="faq" class="page-sec">
+  <div class="wrap narrow"><h2>Questions fréquentes</h2>{_faq_bloc(qr)}</div>
+</section>'''
+    return _page_simple('pcmi2-dp2-plan-de-masse/', 'PCMI2 et DP2 : le plan de masse du dossier | Le Bon Permis',
+                        "PCMI2 et DP2 désignent la même pièce : le plan de masse. Quand il est obligatoire, ce que le code de l'urbanisme demande d'y faire figurer, avec un exemple.",
+                        'PCMI2 et DP2 : le plan de masse du dossier', "PCMI2 dans un permis de construire, DP2 dans une déclaration préalable : c'est le plan de masse. Quand il est demandé, et ce qu'il doit montrer.",
+                        sections, [faq_ld(_faq_bloc(qr))], fil='PCMI2 et DP2')
 
 
 # ---------- guides « prix » et « faire faire » : les deux questions qu'on pose avant de commander ----------
@@ -1402,7 +1455,7 @@ def main():
     copier_exemples()
     for chemin, fabrique in (('projets', page_projets), ('comment-ca-marche', page_comment), ('questions', page_questions), ('qui-sommes-nous', page_qui), ('prix-declaration-prealable', page_prix_dp), ('faire-faire-sa-declaration-prealable', page_faire_faire), ('declaration-prealable-en-ligne', page_dp_ligne), ('dossier-permis-de-construire', page_pc_dossier),
                              ('exemple-plan-de-masse', page_exemple_masse), ('comment-faire-un-plan-de-masse', page_tuto_masse),
-                             ('plan-de-coupe', page_coupe), ('pieces-du-dossier', page_pieces)):
+                             ('pcmi2-dp2-plan-de-masse', page_pcmi2), ('plan-de-coupe', page_coupe), ('pieces-du-dossier', page_pieces)):
         (SITE / chemin).mkdir(exist_ok=True)
         (SITE / chemin / 'index.html').write_text(typo(fabrique()), encoding='utf-8')
         chemins.append(chemin + '/')
