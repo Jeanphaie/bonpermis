@@ -171,9 +171,14 @@
       const REP = {dp:'Une déclaration de travaux suffit', pc:'Il vous faut un permis de construire', pd:'Il vous faudra peut-être un permis de démolir'}[v.kind];
       const TITRE = {dp:'Déclaration préalable : on prépare tout votre dossier.', pc:'Permis de construire : on prépare tout votre dossier.', pd:'Permis de démolir : on prépare tout votre dossier.'}[v.kind];
       const INCLUS = c==='maison' ? 'Dossier complet à partir de vos plans, formulaire rempli, conformité au PLU de votre commune vérifiée.' : 'Plans cotés, formulaire rempli, conformité au PLU de votre commune vérifiée.';
+      // 14/12/2026 : entre la réponse gratuite et le prix, on montre ce que la mairie demande et ce qu'on demande au client.
+      // Constat : 36 prix vus, 2 clics sur le bouton. Le visiteur apprenait « une déclaration suffit » sans voir le travail que cela représente.
+      const MAIRIE = ['Formulaire officiel', 'Plan de situation', 'Plan de masse coté', 'Plan de coupe'].concat(v.kind==='pc' ? ['Notice'] : [], ['Façades et toitures', 'Insertion dans le paysage', 'Photos repérées']);
+      const DEUX = VENTE && v.kind !== 'pd' ? `<div class="vdeux"><div><b>Ce que la mairie demande</b><ul>${MAIRIE.map(x => `<li>${x}</li>`).join('')}</ul><small>Selon le projet.</small></div><div class="vd-n"><b>Ce qu'on vous demande</b><ul>${c==='maison' ? '<li>Les plans de votre constructeur</li><li>Quelques photos</li>' : '<li>Un croquis, même à main levée</li><li>Vos mesures</li><li>Quelques photos</li>'}</ul><small>On fait tout le reste, en ${delay}.</small></div></div>` : '';
       body.innerHTML = `<div class="verdict"><span class="kind">${S.regul?'Travaux déjà faits · ':''}${VENTE ? REP : KIND[0]}</span><h3>${VENTE ? TITRE : KIND[1]}</h3><p class="qhelp">${VENTE ? INCLUS : S.opt.concept ? 'Vous recevez une première proposition sous 5 jours. Une fois validée, votre dossier est prêt en ' + delay + '.' : (v.kind==='svc'?'Prêt':'Votre dossier est prêt') + ' en ' + delay + ' après réception de vos photos.'}</p>
+        ${DEUX}
         <p class="vprix"><b>${euro(total(v))} TTC</b><span>${OFFRE ? '0 € aujourd\'hui' : 'dont ' + euro(acompte(v)) + ' d\'acompte'}</span></p>
-        <button class="btn blue-btn vgo" type="button" data-next>Lancer mon dossier</button>
+        <button class="btn blue-btn vgo" type="button" data-next>${OFFRE ? 'Commencer, 0 € aujourd\'hui' : 'Lancer mon dossier'}</button>
         <button class="btn ghost vgo vrap" type="button" data-call>Je préfère être rappelé</button>
         ${VENTE && !S.regul ? '<form class="vmail" data-recap novalidate><label for="vmail-i">Pas encore prêt ? Recevez la réponse et le prix par e-mail</label><div><input id="vmail-i" name="m" type="email" autocomplete="email" placeholder="vous@exemple.fr" required><button class="btn ghost" type="submit">Envoyer</button></div><p class="small-note" data-recap-n>Un seul e-mail, pas de démarchage.</p></form>' : ''}
         <p class="small-note vgo-n">${OFFRE ? 'Vous payez seulement après avoir vu vos plans. ' : ''}${VENTE ? 'Prêt en ' + delay + ' après réception de vos photos. ' : ''}Un croquis et une photo suffisent.</p>
@@ -325,7 +330,7 @@
           <ul class="sugs" id="co-sug" role="listbox" data-sug></ul></div>
         <p class="terrain-info" data-terrain hidden></p>
         <label class="field"><span>${call?'Votre téléphone':'Votre e-mail'}</span><input name="mail" type="${call?'tel':'email'}" autocomplete="${call?'tel':'email'}" required></label>
-        ${call?'':'<label class="field"><span>Votre téléphone <small style="font-weight:400;color:#6b7280">(pour vous aider à finir votre dossier, jamais de démarchage)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="06 12 34 56 78" required pattern="[0-9+ .]{9,20}"></label>'}
+        ${call?'':'<label class="field"><span>Votre téléphone <small style="font-weight:400;color:#6b7280">(facultatif : pour vous aider à finir votre dossier, jamais de démarchage)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="06 12 34 56 78"></label>'}
         ${call?'':`<div class="co-code" data-code hidden><label class="field"><span data-code-lab>Code reçu par e-mail</span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000000"></label><button type="button" class="more-btn" data-code-renvoi>Renvoyer le code</button></div>`}
         <p class="form-err" role="alert" hidden></p>
         <button class="btn blue-btn" type="submit">${call?'Me faire rappeler':'Créer mon dossier'}</button>
@@ -382,7 +387,8 @@
       const manque = (champ, msg) => { err.textContent = msg; err.hidden = false; champ.focus(); };
       if (!call && !f.adr.value.trim()) return manque(f.adr, 'Indiquez l\'adresse des travaux.');
       if (!f.mail.value.trim()) return manque(f.mail, call ? 'Indiquez votre numéro de téléphone.' : 'Indiquez votre e-mail.');
-      if (!call && f.tel && f.tel.value.replace(/\D/g, '').length < 9) return manque(f.tel, 'Indiquez votre numéro de téléphone : il nous sert à vous aider à finir votre dossier.');
+      // Téléphone facultatif depuis le 14/12/2026 ; s'il est donné, il doit être complet.
+      if (!call && f.tel && f.tel.value.trim() && f.tel.value.replace(/\D/g, '').length < 9) return manque(f.tel, 'Ce numéro de téléphone semble incomplet. Corrigez-le ou laissez le champ vide.');
       if (attendCode && f.code.value.length !== 6) { f.code.focus(); return; }
       btn.disabled = true; btn.textContent = call ? 'Envoi…' : 'Création du dossier…'; err.hidden = true;
       const data = {p:S.p, a:S.a, regul:S.regul, opt:S.opt, adresse:f.adr.value.trim(), lieu};

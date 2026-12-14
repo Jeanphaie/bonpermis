@@ -870,3 +870,14 @@ header.top:has(.top-act > button.btn) nav.links a[href$="questions/"]{display:no
 .vmail .btn{flex:0 0 auto;width:auto;margin:0;padding:11px 18px;white-space:nowrap}
 .vmail .small-note{margin:8px 0 0}
 .vmail-ok{margin:0;font-weight:600}
+
+/* Écran de prix : ce que la mairie demande / ce qu'on demande au client (14/12/2026) */
+.vdeux{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
+.vdeux>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#F7F8FB}
+.vdeux .vd-n{background:#EEF2FF;border-color:#C9D4FF}
+.vdeux b{display:block;font-size:13px;line-height:1.25;margin-bottom:6px}
+.vdeux ul{margin:0;padding:0;list-style:none;font-size:13px;line-height:1.35;color:var(--ink,#111)}
+.vdeux li{padding:1px 0}
+.vdeux>div:first-child li{color:var(--muted)}
+.vdeux small{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+.vdeux .vd-n small{color:var(--accent);font-weight:600}

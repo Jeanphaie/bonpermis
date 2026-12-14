@@ -402,9 +402,10 @@ async function creerDossier(req, res) {
   const x = analyser(d); if (x.erreur) return repondre(res, 400, x);
   const adresse = texte(d.adresse, 300);
   if (adresse.length < 5) return repondre(res, 400, {erreur: 'Indiquez l\'adresse des travaux.', champ: 'adr'});
-  // Téléphone obligatoire à la création : il permet à l'équipe de rappeler un client qui s'arrête en route.
+  // Téléphone facultatif à la création depuis le 14/12/2026 (décision de l'équipe : un champ obligatoire de moins).
+  // S'il est donné, il doit être complet : il permet de rappeler un client qui s'arrête en route.
   const tel = texte(d.tel, 24).replace(/[^\d+ .]/g, '').trim();
-  if (tel.replace(/\D/g, '').length < 9) return repondre(res, 400, {erreur: 'Indiquez votre numéro de téléphone : il nous sert à vous aider à finir votre dossier.', champ: 'tel'});
+  if (tel && tel.replace(/\D/g, '').length < 9) return repondre(res, 400, {erreur: 'Ce numéro de téléphone semble incomplet. Corrigez-le ou laissez le champ vide.', champ: 'tel'});
   let u = C.sessionClient(req);
   if (!u) {
     const email = texte(d.email, 254).toLowerCase(), code = texte(d.code, 12).replace(/\D/g, '');
