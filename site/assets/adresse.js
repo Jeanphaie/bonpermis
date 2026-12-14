@@ -9,7 +9,7 @@
   function brancher(boite) {
     if (boite.dataset.pret) return; boite.dataset.pret = '1';
     boite.innerHTML = `<label class="adr-l" for="adr-${boite.dataset.id || 'a'}">${esc(boite.dataset.label || 'Adresse de votre terrain')}</label>
-      <div class="adr-c"><input id="adr-${boite.dataset.id || 'a'}" type="text" autocomplete="off" inputmode="search" placeholder="${esc(boite.dataset.exemple || '12 rue des Lilas, 44000 Nantes')}">
+      <div class="adr-c"><input id="adr-${boite.dataset.id || 'a'}" type="text" autocomplete="off" inputmode="search" placeholder="${esc(boite.dataset.exemple || '12 rue des Lilas, 31500 Toulouse')}">
       <button class="btn blue-btn" type="button">${esc(boite.dataset.bouton || 'Voir mon terrain')}</button></div><div class="adr-s" role="listbox"></div>`;
     const inp = boite.querySelector('input'), sug = boite.querySelector('.adr-s'), btn = boite.querySelector('button');
     let tm, n = 0, liste = [];

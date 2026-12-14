@@ -79,7 +79,7 @@
     const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     body.innerHTML = `<div class="qtitle" tabindex="-1">Où se trouvent les travaux ?</div><p class="qhelp">On regarde tout de suite votre terrain et les règles qui s'y appliquent.</p>
       <div class="field adr-wrap"><label for="an-adr"><span>L'adresse des travaux</span></label>
-        <input id="an-adr" autocomplete="off" placeholder="Tapez le début : 12 rue des Lilas, Saint-Herblain" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="an-sug" value="${esc(S.adresse || '')}">
+        <input id="an-adr" autocomplete="off" placeholder="Tapez le début : 12 rue des Lilas, Toulouse" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="an-sug" value="${esc(S.adresse || '')}">
         <ul class="sugs" id="an-sug" role="listbox"></ul></div>
       <div class="mini-carte" data-carte hidden></div>
       <div class="analyse" data-an hidden aria-live="polite"></div>
@@ -321,9 +321,8 @@
     body.innerHTML = `<div class="qtitle" tabindex="-1">${call?'Comment vous joindre ?':'Créez votre dossier'}</div><p class="qhelp">${call?'On vous rappelle dans la journée, ou le lendemain matin au plus tard.':(OFFRE ? 'Offre de lancement : rien à payer maintenant. Vous voyez tout de suite les pièces à fournir. Vous réglez '+euro(total(v))+' seulement quand vos plans sont prêts, après en avoir vu l\'aperçu.' : 'Gratuit et sans engagement. Vous voyez tout de suite les pièces à fournir et vous pouvez commencer à les envoyer. L\'acompte de '+euro(acompte(v))+' (30 %) se règle quand vous validez le dossier.')}</p>
       <form id="co" novalidate>
         <div class="field adr-wrap"><label for="co-adr"><span>L'adresse des travaux${call?' (facultatif)':''}</span></label>
-          <input id="co-adr" name="adr" autocomplete="off" placeholder="Tapez le début : 12 rue des Lilas, Saint-Herblain" ${call?'':'required'} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="co-sug">
+          <input id="co-adr" name="adr" autocomplete="off" placeholder="Tapez le début : 12 rue des Lilas, Toulouse" ${call?'':'required'} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="co-sug">
           <ul class="sugs" id="co-sug" role="listbox" data-sug></ul></div>
-        <div class="mini-carte" data-carte hidden></div>
         <p class="terrain-info" data-terrain hidden></p>
         <label class="field"><span>${call?'Votre téléphone':'Votre e-mail'}</span><input name="mail" type="${call?'tel':'email'}" autocomplete="${call?'tel':'email'}" required></label>
         ${call?'':'<label class="field"><span>Votre téléphone <small style="font-weight:400;color:#6b7280">(pour vous aider à finir votre dossier, jamais de démarchage)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="06 12 34 56 78" required pattern="[0-9+ .]{9,20}"></label>'}
@@ -331,7 +330,10 @@
         <p class="form-err" role="alert" hidden></p>
         <button class="btn blue-btn" type="submit">${call?'Me faire rappeler':'Créer mon dossier'}</button>
         ${call?'':'<div class="reassure"><svg width="14" height="14" viewBox="0 0 14 14"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor"/><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" fill="none" stroke="currentColor"/></svg>'+(OFFRE ? 'Rien à payer maintenant · paiement après l\'aperçu de vos plans, par Stripe' : 'Rien à payer maintenant · acompte réglé plus tard, par Stripe')+'</div><p class="small-note">En créant votre dossier, vous acceptez nos <a href="'+BASE+'cgv/" target="_blank" rel="noopener">conditions de vente</a> et notre <a href="'+BASE+'confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>.</p>'}
+        <div class="mini-carte" data-carte hidden></div>
       </form><button class="back" type="button" data-back>← Retour</button>`;
+    // 14/12/2026 : la carte est sous le bouton et le résumé du terrain tient en deux lignes. Avant, l'adresse choisie
+    // poussait l'e-mail, le téléphone et le bouton sous l'écran d'un téléphone.
     // Adresse : suggestions de la Base Adresse Nationale, puis lecture du terrain (parcelle, PLU, secteur protégé).
     const fo = body.querySelector('#co'), adr = fo.adr, sug = body.querySelector('[data-sug]'), info = body.querySelector('[data-terrain]');
     let minuteur = null, lieu = null, demande = 0;
@@ -350,9 +352,9 @@
       if (lieu && lieu.lon === x.lon && lieu.lat === x.lat) carte(x, t);
       const l = [];
       if (t.parcelle) l.push(`Parcelle ${esc(t.parcelle.section)} ${esc(String(t.parcelle.numero).replace(/^0+/, ''))}${t.parcelle.contenance ? ', ' + t.parcelle.contenance.toLocaleString('fr-FR') + ' m²' : ''}`);
-      if (t.zone) l.push(`Zone ${esc(t.zone.libelle)} du plan local d'urbanisme${t.zone.libelleLong && t.zone.libelleLong !== t.zone.libelle ? ' (' + esc(t.zone.libelleLong.toLowerCase()) + ')' : ''}`);
-      else if (t.commune && t.commune.rnu) l.push('Commune sans plan local d\'urbanisme : ce sont les règles nationales qui s\'appliquent');
-      let html = l.length ? `<b>Votre terrain</b><span>${l.join('<br>')}</span>` : '';
+      if (t.zone) l.push(`zone ${esc(t.zone.libelle)} du plan local d'urbanisme`);
+      else if (t.commune && t.commune.rnu) l.push('commune sans plan local d\'urbanisme');
+      let html = l.length ? `<b>Votre terrain</b><span>${l.join(' · ')}</span>` : '';
       const peutAbf = !P[S.p].svc;
       if (t.secteurProtege && peutAbf) {
         const pr = t.protections[0];
@@ -362,7 +364,7 @@
           if (S.v.abf) html += `<span class="tp-prix">Le supplément secteur protégé de ${euro(S.v.abf)} s'applique. Nouveau total : ${euro(total(S.v))}.</span>`;
         }
       } else if (t.secteurProtege === false && peutAbf && S.a.abf === 'nsp') {
-        html += '<span>Aucune protection trouvée dans les données publiques. On le confirme en préparant votre dossier.</span>';
+        html += '<span>Pas de secteur protégé trouvé.</span>';
       }
       if (!html) { info.hidden = true; return; }
       info.innerHTML = html;
@@ -376,8 +378,11 @@
     }
     body.querySelector('#co').addEventListener('submit', async e => {
       e.preventDefault(); const f = e.target;
-      if ((!call && !f.adr.value.trim()) || !f.mail.value.trim()) { ((call || f.adr.value.trim())?f.mail:f.adr).focus(); return; }
       const btn = f.querySelector('button[type=submit]'), err = f.querySelector('.form-err'), label = btn.textContent;
+      const manque = (champ, msg) => { err.textContent = msg; err.hidden = false; champ.focus(); };
+      if (!call && !f.adr.value.trim()) return manque(f.adr, 'Indiquez l\'adresse des travaux.');
+      if (!f.mail.value.trim()) return manque(f.mail, call ? 'Indiquez votre numéro de téléphone.' : 'Indiquez votre e-mail.');
+      if (!call && f.tel && f.tel.value.replace(/\D/g, '').length < 9) return manque(f.tel, 'Indiquez votre numéro de téléphone : il nous sert à vous aider à finir votre dossier.');
       if (attendCode && f.code.value.length !== 6) { f.code.focus(); return; }
       btn.disabled = true; btn.textContent = call ? 'Envoi…' : 'Création du dossier…'; err.hidden = true;
       const data = {p:S.p, a:S.a, regul:S.regul, opt:S.opt, adresse:f.adr.value.trim(), lieu};
@@ -385,7 +390,7 @@
       try {
         const r = await fetch(API + (call ? '/rappel' : '/dossier/creer'), {method:'POST', headers:{'Content-Type':'application/json'}, credentials:'same-origin', body:JSON.stringify(data)});
         const j = await r.json().catch(() => ({}));
-        if (!r.ok) throw new Error(j.erreur || 'Le service ne répond pas.');
+        if (!r.ok) { const er = new Error(j.erreur || 'Le service ne répond pas.'); er.saisie = r.status === 400 && !!j.erreur; throw er; }
         if (call) { S.stage='done'; render(); return; }
         if (j.etape === 'code') {
           attendCode = true; zoneCode.hidden = false; f.mail.readOnly = true;
@@ -396,7 +401,7 @@
         const aller = () => { location.href = j.url; };
         if (window.lbpEtape) window.lbpEtape('dossier', aller); else aller();
       } catch (x) {
-        err.textContent = (x && x.message && !/fetch|network|JSON/i.test(x.message) ? x.message : 'Le service ne répond pas pour le moment.') + (attendCode ? '' : ' Réessayez, ou écrivez-nous à contact@bonpermis.fr.');
+        err.textContent = (x && x.message && !/fetch|network|JSON/i.test(x.message) ? x.message : 'Le service ne répond pas pour le moment.') + (attendCode || (x && x.saisie) ? '' : ' Réessayez, ou écrivez-nous à contact@bonpermis.fr.');
         err.hidden = false; btn.disabled = false; btn.textContent = label;
         if (attendCode) { f.code.select(); }
       }
