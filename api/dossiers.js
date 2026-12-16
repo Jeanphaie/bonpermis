@@ -1100,7 +1100,7 @@ function equipeZip(req, res, url) {
 
 module.exports = {
   verifierPromo, creerDossier, payerDossier,
-  REF_RE, STATUTS, nomClient, lireCmd, sauver, vueCmd, commande, etatCommande, paiementRecu, enregistrerProjet, supprimerProjet, commanderProjet, espace,
+  REF_RE, STATUTS, nomClient, resume, lireCmd, sauver, vueCmd, commande, etatCommande, paiementRecu, enregistrerProjet, supprimerProjet, commanderProjet, espace,
   clientDossier, clientTexte, clientPlusTard, clientPlan, clientFichier, clientSupprimerFichier, clientMessage, clientConfirmer, clientTerminer, clientValider, clientVoir, clientTelecharger,
   equipeListe, equipeArchiver, equipeDossier, equipeVoir, equipePiece, equipeCommande, equipeBrief, equipeAnalyse, equipeAppliquer, equipeAuto, equipeBanc, equipeBancImage, equipeGenerer, equipePlan, equipeClasser, equipeFichier, equipeMessage, equipeLancer, equipeDepot, equipeLivrable,
   equipeSupprimerLivrable, equipeEnvoyerApercu, equipeZip, analyser, partAcompte, piecesInitiales, listePieces

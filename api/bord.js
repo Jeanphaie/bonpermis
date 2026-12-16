@@ -76,7 +76,7 @@ function bord(req, res, url) {
   }
   // Visiteurs (suivi des visites) pour le taux de conversion
   for (let i = 0; i < 2 * n; i++) { const j = jourParis(Date.now() - i * 86400e3), d = B.lire('visites', j + '.json'); if (d) K[i < n ? 0 : 1].visiteurs += d.visiteurs || 0; }
-  const rappels = B.liste('rappels').filter(f => f.endsWith('.json')).map(f => B.lire('rappels', f)).filter(x => x && !x.traite).length;
+  const rappels = require('./suivi').aFaire(); // prospects à appeler aujourd'hui (demandes de rappel et dossiers non payés)
   const fini = k => ({encaisse: r2(k.encaisse), commandes: k.commandes, panier: k.commandes ? r2(k.valeur / k.commandes) : 0, plans: k.plans, crees: k.crees, visiteurs: k.visiteurs, conversion: k.visiteurs ? Math.round(k.commandes / k.visiteurs * 1000) / 10 : null});
   const tri = o => Object.values(o).map(x => ({...x, total: r2(x.total)})).sort((a, b) => b.total - a.total || b.n - a.n);
   abandons.sort((a, b) => b.date.localeCompare(a.date));

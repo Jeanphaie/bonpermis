@@ -48,9 +48,9 @@
     return `<div class="bo"><nav class="bo-nav" aria-label="Équipe">
       <a href="#bord" class="${actif === 'bord' ? 'on' : ''}">Tableau de bord</a>
       <a href="#" class="${actif === 'liste' ? 'on' : ''}">Dossiers</a>
+      <a href="#suivi" class="${actif === 'suivi' ? 'on' : ''}">Suivi des prospects</a>
       <a href="#clients" class="${actif === 'clients' ? 'on' : ''}">Clients</a>
       <a href="#plans" class="${actif === 'plans' ? 'on' : ''}">Plans vendus</a>
-      <a href="#rappels" class="${actif === 'rappels' ? 'on' : ''}">Demandes de rappel</a>
       <a href="#visites" class="${actif === 'visites' ? 'on' : ''}">Visites</a>
       <a href="#promos" class="${actif === 'promos' ? 'on' : ''}">Codes promo</a>
       <a href="#relances" class="${actif === 'relances' ? 'on' : ''}">Relances</a>
@@ -93,7 +93,7 @@
         <td><span class="pill st-${STC[x.statut]}">${ST[x.statut]}</span>${x.aFaire ? `<br><small style="color:#0A2FB0;font-weight:500">Claude : ${esc(x.aFaire.toLowerCase())}</small>` : x.aRelire ? '<br><small style="color:#8A1C1C;font-weight:500">Analyse à relire</small>' : ''}${x.relances ? `<br><small>${x.relances} relance${x.relances > 1 ? 's' : ''}</small>` : ''}${x.relanceStop ? '<br><small>ne veut plus de rappel</small>' : ''}</td>
         <td>${x.retard ? `<b style="color:#8A1C1C;font-weight:500">Dépassée (${jour(x.echeance)})</b>` : x.echeance && ['verification', 'preparation'].includes(x.statut) ? jour(x.echeance) : '-'}</td>
         <td>${euro(x.total)}<br><small>${{solde: 'soldé', acompte: 'acompte payé', apercu: 'paiement après aperçu', offert: 'offert (code promo)', aucun: 'rien payé'}[x.paiement] || ''}</small></td></tr>`).join('') : '<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:30px">Aucun dossier.</td></tr>'}
-      </tbody></table></div>${liste.rappels ? `<p class="note" style="margin-top:12px">${liste.rappels} demande(s) de rappel reçues. <a class="lien" href="#rappels">Voir la liste</a></p>` : ''}`, 'liste');
+      </tbody></table></div><p class="note" style="margin-top:12px">Qui rappeler, et ce qui s'est dit au dernier appel : <a class="lien" href="#suivi">Suivi des prospects</a></p>`, 'liste');
     brancherCadre();
     el.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { filtre = b.dataset.f; dessinerListe(); }));
     el.querySelectorAll('[data-tri]').forEach(b => b.addEventListener('click', () => { tri = {col: b.dataset.tri, sens: tri.col === b.dataset.tri ? -tri.sens : 1}; dessinerListe(); }));
@@ -527,7 +527,7 @@
     const jc = j => new Date(j + 'T12:00:00').toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'});
     const barres = b.serie.map(x => `<div class="vis-b" title="${jc(x.jour)} : ${euro(x.encaisse)} encaissés${x.commandes ? ', ' + x.commandes + ' nouvelle' + (x.commandes > 1 ? 's' : '') + ' commande' + (x.commandes > 1 ? 's' : '') : ''}"><i style="height:${Math.round(x.encaisse / max * 100)}%"></i></div>`).join('');
     const faire = [[F.messages, 'message', 'messages', 'de client sans réponse', '#'], [F.verifier, 'dossier', 'dossiers', 'à vérifier', '#'], [F.retard, 'dossier', 'dossiers', 'en retard', '#'], [F.corrections, 'correction', 'corrections', 'demandées', '#'],
-      [F.rappels, 'demande', 'demandes', 'de rappel à traiter', '#rappels'], [F.mailsEchec, 'e-mail', 'e-mails', 'en échec', '#mails'], [F.apercu, 'dossier prêt', 'dossiers prêts', 'en attente du solde', '#'], [F.pieces, 'dossier', 'dossiers', 'en attente de pièces du client', '#']].filter(x => x[0]);
+      [F.rappels, 'prospect', 'prospects', 'à appeler aujourd\'hui', '#suivi'], [F.mailsEchec, 'e-mail', 'e-mails', 'en échec', '#mails'], [F.apercu, 'dossier prêt', 'dossiers prêts', 'en attente du solde', '#'], [F.pieces, 'dossier', 'dossiers', 'en attente de pièces du client', '#']].filter(x => x[0]);
     const tab = (titre, L, vide, col) => `<div class="carte"><h2 class="vis-h">${titre}</h2>${L.length ? `<table class="vis-t"><tbody>${L.map(col).join('')}</tbody></table>` : `<p class="note" style="margin:0">${vide}</p>`}</div>`;
     el.innerHTML = cadre(`<div class="rang ecart"><h1>Tableau de bord</h1><div class="rang">${[7, 30, 90, 365].map(n => `<button class="btn petit ${n === bordJours ? 'blue-btn' : 'ghost'}" type="button" data-bj="${n}">${n === 365 ? '1 an' : n + ' jours'}</button>`).join('')}</div></div>
       <p class="note" style="margin:8px 0 16px">Les ${b.jours} derniers jours, comparés aux ${b.jours} jours d'avant. Montants TTC réellement encaissés (acomptes, soldes, plans à l'unité), dossiers offerts exclus.</p>
@@ -594,19 +594,60 @@
     brancherCadre();
   }
 
-  // ---------- demandes de rappel ----------
-  async function vueRappels() {
-    const r = await api('GET', '/rappels');
+  // ---------- suivi des prospects ----------
+  // Une ligne par personne : ses demandes de rappel et ses dossiers pas encore payés, avec un état, une note et une date de rappel.
+  const SE = {a_appeler: 'À appeler', sans_reponse: 'Pas de réponse', en_cours: 'Intéressé, en cours', gagne: 'Gagné', perdu: 'Perdu', ecarte: 'Classé'};
+  const SEC = {a_appeler: 'a_refaire', sans_reponse: 'a_verifier', en_cours: 'preparation', gagne: 'valide', perdu: 'simulation', ecarte: 'simulation'};
+  let suiviFiltre = 'faire', suiviOuvert = null, suiviAjout = false;
+  const ouvrable = (j, n) => { const d = new Date(j + 'T12:00:00'); while (n > 0) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) n--; } return d.toLocaleDateString('fr-CA'); };
+  async function vueSuivi(msg) {
+    const r = await api('GET', '/suivi');
     if (r.s === 401) return connexion();
-    const L = (r.j || {}).rappels || [];
-    el.innerHTML = cadre(`<h1>Demandes de rappel</h1>
-      <p class="note" style="margin:8px 0 14px">Les visiteurs qui ont laissé leur numéro depuis le simulateur. ${(r.j || {}).aFaire || 0} à traiter. Cochez une demande une fois la personne rappelée.</p>
-      <div class="tbl"><table><thead><tr><th>Reçue</th><th>Téléphone</th><th>Projet</th><th>Motif</th><th>Adresse des travaux</th><th>Traitée</th></tr></thead><tbody>
-      ${L.length ? L.map(x => `<tr style="${x.traite ? 'opacity:.55' : ''}"><td>${court(x.date)}</td><td><a class="lien" href="tel:${esc(String(x.tel || '').replace(/[^\d+]/g, ''))}">${esc(x.tel || '')}</a></td><td>${esc(x.projet || '')}</td><td>${esc(x.motif || '')}</td><td>${esc(x.adresse || '')}</td>
-        <td><label class="rang" style="gap:6px"><input type="checkbox" data-rt="${esc(x.id)}" ${x.traite ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--accent)">${x.traite ? `<span class="note">${jour(x.traite.date)}</span>` : ''}</label></td></tr>`).join('') : '<tr><td colspan="6" class="note">Aucune demande de rappel.</td></tr>'}
-      </tbody></table></div>`, 'rappels');
+    if (!r.ok) { el.innerHTML = cadre('<h1>Suivi des prospects</h1><p class="form-err">Le service ne répond pas.</p>', 'suivi'); brancherCadre(); return; }
+    const T = r.j.prospects || [], k = r.j.compteurs || {}, auj = r.j.aujourdhui;
+    const F = {faire: x => x.du, en_cours: x => x.etat === 'en_cours', sans_reponse: x => x.etat === 'sans_reponse', gagne: x => x.etat === 'gagne', perdu: x => x.etat === 'perdu', ecarte: x => x.etat === 'ecarte', tous: () => true};
+    const L = T.filter(F[suiviFiltre]);
+    const telLien = t => `<a class="lien" href="tel:${esc(String(t).replace(/[^\d+]/g, ''))}">${esc(t)}</a>`;
+    const item = i => i.type === 'dossier'
+      ? `<a href="#${i.ref}">${i.ref}</a> ${esc(i.projet)}${i.commune ? ', ' + esc(i.commune) : ''} · ${euro(i.prix)}${i.paye ? ' · <b style="font-weight:500;color:#3E5A38">payé</b>' : ` · ${i.pieces.n} pièce${i.pieces.n > 1 ? 's' : ''} sur ${i.pieces.sur}`}`
+      : i.type === 'rappel' ? `Demande de rappel : ${esc(i.projet || 'projet non précisé')}${i.commune ? ', ' + esc(i.commune) : ''}${i.abf ? ' · près d\'un monument' : ''}${i.motif && i.motif !== 'dp' ? ' · ' + esc(i.motif) : ''}`
+        : `Ajouté à la main${i.projet ? ' : ' + esc(i.projet) : ''}`;
+    const quand = x => x.rappelLe ? `<br><small style="${x.rappelLe <= auj ? 'color:#8A1C1C;font-weight:500' : ''}">à rappeler ${x.rappelLe === auj ? 'aujourd\'hui' : x.rappelLe < auj ? 'depuis le ' + jour(x.rappelLe + 'T12:00:00') : 'le ' + jour(x.rappelLe + 'T12:00:00')}</small>` : '';
+    const ligne = x => `<tr${x.du ? ' style="background:#FFFBF0"' : ['perdu', 'ecarte'].includes(x.etat) ? ' style="opacity:.6"' : ''}>
+        <td>${x.nom ? `<b style="font-weight:500">${esc(x.nom)}</b><br>` : ''}${x.tel ? telLien(x.tel) : x.nom ? '' : `<b style="font-weight:500">${esc(x.email || 'Sans coordonnées')}</b>`}${x.email && (x.nom || x.tel) ? `<br><small>${esc(x.email)}</small>` : ''}${!x.tel && x.email ? '<br><small>pas de téléphone</small>' : ''}</td>
+        <td>${x.items.map(item).join('<br>')}<br><small>depuis le ${jour(x.depuis)}</small></td>
+        <td><span class="pill st-${SEC[x.etat]}">${SE[x.etat]}</span>${quand(x)}</td>
+        <td style="max-width:300px">${x.note ? esc(x.note) : x.auto ? `<small>${esc(x.auto)}</small>` : '<small>Aucune note</small>'}${x.maj ? `<br><small>${court(x.maj)}, ${esc(String(x.par || '').split('@')[0])}</small>` : ''}</td>
+        <td><div class="rang" style="gap:6px;flex-wrap:nowrap">${x.etat === 'gagne' && x.auto ? '' : `<button class="btn petit ghost" style="white-space:nowrap" type="button" data-sr="${x.cle}" title="Pas de réponse : à rappeler le prochain jour ouvré">Pas de réponse</button><button class="btn petit blue-btn" style="white-space:nowrap" type="button" data-so="${x.cle}">Noter l'appel</button>`}</div></td></tr>
+      ${suiviOuvert === x.cle ? `<tr><td colspan="5" style="background:var(--surface-2,#F7F7F9)"><form data-sf="${x.cle}" class="rang" style="align-items:flex-start;gap:14px">
+        <label class="field" style="margin:0;min-width:200px"><span>Résultat</span><select name="etat">${['en_cours', 'sans_reponse', 'a_appeler', 'gagne', 'perdu', 'ecarte'].map(e => `<option value="${e}"${e === (x.etat === 'a_appeler' ? 'en_cours' : x.etat) ? ' selected' : ''}>${SE[e]}${e === 'ecarte' ? ' (test, doublon, erreur)' : ''}</option>`).join('')}</select></label>
+        <label class="field" style="margin:0;flex:1;min-width:260px"><span>Ce qui s'est dit</span><textarea name="note" rows="2" style="min-height:60px" placeholder="Ex. : envoie ses photos cette semaine, veut aussi une piscine">${esc(x.note)}</textarea></label>
+        <label class="field" style="margin:0"><span>À rappeler le</span><input type="date" name="rappelLe" value="${esc(x.rappelLe || '')}" min="${auj}"></label>
+        <div class="rang" style="align-self:flex-end"><button class="btn petit blue-btn" type="submit">Enregistrer</button><button class="btn petit ghost" type="button" data-sx>Fermer</button></div></form>
+        ${x.journal.length ? `<ul class="histo" style="margin-top:12px">${x.journal.map(j => `<li><b style="font-weight:500">${court(j.date)}</b> · ${SE[j.etat] || ''}${j.note ? ' · ' + esc(j.note) : ''}${j.rappelLe ? ' · à rappeler le ' + jour(j.rappelLe + 'T12:00:00') : ''} <small>(${esc(String(j.par || '').split('@')[0])})</small></li>`).join('')}</ul>` : ''}</td></tr>` : ''}`;
+    el.innerHTML = cadre(`<div class="rang ecart"><h1>Suivi des prospects</h1><button class="btn petit ghost" type="button" data-sa>Ajouter un prospect</button></div>
+      <p class="note" style="margin:8px 0 0">Une ligne par personne : ses demandes de rappel et ses dossiers pas encore payés. Après chaque appel, notez le résultat : la ligne sort de la liste « À faire » et y revient à la date de rappel.</p>
+      ${msg ? `<p class="${msg.ok ? 'note' : 'form-err'}" role="status">${esc(msg.t)}</p>` : ''}
+      ${suiviAjout ? `<form data-saf class="carte rang" style="margin-top:14px;align-items:flex-end;gap:12px">
+        <label class="field" style="margin:0"><span>Nom</span><input name="nom" maxlength="80"></label><label class="field" style="margin:0"><span>Téléphone</span><input name="tel" type="tel" maxlength="24"></label>
+        <label class="field" style="margin:0"><span>E-mail</span><input name="email" type="email" maxlength="120"></label><label class="field" style="margin:0"><span>Projet</span><input name="projet" maxlength="120"></label>
+        <label class="field" style="margin:0;flex:1;min-width:220px"><span>Note</span><input name="note" maxlength="1000"></label>
+        <button class="btn petit blue-btn" type="submit">Ajouter</button></form>` : ''}
+      <div class="kpis">${[['faire', k.faire, 'À faire aujourd\'hui'], ['en_cours', k.en_cours, 'Intéressés, en cours'], ['sans_reponse', k.sans_reponse, 'Pas de réponse'], ['gagne', k.gagne, 'Gagnés'], ['perdu', k.perdu, 'Perdus'], ['ecarte', k.ecarte, 'Classés'], ['tous', k.tous, 'Tous']]
+        .map(([id, n, t]) => `<button class="kpi" type="button" data-sk="${id}" aria-pressed="${suiviFiltre === id}"${id === 'faire' && n ? ' style="border-color:#E6A3A3"' : ''}><b>${n || 0}</b><span>${t}</span></button>`).join('')}</div>
+      <div class="tbl"><table><thead><tr><th>Prospect</th><th>Projet</th><th>État</th><th>Dernière note</th><th></th></tr></thead><tbody>
+      ${L.length ? L.map(ligne).join('') : `<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:30px">${suiviFiltre === 'faire' ? 'Personne à appeler aujourd\'hui.' : 'Aucun prospect ici.'}</td></tr>`}
+      </tbody></table></div>`, 'suivi');
     brancherCadre();
-    el.querySelectorAll('[data-rt]').forEach(c => c.addEventListener('change', async () => { await api('POST', '/rappels', {id: c.dataset.rt, traite: c.checked}); vueRappels(); }));
+    const noter = async corps => { const p = await api('POST', '/suivi', corps); suiviOuvert = null; vueSuivi(p.ok ? null : {t: p.j.erreur || 'Enregistrement impossible.'}); };
+    el.querySelectorAll('[data-sk]').forEach(b => b.addEventListener('click', () => { suiviFiltre = b.dataset.sk; suiviOuvert = null; vueSuivi(); }));
+    el.querySelectorAll('[data-so]').forEach(b => b.addEventListener('click', () => { suiviOuvert = suiviOuvert === b.dataset.so ? null : b.dataset.so; vueSuivi(); }));
+    el.querySelectorAll('[data-sr]').forEach(b => b.addEventListener('click', () => { b.disabled = true; noter({cle: b.dataset.sr, etat: 'sans_reponse', note: 'Pas de réponse', rappelLe: ouvrable(auj, 1)}); }));
+    el.querySelectorAll('[data-sx]').forEach(b => b.addEventListener('click', () => { suiviOuvert = null; vueSuivi(); }));
+    el.querySelectorAll('[data-sf]').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); noter({cle: f.dataset.sf, etat: f.etat.value, note: f.note.value, rappelLe: f.rappelLe.value}); }));
+    el.querySelector('[data-sa]').addEventListener('click', () => { suiviAjout = !suiviAjout; vueSuivi(); });
+    const fa = el.querySelector('[data-saf]');
+    if (fa) fa.addEventListener('submit', async e => { e.preventDefault(); const p = await api('POST', '/suivi/ajouter', {nom: fa.nom.value, tel: fa.tel.value, email: fa.email.value, projet: fa.projet.value, note: fa.note.value}); if (p.ok) { suiviAjout = false; suiviFiltre = 'faire'; } vueSuivi(p.ok ? {ok: true, t: 'Prospect ajouté.'} : {t: p.j.erreur || 'Ajout impossible.'}); });
   }
 
   // ---------- suivi des visites ----------
@@ -745,7 +786,7 @@
 
   function route() {
     const h = decodeURIComponent(location.hash.slice(1));
-    if (h === 'promos') vuePromos(); else if (h === 'relances') vueRelances(); else if (h === 'visites') vueVisites(); else if (h === 'bord') vueBord(); else if (h === 'clients') vueClients(); else if (h === 'plans') vuePlans(); else if (h === 'rappels') vueRappels(); else if (h === 'mails') vueMails(); else if (h === 'cles') vueCles(); else if (/^BP-[A-Z0-9]{6}$/.test(h)) vueDossier(h); else vueListe();
+    if (h === 'promos') vuePromos(); else if (h === 'relances') vueRelances(); else if (h === 'visites') vueVisites(); else if (h === 'bord') vueBord(); else if (h === 'clients') vueClients(); else if (h === 'plans') vuePlans(); else if (h === 'suivi' || h === 'rappels') vueSuivi(); else if (h === 'mails') vueMails(); else if (h === 'cles') vueCles(); else if (/^BP-[A-Z0-9]{6}$/.test(h)) vueDossier(h); else vueListe();
   }
   window.addEventListener('hashchange', route);
   route();

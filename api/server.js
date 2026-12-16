@@ -21,6 +21,7 @@ const PV = require('./planvente');
 const RL = require('./relances');
 const V = require('./visites');
 const BD = require('./bord');
+const SV = require('./suivi');
 const PLU = require('./plu');
 const {crypto, CONF, P, repondre, lireCorps, lireJson, texte, journal, envoyerMail, signatureValide} = B;
 
@@ -130,6 +131,10 @@ const ROUTES = {
   'GET /api/admin/clients': BD.clients,
   'GET /api/admin/rappels': BD.rappels,
   'POST /api/admin/rappels': BD.rappelTraite,
+  // suivi des prospects : une ligne par personne, état, note, date de rappel
+  'GET /api/admin/suivi': SV.lecture,
+  'POST /api/admin/suivi': SV.noter,
+  'POST /api/admin/suivi/ajouter': SV.ajouter,
   'GET /api/admin/plans': BD.plans,
   'GET /api/admin/export.csv': BD.exporter,
   // terrain (données IGN) : simulateur et plan du projet
